@@ -191,6 +191,15 @@ ITEMS = [
  ],
  [
   4,
+  "rashes-lecture-note",
+  "Rashes",
+  None,
+  None,
+  "notes",
+  "Describe any rash, then sort allergic from infectious causes. Photos, diagrams and cases."
+ ],
+ [
+  4,
   "block-4-isgl-summary",
   "ISGL Summary",
   None,
