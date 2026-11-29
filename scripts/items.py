@@ -182,6 +182,15 @@ ITEMS = [
  ],
  [
   4,
+  "fom-block-4-yazedits.apkg",
+  "Anki Deck (.apkg)",
+  None,
+  None,
+  "download",
+  "Modified Daniels Deck, tagged and reorganized for class of 2030"
+ ],
+ [
+  4,
   "block-4-isgl-summary",
   "ISGL Summary",
   None,

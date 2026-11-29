@@ -26,7 +26,8 @@ BLOCKS = {
     4: ("Infection and immunity", "Weeks 13 to 15", "Fever, antibiotics, sepsis and immune dysfunction."),
 }
 FOLDER = {"quiz": "question-bank", "test": "practice-tests", "flow": "flowcharts", "summary": "summaries"}
-SECTIONS = [("quiz", "Weekly question banks"), ("test", "Practice tests"), ("flow", "Flowcharts"), ("summary", "Summaries")]
+SECTIONS = [("quiz", "Weekly question banks"), ("test", "Practice tests"), ("flow", "Flowcharts"), ("summary", "Summaries"), ("download", "Downloads")]
+# Downloads are files in quartz/static/downloads/<slug>. The row links straight to the file.
 # Summary pages are hand-written HTML in quartz/static/pages/<slug>.html, embedded like a flowchart.
 
 
@@ -40,6 +41,8 @@ def week_key(slug):
 
 
 def href(b, kind, slug=""):
+    if kind == "download":
+        return f"/static/downloads/{slug}"
     return f"/fom/block-{b}/{FOLDER[kind]}/{slug}"
 
 
@@ -159,6 +162,8 @@ for b in BLOCKS:
 
 # ---------- wrapper pages: one slim line, then the quiz or flowchart ----------
 for b, slug, title, aid, _unused, kind, blurb in ITEMS:
+    if kind == "download":
+        continue
     folder = FOM / f"block-{b}" / FOLDER[kind]
     folder.mkdir(parents=True, exist_ok=True)
     tag = {"quiz": "quiz", "test": "practice-test", "flow": "flowchart", "summary": "summary"}[kind]
@@ -188,6 +193,9 @@ def set_row(b, kind, slug, title, blurb):
     if kind in ("flow", "summary"):
         return (f'<li><a class="set flow" href="{href(b, kind, slug)}"><span class="set-name">{e(name)}</span>'
                 f'<span class="set-desc">{e(desc)}</span><span class="set-go">Open</span></a></li>')
+    if kind == "download":
+        return (f'<li><a class="set flow" href="{href(b, kind, slug)}" download><span class="set-name">{e(name)}</span>'
+                f'<span class="set-desc">{e(blurb)}</span><span class="set-go">Download</span></a></li>')
     n = qcount(slug)
     return (f'<li><a class="set" href="{href(b, kind, slug)}" data-quiz="{slug}"><span class="set-name">{e(name)}</span>'
             f'<span class="set-desc">{e(desc)}</span>'
@@ -240,6 +248,9 @@ for b, (name, wk, about) in BLOCKS.items():
     sm = by.get((b, "summary"), [])
     if sm:
         has.append(plural(len(sm), "summary", "summaries"))
+    dl = by.get((b, "download"), [])
+    if dl:
+        has.append(plural(len(dl), "download", "downloads"))
     if q or t:
         pg = (f'<span class="block-pg"><span data-sum="{b}"></span>'
               f'<span class="pg-bar" aria-hidden="true"><i data-sum-bar="{b}"></i></span></span>')
