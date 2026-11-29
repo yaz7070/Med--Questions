@@ -1,0 +1,206 @@
+# Week 13: Microbes, antimicrobials and infection control
+
+## Human microbiome
+- **Microbiome**: bacteria, archaea, fungi, parasites and viruses in and on the body
+- **Sterile sites**: bladder, blood, CSF, lower respiratory tract
+- Four relationships
+  - **Commensal**: usual habitat, no disease
+  - **Coloniser**: unusual habitat, no disease
+    - Wound colonised with *Pseudomonas*
+  - **Infection**: microbe in a site causing disease
+    - Compartment breach: skin flora → cellulitis, gut flora → peritonitis
+  - **Dysbiosis**: change in composition, diversity or metabolites
+    - Eczema, IBD, IBS, *C. difficile*, bacterial vaginosis
+
+## Classifying microbes
+- **Bacteria**: acute and chronic infections
+  - Gram stain
+    - Gram **+**: thick peptidoglycan, purple, lipoteichoic acid (TLR2)
+    - Gram **−**: thin peptidoglycan, outer membrane, pink, LPS (TLR4)
+  - Shape: cocci (clusters = staph, chains = strep), bacilli, spirochetes
+  - Not seen on Gram stain
+    - Obligate intracellular: *Rickettsia*, *Chlamydia*, *Coxiella*
+    - No cell wall: *Mycoplasma*
+    - Spirochetes: *Treponema*, *Borrelia*
+  - Key Gram-positive cocci
+    - ***S. aureus***: clusters, catalase +, coagulase +
+      - Cellulitis, abscess, bacteremia, endocarditis, septic arthritis
+      - Colonises nares, axilla, groin
+    - ***S. pyogenes* (GAS)**: chains, β-hemolytic
+      - Pharyngitis, cellulitis, TSS, necrotizing fasciitis
+      - Post-infectious: rheumatic fever (M-protein mimicry), glomerulonephritis
+  - Clostridia: Gram + bacilli, anaerobic, spores, toxins
+    - *C. difficile*: diarrhea, pseudomembranous colitis
+    - *C. perfringens*: gangrene
+    - *C. tetani*: blocks GABA/glycine → spasm, lockjaw
+    - *C. botulinum*: blocks ACh → flaccid paralysis (honey in infants)
+  - Key Gram-negative: ***E. coli***
+    - UTI: FimH (cystitis), PapG (pyelonephritis)
+    - Shiga toxin (O157:H7): stops protein synthesis
+  - Mycobacteria: acid-fast, mycolic acid, chronic infection
+    - TB complex vs non-tuberculous (MAC)
+- **Viruses**: obligate intracellular, DNA or RNA
+  - Enveloped vs naked (naked are hardier)
+  - Replication: attach → enter → uncoat → make protein → copy genome → assemble → release
+  - Baltimore classification by genome
+    - dsDNA: herpesviruses, adenovirus, HPV
+    - ssDNA: parvovirus B19
+    - (+) ssRNA: coronavirus, picornavirus, flavivirus, rubella
+    - (−) ssRNA: influenza, measles, mumps, RSV
+    - Retrovirus: HIV
+- **Fungi**: eukaryotes, ergosterol membrane
+  - Yeasts: *Candida*, *Cryptococcus*
+  - Thermally dimorphic: *Histoplasma*, *Blastomyces*, *Coccidioides*
+  - Moulds: *Aspergillus*, *Mucor*, dermatophytes
+- **Parasites**
+  - Protozoa: *Plasmodium*, *Giardia*, *Entamoeba*
+  - Helminths: nematodes, trematodes, cestodes
+  - Ectoparasites: scabies, lice
+- **Prions**: misfolded proteins, not microbes (CJD)
+
+## Microbiology lab
+- Sections: bacteriology, virology, mycology, parasitology, serology, molecular
+- Three phases of testing
+  - **Pre-analytic**: ID, collection, sample integrity
+  - **Analytic**: run the test, quality assurance
+  - **Post-analytic**: report and communicate
+- Good specimens
+  - From the site of infection
+  - **Before antibiotics**
+  - Avoid normal flora, label fully, send fast
+  - Blood cultures: **2 sets**, volume matters most
+  - Skin infection: biopsy of the advancing edge, never "wound" alone
+- Rejected specimens
+  - Unlabelled, too little, wrong medium or swab, leaked, wrong site
+
+## Interpreting micro tests
+- **Direct** detection (the organism)
+  - Microscopy
+    - Gram stain: bacteria
+    - Acid-fast (Ziehl-Neelsen): mycobacteria, red
+    - Calcofluor white, KOH: fungi
+    - Giemsa: parasites
+  - Culture
+    - Grows the organism, allows ID and susceptibility
+    - 24 h aerobes, 48 h anaerobes
+  - Molecular (PCR)
+    - Detects non-viable, slow or unculturable organisms
+    - Detects only targeted organisms, cannot separate colonisation from infection
+  - Antigen detection: ELISA, rapid tests
+- **Indirect** detection (the host antibody)
+  - Serology
+    - **IgM**: acute infection
+    - **IgG**: past infection or immunity
+    - Fourfold rise between acute and convalescent sera
+- Susceptibility testing
+  - MIC or zone diameter vs breakpoint
+  - **S**usceptible, **I**ntermediate, **R**esistant
+
+## Antibiotics
+- Choosing a drug
+  - Organism: known or likely
+  - Susceptibility: local patterns
+  - Host: allergy, site, pregnancy, renal and liver function, recent antibiotics
+  - Drug: spectrum, penetration, adverse effects
+- Timing
+  - **Now**: septic shock, meningitis, febrile neutropenia
+  - **After cultures**: stable subacute (osteomyelitis, endocarditis)
+  - **Hold**: mild illness unless clearly bacterial
+- Mechanism of action
+  - **Cell wall**
+    - β-lactams: penicillins, cephalosporins, carbapenems
+      - Bind PBPs, bactericidal, safest in pregnancy
+      - Cephalosporins miss enterococcus
+      - Carbapenems: broadest, reserve
+    - Vancomycin: Gram + incl. MRSA, nephrotoxic
+  - **Nucleic acid**: fluoroquinolones (DNA gyrase)
+    - Tendon rupture, aortic aneurysm, *C. diff*, avoid if alternatives exist
+  - **Protein synthesis**
+    - 50S: macrolides, clindamycin
+    - 30S: aminoglycosides (Gram −, nephro and ototoxic), tetracyclines
+  - **Folate**: TMP-SMX (incl. some MRSA, PJP)
+- Choosing wisely: four questions
+  - What syndrome?
+  - Which bug matters most?
+  - Narrowest empiric drug?
+  - Adjust when results return
+- Classic choices
+  - Cellulitis, no MRSA: cephalexin or cloxacillin
+  - MRSA risk: TMP-SMX, doxycycline, clindamycin, IV vancomycin
+  - UTI (KEEPS): nitrofurantoin, TMP-SMX, amoxicillin
+  - Intra-abdominal: ceftriaxone + metronidazole
+  - CAP admitted: ceftriaxone + azithromycin
+- β-lactam allergy
+  - >90% of reported penicillin allergy is not true allergy
+  - Skin prick test >95% NPV, then oral challenge
+  - Never challenge after severe type II, III or IV reaction
+- Resistance mechanisms
+  - Change the target: MRSA (*mecA*, PBP2a), VRE (D-Ala-D-Lac)
+  - Destroy the drug: β-lactamases, ESBL, carbapenemases
+  - Block entry: porin loss
+  - Pump it out: efflux
+
+## Antivirals and antifungals
+- Antivirals
+  - Herpesviruses: acyclovir, valacyclovir (HSV, VZV)
+    - Ganciclovir, valganciclovir: CMV
+    - Foscarnet: resistant virus
+    - All renally dosed
+  - Influenza: oseltamivir (neuraminidase inhibitor)
+    - Cuts illness by about 1 day in healthy people
+- Antifungals (target what humans lack)
+  - **Azoles**: block ergosterol synthesis
+    - CYP450 drug interactions, QT, liver
+  - **Echinocandins**: block β-glucan cell wall, reliable for *Candida*
+  - **Amphotericin B**: punches holes in membrane, broadest, nephrotoxic
+
+## Transmission
+- Chain of infection: break the weakest link
+  - Infectious agent → reservoir → portal of exit → mode of transmission → portal of entry → susceptible host
+- Modes
+  - **Contact**: direct or via objects
+  - **Droplet**: ≥5 µm, within 2 m
+  - **Airborne**: <5 µm, travels far
+  - **Vehicle**: food, water, IV fluid
+  - **Vector**: mosquitoes, ticks
+- Epidemiology terms
+  - Incubation period, infectious period, generation time
+  - **R0**: secondary cases in a fully susceptible population
+    - R >1 grows, R =1 endemic, R <1 declines
+  - Antigenic drift (epidemics) vs shift (pandemics)
+- Herd immunity protects the few susceptible
+
+## Infection control (IPAC)
+- HAIs: 1 in 31 inpatients, 35-55% preventable
+- **Hand hygiene**: single most important measure
+  - Alcohol rub unless hands are visibly soiled, then soap and water
+- Routine practices for every patient
+- Additional precautions
+  - **Contact**: gown, gloves
+    - *C. difficile*, MRSA, CPE, gastroenteritis viruses
+  - **Droplet**: mask, eye protection
+    - Meningococcus, pertussis, rubella
+  - **Droplet + contact**: influenza, undiagnosed respiratory illness
+  - **Airborne**: fit-tested N95, negative pressure room
+    - TB, measles, varicella
+- Donning: hands → gown → mask → eyes → gloves
+- Doffing: gloves → gown → hands → eyes → mask → hands
+- Hierarchy: administrative, engineering, PPE
+
+## Outbreak management
+- Levels: sporadic → endemic → epidemic (outbreak) → pandemic
+- Ten steps
+  - Verify the outbreak
+  - Confirm the diagnosis
+  - Assemble the team
+  - Case definition and line list
+  - Person, place, time (epidemic curve)
+  - Generate hypotheses
+    - Common source (point, continuous) vs propagated
+  - Test hypotheses
+  - Control measures
+    - Isolation (sick) vs quarantine (exposed)
+    - PEP: vaccine, IVIg
+  - Communicate findings
+  - Debrief
+- Reportable diseases: clinicians and labs must report to public health

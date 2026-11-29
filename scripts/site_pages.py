@@ -25,8 +25,8 @@ BLOCKS = {
     3: ("Hematology", "Weeks 9 to 12", "Anemia, bleeding, myeloid disorders, lymphadenopathy and lymphoid disorders."),
     4: ("Infection and immunity", "Weeks 13 to 15", "Fever, antibiotics, sepsis and immune dysfunction."),
 }
-FOLDER = {"quiz": "question-bank", "test": "practice-tests", "flow": "flowcharts", "summary": "summaries", "notes": "lecture-notes"}
-SECTIONS = [("quiz", "Weekly question banks"), ("test", "Practice tests"), ("flow", "Flowcharts"), ("notes", "Lecture notes"), ("summary", "Summaries"), ("download", "Downloads")]
+FOLDER = {"quiz": "question-bank", "test": "practice-tests", "flow": "flowcharts", "summary": "summaries", "notes": "lecture-notes", "mindmap": "mind-maps"}
+SECTIONS = [("quiz", "Weekly question banks"), ("test", "Practice tests"), ("flow", "Flowcharts"), ("mindmap", "Mind maps"), ("notes", "Lecture notes"), ("summary", "Summaries"), ("download", "Downloads")]
 # Downloads are files in quartz/static/downloads/<slug>. The row links straight to the file.
 # Summary pages are hand-written HTML in quartz/static/pages/<slug>.html, embedded like a flowchart.
 
@@ -166,7 +166,7 @@ for b, slug, title, aid, _unused, kind, blurb in ITEMS:
         continue
     folder = FOM / f"block-{b}" / FOLDER[kind]
     folder.mkdir(parents=True, exist_ok=True)
-    tag = {"quiz": "quiz", "test": "practice-test", "flow": "flowchart", "summary": "summary", "notes": "lecture-note"}[kind]
+    tag = {"quiz": "quiz", "test": "practice-test", "flow": "flowchart", "summary": "summary", "notes": "lecture-note", "mindmap": "mind-map"}[kind]
     (folder / f"{slug}.md").write_text(
         fm(title, f"tags:\n  - block-{b}\n  - {tag}\ndescription: \"{blurb}\"\n")
         + f'<p class="embed-bar"><a href="/fom/block-{b}/">Block {b}</a><span class="sep" aria-hidden="true">/</span>'
@@ -190,7 +190,7 @@ for b, slug, title, aid, _unused, kind, blurb in ITEMS:
 # ---------- block pages ----------
 def set_row(b, kind, slug, title, blurb):
     name, desc = short_name(b, kind, slug, title), topics(kind, blurb)
-    if kind in ("flow", "summary", "notes"):
+    if kind in ("flow", "summary", "notes", "mindmap"):
         return (f'<li><a class="set flow" href="{href(b, kind, slug)}"><span class="set-name">{e(name)}</span>'
                 f'<span class="set-desc">{e(desc)}</span><span class="set-go">Open</span></a></li>')
     if kind == "download":
@@ -248,6 +248,9 @@ for b, (name, wk, about) in BLOCKS.items():
     sm = by.get((b, "summary"), [])
     if sm:
         has.append(plural(len(sm), "summary", "summaries"))
+    mmp = by.get((b, "mindmap"), [])
+    if mmp:
+        has.append(plural(len(mmp), "mind map", "mind maps"))
     nt = by.get((b, "notes"), [])
     if nt:
         has.append(plural(len(nt), "lecture note", "lecture notes"))

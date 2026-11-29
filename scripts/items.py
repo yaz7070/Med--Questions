@@ -191,6 +191,33 @@ ITEMS = [
  ],
  [
   4,
+  "week-13-mind-map",
+  "Week 13 Mind Map",
+  None,
+  None,
+  "mindmap",
+  "Microbes, lab tests, antimicrobials, transmission, infection control, outbreaks"
+ ],
+ [
+  4,
+  "week-14-mind-map",
+  "Week 14 Mind Map",
+  None,
+  None,
+  "mindmap",
+  "Fever, inflammation, sepsis, immunodeficiency, immunocompromised host, rashes"
+ ],
+ [
+  4,
+  "week-15-mind-map",
+  "Week 15 Mind Map",
+  None,
+  None,
+  "mindmap",
+  "Vaccine safety and hesitancy, hypersensitivity, allergy, autoimmunity"
+ ],
+ [
+  4,
   "rashes-lecture-note",
   "Rashes",
   None,
