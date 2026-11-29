@@ -191,30 +191,30 @@ ITEMS = [
  ],
  [
   4,
-  "week-13-mind-map",
-  "Week 13 Mind Map",
+  "infection-foundations-map",
+  "Infection Foundations Map",
   None,
   None,
-  "mindmap",
-  "Microbes, lab tests, antimicrobials, transmission, infection control, outbreaks"
+  "flow",
+  "Week 13: name the microbe, test for it, treat it, stop the spread."
  ],
  [
   4,
-  "week-14-mind-map",
-  "Week 14 Mind Map",
+  "fever-workup-map",
+  "Fever Workup Map",
   None,
   None,
-  "mindmap",
-  "Fever, inflammation, sepsis, immunodeficiency, immunocompromised host, rashes"
+  "flow",
+  "Week 14: fever vs hyperthermia, fever workup, sepsis, inflammation, immune defects."
  ],
  [
   4,
-  "week-15-mind-map",
-  "Week 15 Mind Map",
+  "immune-dysfunction-map",
+  "Immune Dysfunction Map",
   None,
   None,
-  "mindmap",
-  "Vaccine safety and hesitancy, hypersensitivity, allergy, autoimmunity"
+  "flow",
+  "Week 15: hypersensitivity, anaphylaxis, allergy workup, autoimmunity, vaccine safety."
  ],
  [
   4,
