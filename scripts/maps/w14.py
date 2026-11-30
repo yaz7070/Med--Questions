@@ -24,7 +24,7 @@ c1 = chart("fever", 1, "Is it fever?",
         panel("Fever cutoffs by age", table(["Who", "Site", "Fever"],
             ["Children", "Rectal is the gold standard", "38 °C"], ["Adults", "Oral or tympanic", "≥37.2 °C at 6 AM or ≥37.8 °C any time"],
             ["Frail older adults", "Oral or tympanic", "Single ≥37.8, persistent ≥37.2, or ≥1.1 °C above baseline"])),
-        panel("By duration", table([], ["Acute &lt;7 days", "Viral, skin and soft tissue, UTI, pneumonia"], ["Subacute 1 to 2 weeks", "Intra-abdominal abscess"], ["Chronic &gt;2 weeks", "TB, HIV, cancer, connective tissue disease"])),
+        panel("By duration", table([], ["Acute &lt;7 days", "Viral: viral infections. Bacterial: skin and soft tissue infections. Either: UTI, pneumonia"], ["Subacute 1 to 2 weeks", "Intra-abdominal abscess"], ["Chronic &gt;2 weeks", "TB, HIV, cancer, connective tissue disease"])),
         panel("Temperature control", table([], ["Sensors", "Thermoreceptors in skin, cord, viscera, brain"], ["Integrator", "Hypothalamus: anterior loses heat, posterior keeps it"], ["Make heat", "Shiver, vasoconstrict, brown fat"], ["Lose heat", "Sweat, vasodilate, pant"], ["Heart rate", "Up about 4.4 bpm per 1 °C"]), wide=True)),
 )
 
@@ -40,7 +40,7 @@ c2 = chart("workup", 2, "Work up the fever",
             tree((T("History", "Fever details, localizing symptoms by system, exposures (pets, travel, sex, drugs, work, sick contacts, season), TB risk, immune status, meds, vaccines"), [
                 (T("Head-to-toe exam", "Finish at the suspected source"), [
                     (T("Differential", "Infectious vs non-infectious. Site → syndrome → likely organism"), [
-                        IF("Localizing source") + DX("Common infections", "Most fevers come from a handful of syndromes.", [("List", "Viral URTI, UTI, pneumonia, otitis media, pharyngitis, cellulitis, intra-abdominal")]),
+                        IF("Localizing source") + DX("Common infections", "Most fevers come from a handful of syndromes. Sort each one as viral or bacterial.", [("Viral", "URTI (rhinovirus, coronavirus), influenza A and B, RSV"), ("Bacterial", "UTI (KEEPS), cellulitis and soft tissue abscess (<i>S. aureus</i>, GAS), intra-abdominal infection"), ("Either", "Pneumonia: <i>S. pneumoniae</i>, <i>H. influenzae</i>, <i>Mycoplasma</i> vs influenza, RSV. Gastroenteritis: <i>Salmonella</i>, <i>Campylobacter</i>, <i>C. difficile</i> vs norovirus, rotavirus. Otitis media, pharyngitis"), ("CBC clue <sup>†</sup>", "Bacterial: neutrophilia. Viral: lymphocytosis or lymphopenia")]),
                         IF("Fever and rash") + DX("Emergencies first", "Rule out the rashes that kill.", [("List", "Meningococcemia, RMSF, necrotizing fasciitis, TSS, endocarditis")], k="w"),
                         IF("No infection fits") + DX("Non-infectious", "Inflammation, drugs, cancer, clots, endocrine.", [("Test", "RF, ANA, ANCA, TSH, Doppler or CTPA, toxidromes")]),
                     ])])]))),
@@ -127,4 +127,4 @@ c5 = chart("immune", 5, "Is the immune system working?",
 
 CHARTS = [("fever", 1, "Is it fever?", c1), ("workup", 2, "Work up the fever", c2), ("sepsis", 3, "Sepsis", c3),
           ("inflammation", 4, "Inflammation", c4), ("immune", 5, "Immune defects", c5)]
-FOOTER = "Built from Nicole's Notes and the Week 14 lectures. Rashes have their own lecture note."
+FOOTER = "Built from Nicole's Notes and the Week 14 lectures. Rashes have their own lecture note. <sup>†</sup> Added from standard teaching. Not in Nicole's Notes or the Week 14 slides."
