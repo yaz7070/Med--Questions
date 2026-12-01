@@ -218,6 +218,15 @@ ITEMS = [
  ],
  [
   4,
+  "block-4-lecture-notes",
+  "Immunity and Infection: All Lectures",
+  None,
+  None,
+  "notes",
+  "All 26 Week 13 to 15 lectures with notes, visuals, flashcards and quizzes."
+ ],
+ [
+  4,
   "rashes-lecture-note",
   "Rashes",
   None,

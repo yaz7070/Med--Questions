@@ -17,6 +17,7 @@ description: "Weeks 13 to 15. Fever, antibiotics, sepsis and immune dysfunction.
 <h2 class="section-title">Lecture notes</h2>
 <ul class="sets">
 <li><a class="set flow" href="/fom/block-4/lecture-notes/rashes-lecture-note"><span class="set-name">Rashes</span><span class="set-desc">Describe any rash, then sort allergic from infectious causes. Photos, diagrams and cases.</span><span class="set-go">Open</span></a></li>
+<li><a class="set flow" href="/fom/block-4/lecture-notes/block-4-lecture-notes"><span class="set-name">Immunity and Infection: All Lectures</span><span class="set-desc">All 26 Week 13 to 15 lectures with notes, visuals, flashcards and quizzes.</span><span class="set-go">Open</span></a></li>
 </ul>
 
 <h2 class="section-title">Summaries</h2>
