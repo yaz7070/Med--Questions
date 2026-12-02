@@ -1,0 +1,685 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Host and Microbe Map</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: stacked flowcharts with a sticky jump bar. Trunk of gray test boxes forks into colored branches; result pills label each branch; reference panels follow each chart. Same visual language as the hematology maps. */
+:root{
+  --bg:#F6F5F9; --surface:#FFFFFF; --ink:#1E1A28; --muted:#625C70; --line:#C9C2D6;
+  --test:#ECE9F2; --test-ink:#2A2437;
+  --coral:#A4471F; --coral-bg:#FBEDE5;
+  --blue:#2F5E9A; --blue-bg:#E7EEF8;
+  --amber:#8A5A00; --amber-bg:#FBF1DC;
+  --purple:#6B42A8; --purple-bg:#F0EAF8;
+  --pink:#B02651; --pink-bg:#FBE7EE;
+  --teal:#0F6B5C; --teal-bg:#E2F4EF;
+  --warn:#9E1C1C; --warn-bg:#FCE9E9;
+  --display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
+  --body:'Source Sans 3','Segoe UI',system-ui,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,'SFMono-Regular',Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#14121A; --surface:#1C1924; --ink:#ECE8F3; --muted:#A49DB2; --line:#4A4458;
+  --test:#262231; --test-ink:#E6E1EE;
+  --coral:#F0A27E; --coral-bg:#2D1C15; --blue:#93B6E8; --blue-bg:#162130;
+  --amber:#E8BF6A; --amber-bg:#2A2110; --purple:#C2A6EE; --purple-bg:#221A30;
+  --pink:#F28DAC; --pink-bg:#2D1520; --teal:#7FD3C0; --teal-bg:#122723;
+  --warn:#F59A9A; --warn-bg:#331818; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#14121A; --surface:#1C1924; --ink:#ECE8F3; --muted:#A49DB2; --line:#4A4458;
+  --test:#262231; --test-ink:#E6E1EE;
+  --coral:#F0A27E; --coral-bg:#2D1C15; --blue:#93B6E8; --blue-bg:#162130;
+  --amber:#E8BF6A; --amber-bg:#2A2110; --purple:#C2A6EE; --purple-bg:#221A30;
+  --pink:#F28DAC; --pink-bg:#2D1520; --teal:#7FD3C0; --teal-bg:#122723;
+  --warn:#F59A9A; --warn-bg:#331818; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 56px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:1320px;margin:0 auto;display:flex;flex-direction:column;gap:30px}
+h1,h2,h3,h4{font-family:var(--display);text-wrap:balance;margin:0}
+b,strong{font-weight:600}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+header{display:flex;flex-direction:column;gap:8px;max-width:800px}
+header h1{font-size:clamp(30px,4.4vw,46px);font-weight:700;letter-spacing:-.01em}
+header p{margin:0;color:var(--muted);font-size:16px}
+.series{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--muted);align-items:center}
+.series a,.series span.here{font-weight:600;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:3px 10px;background:var(--surface)}
+.series span.here{background:var(--test)}
+.series a:hover{text-decoration:underline}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:8px;display:flex;flex-wrap:wrap;gap:8px;border-bottom:1px solid var(--line)}
+nav a{font-size:14px;font-weight:600;text-decoration:none;color:var(--c);background:var(--cbg);border:1px solid var(--c);border-radius:999px;padding:4px 12px}
+nav a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--c,var(--ink));outline-offset:2px}
+.k-coral{--c:var(--coral);--cbg:var(--coral-bg)}
+.k-blue{--c:var(--blue);--cbg:var(--blue-bg)}
+.k-amber{--c:var(--amber);--cbg:var(--amber-bg)}
+.k-purple{--c:var(--purple);--cbg:var(--purple-bg)}
+.k-pink{--c:var(--pink);--cbg:var(--pink-bg)}
+.k-teal{--c:var(--teal);--cbg:var(--teal-bg)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.legend span{display:inline-flex;align-items:center;gap:6px;font-size:13px;padding:3px 10px 3px 6px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+section.chart{scroll-margin-top:64px;display:flex;flex-direction:column;gap:14px;border-top:3px solid var(--c);padding-top:18px}
+.chart-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}
+.chart-head .num{font-family:var(--mono);font-size:13px;color:var(--c)}
+.chart-head h2{font-size:clamp(24px,3vw,32px);font-weight:700;color:var(--c)}
+.chart-head p{margin:0;color:var(--muted);flex-basis:100%;max-width:840px}
+.trunk{display:flex;flex-direction:column;align-items:center}
+.trunk .test{max-width:600px;width:100%;text-align:center}
+.vline{width:1.5px;height:20px;background:var(--line)}
+.fork{position:relative;height:22px}
+.fork::before{content:"";position:absolute;top:0;border-top:1.5px solid var(--line);left:var(--fl,16.66%);right:var(--fr,var(--fl,16.66%))}
+.cols{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:18px;align-items:start}
+.col{min-width:0;display:flex;flex-direction:column;gap:10px}
+.head{position:relative;background:var(--cbg);border:1.5px solid var(--c);border-radius:10px;padding:10px 14px}
+.cols>.col>.head::before{content:"";position:absolute;left:50%;top:-24px;height:22px;border-left:1.5px solid var(--line)}
+.cols.nolink>.col>.head::before{display:none}
+.head h3{font-size:19px;color:var(--c);font-weight:700}
+.head p{margin:2px 0 0;font-size:14px}
+.head .def{font-family:var(--mono);font-size:12px;color:var(--c);margin-top:4px}
+.test{background:var(--test);color:var(--test-ink);border:1px solid var(--line);border-radius:6px;padding:8px 12px}
+.test b{display:block;font-weight:600;font-size:15px}
+.test span{display:block;font-size:13px;color:var(--muted)}
+.tag{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.if{display:inline-block;font-family:var(--mono);font-size:12px;line-height:18px;color:var(--c,var(--ink));background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:2px 9px;margin-bottom:6px;max-width:100%}
+.dx{background:var(--cbg);border:1px solid var(--c);border-radius:8px;padding:10px 12px}
+.dx h4{font-size:16px;font-weight:700;color:var(--c);margin-bottom:6px}
+.dx dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;margin:0;font-size:13.5px}
+.dx dt{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:2px}
+.dx dd{margin:0}
+.dx ol,.dx ul{margin:0;padding-left:20px;font-size:13.5px;display:flex;flex-direction:column;gap:3px}
+.alert{display:block;margin-top:8px;font-size:13px;font-weight:600;color:var(--warn);background:var(--warn-bg);border:1px solid var(--warn);border-radius:6px;padding:5px 9px}
+.jump{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:14px;color:var(--c);text-decoration:none;border:1.5px dashed var(--c);border-radius:6px;padding:6px 11px;background:var(--cbg)}
+.jump:hover{text-decoration:underline}
+.note{font-size:13px;color:var(--muted);margin:6px 0 0}
+ul.tree,ul.tree ul{list-style:none;margin:0;padding:0}
+ul.tree ul{margin-left:14px}
+ul.tree li{position:relative;padding:10px 0 0 22px}
+ul.tree li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line)}
+ul.tree li:last-child::before{bottom:auto;height:22px}
+ul.tree li::after{content:"";position:absolute;left:0;top:22px;width:18px;border-top:1.5px solid var(--line)}
+ul.tree>li{padding:0}
+ul.tree>li::before,ul.tree>li::after{display:none}
+ul.tree ul.flat{margin-left:0}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}
+.panel h3{font-size:18px;margin-bottom:8px}
+.refs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.refs .wide{grid-column:1/-1}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-family:var(--mono);font-size:12.5px;padding:3px 9px;border-radius:999px;background:var(--cbg);color:var(--c);border:1px solid var(--c)}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:6px}
+.flow>div{flex:1 1 150px;min-width:0;background:var(--test);border:1px solid var(--line);border-radius:6px;padding:8px 10px;font-size:13.5px}
+.flow>div b{display:block;font-size:14px}
+.flow>i{align-self:center;font-style:normal;color:var(--muted)}
+.flow.v{flex-direction:column}.flow.v>div{flex:none}
+.steps{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:10px;counter-reset:s}
+.steps>div{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:14px;min-width:0}
+.steps>div>b:first-child{display:block;font-family:var(--display);font-size:15px;margin-bottom:2px}
+.steps>div>b:first-child::before{counter-increment:s;content:counter(s);font-family:var(--mono);font-size:12px;color:var(--c);margin-right:8px}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500}
+td.n{text-align:right;font-family:var(--mono);white-space:nowrap}
+.fix{border:1px dashed var(--line);border-radius:10px;padding:12px 14px;font-size:14px;background:var(--surface)}
+.fix h3{font-size:16px;margin-bottom:6px}
+.fix ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+footer{font-size:13px;color:var(--muted)}
+@media (max-width:980px){
+  .cols{grid-template-columns:minmax(0,1fr)!important}
+  .fork{display:none}.cols>.col>.head::before{display:none}
+  .trunk>.vline:last-child{display:none}
+  .steps{--n:2!important}
+}
+@media (max-width:720px){.refs{grid-template-columns:minmax(0,1fr)}.steps{--n:1!important}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+<div class="wrap">
+<header>
+  <div class="eyebrow">Infection and immunity · weeks 13–15 · map 1 of 3</div>
+  <h1>Host and Microbe Map</h1>
+  <p>The foundations. How the body notices and fights a pathogen, why that makes fever and inflammation, how to recognise the microbe, and how the lab proves it. Gray boxes are steps or tests, colored boxes are outcomes, and the pill above each box is the finding that sends you that way.</p>
+  <div class="series" id="series"><span>Block maps:</span><span class="here">1 · Host and Microbe</span><a href="https://claude.ai/artifact/RgXH9kiLMRMzgYwncXZdvB">2 · Infection Workup</a><a href="https://claude.ai/artifact/XkJmxe4rnrny6QxDKBU4Nq">3 · Prevention and Immunity</a></div>
+</header>
+
+<nav aria-label="Charts">
+  <a class="k-teal" href="#immune">1 · Immune response</a>
+  <a class="k-coral" href="#fever">2 · Fever and inflammation</a>
+  <a class="k-purple" href="#bacteria">3 · Bacteria</a>
+  <a class="k-blue" href="#viruses">4 · Viruses, fungi, parasites</a>
+  <a class="k-amber" href="#lab">5 · The micro lab</a>
+</nav>
+
+<!-- ================= 1. IMMUNE RESPONSE ================= -->
+<section id="immune" class="chart k-teal" aria-label="Immune response">
+  <div class="chart-head"><span class="num">Chart 1</span><h2>What happens when a pathogen gets in</h2>
+    <p>Follow it in time order. Innate immunity recognises patterns within minutes and starts inflammation. Dendritic cells then carry the antigen to a lymph node and hand the job to T and B cells, which are specific and leave memory.</p></div>
+
+  <div class="trunk">
+    <div class="test"><div class="tag">Step 1 · barriers fail</div><b>Pathogen crosses skin or mucosa</b><span>Barriers: intact skin, mucus and cilia, IgA in secretions, normal flora competing for space</span></div>
+    <div class="vline"></div>
+    <div class="test"><div class="tag">Step 2 · innate recognition (minutes)</div><b>Pattern recognition receptors (e.g. toll-like receptors) detect danger</b><span>PAMPs on microbes (LPS → TLR4, lipoteichoic acid → TLR2, CpG DNA) · DAMPs from damaged tissue</span></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true"></div>
+    <div class="cols">
+      <div class="col">
+        <div class="head"><h3>Mast cells</h3><p>The alarm</p></div>
+        <div class="dx"><h4>Histamine release</h4><dl>
+          <dt>Effect</dt><dd>Vasodilation (rubor, calor) and ↑ permeability (tumor, dolor)</dd>
+          <dt>Result</dt><dd>Plasma carrying antibodies and complement floods the tissue</dd>
+          <dt>Also</dt><dd>Fc receptors for IgE: the same cell drives type I allergy</dd>
+        </dl></div>
+      </div>
+      <div class="col">
+        <div class="head"><h3>Macrophages</h3><p>The recruiter</p></div>
+        <div class="dx"><h4>Cytokines and chemokines</h4><dl>
+          <dt>IL-1, TNF-α</dt><dd>Endothelial adhesion molecules ↑ so leukocytes can cross; reset the hypothalamus (fever)</dd>
+          <dt>IL-6</dt><dd>Liver makes acute phase proteins (CRP)</dd>
+          <dt>IL-8</dt><dd>Chemokine that calls neutrophils</dd>
+          <dt>Then</dt><dd>Neutrophils arrive first (live ~8 h), then more macrophages and T cells</dd>
+        </dl></div>
+      </div>
+      <div class="col">
+        <div class="head"><h3>Complement</h3><p>The cascade</p></div>
+        <div class="dx"><h4>Two pathways → C3 → four outcomes</h4><dl>
+          <dt>Classical</dt><dd>IgG or IgM bound to antigen activates C1</dd>
+          <dt>Alternate</dt><dd>Pathogen surface activates it directly (factor B, D, properdin)</dd>
+          <dt>Outcomes</dt><dd>1. C3a, C4a, C5a = anaphylatoxins (mast cells degranulate)<br>2. C3a, C5a = chemotaxis<br>3. C3b = opsonin (tags for phagocytes)<br>4. C5b–C9 = membrane attack complex (pore, lysis)</dd>
+        </dl></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="trunk" style="margin-top:6px">
+    <div class="test"><div class="tag">Step 3 · handover to adaptive (days)</div><b>Dendritic cell carries antigen to the draining lymph node</b><span>Presents peptide on MHC II to a naive CD4 T cell. Activation needs signal 1 (TCR + MHC II) and signal 2 (B7 on APC binds CD28). IL-2 then drives clonal expansion</span></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true"></div>
+    <div class="cols">
+      <div class="col">
+        <div class="head"><h3>CD4 helper T cells</h3><p>Direct the response</p></div>
+        <ul class="tree"><li><ul class="flat">
+          <li><span class="if">IL-12, IFN-γ present</span>
+            <div class="dx"><h4>Th1: cell-mediated</h4><dl>
+              <dt>Make</dt><dd>IL-2, IFN-γ, TNF-β</dd>
+              <dt>Job</dt><dd>IFN-γ activates macrophages to kill intracellular microbes (TB). Class switch to IgG</dd>
+            </dl></div></li>
+          <li><span class="if">IL-4 present</span>
+            <div class="dx"><h4>Th2: humoral</h4><dl>
+              <dt>Make</dt><dd>IL-4 (IgE), IL-5 (eosinophils), IL-6</dd>
+              <dt>Job</dt><dd>Helps B cells; drives allergy and anti-helminth responses</dd>
+            </dl></div></li>
+        </ul></li></ul>
+      </div>
+      <div class="col">
+        <div class="head"><h3>CD8 cytotoxic T cells</h3><p>Kill infected cells</p></div>
+        <div class="dx"><h4>CTL killing</h4><dl>
+          <dt>Sees</dt><dd>Antigen on MHC I (every nucleated cell)</dd>
+          <dt>Needs</dt><dd>IL-2 from helper T cells</dd>
+          <dt>Kills by</dt><dd>Perforin + granzyme → caspases → apoptosis; Fas ligand on CTL binds Fas on target</dd>
+          <dt>Note</dt><dd>Kills infected self-cells, not the pathogen itself</dd>
+        </dl></div>
+        <div class="dx"><h4>NK cells (innate partner)</h4><dl>
+          <dt>Kill</dt><dd>Without MHC or a TCR; release TNF-α</dd>
+        </dl></div>
+      </div>
+      <div class="col">
+        <div class="head"><h3>B cells</h3><p>Make antibody</p></div>
+        <div class="dx"><h4>B cell → plasma cell</h4><dl>
+          <dt>Sees</dt><dd>Native, unprocessed antigen with surface IgM/IgD</dd>
+          <dt>Then</dt><dd>Presents it on MHC II to a helper T cell, gets IL-4 → proliferates</dd>
+          <dt>Becomes</dt><dd>Plasma cells (secrete antibody) and memory B cells</dd>
+          <dt>Primary</dt><dd>First exposure: slow, mostly IgM</dd>
+          <dt>Secondary</dt><dd>Re-exposure: fast, large, IgG (memory cells)</dd>
+          <dt>Class switch</dt><dd>Changes Fc (function), never Fab (specificity)</dd>
+        </dl></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="refs">
+    <div class="panel">
+      <h3>Antibody isotypes</h3>
+      <div class="tbl"><table>
+        <thead><tr><th>Isotype</th><th>Remember it as</th></tr></thead>
+        <tbody>
+          <tr><td>IgM</td><td>First made. Pentamer. Best at complement and agglutination</td></tr>
+          <tr><td>IgG</td><td>Most abundant. Only one that crosses the placenta. Opsonises, neutralises toxins</td></tr>
+          <tr><td>IgA</td><td>Mucosal dimer: gut, airway, tears, breast milk (colostrum)</td></tr>
+          <tr><td>IgE</td><td>Bound to mast cells and basophils. Allergy, anaphylaxis, helminths</td></tr>
+          <tr><td>IgD</td><td>B cell surface receptor</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">Fab binds antigen. Fc decides the job: binds phagocytes, mast cells or C1.</p>
+    </div>
+    <div class="panel">
+      <h3>MHC I vs MHC II</h3>
+      <div class="tbl"><table>
+        <thead><tr><th></th><th>MHC I</th><th>MHC II</th></tr></thead>
+        <tbody>
+          <tr><td>Found on</td><td>All nucleated cells</td><td>Antigen-presenting cells only</td></tr>
+          <tr><td>Shows</td><td>What's inside the cell (viral peptides)</td><td>What the APC ate</td></tr>
+          <tr><td>Talks to</td><td>CD8 (8 × 1 = 8)</td><td>CD4 (4 × 2 = 8)</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">APCs: dendritic cells (best, they travel to the node), macrophages, B cells.</p>
+    </div>
+    <div class="panel wide">
+      <h3>Putting it together: a new EBV infection</h3>
+      <div class="flow">
+        <div><b>Entry</b>EBV infects oropharyngeal epithelium, then B cells</div><i aria-hidden="true">→</i>
+        <div><b>Innate</b>Interferons and NK cells slow the virus; fever and pharyngitis</div><i aria-hidden="true">→</i>
+        <div><b>Adaptive</b>Huge CD8 T cell expansion (atypical lymphocytes), lymphadenopathy, splenomegaly</div><i aria-hidden="true">→</i>
+        <div><b>Antibodies</b>Heterophile IgM (monospot), then VCA IgM → IgG, EBNA later</div><i aria-hidden="true">→</i>
+        <div><b>Memory and latency</b>Immune for life, but EBV hides in B cells (lymphoma risk)</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 2. FEVER AND INFLAMMATION ================= -->
+<section id="fever" class="chart k-coral" aria-label="Fever and inflammation">
+  <div class="chart-head"><span class="num">Chart 2</span><h2>Fever and inflammation</h2>
+    <p>Fever is the hypothalamus deliberately raising its set point. Inflammation is what leaks out of vessels at the site. If inflammation can't clear the cause, it becomes chronic and may wall the cause off in a granuloma.</p></div>
+
+  <div class="flow">
+    <div><b>Exogenous pyrogen</b>LPS (lipid A) of Gram-negatives, other microbial products</div><i aria-hidden="true">→</i>
+    <div><b>Endogenous pyrogens</b>Macrophages release IL-1, IL-6, TNF-α, IFN-γ</div><i aria-hidden="true">→</i>
+    <div><b>Hypothalamus</b>COX makes PGE2, which raises the set point</div><i aria-hidden="true">→</i>
+    <div><b>Heat conservation</b>Vasoconstriction, shivering, heat-seeking: chills and rigors</div><i aria-hidden="true">→</i>
+    <div><b>Fever</b>Cryogens (anti-inflammatory cytokines) keep it from running away</div>
+  </div>
+  <p class="note" style="margin:0">Antipyretics (acetaminophen, NSAIDs, ASA) block COX → less PGE2 → set point falls. Anterior hypothalamus = heat loss ("front, fire"); posterior = heat conservation ("back, brrr").</p>
+
+  <div class="trunk" style="margin-top:8px">
+    <div class="test"><div class="tag">Decide</div><b>Temperature is high. Is the set point raised?</b></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true" style="--fl:25%"></div>
+    <div class="cols" style="--n:2">
+      <div class="col">
+        <div class="head"><h3>Yes: fever</h3><p>Pyrogens reset the thermostat</p></div>
+        <div class="dx"><h4>Fever</h4><dl>
+          <dt>Define</dt><dd>Oral ≥ 37.2 °C at 6 AM or ≥ 37.8 °C any time (adults)</dd>
+          <dt>Ceiling</dt><dd>Rarely above 41 °C</dd>
+          <dt>Antipyretics</dt><dd>Work</dd>
+          <dt>Causes</dt><dd>Infection, inflammation (gout, vasculitis), cancer, tissue injury, necrosis</dd>
+          <dt>Duration</dt><dd>Acute &lt; 7 days (viral, UTI, SSTI) · subacute 1–2 weeks (abscess) · chronic &gt; 2 weeks (TB, HIV, cancer, SLE)</dd>
+          <dt>FUO</dt><dd>≥ 38.3 °C (101 °F) several times, initial workup negative</dd>
+        </dl></div>
+      </div>
+      <div class="col">
+        <div class="head"><h3>No: hyperthermia</h3><p>Normal set point, can't lose heat</p></div>
+        <div class="dx"><h4>Hyperthermia</h4><dl>
+          <dt>Why</dt><dd>Too much heat made, too little lost. No diurnal variation</dd>
+          <dt>Ceiling</dt><dd>Can exceed 41 °C</dd>
+          <dt>Antipyretics</dt><dd>Don't work. Cool the patient</dd>
+          <dt>Causes</dt><dd>Heat stroke, exertion, drugs (NMS, serotonin syndrome, anticholinergics)</dd>
+        </dl><span class="alert">Very high temperature + altered mental status: think CNS infection, NMS or heat stroke</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="trunk" style="margin-top:14px">
+    <div class="test"><div class="tag">At the site</div><b>Acute inflammation: what leaks out of the vessels?</b><span>Cardinal signs: rubor, calor, tumor, dolor, loss of function</span></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true" style="--fl:12.5%"></div>
+    <div class="cols" style="--n:4">
+      <div class="col"><div class="head"><h3>Pus (neutrophils)</h3></div><div class="dx"><h4>Purulent</h4><dl><dt>Cause</dt><dd>Pyogenic bacteria (Staph) → liquefactive necrosis</dd><dt>Abscess</dt><dd>Walled off and avascular: antibiotics can't get in. Drain it (I&amp;D)</dd></dl></div></div>
+      <div class="col"><div class="head"><h3>Fibrin</h3></div><div class="dx"><h4>Fibrinous</h4><dl><dt>Cause</dt><dd>Big permeability leak lets fibrinogen out</dd><dt>Where</dt><dd>Pericardium, pleura, meninges</dd><dt>Example</dt><dd>Pericarditis after MI (Dressler), surgery, uremia, SLE</dd></dl></div></div>
+      <div class="col"><div class="head"><h3>Cell-poor fluid</h3></div><div class="dx"><h4>Serous</h4><dl><dt>Examples</dt><dd>Effusion (pleura, pericardium), ascites (peritoneum), blister (skin, e.g. a burn)</dd></dl></div></div>
+      <div class="col"><div class="head"><h3>Surface breach</h3></div><div class="dx"><h4>Ulcer</h4><dl><dt>Examples</dt><dd>Canker sore, peptic ulcer, IBD</dd></dl></div></div>
+    </div>
+  </div>
+
+  <div class="trunk" style="margin-top:14px">
+    <div class="test"><div class="tag">Weeks to months</div><b>Cause persists → chronic inflammation</b><span>Macrophages dominate; lymphocytes, plasma cells ("clock face" nucleus) and eosinophils (bilobed, major basic protein) join. Tissue repair runs alongside</span></div>
+    <div class="vline"></div>
+    <div class="test"><div class="tag">Can't clear it</div><b>Granuloma: the body walls it off</b><span>Epithelioid macrophages ringed by T cells, ± Langhans giant cells, ± caseating (cheesy) centre</span></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true" style="--fl:25%"></div>
+    <div class="cols" style="--n:2">
+      <div class="col"><div class="head"><h3>Infectious granuloma</h3><p>Usually caseating</p></div>
+        <div class="dx"><h4>Think</h4><dl><dt>Mycobacteria</dt><dd>TB (classic caseating)</dd><dt>Fungi</dt><dd>Histoplasmosis</dd><dt>Bacteria</dt><dd>Cat scratch disease</dd></dl>
+        <span class="alert">Rule out TB before starting immunosuppression: the granuloma only holds while immunity is intact</span></div></div>
+      <div class="col"><div class="head"><h3>Non-infectious granuloma</h3><p>Usually non-caseating</p></div>
+        <div class="dx"><h4>Think</h4><dl><dt>Immune</dt><dd>Sarcoidosis, Crohn's disease, vasculitis</dd><dt>Foreign body</dt><dd>Talc (IV drug use), sutures</dd><dt>Other</dt><dd>Malignancy</dd></dl></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3. BACTERIA ================= -->
+<section id="bacteria" class="chart k-purple" aria-label="Bacteria">
+  <div class="chart-head"><span class="num">Chart 3</span><h2>Identify the bacterium</h2>
+    <p>The Gram stain is the first fork. The wall decides the colour: thick peptidoglycan holds crystal violet (purple), while an outer membrane lets it wash out (pink). Then shape, arrangement and a few bedside lab tests narrow it to a species.</p></div>
+
+  <div class="trunk">
+    <div class="test"><div class="tag">Stain</div><b>Gram stain</b><span>Crystal violet → iodine → alcohol decolouriser → safranin</span></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true"></div>
+    <div class="cols">
+      <div class="col">
+        <div class="head"><h3>Gram positive (purple)</h3><p>Thick peptidoglycan; lipoteichoic acid → TLR2</p></div>
+        <ul class="tree"><li><ul class="flat">
+          <li><span class="if">Cocci in clusters, catalase +</span>
+            <div class="test"><div class="tag">Test</div><b>Coagulase</b></div>
+            <ul>
+              <li><span class="if">Coagulase +</span><div class="dx"><h4>S. aureus</h4><dl><dt>Lives</dt><dd>Nares, axilla, groin; forms biofilms</dd><dt>Spread</dt><dd>Contact</dd><dt>Causes</dt><dd>Abscess, cellulitis; bacteremia, endocarditis, septic arthritis, osteomyelitis</dd></dl></div></li>
+              <li><span class="if">Coagulase −</span><div class="dx"><h4>CoNS</h4><dl><dt>Species</dt><dd>S. epidermidis (lines, prostheses; common blood culture contaminant), S. saprophyticus (UTI), S. lugdunensis</dd></dl></div></li>
+            </ul></li>
+          <li><span class="if">Cocci in pairs or chains, catalase −</span>
+            <div class="test"><div class="tag">Test</div><b>Hemolysis on blood agar</b></div>
+            <ul>
+              <li><span class="if">β (complete)</span><div class="dx"><h4>S. pyogenes (GAS), S. agalactiae (GBS)</h4><dl><dt>GAS</dt><dd>Nasopharynx, droplet. Pharyngitis, cellulitis, nec fasc, TSS; rheumatic fever, post-strep GN</dd><dt>GBS</dt><dd>Neonatal sepsis and meningitis</dd></dl></div></li>
+              <li><span class="if">α (partial)</span><div class="dx"><h4>S. pneumoniae, viridans strep</h4><dl><dt>Causes</dt><dd>Pneumonia, otitis, meningitis · viridans (mouth flora) → endocarditis</dd></dl></div></li>
+              <li><span class="if">Enterococcus</span><div class="dx"><h4>E. faecalis, E. faecium</h4><dl><dt>Causes</dt><dd>UTI, intra-abdominal. Cephalosporins never cover it</dd></dl></div></li>
+            </ul></li>
+          <li><span class="if">Bacilli</span>
+            <div class="dx"><h4>Gram-positive rods</h4><dl><dt>Aerobic</dt><dd>Listeria, Bacillus anthracis (spores), Corynebacterium, Nocardia (branching)</dd><dt>Anaerobic</dt><dd>Clostridium (spores, toxins), Actinomyces, Cutibacterium</dd></dl>
+            <p class="note"><a class="jump k-purple" href="#clostridia">Clostridial toxins ↓</a></p></div></li>
+        </ul></li></ul>
+      </div>
+
+      <div class="col">
+        <div class="head"><h3>Gram negative (pink)</h3><p>Outer membrane with LPS → TLR4; blocks penicillin</p></div>
+        <ul class="tree"><li><ul class="flat">
+          <li><span class="if">Cocci</span>
+            <div class="dx"><h4>Neisseria, Moraxella</h4><dl><dt>Species</dt><dd>N. meningitidis (meningitis, petechial rash), N. gonorrhoeae, Moraxella catarrhalis (otitis, sinusitis)</dd></dl></div></li>
+          <li><span class="if">Bacilli, aerobic</span>
+            <div class="test"><div class="tag">Test</div><b>Oxidase, then lactose fermentation</b></div>
+            <ul>
+              <li><span class="if">Oxidase −, ferments lactose</span><div class="dx"><h4>E. coli, Klebsiella (Enterobacterales)</h4><dl><dt>Causes</dt><dd>UTI, intra-abdominal infection, bacteremia, hospital pneumonia</dd><dt>Resistance</dt><dd>ESBL producers</dd></dl></div></li>
+              <li><span class="if">Oxidase +</span><div class="dx"><h4>Pseudomonas aeruginosa</h4><dl><dt>Causes</dt><dd>Hospital infections, wounds, burns, CF lungs</dd><dt>Resistance</dt><dd>Porins, efflux pumps; needs a specific anti-pseudomonal drug</dd></dl></div></li>
+              <li><span class="if">Others</span><div class="dx"><h4>Know these names</h4><dl><dt>Respiratory</dt><dd>H. influenzae, Legionella, Bordetella pertussis</dd><dt>Gut</dt><dd>Salmonella, Shigella, Campylobacter, Yersinia, Proteus, Vibrio</dd></dl></div></li>
+            </ul></li>
+          <li><span class="if">Bacilli, anaerobic</span>
+            <div class="dx"><h4>Bacteroides fragilis</h4><dl><dt>Where</dt><dd>Gut; abscesses, peritonitis</dd><dt>Treat</dt><dd>Metronidazole covers anaerobes</dd></dl></div></li>
+        </ul></li></ul>
+      </div>
+
+      <div class="col">
+        <div class="head"><h3>Doesn't Gram stain well</h3><p>Use a special stain or test</p></div>
+        <ul class="tree"><li><ul class="flat">
+          <li><span class="if">Mycolic acid wall</span>
+            <div class="dx"><h4>Mycobacteria (acid-fast, red)</h4><dl><dt>Why</dt><dd>Acid-alcohol can't wash the stain out of the waxy wall (Ziehl-Neelsen)</dd><dt>Groups</dt><dd>M. tuberculosis complex · NTM: slow (M. avium complex, M. marinum) and rapid (M. abscessus) · M. leprae</dd><dt>Disease</dt><dd>Chronic infection, granulomas</dd></dl></div></li>
+          <li><span class="if">No cell wall</span>
+            <div class="dx"><h4>Mycoplasma</h4><dl><dt>Note</dt><dd>β-lactams can't work (no wall). Atypical pneumonia</dd></dl></div></li>
+          <li><span class="if">Lives inside cells</span>
+            <div class="dx"><h4>Obligate intracellular</h4><dl><dt>Species</dt><dd>Chlamydia trachomatis, Rickettsia rickettsii (RMSF), Coxiella burnetii</dd></dl></div></li>
+          <li><span class="if">Spiral</span>
+            <div class="dx"><h4>Spirochetes</h4><dl><dt>Species</dt><dd>Treponema pallidum (syphilis), Borrelia burgdorferi (Lyme), Leptospira</dd></dl></div></li>
+        </ul></li></ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="refs">
+    <div class="panel wide">
+      <h3>The two skin pathogens: S. aureus vs group A strep</h3>
+      <div class="tbl"><table>
+        <thead><tr><th></th><th>S. aureus</th><th>S. pyogenes (GAS)</th></tr></thead>
+        <tbody>
+          <tr><td>Looks like</td><td>Clusters; catalase +, coagulase +</td><td>Chains; catalase −, β-hemolytic</td></tr>
+          <tr><td>Colonises</td><td>Nares, axilla, groin (contact spread)</td><td>Nasopharynx (droplet and contact)</td></tr>
+          <tr><td>Skin disease</td><td>Abscess, purulent cellulitis</td><td>Non-purulent cellulitis, erysipelas, necrotizing fasciitis</td></tr>
+          <tr><td>Uses fibrinogen</td><td>Coagulase and clumping factors → clots and vegetations on heart valves (endocarditis, emboli)</td><td>M-protein binds fibrinogen, IgG and factor H</td></tr>
+          <tr><td>Evades immunity</td><td>Protein A binds IgG backwards (no phagocytosis); CHIP blocks chemotaxis</td><td>M-protein resists phagocytosis; SpyCEP chops chemokines (fewer neutrophils)</td></tr>
+          <tr><td>Toxin</td><td>α-hemolysin</td><td>Streptolysin O</td></tr>
+          <tr><td>After infection</td><td>—</td><td>Anti-M antibodies cross-react with heart tropomyosin → rheumatic fever; post-strep glomerulonephritis</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div class="panel">
+      <h3>E. coli: the adhesin picks the disease</h3>
+      <div class="tbl"><table><tbody>
+        <tr><td>FimH (binds mannose)</td><td>Bladder → cystitis</td></tr>
+        <tr><td>PapG (binds galactose glycolipids)</td><td>Kidney → pyelonephritis</td></tr>
+        <tr><td>Immune evasion</td><td>LPS O-polysaccharide blocks MAC; sialic acid capsule hides from complement (mimicry)</td></tr>
+        <tr><td>STEC O157:H7</td><td>Intimin binds Tir → actin pedestal → Shiga toxin binds Gb3 → stops ribosomes → cell death (bloody diarrhea, HUS)</td></tr>
+      </tbody></table></div>
+    </div>
+    <div class="panel" id="clostridia" style="scroll-margin-top:64px">
+      <h3>Clostridia: name the toxin effect</h3>
+      <div class="tbl"><table><tbody>
+        <tr><td>C. difficile</td><td>Toxins A and B (B strongest) + binary toxin → pseudomembranous colitis. Diagnose by NAAT or toxin ELISA, not culture. Oral vancomycin</td></tr>
+        <tr><td>C. tetani</td><td>Blocks GABA/glycine → spastic: trismus, risus sardonicus, opisthotonos</td></tr>
+        <tr><td>C. botulinum</td><td>Blocks ACh → flaccid paralysis. Honey (infants), home canning, prison brew</td></tr>
+        <tr><td>C. perfringens, C. septicum</td><td>Gas gangrene, sepsis</td></tr>
+        <tr><td>C. sordellii</td><td>TSS, gynecologic infection</td></tr>
+      </tbody></table></div>
+      <p class="note">All are anaerobic, spore-forming Gram-positive rods. Spores are dormant and very hard to destroy.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 4. VIRUSES, FUNGI, PARASITES ================= -->
+<section id="viruses" class="chart k-blue" aria-label="Viruses, fungi and parasites">
+  <div class="chart-head"><span class="num">Chart 4</span><h2>Viruses, fungi, parasites and prions</h2>
+    <p>Viruses are named by their genome and must use our cells to copy themselves. Fungi are eukaryotes like us, so drugs aim at what we lack: a cell wall and ergosterol. Parasites are usually found by looking, not culturing. Prions aren't microbes at all.</p></div>
+
+  <div class="trunk">
+    <div class="test"><div class="tag">Ask</div><b>What kind of non-bacterial agent?</b></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true" style="--fl:12.5%"></div>
+    <div class="cols" style="--n:4">
+      <div class="col">
+        <div class="head"><h3>Virus</h3><p>Obligate intracellular</p></div>
+        <div class="dx"><h4>Every virus, 7 steps</h4>
+          <ol><li>Attach to a host receptor</li><li>Enter</li><li>Uncoat</li><li>Translate viral mRNA</li><li>Copy the genome</li><li>Assemble</li><li>Release</li></ol>
+          <dl style="margin-top:8px"><dt>Enveloped</dt><dd>Lipid coat from budding; glycoproteins; fragile</dd><dt>Naked</dt><dd>Capsid only; tough (norovirus, rotavirus)</dd><dt>Sense</dt><dd>mRNA is always (+); its complement is (−)</dd><dt>Tropism</dt><dd>The receptor decides which cells it infects</dd></dl></div>
+      </div>
+      <div class="col">
+        <div class="head"><h3>Fungus</h3><p>Eukaryote</p></div>
+        <div class="dx"><h4>Three forms</h4><dl>
+          <dt>Yeast</dt><dd>Single cells, budding: Candida, Cryptococcus</dd>
+          <dt>Dimorphic</dt><dd>Mould in soil, yeast in body: Histoplasma, Blastomyces, Coccidioides</dd>
+          <dt>Mould</dt><dd>Hyphae: Aspergillus, Mucor/Rhizopus, dermatophytes</dd>
+          <dt>Targets</dt><dd>Wall (β-glucan, chitin) and membrane ergosterol</dd>
+          <dt>Tests</dt><dd>KOH, calcofluor white, fungal culture, antigen tests</dd>
+        </dl></div>
+      </div>
+      <div class="col">
+        <div class="head"><h3>Parasite</h3><p>Lives at the host's expense</p></div>
+        <div class="dx"><h4>Three groups</h4><dl>
+          <dt>Protozoa</dt><dd>Plasmodium (malaria), Giardia, Cryptosporidium, Entamoeba, Trichomonas</dd>
+          <dt>Helminths</dt><dd>Roundworms (Ascaris, hookworm, Strongyloides), flukes (Schistosoma), tapeworms (Taenia, Echinococcus)</dd>
+          <dt>Ectoparasites</dt><dd>Scabies, lice</dd>
+          <dt>Tests</dt><dd>Thick/thin smears, stool O&amp;P, malaria PCR or antigen. Culture rarely possible</dd>
+          <dt>Clue</dt><dd>Helminths → ↑ eosinophils, ↑ IgE</dd>
+        </dl></div>
+      </div>
+      <div class="col">
+        <div class="head"><h3>Prion</h3><p>Not a microbe</p></div>
+        <div class="dx"><h4>Misfolded protein</h4><dl>
+          <dt>How</dt><dd>Templates its misfolded shape onto normal copies</dd>
+          <dt>Disease</dt><dd>Creutzfeldt-Jakob disease; mad cow (BSE); chronic wasting disease (deer, elk)</dd>
+        </dl></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="refs">
+    <div class="panel wide">
+      <h3>The viruses to know, by genome</h3>
+      <div class="tbl"><table>
+        <thead><tr><th>Genome</th><th>Virus (envelope?)</th><th>Disease</th></tr></thead>
+        <tbody>
+          <tr><td>dsDNA</td><td>Herpesviruses (enveloped): HSV-1, HSV-2, VZV, EBV, CMV, HHV-6, HHV-8</td><td>See herpes table below</td></tr>
+          <tr><td>dsDNA</td><td>Adenovirus, HPV, JC/BK (naked)</td><td>URTI, conjunctivitis · warts, cervical cancer · PML, transplant nephropathy</td></tr>
+          <tr><td>ssDNA</td><td>Parvovirus B19 (naked)</td><td>Fifth disease (slapped cheek)</td></tr>
+          <tr><td>DNA, reverse transcribes</td><td>Hepatitis B (enveloped)</td><td>Hepatitis</td></tr>
+          <tr><td>dsRNA</td><td>Rotavirus (naked)</td><td>Gastroenteritis</td></tr>
+          <tr><td>(+) ssRNA</td><td>Norovirus, enterovirus/coxsackie, rhinovirus, polio, hep A (naked) · coronavirus, rubella, flaviviruses (dengue, West Nile, Zika, hep C) (enveloped)</td><td>Gastroenteritis, hand-foot-mouth, colds, polio · COVID-19, rubella, dengue</td></tr>
+          <tr><td>(−) ssRNA</td><td>Influenza, RSV, measles, mumps, parainfluenza, rabies, Ebola (all enveloped)</td><td>Flu, bronchiolitis, measles, croup, hemorrhagic fever</td></tr>
+          <tr><td>(+) ssRNA retrovirus</td><td>HIV, HTLV-1 (enveloped)</td><td>AIDS; T cell leukemia</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div class="panel wide">
+      <h3>The respiratory trio</h3>
+      <div class="tbl"><table>
+        <thead><tr><th></th><th>SARS-CoV-2</th><th>Influenza</th><th>RSV</th></tr></thead>
+        <tbody>
+          <tr><td>Genome</td><td>(+) ssRNA, coronavirus</td><td>(−) ssRNA, 8 segments</td><td>(−) ssRNA, paramyxovirus</td></tr>
+          <tr><td>Receptor</td><td>ACE2</td><td>Sialic acid</td><td>Nucleolin, IGF-1R</td></tr>
+          <tr><td>Key proteins</td><td>Spike</td><td>Hemagglutinin (entry), neuraminidase (release)</td><td>G and F (fusion)</td></tr>
+          <tr><td>Incubation</td><td>4–5 days (up to 14)</td><td>~2 days (1–4)</td><td>4–6 days</td></tr>
+          <tr><td>Infectious</td><td>2–3 days before symptoms → 10 days after</td><td>1 day before → 5–6 days after</td><td>3–8 days</td></tr>
+          <tr><td>Generation time</td><td>4 days</td><td>2–4 days</td><td>7 days</td></tr>
+          <tr><td>Distinctive</td><td>Spread by people without symptoms; anosmia; clots (VTE); ARDS</td><td>Antigenic drift and shift; secondary bacterial pneumonia; myocarditis</td><td>Bronchiolitis in infants; otitis media; reinfection common</td></tr>
+          <tr><td>Prevent</td><td>Vaccines</td><td>Yearly vaccine (strains picked 6 months ahead); oseltamivir PEP</td><td>Palivizumab</td></tr>
+          <tr><td>Treat</td><td>Dexamethasone, tocilizumab, remdesivir</td><td>Oseltamivir, zanamivir, baloxavir</td><td>Supportive</td></tr>
+        </tbody>
+      </table></div>
+      <div class="refs" style="margin-top:12px">
+        <div><div class="chips"><span>Antigenic drift</span></div><p class="note">Small point mutations in one virus over time → seasonal epidemics. Influenza A, B and C.</p></div>
+        <div><div class="chips"><span>Antigenic shift</span></div><p class="note">Two strains swap whole gene segments (reassortment) → brand-new virus → pandemic. Influenza A only (it infects birds and pigs too).</p></div>
+      </div>
+    </div>
+    <div class="panel wide">
+      <h3>Herpesviruses: infect once, hide for life</h3>
+      <div class="tbl"><table>
+        <thead><tr><th>Virus</th><th>Hides in</th><th>Disease</th><th>Treat</th></tr></thead>
+        <tbody>
+          <tr><td>HSV-1</td><td>Sensory ganglia (trigeminal)</td><td>Cold sores, gingivostomatitis, keratitis, whitlow; encephalitis (one temporal lobe)</td><td>Acyclovir, valacyclovir</td></tr>
+          <tr><td>HSV-2</td><td>Sacral ganglia</td><td>Genital herpes; neonatal herpes (birth canal)</td><td>Acyclovir, valacyclovir; C-section if lesions</td></tr>
+          <tr><td>VZV</td><td>Ganglia (airborne spread)</td><td>Chickenpox; shingles in one dermatome later</td><td>Acyclovir; Shingrix vaccine</td></tr>
+          <tr><td>EBV</td><td>B cells</td><td>Mono (pharyngitis, nodes, big spleen); lymphomas</td><td>Supportive; steroids for airway swelling</td></tr>
+          <tr><td>CMV</td><td>White blood cells</td><td>Most common congenital infection in Canada (hearing loss, microcephaly); retinitis, colitis in immunocompromised</td><td>Ganciclovir, valganciclovir</td></tr>
+          <tr><td>HHV-6</td><td>—</td><td>Roseola: 3–5 days of high fever, then rash as fever breaks</td><td>Supportive</td></tr>
+          <tr><td>HHV-8</td><td>—</td><td>Kaposi sarcoma, Castleman disease</td><td>—</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">Reactivation triggers: fever, stress, UV light, injury, immunosuppression.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5. MICRO LAB ================= -->
+<section id="lab" class="chart k-amber" aria-label="The microbiology lab">
+  <div class="chart-head"><span class="num">Chart 5</span><h2>The micro lab: from specimen to answer</h2>
+    <p>A result is only as good as the specimen. Then choose a test: direct tests find the organism itself, indirect tests (serology) find your antibodies to it. Finally, decide whether what grew actually matters.</p></div>
+
+  <div class="steps k-amber" style="--n:3">
+    <div><b>Right site</b>From the infected site, avoiding normal flora. Biopsy the advancing edge for skin infections, not a surface swab</div>
+    <div><b>Right time</b>Before antibiotics, unless that would delay treatment in a sick patient</div>
+    <div><b>Right amount, fast</b>Volume is the most important factor for blood cultures. Label fully and send quickly, or the lab rejects it</div>
+  </div>
+
+  <div class="trunk" style="margin-top:6px">
+    <div class="test"><div class="tag">Choose</div><b>Are you looking for the organism, or the antibody to it?</b></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true" style="--fl:37.5%;--fr:12.5%"></div>
+    <div class="cols" style="grid-template-columns:minmax(0,3fr) minmax(0,1fr)">
+      <div class="col">
+        <div class="head"><h3>Direct: find the organism</h3></div>
+        <div class="cols nolink" style="--n:2;gap:10px">
+          <div class="dx"><h4>Microscopy</h4><dl><dt>Fast</dt><dd>Minutes; guides early treatment</dd><dt>Stains</dt><dd>Gram (bacteria) · acid-fast/auramine (mycobacteria) · KOH, calcofluor (fungi) · Giemsa (parasites)</dd></dl></div>
+          <div class="dx"><h4>Culture + susceptibility</h4><dl><dt>How</dt><dd>Grow on agar or broth, identify (MALDI-TOF), then test antibiotics</dd><dt>Gives</dt><dd>The organism alive, so it can be tested for S / I / R</dd><dt>Slow</dt><dd>Days; useless for unculturable organisms</dd></dl></div>
+          <div class="dx"><h4>Molecular (PCR)</h4><dl><dt>Plus</dt><dd>Fast; finds dead, slow-growing or unculturable organisms; can measure viral load</dd><dt>Minus</dt><dd>Only finds what the primers target; no isolate for susceptibility; can't tell colonisation from infection</dd></dl></div>
+          <div class="dx"><h4>Antigen detection</h4><dl><dt>How</dt><dd>ELISA or rapid test on the specimen</dd><dt>Examples</dt><dd>C. difficile toxin, cryptococcal antigen, malaria rapid test</dd></dl></div>
+        </div>
+      </div>
+      <div class="col">
+        <div class="head"><h3>Indirect: find the antibody</h3></div>
+        <div class="dx"><h4>Serology</h4><div class="tbl"><table>
+          <thead><tr><th>IgM</th><th>IgG</th><th>Means</th></tr></thead>
+          <tbody>
+            <tr><td>+</td><td>−</td><td>Acute (or false +)</td></tr>
+            <tr><td>+</td><td>+</td><td>Acute or recent</td></tr>
+            <tr><td>−</td><td>+</td><td>Past infection or immunity</td></tr>
+          </tbody></table></div>
+          <p class="note">Confirm with paired sera: acute at onset, convalescent 2–6 weeks later. A 4-fold rise in IgG titre = recent infection.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="trunk" style="margin-top:14px">
+    <div class="test"><div class="tag">Interpret</div><b>Something grew. Does it matter?</b><span>Commensal = normal home · coloniser = odd place, no disease · infection = causing disease</span></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true"></div>
+    <div class="cols">
+      <div class="col">
+        <div class="head"><h3>Blood culture</h3><p>Always 2 sets</p></div>
+        <ul class="tree"><li><ul class="flat">
+          <li><span class="if">S. aureus, Gram-negatives, S. pneumoniae, GAS, Candida</span><div class="dx"><h4>True pathogen</h4><dl><dt>Rule</dt><dd>Real even in 1 bottle. Treat and look for the source</dd></dl></div></li>
+          <li><span class="if">Skin flora in 1 of 2 sets</span><div class="dx"><h4>Probable contaminant</h4><dl><dt>Organisms</dt><dd>CoNS (S. epidermidis), Cutibacterium, Corynebacterium, Bacillus, some viridans strep</dd><dt>But</dt><dd>Same organism in ≥ 2 sets, or a line or prosthesis present → may be real</dd></dl></div></li>
+        </ul></li></ul>
+        <p class="note">Lines contaminate more than venipuncture. Never send a catheter tip without peripheral blood cultures.</p>
+      </div>
+      <div class="col">
+        <div class="head"><h3>Urine culture</h3></div>
+        <ul class="tree"><li><ul class="flat">
+          <li><span class="if">Bacteria + UTI symptoms</span><div class="dx"><h4>UTI</h4><dl><dt>Usual bugs</dt><dd>KEEPS: Klebsiella, E. coli, Enterococcus, Proteus, S. saprophyticus</dd><dt>Read</dt><dd>Single organism at high count; check its susceptibility</dd></dl></div></li>
+          <li><span class="if">Bacteria, no symptoms</span><div class="dx"><h4>Asymptomatic bacteriuria</h4><dl><dt>Treat only</dt><dd>Pregnancy, before urologic surgery with bleeding risk, children with reflux</dd></dl><span class="alert">Positive urine culture ≠ UTI. No routine urinalysis in patients over 65</span></div></li>
+        </ul></li></ul>
+      </div>
+      <div class="col">
+        <div class="head"><h3>Sputum culture</h3></div>
+        <ul class="tree"><li><ul class="flat">
+          <li><span class="if">Good specimen, one dominant pathogen</span><div class="dx"><h4>Likely cause</h4><dl><dt>CAP</dt><dd>S. pneumoniae, H. influenzae, Moraxella, S. aureus</dd><dt>Hospital</dt><dd>Gram-negatives (Pseudomonas, Klebsiella)</dd></dl></div></li>
+          <li><span class="if">Mixed mouth flora</span><div class="dx"><h4>Contaminated by saliva</h4><dl><dt>Do</dt><dd>Interpret with caution; treat the clinical picture</dd></dl></div></li>
+          <li><span class="if">Suspect TB</span><div class="dx"><h4>3 sputa for AFB</h4><dl><dt>How</dt><dd>1 h apart, at least one early morning; stain, culture, PCR</dd></dl></div></li>
+        </ul></li></ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="refs">
+    <div class="panel">
+      <h3>Susceptibility results</h3>
+      <div class="tbl"><table><tbody>
+        <tr><td><b>S</b>usceptible</td><td>Inhibited at drug levels reached with the usual dose at that site</td></tr>
+        <tr><td><b>I</b>ntermediate</td><td>MIC near achievable levels. May work where the drug concentrates (urine) or at a higher dose</td></tr>
+        <tr><td><b>R</b>esistant</td><td>Not inhibited at achievable levels. Don't use</td></tr>
+      </tbody></table></div>
+      <p class="note">MIC = lowest concentration that stops growth. The breakpoint MIC sorts the result into S, I or R.</p>
+    </div>
+    <div class="panel">
+      <h3>Which specimen?</h3>
+      <div class="tbl"><table><tbody>
+        <tr><td>Bacteremia</td><td>Blood, 2 sets by venipuncture</td></tr>
+        <tr><td>Meningitis</td><td>CSF (3–4 tubes) + blood cultures</td></tr>
+        <tr><td>Pneumonia</td><td>Sputum, BAL; NP swab for viruses; urine antigens</td></tr>
+        <tr><td>Gastroenteritis</td><td>Stool culture, PCR, O&amp;P, C. diff test</td></tr>
+        <tr><td>UTI</td><td>Midstream urine (suprapubic aspirate is the gold standard)</td></tr>
+        <tr><td>Skin and wounds</td><td>Tissue or deep swab; biopsy the advancing margin</td></tr>
+      </tbody></table></div>
+      <p class="note">Normally sterile sites: blood, CSF, bladder, lower airway.</p>
+    </div>
+  </div>
+</section>
+
+<div class="fix">
+  <h3>Corrections to the notes</h3>
+  <ul>
+    <li><b>Giardia and Cryptosporidium</b> are protozoan parasites. The notes' gastroenteritis table lists them under "fungal".</li>
+    <li><b>H. pylori</b> is a curved Gram-negative rod, not a spirochete. The notes group it with Treponema and Borrelia.</li>
+    <li><b>HSV-1 latency:</b> the notes say dorsal root ganglion. HSV-1 classically hides in the <b>trigeminal</b> ganglion and HSV-2 in the sacral ganglia.</li>
+    <li><b>Measles</b> is a (−) sense RNA virus (a paramyxovirus). One class Anki card calls measles and rubella both (+); only rubella is (+).</li>
+    <li><b>Blood culture contaminant rules</b> are in the learning objectives but not the notes. The chart uses the standard rules.</li>
+  </ul>
+</div>
+
+<footer>Built from the Schulich FoM block 4 notes, the class Anki deck and the week 13–15 learning objectives. Check details against your lecture slides.</footer>
+</div>
+
+</body></html>

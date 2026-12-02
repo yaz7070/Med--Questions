@@ -1,0 +1,667 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Infection Workup Map</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: stacked flowcharts with a sticky jump bar. Trunk of gray test boxes forks into colored branches; result pills label each branch; reference panels follow each chart. Same visual language as the hematology maps. */
+:root{
+  --bg:#F6F5F9; --surface:#FFFFFF; --ink:#1E1A28; --muted:#625C70; --line:#C9C2D6;
+  --test:#ECE9F2; --test-ink:#2A2437;
+  --coral:#A4471F; --coral-bg:#FBEDE5;
+  --blue:#2F5E9A; --blue-bg:#E7EEF8;
+  --amber:#8A5A00; --amber-bg:#FBF1DC;
+  --purple:#6B42A8; --purple-bg:#F0EAF8;
+  --pink:#B02651; --pink-bg:#FBE7EE;
+  --teal:#0F6B5C; --teal-bg:#E2F4EF;
+  --warn:#9E1C1C; --warn-bg:#FCE9E9;
+  --display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
+  --body:'Source Sans 3','Segoe UI',system-ui,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,'SFMono-Regular',Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#14121A; --surface:#1C1924; --ink:#ECE8F3; --muted:#A49DB2; --line:#4A4458;
+  --test:#262231; --test-ink:#E6E1EE;
+  --coral:#F0A27E; --coral-bg:#2D1C15; --blue:#93B6E8; --blue-bg:#162130;
+  --amber:#E8BF6A; --amber-bg:#2A2110; --purple:#C2A6EE; --purple-bg:#221A30;
+  --pink:#F28DAC; --pink-bg:#2D1520; --teal:#7FD3C0; --teal-bg:#122723;
+  --warn:#F59A9A; --warn-bg:#331818; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#14121A; --surface:#1C1924; --ink:#ECE8F3; --muted:#A49DB2; --line:#4A4458;
+  --test:#262231; --test-ink:#E6E1EE;
+  --coral:#F0A27E; --coral-bg:#2D1C15; --blue:#93B6E8; --blue-bg:#162130;
+  --amber:#E8BF6A; --amber-bg:#2A2110; --purple:#C2A6EE; --purple-bg:#221A30;
+  --pink:#F28DAC; --pink-bg:#2D1520; --teal:#7FD3C0; --teal-bg:#122723;
+  --warn:#F59A9A; --warn-bg:#331818; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 56px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:1320px;margin:0 auto;display:flex;flex-direction:column;gap:30px}
+h1,h2,h3,h4{font-family:var(--display);text-wrap:balance;margin:0}
+b,strong{font-weight:600}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+header{display:flex;flex-direction:column;gap:8px;max-width:800px}
+header h1{font-size:clamp(30px,4.4vw,46px);font-weight:700;letter-spacing:-.01em}
+header p{margin:0;color:var(--muted);font-size:16px}
+.series{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--muted);align-items:center}
+.series a,.series span.here{font-weight:600;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:3px 10px;background:var(--surface)}
+.series span.here{background:var(--test)}
+.series a:hover{text-decoration:underline}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:8px;display:flex;flex-wrap:wrap;gap:8px;border-bottom:1px solid var(--line)}
+nav a{font-size:14px;font-weight:600;text-decoration:none;color:var(--c);background:var(--cbg);border:1px solid var(--c);border-radius:999px;padding:4px 12px}
+nav a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--c,var(--ink));outline-offset:2px}
+.k-coral{--c:var(--coral);--cbg:var(--coral-bg)}
+.k-blue{--c:var(--blue);--cbg:var(--blue-bg)}
+.k-amber{--c:var(--amber);--cbg:var(--amber-bg)}
+.k-purple{--c:var(--purple);--cbg:var(--purple-bg)}
+.k-pink{--c:var(--pink);--cbg:var(--pink-bg)}
+.k-teal{--c:var(--teal);--cbg:var(--teal-bg)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.legend span{display:inline-flex;align-items:center;gap:6px;font-size:13px;padding:3px 10px 3px 6px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+section.chart{scroll-margin-top:64px;display:flex;flex-direction:column;gap:14px;border-top:3px solid var(--c);padding-top:18px}
+.chart-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}
+.chart-head .num{font-family:var(--mono);font-size:13px;color:var(--c)}
+.chart-head h2{font-size:clamp(24px,3vw,32px);font-weight:700;color:var(--c)}
+.chart-head p{margin:0;color:var(--muted);flex-basis:100%;max-width:840px}
+.trunk{display:flex;flex-direction:column;align-items:center}
+.trunk .test{max-width:600px;width:100%;text-align:center}
+.vline{width:1.5px;height:20px;background:var(--line)}
+.fork{position:relative;height:22px}
+.fork::before{content:"";position:absolute;top:0;border-top:1.5px solid var(--line);left:var(--fl,16.66%);right:var(--fr,var(--fl,16.66%))}
+.cols{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:18px;align-items:start}
+.col{min-width:0;display:flex;flex-direction:column;gap:10px}
+.head{position:relative;background:var(--cbg);border:1.5px solid var(--c);border-radius:10px;padding:10px 14px}
+.cols>.col>.head::before{content:"";position:absolute;left:50%;top:-24px;height:22px;border-left:1.5px solid var(--line)}
+.cols.nolink>.col>.head::before{display:none}
+.head h3{font-size:19px;color:var(--c);font-weight:700}
+.head p{margin:2px 0 0;font-size:14px}
+.head .def{font-family:var(--mono);font-size:12px;color:var(--c);margin-top:4px}
+.test{background:var(--test);color:var(--test-ink);border:1px solid var(--line);border-radius:6px;padding:8px 12px}
+.test b{display:block;font-weight:600;font-size:15px}
+.test span{display:block;font-size:13px;color:var(--muted)}
+.tag{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.if{display:inline-block;font-family:var(--mono);font-size:12px;line-height:18px;color:var(--c,var(--ink));background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:2px 9px;margin-bottom:6px;max-width:100%}
+.dx{background:var(--cbg);border:1px solid var(--c);border-radius:8px;padding:10px 12px}
+.dx h4{font-size:16px;font-weight:700;color:var(--c);margin-bottom:6px}
+.dx dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;margin:0;font-size:13.5px}
+.dx dt{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:2px}
+.dx dd{margin:0}
+.dx ol,.dx ul{margin:0;padding-left:20px;font-size:13.5px;display:flex;flex-direction:column;gap:3px}
+.alert{display:block;margin-top:8px;font-size:13px;font-weight:600;color:var(--warn);background:var(--warn-bg);border:1px solid var(--warn);border-radius:6px;padding:5px 9px}
+.jump{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:14px;color:var(--c);text-decoration:none;border:1.5px dashed var(--c);border-radius:6px;padding:6px 11px;background:var(--cbg)}
+.jump:hover{text-decoration:underline}
+.note{font-size:13px;color:var(--muted);margin:6px 0 0}
+ul.tree,ul.tree ul{list-style:none;margin:0;padding:0}
+ul.tree ul{margin-left:14px}
+ul.tree li{position:relative;padding:10px 0 0 22px}
+ul.tree li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line)}
+ul.tree li:last-child::before{bottom:auto;height:22px}
+ul.tree li::after{content:"";position:absolute;left:0;top:22px;width:18px;border-top:1.5px solid var(--line)}
+ul.tree>li{padding:0}
+ul.tree>li::before,ul.tree>li::after{display:none}
+ul.tree ul.flat{margin-left:0}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}
+.panel h3{font-size:18px;margin-bottom:8px}
+.refs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.refs .wide{grid-column:1/-1}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-family:var(--mono);font-size:12.5px;padding:3px 9px;border-radius:999px;background:var(--cbg);color:var(--c);border:1px solid var(--c)}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:6px}
+.flow>div{flex:1 1 150px;min-width:0;background:var(--test);border:1px solid var(--line);border-radius:6px;padding:8px 10px;font-size:13.5px}
+.flow>div b{display:block;font-size:14px}
+.flow>i{align-self:center;font-style:normal;color:var(--muted)}
+.flow.v{flex-direction:column}.flow.v>div{flex:none}
+.steps{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:10px;counter-reset:s}
+.steps>div{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:14px;min-width:0}
+.steps>div>b:first-child{display:block;font-family:var(--display);font-size:15px;margin-bottom:2px}
+.steps>div>b:first-child::before{counter-increment:s;content:counter(s);font-family:var(--mono);font-size:12px;color:var(--c);margin-right:8px}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500}
+td.n{text-align:right;font-family:var(--mono);white-space:nowrap}
+.fix{border:1px dashed var(--line);border-radius:10px;padding:12px 14px;font-size:14px;background:var(--surface)}
+.fix h3{font-size:16px;margin-bottom:6px}
+.fix ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+footer{font-size:13px;color:var(--muted)}
+@media (max-width:980px){
+  .cols{grid-template-columns:minmax(0,1fr)!important}
+  .fork{display:none}.cols>.col>.head::before{display:none}
+  .trunk>.vline:last-child{display:none}
+  .steps{--n:2!important}
+}
+@media (max-width:720px){.refs{grid-template-columns:minmax(0,1fr)}.steps{--n:1!important}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+<div class="wrap">
+<header>
+  <div class="eyebrow">Infection and immunity · weeks 13–15 · map 2 of 3</div>
+  <h1>Infection Workup Map</h1>
+  <p>The clinical half. Work up a patient with fever, catch sepsis early, read a rash, recognise the common infections, and pick the right drug. Gray boxes are steps or tests, colored boxes are outcomes, and the pill above each box is the finding that sends you that way.</p>
+  <div class="series" id="series"><span>Block maps:</span><a href="https://claude.ai/artifact/G8aYT7bycGGcVCkoepomsf">1 · Host and Microbe</a><span class="here">2 · Infection Workup</span><a href="https://claude.ai/artifact/XkJmxe4rnrny6QxDKBU4Nq">3 · Prevention and Immunity</a></div>
+  <div class="legend"><span><i style="background:var(--warn)"></i>Red flag or emergency</span></div>
+</header>
+
+<nav aria-label="Charts">
+  <a class="k-coral" href="#fever">1 · Patient with fever</a>
+  <a class="k-pink" href="#sepsis">2 · Sepsis</a>
+  <a class="k-purple" href="#rash">3 · Patient with rash</a>
+  <a class="k-teal" href="#infections">4 · Common infections</a>
+  <a class="k-blue" href="#drugs">5 · Choosing the drug</a>
+</nav>
+
+<!-- ================= 1. FEVER ================= -->
+<section id="fever" class="chart k-coral" aria-label="Patient with fever">
+  <div class="chart-head"><span class="num">Chart 1</span><h2>The patient with fever</h2>
+    <p>The order never changes: protect yourself, check stability and screen for sepsis, then history, exam, differential, tests and treatment. What changes with age is the fever threshold and what you ask about.</p></div>
+
+  <div class="trunk">
+    <div class="test"><div class="tag">Step 1 · safety</div><b>Hand hygiene and PPE before you walk in</b><span>Gown, gloves, mask, eye protection if a respiratory infection is possible</span></div>
+    <div class="vline"></div>
+    <div class="test"><div class="tag">Step 2 · is the patient stable?</div><b>ABCs, full vitals, sepsis screen</b><span>Adults: qSOFA (RR ≥ 22, SBP ≤ 100, altered mentation) · children: SIRS criteria</span></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true" style="--fl:25%"></div>
+    <div class="cols" style="--n:2">
+      <div class="col">
+        <div class="head"><h3>Unstable or qSOFA ≥ 2</h3></div>
+        <div class="dx"><h4>Possible sepsis</h4><dl><dt>Do</dt><dd>Resuscitate, cultures if they won't delay treatment, antibiotics within the hour</dd></dl>
+        <p class="note"><a class="jump k-pink" href="#sepsis">Go to sepsis ↓</a></p></div>
+      </div>
+      <div class="col">
+        <div class="head"><h3>Stable</h3></div>
+        <div class="dx"><h4>Confirm it's a fever, then take the history</h4><div class="tbl"><table>
+          <thead><tr><th>Group</th><th>Fever is</th></tr></thead>
+          <tbody>
+            <tr><td>Children</td><td>≥ 38 °C (rectal or axillary)</td></tr>
+            <tr><td>Adults</td><td>≥ 37.2 °C at 6 AM or ≥ 37.8 °C any time (oral)</td></tr>
+            <tr><td>Older adults</td><td>37.8 °C once, 37.2 °C repeatedly, or ≥ 1.1 °C above baseline</td></tr>
+          </tbody></table></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="trunk" style="margin-top:6px">
+    <div class="test"><div class="tag">Step 3 · history</div><b>Same core history; add what matters for the age</b><span>Core: fever pattern, rigors, localising symptoms, PMHx (immunocompromise, surgery), meds, allergies, immunisations, and exposures (sick contacts, travel, pets, food and water, work, sex, drugs, season)</span></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true"></div>
+    <div class="cols">
+      <div class="col"><div class="head"><h3>Children</h3></div>
+        <div class="dx"><h4>Ask about</h4><dl>
+          <dt>Prenatal</dt><dd>TORCH: Toxoplasma, other (VZV, parvovirus, HIV), rubella, CMV, HSV</dd>
+          <dt>Birth</dt><dd>Maternal fever, rupture of membranes &gt; 18 h, chorioamnionitis, GBS status</dd>
+          <dt>Also</dt><dd>Development, daycare, immunisations, MRSA risk (crowding, frequent antibiotics, carrier contact)</dd>
+        </dl><span class="alert">Febrile neonate: full septic workup (blood, urine, CSF, CXR) and empiric antibiotics covering GBS, E. coli and Listeria</span></div></div>
+      <div class="col"><div class="head"><h3>Adults</h3></div>
+        <div class="dx"><h4>Ask about</h4><dl>
+          <dt>Fever</dt><dd>Documented? Onset, pattern, rigors, chills; happened before?</dd>
+          <dt>Exposures</dt><dd>Work (outdoors, construction), hobbies, partners, drug use and route, travel and visitors, time of year (influenza, enterovirus)</dd>
+          <dt>Ongoing</dt><dd>Fever &gt; 2 weeks: TB, HIV, cancer, connective tissue disease</dd>
+        </dl></div></div>
+      <div class="col"><div class="head"><h3>Older adults</h3></div>
+        <div class="dx"><h4>Ask about</h4><dl>
+          <dt>Atypical</dt><dd>No fever in 30–50% of frail older adults with infection. Falls and delirium may be the only sign</dd>
+          <dt>Function</dt><dd>ADLs and IADLs; get collateral history if confused</dd>
+          <dt>Vaccines</dt><dd>Pneumococcal, shingles, influenza, COVID</dd>
+        </dl><span class="alert">Don't send routine urinalysis over 65: bacteriuria without symptoms is common and isn't a UTI</span></div></div>
+    </div>
+  </div>
+
+  <div class="trunk" style="margin-top:6px">
+    <div class="test"><div class="tag">Step 4 · exam</div><b>Head to toe, finishing at the suspected site</b><span>Then build the differential by location</span></div>
+    <div class="vline"></div>
+    <div class="test"><div class="tag">Step 5 · investigations</div><b>Always 2 sets of blood cultures if you're investigating</b><span>CBC, electrolytes, creatinine, liver enzymes, CRP, lactate, INR/PTT, blood gas · then site-directed: urine, LP, CXR, ultrasound or CT, joint tap · a well patient with an obvious viral illness may need nothing</span></div>
+    <div class="vline"></div>
+    <div class="test"><div class="tag">Step 6 · treat</div><b>Treat the cause; antipyretics for comfort</b><span>Antibiotics, antivirals, antifungals or antiparasitics by cause · acetaminophen or NSAIDs block COX-made PGE2</span></div>
+  </div>
+
+  <div class="refs">
+    <div class="panel">
+      <h3>Differential by site</h3>
+      <div class="tbl"><table><tbody>
+        <tr><td>CNS</td><td>Meningitis, encephalitis</td></tr>
+        <tr><td>Head and neck</td><td>Otitis, sinusitis, pharyngitis, dental abscess</td></tr>
+        <tr><td>Chest</td><td>Pneumonia, bronchiolitis, croup, epiglottitis; endocarditis, myocarditis, pericarditis</td></tr>
+        <tr><td>Abdomen</td><td>Gastroenteritis, colitis, appendicitis, hepatitis, cholangitis</td></tr>
+        <tr><td>GU</td><td>UTI, pyelonephritis, cervicitis, urethritis</td></tr>
+        <tr><td>Bone and joint</td><td>Osteomyelitis, septic arthritis</td></tr>
+        <tr><td>Skin</td><td>Cellulitis, abscess, necrotizing fasciitis</td></tr>
+        <tr><td>Not infection</td><td>Inflammatory (vasculitis, SLE, gout), drugs, cancer, endocrine (thyroid), clots (PE), factitious</td></tr>
+      </tbody></table></div>
+      <p class="note">Non-infectious tests when needed: RF, ANA, ANCA, TSH, Dopplers or CTPA, tox screen.</p>
+    </div>
+    <div class="panel">
+      <h3>Alarm features: assess urgently</h3>
+      <div class="tbl"><table>
+        <thead><tr><th>Finding</th><th>Think</th></tr></thead>
+        <tbody>
+          <tr><td>Very high fever (&gt; 41 °C)</td><td>CNS infection, NMS, heat stroke</td></tr>
+          <tr><td>Rash</td><td>Meningococcemia, septic shock, rickettsia (RMSF), endocarditis, TSS, necrotizing fasciitis</td></tr>
+          <tr><td>Altered mental status</td><td>Meningitis, encephalitis, septic shock, NMS</td></tr>
+          <tr><td>Dizziness, light-headedness</td><td>Septic shock, adrenal insufficiency, PE</td></tr>
+          <tr><td>Recent chemotherapy</td><td>Febrile neutropenia</td></tr>
+          <tr><td>Dyspnea, chest pain</td><td>PE, pneumonia, empyema</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 2. SEPSIS ================= -->
+<section id="sepsis" class="chart k-pink" aria-label="Sepsis">
+  <div class="chart-head"><span class="num">Chart 2</span><h2>Sepsis</h2>
+    <p>Sepsis is life-threatening organ dysfunction from a dysregulated host response to infection. The inflammation is no longer local. Four principles, and the one that saves the most lives is early, appropriate antibiotics.</p></div>
+
+  <div class="flow">
+    <div><b>Infection</b>Bacteria, viruses or fungi</div><i aria-hidden="true">→</i>
+    <div><b>Dysregulated response</b>Pro- and anti-inflammatory balance is lost</div><i aria-hidden="true">→</i>
+    <div><b>Microcirculation fails</b>Arterioles dilate, capillaries leak, tissues get too little oxygen</div><i aria-hidden="true">→</i>
+    <div><b>Organ dysfunction (MODS)</b>↓ BP, ARDS, confusion, AKI, DIC, liver failure</div><i aria-hidden="true">→</i>
+    <div><b>Septic shock</b>Hypotension that fluids don't fix → vasopressors. Mortality 30–40%+</div>
+  </div>
+
+  <div class="steps k-pink" style="--n:4;margin-top:6px">
+    <div><b>Recognise early</b>Tachypnea, hypoxia, tachycardia, hypotension, low urine output, new confusion, "looks unwell", family worried. High risk: recent surgery or chemo, immunosuppressed, elderly</div>
+    <div><b>Antibiotics early</b>Broad spectrum, often more than one drug. <b>~8% ↑ mortality per hour</b> of delay after hypotension. Draw cultures first only if it won't delay the dose</div>
+    <div><b>Control the source</b>Find it (exam, CT, ultrasound) and fix it: drain the abscess, operate, remove the infected line or device</div>
+    <div><b>Support organs</b>Vasopressors, ventilation, dialysis. Buys time for the treatment to work; doesn't fix the cause</div>
+  </div>
+
+  <div class="trunk" style="margin-top:8px">
+    <div class="test"><div class="tag">Decide</div><b>How soon do antibiotics start?</b></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true"></div>
+    <div class="cols">
+      <div class="col"><div class="head"><h3>Sick or high risk</h3></div><div class="dx"><h4>Start immediately</h4><dl><dt>With</dt><dd>Or right after specimen collection</dd><dt>Examples</dt><dd>Septic shock, acute bacterial meningitis, febrile neutropenia</dd></dl></div></div>
+      <div class="col"><div class="head"><h3>Subacute and stable</h3></div><div class="dx"><h4>Sample first, then treat</h4><dl><dt>Why</dt><dd>You need the organism and its susceptibilities for weeks of therapy</dd><dt>Examples</dt><dd>Osteomyelitis, discitis, subacute endocarditis</dd></dl></div></div>
+      <div class="col"><div class="head"><h3>Mild, healthy patient</h3></div><div class="dx"><h4>Hold antibiotics</h4><dl><dt>Unless</dt><dd>You're sure of the diagnosis and it's bacterial</dd><dt>Why</dt><dd>Side effects, C. difficile, resistance</dd></dl></div></div>
+    </div>
+  </div>
+
+  <div class="refs">
+    <div class="panel wide">
+      <h3>Septic archetypes: source, clue, action</h3>
+      <div class="tbl"><table>
+        <thead><tr><th>Source</th><th>Clue</th><th>Key action</th></tr></thead>
+        <tbody>
+          <tr><td>Pneumonia</td><td>Cough, hypoxia, infiltrate</td><td>Cultures, CXR; ceftriaxone + azithromycin if admitted</td></tr>
+          <tr><td>Urosepsis</td><td>Flank pain, dysuria, older adult with delirium</td><td>Urine and blood cultures; imaging if obstruction possible (drain it)</td></tr>
+          <tr><td>Intra-abdominal</td><td>Peritonitis, cholangitis, abscess</td><td>Cover Gram-negatives and anaerobes; surgery or drainage</td></tr>
+          <tr><td>Necrotizing fasciitis</td><td>Pain out of proportion, rapid spread</td><td>Emergency debridement + vancomycin, pip-tazo, clindamycin ± IVIG</td></tr>
+          <tr><td>Meningitis or meningococcemia</td><td>Headache, neck stiffness, petechial rash</td><td>Antibiotics immediately; droplet precautions</td></tr>
+          <tr><td>Endocarditis</td><td>New murmur, IV drug use, splinter hemorrhages, Janeway lesions, Osler nodes</td><td>3 sets of blood cultures, echo</td></tr>
+          <tr><td>Septic arthritis</td><td>Hot, swollen joint</td><td>Joint aspirate; S. aureus most common (also strep, Pseudomonas, E. coli)</td></tr>
+          <tr><td>Toxic shock</td><td>Fever, diffuse red rash, hypotension; tampon or wound</td><td>Remove the source; anti-toxin clindamycin</td></tr>
+          <tr><td>Febrile neutropenia</td><td>Recent chemo, ANC &lt; 0.5</td><td>Pip-tazo or carbapenem within the hour</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">Tested and failed in sepsis: anti-TNF antibodies, activated protein C, anti-endotoxin, vitamin C. Antibiotics and source control are what work.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3. RASH ================= -->
+<section id="rash" class="chart k-purple" aria-label="Patient with rash">
+  <div class="chart-head"><span class="num">Chart 3</span><h2>The patient with a rash</h2>
+    <p>Describe the rash before you name it. Then check for red flags, and use the morphology, the systemic features and the exposure history to sort it into infectious, allergic or other inflammatory causes.</p></div>
+
+  <div class="steps k-purple" style="--n:4">
+    <div><b>Noun</b>Primary lesion: macule, papule, vesicle… First question: can you feel it?</div>
+    <div><b>Adjective</b>Size, colour, surface (scale, crust)</div>
+    <div><b>Arrangement</b>Annular, target, linear, grouped, zosteriform</div>
+    <div><b>Distribution</b>Where, localised or generalised, symmetric or not, mucosa, palms and soles</div>
+  </div>
+  <p class="note" style="margin:0">Example: "Multiple 3–5 mm red papules and vesicles, grouped, in a band on the left T5 dermatome" = shingles.</p>
+
+  <div class="trunk" style="margin-top:8px">
+    <div class="test"><div class="tag">First</div><b>Any red flags?</b></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true" style="--fl:12.5%"></div>
+    <div class="cols" style="--n:4">
+      <div class="col"><div class="head"><h3>Fever + non-blanching petechiae</h3></div><div class="dx"><h4>Meningococcemia, RMSF</h4><dl><dt>Do</dt><dd>Antibiotics now; droplet precautions for meningococcus</dd></dl><span class="alert">Spreads in hours</span></div></div>
+      <div class="col"><div class="head"><h3>Mucosa, blisters, skin pain</h3></div><div class="dx"><h4>SJS/TEN</h4><dl><dt>Clue</dt><dd>Nikolsky sign; new drug 1–4 weeks earlier</dd><dt>Do</dt><dd>Stop the drug; burn-unit level care</dd></dl><span class="alert">Never rechallenge</span></div></div>
+      <div class="col"><div class="head"><h3>Rapid spread, pain out of proportion</h3></div><div class="dx"><h4>Necrotizing fasciitis</h4><dl><dt>Do</dt><dd>Surgery now + broad antibiotics</dd></dl><p class="note"><a class="jump k-teal" href="#infections">SSTI chart ↓</a></p></div></div>
+      <div class="col"><div class="head"><h3>Diffuse red rash + hypotension</h3></div><div class="dx"><h4>Toxic shock syndrome</h4><dl><dt>Cause</dt><dd>S. aureus or GAS toxins</dd><dt>Do</dt><dd>Resuscitate, remove source, clindamycin</dd></dl></div></div>
+    </div>
+  </div>
+
+  <div class="trunk" style="margin-top:8px">
+    <div class="test"><div class="tag">Then</div><b>Infectious, allergic, or other inflammatory?</b><span>Use fever, prodrome, contacts and travel, vaccines, new drugs, itch vs pain, mucosa and timing</span></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true"></div>
+    <div class="cols">
+      <div class="col">
+        <div class="head"><h3>Infectious</h3><p>Fever, prodrome, sick contacts</p></div>
+        <ul class="tree"><li><ul class="flat">
+          <li><span class="if">Viral exanthem</span>
+            <div class="dx"><h4>Childhood viral rashes</h4><dl>
+              <dt>Measles</dt><dd>Cough, coryza, conjunctivitis + Koplik spots; rash face → trunk → limbs. Airborne precautions, call public health</dd>
+              <dt>Rubella</dt><dd>Mild; posterior auricular and suboccipital nodes. Dangerous in pregnancy</dd>
+              <dt>Roseola (HHV-6)</dt><dd>Under 2: days of high fever, rash appears as fever breaks</dd>
+              <dt>Fifth disease (B19)</dt><dd>Slapped cheek, then lacy rash on limbs</dd>
+              <dt>Varicella</dt><dd>Itchy vesicles in different stages; airborne</dd>
+              <dt>Hand-foot-mouth</dt><dd>Coxsackie: oral ulcers + hand and foot rash</dd>
+            </dl></div></li>
+          <li><span class="if">Bacterial or spirochete</span>
+            <div class="dx"><h4>Don't miss</h4><dl>
+              <dt>Scarlet fever</dt><dd>Sore throat, sandpaper rash, strawberry tongue = GAS</dd>
+              <dt>Secondary syphilis</dt><dd>Symmetric rash on palms and soles + lymphadenopathy</dd>
+              <dt>Meningococcemia</dt><dd>Fever + rapidly spreading petechiae</dd>
+              <dt>Impetigo</dt><dd>Honey-coloured crust</dd>
+            </dl></div></li>
+          <li><span class="if">Palms and soles</span>
+            <div class="dx"><h4>CaRS</h4><dl><dt>Think</dt><dd>Coxsackie, Rocky Mountain spotted fever, Syphilis</dd></dl></div></li>
+        </ul></li></ul>
+      </div>
+      <div class="col">
+        <div class="head"><h3>Allergic or drug</h3><p>New exposure, itch, timing fits</p></div>
+        <ul class="tree"><li><ul class="flat">
+          <li><span class="if">Wheals lasting &lt; 24–48 h</span>
+            <div class="dx"><h4>Urticaria (hives)</h4><dl>
+              <dt>Feature</dt><dd>Itchy, not painful; each lesion moves on and leaves no mark</dd>
+              <dt>Clue</dt><dd>Infection or spontaneous more likely than drug if it starts hours after a dose, the drug was tolerated for days, or it lasts days</dd>
+            </dl></div></li>
+          <li><span class="if">Deep, asymmetric swelling</span>
+            <div class="dx"><h4>Angioedema</h4><dl>
+              <dt>Histamine</dt><dd>With hives; responds to antihistamines and epinephrine</dd>
+              <dt>Bradykinin</dt><dd>No hives: ACE inhibitors, hereditary or acquired angioedema</dd>
+            </dl></div></li>
+          <li><span class="if">Measles-like, 5–14 days after a drug</span>
+            <div class="dx"><h4>Morbilliform drug eruption</h4><dl><dt>Note</dt><dd>Most common drug rash; type IV hypersensitivity</dd></dl></div></li>
+          <li><span class="if">Mucosal involvement, skin peeling</span>
+            <div class="dx"><h4>SJS/TEN vs look-alikes</h4><dl>
+              <dt>SJS/TEN</dt><dd>Cytotoxic T cells kill epidermis; mucosa involved</dd>
+              <dt>SSSS</dt><dd>Young children, staph toxin, no mucosal involvement</dd>
+              <dt>RIME</dt><dd>Mucositis after Mycoplasma or a virus, skin spared</dd>
+            </dl></div></li>
+          <li><span class="if">Fever, rash, joint pain ~1–2 weeks after</span>
+            <div class="dx"><h4>Serum sickness</h4><dl><dt>Type</dt><dd>III (immune complexes)</dd></dl></div></li>
+        </ul></li></ul>
+      </div>
+      <div class="col">
+        <div class="head"><h3>Other inflammatory</h3><p>Chronic, pattern-based</p></div>
+        <ul class="tree"><li><ul class="flat">
+          <li><span class="if">Scaly plaques</span>
+            <div class="dx"><h4>Psoriasis vs eczema</h4><dl>
+              <dt>Psoriasis</dt><dd>Extensor elbows and knees, scalp, nail pitting; Auspitz and Koebner signs</dd>
+              <dt>Atopic</dt><dd>Flexural in adults; itchy</dd>
+            </dl></div></li>
+          <li><span class="if">Looks like dermatitis, but…</span>
+            <div class="dx"><h4>Mimics</h4><dl>
+              <dt>Tinea</dt><dd>Annular, central clearing</dd>
+              <dt>Candida</dt><dd>Satellite lesions</dd>
+              <dt>Scabies</dt><dd>Burrows, night itch</dd>
+              <dt>Eczema herpeticum</dt><dd>Punched-out crusts (HSV on eczema)</dd>
+            </dl></div></li>
+          <li><span class="if">Palpable purpura on legs</span>
+            <div class="dx"><h4>Leukocytoclastic vasculitis</h4></div></li>
+          <li><span class="if">Target lesions</span>
+            <div class="dx"><h4>Erythema multiforme</h4><dl><dt>Trigger</dt><dd>Often HSV or Mycoplasma</dd></dl></div></li>
+          <li><span class="if">Tense bullae, older adult</span>
+            <div class="dx"><h4>Bullous pemphigoid</h4></div></li>
+          <li><span class="if">Child, fever ≥ 5 days</span>
+            <div class="dx"><h4>Kawasaki disease</h4><dl><dt>CRASH</dt><dd>Conjunctivitis, Rash, Adenopathy (cervical), Strawberry tongue, Hands (red, swollen) + burn (fever)</dd><dt>Risk</dt><dd>Coronary artery aneurysm</dd></dl></div></li>
+        </ul></li></ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="refs">
+    <div class="panel">
+      <h3>Primary lesions</h3>
+      <div class="tbl"><table>
+        <thead><tr><th></th><th>&lt; 1 cm</th><th>≥ 1 cm</th></tr></thead>
+        <tbody>
+          <tr><td>Flat (can't feel)</td><td>Macule</td><td>Patch</td></tr>
+          <tr><td>Raised, solid</td><td>Papule</td><td>Plaque</td></tr>
+          <tr><td>Deep (dermis or below)</td><td colspan="2">Nodule</td></tr>
+          <tr><td>Clear fluid</td><td>Vesicle</td><td>Bulla</td></tr>
+          <tr><td>Pus</td><td colspan="2">Pustule</td></tr>
+          <tr><td>Transient, itchy, edematous (&lt; 24 h)</td><td colspan="2">Wheal</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">Secondary changes: scale, crust, excoriation, lichenification (thick skin from rubbing). Erosion heals without a scar; an ulcer reaches the dermis and may scar.</p>
+    </div>
+    <div class="panel">
+      <h3>Shapes and signs</h3>
+      <div class="tbl"><table><tbody>
+        <tr><td>Annular, central clearing</td><td>Tinea, granuloma annulare</td></tr>
+        <tr><td>Target (iris)</td><td>Erythema multiforme</td></tr>
+        <tr><td>Zosteriform (dermatomal)</td><td>Herpes zoster</td></tr>
+        <tr><td>Serpiginous (snake-like)</td><td>Cutaneous larva migrans</td></tr>
+        <tr><td>Nikolsky (skin shears off)</td><td>TEN, pemphigus</td></tr>
+        <tr><td>Auspitz (pinpoint bleeding)</td><td>Psoriasis</td></tr>
+        <tr><td>Koebner (lesions at trauma)</td><td>Psoriasis, lichen planus, vitiligo</td></tr>
+        <tr><td>Darier (rubbing → wheal)</td><td>Mastocytosis</td></tr>
+      </tbody></table></div>
+    </div>
+    <div class="panel wide">
+      <h3>Fever + rash: the full differential</h3>
+      <div class="tbl"><table><tbody>
+        <tr><td>Infection</td><td>Viral (EBV, CMV, VZV, HIV, parvovirus, measles, dengue/Zika); bacterial (GAS, Mycoplasma, syphilis, gonococcus, meningococcus, rickettsia)</td></tr>
+        <tr><td>Drugs</td><td>DRESS, SJS/TEN, AGEP, serum sickness</td></tr>
+        <tr><td>Autoimmune</td><td>Vasculitis, SLE, Still's disease, Kawasaki</td></tr>
+        <tr><td>Cancer</td><td>Lymphoma, leukemia</td></tr>
+      </tbody></table></div>
+      <p class="note">Highly transmissible rashes need isolation before diagnosis: measles and varicella (airborne), meningococcus (droplet).</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 4. COMMON INFECTIONS ================= -->
+<section id="infections" class="chart k-teal" aria-label="Common infections">
+  <div class="chart-head"><span class="num">Chart 4</span><h2>Common infections</h2>
+    <p>For every infection: name the syndrome, name the bugs that usually cause it, then pick the narrowest drug that covers them. Skin infections first, because the purulent vs non-purulent split decides both the bug and the treatment.</p></div>
+
+  <div class="trunk">
+    <div class="test"><div class="tag">Skin and soft tissue infection</div><b>Barrier broken + host risk + organism</b><span>Breaks: trauma, bites, tinea between toes, IV drug use · host: diabetes, edema, obesity, immunosuppression</span></div>
+    <div class="vline"></div>
+    <div class="test"><div class="tag">Ask first</div><b>Necrotizing features?</b><span>Pain out of proportion to the skin, rapid spread, bullae, crepitus, numb skin, systemic toxicity</span></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true"></div>
+    <div class="cols">
+      <div class="col">
+        <div class="head"><h3>Yes</h3><p>Deep fascia dying</p></div>
+        <div class="dx"><h4>Necrotizing soft tissue infection</h4><dl>
+          <dt>Bugs</dt><dd>GAS (alone), or mixed with anaerobes; Clostridia (gas gangrene)</dd>
+          <dt>Do</dt><dd>Emergency surgical debridement (the key treatment)</dd>
+          <dt>Drugs</dt><dd>Vancomycin + piperacillin-tazobactam + clindamycin (switches off toxin) ± IVIG</dd>
+        </dl><span class="alert">Surgical emergency: don't wait for imaging</span></div>
+      </div>
+      <div class="col">
+        <div class="head"><h3>No, and there's pus</h3><p>Purulent</p></div>
+        <div class="dx"><h4>Abscess, furuncle, purulent cellulitis</h4><dl>
+          <dt>Bug</dt><dd>S. aureus (consider MRSA)</dd>
+          <dt>Do</dt><dd>Incision and drainage is the main treatment; send pus for culture</dd>
+          <dt>Antibiotics</dt><dd>If large, systemic signs or surrounding cellulitis</dd>
+          <dt>Oral</dt><dd>Cephalexin or cloxacillin · MRSA risk: TMP-SMX or doxycycline</dd>
+          <dt>IV</dt><dd>Cefazolin · MRSA risk: vancomycin</dd>
+        </dl></div>
+      </div>
+      <div class="col">
+        <div class="head"><h3>No, no pus</h3><p>Non-purulent</p></div>
+        <div class="dx"><h4>Cellulitis, erysipelas</h4><dl>
+          <dt>Erysipelas</dt><dd>Superficial dermis; raised, sharply demarcated border; usually GAS</dd>
+          <dt>Cellulitis</dt><dd>Deeper dermis and fat; poorly defined edge; GAS &gt; S. aureus</dd>
+          <dt>Oral</dt><dd>Cephalexin or cloxacillin (clindamycin if β-lactam allergy)</dd>
+          <dt>IV</dt><dd>Cefazolin if systemic signs or failing oral</dd>
+          <dt>Also</dt><dd>Mark the edge, elevate the limb, treat tinea pedis</dd>
+        </dl></div>
+      </div>
+    </div>
+  </div>
+  <p class="note" style="margin:0">MRSA risk factors: long-term care, crowded living, IV drug use, MSM, frequent antibiotics, contact with a carrier, indwelling lines or catheters.</p>
+
+  <div class="refs">
+    <div class="panel wide">
+      <h3>Other common syndromes: bug → empiric drug</h3>
+      <div class="tbl"><table>
+        <thead><tr><th>Syndrome</th><th>Usual bugs</th><th>Empiric choice</th></tr></thead>
+        <tbody>
+          <tr><td>Common cold, bronchitis</td><td>Viruses (rhinovirus, coronavirus, RSV, influenza)</td><td>No antibiotics. Oseltamivir for influenza if high risk</td></tr>
+          <tr><td>Pharyngitis</td><td>Mostly viral; GAS in some</td><td>Swab or rapid strep test if bacterial features; penicillin V or amoxicillin if GAS</td></tr>
+          <tr><td>Otitis media, sinusitis</td><td>S. pneumoniae, H. influenzae, Moraxella</td><td>Amoxicillin when antibiotics are needed</td></tr>
+          <tr><td>Community-acquired pneumonia</td><td>S. pneumoniae, H. influenzae, Moraxella, S. aureus; atypicals (Mycoplasma, Legionella, Chlamydia)</td><td>Admitted: ceftriaxone + azithromycin (the macrolide covers atypicals)</td></tr>
+          <tr><td>Hospital pneumonia</td><td>Gram-negatives, including Pseudomonas</td><td>Anti-pseudomonal β-lactam (pip-tazo)</td></tr>
+          <tr><td>Cystitis</td><td>KEEPS: Klebsiella, E. coli, Enterococcus, Proteus, S. saprophyticus</td><td>Nitrofurantoin, TMP-SMX, amoxicillin (if susceptible). Avoid ciprofloxacin when other options exist</td></tr>
+          <tr><td>Intra-abdominal</td><td>Gram-negatives + anaerobes (B. fragilis); Enterococcus, S. anginosus, Candida</td><td>Ceftriaxone + metronidazole, or gentamicin + metronidazole; pip-tazo; carbapenem if severe. Drain or operate</td></tr>
+          <tr><td>C. difficile colitis</td><td>C. difficile (after antibiotics)</td><td>Oral vancomycin; stop the offending antibiotic; contact precautions</td></tr>
+          <tr><td>Neonatal sepsis or meningitis</td><td>GBS, E. coli, Listeria</td><td>Start immediately after cultures</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">Notes list the CAP, UTI, intra-abdominal and SSTI choices. Pharyngitis, otitis and sinusitis rows are standard first-line choices, since the notes don't cover the respiratory lecture in detail.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5. ANTIMICROBIALS ================= -->
+<section id="drugs" class="chart k-blue" aria-label="Choosing the drug">
+  <div class="chart-head"><span class="num">Chart 5</span><h2>Choosing the drug</h2>
+    <p>Choosing wisely means four questions, then matching the drug to the organism's weak spot. Bacteria, viruses and fungi each have different targets, so sort every drug by what it hits.</p></div>
+
+  <div class="steps k-blue" style="--n:4">
+    <div><b>What's the syndrome?</b>Site and severity</div>
+    <div><b>Which bugs?</b>Which one most needs covering?</div>
+    <div><b>Narrowest empiric drug</b>Adjust for host: allergy, kidney and liver function, pregnancy, recent antibiotics, hospital vs community, interactions</div>
+    <div><b>Narrow it later</b>When cultures and susceptibilities return (de-escalate)</div>
+  </div>
+
+  <div class="trunk" style="margin-top:8px">
+    <div class="test"><div class="tag">Ask</div><b>What kind of organism, and which part does the drug hit?</b></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true"></div>
+    <div class="cols">
+      <div class="col">
+        <div class="head"><h3>Bacteria</h3></div>
+        <ul class="tree"><li><ul class="flat">
+          <li><span class="if">Cell wall (bactericidal)</span>
+            <div class="dx"><h4>β-lactams bind PBPs</h4><dl>
+              <dt>Penicillins</dt><dd>Penicillin (strep) · amoxicillin · cloxacillin (anti-staph) · pip-tazo (anti-pseudomonal + β-lactamase inhibitor)</dd>
+              <dt>Cephalosporins</dt><dd>1st cefazolin/cephalexin (Gram +) · 2nd cefuroxime · 3rd ceftriaxone (Gram −) · ceftazidime (Pseudomonas) · 5th (MRSA). Never cover Enterococcus</dd>
+              <dt>Carbapenems</dt><dd>Meropenem, imipenem, ertapenem: broadest; reserve for severe or resistant infections. Miss MRSA, VRE</dd>
+              <dt>Safety</dt><dd>Safest in pregnancy. Rash, interstitial nephritis, neutropenia, seizures at high doses</dd>
+            </dl></div>
+            <div class="dx" style="margin-top:6px"><h4>Vancomycin (glycopeptide)</h4><dl><dt>Covers</dt><dd>Gram +, including MRSA. Oral for C. difficile</dd><dt>Watch</dt><dd>Nephrotoxic</dd></dl></div></li>
+          <li><span class="if">Ribosome</span>
+            <div class="dx"><h4>Protein synthesis</h4><dl>
+              <dt>30S</dt><dd>Aminoglycosides (gentamicin, tobramycin): aerobic Gram −, bactericidal; nephro- and ototoxic · tetracyclines (doxycycline): broad, atypicals, some MRSA, malaria</dd>
+              <dt>50S</dt><dd>Macrolides (azithromycin): atypicals, CAP, chlamydia · clindamycin: Gram + and anaerobes, switches off toxins; C. difficile risk</dd>
+            </dl></div></li>
+          <li><span class="if">DNA gyrase</span>
+            <div class="dx"><h4>Fluoroquinolones</h4><dl>
+              <dt>Drugs</dt><dd>Ciprofloxacin (Gram −, Pseudomonas, UTI) · levofloxacin, moxifloxacin (respiratory; moxi not for UTI)</dd>
+              <dt>Warnings</dt><dd>Tendon rupture, aortic aneurysm, CNS effects, glucose swings, myasthenia crisis, C. difficile. Avoid if alternatives exist</dd>
+            </dl></div></li>
+          <li><span class="if">Folate</span>
+            <div class="dx"><h4>TMP-SMX</h4><dl><dt>Covers</dt><dd>UTI, some MRSA, PJP (Pneumocystis)</dd></dl></div></li>
+          <li><span class="if">Anaerobes</span>
+            <div class="dx"><h4>Metronidazole</h4><dl><dt>Note</dt><dd>Anaerobes only: pair it with an aerobic drug (ceftriaxone + metronidazole)</dd></dl></div></li>
+        </ul></li></ul>
+      </div>
+
+      <div class="col">
+        <div class="head"><h3>Viruses</h3></div>
+        <ul class="tree"><li><ul class="flat">
+          <li><span class="if">Herpesviruses: block viral DNA polymerase</span>
+            <div class="dx"><h4>Herpes antivirals</h4><dl>
+              <dt>Acyclovir</dt><dd>HSV-1, HSV-2, VZV. Oral 10–20% absorbed, or IV. Needs viral thymidine kinase to activate</dd>
+              <dt>Valacyclovir</dt><dd>Oral prodrug of acyclovir (55% absorbed)</dd>
+              <dt>Ganciclovir</dt><dd>CMV (also HSV, VZV); IV</dd>
+              <dt>Valganciclovir</dt><dd>Oral prodrug of ganciclovir (55%)</dd>
+              <dt>Foscarnet</dt><dd>Pyrophosphate analogue for resistant virus or CMV; electrolyte disturbances</dd>
+              <dt>All</dt><dd>Renally cleared (adjust dose); renal dysfunction, cytopenias</dd>
+            </dl></div></li>
+          <li><span class="if">Influenza</span>
+            <div class="dx"><h4>Flu antivirals</h4><dl>
+              <dt>Oseltamivir</dt><dd>Oral neuraminidase inhibitor (traps new virus on the cell); renal dose adjust</dd>
+              <dt>Zanamivir</dt><dd>Inhaled neuraminidase inhibitor; no renal adjustment</dd>
+              <dt>Baloxavir</dt><dd>Blocks viral RNA replication; single oral dose (not in Canada)</dd>
+              <dt>Benefit</dt><dd>~1 day shorter illness in healthy people; also used as prophylaxis</dd>
+            </dl></div></li>
+          <li><span class="if">SARS-CoV-2</span>
+            <div class="dx"><h4>COVID-19</h4><dl><dt>Drugs</dt><dd>Remdesivir (RNA polymerase); dexamethasone and tocilizumab for inflammation</dd></dl></div></li>
+        </ul></li></ul>
+      </div>
+
+      <div class="col">
+        <div class="head"><h3>Fungi</h3><p>Hit what human cells lack</p></div>
+        <ul class="tree"><li><ul class="flat">
+          <li><span class="if">Stop ergosterol being made</span>
+            <div class="dx"><h4>Azoles</h4><dl>
+              <dt>How</dt><dd>Block lanosterol 14α-demethylase (a CYP450)</dd>
+              <dt>Fluconazole</dt><dd>Candida (weak for non-albicans), cryptococcal consolidation</dd>
+              <dt>Voriconazole</dt><dd>Aspergillus (drug of choice)</dd>
+              <dt>Posa/isavuconazole</dt><dd>Moulds, including Mucor (step-down)</dd>
+              <dt>Watch</dt><dd>Block human CYP450 (interactions), QT prolongation, hepatotoxic</dd>
+            </dl></div></li>
+          <li><span class="if">Block the wall</span>
+            <div class="dx"><h4>Echinocandins</h4><dl>
+              <dt>How</dt><dd>Block 1,3-β-D-glucan synthesis</dd>
+              <dt>Use</dt><dd>Caspofungin: reliable for Candida; IV only; few interactions</dd>
+              <dt>Weak</dt><dd>Poor penetration into eye, CNS, urine</dd>
+            </dl></div></li>
+          <li><span class="if">Punch holes in the membrane</span>
+            <div class="dx"><h4>Amphotericin B (polyene)</h4><dl>
+              <dt>How</dt><dd>Binds ergosterol in the membrane</dd>
+              <dt>Use</dt><dd>Broadest: cryptococcal meningitis (+ flucytosine), mucormycosis, severe dimorphic fungi</dd>
+              <dt>Watch</dt><dd>Nephrotoxic; infusion reactions</dd>
+            </dl></div></li>
+        </ul></li></ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="refs">
+    <div class="panel">
+      <h3>How bacteria resist</h3>
+      <div class="tbl"><table><tbody>
+        <tr><td>Change the target</td><td>MRSA: mecA gene → PBP2a · S. pneumoniae: altered PBP2x · VRE: D-Ala-D-Ala → D-Ala-D-Lac · VISA: thickened wall</td></tr>
+        <tr><td>Destroy the drug</td><td>β-lactamases; ESBL (E. coli, Klebsiella) beat ceftriaxone and pip-tazo; carbapenemases (CPE). SPACE bugs: Serratia, Pseudomonas/Proteus, Acinetobacter, Citrobacter, Enterobacter</td></tr>
+        <tr><td>Keep it out</td><td>Mutated porins (Pseudomonas, Klebsiella)</td></tr>
+        <tr><td>Pump it out</td><td>Efflux pumps (Pseudomonas, Acinetobacter)</td></tr>
+      </tbody></table></div>
+      <p class="note">Stewardship protects the patient (fewer side effects, less C. difficile) and the community (less resistance).</p>
+    </div>
+    <div class="panel">
+      <h3>"Penicillin allergy" on the chart</h3>
+      <ul class="tree"><li>
+        <div class="test"><b>Take the reaction history</b><span>&gt; 90% of labels aren't true allergy; the label means broader drugs, more C. diff and MRSA, more surgical infections</span></div>
+        <ul>
+          <li><span class="if">Severe type II–IV (SJS/TEN, DRESS, hemolysis, serum sickness)</span><div class="dx"><h4>Never rechallenge</h4></div></li>
+          <li><span class="if">Low risk (GI upset, itch only, vague and remote)</span><div class="dx"><h4>Direct oral challenge</h4><dl><dt>How</dt><dd>Single full dose, or graded 10% then 90%</dd></dl></div></li>
+          <li><span class="if">Possible IgE (hives, wheeze, anaphylaxis)</span><div class="dx"><h4>Skin prick test first</h4><dl><dt>Then</dt><dd>&gt; 95% NPV: negative → oral challenge; positive → avoid or desensitise</dd></dl></div></li>
+        </ul>
+      </li></ul>
+    </div>
+  </div>
+</section>
+
+<div class="fix">
+  <h3>Notes on sources</h3>
+  <ul>
+    <li><b>qSOFA:</b> the lecture writes RR &gt; 22 and SBP &lt; 100. The published criteria are RR ≥ 22 and SBP ≤ 100, which the chart uses.</li>
+    <li><b>SIRS:</b> the notes list adult cut-offs (HR &gt; 90, RR &gt; 20) for children. Pediatric SIRS uses age-adjusted heart and breathing rates.</li>
+    <li><b>Rash and SSTI lectures:</b> there are no written notes for these, so the rash chart is built from the class Anki cards. The purulent vs non-purulent SSTI split is the standard approach named in your learning objectives.</li>
+  </ul>
+</div>
+
+<footer>Built from the Schulich FoM block 4 notes, the class Anki deck and the week 13–15 learning objectives. Check doses and first-line choices against your lecture slides and local guidelines.</footer>
+</div>
+
+</body></html>

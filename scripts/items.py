@@ -191,6 +191,33 @@ ITEMS = [
  ],
  [
   4,
+  "host-and-microbe-map",
+  "Host and Microbe Map",
+  None,
+  None,
+  "flow",
+  "Immune response, fever and inflammation, bacteria, viruses, fungi and parasites, the micro lab."
+ ],
+ [
+  4,
+  "infection-workup-map",
+  "Infection Workup Map",
+  None,
+  None,
+  "flow",
+  "Patient with fever, sepsis, patient with rash, common infections, choosing the drug."
+ ],
+ [
+  4,
+  "prevention-and-immunity-map",
+  "Prevention and Immunity Map",
+  None,
+  None,
+  "flow",
+  "Infection control, outbreaks, vaccines, immunocompromise, allergy, autoimmunity."
+ ],
+ [
+  4,
   "block-4-lecture-notes",
   "Immunity and Infection: All Lectures",
   None,

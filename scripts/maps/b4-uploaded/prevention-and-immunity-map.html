@@ -1,0 +1,593 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Prevention and Immunity Map</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: stacked flowcharts with a sticky jump bar. Trunk of gray test boxes forks into colored branches; result pills label each branch; reference panels follow each chart. Same visual language as the hematology maps. */
+:root{
+  --bg:#F6F5F9; --surface:#FFFFFF; --ink:#1E1A28; --muted:#625C70; --line:#C9C2D6;
+  --test:#ECE9F2; --test-ink:#2A2437;
+  --coral:#A4471F; --coral-bg:#FBEDE5;
+  --blue:#2F5E9A; --blue-bg:#E7EEF8;
+  --amber:#8A5A00; --amber-bg:#FBF1DC;
+  --purple:#6B42A8; --purple-bg:#F0EAF8;
+  --pink:#B02651; --pink-bg:#FBE7EE;
+  --teal:#0F6B5C; --teal-bg:#E2F4EF;
+  --warn:#9E1C1C; --warn-bg:#FCE9E9;
+  --display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
+  --body:'Source Sans 3','Segoe UI',system-ui,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,'SFMono-Regular',Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#14121A; --surface:#1C1924; --ink:#ECE8F3; --muted:#A49DB2; --line:#4A4458;
+  --test:#262231; --test-ink:#E6E1EE;
+  --coral:#F0A27E; --coral-bg:#2D1C15; --blue:#93B6E8; --blue-bg:#162130;
+  --amber:#E8BF6A; --amber-bg:#2A2110; --purple:#C2A6EE; --purple-bg:#221A30;
+  --pink:#F28DAC; --pink-bg:#2D1520; --teal:#7FD3C0; --teal-bg:#122723;
+  --warn:#F59A9A; --warn-bg:#331818; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#14121A; --surface:#1C1924; --ink:#ECE8F3; --muted:#A49DB2; --line:#4A4458;
+  --test:#262231; --test-ink:#E6E1EE;
+  --coral:#F0A27E; --coral-bg:#2D1C15; --blue:#93B6E8; --blue-bg:#162130;
+  --amber:#E8BF6A; --amber-bg:#2A2110; --purple:#C2A6EE; --purple-bg:#221A30;
+  --pink:#F28DAC; --pink-bg:#2D1520; --teal:#7FD3C0; --teal-bg:#122723;
+  --warn:#F59A9A; --warn-bg:#331818; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 56px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:1320px;margin:0 auto;display:flex;flex-direction:column;gap:30px}
+h1,h2,h3,h4{font-family:var(--display);text-wrap:balance;margin:0}
+b,strong{font-weight:600}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+header{display:flex;flex-direction:column;gap:8px;max-width:800px}
+header h1{font-size:clamp(30px,4.4vw,46px);font-weight:700;letter-spacing:-.01em}
+header p{margin:0;color:var(--muted);font-size:16px}
+.series{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--muted);align-items:center}
+.series a,.series span.here{font-weight:600;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:3px 10px;background:var(--surface)}
+.series span.here{background:var(--test)}
+.series a:hover{text-decoration:underline}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:8px;display:flex;flex-wrap:wrap;gap:8px;border-bottom:1px solid var(--line)}
+nav a{font-size:14px;font-weight:600;text-decoration:none;color:var(--c);background:var(--cbg);border:1px solid var(--c);border-radius:999px;padding:4px 12px}
+nav a:hover{text-decoration:underline}
+a:focus-visible{outline:2px solid var(--c,var(--ink));outline-offset:2px}
+.k-coral{--c:var(--coral);--cbg:var(--coral-bg)}
+.k-blue{--c:var(--blue);--cbg:var(--blue-bg)}
+.k-amber{--c:var(--amber);--cbg:var(--amber-bg)}
+.k-purple{--c:var(--purple);--cbg:var(--purple-bg)}
+.k-pink{--c:var(--pink);--cbg:var(--pink-bg)}
+.k-teal{--c:var(--teal);--cbg:var(--teal-bg)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.legend span{display:inline-flex;align-items:center;gap:6px;font-size:13px;padding:3px 10px 3px 6px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+section.chart{scroll-margin-top:64px;display:flex;flex-direction:column;gap:14px;border-top:3px solid var(--c);padding-top:18px}
+.chart-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px}
+.chart-head .num{font-family:var(--mono);font-size:13px;color:var(--c)}
+.chart-head h2{font-size:clamp(24px,3vw,32px);font-weight:700;color:var(--c)}
+.chart-head p{margin:0;color:var(--muted);flex-basis:100%;max-width:840px}
+.trunk{display:flex;flex-direction:column;align-items:center}
+.trunk .test{max-width:600px;width:100%;text-align:center}
+.vline{width:1.5px;height:20px;background:var(--line)}
+.fork{position:relative;height:22px}
+.fork::before{content:"";position:absolute;top:0;border-top:1.5px solid var(--line);left:var(--fl,16.66%);right:var(--fr,var(--fl,16.66%))}
+.cols{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:18px;align-items:start}
+.col{min-width:0;display:flex;flex-direction:column;gap:10px}
+.head{position:relative;background:var(--cbg);border:1.5px solid var(--c);border-radius:10px;padding:10px 14px}
+.cols>.col>.head::before{content:"";position:absolute;left:50%;top:-24px;height:22px;border-left:1.5px solid var(--line)}
+.cols.nolink>.col>.head::before{display:none}
+.head h3{font-size:19px;color:var(--c);font-weight:700}
+.head p{margin:2px 0 0;font-size:14px}
+.head .def{font-family:var(--mono);font-size:12px;color:var(--c);margin-top:4px}
+.test{background:var(--test);color:var(--test-ink);border:1px solid var(--line);border-radius:6px;padding:8px 12px}
+.test b{display:block;font-weight:600;font-size:15px}
+.test span{display:block;font-size:13px;color:var(--muted)}
+.tag{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.if{display:inline-block;font-family:var(--mono);font-size:12px;line-height:18px;color:var(--c,var(--ink));background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:2px 9px;margin-bottom:6px;max-width:100%}
+.dx{background:var(--cbg);border:1px solid var(--c);border-radius:8px;padding:10px 12px}
+.dx h4{font-size:16px;font-weight:700;color:var(--c);margin-bottom:6px}
+.dx dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;margin:0;font-size:13.5px}
+.dx dt{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:2px}
+.dx dd{margin:0}
+.dx ol,.dx ul{margin:0;padding-left:20px;font-size:13.5px;display:flex;flex-direction:column;gap:3px}
+.alert{display:block;margin-top:8px;font-size:13px;font-weight:600;color:var(--warn);background:var(--warn-bg);border:1px solid var(--warn);border-radius:6px;padding:5px 9px}
+.jump{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:14px;color:var(--c);text-decoration:none;border:1.5px dashed var(--c);border-radius:6px;padding:6px 11px;background:var(--cbg)}
+.jump:hover{text-decoration:underline}
+.note{font-size:13px;color:var(--muted);margin:6px 0 0}
+ul.tree,ul.tree ul{list-style:none;margin:0;padding:0}
+ul.tree ul{margin-left:14px}
+ul.tree li{position:relative;padding:10px 0 0 22px}
+ul.tree li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line)}
+ul.tree li:last-child::before{bottom:auto;height:22px}
+ul.tree li::after{content:"";position:absolute;left:0;top:22px;width:18px;border-top:1.5px solid var(--line)}
+ul.tree>li{padding:0}
+ul.tree>li::before,ul.tree>li::after{display:none}
+ul.tree ul.flat{margin-left:0}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}
+.panel h3{font-size:18px;margin-bottom:8px}
+.refs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.refs .wide{grid-column:1/-1}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-family:var(--mono);font-size:12.5px;padding:3px 9px;border-radius:999px;background:var(--cbg);color:var(--c);border:1px solid var(--c)}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:6px}
+.flow>div{flex:1 1 150px;min-width:0;background:var(--test);border:1px solid var(--line);border-radius:6px;padding:8px 10px;font-size:13.5px}
+.flow>div b{display:block;font-size:14px}
+.flow>i{align-self:center;font-style:normal;color:var(--muted)}
+.flow.v{flex-direction:column}.flow.v>div{flex:none}
+.steps{display:grid;grid-template-columns:repeat(var(--n,3),minmax(0,1fr));gap:10px;counter-reset:s}
+.steps>div{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:14px;min-width:0}
+.steps>div>b:first-child{display:block;font-family:var(--display);font-size:15px;margin-bottom:2px}
+.steps>div>b:first-child::before{counter-increment:s;content:counter(s);font-family:var(--mono);font-size:12px;color:var(--c);margin-right:8px}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500}
+td.n{text-align:right;font-family:var(--mono);white-space:nowrap}
+.fix{border:1px dashed var(--line);border-radius:10px;padding:12px 14px;font-size:14px;background:var(--surface)}
+.fix h3{font-size:16px;margin-bottom:6px}
+.fix ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+footer{font-size:13px;color:var(--muted)}
+@media (max-width:980px){
+  .cols{grid-template-columns:minmax(0,1fr)!important}
+  .fork{display:none}.cols>.col>.head::before{display:none}
+  .trunk>.vline:last-child{display:none}
+  .steps{--n:2!important}
+}
+@media (max-width:720px){.refs{grid-template-columns:minmax(0,1fr)}.steps{--n:1!important}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+<div class="wrap">
+<header>
+  <div class="eyebrow">Infection and immunity · weeks 13–15 · map 3 of 3</div>
+  <h1>Prevention and Immunity Map</h1>
+  <p>Stopping spread (infection control, outbreaks, vaccines), then the immune system going wrong: too weak (immunocompromise), too strong (allergy), or aimed at self (autoimmunity). Gray boxes are steps or tests, colored boxes are outcomes, and the pill above each box is the finding that sends you that way.</p>
+  <div class="series" id="series"><span>Block maps:</span><a href="https://claude.ai/artifact/G8aYT7bycGGcVCkoepomsf">1 · Host and Microbe</a><a href="https://claude.ai/artifact/RgXH9kiLMRMzgYwncXZdvB">2 · Infection Workup</a><span class="here">3 · Prevention and Immunity</span></div>
+  <div class="legend"><span><i style="background:var(--warn)"></i>Red flag or emergency</span></div>
+</header>
+
+<nav aria-label="Charts">
+  <a class="k-teal" href="#ipac">1 · Infection control</a>
+  <a class="k-amber" href="#outbreak">2 · Outbreaks</a>
+  <a class="k-purple" href="#vaccines">3 · Vaccines</a>
+  <a class="k-blue" href="#immunocompromised">4 · Immunocompromise</a>
+  <a class="k-pink" href="#allergy">5 · Allergy</a>
+  <a class="k-coral" href="#autoimmunity">6 · Autoimmunity</a>
+</nav>
+
+<!-- ================= 1. IPAC ================= -->
+<section id="ipac" class="chart k-teal" aria-label="Infection control">
+  <div class="chart-head"><span class="num">Chart 1</span><h2>Transmission and infection control</h2>
+    <p>Infection travels along a six-link chain, and every control measure breaks one link. In hospital, routine practices apply to everyone; additional precautions are chosen by how the organism spreads.</p></div>
+
+  <div class="flow">
+    <div><b>1. Agent</b>Virulence, invasiveness, inoculum · <i>identify fast, vaccinate</i></div><i aria-hidden="true">→</i>
+    <div><b>2. Reservoir</b>People, animals, water, equipment · <i>clean, sterilise, staff health</i></div><i aria-hidden="true">→</i>
+    <div><b>3. Portal of exit</b>Cough, secretions, feces · <i>cover, contain</i></div><i aria-hidden="true">→</i>
+    <div><b>4. Transmission</b>Contact, droplet, airborne, vehicle, vector · <i>hand hygiene, PPE, isolation</i></div><i aria-hidden="true">→</i>
+    <div><b>5. Portal of entry</b>Mouth, nose, eyes, broken skin, lines · <i>aseptic technique</i></div><i aria-hidden="true">→</i>
+    <div><b>6. Susceptible host</b>Infants, elderly, immunocompromised, anyone · <i>treat disease, vaccinate</i></div>
+  </div>
+
+  <div class="trunk" style="margin-top:8px">
+    <div class="test"><div class="tag">Always (routine practices)</div><b>Hand hygiene: the single most important measure</b><span>4 moments: before patient contact, before an aseptic procedure, after body-fluid exposure risk, after patient contact · alcohol rub unless hands are visibly soiled (then soap and water; also for C. difficile spores)</span></div>
+    <div class="vline"></div>
+    <div class="test"><div class="tag">Add</div><b>How does this organism spread?</b></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true" style="--fl:12.5%"></div>
+    <div class="cols" style="--n:4">
+      <div class="col"><div class="head"><h3>Contact</h3><p>Touch, or via objects</p></div>
+        <div class="dx"><h4>Gloves + gown</h4><dl><dt>Also</dt><dd>Dedicated equipment, or disinfect between patients</dd><dt>Bugs</dt><dd>C. difficile, MRSA, CPE, norovirus, rotavirus, RSV</dd></dl></div></div>
+      <div class="col"><div class="head"><h3>Droplet</h3><p>≥ 5 μm, fall within 2 m</p></div>
+        <div class="dx"><h4>Mask + eye protection within 2 m</h4><dl><dt>Bugs</dt><dd>Meningococcus, pertussis, rubella</dd><dt>Droplet + contact</dt><dd>Influenza, acute respiratory illness, pneumonia of unknown cause</dd><dt>Transport</dt><dd>Patient wears a surgical mask</dd></dl></div></div>
+      <div class="col"><div class="head"><h3>Airborne</h3><p>&lt; 5 μm, float on air currents</p></div>
+        <div class="dx"><h4>Fit-tested N95 + negative-pressure room</h4><dl><dt>Bugs</dt><dd>TB, measles, varicella (and disseminated zoster), viral hemorrhagic fevers</dd><dt>Room</dt><dd>Door and windows closed</dd></dl><span class="alert">Hardest to control</span></div></div>
+      <div class="col"><div class="head"><h3>Aerosol-generating procedure</h3><p>COVID-19</p></div>
+        <div class="dx"><h4>N95, gown, gloves, face shield, door closed</h4><dl><dt>AGMPs</dt><dd>Intubation, bag-mask ventilation, open suctioning, CPR, bronchoscopy, sputum induction, nebulisers, CPAP/BiPAP, autopsy</dd></dl></div></div>
+    </div>
+  </div>
+
+  <div class="refs">
+    <div class="panel">
+      <h3>PPE order</h3>
+      <div class="tbl"><table><tbody>
+        <tr><td>Donning (on)</td><td>Hand hygiene → gown → mask or N95 → eye protection → gloves</td></tr>
+        <tr><td>Doffing (off)</td><td>Gloves → gown → hand hygiene → eye protection → mask → hand hygiene</td></tr>
+      </tbody></table></div>
+      <p class="note">The dirtiest items (gloves, gown) come off first.</p>
+    </div>
+    <div class="panel">
+      <h3>Other routes and controls</h3>
+      <div class="tbl"><table><tbody>
+        <tr><td>Common vehicle</td><td>Contaminated food, IV fluid, medication, equipment (botulism): can cause large outbreaks</td></tr>
+        <tr><td>Vector</td><td>Mosquitoes, ticks, fleas (West Nile, dengue)</td></tr>
+        <tr><td>Administrative controls</td><td>Staff immunity and PEP, policies, screening at triage, 2 m separation</td></tr>
+        <tr><td>Engineering controls</td><td>Single rooms, alcohol rub dispensers, safety syringes, ventilation</td></tr>
+      </tbody></table></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 2. OUTBREAKS ================= -->
+<section id="outbreak" class="chart k-amber" aria-label="Outbreaks">
+  <div class="chart-head"><span class="num">Chart 2</span><h2>Outbreaks and public health</h2>
+    <p>Learn the timing words first, because they decide isolation and quarantine periods. Then follow the ten steps of an outbreak investigation in order. Outbreaks are social as well as medical, so the fix has to reach the root cause.</p></div>
+
+  <div class="refs">
+    <div class="panel">
+      <h3>Timing terms</h3>
+      <div class="tbl"><table><tbody>
+        <tr><td>Incubation period</td><td>Exposure → first symptoms</td></tr>
+        <tr><td>Infectious period</td><td>When the person can spread it; may start before symptoms</td></tr>
+        <tr><td>Generation time</td><td>Onset of infectiousness in one case → onset in the person they infect</td></tr>
+      </tbody></table></div>
+    </div>
+    <div class="panel">
+      <h3>Spread terms</h3>
+      <div class="tbl"><table><tbody>
+        <tr><td>R0 (basic)</td><td>Average new cases from one case in a fully susceptible population. &gt; 1 grows, &lt; 1 dies out</td></tr>
+        <tr><td>R (effective)</td><td>Same, in a mixed population. &gt; 1 rising · = 1 endemic · &lt; 1 falling</td></tr>
+        <tr><td>Herd immunity</td><td>Enough people immune that the pathogen can't reach the susceptible few. Doesn't guarantee personal protection</td></tr>
+        <tr><td>Levels</td><td>Sporadic → endemic (usual level) → epidemic or outbreak (more than expected) → pandemic (many countries)</td></tr>
+      </tbody></table></div>
+    </div>
+  </div>
+
+  <div class="steps k-amber" style="--n:5;margin-top:4px">
+    <div><b>Verify the outbreak</b>More cases than expected? Reportable disease? Clinicians and labs must report by law</div>
+    <div><b>Confirm the diagnosis</b>Lab results</div>
+    <div><b>Assemble the team</b>Physicians, nurses, inspectors, epidemiologists, communications</div>
+    <div><b>Define and find cases</b>Case definition (clinical + lab); line list updated daily</div>
+    <div><b>Orient the data</b>Person, place (maps), time (epidemic curve)</div>
+    <div><b>Generate hypotheses</b>Source and exposure; common source vs propagated</div>
+    <div><b>Test hypotheses</b>Analytic studies, lab matching</div>
+    <div><b>Control and prevent</b>Isolation, quarantine, enhanced precautions, cleaning, PEP, vector control</div>
+    <div><b>Communicate</b>Public, staff, health unit</div>
+    <div><b>Debrief the team</b>Fix root causes</div>
+  </div>
+
+  <div class="trunk" style="margin-top:8px">
+    <div class="test"><div class="tag">Read the epidemic curve</div><b>What shape is it?</b></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true" style="--fl:25%"></div>
+    <div class="cols" style="--n:2">
+      <div class="col"><div class="head"><h3>One sharp peak within one incubation period</h3></div>
+        <div class="dx"><h4>Common source</h4><dl><dt>Types</dt><dd>Point (one meal), continuous (ongoing contaminated water), intermittent</dd><dt>Act</dt><dd>Find and remove the source</dd></dl></div></div>
+      <div class="col"><div class="head"><h3>Successive waves over more than one incubation period</h3></div>
+        <div class="dx"><h4>Propagated (person to person)</h4><dl><dt>Example</dt><dd>Measles, influenza in a long-term care home</dd><dt>Act</dt><dd>Isolate cases, quarantine contacts, vaccinate, PEP</dd></dl></div></div>
+    </div>
+  </div>
+
+  <div class="refs">
+    <div class="panel">
+      <h3>Isolation vs quarantine</h3>
+      <div class="tbl"><table><tbody>
+        <tr><td>Isolation</td><td>Separates people who are <b>sick</b> and contagious</td></tr>
+        <tr><td>Quarantine</td><td>Restricts people who were <b>exposed</b>, to see if they get sick</td></tr>
+      </tbody></table></div>
+      <p class="note">LHSC alert levels: 1 = suspected (gaps fixed early) · 2 = outbreak declared (health unit notified, admissions stopped, sick staff home).</p>
+    </div>
+    <div class="panel">
+      <h3>Prophylaxis before and after exposure</h3>
+      <div class="tbl"><table><tbody>
+        <tr><td>Pre-exposure (PrEP)</td><td>Routine vaccines, palivizumab for high-risk infants (RSV), HIV PrEP, malaria prophylaxis for travel</td></tr>
+        <tr><td>Post-exposure (PEP)</td><td>Oseltamivir for influenza contacts, vaccine or immune globulin (IVIG) for contacts, rabies vaccine + immune globulin, HIV PEP</td></tr>
+      </tbody></table></div>
+      <p class="note">Hospital infections: 1 in 31 inpatients on any day; 35–55% preventable (most for central line infections and catheter UTIs); about 8,000 Canadian deaths a year.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3. VACCINES ================= -->
+<section id="vaccines" class="chart k-purple" aria-label="Vaccines">
+  <div class="chart-head"><span class="num">Chart 3</span><h2>Vaccines: safety, reactions and hesitancy</h2>
+    <p>An adverse event following immunisation (AEFI) is any unwanted health event within 6 weeks of a vaccine, whether or not the vaccine caused it. Sort it by timing and features, treat it, and report it.</p></div>
+
+  <div class="trunk">
+    <div class="test"><div class="tag">Assess</div><b>Symptoms after a vaccine: when did they start, and what are they?</b></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true" style="--fl:12.5%"></div>
+    <div class="cols" style="--n:4">
+      <div class="col"><div class="head"><h3>Minutes: skin + breathing or BP</h3></div>
+        <div class="dx"><h4>Anaphylaxis</h4><dl><dt>Do</dt><dd>IM epinephrine immediately, then everything else</dd><dt>Cause</dt><dd>Allergy to a component (e.g. PEG in mRNA vaccines)</dd></dl><span class="alert">Why everyone waits 15 minutes after a vaccine</span>
+        <p class="note"><a class="jump k-pink" href="#allergy">Anaphylaxis treatment ↓</a></p></div></div>
+      <div class="col"><div class="head"><h3>Minutes: faint, tingling, anxiety</h3></div>
+        <div class="dx"><h4>Process-related reaction</h4><dl><dt>Examples</dt><dd>Syncope, hyperventilation. Also errors (e.g. contaminated vial → abscess)</dd><dt>Do</dt><dd>Lie down, reassure; vaccinate seated next time</dd></dl></div></div>
+      <div class="col"><div class="head"><h3>Hours to 2 days: mild</h3></div>
+        <div class="dx"><h4>Expected reaction</h4><dl><dt>Examples</dt><dd>Sore arm, fever, fatigue, headache, myalgia, chills</dd><dt>Do</dt><dd>Reassure; not a reason to stop vaccinating</dd></dl></div></div>
+      <div class="col"><div class="head"><h3>Days to weeks: specific syndrome</h3></div>
+        <div class="dx"><h4>Known rare AEFI</h4><dl><dt>Do</dt><dd>Investigate, treat, report. Check whether it's coincidental (e.g. a broken wrist, UTI)</dd></dl></div></div>
+    </div>
+  </div>
+
+  <div class="refs">
+    <div class="panel wide">
+      <h3>Rare adverse events worth knowing</h3>
+      <div class="tbl"><table>
+        <thead><tr><th>Vaccine (type)</th><th>Event</th><th>Rate</th></tr></thead>
+        <tbody>
+          <tr><td>Rotavirus (live)</td><td>Intussusception</td><td class="n">1–2 / 100,000</td></tr>
+          <tr><td>MMR (live)</td><td>Febrile seizure (7–10 days after; fever or rash ~1 week after is common)</td><td class="n">3–9 / 10,000</td></tr>
+          <tr><td>MMR (live)</td><td>Thrombocytopenia</td><td class="n">2–3 / 100,000</td></tr>
+          <tr><td>Whole-cell pertussis (inactivated)</td><td>Prolonged crying or seizures; hypotonic hyporesponsive episode</td><td class="n">&lt; 1 / 100</td></tr>
+          <tr><td>mRNA COVID (Pfizer, Moderna)</td><td>Myocarditis or pericarditis: young males, within 2 weeks of dose 2, mostly resolves</td><td class="n">&lt; 10–70 / million</td></tr>
+          <tr><td>Adenoviral vector (AstraZeneca, J&amp;J)</td><td>Thrombosis with thrombocytopenia (TTS), capillary leak, Guillain-Barré</td><td class="n">&lt; 10 / million</td></tr>
+          <tr><td>Tetanus, hepatitis B</td><td>Anaphylaxis</td><td class="n">~1 / million</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div class="panel">
+      <h3>Contraindication or precaution?</h3>
+      <div class="tbl"><table><tbody>
+        <tr><td>Contraindication (don't give)</td><td>Anaphylaxis to that vaccine or a component · encephalopathy after pertussis vaccine</td></tr>
+        <tr><td>Precaution (weigh it)</td><td>Moderate–severe acute illness · big limb swelling or high fever after a past dose · GBS within 6 weeks of a flu shot · live vaccines in pregnancy or immunocompromise</td></tr>
+      </tbody></table></div>
+    </div>
+    <div class="panel">
+      <h3>Reporting chain</h3>
+      <div class="flow v">
+        <div><b>Provider</b>AEFI report is mandatory for immunisers (Ontario HPPA s.38)</div>
+        <div><b>Public health unit</b>Reviews; advises on future doses</div>
+        <div><b>Province → PHAC</b>Canadian AEFI Surveillance System</div>
+        <div><b>WHO</b>International drug monitoring</div>
+      </div>
+      <p class="note">IMPACT = active surveillance at children's hospitals. Manufacturers report serious events to Health Canada. VISP compensates serious, permanent vaccine injury (vaccines from Dec 8, 2020).</p>
+    </div>
+    <div class="panel wide">
+      <h3>Counselling a hesitant patient or parent</h3>
+      <div class="steps k-purple" style="--n:5">
+        <div><b>Prepare</b>Review immunisation history, risks, barriers, language needs; bring handouts and numbers</div>
+        <div><b>Presume</b>Presumptive approach: "Today she's due for…"</div>
+        <div><b>Explore</b>Motivational interviewing: ask what worries them (distrust, fear of harm, low perceived risk, misinformation)</div>
+        <div><b>Explain</b>Plain language; disease risk vs vaccine risk; how vaccines train immunity; address needle pain</div>
+        <div><b>Keep the door open</b>Don't dismiss refusers from your practice. Most hesitant parents under-vaccinate rather than refuse (3% refuse)</div>
+      </div>
+      <p class="note">A clinician's recommendation is one of the strongest influences on the decision. Approval path: preclinical → phase I (10s, safety) → II (100s, dose) → III (10,000s, efficacy) → Health Canada review → ongoing monitoring.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 4. IMMUNOCOMPROMISED ================= -->
+<section id="immunocompromised" class="chart k-blue" aria-label="Immunocompromise">
+  <div class="chart-head"><span class="num">Chart 4</span><h2>Immunocompromise: which arm is broken?</h2>
+    <p>The pattern of infection tells you which part of immunity has failed. Primary (inherited) defects are rare; secondary causes (drugs, HIV, cancer, transplant) are what you'll see most.</p></div>
+
+  <div class="trunk">
+    <div class="test"><div class="tag">Suspect</div><b>Infections that are too frequent, too severe, too unusual, or don't clear</b><span>Children: ≥ 4 ear infections or ≥ 2 pneumonias a year, ≥ 2 months of antibiotics without effect, failure to thrive, deep abscesses, persistent thrush, family history · adults: ≥ 2 ear or sinus infections a year, recurring pneumonia, chronic diarrhea with weight loss</span></div>
+    <div class="vline"></div>
+    <div class="test"><div class="tag">Ask</div><b>Which bugs, and at what age?</b></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true" style="--fl:12.5%"></div>
+    <div class="cols" style="--n:4">
+      <div class="col"><div class="head"><h3>Phagocytes</h3><p>Abscesses; catalase + bugs and fungi</p></div>
+        <div class="dx"><h4>Chronic granulomatous disease</h4><dl>
+          <dt>Defect</dt><dd>NADPH oxidase: phagocytes eat bacteria but can't kill them</dd>
+          <dt>Bugs</dt><dd>S. aureus, Serratia, Klebsiella, Pseudomonas, Nocardia, Aspergillus, Candida</dd>
+          <dt>Clues</dt><dd>Infancy or childhood; deep abscesses, granulomas, poor wound healing</dd>
+          <dt>Test</dt><dd>Dihydrorhodamine (DHR) 123 assay</dd>
+        </dl></div></div>
+      <div class="col"><div class="head"><h3>Complement</h3><p>Neisseria</p></div>
+        <div class="dx"><h4>Complement deficiency</h4><dl>
+          <dt>Terminal (C5–C9)</dt><dd>No MAC → recurrent invasive Neisseria (meningococcus). C9 most common</dd>
+          <dt>C3</dt><dd>No opsonisation → encapsulated bacteria</dd>
+          <dt>Early (C1, C2, C4)</dt><dd>Milder infections; autoimmunity (lupus)</dd>
+          <dt>Age</dt><dd>Any</dd>
+        </dl></div></div>
+      <div class="col"><div class="head"><h3>T cells</h3><p>First 6 months; opportunists</p></div>
+        <div class="dx"><h4>SCID (most severe)</h4><dl>
+          <dt>Bugs</dt><dd>PJP, CMV, EBV, VZV, Candida, mycobacteria (BCG spreads)</dd>
+          <dt>Clues</dt><dd>Failure to thrive, thrush, diarrhea, rash, GVHD from maternal cells</dd>
+          <dt>Test</dt><dd>Newborn screen: low or absent TRECs</dd>
+          <dt>Treat</dt><dd>Bone marrow transplant, or death is likely. No live vaccines</dd>
+        </dl></div></div>
+      <div class="col"><div class="head"><h3>B cells (antibody)</h3><p>After 6 months; encapsulated bugs</p></div>
+        <div class="dx"><h4>Humoral deficiency</h4><dl>
+          <dt>Why 6 months</dt><dd>Maternal IgG has worn off</dd>
+          <dt>Bugs</dt><dd>S. pneumoniae, H. influenzae (sinopulmonary); Giardia; enterovirus</dd>
+          <dt>Selective IgA</dt><dd>Most common (1 in 400); usually no symptoms</dd>
+          <dt>CVID</dt><dd>Most common symptomatic one; IgG replacement (IV monthly or SC weekly)</dd>
+        </dl></div></div>
+    </div>
+  </div>
+
+  <div class="trunk" style="margin-top:14px">
+    <div class="test"><div class="tag">Most common in practice</div><b>Secondary immunocompromise with fever</b><span>Same differential as anyone + opportunistic infections + context. Fever may be blunted (steroids; anakinra, tocilizumab, infliximab block cytokines). Immune deficiency changes over time</span></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true"></div>
+    <div class="cols">
+      <div class="col"><div class="head"><h3>HIV</h3><p>CD4 count sets the risk</p></div>
+        <div class="dx"><div class="tbl"><table><tbody>
+          <tr><td>&gt; 500</td><td>Like everyone else, plus TB</td></tr>
+          <tr><td>&lt; 200</td><td>PJP</td></tr>
+          <tr><td>&lt; 100</td><td>CMV reactivation, cryptococcus</td></tr>
+          <tr><td>&lt; 50</td><td>Disseminated MAC, CMV retinitis, lymphoma</td></tr>
+        </tbody></table></div><p class="note">Course: acute illness ~1 month → ~8 years latent (CD4 falls) → AIDS (opportunistic infections, Kaposi sarcoma).</p></div></div>
+      <div class="col"><div class="head"><h3>Transplant and chemo</h3><p>Timing matters</p></div>
+        <div class="dx"><h4>Allogeneic stem cell transplant</h4><dl>
+          <dt>Early</dt><dd>Neutropenia → bacteria, Candida, Aspergillus</dd>
+          <dt>Weeks</dt><dd>NK cells and monocytes recover</dd>
+          <dt>Late</dt><dd>CD4 T cells take months to years → CMV, PJP, VZV</dd>
+        </dl><span class="alert">Neutropenia + fever = febrile neutropenia emergency</span></div></div>
+      <div class="col"><div class="head"><h3>Other conditions</h3></div>
+        <div class="dx"><dl>
+          <dt>Steroids</dt><dd>PJP, cryptococcus, fungi</dd>
+          <dt>Anti-TNF</dt><dd>TB reactivation (screen first)</dd>
+          <dt>Diabetes</dt><dd>↓ neutrophil chemotaxis and killing; ↓ C4; mucormycosis in ketoacidosis</dd>
+          <dt>Kidney failure</dt><dd>Uremia impairs APC co-stimulation (poor hepatitis B vaccine response)</dd>
+          <dt>Asplenia</dt><dd>Encapsulated bacteria</dd>
+          <dt>Also</dt><dd>Cancer, malnutrition, prematurity, old age</dd>
+        </dl></div></div>
+    </div>
+  </div>
+
+  <div class="refs">
+    <div class="panel wide">
+      <h3>The five opportunistic infections</h3>
+      <div class="tbl"><table>
+        <thead><tr><th></th><th>TB</th><th>MAC</th><th>CMV</th><th>Cryptococcus</th><th>PJP</th></tr></thead>
+        <tbody>
+          <tr><td>Spread</td><td>Airborne</td><td>Water (hot tubs); not person to person</td><td>Body fluids, pregnancy</td><td>Inhaled (bird droppings, trees)</td><td>Airborne</td></tr>
+          <tr><td>Risk</td><td>Born abroad, Indigenous communities, incarceration, HIV, immunosuppression</td><td>HIV CD4 &lt; 50; COPD, CF, bronchiectasis</td><td>HIV CD4 &lt; 100; transplant</td><td>HIV, steroids, transplant</td><td>HIV CD4 &lt; 200; long-term steroids</td></tr>
+          <tr><td>Disease</td><td>Cough &gt; 3 weeks, hemoptysis, weight loss</td><td>Lung disease; disseminated in AIDS</td><td>Retinitis, colitis, pneumonia</td><td>Meningitis, lung nodules</td><td>Pneumonia, hypoxemia</td></tr>
+          <tr><td>Test</td><td>3 sputa (AFB stain, culture, PCR), CXR</td><td>Culture, imaging</td><td>Serology; CMV PCR to monitor</td><td>Cryptococcal antigen; serial LPs</td><td>↑ LDH, ground glass on CT, silver stain</td></tr>
+          <tr><td>Treat</td><td>RIPE: rifampin, isoniazid, pyrazinamide, ethambutol</td><td>Azithromycin + rifampin + ethambutol</td><td>Ganciclovir, valganciclovir; letermovir prophylaxis</td><td>Amphotericin B + flucytosine → fluconazole</td><td>TMP-SMX (+ steroids if severe)</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div class="panel wide">
+      <h3>Important fungi</h3>
+      <div class="tbl"><table>
+        <thead><tr><th>Fungus</th><th>Who gets it</th><th>Disease</th><th>Treat</th></tr></thead>
+        <tbody>
+          <tr><td>Candida</td><td>Anyone (superficial); lines, ICU, neutropenia (invasive)</td><td>Thrush, vaginitis, diaper rash (satellite lesions); candidemia, endophthalmitis</td><td>Fluconazole; caspofungin if invasive</td></tr>
+          <tr><td>Aspergillus</td><td>Prolonged neutropenia, transplant, high-dose steroids, CGD</td><td>Allergic (ABPA), fungus ball, invasive pulmonary. Galactomannan test</td><td>Voriconazole</td></tr>
+          <tr><td>Mucor, Rhizopus</td><td>Diabetic ketoacidosis, transplant</td><td>Rhinocerebral (sinus, eye) necrosis</td><td>Amphotericin B + surgery</td></tr>
+          <tr><td>Dimorphic (Histoplasma, Blastomyces, Coccidioides)</td><td>Soil exposure; worse if immunocompromised</td><td>Pneumonia; dissemination</td><td>Itraconazole (mild), amphotericin B (severe). Warn the lab</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div class="panel wide">
+      <h3>First-line immune tests</h3>
+      <div class="tbl"><table><tbody>
+        <tr><td>Everyone</td><td>CBC with differential (neutrophil and lymphocyte counts), HIV test</td></tr>
+        <tr><td>Antibody</td><td>IgG, IgA, IgM levels; vaccine titres (can they respond?)</td></tr>
+        <tr><td>T cells</td><td>Lymphocyte subsets by flow cytometry (CD3, CD4, CD8, CD19, NK); TRECs in newborns</td></tr>
+        <tr><td>Phagocytes</td><td>DHR 123 (oxidative burst)</td></tr>
+        <tr><td>Complement</td><td>CH50 (classical), AH50 (alternate)</td></tr>
+      </tbody></table></div>
+      <p class="note">Prevention: vaccinate before starting immunosuppression; avoid live vaccines once immunosuppressed; prophylaxis (TMP-SMX for PJP) when there's no vaccine.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5. ALLERGY ================= -->
+<section id="allergy" class="chart k-pink" aria-label="Allergy">
+  <div class="chart-head"><span class="num">Chart 5</span><h2>Hypersensitivity, allergy and anaphylaxis</h2>
+    <p>Hypersensitivity is an overreaction to something harmless. Gell and Coombs sort it by what does the damage. Most allergy is type I, and the history is the best allergy test.</p></div>
+
+  <div class="trunk">
+    <div class="test"><div class="tag">Ask</div><b>What is causing the damage, and how fast?</b></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true" style="--fl:12.5%"></div>
+    <div class="cols" style="--n:4">
+      <div class="col"><div class="head"><h3>Type I</h3><p>Minutes · IgE</p></div><div class="dx"><h4>Immediate</h4><dl><dt>How</dt><dd>Allergen cross-links IgE on mast cells → histamine</dd><dt>Examples</dt><dd>Anaphylaxis, hives, allergic rhinitis, asthma, food and venom allergy, immediate penicillin allergy</dd></dl></div></div>
+      <div class="col"><div class="head"><h3>Type II</h3><p>IgG/IgM on cells</p></div><div class="dx"><h4>Cytotoxic</h4><dl><dt>How</dt><dd>Antibody binds a cell or receptor → complement, phagocytosis, or blocked signalling</dd><dt>Examples</dt><dd>Drug-induced hemolytic anemia or cytopenia; AIHA, Graves', myasthenia</dd></dl></div></div>
+      <div class="col"><div class="head"><h3>Type III</h3><p>Immune complexes</p></div><div class="dx"><h4>Complex deposition</h4><dl><dt>How</dt><dd>Antigen–antibody complexes lodge in vessel walls → complement, neutrophils</dd><dt>Examples</dt><dd>Serum sickness (fever, rash, joint pain), lupus, post-strep GN</dd></dl></div></div>
+      <div class="col"><div class="head"><h3>Type IV</h3><p>Days · T cells</p></div><div class="dx"><h4>Delayed</h4><dl><dt>How</dt><dd>CD4 cells activate macrophages; CD8 cells kill directly</dd><dt>Examples</dt><dd>Contact dermatitis, morbilliform drug rash, SJS/TEN, TB skin test</dd></dl></div></div>
+    </div>
+  </div>
+
+  <div class="trunk" style="margin-top:14px">
+    <div class="test"><div class="tag">Emergency</div><b>Is this anaphylaxis? Any one of three</b><span>1. Sudden skin or mucosal signs (hives, flushing, swollen lips) + breathing trouble or low BP · 2. Two or more of skin, breathing, low BP or GI symptoms after a likely allergen · 3. Low BP after a known allergen (adults: SBP &lt; 90 or &gt; 30% drop)</span></div>
+    <div class="vline"></div>
+  </div>
+  <div class="flow">
+    <div><b>Remove the trigger</b>Stop the infusion, etc.</div><i aria-hidden="true">→</i>
+    <div style="border-color:var(--warn);background:var(--warn-bg);color:var(--warn)"><b>IM epinephrine 1:1000 (1 mg/mL) first</b>&gt; 30 kg: 0.3 mg (max 0.5 mg) · &lt; 30 kg: 0.01 mL/kg (max 0.3 mg) · repeat every 5–15 min</div><i aria-hidden="true">→</i>
+    <div><b>Then</b>Oxygen, IV fluids, antihistamine, salbutamol, steroids</div>
+  </div>
+  <p class="note" style="margin:0">Arrest can come fast: ~5 min after an iatrogenic trigger, 15 min after a sting, 30 min after food. EpiPen: blue to the sky, orange to the thigh.</p>
+
+  <div class="trunk" style="margin-top:14px">
+    <div class="test"><div class="tag">Diagnosing allergy</div><b>History first (the best allergy test)</b><span>What, when, how fast, what happened, what treatment worked · a test only means something next to the pre-test probability (LR+ = Sn / (1 − Sp); LR− = (1 − Sn) / Sp)</span></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true"></div>
+    <div class="cols">
+      <div class="col"><div class="head"><h3>Skin prick test</h3></div><div class="dx"><dl><dt>For</dt><dd>Foods, environmental allergens, immediate penicillin allergy</dd><dt>Controls</dt><dd>Histamine (+), saline (−)</dd><dt>Positive</dt><dd>Wheal ≥ 3 mm larger than saline</dd><dt>Errors</dt><dd>Tests &lt; 2 cm apart, bleeding (false +); shallow prick (false −)</dd></dl></div></div>
+      <div class="col"><div class="head"><h3>Intradermal or blood test</h3></div><div class="dx"><dl><dt>Intradermal</dt><dd>Drugs and venom; more sensitive, more false positives</dd><dt>Serum IgE (RAST)</dt><dd>When skin testing isn't possible; component testing pinpoints the protein</dd><dt>Cross-reactivity</dt><dd>Needs ~70% protein similarity (birch pollen → itchy mouth with almond)</dd></dl></div></div>
+      <div class="col"><div class="head"><h3>Oral challenge</h3><p>Gold standard</p></div><div class="dx"><dl><dt>Food</dt><dd>5–7 steps every 15–30 min up to a full serving</dd><dt>Drug</dt><dd>Single dose, or 10% then 90%</dd><dt>Caution</dt><dd>High risk: in hospital, IV access; β-blockers blunt epinephrine; avoid in pregnancy</dd></dl></div></div>
+    </div>
+  </div>
+
+  <div class="refs">
+    <div class="panel wide">
+      <h3>The four common allergies</h3>
+      <div class="tbl"><table>
+        <thead><tr><th></th><th>Allergic rhinitis</th><th>Food</th><th>Drug</th><th>Venom</th></tr></thead>
+        <tbody>
+          <tr><td>Clue</td><td>Itch (key feature), sneeze, watery eyes; seasonal (pollen) or year-round (mites, pets)</td><td>Peanut, tree nut, milk, egg, wheat, soy, fish; usually &lt; 1 h</td><td>72% are penicillin; 90% turn out not allergic</td><td>Yellowjacket, honeybee, wasp, fire ant</td></tr>
+          <tr><td>Treat</td><td>Avoid allergen; 2nd-generation antihistamine (cetirizine, loratadine); nasal steroid; immunotherapy. Avoid decongestant sprays</td><td>Avoid; EpiPen; oral immunotherapy; baked milk and egg</td><td>Avoid if type I or IV; test or challenge to remove false labels</td><td>Systemic reactions only: EpiPen + venom immunotherapy</td></tr>
+          <tr><td>Outlook</td><td>Onset usually &lt; 30</td><td>Milk and egg often outgrown; little else is</td><td>Immediate reactions fade (80% gone after 10 years); delayed reactions last for life</td><td>Large local reaction (&gt; 10 cm) isn't a reason for EpiPen</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">Prevention: introduce allergenic foods early, at 4–6 months (LEAP and EAT trials). Eating builds tolerance; contact through broken skin sensitises (don't rub foods on eczema). Hygiene hypothesis: fewer early infections → Th2-leaning immunity → more allergy.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 6. AUTOIMMUNITY ================= -->
+<section id="autoimmunity" class="chart k-coral" aria-label="Autoimmunity">
+  <div class="chart-head"><span class="num">Chart 6</span><h2>Autoimmunity</h2>
+    <p>Autoimmunity is a failure of tolerance. Self-reactive lymphocytes are normally deleted centrally or controlled peripherally; when that fails, the immune system attacks one organ or the whole body.</p></div>
+
+  <div class="flow">
+    <div><b>Central tolerance</b>Thymus and marrow delete strongly self-reactive T and B cells</div><i aria-hidden="true">→</i>
+    <div><b>Peripheral tolerance</b>Ignorance (hidden antigen) · anergy (no CD28:B7 second signal) · deletion (Fas–Fas ligand) · Tregs (IL-10, TGF-β)</div><i aria-hidden="true">→</i>
+    <div><b>Tolerance breaks</b>Genes (HLA class II) + environment (infection, smoking, toxins)</div><i aria-hidden="true">→</i>
+    <div><b>Autoimmune disease</b>~1 in 30 people, more women, ~100 diseases</div>
+  </div>
+
+  <div class="trunk" style="margin-top:8px">
+    <div class="test"><div class="tag">Ask</div><b>How did tolerance break?</b></div>
+    <div class="vline"></div>
+  </div>
+  <div>
+    <div class="fork" aria-hidden="true" style="--fl:12.5%"></div>
+    <div class="cols" style="--n:4">
+      <div class="col"><div class="head"><h3>Infection</h3></div><div class="dx"><dl><dt>Mimicry</dt><dd>Microbe looks like self: GAS M-protein → rheumatic fever; P. gingivalis → RA</dd><dt>Superantigens</dt><dd>Activate T cells non-specifically</dd><dt>Release</dt><dd>Infected cells spill hidden self-antigens</dd></dl></div></div>
+      <div class="col"><div class="head"><h3>Hidden antigen exposed</h3></div><div class="dx"><dl><dt>How</dt><dd>Injury releases sequestered antigen to ignorant T cells</dd><dt>Example</dt><dd>Uveitis after eye trauma</dd></dl></div></div>
+      <div class="col"><div class="head"><h3>Self modified</h3></div><div class="dx"><dl><dt>How</dt><dd>Drugs or microbes change self-proteins (citrullination, nitration)</dd><dt>Example</dt><dd>Citrullinated proteins in RA</dd></dl></div></div>
+      <div class="col"><div class="head"><h3>Regulation fails</h3></div><div class="dx"><dl><dt>How</dt><dd>Activation (CD28) outweighs inhibition (CTLA-4); few or faulty Tregs; Fas defects stop deletion</dd><dt>Examples</dt><dd>MS, type 1 diabetes, IBD, lupus</dd></dl></div></div>
+    </div>
+  </div>
+
+  <div class="refs">
+    <div class="panel">
+      <h3>Classify it two ways</h3>
+      <div class="tbl"><table><tbody>
+        <tr><td>Organ-specific</td><td>MS (CNS), Graves' (thyroid), myasthenia gravis, type 1 diabetes</td></tr>
+        <tr><td>Systemic</td><td>SLE, rheumatoid arthritis</td></tr>
+        <tr><td>Antibody-mediated</td><td>AIHA (RBC), Graves' (TSH receptor), myasthenia (ACh receptor), SLE (dsDNA)</td></tr>
+        <tr><td>T cell-mediated</td><td>MS (myelin), type 1 diabetes (β cells)</td></tr>
+        <tr><td>Mixed</td><td>Rheumatoid arthritis</td></tr>
+      </tbody></table></div>
+    </div>
+    <div class="panel">
+      <h3>Worked example: rheumatoid arthritis</h3>
+      <div class="flow v">
+        <div><b>Genes</b>HLA-DRB1 "shared epitope" binds citrullinated self-proteins tightly</div>
+        <div><b>Environment</b>Smoking and gum disease (P. gingivalis) citrullinate proteins</div>
+        <div><b>Response</b>Anti-citrullinated protein antibodies (ACPA)</div>
+        <div><b>Disease</b>1% of people, 3× more women</div>
+      </div>
+      <p class="note">Workup: clinical suspicion, then autoantibodies, imaging, biopsy. Treat by replacing what's lost (levothyroxine, insulin) or suppressing immunity (e.g. rituximab).</p>
+    </div>
+  </div>
+</section>
+
+<div class="fix">
+  <h3>Notes on sources</h3>
+  <ul>
+    <li><b>Immune lab tests:</b> the "Understanding immunology lab test results" lecture has no written notes. The first-line test panel is the standard approach named in your learning objectives.</li>
+    <li><b>PrEP and PEP examples</b> beyond those in the notes (HIV PrEP and PEP, rabies, malaria) are standard examples for learning objective 5.7.</li>
+    <li><b>IMPACT</b> is active surveillance. One practice question in the vaccine lecture calls it passive.</li>
+  </ul>
+</div>
+
+<footer>Built from the Schulich FoM block 4 notes, the class Anki deck and the week 13–15 learning objectives. Check doses and thresholds against your lecture slides.</footer>
+</div>
+
+</body></html>
