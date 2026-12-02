@@ -7,10 +7,10 @@ const Header = HeaderConstructor()
 // Top navigation: one link per block. Paths are relative to the site root,
 // so links work at any address (GitHub Pages subpath, a custom domain, or localhost).
 const NAV: [string, string, number][] = [
-  ["Block 1", "fom/block-1/", 1],
-  ["Block 2", "fom/block-2/", 2],
-  ["Block 3", "fom/block-3/", 3],
-  ["Block 4", "fom/block-4/", 4],
+  ["Early life and foundations", "fom/block-1/", 1],
+  ["Screening, cancer, aging and prescribing", "fom/block-2/", 2],
+  ["Hematology", "fom/block-3/", 3],
+  ["Infection and immunity", "fom/block-4/", 4],
 ]
 
 // The Flagged tab shows how many questions are flagged. Quizzes write the list to
@@ -38,7 +38,8 @@ export const DifferentialFrame: PageFrame = {
     const year = new Date().getFullYear()
     const root = pathToRoot(componentData.fileData.slug!)
     const [First, ...rest] = header
-    const current = activeTab(componentData.fileData.slug ?? "")
+    const slug = componentData.fileData.slug ?? ""
+    const current = activeTab(slug)
     return (
       <>
         <link
@@ -51,12 +52,22 @@ export const DifferentialFrame: PageFrame = {
               {First && <First {...componentData} />}
               <nav class="site-nav" aria-label="Main">
                 <ul>
-                  {NAV.map(([, path, b]) => (
+                  <li>
+                    <a
+                      href={`${root}/`}
+                      class={slug === "index" ? "home active" : "home"}
+                      aria-current={slug === "index" ? "page" : undefined}
+                    >
+                      Home
+                    </a>
+                  </li>
+                  {NAV.map(([name, path, b]) => (
                     <li>
                       <a
                         href={`${root}/${path}`}
                         data-b={b}
-                        aria-label={`Block ${b}`}
+                        aria-label={`Block ${b}: ${name}`}
+                        title={`Block ${b}: ${name}`}
                         class={path === current ? "active" : undefined}
                         aria-current={path === current ? "page" : undefined}
                       >

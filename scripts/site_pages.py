@@ -162,19 +162,66 @@ for b in BLOCKS:
             for f in d.glob("*.md"):
                 f.unlink()
 
+KICKER = {"quiz": "Question bank", "test": "Practice test", "flow": "Flowchart", "notes": "Lecture notes",
+          "summary": "Summary", "download": "Download"}
+GO = {"flow": "Open map", "notes": "Read notes", "summary": "Read summary", "download": "Download"}
+LEDE = {
+    "quiz": "One bank per week. Pick an answer to see the explanation. Progress saves in this browser.",
+    "test": "Mixed questions from the whole block, set out like the exam.",
+    "flow": "One-page workup maps. Start at the top and follow the findings down to the answer.",
+    "notes": "Lecture notes to read and review.",
+    "summary": "Short summaries of the block's sessions.",
+    "download": "Files to save to your device, such as Anki decks.",
+}
+
+
+def icon(kind):
+    """Small line icon for each kind of item."""
+    p = {
+        "quiz": '<path d="M4 6h10M4 12h10M4 18h10"/><path d="M17 5.5l1.5 1.5 3-3M17 11.5l1.5 1.5 3-3"/>',
+        "test": '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/>',
+        "flow": '<rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/>',
+        "notes": '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7M8 11h7"/>',
+        "summary": '<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/>',
+        "download": '<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>',
+    }[kind]
+    return (f'<svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" '
+            f'stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{p}</svg>')
+
+
+
 # ---------- wrapper pages: one slim line, then the quiz or flowchart ----------
+SECTION = dict(SECTIONS)
 for b, slug, title, aid, _unused, kind, blurb in ITEMS:
     if kind == "download":
         continue
     folder = FOM / f"block-{b}" / FOLDER[kind]
     folder.mkdir(parents=True, exist_ok=True)
     tag = {"quiz": "quiz", "test": "practice-test", "flow": "flowchart", "summary": "summary", "notes": "lecture-note"}[kind]
+    # What this is, and its neighbours in the same section of the block page.
+    sibs = by.get((b, kind), [])
+    i = next(j for j, x in enumerate(sibs) if x[0] == slug)
+    what = KICKER[kind] + (f" &middot; {qcount(slug)} questions" if kind in ("quiz", "test") else "")
+    nav = ""
+    if len(sibs) > 1:
+        def sib(j, rel, arrow):
+            if not 0 <= j < len(sibs):
+                return f'<span class="sib off" aria-hidden="true">{arrow}</span>'
+            s_, t_, _b = sibs[j]
+            nm = short_name(b, kind, s_, t_)
+            lab = "Previous" if rel == "prev" else "Next"
+            inner = f"{arrow}<span class=\"sib-t\">{e(nm)}</span>" if rel == "prev" else f"<span class=\"sib-t\">{e(nm)}</span>{arrow}"
+            return f'<a class="sib {rel}" href="{href(b, kind, s_)}" rel="{rel}" title="{lab}: {e(nm)}" aria-label="{lab}: {e(nm)}">{inner}</a>'
+        nav = (f'<span class="sibs">{sib(i - 1, "prev", "&lsaquo;")}'
+               f'<span class="pos">{i + 1} of {len(sibs)}</span>{sib(i + 1, "next", "&rsaquo;")}</span>')
     (folder / f"{slug}.md").write_text(
         fm(title, f"tags:\n  - block-{b}\n  - {tag}\ndescription: \"{blurb}\"\n")
-        + f'<p class="embed-bar"><a class="back" href="/fom/block-{b}/">Block {b}</a>'
-        + f'<span class="here">{e(title)}</span>'
-        + f'<a class="full" href="/static/pages/{slug}.html" target="_blank" rel="noopener">Open full screen</a></p>\n\n'
-        + f'<iframe class="embed-page" src="/static/pages/{slug}.html" title="{e(title)}"></iframe>\n'
+        + f'<div class="embed-bar" data-b="{b}"><a class="back" href="/fom/block-{b}/#{kind}" title="Back to Block {b}: {e(SECTION[kind])}">'
+        + f'&lsaquo; Block {b}<span class="back-sec"> / {e(SECTION[kind])}</span></a>'
+        + f'<span class="here-wrap"><span class="kind">{icon(kind)}{what}</span><span class="here">{e(title)}</span></span>'
+        + nav
+        + f'<a class="full" href="/static/pages/{slug}.html" target="_blank" rel="noopener" title="Open in a new tab without the site bar">Full screen</a></div>\n\n'
+        + f'<iframe class="embed-page" src="/static/pages/{slug}.html" title="{e(KICKER[kind])}: {e(title)}"></iframe>\n'
     )
 
 
@@ -182,18 +229,14 @@ for b, slug, title, aid, _unused, kind, blurb in ITEMS:
 (C / "flagged").mkdir(exist_ok=True)
 (C / "flagged" / "index.md").write_text(
     fm("Flagged", 'description: "Questions you flagged for review, plus any you reported as not in course content."\n')
-    + '<p class="embed-bar"><span class="here">Flagged questions</span>'
-    + '<a class="full" href="/static/pages/flagged.html" target="_blank" rel="noopener">Open full screen</a></p>\n\n'
+    + '<div class="embed-bar"><span class="here-wrap"><span class="kind">Your review list</span><span class="here">Flagged questions</span></span>'
+    + '<a class="full" href="/static/pages/flagged.html" target="_blank" rel="noopener" title="Open in a new tab without the site bar">Full screen</a></div>\n\n'
     + '<iframe class="embed-page" src="/static/pages/flagged.html" title="Flagged"></iframe>\n'
 )
 (C / "anki").mkdir(exist_ok=True)
 (C / "anki" / "index.md").write_text(moved("Flagged", "/flagged/"))
 
 # ---------- block pages ----------
-KICKER = {"quiz": "Question bank", "test": "Practice test", "flow": "Flowchart", "notes": "Lecture notes",
-          "summary": "Summary", "download": "Download"}
-
-
 def plural(n, one, many):
     return f"{n} {one if n == 1 else many}"
 
@@ -218,19 +261,19 @@ def ring(keys, label):
 
 def card(b, kind, slug, title, blurb):
     name, desc = short_name(b, kind, slug, title), topics(kind, blurb)
-    kick = KICKER[kind]
-    if kind == "quiz":
-        kick = f"Question bank &middot; {qcount(slug)} questions"
+    kick = icon(kind) + KICKER[kind]
+    if kind in ("quiz", "test"):
+        kick += f" &middot; {qcount(slug)} questions"
     if kind in ("flow", "summary", "notes"):
         return (f'<li><a class="card" data-b="{b}" href="{href(b, kind, slug)}"><span class="card-kicker">{kick}</span>'
                 f'<span class="card-title">{e(name)}</span><span class="card-desc">{e(desc)}</span>'
-                f'<span class="card-foot"><span class="set-go">Open</span></span></a></li>')
+                f'<span class="card-foot"><span class="set-go">{GO[kind]}</span></span></a></li>')
     if kind == "download":
         return (f'<li><a class="card" data-b="{b}" href="{href(b, kind, slug)}" download><span class="card-kicker">{kick}</span>'
                 f'<span class="card-title">{e(name)}</span><span class="card-desc">{e(blurb)}</span>'
                 f'<span class="card-foot"><span class="set-go">Download</span></span></a></li>')
     n = qcount(slug)
-    return (f'<li><a class="card" data-b="{b}" href="{href(b, kind, slug)}" data-quiz="{slug}"><span class="card-kicker">{kick if kind == "quiz" else kick + " &middot; " + str(n) + " questions"}</span>'
+    return (f'<li><a class="card" data-b="{b}" href="{href(b, kind, slug)}" data-quiz="{slug}"><span class="card-kicker">{kick}</span>'
             f'<span class="card-title">{e(name)}</span><span class="card-desc">{e(desc)}</span>'
             f'<span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">{n} questions</span></span>'
             f'<span class="set-go">Start</span></span></a></li>')
@@ -246,8 +289,12 @@ for b, (name, wk, about) in BLOCKS.items():
     acts = '<a id="resume" class="btn pri" hidden></a>'
     if first:
         acts += f'<a id="start" class="btn pri" href="{href(b, first_kind, first[0])}">Start {e(short_name(b, first_kind, first[0], first[1]))}</a>'
+    elif groups:
+        k0, _l, it0 = groups[0]
+        acts += f'<a id="start" class="btn pri" href="{href(b, k0, it0[0][0])}">Open {e(short_name(b, k0, it0[0][0], it0[0][1]))}</a>'
     if groups:
-        acts += f'<a class="btn" href="#{groups[0][0]}">Browse everything</a>'
+        total = sum(len(x[2]) for x in groups)
+        acts += f'<a class="btn" href="#{groups[0][0]}">See all {total} items</a>'
     body = (f'<section class="hero" data-b="{b}"><div>'
             f'<p class="crumb"><a class="crumb-link" href="/">Nexus</a><span class="sep">/</span>Foundations of Medicine &middot; {wk}</p>'
             f'<h1 class="hero-title">Block {b}: {e(name)}</h1>'
@@ -262,9 +309,10 @@ for b, (name, wk, about) in BLOCKS.items():
     body += "</section>\n\n"
     if len(groups) > 1:
         body += ('<nav class="jump" aria-label="Sections on this page">' + "".join(
-            f'<a class="chip" href="#{k}">{label}<span class="n">{len(items)}</span></a>' for k, label, items in groups) + "</nav>\n\n")
+            f'<a class="chip" href="#{k}">{icon(k)}{label}<span class="n">{len(items)}</span></a>' for k, label, items in groups) + "</nav>\n\n")
     for k, label, items in groups:
         body += (f'<section class="group" id="{k}"><h2 class="section-title">{label}<span class="n">{len(items)}</span></h2>\n'
+                 f'<p class="section-lede">{LEDE[k]}</p>\n'
                  '<ul class="cards">\n' + "\n".join(card(b, k, s_, t, bl) for s_, t, bl in items) + "\n</ul></section>\n\n")
     if not groups:
         body += '<p class="empty-note">Nothing here yet. Question banks and flowcharts for this block are on the way.</p>\n'
@@ -313,9 +361,9 @@ flow_tiles = []
 for b in BLOCKS:
     for slug, title, blurb in by.get((b, "flow"), []):
         flow_tiles.append(
-            f'<li><a class="card" data-b="{b}" href="{href(b, "flow", slug)}"><span class="card-kicker">Block {b} &middot; Flowchart</span>'
+            f'<li><a class="card" data-b="{b}" href="{href(b, "flow", slug)}"><span class="card-kicker">{icon("flow")}Block {b} &middot; Flowchart</span>'
             f'<span class="card-title">{e(title)}</span><span class="card-desc">{e(topics("flow", blurb))}</span>'
-            f'<span class="card-foot"><span class="set-go">Open</span></span></a></li>')
+            f'<span class="card-foot"><span class="set-go">Open map</span></span></a></li>')
 flow_html = ""
 if flow_tiles:
     flow_html = ('<section class="group" id="flowcharts"><h2 class="section-title">Flowcharts<span class="n">' + str(len(flow_tiles)) + '</span></h2>\n'
