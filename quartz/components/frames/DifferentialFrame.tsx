@@ -41,6 +41,10 @@ export const DifferentialFrame: PageFrame = {
     const current = activeTab(componentData.fileData.slug ?? "")
     return (
       <>
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&display=swap"
+        />
         <div class="center full-width differential">
           <div class="page-header">
             <Header {...componentData}>

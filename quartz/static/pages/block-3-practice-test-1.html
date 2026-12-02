@@ -2,23 +2,23 @@
 <title>Block 3 Practice Test 1</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Inter+Tight:wght@600;700;800&display=swap">
 <style>
 /* Nexus quiz page. Matches the site: neutral greys, one typeface, and the block's colour as --accent. */
 :root{
-  --bg:#f5f6f8;--paper:#ffffff;--ink:#15181d;--muted:#4d5560;--faint:#7b828d;--line:#e0e3e8;
-  --accent:#0b7a75;--soft:#eef0f3;
+  --bg:#faf9f6;--paper:#ffffff;--ink:#1b1e25;--muted:#5a606e;--faint:#8d929d;--line:#e5e1d6;
+  --accent:#0b8f6a;--soft:#f3f1eb;
   --ok:#1d7a46;--okw:#e7f4ec;--bad:#b42318;--badw:#fcecea;--tick:#dfe2e7;
-  --display:"Atkinson Hyperlegible Next","Segoe UI",system-ui,-apple-system,sans-serif;
+  --display:"Inter Tight","Atkinson Hyperlegible Next","Segoe UI",system-ui,-apple-system,sans-serif;
   --body:"Atkinson Hyperlegible Next","Segoe UI",system-ui,-apple-system,sans-serif;
-  --r:8px;
+  --r:12px;
 }
-:root[data-b="2"]{--accent:#4f46c8}:root[data-b="3"]{--accent:#a3246b}:root[data-b="4"]{--accent:#a35f08}
+:root[data-b="2"]{--accent:#4f46c8}:root[data-b="3"]{--accent:#b02a72}:root[data-b="4"]{--accent:#c2560c}
 :root[data-theme="dark"]{
-  --bg:#14161a;--paper:#1b1e24;--ink:#eceef2;--muted:#b3bac5;--faint:#8a919c;--line:#2d323b;
-  --accent:#45c2b8;--soft:#252930;
+  --bg:#0f1217;--paper:#171b23;--ink:#eceef3;--muted:#a4acbc;--faint:#6f7787;--line:#2c3241;
+  --accent:#3ed6a6;--soft:#1f2430;
   --ok:#5ccf8f;--okw:#13301f;--bad:#f2877c;--badw:#3a1c1a;--tick:#30353e;color-scheme:dark}
-:root[data-theme="dark"][data-b="2"]{--accent:#a49df6}:root[data-theme="dark"][data-b="3"]{--accent:#ef8ec0}:root[data-theme="dark"][data-b="4"]{--accent:#e3a548}
+:root[data-theme="dark"][data-b="2"]{--accent:#a49df6}:root[data-theme="dark"][data-b="3"]{--accent:#f08fc4}:root[data-theme="dark"][data-b="4"]{--accent:#ff9a5c}
 .btn:hover:not(:disabled){filter:brightness(.92)}
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
@@ -27,7 +27,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16p
 /* Header */
 header{display:flex;flex-direction:column;gap:10px}
 .context{margin:0;color:var(--faint);font-size:14px;font-weight:600}
-h1{font-family:var(--display);font-weight:700;font-size:clamp(28px,5vw,40px);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,5vw,40px);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
 .stats{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
 .stats b{color:var(--ink);font-weight:700}
 .bar{height:6px;border-radius:999px;background:var(--tick);overflow:hidden}
@@ -53,7 +53,7 @@ h1{font-family:var(--display);font-weight:700;font-size:clamp(28px,5vw,40px);lin
 .save.ok{color:var(--ok)}.save.bad{color:var(--bad)}
 
 /* Question card */
-.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:26px;display:flex;flex-direction:column;gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 1px 2px rgba(27,30,37,.04),0 4px 14px rgba(27,30,37,.05);padding:26px;display:flex;flex-direction:column;gap:18px}
 .chead{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .tag{font-size:13px;font-weight:700;color:var(--accent);background:var(--soft);padding:3px 9px;border-radius:4px}
 .chead-r{display:flex;align-items:center;gap:12px}

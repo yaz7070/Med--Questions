@@ -16,29 +16,29 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Atkinson Hyperlegible Next
+      header: Inter Tight
       body: Atkinson Hyperlegible Next
       code: JetBrains Mono
     colors:
       lightMode:
-        light: "#f5f6f8"
-        lightgray: "#e0e3e8"
-        gray: "#8a919c"
-        darkgray: "#4d5560"
-        dark: "#15181d"
-        secondary: "#0b7a75"
-        tertiary: "#075d59"
-        highlight: rgba(21, 24, 29, 0.05)
+        light: "#faf9f6"
+        lightgray: "#e5e1d6"
+        gray: "#8d929d"
+        darkgray: "#5a606e"
+        dark: "#1b1e25"
+        secondary: "#2f62d6"
+        tertiary: "#2449a8"
+        highlight: rgba(27, 30, 37, 0.05)
         textHighlight: "#ffe08a99"
       darkMode:
-        light: "#14161a"
-        lightgray: "#2d323b"
-        gray: "#6f7783"
-        darkgray: "#b3bac5"
-        dark: "#eceef2"
-        secondary: "#45c2b8"
-        tertiary: "#7fd9d1"
-        highlight: rgba(236, 238, 242, 0.06)
+        light: "#0f1217"
+        lightgray: "#2c3241"
+        gray: "#6f7787"
+        darkgray: "#a4acbc"
+        dark: "#eceef3"
+        secondary: "#7aa2ff"
+        tertiary: "#a7c0ff"
+        highlight: rgba(236, 238, 243, 0.06)
         textHighlight: "#b3940088"
 plugins:
   - source: "@quartz-community/created-modified-date"
@@ -109,7 +109,7 @@ plugins:
     enabled: false
     order: 92
   - source: "@quartz-community/quartz-fonts"
-    enabled: true
+    enabled: false
   - source: "@quartz-themes/core"
     enabled: false
     options:

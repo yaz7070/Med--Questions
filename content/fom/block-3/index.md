@@ -5,36 +5,36 @@ tags:
 description: "Weeks 9 to 12. Anemia, bleeding, myeloid disorders, lymphadenopathy and lymphoid disorders."
 ---
 
-<p class="block-about">Weeks 9 to 12. Anemia, bleeding, myeloid disorders, lymphadenopathy and lymphoid disorders.</p>
+<section class="hero" data-b="3"><div><p class="crumb"><a class="crumb-link" href="/">Nexus</a><span class="sep">/</span>Foundations of Medicine &middot; Weeks 9 to 12</p><h1 class="hero-title">Block 3: Hematology</h1><p class="hero-lede">Anemia, bleeding, myeloid disorders, lymphadenopathy and lymphoid disorders.</p><p class="hero-actions"><a id="resume" class="btn pri" hidden></a><a id="start" class="btn pri" href="/fom/block-3/question-bank/week-9-question-bank">Start Week 9</a><a class="btn" href="#quiz">Browse everything</a></p><p class="progress-line"><span class="pg-bar wide" aria-hidden="true"><i data-sum-bar="3"></i></span><span data-sum="3"></span></p></div><svg class="ring" viewBox="0 0 190 190" role="img" aria-label="Block 3 progress"><circle class="track" cx="95" cy="95" r="78" stroke="var(--b3)" stroke-dasharray="490.09 999" transform="rotate(-90.00 95 95)"/><circle class="fill" cx="95" cy="95" r="78" stroke="var(--b3)" stroke-dasharray="0 999" style="opacity:0" data-ring="3" data-len="490.09" transform="rotate(-90.00 95 95)"/><text class="pct" x="95" y="100" text-anchor="middle" data-pct="3">0%</text><text class="lbl" x="95" y="124" text-anchor="middle">answered</text></svg></section>
 
-<p class="block-total"><span class="pg-bar wide" aria-hidden="true"><i data-sum-bar="3"></i></span><span data-sum="3"></span><a id="resume" class="resume" hidden></a></p>
+<nav class="jump" aria-label="Sections on this page"><a class="chip" href="#quiz">Weekly question banks<span class="n">4</span></a><a class="chip" href="#test">Practice tests<span class="n">2</span></a><a class="chip" href="#flow">Flowcharts<span class="n">4</span></a><a class="chip" href="#summary">Summaries<span class="n">1</span></a></nav>
 
-<h2 class="section-title">Weekly question banks</h2>
-<ul class="sets">
-<li><a class="set" href="/fom/block-3/question-bank/week-9-question-bank" data-quiz="week-9-question-bank"><span class="set-name">Week 9</span><span class="set-desc">: 28 discrete, 12 CBC cases. Anemias, hemoglobinopathies, hemolysis, MDS, quality improvement.</span><span class="set-pg"><span class="pg-txt">40 questions</span><span class="pg-bar" aria-hidden="true"><i></i></span></span><span class="set-go">Start</span></a></li>
-<li><a class="set" href="/fom/block-3/question-bank/week-10-question-bank" data-quiz="week-10-question-bank"><span class="set-name">Week 10</span><span class="set-desc">: 28 discrete, 12 CBC cases. Bleeding disorders, thrombocytopenia, coagulation, anticoagulants, transfusion.</span><span class="set-pg"><span class="pg-txt">40 questions</span><span class="pg-bar" aria-hidden="true"><i></i></span></span><span class="set-go">Start</span></a></li>
-<li><a class="set" href="/fom/block-3/question-bank/week-11-question-bank" data-quiz="week-11-question-bank"><span class="set-name">Week 11</span><span class="set-desc">: 28 discrete, 12 CBC cases. Leukemias, myeloproliferative neoplasms, emergencies, chemotherapy, trial design.</span><span class="set-pg"><span class="pg-txt">40 questions</span><span class="pg-bar" aria-hidden="true"><i></i></span></span><span class="set-go">Start</span></a></li>
-<li><a class="set" href="/fom/block-3/question-bank/week-12-question-bank" data-quiz="week-12-question-bank"><span class="set-name">Week 12</span><span class="set-desc">: 28 discrete, 12 cases. Lymphadenopathy, lymphoma, myeloma, mediastinal mass, radiation therapy.</span><span class="set-pg"><span class="pg-txt">40 questions</span><span class="pg-bar" aria-hidden="true"><i></i></span></span><span class="set-go">Start</span></a></li>
-</ul>
+<section class="group" id="quiz"><h2 class="section-title">Weekly question banks<span class="n">4</span></h2>
+<ul class="cards">
+<li><a class="card" data-b="3" href="/fom/block-3/question-bank/week-9-question-bank" data-quiz="week-9-question-bank"><span class="card-kicker">Question bank &middot; 40 questions</span><span class="card-title">Week 9</span><span class="card-desc">28 discrete, 12 CBC cases. Anemias, hemoglobinopathies, hemolysis, MDS, quality improvement.</span><span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">40 questions</span></span><span class="set-go">Start</span></span></a></li>
+<li><a class="card" data-b="3" href="/fom/block-3/question-bank/week-10-question-bank" data-quiz="week-10-question-bank"><span class="card-kicker">Question bank &middot; 40 questions</span><span class="card-title">Week 10</span><span class="card-desc">28 discrete, 12 CBC cases. Bleeding disorders, thrombocytopenia, coagulation, anticoagulants, transfusion.</span><span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">40 questions</span></span><span class="set-go">Start</span></span></a></li>
+<li><a class="card" data-b="3" href="/fom/block-3/question-bank/week-11-question-bank" data-quiz="week-11-question-bank"><span class="card-kicker">Question bank &middot; 40 questions</span><span class="card-title">Week 11</span><span class="card-desc">28 discrete, 12 CBC cases. Leukemias, myeloproliferative neoplasms, emergencies, chemotherapy, trial design.</span><span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">40 questions</span></span><span class="set-go">Start</span></span></a></li>
+<li><a class="card" data-b="3" href="/fom/block-3/question-bank/week-12-question-bank" data-quiz="week-12-question-bank"><span class="card-kicker">Question bank &middot; 40 questions</span><span class="card-title">Week 12</span><span class="card-desc">28 discrete, 12 cases. Lymphadenopathy, lymphoma, myeloma, mediastinal mass, radiation therapy.</span><span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">40 questions</span></span><span class="set-go">Start</span></span></a></li>
+</ul></section>
 
-<h2 class="section-title">Practice tests</h2>
-<ul class="sets">
-<li><a class="set" href="/fom/block-3/practice-tests/block-3-practice-test-1" data-quiz="block-3-practice-test-1"><span class="set-name">Practice Test 1 (Updated)</span><span class="set-desc">Across Weeks 9 to 12: 35 discrete, 15 CBC cases.</span><span class="set-pg"><span class="pg-txt">50 questions</span><span class="pg-bar" aria-hidden="true"><i></i></span></span><span class="set-go">Start</span></a></li>
-<li><a class="set" href="/fom/block-3/practice-tests/block-3-practice-test-2" data-quiz="block-3-practice-test-2"><span class="set-name">Practice Test 2 (Updated)</span><span class="set-desc">Across Weeks 9 to 12: 35 discrete, 15 CBC cases.</span><span class="set-pg"><span class="pg-txt">50 questions</span><span class="pg-bar" aria-hidden="true"><i></i></span></span><span class="set-go">Start</span></a></li>
-</ul>
+<section class="group" id="test"><h2 class="section-title">Practice tests<span class="n">2</span></h2>
+<ul class="cards">
+<li><a class="card" data-b="3" href="/fom/block-3/practice-tests/block-3-practice-test-1" data-quiz="block-3-practice-test-1"><span class="card-kicker">Practice test &middot; 50 questions</span><span class="card-title">Practice Test 1 (Updated)</span><span class="card-desc">Across Weeks 9 to 12: 35 discrete, 15 CBC cases.</span><span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">50 questions</span></span><span class="set-go">Start</span></span></a></li>
+<li><a class="card" data-b="3" href="/fom/block-3/practice-tests/block-3-practice-test-2" data-quiz="block-3-practice-test-2"><span class="card-kicker">Practice test &middot; 50 questions</span><span class="card-title">Practice Test 2 (Updated)</span><span class="card-desc">Across Weeks 9 to 12: 35 discrete, 15 CBC cases.</span><span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">50 questions</span></span><span class="set-go">Start</span></span></a></li>
+</ul></section>
 
-<h2 class="section-title">Flowcharts</h2>
-<ul class="sets">
-<li><a class="set flow" href="/fom/block-3/flowcharts/anemia-workup-map"><span class="set-name">Anemia Workup Map</span><span class="set-desc">Full Week 9 workup from CBC to diagnosis.</span><span class="set-go">Open</span></a></li>
-<li><a class="set flow" href="/fom/block-3/flowcharts/hemostasis-workup-map"><span class="set-name">Hemostasis Workup Map</span><span class="set-desc">Week 10: bleeding, platelets, VTE, anticoagulants, transfusion.</span><span class="set-go">Open</span></a></li>
-<li><a class="set flow" href="/fom/block-3/flowcharts/myeloid-disorders-map"><span class="set-name">Myeloid Disorders Map</span><span class="set-desc">Week 11: high and low counts, MPNs, leukemias and emergencies.</span><span class="set-go">Open</span></a></li>
-<li><a class="set flow" href="/fom/block-3/flowcharts/lymphoid-disorders-map"><span class="set-name">Lymphoid Disorders Map</span><span class="set-desc">Week 12: enlarged nodes, lymphoma, plasma cell disorders, mediastinal mass.</span><span class="set-go">Open</span></a></li>
-</ul>
+<section class="group" id="flow"><h2 class="section-title">Flowcharts<span class="n">4</span></h2>
+<ul class="cards">
+<li><a class="card" data-b="3" href="/fom/block-3/flowcharts/anemia-workup-map"><span class="card-kicker">Flowchart</span><span class="card-title">Anemia Workup Map</span><span class="card-desc">Full Week 9 workup from CBC to diagnosis.</span><span class="card-foot"><span class="set-go">Open</span></span></a></li>
+<li><a class="card" data-b="3" href="/fom/block-3/flowcharts/hemostasis-workup-map"><span class="card-kicker">Flowchart</span><span class="card-title">Hemostasis Workup Map</span><span class="card-desc">Week 10: bleeding, platelets, VTE, anticoagulants, transfusion.</span><span class="card-foot"><span class="set-go">Open</span></span></a></li>
+<li><a class="card" data-b="3" href="/fom/block-3/flowcharts/myeloid-disorders-map"><span class="card-kicker">Flowchart</span><span class="card-title">Myeloid Disorders Map</span><span class="card-desc">Week 11: high and low counts, MPNs, leukemias and emergencies.</span><span class="card-foot"><span class="set-go">Open</span></span></a></li>
+<li><a class="card" data-b="3" href="/fom/block-3/flowcharts/lymphoid-disorders-map"><span class="card-kicker">Flowchart</span><span class="card-title">Lymphoid Disorders Map</span><span class="card-desc">Week 12: enlarged nodes, lymphoma, plasma cell disorders, mediastinal mass.</span><span class="card-foot"><span class="set-go">Open</span></span></a></li>
+</ul></section>
 
-<h2 class="section-title">Summaries</h2>
-<ul class="sets">
-<li><a class="set flow" href="/fom/block-3/summaries/block-3-isgl-summary"><span class="set-name">ISGL Summary</span><span class="set-desc">Key points from the Week 9, 10 and 12 ISGL sessions.</span><span class="set-go">Open</span></a></li>
-</ul>
+<section class="group" id="summary"><h2 class="section-title">Summaries<span class="n">1</span></h2>
+<ul class="cards">
+<li><a class="card" data-b="3" href="/fom/block-3/summaries/block-3-isgl-summary"><span class="card-kicker">Summary</span><span class="card-title">ISGL Summary</span><span class="card-desc">Key points from the Week 9, 10 and 12 ISGL sessions.</span><span class="card-foot"><span class="set-go">Open</span></span></a></li>
+</ul></section>
 
 <script>
 (function(){
@@ -73,8 +73,10 @@ description: "Weeks 9 to 12. Anemia, bleeding, myeloid disorders, lymphadenopath
       each('[data-sum="' + k + '"]', el => { el.textContent = v.a ? v.a + " of " + v.n + " questions answered" : v.n + " questions, none answered yet"; });
       each('[data-sum-bar="' + k + '"]', el => { el.style.width = (v.n ? 100 * v.a / v.n : 0) + "%"; });
     }
+    each("[data-ring]", el => { const v = sums[el.dataset.ring] || {a: 0, n: 0}, f = v.n ? v.a / v.n : 0; el.setAttribute("stroke-dasharray", (f * el.dataset.len) + " 999"); el.style.opacity = f ? 1 : 0; });
+    each("[data-pct]", el => { const v = sums[el.dataset.pct] || {a: 0, n: 0}; el.textContent = (v.n ? Math.round(100 * v.a / v.n) : 0) + "%"; });
     const el = document.getElementById("resume");
-    if (el && last) { el.hidden = false; el.textContent = "Continue " + last.q.t; el.setAttribute("href", last.q.href || last.q.h); el.dataset.b = last.q.b; }
+    if (el && last) { el.hidden = false; el.textContent = "Continue " + last.q.t; el.setAttribute("href", last.q.href || last.q.h); el.dataset.b = last.q.b; const st = document.getElementById("start"); if (st) st.hidden = true; }
   }
   run();
   window.addEventListener("storage", run);

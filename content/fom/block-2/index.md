@@ -5,32 +5,32 @@ tags:
 description: "Weeks 5 to 8. Adult screening, cancer, aging, therapeutics and prescribing."
 ---
 
-<p class="block-about">Weeks 5 to 8. Adult screening, cancer, aging, therapeutics and prescribing.</p>
+<section class="hero" data-b="2"><div><p class="crumb"><a class="crumb-link" href="/">Nexus</a><span class="sep">/</span>Foundations of Medicine &middot; Weeks 5 to 8</p><h1 class="hero-title">Block 2: Screening, cancer, aging and prescribing</h1><p class="hero-lede">Adult screening, cancer, aging, therapeutics and prescribing.</p><p class="hero-actions"><a id="resume" class="btn pri" hidden></a><a id="start" class="btn pri" href="/fom/block-2/question-bank/week-5-question-bank">Start Week 5</a><a class="btn" href="#quiz">Browse everything</a></p><p class="progress-line"><span class="pg-bar wide" aria-hidden="true"><i data-sum-bar="2"></i></span><span data-sum="2"></span></p></div><svg class="ring" viewBox="0 0 190 190" role="img" aria-label="Block 2 progress"><circle class="track" cx="95" cy="95" r="78" stroke="var(--b2)" stroke-dasharray="490.09 999" transform="rotate(-90.00 95 95)"/><circle class="fill" cx="95" cy="95" r="78" stroke="var(--b2)" stroke-dasharray="0 999" style="opacity:0" data-ring="2" data-len="490.09" transform="rotate(-90.00 95 95)"/><text class="pct" x="95" y="100" text-anchor="middle" data-pct="2">0%</text><text class="lbl" x="95" y="124" text-anchor="middle">answered</text></svg></section>
 
-<p class="block-total"><span class="pg-bar wide" aria-hidden="true"><i data-sum-bar="2"></i></span><span data-sum="2"></span><a id="resume" class="resume" hidden></a></p>
+<nav class="jump" aria-label="Sections on this page"><a class="chip" href="#quiz">Weekly question banks<span class="n">4</span></a><a class="chip" href="#test">Practice tests<span class="n">1</span></a><a class="chip" href="#flow">Flowcharts<span class="n">1</span></a><a class="chip" href="#summary">Summaries<span class="n">1</span></a></nav>
 
-<h2 class="section-title">Weekly question banks</h2>
-<ul class="sets">
-<li><a class="set" href="/fom/block-2/question-bank/week-5-question-bank" data-quiz="week-5-question-bank"><span class="set-name">Week 5</span><span class="set-desc">Autonomic pathways, Test performance.</span><span class="set-pg"><span class="pg-txt">46 questions</span><span class="pg-bar" aria-hidden="true"><i></i></span></span><span class="set-go">Start</span></a></li>
-<li><a class="set" href="/fom/block-2/question-bank/week-6-question-bank" data-quiz="week-6-question-bank"><span class="set-name">Week 6</span><span class="set-desc">Pathology reports, Cancer screening.</span><span class="set-pg"><span class="pg-txt">32 questions</span><span class="pg-bar" aria-hidden="true"><i></i></span></span><span class="set-go">Start</span></a></li>
-<li><a class="set" href="/fom/block-2/question-bank/week-7-question-bank" data-quiz="week-7-question-bank"><span class="set-name">Week 7</span><span class="set-desc">Localization, Lobes and grey matter.</span><span class="set-pg"><span class="pg-txt">53 questions</span><span class="pg-bar" aria-hidden="true"><i></i></span></span><span class="set-go">Start</span></a></li>
-<li><a class="set" href="/fom/block-2/question-bank/week-8-question-bank" data-quiz="week-8-question-bank"><span class="set-name">Week 8</span><span class="set-desc">Enzyme induction and inhibition, Drug interactions.</span><span class="set-pg"><span class="pg-txt">39 questions</span><span class="pg-bar" aria-hidden="true"><i></i></span></span><span class="set-go">Start</span></a></li>
-</ul>
+<section class="group" id="quiz"><h2 class="section-title">Weekly question banks<span class="n">4</span></h2>
+<ul class="cards">
+<li><a class="card" data-b="2" href="/fom/block-2/question-bank/week-5-question-bank" data-quiz="week-5-question-bank"><span class="card-kicker">Question bank &middot; 46 questions</span><span class="card-title">Week 5</span><span class="card-desc">Autonomic pathways, Test performance.</span><span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">46 questions</span></span><span class="set-go">Start</span></span></a></li>
+<li><a class="card" data-b="2" href="/fom/block-2/question-bank/week-6-question-bank" data-quiz="week-6-question-bank"><span class="card-kicker">Question bank &middot; 32 questions</span><span class="card-title">Week 6</span><span class="card-desc">Pathology reports, Cancer screening.</span><span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">32 questions</span></span><span class="set-go">Start</span></span></a></li>
+<li><a class="card" data-b="2" href="/fom/block-2/question-bank/week-7-question-bank" data-quiz="week-7-question-bank"><span class="card-kicker">Question bank &middot; 53 questions</span><span class="card-title">Week 7</span><span class="card-desc">Localization, Lobes and grey matter.</span><span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">53 questions</span></span><span class="set-go">Start</span></span></a></li>
+<li><a class="card" data-b="2" href="/fom/block-2/question-bank/week-8-question-bank" data-quiz="week-8-question-bank"><span class="card-kicker">Question bank &middot; 39 questions</span><span class="card-title">Week 8</span><span class="card-desc">Enzyme induction and inhibition, Drug interactions.</span><span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">39 questions</span></span><span class="set-go">Start</span></span></a></li>
+</ul></section>
 
-<h2 class="section-title">Practice tests</h2>
-<ul class="sets">
-<li><a class="set" href="/fom/block-2/practice-tests/block-2-practice-exam" data-quiz="block-2-practice-exam"><span class="set-name">Practice Exam</span><span class="set-desc">Mixed questions from Weeks 5 to 8, exam style.</span><span class="set-pg"><span class="pg-txt">40 questions</span><span class="pg-bar" aria-hidden="true"><i></i></span></span><span class="set-go">Start</span></a></li>
-</ul>
+<section class="group" id="test"><h2 class="section-title">Practice tests<span class="n">1</span></h2>
+<ul class="cards">
+<li><a class="card" data-b="2" href="/fom/block-2/practice-tests/block-2-practice-exam" data-quiz="block-2-practice-exam"><span class="card-kicker">Practice test &middot; 40 questions</span><span class="card-title">Practice Exam</span><span class="card-desc">Mixed questions from Weeks 5 to 8, exam style.</span><span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">40 questions</span></span><span class="set-go">Start</span></span></a></li>
+</ul></section>
 
-<h2 class="section-title">Flowcharts</h2>
-<ul class="sets">
-<li><a class="set flow" href="/fom/block-2/flowcharts/cancer-workup-map"><span class="set-name">Cancer Workup Map</span><span class="set-desc">Week 6: breast mass, screening, pathology report, treatment, hereditary cancer, carcinogenesis.</span><span class="set-go">Open</span></a></li>
-</ul>
+<section class="group" id="flow"><h2 class="section-title">Flowcharts<span class="n">1</span></h2>
+<ul class="cards">
+<li><a class="card" data-b="2" href="/fom/block-2/flowcharts/cancer-workup-map"><span class="card-kicker">Flowchart</span><span class="card-title">Cancer Workup Map</span><span class="card-desc">Week 6: breast mass, screening, pathology report, treatment, hereditary cancer, carcinogenesis.</span><span class="card-foot"><span class="set-go">Open</span></span></a></li>
+</ul></section>
 
-<h2 class="section-title">Summaries</h2>
-<ul class="sets">
-<li><a class="set flow" href="/fom/block-2/summaries/block-2-isgl-summary"><span class="set-name">ISGL Summary</span><span class="set-desc">Key points from the Week 8 ISGL session on capacity and consent.</span><span class="set-go">Open</span></a></li>
-</ul>
+<section class="group" id="summary"><h2 class="section-title">Summaries<span class="n">1</span></h2>
+<ul class="cards">
+<li><a class="card" data-b="2" href="/fom/block-2/summaries/block-2-isgl-summary"><span class="card-kicker">Summary</span><span class="card-title">ISGL Summary</span><span class="card-desc">Key points from the Week 8 ISGL session on capacity and consent.</span><span class="card-foot"><span class="set-go">Open</span></span></a></li>
+</ul></section>
 
 <script>
 (function(){
@@ -69,8 +69,10 @@ description: "Weeks 5 to 8. Adult screening, cancer, aging, therapeutics and pre
       each('[data-sum="' + k + '"]', el => { el.textContent = v.a ? v.a + " of " + v.n + " questions answered" : v.n + " questions, none answered yet"; });
       each('[data-sum-bar="' + k + '"]', el => { el.style.width = (v.n ? 100 * v.a / v.n : 0) + "%"; });
     }
+    each("[data-ring]", el => { const v = sums[el.dataset.ring] || {a: 0, n: 0}, f = v.n ? v.a / v.n : 0; el.setAttribute("stroke-dasharray", (f * el.dataset.len) + " 999"); el.style.opacity = f ? 1 : 0; });
+    each("[data-pct]", el => { const v = sums[el.dataset.pct] || {a: 0, n: 0}; el.textContent = (v.n ? Math.round(100 * v.a / v.n) : 0) + "%"; });
     const el = document.getElementById("resume");
-    if (el && last) { el.hidden = false; el.textContent = "Continue " + last.q.t; el.setAttribute("href", last.q.href || last.q.h); el.dataset.b = last.q.b; }
+    if (el && last) { el.hidden = false; el.textContent = "Continue " + last.q.t; el.setAttribute("href", last.q.href || last.q.h); el.dataset.b = last.q.b; const st = document.getElementById("start"); if (st) st.hidden = true; }
   }
   run();
   window.addEventListener("storage", run);

@@ -60,7 +60,7 @@ def short_name(b, kind, slug, title):
 
 def topics(kind, blurb):
     """Blurb without the question count or a repeated week label."""
-    t = re.sub(r"^\d+ questions\.?\s*", "", blurb)
+    t = re.sub(r"^\d+ questions[.:]?\s*", "", blurb)
     t = re.sub(r"^Week \d+, ", "", t)
     m = re.match(r"across (Weeks \d+ to \d+)\.", t)
     if m:
@@ -126,8 +126,10 @@ PROG_JS = """<script>
       each('[data-sum="' + k + '"]', el => { el.textContent = v.a ? v.a + " of " + v.n + " questions answered" : v.n + " questions, none answered yet"; });
       each('[data-sum-bar="' + k + '"]', el => { el.style.width = (v.n ? 100 * v.a / v.n : 0) + "%"; });
     }
+    each("[data-ring]", el => { const v = sums[el.dataset.ring] || {a: 0, n: 0}, f = v.n ? v.a / v.n : 0; el.setAttribute("stroke-dasharray", (f * el.dataset.len) + " 999"); el.style.opacity = f ? 1 : 0; });
+    each("[data-pct]", el => { const v = sums[el.dataset.pct] || {a: 0, n: 0}; el.textContent = (v.n ? Math.round(100 * v.a / v.n) : 0) + "%"; });
     const el = document.getElementById("resume");
-    if (el && last) { el.hidden = false; el.textContent = "Continue " + last.q.t; el.setAttribute("href", last.q.href || last.q.h); el.dataset.b = last.q.b; }
+    if (el && last) { el.hidden = false; el.textContent = "Continue " + last.q.t; el.setAttribute("href", last.q.href || last.q.h); el.dataset.b = last.q.b; const st = document.getElementById("start"); if (st) st.hidden = true; }
   }
   run();
   window.addEventListener("storage", run);
@@ -169,7 +171,7 @@ for b, slug, title, aid, _unused, kind, blurb in ITEMS:
     tag = {"quiz": "quiz", "test": "practice-test", "flow": "flowchart", "summary": "summary", "notes": "lecture-note"}[kind]
     (folder / f"{slug}.md").write_text(
         fm(title, f"tags:\n  - block-{b}\n  - {tag}\ndescription: \"{blurb}\"\n")
-        + f'<p class="embed-bar"><a href="/fom/block-{b}/">Block {b}</a><span class="sep" aria-hidden="true">/</span>'
+        + f'<p class="embed-bar"><a class="back" href="/fom/block-{b}/">Block {b}</a>'
         + f'<span class="here">{e(title)}</span>'
         + f'<a class="full" href="/static/pages/{slug}.html" target="_blank" rel="noopener">Open full screen</a></p>\n\n'
         + f'<iframe class="embed-page" src="/static/pages/{slug}.html" title="{e(title)}"></iframe>\n'
@@ -188,37 +190,83 @@ for b, slug, title, aid, _unused, kind, blurb in ITEMS:
 (C / "anki" / "index.md").write_text(moved("Flagged", "/flagged/"))
 
 # ---------- block pages ----------
-def set_row(b, kind, slug, title, blurb):
+KICKER = {"quiz": "Question bank", "test": "Practice test", "flow": "Flowchart", "notes": "Lecture notes",
+          "summary": "Summary", "download": "Download"}
+
+
+def plural(n, one, many):
+    return f"{n} {one if n == 1 else many}"
+
+
+def ring(keys, label):
+    """Progress ring. One arc per key ("all" or a block number). The progress script fills each arc."""
+    r, c = 78, 2 * 3.14159265 * 78
+    n = len(keys)
+    gap = 14 if n > 1 else 0
+    seg = c / n - gap
+    o = [f'<svg class="ring" viewBox="0 0 190 190" role="img" aria-label="{e(label)}">']
+    for i, (k, col) in enumerate(keys):
+        rot = -90 + i * 360 / n + (gap / c * 180 if n > 1 else 0)
+        t = f'transform="rotate({rot:.2f} 95 95)"'
+        o.append(f'<circle class="track" cx="95" cy="95" r="{r}" stroke="{col}" stroke-dasharray="{seg:.2f} 999" {t}/>')
+        o.append(f'<circle class="fill" cx="95" cy="95" r="{r}" stroke="{col}" stroke-dasharray="0 999" style="opacity:0" data-ring="{k}" data-len="{seg:.2f}" {t}/>')
+    key = keys[0][0] if n == 1 else "all"
+    o.append(f'<text class="pct" x="95" y="100" text-anchor="middle" data-pct="{key}">0%</text>'
+             f'<text class="lbl" x="95" y="124" text-anchor="middle">answered</text></svg>')
+    return "".join(o)
+
+
+def card(b, kind, slug, title, blurb):
     name, desc = short_name(b, kind, slug, title), topics(kind, blurb)
+    kick = KICKER[kind]
+    if kind == "quiz":
+        kick = f"Question bank &middot; {qcount(slug)} questions"
     if kind in ("flow", "summary", "notes"):
-        return (f'<li><a class="set flow" href="{href(b, kind, slug)}"><span class="set-name">{e(name)}</span>'
-                f'<span class="set-desc">{e(desc)}</span><span class="set-go">Open</span></a></li>')
+        return (f'<li><a class="card" data-b="{b}" href="{href(b, kind, slug)}"><span class="card-kicker">{kick}</span>'
+                f'<span class="card-title">{e(name)}</span><span class="card-desc">{e(desc)}</span>'
+                f'<span class="card-foot"><span class="set-go">Open</span></span></a></li>')
     if kind == "download":
-        return (f'<li><a class="set flow" href="{href(b, kind, slug)}" download><span class="set-name">{e(name)}</span>'
-                f'<span class="set-desc">{e(blurb)}</span><span class="set-go">Download</span></a></li>')
+        return (f'<li><a class="card" data-b="{b}" href="{href(b, kind, slug)}" download><span class="card-kicker">{kick}</span>'
+                f'<span class="card-title">{e(name)}</span><span class="card-desc">{e(blurb)}</span>'
+                f'<span class="card-foot"><span class="set-go">Download</span></span></a></li>')
     n = qcount(slug)
-    return (f'<li><a class="set" href="{href(b, kind, slug)}" data-quiz="{slug}"><span class="set-name">{e(name)}</span>'
-            f'<span class="set-desc">{e(desc)}</span>'
-            f'<span class="set-pg"><span class="pg-txt">{n} questions</span><span class="pg-bar" aria-hidden="true"><i></i></span></span>'
-            f'<span class="set-go">Start</span></a></li>')
+    return (f'<li><a class="card" data-b="{b}" href="{href(b, kind, slug)}" data-quiz="{slug}"><span class="card-kicker">{kick if kind == "quiz" else kick + " &middot; " + str(n) + " questions"}</span>'
+            f'<span class="card-title">{e(name)}</span><span class="card-desc">{e(desc)}</span>'
+            f'<span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">{n} questions</span></span>'
+            f'<span class="set-go">Start</span></span></a></li>')
 
 
 for b, (name, wk, about) in BLOCKS.items():
     d = FOM / f"block-{b}"
     d.mkdir(parents=True, exist_ok=True)
-    body = f'<p class="block-about">{wk}. {e(about)}</p>\n\n'
     has_sets = any(by.get((b, k)) for k in ("quiz", "test"))
+    groups = [(k, label, by.get((b, k))) for k, label in SECTIONS if by.get((b, k))]
+    first = next((x for k in ("quiz", "test") for x in by.get((b, k), [])[:1]), None)
+    first_kind = next((k for k in ("quiz", "test") if by.get((b, k))), None)
+    acts = '<a id="resume" class="btn pri" hidden></a>'
+    if first:
+        acts += f'<a id="start" class="btn pri" href="{href(b, first_kind, first[0])}">Start {e(short_name(b, first_kind, first[0], first[1]))}</a>'
+    if groups:
+        acts += f'<a class="btn" href="#{groups[0][0]}">Browse everything</a>'
+    body = (f'<section class="hero" data-b="{b}"><div>'
+            f'<p class="crumb"><a class="crumb-link" href="/">Nexus</a><span class="sep">/</span>Foundations of Medicine &middot; {wk}</p>'
+            f'<h1 class="hero-title">Block {b}: {e(name)}</h1>'
+            f'<p class="hero-lede">{e(about)}</p>'
+            f'<p class="hero-actions">{acts}</p>')
     if has_sets:
-        body += (f'<p class="block-total"><span class="pg-bar wide" aria-hidden="true"><i data-sum-bar="{b}"></i></span>'
-                 f'<span data-sum="{b}"></span><a id="resume" class="resume" hidden></a></p>\n\n')
-    any_res = False
-    for kind, label in SECTIONS:
-        items = by.get((b, kind))
-        if items:
-            any_res = True
-            body += f'<h2 class="section-title">{label}</h2>\n<ul class="sets">\n' + "\n".join(
-                set_row(b, kind, s, t, bl) for s, t, bl in items) + "\n</ul>\n\n"
-    if not any_res:
+        body += (f'<p class="progress-line"><span class="pg-bar wide" aria-hidden="true"><i data-sum-bar="{b}"></i></span>'
+                 f'<span data-sum="{b}"></span></p>')
+    body += "</div>"
+    if has_sets:
+        body += ring([(str(b), f"var(--b{b})")], f"Block {b} progress")
+    body += "</section>\n\n"
+    if len(groups) > 1:
+        body += ('<nav class="jump" aria-label="Sections on this page">' + "".join(
+            f'<a class="chip" href="#{k}">{label}<span class="n">{len(items)}</span></a>' for k, label, items in groups) + "</nav>\n\n")
+    for k, label, items in groups:
+        body += (f'<section class="group" id="{k}"><h2 class="section-title">{label}<span class="n">{len(items)}</span></h2>\n'
+                 '<ul class="cards">\n' + "\n".join(card(b, k, s_, t, bl) for s_, t, bl in items) + "\n</ul></section>\n\n")
+    if not groups:
         body += '<p class="empty-note">Nothing here yet. Question banks and flowcharts for this block are on the way.</p>\n'
     if has_sets:
         body += prog_js(b)
@@ -233,59 +281,59 @@ for old in ("question-bank", "flowcharts", "progress"):
     (C / old / "index.md").write_text(moved("the home page", "/"))
 
 # ---------- home ----------
-def plural(n, one, many):
-    return f"{n} {one if n == 1 else many}"
-
-
 rows = []
 for b, (name, wk, about) in BLOCKS.items():
     q, t, fl = by.get((b, "quiz"), []), by.get((b, "test"), []), by.get((b, "flow"), [])
-    has = [plural(len(q), "weekly bank", "weekly banks")] if q else []
+    has = [plural(len(q), "question bank", "question banks")] if q else []
     if t:
         has.append(plural(len(t), "practice test", "practice tests"))
     if fl:
         has.append(plural(len(fl), "flowchart", "flowcharts"))
-    sm = by.get((b, "summary"), [])
-    if sm:
-        has.append(plural(len(sm), "summary", "summaries"))
     nt = by.get((b, "notes"), [])
     if nt:
         has.append(plural(len(nt), "lecture note", "lecture notes"))
+    sm = by.get((b, "summary"), [])
+    if sm:
+        has.append(plural(len(sm), "summary", "summaries"))
     dl = by.get((b, "download"), [])
     if dl:
         has.append(plural(len(dl), "download", "downloads"))
     if q or t:
-        pg = (f'<span class="block-pg"><span data-sum="{b}"></span>'
-              f'<span class="pg-bar" aria-hidden="true"><i data-sum-bar="{b}"></i></span></span>')
+        foot = (f'<span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i data-sum-bar="{b}"></i></span>'
+                f'<span data-sum="{b}"></span></span><span class="set-go">Open</span></span>')
     else:
-        pg = '<span class="block-pg"><span>Coming soon</span></span>'
+        foot = '<span class="card-foot"><span class="set-pg">' + ('No question banks yet' if has else 'Coming soon') + '</span><span class="set-go">Open</span></span>'
     rows.append(
-        f'<li><a class="block" data-b="{b}" href="/fom/block-{b}/"><span class="block-tag">Block {b}</span>'
-        f'<span class="block-main"><strong>{e(name)}</strong><span>{wk}{". " + ", ".join(has) if has else ""}</span></span>{pg}</a></li>')
+        f'<li><a class="card" data-b="{b}" href="/fom/block-{b}/"><span class="card-kicker">Block {b} &middot; {wk}</span>'
+        f'<span class="card-title">{e(name)}</span><span class="card-desc">{", ".join(has) + "." if has else e(about)}</span>{foot}</a></li>')
 
 total_q = sum(x["n"] for x in QUIZZES)
 
-# Flowcharts get their own strip on the home page, one tile per chart in its block colour.
 flow_tiles = []
 for b in BLOCKS:
     for slug, title, blurb in by.get((b, "flow"), []):
         flow_tiles.append(
-            f'<li><a class="flowtile" data-b="{b}" href="{href(b, "flow", slug)}"><span class="flow-block">Block {b}</span>'
-            f'<strong>{e(title)}</strong><span class="flow-desc">{e(topics("flow", blurb))}</span></a></li>')
+            f'<li><a class="card" data-b="{b}" href="{href(b, "flow", slug)}"><span class="card-kicker">Block {b} &middot; Flowchart</span>'
+            f'<span class="card-title">{e(title)}</span><span class="card-desc">{e(topics("flow", blurb))}</span>'
+            f'<span class="card-foot"><span class="set-go">Open</span></span></a></li>')
 flow_html = ""
 if flow_tiles:
-    flow_html = ('<h2 class="section-title">Flowcharts</h2>\n'
-                 '<p class="section-lede">One-page workup maps. Start at the top and follow the findings down to the diagnosis.</p>\n'
-                 '<ul class="flowtiles">\n' + "\n".join(flow_tiles) + "\n</ul>\n")
-home = fm("Nexus", 'description: "Practice questions and flowcharts for Schulich Foundations of Medicine."\n') + f'''<section class="home-top">
-<h1>Nexus</h1>
-<p class="lede">New questions, generated with Claude for the class of 2030</p>
-<p class="home-total"><span class="pg-bar wide" aria-hidden="true"><i data-sum-bar="all"></i></span><span data-sum="all"></span><a id="resume" class="resume" hidden></a></p>
-</section>
+    flow_html = ('<section class="group" id="flowcharts"><h2 class="section-title">Flowcharts<span class="n">' + str(len(flow_tiles)) + '</span></h2>\n'
+                 '<p class="section-lede">One-page workup maps. Start at the top and follow the findings down to the answer.</p>\n'
+                 '<ul class="cards">\n' + "\n".join(flow_tiles) + "\n</ul></section>\n")
+latest = max(BLOCKS)
+home = fm("Nexus", 'description: "Practice questions, flowcharts and notes for Schulich Foundations of Medicine."\n') + f'''<section class="hero" style="--bc:var(--pri)"><div>
+<p class="crumb">Schulich MD 2030 &middot; Foundations of Medicine</p>
+<h1 class="hero-title">Nexus</h1>
+<p class="hero-lede">New practice questions, flowcharts and notes for every block, generated with Claude for the class of 2030. {total_q} questions so far.</p>
+<p class="hero-actions"><a id="resume" class="btn pri" hidden></a><a id="start" class="btn pri" href="/fom/block-{latest}/">Open Block {latest}</a><a class="btn" href="/flagged/">Flagged questions</a></p>
+<p class="progress-line"><span class="pg-bar wide" aria-hidden="true"><i data-sum-bar="all"></i></span><span data-sum="all"></span></p>
+</div>{ring([(str(b), f"var(--b{b})") for b in BLOCKS], "Progress by block")}</section>
 
-<ul class="blocks">
+<section class="group" id="blocks"><h2 class="section-title">Blocks</h2>
+<ul class="cards big">
 {chr(10).join(rows)}
-</ul>
+</ul></section>
 
 {flow_html}
 {prog_js()}'''

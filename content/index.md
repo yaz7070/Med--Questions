@@ -1,33 +1,36 @@
 ---
 title: "Nexus"
-description: "Practice questions and flowcharts for Schulich Foundations of Medicine."
+description: "Practice questions, flowcharts and notes for Schulich Foundations of Medicine."
 ---
 
-<section class="home-top">
-<h1>Nexus</h1>
-<p class="lede">New questions, generated with Claude for the class of 2030</p>
-<p class="home-total"><span class="pg-bar wide" aria-hidden="true"><i data-sum-bar="all"></i></span><span data-sum="all"></span><a id="resume" class="resume" hidden></a></p>
-</section>
+<section class="hero" style="--bc:var(--pri)"><div>
+<p class="crumb">Schulich MD 2030 &middot; Foundations of Medicine</p>
+<h1 class="hero-title">Nexus</h1>
+<p class="hero-lede">New practice questions, flowcharts and notes for every block, generated with Claude for the class of 2030. 980 questions so far.</p>
+<p class="hero-actions"><a id="resume" class="btn pri" hidden></a><a id="start" class="btn pri" href="/fom/block-4/">Open Block 4</a><a class="btn" href="/flagged/">Flagged questions</a></p>
+<p class="progress-line"><span class="pg-bar wide" aria-hidden="true"><i data-sum-bar="all"></i></span><span data-sum="all"></span></p>
+</div><svg class="ring" viewBox="0 0 190 190" role="img" aria-label="Progress by block"><circle class="track" cx="95" cy="95" r="78" stroke="var(--b1)" stroke-dasharray="108.52 999" transform="rotate(-84.86 95 95)"/><circle class="fill" cx="95" cy="95" r="78" stroke="var(--b1)" stroke-dasharray="0 999" style="opacity:0" data-ring="1" data-len="108.52" transform="rotate(-84.86 95 95)"/><circle class="track" cx="95" cy="95" r="78" stroke="var(--b2)" stroke-dasharray="108.52 999" transform="rotate(5.14 95 95)"/><circle class="fill" cx="95" cy="95" r="78" stroke="var(--b2)" stroke-dasharray="0 999" style="opacity:0" data-ring="2" data-len="108.52" transform="rotate(5.14 95 95)"/><circle class="track" cx="95" cy="95" r="78" stroke="var(--b3)" stroke-dasharray="108.52 999" transform="rotate(95.14 95 95)"/><circle class="fill" cx="95" cy="95" r="78" stroke="var(--b3)" stroke-dasharray="0 999" style="opacity:0" data-ring="3" data-len="108.52" transform="rotate(95.14 95 95)"/><circle class="track" cx="95" cy="95" r="78" stroke="var(--b4)" stroke-dasharray="108.52 999" transform="rotate(185.14 95 95)"/><circle class="fill" cx="95" cy="95" r="78" stroke="var(--b4)" stroke-dasharray="0 999" style="opacity:0" data-ring="4" data-len="108.52" transform="rotate(185.14 95 95)"/><text class="pct" x="95" y="100" text-anchor="middle" data-pct="all">0%</text><text class="lbl" x="95" y="124" text-anchor="middle">answered</text></svg></section>
 
-<ul class="blocks">
-<li><a class="block" data-b="1" href="/fom/block-1/"><span class="block-tag">Block 1</span><span class="block-main"><strong>Early life and foundations</strong><span>Weeks 1 to 4. 4 weekly banks, 3 practice tests</span></span><span class="block-pg"><span data-sum="1"></span><span class="pg-bar" aria-hidden="true"><i data-sum-bar="1"></i></span></span></a></li>
-<li><a class="block" data-b="2" href="/fom/block-2/"><span class="block-tag">Block 2</span><span class="block-main"><strong>Screening, cancer, aging and prescribing</strong><span>Weeks 5 to 8. 4 weekly banks, 1 practice test, 1 flowchart, 1 summary</span></span><span class="block-pg"><span data-sum="2"></span><span class="pg-bar" aria-hidden="true"><i data-sum-bar="2"></i></span></span></a></li>
-<li><a class="block" data-b="3" href="/fom/block-3/"><span class="block-tag">Block 3</span><span class="block-main"><strong>Hematology</strong><span>Weeks 9 to 12. 4 weekly banks, 2 practice tests, 4 flowcharts, 1 summary</span></span><span class="block-pg"><span data-sum="3"></span><span class="pg-bar" aria-hidden="true"><i data-sum-bar="3"></i></span></span></a></li>
-<li><a class="block" data-b="4" href="/fom/block-4/"><span class="block-tag">Block 4</span><span class="block-main"><strong>Infection and immunity</strong><span>Weeks 13 to 15. 3 flowcharts, 1 summary, 2 lecture notes, 1 download</span></span><span class="block-pg"><span>Coming soon</span></span></a></li>
-</ul>
+<section class="group" id="blocks"><h2 class="section-title">Blocks</h2>
+<ul class="cards big">
+<li><a class="card" data-b="1" href="/fom/block-1/"><span class="card-kicker">Block 1 &middot; Weeks 1 to 4</span><span class="card-title">Early life and foundations</span><span class="card-desc">4 question banks, 3 practice tests.</span><span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i data-sum-bar="1"></i></span><span data-sum="1"></span></span><span class="set-go">Open</span></span></a></li>
+<li><a class="card" data-b="2" href="/fom/block-2/"><span class="card-kicker">Block 2 &middot; Weeks 5 to 8</span><span class="card-title">Screening, cancer, aging and prescribing</span><span class="card-desc">4 question banks, 1 practice test, 1 flowchart, 1 summary.</span><span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i data-sum-bar="2"></i></span><span data-sum="2"></span></span><span class="set-go">Open</span></span></a></li>
+<li><a class="card" data-b="3" href="/fom/block-3/"><span class="card-kicker">Block 3 &middot; Weeks 9 to 12</span><span class="card-title">Hematology</span><span class="card-desc">4 question banks, 2 practice tests, 4 flowcharts, 1 summary.</span><span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i data-sum-bar="3"></i></span><span data-sum="3"></span></span><span class="set-go">Open</span></span></a></li>
+<li><a class="card" data-b="4" href="/fom/block-4/"><span class="card-kicker">Block 4 &middot; Weeks 13 to 15</span><span class="card-title">Infection and immunity</span><span class="card-desc">3 flowcharts, 1 lecture note, 1 summary, 1 download.</span><span class="card-foot"><span class="set-pg">No question banks yet</span><span class="set-go">Open</span></span></a></li>
+</ul></section>
 
-<h2 class="section-title">Flowcharts</h2>
-<p class="section-lede">One-page workup maps. Start at the top and follow the findings down to the diagnosis.</p>
-<ul class="flowtiles">
-<li><a class="flowtile" data-b="2" href="/fom/block-2/flowcharts/cancer-workup-map"><span class="flow-block">Block 2</span><strong>Cancer Workup Map</strong><span class="flow-desc">Week 6: breast mass, screening, pathology report, treatment, hereditary cancer, carcinogenesis.</span></a></li>
-<li><a class="flowtile" data-b="3" href="/fom/block-3/flowcharts/anemia-workup-map"><span class="flow-block">Block 3</span><strong>Anemia Workup Map</strong><span class="flow-desc">Full Week 9 workup from CBC to diagnosis.</span></a></li>
-<li><a class="flowtile" data-b="3" href="/fom/block-3/flowcharts/hemostasis-workup-map"><span class="flow-block">Block 3</span><strong>Hemostasis Workup Map</strong><span class="flow-desc">Week 10: bleeding, platelets, VTE, anticoagulants, transfusion.</span></a></li>
-<li><a class="flowtile" data-b="3" href="/fom/block-3/flowcharts/myeloid-disorders-map"><span class="flow-block">Block 3</span><strong>Myeloid Disorders Map</strong><span class="flow-desc">Week 11: high and low counts, MPNs, leukemias and emergencies.</span></a></li>
-<li><a class="flowtile" data-b="3" href="/fom/block-3/flowcharts/lymphoid-disorders-map"><span class="flow-block">Block 3</span><strong>Lymphoid Disorders Map</strong><span class="flow-desc">Week 12: enlarged nodes, lymphoma, plasma cell disorders, mediastinal mass.</span></a></li>
-<li><a class="flowtile" data-b="4" href="/fom/block-4/flowcharts/infection-foundations-map"><span class="flow-block">Block 4</span><strong>Infection Foundations Map</strong><span class="flow-desc">Week 13: name the microbe, test for it, treat it, stop the spread.</span></a></li>
-<li><a class="flowtile" data-b="4" href="/fom/block-4/flowcharts/fever-workup-map"><span class="flow-block">Block 4</span><strong>Fever Workup Map</strong><span class="flow-desc">Week 14: fever vs hyperthermia, fever workup, sepsis, inflammation, immune defects.</span></a></li>
-<li><a class="flowtile" data-b="4" href="/fom/block-4/flowcharts/immune-dysfunction-map"><span class="flow-block">Block 4</span><strong>Immune Dysfunction Map</strong><span class="flow-desc">Week 15: hypersensitivity, anaphylaxis, allergy workup, autoimmunity, vaccine safety.</span></a></li>
-</ul>
+<section class="group" id="flowcharts"><h2 class="section-title">Flowcharts<span class="n">8</span></h2>
+<p class="section-lede">One-page workup maps. Start at the top and follow the findings down to the answer.</p>
+<ul class="cards">
+<li><a class="card" data-b="2" href="/fom/block-2/flowcharts/cancer-workup-map"><span class="card-kicker">Block 2 &middot; Flowchart</span><span class="card-title">Cancer Workup Map</span><span class="card-desc">Week 6: breast mass, screening, pathology report, treatment, hereditary cancer, carcinogenesis.</span><span class="card-foot"><span class="set-go">Open</span></span></a></li>
+<li><a class="card" data-b="3" href="/fom/block-3/flowcharts/anemia-workup-map"><span class="card-kicker">Block 3 &middot; Flowchart</span><span class="card-title">Anemia Workup Map</span><span class="card-desc">Full Week 9 workup from CBC to diagnosis.</span><span class="card-foot"><span class="set-go">Open</span></span></a></li>
+<li><a class="card" data-b="3" href="/fom/block-3/flowcharts/hemostasis-workup-map"><span class="card-kicker">Block 3 &middot; Flowchart</span><span class="card-title">Hemostasis Workup Map</span><span class="card-desc">Week 10: bleeding, platelets, VTE, anticoagulants, transfusion.</span><span class="card-foot"><span class="set-go">Open</span></span></a></li>
+<li><a class="card" data-b="3" href="/fom/block-3/flowcharts/myeloid-disorders-map"><span class="card-kicker">Block 3 &middot; Flowchart</span><span class="card-title">Myeloid Disorders Map</span><span class="card-desc">Week 11: high and low counts, MPNs, leukemias and emergencies.</span><span class="card-foot"><span class="set-go">Open</span></span></a></li>
+<li><a class="card" data-b="3" href="/fom/block-3/flowcharts/lymphoid-disorders-map"><span class="card-kicker">Block 3 &middot; Flowchart</span><span class="card-title">Lymphoid Disorders Map</span><span class="card-desc">Week 12: enlarged nodes, lymphoma, plasma cell disorders, mediastinal mass.</span><span class="card-foot"><span class="set-go">Open</span></span></a></li>
+<li><a class="card" data-b="4" href="/fom/block-4/flowcharts/infection-foundations-map"><span class="card-kicker">Block 4 &middot; Flowchart</span><span class="card-title">Infection Foundations Map</span><span class="card-desc">Week 13: name the microbe, test for it, treat it, stop the spread.</span><span class="card-foot"><span class="set-go">Open</span></span></a></li>
+<li><a class="card" data-b="4" href="/fom/block-4/flowcharts/fever-workup-map"><span class="card-kicker">Block 4 &middot; Flowchart</span><span class="card-title">Fever Workup Map</span><span class="card-desc">Week 14: fever vs hyperthermia, fever workup, sepsis, inflammation, immune defects.</span><span class="card-foot"><span class="set-go">Open</span></span></a></li>
+<li><a class="card" data-b="4" href="/fom/block-4/flowcharts/immune-dysfunction-map"><span class="card-kicker">Block 4 &middot; Flowchart</span><span class="card-title">Immune Dysfunction Map</span><span class="card-desc">Week 15: hypersensitivity, anaphylaxis, allergy workup, autoimmunity, vaccine safety.</span><span class="card-foot"><span class="set-go">Open</span></span></a></li>
+</ul></section>
 
 <script>
 (function(){
@@ -66,8 +69,10 @@ description: "Practice questions and flowcharts for Schulich Foundations of Medi
       each('[data-sum="' + k + '"]', el => { el.textContent = v.a ? v.a + " of " + v.n + " questions answered" : v.n + " questions, none answered yet"; });
       each('[data-sum-bar="' + k + '"]', el => { el.style.width = (v.n ? 100 * v.a / v.n : 0) + "%"; });
     }
+    each("[data-ring]", el => { const v = sums[el.dataset.ring] || {a: 0, n: 0}, f = v.n ? v.a / v.n : 0; el.setAttribute("stroke-dasharray", (f * el.dataset.len) + " 999"); el.style.opacity = f ? 1 : 0; });
+    each("[data-pct]", el => { const v = sums[el.dataset.pct] || {a: 0, n: 0}; el.textContent = (v.n ? Math.round(100 * v.a / v.n) : 0) + "%"; });
     const el = document.getElementById("resume");
-    if (el && last) { el.hidden = false; el.textContent = "Continue " + last.q.t; el.setAttribute("href", last.q.href || last.q.h); el.dataset.b = last.q.b; }
+    if (el && last) { el.hidden = false; el.textContent = "Continue " + last.q.t; el.setAttribute("href", last.q.href || last.q.h); el.dataset.b = last.q.b; const st = document.getElementById("start"); if (st) st.hidden = true; }
   }
   run();
   window.addEventListener("storage", run);
