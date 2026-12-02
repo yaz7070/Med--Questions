@@ -191,33 +191,6 @@ ITEMS = [
  ],
  [
   4,
-  "infection-foundations-map",
-  "Infection Foundations Map",
-  None,
-  None,
-  "flow",
-  "Week 13: name the microbe, test for it, treat it, stop the spread."
- ],
- [
-  4,
-  "fever-workup-map",
-  "Fever Workup Map",
-  None,
-  None,
-  "flow",
-  "Week 14: fever vs hyperthermia, fever workup, sepsis, inflammation, immune defects."
- ],
- [
-  4,
-  "immune-dysfunction-map",
-  "Immune Dysfunction Map",
-  None,
-  None,
-  "flow",
-  "Week 15: hypersensitivity, anaphylaxis, allergy workup, autoimmunity, vaccine safety."
- ],
- [
-  4,
   "block-4-lecture-notes",
   "Immunity and Infection: All Lectures",
   None,
