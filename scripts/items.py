@@ -187,7 +187,7 @@ ITEMS = [
   None,
   None,
   "download",
-  "Modified Daniels Deck, tagged and reorganized for class of 2030"
+  "Modified Daniels Deck, tagged and reorganized for class of 2030. Includes a high-yield tag (FoM_HighYield::Block_4)."
  ],
  [
   4,

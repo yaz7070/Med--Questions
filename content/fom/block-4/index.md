@@ -28,6 +28,6 @@ description: "Weeks 13 to 15. Fever, antibiotics, sepsis and immune dysfunction.
 
 <section class="group" id="download"><h2 class="section-title">Downloads<span class="n">1</span></h2>
 <ul class="cards">
-<li><a class="card" data-b="4" href="/static/downloads/fom-block-4-yazedits.apkg" download><span class="card-kicker">Download</span><span class="card-title">Anki Deck (.apkg)</span><span class="card-desc">Modified Daniels Deck, tagged and reorganized for class of 2030</span><span class="card-foot"><span class="set-go">Download</span></span></a></li>
+<li><a class="card" data-b="4" href="/static/downloads/fom-block-4-yazedits.apkg" download><span class="card-kicker">Download</span><span class="card-title">Anki Deck (.apkg)</span><span class="card-desc">Modified Daniels Deck, tagged and reorganized for class of 2030. Includes a high-yield tag (FoM_HighYield::Block_4).</span><span class="card-foot"><span class="set-go">Download</span></span></a></li>
 </ul></section>
 
