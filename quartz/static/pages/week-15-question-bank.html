@@ -1,0 +1,417 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Week 15 Question Bank</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Inter+Tight:wght@600;700;800&display=swap">
+<style>
+/* Nexus quiz page. Matches the site: neutral greys, one typeface, and the block's colour as --accent. */
+:root{
+  --bg:#faf9f6;--paper:#ffffff;--ink:#1b1e25;--muted:#5a606e;--faint:#8d929d;--line:#e5e1d6;
+  --accent:#0b8f6a;--soft:#f3f1eb;
+  --ok:#1d7a46;--okw:#e7f4ec;--bad:#b42318;--badw:#fcecea;--tick:#dfe2e7;
+  --display:"Inter Tight","Atkinson Hyperlegible Next","Segoe UI",system-ui,-apple-system,sans-serif;
+  --body:"Atkinson Hyperlegible Next","Segoe UI",system-ui,-apple-system,sans-serif;
+  --r:12px;
+}
+:root[data-b="2"]{--accent:#4f46c8}:root[data-b="3"]{--accent:#b02a72}:root[data-b="4"]{--accent:#c2560c}
+:root[data-theme="dark"]{
+  --bg:#0f1217;--paper:#171b23;--ink:#eceef3;--muted:#a4acbc;--faint:#6f7787;--line:#2c3241;
+  --accent:#3ed6a6;--soft:#1f2430;
+  --ok:#5ccf8f;--okw:#13301f;--bad:#f2877c;--badw:#3a1c1a;--tick:#30353e;color-scheme:dark}
+:root[data-theme="dark"][data-b="2"]{--accent:#a49df6}:root[data-theme="dark"][data-b="3"]{--accent:#f08fc4}:root[data-theme="dark"][data-b="4"]{--accent:#ff9a5c}
+.btn:hover:not(:disabled){filter:brightness(.92)}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+.wrap{max-width:820px;margin:0 auto;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:20px}
+
+/* Header */
+header{display:flex;flex-direction:column;gap:10px}
+.context{margin:0;color:var(--faint);font-size:14px;font-weight:600}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,5vw,40px);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.stats{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+.stats b{color:var(--ink);font-weight:700}
+.bar{height:6px;border-radius:999px;background:var(--tick);overflow:hidden}
+.bar span{display:block;height:100%;width:0;background:var(--accent);border-radius:999px;transition:width .25s ease}
+.map summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:14px;width:max-content;list-style:none;padding:2px 0}
+.map summary::-webkit-details-marker{display:none}
+.map summary::before{content:"▸";display:inline-block;margin-right:6px;transition:transform .15s ease}
+.map[open] summary::before{transform:rotate(90deg)}
+.map summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.ticks{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.tick{width:14px;height:14px;border:0;border-radius:4px;background:var(--tick);padding:0;cursor:pointer}
+.tick:hover{background:var(--faint)}
+.tick.ok{background:var(--ok)}.tick.bad{background:var(--bad)}
+.tick.cur{outline:2px solid var(--accent);outline-offset:2px}
+.tick.redo{box-shadow:inset 0 -3px 0 var(--accent)}
+.tick:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.saverow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.save{font-size:13px;color:var(--faint)}
+.resetbtn{font:inherit;font-size:13px;font-weight:700;color:var(--muted);background:none;border:1px solid var(--line);border-radius:6px;padding:3px 10px;cursor:pointer}
+.resetbtn:hover{color:var(--bad);border-color:var(--bad)}
+.resetbtn.armed{color:#fff;background:var(--bad);border-color:var(--bad)}
+.resetbtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.save.ok{color:var(--ok)}.save.bad{color:var(--bad)}
+
+/* Question card */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 1px 2px rgba(27,30,37,.04),0 4px 14px rgba(27,30,37,.05);padding:26px;display:flex;flex-direction:column;gap:18px}
+.chead{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tag{font-size:13px;font-weight:700;color:var(--accent);background:var(--soft);padding:3px 9px;border-radius:4px}
+.chead-r{display:flex;align-items:center;gap:12px}
+.ankibtn{font:inherit;font-size:13.5px;font-weight:700;color:var(--muted);background:transparent;border:1.5px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.ankibtn::before{content:"";width:9px;height:11px;background:currentColor;clip-path:polygon(0 0,100% 30%,0 60%);border-left:2px solid currentColor;box-sizing:content-box}
+.ankibtn:hover{border-color:var(--accent);color:var(--accent)}
+.ankibtn[aria-pressed="true"]{border-color:var(--accent);background:var(--soft);color:var(--accent)}
+.ankibtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ankirow{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.qn{font-family:var(--display);font-weight:700;font-size:15px;color:var(--faint);font-variant-numeric:tabular-nums}
+.stem{font-size:18.5px;line-height:1.6;margin:0;white-space:pre-line;max-width:70ch}
+.hint{font-size:13px;color:var(--faint)}
+.tries{font-size:13px;color:var(--muted)}
+.tries .bad{color:var(--bad);font-weight:600}.tries .ok{color:var(--ok);font-weight:600}
+
+/* Options */
+.opts{display:flex;flex-direction:column;gap:10px}
+.optrow{display:flex;gap:8px;align-items:stretch}
+.optrow .opt{flex:1;min-width:0}
+.opt{display:flex;gap:14px;align-items:center;text-align:left;width:100%;background:var(--paper);color:var(--ink);border:1.5px solid var(--line);border-radius:var(--r);padding:12px 16px;font:inherit;font-size:16.5px;line-height:1.45;cursor:pointer;transition:border-color .12s ease,background .12s ease}
+.opt:hover:not(:disabled){border-color:var(--accent);background:var(--soft)}
+.opt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.opt:disabled{cursor:default}
+.opt .k{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:6px;background:var(--soft);color:var(--accent);font-family:var(--display);font-weight:700;font-size:14px}
+.opt.right{border-color:var(--ok);background:var(--okw)}
+.opt.right .k{background:var(--ok);color:var(--paper)}
+.opt.wrong{border-color:var(--bad);background:var(--badw)}
+.opt.wrong .k{background:var(--bad);color:var(--paper)}
+.strike{flex:none;width:44px;border:1.5px solid var(--line);border-radius:var(--r);background:var(--paper);color:var(--faint);font-size:14px;cursor:pointer;display:grid;place-items:center}
+.strike:hover{border-color:var(--accent);color:var(--accent)}
+.strike:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.strike[aria-pressed="true"]{background:var(--soft);color:var(--ink)}
+.optrow.struck .opt > span:last-child{text-decoration:line-through;color:var(--faint)}
+.optrow.struck .opt .k{opacity:.45}
+
+/* Feedback */
+.fb{background:var(--bg);border-radius:var(--r);padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.verdict{font-family:var(--display);font-weight:700;font-size:18px;display:flex;align-items:center;gap:8px}
+.verdict::before{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;font-size:13px;color:var(--paper)}
+.verdict.ok{color:var(--ok)}.verdict.ok::before{content:"✓";background:var(--ok)}
+.verdict.bad{color:var(--bad)}.verdict.bad::before{content:"✕";background:var(--bad)}
+.fb p{margin:0;max-width:72ch}
+.fb .why,.fb .alt{display:flex;gap:10px;align-items:baseline}
+.fb .why{font-weight:600}
+.lk{flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--line);color:var(--muted);font-family:var(--display);font-weight:700;font-size:12px;transform:translateY(-1px)}
+.lk.ok{background:var(--ok);color:var(--paper)}
+.fb .alt{color:var(--muted)}
+.fb .take{border-left:3px solid var(--accent);padding:2px 0 2px 12px;color:var(--ink)}
+.fb .take b{color:var(--accent)}
+.obj{font-size:13.5px;color:var(--faint);line-height:1.5}
+.obj b{color:var(--muted)}
+.fbtools{display:flex;justify-content:flex-end}
+.offrow{display:flex;justify-content:flex-start}
+.offbtn{font:inherit;font-size:13.5px;color:var(--faint);background:none;border:0;padding:2px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.offbtn:hover{color:var(--bad)}
+.offbtn[aria-pressed="true"]{color:var(--bad);font-weight:700}
+.offbtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Buttons */
+.nav{display:flex;justify-content:space-between;gap:10px}
+.btn{font-family:var(--display);font-weight:700;font-size:15px;padding:10px 20px;border:1.5px solid var(--accent);border-radius:6px;background:var(--accent);color:var(--paper);cursor:pointer}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn.ghost:hover:not(:disabled){background:var(--soft);color:var(--accent);border-color:var(--accent)}
+.btn:disabled{opacity:.35;cursor:default}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+/* Results */
+.big{font-family:var(--display);font-size:clamp(48px,9vw,72px);font-weight:700;line-height:1;letter-spacing:-.03em;color:var(--accent);font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{text-align:left;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;vertical-align:middle}
+th{font-size:13px;font-weight:700;color:var(--faint)}
+td:last-child,th:last-child{text-align:right;white-space:nowrap;padding-left:12px}
+.meter{display:block;height:5px;border-radius:999px;background:var(--tick);margin-top:6px;max-width:320px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--accent);border-radius:999px}
+h2{font-family:var(--display);font-size:21px;font-weight:700;margin:6px 0 0}
+h3{font-size:14px;font-weight:700;color:var(--faint);margin:6px 0 0}
+.miss{margin:0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:15px}
+.miss code{font-family:var(--display);font-weight:700;font-size:13px;color:var(--bad);background:var(--badw);padding:1px 7px;border-radius:999px;margin-right:8px}
+
+@media (max-width:560px){.card{padding:18px}.stem{font-size:17.5px}.opt{padding:11px 12px;gap:10px}.strike{width:40px}}
+@media (prefers-reduced-motion:no-preference){.fb{animation:in .2s ease-out}@keyframes in{from{opacity:.3;transform:translateY(4px)}to{opacity:1;transform:none}}}
+@media (prefers-reduced-motion:reduce){.bar span,.opt,.map summary::before{transition:none}}
+</style>
+
+<script>
+/* Block colour, and the same light or dark choice as the site's toggle. */
+(function(){
+  const r=document.documentElement; r.dataset.b="4";
+  function theme(){ let t=null; try{ t=localStorage.getItem("theme"); }catch(e){}
+    r.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); }
+  theme(); addEventListener("storage",theme);
+})();
+</script>
+<div class="wrap">
+  <header>
+    <p class="context">Foundations of Medicine, Block 4, Week 15</p>
+    <h1>Week 15 Question Bank</h1>
+    <div class="stats" id="stats"></div>
+    <div class="bar" aria-hidden="true"><span id="barfill"></span></div>
+    <details class="map" id="map"><summary>Question map</summary><div class="ticks" id="ticks" aria-label="Question map"></div></details>
+    <div class="saverow"><div class="save" id="save" role="status">Progress saves in this browser.</div><button class="resetbtn" id="resetall" type="button">Reset all answers</button></div>
+  </header>
+  <main id="main"></main>
+</div>
+
+<script>
+const QUESTIONS = [{"c": "Vaccine reactions", "p": "Chloe, 15, gets her Tdap booster at a school clinic. Eight minutes later she says her throat feels tight and her voice is hoarse.\n\nShe fainted once last year during a blood draw. She has mild asthma and uses salbutamol before soccer. She ate a granola bar with peanuts at lunch, which she eats often without problems. Her mother has a penicillin allergy.\n\nThe nurse notes hives spreading over her chest and arms. Chloe says she feels lightheaded. The nurse has already given oral cetirizine. Chloe weighs 52 kg. Her friends are crowding around her, and her mother is on the way to the school.\n\nVitals: HR 124, BP 84/50, RR 26, SpO2 92% on room air.\nExam: Generalized hives. Audible wheeze. Swollen lips. Skin warm and flushed, not pale or clammy.\n\nWhat is the most important immediate step?", "o": ["Lie her flat and observe, since she fainted before", "Give salbutamol by inhaler for her asthma flare", "Give IV corticosteroids and arrange a hospital transfer", "IM epinephrine 0.01 mg/kg into the mid-outer thigh", "Wait 15 minutes for the cetirizine to take effect"], "a": 3, "e": "Correct: D. Skin involvement with respiratory symptoms and low BP minutes after a vaccine is anaphylaxis. Call for help, assess ABCs and give IM epinephrine (1 mg/mL, 0.01 mg/kg) in the mid anterolateral thigh. Repeat every 5 minutes if symptoms persist.\nA: Vasovagal syncope gives pallor, clammy skin and bradycardia that improve lying flat. She is flushed, wheezy and tachycardic.\nB: Salbutamol is an add-on after epinephrine. It does not treat the low BP or the hives.\nC: Other drugs, steroids included, come only after epinephrine.\nE: Antihistamines do not replace epinephrine. Delay raises the risk of death.\nRed herring: Her past faint tempts vasovagal syncope, her asthma tempts an asthma flare, and the peanut snack tempts a food trigger. The timing after the vaccine and the flushed, hypotensive picture point to anaphylaxis, and the treatment is the same whatever the trigger.\nTakeaway: Anaphylaxis: skin or mucosal signs plus respiratory symptoms or low BP. Epinephrine first.", "l": ["W15 O4", "W15 M2"]}, {"c": "Vaccine reactions", "p": "Jasper, 16, gets his HPV vaccine at a pharmacy. About a minute after the injection, while still seated, he goes pale and slumps sideways. The pharmacist lowers him to the floor.\n\nHe skipped breakfast. He is afraid of needles and was sweating before the shot. He has seasonal allergies in spring. His sister had hives after amoxicillin last year. He has had all his childhood vaccines without problems.\n\nWithin a minute of lying down he opens his eyes and says he feels sick to his stomach. He has no itch, no throat tightness and no trouble breathing.\n\nVitals lying down: HR 52, BP 96/58, RR 16, SpO2 99% on room air.\nExam: Pale, cool, clammy skin. No hives. No lip or tongue swelling. Chest clear. Alert and oriented after 2 minutes.\n\nFive minutes later his HR is 74 and BP 112/70.\n\nWhat is the most likely diagnosis?", "o": ["Seizure as a vaccine AEFI", "Immediate drug allergy", "Hypoglycemic episode", "Anaphylaxis to the vaccine", "Vasovagal syncope"], "a": 4, "e": "Correct: E. Collapse near the injection with pallor, clammy skin and bradycardia that improve when lying flat fits vasovagal syncope. He has no hives, no respiratory symptoms and his BP recovers.\nA: A brief faint with quick recovery and no post-event confusion is syncope. A febrile seizure after MMRV comes 7 to 10 days later.\nB: An immediate drug allergy would show skin or respiratory signs. His sister's reaction does not transfer to him.\nC: Skipping breakfast is a contributor, but bradycardia, pallor and fast recovery when lying flat fit a vasovagal faint.\nD: Anaphylaxis gives hives or angioedema, wheeze or throat symptoms, and tachycardia with low BP. He has none and improves supine.\nRed herring: His sister's hives tempt an allergy, his seasonal allergies tempt atopy, and the skipped breakfast tempts hypoglycemia. Bradycardia, pallor and recovery when supine point to vasovagal syncope.\nTakeaway: If the diagnosis is uncertain and anaphylaxis is plausible, treat promptly.", "l": ["W15 O2", "W15 O3"]}, {"c": "Vaccine reactions", "p": "Mila, 13 months, is brought to the emergency department after a 2-minute generalized seizure at home. She is now drowsy but rousable.\n\nNine days ago she received her first MMRV vaccine. Since yesterday she has had a fever of 39.4°C and a faint rash on her trunk. Her older brother has a cold. Her father had febrile seizures as a toddler. She has had no head injury.\n\nShe is drinking and has wet diapers. She has no vomiting and no diarrhea.\n\nVitals: T 39.2°C, HR 150, RR 32, SpO2 99%.\nExam: Drowsy, then alert and playing after 30 minutes. Fontanelle flat. No neck stiffness. Faint pink maculopapular rash on the trunk. Ears and throat mildly red.\n\nHer parents ask whether the vaccine caused this. What is the best response?", "o": ["This is anaphylaxis to MMRV, so give IM epinephrine and avoid all future vaccines", "A known MMRV effect at 7 to 10 days. Assess her, then consider reporting", "The seizure 9 days later cannot be linked to the vaccine, so no report is needed", "A seizure proves the vaccine caused harm, so report it as a confirmed vaccine injury", "This is measles from exposure. Start airborne precautions and notify public health"], "a": 1, "e": "Correct: B. MMR or MMRV commonly causes fever or rash about a week later. The first MMRV dose in young children carries a small increased febrile seizure risk 7 to 10 days later. Assess the seizure and fever urgently, then consider AEFI reporting. Proof of causation is not required to report.\nA: Anaphylaxis comes within minutes, with hives, wheeze or low BP. A fever and seizure on day 9 is not anaphylaxis.\nC: Timing fits a known MMRV effect. A temporal link with no clear alternative cause is a reason to report.\nD: Timing alone does not establish that the vaccine caused an event. Report on a temporal link, not as proven injury.\nE: Vaccine fever and rash about a week after MMRV are expected. She has no cough, coryza or conjunctivitis.\nRed herring: Her father's febrile seizures and her brother's cold tempt you to ignore the vaccine, and the rash tempts measles. The day 9 timing after a first MMRV dose fits a known effect.\nTakeaway: Report serious or unexpected events with a temporal link and no clear alternative cause.", "l": ["W15 O1", "W15 O3", "W15 O5"]}, {"c": "Vaccine reactions", "p": "Daniel, 19, comes to the emergency department with sharp chest pain for 1 day. It is worse lying flat. He got his second COVID-19 vaccine dose 3 days ago.\n\nHe had a sore arm and a low fever the day after the shot, now gone. He lifted weights 2 days ago and strained his chest. He vapes nicotine. His father had a heart attack at 58. He takes no medications.\n\nHe has mild shortness of breath and felt his heart racing last night. He has no cough and no leg swelling. He plays university basketball and had no symptoms before the vaccine.\n\nVitals: T 37.6°C, HR 108, BP 122/74, RR 20, SpO2 97% on room air.\nExam: Chest wall not tender. Heart sounds normal. Lungs clear. No calf tenderness.\n\nECG: diffuse ST elevation\nTroponin: elevated\n\nWhat is the best next step?", "o": ["Withhold reporting, since proof that the vaccine caused it is missing", "Treat anaphylaxis with IM epinephrine and observe for 4 hours", "Treat a pectoral muscle strain from weightlifting with NSAIDs", "Reassure him, since a sore arm and fever are expected effects", "Assess for myocarditis and report the AEFI to public health"], "a": 4, "e": "Correct: E. Chest pain, dyspnea or palpitations in the days after a COVID-19 vaccine need assessment for myocarditis or pericarditis. Investigate with cardiac evaluation. A serious event with a temporal link and no clear alternative cause is reported to the local public health unit.\nA: Proof of causation is not required to report an AEFI.\nB: Anaphylaxis comes within minutes, not days, with hives, wheeze or low BP.\nC: The chest wall is not tender and the troponin is raised. A muscle strain does not explain either.\nD: The sore arm and fever were expected, but chest pain with ECG and troponin changes is not.\nRed herring: The weightlifting tempts a strain, and his father's heart attack tempts coronary disease. The timing after the vaccine with ECG and troponin changes points to myocarditis.\nTakeaway: Document vaccine product, dose, lot, time, symptoms, findings, treatment and outcome.", "l": ["W15 O2", "W15 O5"]}, {"c": "Vaccine reactions", "p": "Leo, 3 months, is brought in for episodes of screaming and drawing up his legs since yesterday. Between episodes he is quiet and pale. He vomited twice this morning.\n\nFive days ago he received his routine 2-month vaccines, including oral rotavirus vaccine. He had a low fever and fussiness the day after, which settled. He is formula fed and switched brands last week. His cousin has gastroenteritis.\n\nToday his mother found blood and mucus in his diaper. His older sister had a stomach bug last month that settled in 2 days. He was born at term and has grown well along the 50th percentile.\n\nVitals: T 37.4°C, HR 168, RR 40, SpO2 99%.\nExam: Pale and lethargic between episodes. A sausage-shaped mass in the right upper abdomen. No rash. Fontanelle flat.\n\nWhat is the most urgent concern?", "o": ["Intussusception after rotavirus vaccine", "Viral gastroenteritis from his cousin", "Late anaphylaxis to the 2-month vaccines", "Expected fussiness after routine vaccines", "Cow's milk protein allergy after new formula"], "a": 0, "e": "Correct: A. Episodic severe abdominal pain, vomiting or bloody stool within a week of infant rotavirus vaccine warrants evaluation for intussusception. Use tests guided by the syndrome, such as an abdominal assessment.\nB: Gastroenteritis does not explain episodic screaming with a sausage-shaped mass.\nC: Anaphylaxis comes within minutes, not days, with skin, respiratory or BP changes.\nD: Expected effects are local pain, low fever and fussiness that settle. Bloody stool and an abdominal mass are not expected.\nE: A formula change does not explain a palpable mass, lethargy and episodic pain.\nRed herring: His cousin's gastroenteritis and the formula switch tempt a gut infection or food allergy. The timing after rotavirus vaccine, bloody stool and a mass point to intussusception.\nTakeaway: Investigate AEFIs that are severe, unexpected, persistent or clinically unexplained.", "l": ["W15 O1", "W15 O3"]}, {"c": "Vaccine hesitancy", "p": "Amara, 34, brings her 12-year-old niece Grace to a vaccine clinic after a referral from Grace's hematologist. Grace has sickle cell disease. Amara became Grace's guardian 6 months ago. They arrived in Canada as refugees last year.\n\nAmara speaks French and limited English. She took an unpaid day off work for the visit. No one in the family has had the COVID-19 vaccine. Amara is 5 months pregnant.\n\nShe says a friend showed her a video claiming the vaccine damages the heart. She also believes Grace had COVID last winter and is now protected. She is afraid of making the wrong choice in her new role.\n\nVitals (Grace): T 36.8°C, HR 84, BP 104/64.\nExam: Well child. Mild scleral icterus, her baseline.\n\nWhich is the best first step in counselling?", "o": ["Explain the trial data in detail before she raises questions", "Advise her to delay until after her baby is born", "Tell her the video is false and that refusing harms Grace", "Use a French interpreter and hear all her concerns first", "Record her as a vaccine refuser and book a later visit"], "a": 3, "e": "Correct: D. Start by organizing supports such as an interpreter, then let the family speak about all their concerns before you respond. The key is to listen and find out what they know about the disease and the vaccine. Coming in despite lost wages shows hesitancy, not refusal.\nA: Information comes after you hear her concerns, in culturally appropriate language at her level.\nB: Delay ignores Grace's high risk with sickle cell disease and does not address her fears.\nC: Confronting her skips listening and fuels distrust, one of the main drivers of hesitancy.\nE: A refuser would not lose a day of wages to come. She is hesitant, on a spectrum toward acceptance.\nRed herring: Her trust in the video tempts you to correct her at once, and her pregnancy tempts you to defer. Listening with an interpreter comes first.\nTakeaway: WHO: hesitancy is delay in acceptance or refusal of vaccines despite available services.", "l": ["W15 O6", "W15 O7"]}, {"c": "Allergic rhinitis", "p": "Tariq, 17, has itchy, watery eyes, sneezing and a runny nose every year from late spring to the end of June. This year he struggles to focus during exams.\n\nThree weeks ago he started a decongestant nasal spray from the pharmacy. He now uses it 4 times a day and feels more blocked than before. He has a cat at home, with no symptoms indoors in winter. His younger brother has eczema. He has had no fever and no sore throat.\n\nHis symptoms are worse outdoors and on windy days. He has no loss of smell.\n\nVitals: T 36.9°C, HR 72, BP 118/70, RR 14.\nExam: Pale, swollen turbinates with clear discharge. Red conjunctivae. Throat normal. No nasal polyps seen.\n\nSkin prick test: positive to grass pollen. Negative to dust mite and cat.\n\nWhat is the best management plan?", "o": ["Remove the cat from the home and start a daily nasal steroid", "Wash sheets weekly in hot water and cover pillows and mattress", "Nasal steroid daily, non-sedating antihistamine, stop spray", "Start amoxicillin for bacterial sinusitis and continue the spray", "Increase the decongestant spray and add diphenhydramine at night"], "a": 2, "e": "Correct: C. Seasonal symptoms in late spring and June with a positive test to grass pollen fit allergic rhinitis. Nasal steroids are foundational and work best daily. Second-generation non-sedating antihistamines are preferred. Decongestant nose sprays make congestion worse and should be stopped.\nA: His cat test is negative and he has no winter symptoms. The trigger is grass pollen.\nB: Hot-water washing targets dust mites, which tested negative.\nD: Itching is pathognomonic for allergic rhinitis. He has no fever, and sinusitis is not supported.\nE: Decongestant sprays worsen congestion, and first-generation antihistamines such as Benadryl are avoided.\nRed herring: The cat tempts pet allergy, and his brother's eczema tempts atopy in general. The late spring to June timing and the grass pollen test identify the trigger.\nTakeaway: Pollen seasons: trees in spring, grass into June, ragweed August to September.", "l": ["W15 3.2", "W15 3.3"]}, {"c": "Food allergy", "p": "Oliver, 9 months, ate yogurt for the first time. Within minutes he had hives over his whole body. While his parents got diphenhydramine he vomited and began to cough. When paramedics arrived he was wheezing and received epinephrine.\n\nHe has moderate eczema treated with a moisturizer that contains coconut oil. His older sister has a peanut allergy. He tolerated infant formula made from cow's milk for 2 months as a newborn, then was breastfed only.\n\nAt the allergy clinic 4 weeks later, his skin prick test to milk is negative. The test for this food is about 85% sensitive and 63% specific.\n\nVitals: T 36.8°C, HR 128, RR 30.\nExam: Patches of eczema on the cheeks and elbows. Otherwise well.\n\nWhat is the best interpretation of the negative test?", "o": ["Milk allergy is still likely. Do serum specific IgE and keep avoiding milk", "The negative result means the reaction was a food intolerance", "The negative test rules out milk allergy. Restart yogurt at home", "The reaction was eczema flaring from yogurt, not an allergy", "Skin testing is highly sensitive, so he should do a full oral challenge at home"], "a": 0, "e": "Correct: A. A convincing history of anaphylaxis gives a high pre-test probability, about 95%. With a negative LR of about 0.2, the post-test probability stays about 75%. A test must be read in the context of the history, so further testing such as serum specific IgE is needed.\nB: Intolerance has a known mechanism, such as lactose intolerance. Hives, vomiting and wheeze within minutes are immune.\nC: A negative test does not rule out allergy when the history is convincing. Food testing is prone to false negatives.\nD: Prospective studies did not show that food intake flares eczema. Wheeze and vomiting are anaphylaxis.\nE: Oral challenges are the gold standard but are done under supervision, and only when history and testing do not settle the question.\nRed herring: Early formula tolerance and the negative test tempt you to clear milk. His eczema and sister's allergy raise the pre-test risk, and the story is anaphylaxis.\nTakeaway: The best allergy test is the clinical history.", "l": ["W15 M3", "W15 3.3"]}, {"c": "Food allergy", "p": "Jax, 5 months, had scrambled egg for the first time yesterday. After a few bites he developed hives around his mouth and on his torso. The hives lasted about an hour and resolved on their own.\n\nHis parents went to the pharmacy last night. The pharmacist suggested a non-sedating antihistamine and advised them to see their family doctor. They now want to stop all new foods until they see an allergist.\n\nHe has eczema on his cheeks. His older brother has a peanut allergy. He eats rice cereal, pears and cow's milk yogurt without problems. He had no vomiting, cough, wheeze or floppiness.\n\nVitals: T 36.9°C, HR 130, RR 32, SpO2 99%.\nExam: Mild eczema on the cheeks. No hives now. Chest clear.\n\nWhat is the best plan from the family physician?", "o": ["Reintroduce scrambled egg at home in small daily doses to build tolerance", "Make a final diagnosis and skip referral, since the reaction was mild", "Order a serum IgE panel to all common foods before any advice", "Tell the family to avoid all allergenic foods until the allergist visit", "Epinephrine autoinjector, avoid egg, keep tolerated foods, refer"], "a": 4, "e": "Correct: E. Immediate hives after a first exposure, with eczema and a sibling with food allergy, fit a possible egg allergy. The family physician gives a presumptive diagnosis, an epinephrine autoinjector, egg avoidance, advice to keep eating foods he tolerates, including common allergens, and a referral to an allergist.\nA: Home exposure to raw or lightly cooked egg risks a reaction. A baked egg challenge happens under the allergist's care.\nB: The family physician gives a presumptive diagnosis. The allergist confirms it with testing.\nC: Broad panels without a history mislead. Testing confirms a diagnosis suggested by history.\nD: Stopping all new foods is a mistake. Tolerance develops when foods are eaten, so early introduction matters.\nRed herring: The mild, short reaction tempts you to skip referral, and the family's fear tempts a blanket food ban. Avoid egg only, keep the rest, and refer.\nTakeaway: Children will likely outgrow milk and egg allergies.", "l": ["W15 3.3", "W15 3.2"]}, {"c": "Venom allergy", "p": "Robert, 52, was mowing his lawn when he ran over a nest in the ground. He was stung three times on the leg. Within 10 minutes he had hives all over and felt short of breath, with a tight chest.\n\nHis wife gave him diphenhydramine and drove him to the emergency department, where he received epinephrine and recovered. He takes metoprolol for hypertension. He had a large swollen area on his arm after a bee sting 5 years ago, which lasted 2 days. He has hay fever in the fall.\n\nHe now asks how to prevent this from happening again. He works as a landscaper and spends most summer days outdoors. He has no history of asthma and no other drug allergies.\n\nVitals at follow-up: HR 64, BP 128/80, RR 14.\nExam: Normal. Healed sting sites.\n\nWhich insect and plan fit best?", "o": ["Yellow jacket. Venom testing by intradermal test and venom immunotherapy", "Honeybee. No follow-up, since his prior reaction was a large local reaction", "Fire ant. Avoid going barefoot outdoors, with no further testing needed", "Yellow jacket. Daily antihistamine during summer as the only treatment", "Paper wasp. Skin prick testing to pollens to explain his fall symptoms"], "a": 0, "e": "Correct: A. A nest in the ground found while mowing points to yellow jackets. He had a systemic extracutaneous reaction with breathing symptoms. Venom testing uses intradermal tests in those who had anaphylaxis, and venom immunotherapy is effective, lowering the risk of a systemic reaction to under 5%.\nB: His prior swelling over 10 cm lasting 1 to 2 days was a large local reaction, but this sting caused anaphylaxis. Honeybees do not nest in the ground.\nC: Nothing here points to fire ants. A lawn nest found while mowing fits yellow jackets.\nD: Antihistamines do not prevent venom anaphylaxis. Immunotherapy reduces death from a sting.\nE: His fall hay fever is a separate problem and does not identify the insect.\nRed herring: The old bee sting tempts a honeybee, and his fall hay fever tempts a pollen work-up. Metoprolol raises his risk, since beta blockers interfere with treatment of allergic reactions.\nTakeaway: EpiPen and venom immunotherapy are for extracutaneous systemic reactions.", "l": ["W15 M2", "W15 3.2", "W15 3.3"]}, {"c": "Drug allergy", "p": "Sandra, 47, is admitted with pneumonia. Her chart says \"penicillin allergy.\" The team wants to give a beta-lactam.\n\nShe says her mother told her she had a rash with amoxicillin at age 5, during an ear infection with a fever. She does not remember it. She has taken no penicillin since. Her mother is also \"allergic to penicillin.\" Sandra took cephalexin for a skin infection 3 years ago without problems.\n\nShe has no history of blistering, mouth sores, joint pain or breathing trouble with any drug. She has type 2 diabetes on metformin and lives with her husband. She worries that a substitute antibiotic will be less effective.\n\nVitals: T 38.6°C, HR 102, BP 124/76, RR 22, SpO2 93% on room air.\nExam: Crackles at the right base. No rash.\n\nWhich statement best describes her label?", "o": ["She has a severe delayed reaction, a hard contraindication for penicillin", "Her cephalexin tolerance proves she has a delayed type IV allergy", "She inherited the allergy from her mother and must avoid all beta-lactams", "Most likely not allergic, and a candidate for penicillin skin testing", "A childhood rash proves IgE allergy that persists lifelong"], "a": 3, "e": "Correct: D. Over 90% of patients who report penicillin allergy are not allergic on skin testing. Immediate allergy wanes, with 80% not allergic after 10 years of avoidance. The most common cause of a rash during treatment is the infection itself. Penicillin is the one drug with a standardized skin test.\nA: Severe delayed reactions include blistering, mucosal or organ involvement. She had none.\nB: Tolerating cephalexin says nothing about a type IV allergy to penicillin.\nC: Allergy is not inherited from a parent. That assumption is a common reason for a false label.\nE: Immediate penicillin allergy wanes over time. A rash during a febrile infection is often from the infection.\nRed herring: Her mother's label tempts an inherited allergy, and the old rash tempts lifelong avoidance. The history fits a viral rash and a label that has likely waned.\nTakeaway: Beta-lactam allergy labels lead to broader alternative antibiotics.", "l": ["W15 3.3", "W15 M1"]}, {"c": "Hypersensitivity", "p": "Kenji, 6, is brought in on day 8 of a 10-day amoxicillin course for strep throat. Since yesterday he has had fever, an itchy rash and painful, swollen knees and ankles.\n\nHe had a cold 2 weeks ago. His cousin has juvenile arthritis. He had hives to a bee sting last summer. He has taken amoxicillin once before at age 3 without problems.\n\nHe is limping and does not want to walk. He has no mouth sores, no peeling skin and no breathing trouble. His sore throat settled on day 3 of the antibiotic. He has no recent travel and no tick bites.\n\nVitals: T 38.4°C, HR 116, BP 98/60, RR 22.\nExam: Urticarial and red plaques on the trunk and limbs. Swollen, tender knees and ankles. No mucosal lesions. No blisters. Mild lymph node swelling.\n\nUrinalysis: trace protein\n\nWhich Gell and Coombs type best explains this reaction?", "o": ["Type IV, T cell-mediated", "Type III, immune complex", "Acute rheumatic fever", "Type I, IgE-mediated", "Type II, antibody-mediated"], "a": 1, "e": "Correct: B. Rash, fever and joint pain while on amoxicillin, starting days into the course, fit a serum sickness-like reaction. This is a type III immune complex reaction, where complexes deposit in vessel basement membranes.\nA: Type IV reactions include contact dermatitis, morbilliform eruptions and SJS/TEN, not arthritis with fever.\nC: Rheumatic fever follows untreated strep by 1 to 5 weeks. He is on treatment, and the rash is urticarial.\nD: Type I reactions are immediate, with hives, wheeze or low BP within minutes of a dose.\nE: Type II reactions destroy cells, as in drug-induced cytopenia or hemolytic anemia.\nRed herring: His strep throat tempts rheumatic fever, his cousin's arthritis tempts a rheumatologic disease, and the bee sting tempts IgE allergy. The drug timing with fever, rash and joint pain fits serum sickness.\nTakeaway: Do not give the drug again after these reactions without an allergist or clinical pharmacologist.", "l": ["W15 M1"]}, {"c": "Autoimmunity", "p": "Linda, 48, has had morning stiffness lasting 2 hours and swelling in both hands and wrists for 4 months. She works as a seamstress and now struggles to hold a needle.\n\nShe has smoked a pack a day for 25 years. Her dentist is treating her for periodontal disease. Her mother had psoriasis. She had a viral illness with a rash 5 months ago. She takes ibuprofen with partial relief.\n\nShe has no back pain, no mouth ulcers and no rash now. Her symptoms improve as the day goes on. She has no recent diarrhea or eye pain.\n\nVitals: T 37.1°C, HR 78, BP 130/82, RR 14.\nExam: Symmetric swelling and tenderness of the MCP and PIP joints and both wrists. No skin plaques. No nail pitting. Spine mobile.\n\nESR 48 mm/h\nAnti-citrullinated protein antibodies (ACPA): positive\nHLA typing: HLA-DRB1 shared epitope\n\nWhich mechanism best explains her disease?", "o": ["Antibodies against the acetylcholine receptor block signalling at the joint", "Defective Fas-mediated deletion lets self-reactive T cells survive in the thymus", "A superantigen links the TCR to MHC II and activates T cells nonspecifically", "Release of sequestered self-antigens after tissue injury activates ignorant T cells", "Citrullinated self-proteins bound by the MHC-SE drive T and B cell activation"], "a": 4, "e": "Correct: E. RA is linked to an HLA-DRB1 allele that encodes the shared epitope. The MHC-SE binds strongly to self-proteins modified by citrullination. Smoking and P. gingivalis infection promote citrullination and molecular mimicry. T and B cell activation then drives ACPA production and joint destruction.\nA: Acetylcholine receptor antibodies cause myasthenia gravis, not joint disease.\nB: Defective deletion is a listed mechanism, but ACPA with the shared epitope points to citrullinated antigen.\nC: Superantigens cause polyclonal activation, as in Kawasaki disease.\nD: Sequestered antigen release after injury is the example of uveitis, and it is often transient.\nRed herring: Her mother's psoriasis tempts psoriatic arthritis, and the past viral rash tempts a post-infectious cause. ACPA with the shared epitope and her smoking point to RA.\nTakeaway: RA is a mixed antibody and T cell-mediated disease, 3 times more common in women.", "l": ["W15 M4", "W15 M5"]}, {"c": "HIV", "p": "Marcus, 38, has had a dry cough, fever and shortness of breath for 3 weeks. He has lost 8 kg over 6 months and has night sweats.\n\nHe has not seen a doctor in 10 years. He had several sexual partners and has not been tested for HIV. He works in a long-term care home where one resident was diagnosed with influenza last week. He smokes cannabis. He has no travel.\n\nHe has oral thrush. He has no hemoptysis and no chest pain. He has not had a tuberculin skin test since nursing school entry testing years ago.\n\nVitals: T 38.3°C, HR 112, BP 118/72, RR 28, SpO2 88% on room air, dropping to 82% when he walks.\nExam: White plaques on the tongue that scrape off. Generalized lymph nodes. Few crackles.\n\nHIV test: positive\nCD4 count: 90 cells/µL\nLDH: elevated\nChest X-ray: bilateral interstitial pattern\nCT chest: ground glass opacities\n\nWhat is the most likely diagnosis and treatment?", "o": ["CMV pneumonia, treated with ganciclovir", "Tuberculosis, treated with four-drug therapy", "PJP, treated with TMP-SMX", "Influenza pneumonia, treated with oseltamivir", "Cryptococcal pneumonia, treated with fluconazole"], "a": 2, "e": "Correct: C. Advanced HIV with CD4 under 200, dyspnea, hypoxemia, high LDH, an interstitial chest film and ground glass on CT fit PJP. Treatment is TMP-SMX, with clindamycin-primaquine second line and adjunctive steroids if severe.\nA: CMV disease is a risk at CD4 under 100, but the LDH and ground glass pattern fit PJP.\nB: TB gives cough over 3 weeks with hemoptysis and constitutional symptoms. The interstitial pattern and high LDH fit PJP better.\nD: Influenza has a short course. Three weeks of weight loss and hypoxemia with CD4 of 90 points to PJP.\nE: Cryptococcus causes meningitis and pulmonary nodules, not diffuse ground glass with high LDH.\nRed herring: The influenza case at work tempts flu, and the night sweats tempt TB. The CD4 count, LDH and ground glass pattern point to PJP.\nTakeaway: AIDS: weight loss, lymphadenopathy, fever, opportunistic infections such as PJP and malignancy such as Kaposi sarcoma.", "l": ["W15 O9", "W15 O10", "W15 1.2"]}, {"c": "Opportunistic infection", "p": "Thomas, 42, has HIV and stopped his antiretroviral therapy a year ago. He has had a headache and fever for 2 weeks. Today his partner says he seems confused.\n\nHe keeps pigeons in his backyard. He had genital herpes 3 years ago. His brother had bacterial meningitis as a child. He takes no medications now.\n\nHe has nausea and blurry vision. He has no rash and no cough. He has lost 6 kg over 3 months and lives with his partner, who is well.\n\nVitals: T 38.2°C, HR 98, BP 136/84, RR 16.\nExam: Slow to answer. Mild neck stiffness. No focal weakness. A few raised papules with a central dip on his face.\n\nCD4 count: 40 cells/µL\nCT head: no mass\nLumbar puncture: opening pressure high, lymphocytes, low glucose\nCSF India ink and cryptococcal antigen (CrAg): positive\n\nWhat is the best initial treatment?", "o": ["Fluconazole alone, then restart antiretrovirals", "Ceftriaxone and vancomycin for bacterial meningitis", "Ganciclovir for CMV meningoencephalitis", "Amphotericin B plus flucytosine, then fluconazole", "IV acyclovir for herpes simplex encephalitis"], "a": 3, "e": "Correct: D. Advanced HIV with subacute headache, high opening pressure, umbilicated papules and a positive CrAg fit cryptococcal meningitis. Treatment is amphotericin B plus flucytosine for induction, then fluconazole for consolidation and maintenance. Monitor raised pressure with serial lumbar punctures.\nA: Fluconazole is consolidation and maintenance, not induction.\nB: Bacterial meningitis is acute, with neutrophils in the CSF. His course is 2 weeks and the CrAg is positive.\nC: CMV causes meningoencephalitis in advanced HIV, but the CrAg is positive.\nE: HSV encephalitis gives temporal lobe lesions. The CrAg is positive.\nRed herring: His brother's meningitis tempts a bacterial cause, and the old genital herpes tempts HSV. The pigeons, low CD4, raised pressure and CrAg point to Cryptococcus.\nTakeaway: C. neoformans is associated with bird excreta and causes meningitis and pulmonary nodules.", "l": ["W15 O10", "W15 O11"]}, {"c": "Opportunistic infection", "p": "Rana, 55, had a kidney transplant 7 weeks ago. She takes tacrolimus, mycophenolate and prednisone. For 6 days she has had fever, fatigue and muscle aches.\n\nHer donor was CMV positive and she was CMV negative before transplant. Her grandson has a cold. She had a UTI 2 weeks ago, treated with nitrofurantoin. She has no cough and no diarrhea. She lives with her daughter and two grandchildren and has not travelled.\n\nHer graft site is not tender and her urine output is normal.\n\nVitals: T 38.5°C, HR 96, BP 134/80, RR 16, SpO2 98%.\nExam: Tired but well. No rash. Lungs clear. Abdomen soft. Graft not tender.\n\nWBC 2.4 × 10⁹/L (ref 4-10)\nPlatelets 92 × 10⁹/L (ref 150-450)\nALT 98 U/L (mildly raised)\nCreatinine: stable\nUrinalysis: normal\nBlood cultures: no growth at 48 hours\n\nWhich test and treatment fit best?", "o": ["Respiratory viral PCR, then oseltamivir", "Galactomannan antigen, then voriconazole", "Urine culture, then a second course of nitrofurantoin", "Monospot, then supportive care for EBV mononucleosis", "CMV PCR, then ganciclovir or valganciclovir"], "a": 4, "e": "Correct: E. Fever, leukopenia, thrombocytopenia and mild hepatitis after a solid organ transplant fit CMV syndrome. A CMV-positive donor into a CMV-negative recipient raises the risk. Monitor with CMV PCR and treat with ganciclovir or valganciclovir.\nA: She has no cough or respiratory symptoms.\nB: Galactomannan screens for Aspergillus, which gives pulmonary disease. Her lungs are clear.\nC: Her urinalysis is normal and the UTI was treated. It does not explain cytopenias and hepatitis.\nD: EBV mononucleosis peaks in 15 to 19 year olds and gives pharyngitis and nodes. The monospot does not fit here.\nRed herring: The recent UTI tempts a urinary source, and her grandson's cold tempts a respiratory virus. The donor mismatch and the CMV syndrome pattern point to CMV.\nTakeaway: Give prophylaxis to transplant recipients for infections that have no vaccine.", "l": ["W15 O9", "W15 O10"]}, {"c": "Fungi", "p": "Victor, 61, has poorly controlled type 2 diabetes. He is admitted with diabetic ketoacidosis. On day 2 he develops pain and swelling around his right eye and a black patch inside his nose.\n\nHe gardens and handles compost. He had a cat scratch last week. He takes no steroids and has no cancer. He had a sinus infection last spring treated with amoxicillin.\n\nHe now has double vision and a headache. His glucose readings at home have run between 15 and 22 mmol/L for months because he stopped his insulin. He lives alone.\n\nVitals: T 38.4°C, HR 108, BP 128/80, RR 22.\nExam: Swelling of the right eyelids and cheek. A black, necrotic area on the right nasal turbinate. Reduced eye movement on the right.\n\nGlucose 28 mmol/L, pH 7.18\nWBC 15.2 × 10⁹/L (ref 4-10)\nBiopsy: broad, ribbon-like hyphae with few septations and 90° branching\n\nWhat is the best management?", "o": ["Fluconazole and correction of the glucose", "Amoxicillin-clavulanate for bacterial sinusitis", "Amphotericin B and urgent surgical debridement", "Doxycycline for cat scratch disease", "Voriconazole for invasive aspergillosis"], "a": 2, "e": "Correct: C. Rhinocerebral infection in a hyperglycemic, acidotic diabetic, with wide ribbon-like hyphae with few septations and 90° branching, fits mucormycosis (Rhizopus, Mucor). Treat with amphotericin B and surgery.\nA: Fluconazole treats Candida and Cryptococcus, not the agents of mucormycosis.\nB: Bacterial sinusitis does not give black necrosis with fungal hyphae on biopsy.\nD: Cat scratch disease causes granulomas in nodes, not necrotic sinus disease.\nE: Voriconazole treats Aspergillus, which has narrow septate hyphae.\nRed herring: The cat scratch tempts Bartonella, the compost tempts Aspergillus, and the old sinus infection tempts bacteria. The DKA and ribbon-like hyphae point to mucormycosis.\nTakeaway: Mucormycosis agents thrive in a hyperglycemic, acidotic state.", "l": ["W15 O9", "W15 O11"]}, {"c": "Fungi", "p": "Gabriel, 58, is in hospital with acute myeloid leukemia. He has been neutropenic for 18 days after chemotherapy. He has had fever for 6 days despite piperacillin-tazobactam.\n\nHe started a new cough 2 days ago with streaks of blood. He has a central line. His hospital room is next to a construction zone. He takes fluconazole prophylaxis. He had shingles a year ago.\n\nHe has pleuritic chest pain. He has no rash and no diarrhea. His nurse notes that his mouth care is good and his line dressing was changed yesterday.\n\nVitals: T 38.9°C, HR 112, BP 112/68, RR 24, SpO2 92% on room air.\nExam: Few crackles at the left base. Line site clean. No mouth ulcers.\n\nANC 0.1 × 10⁹/L\nBlood cultures: no growth\nCT chest: nodules with a surrounding halo\nSerum galactomannan: positive\n\nWhat is the best treatment?", "o": ["Four-drug therapy for tuberculosis", "Valacyclovir for disseminated zoster", "Vancomycin for a central line infection", "Voriconazole for invasive aspergillosis", "Fluconazole at a higher dose for Candida"], "a": 3, "e": "Correct: D. Prolonged neutropenia in AML is a high-risk setting for invasive mold infection. Hemoptysis, CT nodules and a positive galactomannan point to invasive aspergillosis. Treat with voriconazole for 6 to 12 weeks.\nA: Nothing points to TB exposure, and the galactomannan points to Aspergillus.\nB: He has no rash. Past shingles does not explain lung nodules with positive galactomannan.\nC: The line site is clean and cultures are negative. The lung is the source.\nE: Fluconazole has limitations beyond Candida and does not cover Aspergillus. He is already on it.\nRed herring: The central line tempts a line infection, and the past shingles tempts VZV. The prolonged neutropenia, construction nearby and positive galactomannan point to Aspergillus.\nTakeaway: Consider empiric antifungals when fever persists 4 to 7 days in a still-neutropenic patient.", "l": ["W15 O9", "W15 O10", "W15 O11"]}, {"c": "Antifungals", "p": "A 60-year-old on simvastatin and warfarin starts oral fluconazole for Candida esophagitis. His INR was stable at 2.5 for a year. Two weeks later his INR is 4.8 and he has muscle aches. He also eats grapefruit daily and has done so for years. Which property of fluconazole best explains these changes?", "o": ["It inhibits human CYP450 enzymes", "It blocks 1-3 β-D-glucan synthesis", "It needs no renal dose adjustment", "It inserts into the cell membrane"], "a": 0, "e": "Correct: A. Azoles inhibit fungal lanosterol 14-α-demethylase, a CYP450 enzyme, to stop ergosterol synthesis. They also inhibit human CYP450 enzymes, so drug interactions are a caution.\nB: Glucan synthesis inhibition is how echinocandins work, and they have few drug interactions.\nC: Fluconazole does need renal dose adjustment, and dose rules do not explain an interaction.\nD: Membrane insertion is how amphotericin B works.\nRed herring: Daily grapefruit tempts a food cause. The timing with fluconazole points to the drug.\nTakeaway: Azoles: QT prolongation and hepatotoxicity are also adverse effects.", "l": ["W15 O11"]}, {"c": "Antifungals", "p": "A 34-year-old with HIV and cryptococcal meningitis gets an IV antifungal that inserts into the fungal cell membrane and causes cell death. He had chills and fever during each infusion. On day 5 his creatinine has doubled. He also got IV contrast for a CT on day 1. Which drug most likely caused it?", "o": ["IV fluconazole", "IV caspofungin", "Amphotericin B", "IV voriconazole"], "a": 2, "e": "Correct: C. Amphotericin B is a polyene that inserts into the fungal cytoplasmic membrane, altering permeability and causing cell death. Its adverse effects include infusion reactions and nephrotoxicity.\nA: Fluconazole inhibits ergosterol synthesis through 14-α-demethylase.\nB: Caspofungin inhibits glucan synthesis and does not insert into the membrane.\nD: Voriconazole also works through 14-α-demethylase.\nRed herring: The contrast tempts contrast nephropathy. The mechanism in the stem names a polyene.\nTakeaway: Cryptococcal meningitis induction: amphotericin B plus flucytosine.", "l": ["W15 O11"]}, {"c": "Hypersensitivity", "p": "A 70-year-old on IV penicillin for endocarditis develops a falling platelet count on day 10. He also got heparin flushes. Testing shows IgG on his platelets that binds only in the presence of penicillin. Which Gell and Coombs type is this?", "o": ["Type III, immune complex deposition", "Type IV, cytotoxic CD8 T cells", "Type I, IgE on mast cells", "Type II, IgG against cell surface"], "a": 3, "e": "Correct: D. Type II reactions use IgM or IgG against cell surface agents, leading to destruction of cells. Drug-induced cytopenia is the classic example.\nA: Type III deposits immune complexes in vessels, as in serum sickness.\nB: Type IV is cell-mediated, as in SJS/TEN or contact dermatitis.\nC: Type I is IgE-mediated, as in anaphylaxis or allergic rhinitis.\nRed herring: The heparin flushes tempt a heparin cause. The antibody binds only with penicillin.\nTakeaway: Type II penicillin reactions: hemolytic anemia, thrombocytopenia, interstitial nephritis.", "l": ["W15 M1"]}, {"c": "Allergy", "p": "A parent asks why allergies are more common now. She grew up on a farm with many siblings and frequent colds and has no allergies. Her children live in a clean city apartment, rarely get sick, and both have hay fever. Which statement reflects the hygiene hypothesis?", "o": ["Frequent early infections drive a Th2, allergy-promoting state", "Early food exposure by mouth causes sensitization to allergens", "Fewer early infections leave a Th2, allergy-promoting state", "A clean environment promotes a Th1, allergy-protecting state"], "a": 2, "e": "Correct: C. The hygiene hypothesis (1989) proposes that a lower rate of early childhood infection explains the rise in allergy. Infection switches the body to an allergy-protecting Th1 state. A clean environment favours an allergy-promoting Th2 state.\nA: Infection pushes toward Th1, which protects against allergy.\nB: Oral exposure builds tolerance. Sensitization occurs through the skin in the dual antigen hypothesis.\nD: Th1 is allergy-protecting, but a clean environment promotes allergy.\nRed herring: The farm detail tempts a rural-risk answer. The hypothesis says the dirty environment protects.\nTakeaway: Th2 drives antibody production by B cells, including IgE.", "l": ["W15 3.1"]}, {"c": "Food allergy", "p": "Parents of a 4-month-old with severe eczema ask how to prevent food allergy. A relative told them to rub coconut oil on his skin and avoid peanut until age 3. Which advice fits the dual antigen hypothesis?", "o": ["Restrict the mother's diet while breastfeeding to prevent allergy", "Introduce allergens at 4 to 6 months, keep food off the skin", "Delay peanut until age 3 and use coconut oil on the eczema daily", "Avoid all allergenic foods until the eczema has fully cleared"], "a": 1, "e": "Correct: B. The dual antigen hypothesis holds that sensitization occurs through the skin and tolerance occurs when food is eaten. Introduce allergenic foods early, at 4 to 6 months, and do not rub food proteins such as coconut oil on the skin.\nA: There is no evidence to support maternal elimination diets.\nC: Delaying peanut is the 2000 advice. Coconut oil is high in protein and risks skin sensitization.\nD: Waiting misses the window for oral tolerance. Eczema is a risk factor, not a reason to delay.\nRed herring: The relative's advice reflects older guidance. LEAP showed early peanut protects high-risk infants.\nTakeaway: Atopic dermatitis, a skin barrier defect, is a risk factor for food allergy.", "l": ["W15 3.1", "W15 3.2"]}, {"c": "Allergy testing", "p": "A 25-year-old has skin prick testing for itchy eyes and sneezing each summer and fall. She stopped her antihistamine a week before. The histamine control gives a 6 mm wheal. Saline gives 1 mm. Grass gives 5 mm, and ragweed gives 3 mm. Which result counts as positive?", "o": ["Ragweed only", "Grass only", "Grass and ragweed", "Neither allergen"], "a": 1, "e": "Correct: B. A positive skin prick test is a wheal at least 3 mm larger than the negative control. Saline is 1 mm, so a positive needs 4 mm or more. Grass at 5 mm is positive. Ragweed at 3 mm is not.\nA: Ragweed does not meet the cutoff and grass does.\nC: Ragweed at 3 mm is only 2 mm above the saline control.\nD: Grass is 4 mm above the saline control, which meets the cutoff.\nRed herring: The 3 mm ragweed wheal tempts you to use 3 mm as an absolute size. The cutoff is relative to the negative control.\nTakeaway: Positive control is histamine. Negative control is saline.", "l": ["W15 M3"]}, {"c": "Tolerance", "p": "A 50-year-old with melanoma starts a drug that blocks CTLA-4 (CD152). Two months later she develops autoimmune thyroiditis and colitis. Her tumour shrinks on CT. She had no autoimmune disease before. Which tolerance mechanism did the drug remove?", "o": ["Peripheral anergy via CTLA-4", "Anatomic sequestration of self-antigen", "Negative selection of B cells in marrow", "Central deletion of T cells in the thymus"], "a": 0, "e": "Correct: A. In the periphery, CTLA-4 (CD152) binds CD80 and blocks signal 2, causing anergy. Blocking CTLA-4 lets co-stimulation through CD28 win, so self-reactive T cells activate.\nB: Sequestered antigen release follows tissue injury, as in uveitis.\nC: B cell negative selection happens in the bone marrow during development.\nD: Central deletion happens in the thymus during development, not after a drug in adulthood.\nRed herring: The tumour response tempts an anti-cancer mechanism. The autoimmune effects point to lost peripheral tolerance.\nTakeaway: Defective immune responses: activation (CD28:CD80) outweighs inhibition (CTLA-4:CD80).", "l": ["W15 M4"]}, {"c": "Autoimmunity", "p": "A 22-year-old develops chest pain and heart failure 2 weeks after a viral illness with fever and diarrhea. Stool testing during the illness found Coxsackie B. Biopsy shows myocarditis. His sister has type 1 diabetes. Which mechanism best explains autoimmunity after this infection?", "o": ["Citrullination of self-protein as in RA", "Superantigen activation as in Kawasaki disease", "Coxsackie B mimicry of myocardium", "HLA-B27 class I association with myocarditis"], "a": 2, "e": "Correct: C. Molecular mimicry occurs when self-antigens look like foreign antigens. Coxsackie B shares antigens with myocardium, causing myocarditis.\nA: Citrullination is the self-antigen modification in RA.\nB: Superantigens cause polyclonal T cell activation, as in Kawasaki disease.\nD: HLA-B27 is linked to ankylosing spondylitis.\nRed herring: His sister's diabetes tempts a genetic answer. The viral trigger with myocarditis points to mimicry.\nTakeaway: Infection triggers autoimmunity through superantigens, molecular mimicry and self-antigen release.", "l": ["W15 M4"]}, {"c": "Autoimmunity", "p": "A 30-year-old woman has 3 months of weight loss, tremor, heat intolerance and bulging eyes. Her thyroid-stimulating hormone is suppressed and her thyroid is diffusely enlarged. Her aunt has lupus. Which pairing of mechanism and target fits her disease?", "o": ["Mixed antibody and T cell, against citrullinated protein", "Antibody-mediated, against the TSH receptor", "Antibody-mediated, against double-stranded DNA", "T cell-mediated, against thyroid follicle cells"], "a": 1, "e": "Correct: B. Graves' disease is an organ-specific, antibody-mediated autoimmune disease targeting the thyroid-stimulating hormone receptor.\nA: Citrullinated proteins are the target in RA, a mixed disease.\nC: Double-stranded DNA is the target in SLE, her aunt's disease.\nD: T cell-mediated diseases include type 1 diabetes and multiple sclerosis.\nRed herring: Her aunt's lupus tempts dsDNA. The thyroid picture points to Graves'.\nTakeaway: Graves' disease is associated with HLA-DR3 and is 4 to 5 times more common in women.", "l": ["W15 M5"]}, {"c": "Vaccine reporting", "p": "A family physician in Ontario sees three patients after vaccines: a sore arm with low fever, hives within minutes treated with epinephrine, and a febrile seizure 9 days after MMRV with no other cause. Which events should she report?", "o": ["None, until the vaccine is shown to cause each event", "The hives and the seizure, to the local public health unit", "Only the hives, since the seizure is not proven to be vaccine-caused", "All three, since any event after a vaccine is reportable"], "a": 1, "e": "Correct: B. Report serious or unexpected events with a temporal link and no clear alternative cause. Proof of causation is not required. In Ontario, clinicians report AEFIs to the local public health unit. Routine mild expected effects generally do not need reporting.\nA: Waiting for proof misses the purpose of reporting.\nC: Proof of causation is not required to report.\nD: Mild expected effects such as a sore arm and low fever generally need no report.\nRed herring: The word expected tempts you to skip the seizure, but it is serious with a temporal link.\nTakeaway: Assess and treat the patient before deciding whether to report.", "l": ["W15 O5"]}, {"c": "Food reactions", "p": "A 28-year-old gets bloating, cramps and diarrhea about 2 hours after a glass of milk, every time, but not after hard cheese. She has no hives, lip swelling or wheeze. Her brother has a peanut allergy. Which term best fits her reaction?", "o": ["Immediate food allergy", "Food pollen syndrome", "Food intolerance", "Food aversion"], "a": 2, "e": "Correct: C. An intolerance has a known mechanism that explains symptoms from a particular food, such as lactose intolerance.\nA: Immediate food allergy occurs within minutes to 1 hour, with skin, respiratory or cardiac signs.\nB: Food pollen syndrome is an immediate oral reaction, with oral pruritis.\nD: An aversion has no mechanism and is not reproducible when the food is blinded.\nRed herring: Her brother's peanut allergy tempts a family allergy label. The GI timing and lactose pattern fit intolerance.\nTakeaway: Over 20% of people change their diet because they believe they have an allergy.", "l": ["W15 3.3"]}, {"c": "Anaphylaxis", "p": "A 7-year-old weighing 23 kg had anaphylaxis to peanut last month. His mother asks which epinephrine autoinjector to carry and when to switch. His older brother, who weighs 40 kg and has a tree nut allergy, carries one too. Which advice is correct for the 7-year-old?", "o": ["EpiPen Jr 0.15 mg now, switching at about 25 kg", "EpiPen Jr 0.15 mg until he weighs 40 kg", "Antihistamine first, then epinephrine if it fails", "EpiPen 0.3 mg now, the same as his brother"], "a": 0, "e": "Correct: A. EpiPen Jr gives 0.15 mg for patients up to 30 kg. Switch at 25 kg, since children keep growing and the higher dose is safe. EpiPen gives 0.3 mg.\nB: Switch at 25 kg, not 40 kg.\nC: Antihistamines do not replace epinephrine. Epinephrine is the only treatment proven for an acute reaction.\nD: At 23 kg he is still in the EpiPen Jr range.\nRed herring: His brother's autoinjector tempts the adult dose. Weight decides.\nTakeaway: Blue to the sky, orange to the thigh.", "l": ["W15 M2"]}];
+const OBJECTIVES = {"W15 1.2": "Review common causes of primary and secondary immunodeficiency.", "W15 3.1": "Describe the immunological aspects of a patient with Allergy.", "W15 3.2": "Describe the clinical aspects of a patient with Atopy / Allergy.", "W15 3.3": "Describe the components of history to determine patients’ allergies (syllabus text ends here).", "W15 M1": "Describe the mechanism of the 4 hypersensitivity reactions and give a clinical example of each (allergy module objective, not in the syllabus file).", "W15 M2": "Define anaphylaxis, how to describe it, and how it is treated (allergy module objective, not in the syllabus file).", "W15 M3": "Explain an approach to the atopic patient and the use of allergy testing (allergy module objective, not in the syllabus file).", "W15 M4": "Describe immune tolerance and how its breakdown leads to autoimmunity (autoimmunity module, not in the syllabus file).", "W15 M5": "Classify autoimmune diseases by organ and by mechanism of tissue damage (autoimmunity module, not in the syllabus file).", "W15 O1": "Recognize common side effects and important adverse events associated with commonly used vaccines.", "W15 O2": "Differentiate expected post-vaccination reactions from potentially serious AEFIs and other clinical conditions.", "W15 O3": "Assess a patient presenting with symptoms following vaccination using timing, clinical features, and relevant history.", "W15 O4": "Recognize and initiate appropriate management of urgent vaccine-related adverse events, particularly anaphylaxis.", "W15 O5": "Identify when an AEFI requires further investigation, documentation, and public-health reporting.", "W15 O6": "Describe factors contributing to Vaccine hesitancy", "W15 O7": "Describe how to counsel families who are vaccine-hesitant", "W15 O9": "Relate common types of immune compromise to the infections and pathogens they predispose to.", "W15 O10": "Develop a basic differential diagnosis and select appropriate initial investigations for an immunocompromised patient with fever.", "W15 O11": "Describe the principles of initial management, including when urgent empiric antimicrobial therapy is required."};
+const L = "ABCDE";
+const N = QUESTIONS.length;
+let cur = 0, showResults = false;
+let ans = new Array(N).fill(null);           // current pick per question
+let tries = QUESTIONS.map(()=>[]);           // every locked attempt: {pick, ok, at}
+let strikes = QUESTIONS.map(()=>[]);         // struck option indexes for the open attempt
+let history = [], db = null, uid = null, writing = false, dirty = false;
+const MAP=document.getElementById("map"); if(MAP && QUESTIONS.length<=60) MAP.open=true;
+const LS_KEY = "differential-week-15-question-bank";
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+
+function score(){ return ans.reduce((n,a,i)=>n+(a!==null&&a===QUESTIONS[i].a?1:0),0); }
+function answered(){ return ans.filter(a=>a!==null).length; }
+function firstTryScore(){ return tries.reduce((n,t)=>n+(t.length&&t[0].ok?1:0),0); }
+function firstTryCount(){ return tries.filter(t=>t.length).length; }
+
+function renderHeader(){
+  const bf=$("#barfill"); if(bf) bf.style.width=(100*answered()/N)+"%";
+  $("#stats").innerHTML = `<span>Question <b>${showResults?"–":cur+1}</b> of <b>${N}</b></span><span>Answered <b>${answered()}</b></span><span>Score <b>${score()} / ${answered()}</b></span>`;
+  $("#ticks").innerHTML = QUESTIONS.map((q,i)=>{
+    const st = ans[i]===null?"":(ans[i]===q.a?"ok":"bad");
+    const redo = tries[i].length>1 || (ans[i]===null && tries[i].length>0);
+    return `<button class="tick ${st} ${redo?"redo":""} ${(!showResults&&i===cur)?"cur":""}" data-i="${i}" aria-label="Question ${i+1}"></button>`;
+  }).join("");
+  document.querySelectorAll(".tick").forEach(b=>b.onclick=()=>{cur=+b.dataset.i;showResults=false;render();});
+}
+
+function triesLine(i, includeCurrent){
+  const t = includeCurrent ? tries[i] : tries[i];
+  if(!t.length) return "";
+  const parts = t.map((x,k)=>`<span class="${x.ok?"ok":"bad"}">${k+1}: ${L[x.pick]} ${x.ok?"correct":"wrong"}</span>`).join(" · ");
+  return `<div class="tries">Attempts ${parts}</div>`;
+}
+
+function fmtLine(t){
+  let m;
+  if((m=t.match(/^Correct:\s*([A-E])\.?\s*(.*)$/)) || (m=t.match(/^([A-E]) is correct\.?\s*(.*)$/)))
+    return `<p class="why"><span class="lk ok">${m[1]}</span><span>${esc(m[2])}</span></p>`;
+  if((m=t.match(/^([A-E]):\s*(.*)$/)))
+    return `<p class="alt"><span class="lk">${m[1]}</span><span>${esc(m[2])}</span></p>`;
+  if((m=t.match(/^(Takeaway|High yield|High-yield|Key point|Clues):\s*(.*)$/i)))
+    return `<p class="take"><b>${esc(m[1])}.</b> ${esc(m[2])}</p>`;
+  return `<p>${esc(t)}</p>`;
+}
+
+function renderQ(){
+  const q = QUESTIONS[cur], a = ans[cur], done = a!==null, st = strikes[cur];
+  const opts = q.o.map((o,i)=>{
+    let c = "";
+    if(done){ if(i===q.a) c="right"; else if(i===a) c="wrong"; }
+    const struck = !done && st.includes(i);
+    const strikeBtn = done ? "" : `<button class="strike" data-s="${i}" aria-pressed="${struck}" aria-label="${struck?"Restore":"Strike out"} option ${L[i]}" title="${struck?"Restore":"Strike out"} option">${struck?"↺":"✕"}</button>`;
+    return `<div class="optrow ${struck?"struck":""}"><button class="opt ${c}" data-i="${i}" ${done?"disabled":""}><span class="k">${L[i]}</span><span>${esc(o)}</span></button>${strikeBtn}</div>`;
+  }).join("");
+  let fb = "";
+  if(done){
+    const ok = a===q.a;
+    const lines = q.e.split("\n").map(fmtLine).join("");
+    const objs = q.l.map(id=>`<div class="obj"><b>Objective ${esc(id)}</b> ${esc(OBJECTIVES[id]||"")}</div>`).join("");
+    fb = `<div class="fb" role="status"><div class="verdict ${ok?"ok":"bad"}">${ok?"Correct.":"Incorrect. The answer is "+L[q.a]+"."}</div>${lines}${objs}${triesLine(cur)}<div class="fbtools"><button class="btn ghost" id="redo">Reset and redo this question</button></div></div>`;
+  }
+  const pre = (!done && tries[cur].length) ? `<div class="hint">Redo. Your earlier attempts are saved.</div>${triesLine(cur)}` : (!done ? `<div class="hint">Tap ✕ to strike out an option. Right-click works too.</div>` : "");
+  const last = cur===N-1;
+  $("#main").innerHTML = `<article class="card">
+    <div class="chead"><span class="tag">${esc(q.c)}</span><span class="chead-r">${ankiButton(cur)}<span class="qn">${cur+1} of ${N}</span></span></div>
+    <p class="stem">${esc(q.p)}</p>
+    ${pre}
+    <div class="opts">${opts}</div>
+    <div class="offrow">${offButton(cur)}</div>${fb}
+    <div class="nav"><button class="btn ghost" id="prev" ${cur===0?"disabled":""}>Previous</button>
+    <button class="btn" id="next" ${done?"":"disabled"}>${last?"See results":"Next"}</button></div>
+  </article>`;
+  document.querySelectorAll(".opt").forEach(b=>{
+    b.onclick=()=>{ const p=+b.dataset.i; ans[cur]=p; tries[cur].push({pick:p, ok:p===q.a, at:new Date().toISOString()}); tries[cur]=tries[cur].slice(-10); strikes[cur]=[]; render(false); persist(); };
+    b.oncontextmenu=(e)=>{ if(done) return; e.preventDefault(); toggleStrike(+b.dataset.i); };
+  });
+  document.querySelectorAll(".strike").forEach(b=>b.onclick=()=>toggleStrike(+b.dataset.s));
+  const ab=$("#anki"); if(ab) ab.onclick=()=>ankiToggle(cur);
+  const ob=$("#off"); if(ob) ob.onclick=()=>offToggle(cur);
+  const r=$("#redo"); if(r) r.onclick=()=>{ ans[cur]=null; strikes[cur]=[]; render(false); persist(); };
+  $("#prev").onclick=()=>{cur--;render();};
+  $("#next").onclick=()=>{ if(last){showResults=true;} else cur++; render(); };
+}
+
+function toggleStrike(i){
+  const s = strikes[cur], k = s.indexOf(i);
+  if(k<0) s.push(i); else s.splice(k,1);
+  render(false); persist();
+}
+
+function renderResults(){
+  const s = score(), pct = Math.round(100*s/N);
+  const cats = {};
+  QUESTIONS.forEach((q,i)=>{ cats[q.c]=cats[q.c]||[0,0]; cats[q.c][1]++; if(ans[i]===q.a) cats[q.c][0]++; });
+  const rows = Object.entries(cats).map(([c,[r,t]])=>`<tr><td>${esc(c)}<span class="meter"><i style="width:${Math.round(100*r/t)}%"></i></span></td><td>${r} / ${t}</td></tr>`).join("");
+  const missed = {};
+  QUESTIONS.forEach((q,i)=>{ const wrongFirst = tries[i].length && !tries[i][0].ok; if(ans[i]!==q.a || wrongFirst) q.l.forEach(id=>{ const w=id.split(" ")[0]; missed[w]=missed[w]||new Set(); missed[w].add(id); }); });
+  const weeks = Object.keys(missed).sort((x,y)=>parseInt(x.slice(1))-parseInt(y.slice(1)));
+  const missHtml = weeks.length ? weeks.map(w=>`<h3>Week ${w.slice(1)}</h3><ul class="miss">${[...missed[w]].map(id=>`<li><code>${esc(id)}</code>${esc(OBJECTIVES[id]||"")}</li>`).join("")}</ul>`).join("") : "<p>No missed objectives.</p>";
+  const redone = tries.filter(t=>t.length>1).length;
+  const un = N - answered();
+  $("#main").innerHTML = `<article class="card">
+    <div class="chead"><span class="tag">Results</span><span>${un?un+" unanswered":"Complete"}</span></div>
+    <div><div class="big">${s} / ${N}</div><div class="stats"><span><b>${pct}%</b> correct now</span><span>First try <b>${firstTryScore()} / ${firstTryCount()}</b></span><span>Redone <b>${redone}</b></span></div></div>
+    <table><thead><tr><th>Topic</th><th>Score</th></tr></thead><tbody>${rows}</tbody></table>
+    ${ankiMissedRow()}<h2>Objectives to review</h2><p class="hint">Includes questions you missed on the first try, even if a redo got them right.</p>${missHtml}${history.length?`<h2>Past attempts</h2><table><thead><tr><th>Date</th><th>Score</th></tr></thead><tbody>${history.slice().reverse().map(h=>`<tr><td>${new Date(h.date).toLocaleDateString()}</td><td>${h.score} / ${h.total}</td></tr>`).join("")}</tbody></table>`:""}
+    <div class="nav"><button class="btn ghost" id="back">Back to questions</button><button class="btn" id="restart">Restart all</button></div>
+  </article>`;
+  $("#back").onclick=()=>{showResults=false;render();};
+  const am=$("#ankimissed"); if(am) am.onclick=()=>{ ankiAdd(missedIdx()); renderResults(); };
+  $("#restart").onclick=resetAll;
+}
+/* Clear every answer, redo and strike-out. The attempt is kept in Past attempts. Flags are not touched. */
+function resetAll(){
+  if(answered() || tries.some(t=>t.length)){
+    history.push({date:new Date().toISOString(), score:score(), answered:answered(), total:N, firstTry:firstTryScore(),
+      missed:QUESTIONS.map((q,i)=>ans[i]!==null&&ans[i]!==q.a?"q"+(i+1):null).filter(Boolean)});
+    history=history.slice(-20);
+  }
+  ans.fill(null); tries=QUESTIONS.map(()=>[]); strikes=QUESTIONS.map(()=>[]); cur=0; showResults=false; render(); persist();
+}
+/* Header button: first tap arms it, second tap within 4 seconds resets. No browser dialog. */
+(function(){
+  const b=document.getElementById("resetall"); let timer=null;
+  const disarm=()=>{ b.classList.remove("armed"); b.textContent="Reset all answers"; clearTimeout(timer); timer=null; };
+  b.onclick=()=>{
+    if(!b.classList.contains("armed")){ b.classList.add("armed"); b.textContent="Tap again to reset"; timer=setTimeout(disarm,4000); return; }
+    disarm(); resetAll(); setSave("All answers cleared. Your score is saved in Past attempts.","ok");
+  };
+})();
+
+function setSave(text, cls){ const el=$("#save"); if(el){ el.textContent=text; el.className="save "+(cls||""); } }
+function bodyOf(){
+  const a = {};
+  QUESTIONS.forEach((q,i)=>{
+    if(ans[i]===null && !tries[i].length && !strikes[i].length) return;
+    a["q"+(i+1)] = {pick:ans[i], ok:ans[i]!==null && ans[i]===q.a, l:q.l, tries:tries[i], strikes:strikes[i]};
+  });
+  return {answers:a, history, total:N, answered:answered(), score:score(), firstTry:firstTryScore(), updatedAt:new Date().toISOString()};
+}
+function validPick(i,p){ return Number.isInteger(p) && p>=0 && p<QUESTIONS[i].o.length; }
+function applySaved(d){
+  if(!d || typeof d!=="object") return;
+  ans.fill(null); tries=QUESTIONS.map(()=>[]); strikes=QUESTIONS.map(()=>[]);
+  const a = d.answers || {};
+  for(const k in a){
+    const i = parseInt(k.slice(1),10)-1, row = a[k];
+    if(!(i>=0 && i<N) || !row || typeof row!=="object") continue;
+    if(validPick(i,row.pick)) ans[i]=row.pick;
+    if(Array.isArray(row.tries)) tries[i]=row.tries.filter(t=>t&&validPick(i,t.pick)).map(t=>({pick:t.pick, ok:t.pick===QUESTIONS[i].a, at:String(t.at||"")})).slice(-10);
+    else if(ans[i]!==null) tries[i]=[{pick:ans[i], ok:ans[i]===QUESTIONS[i].a, at:""}];
+    if(Array.isArray(row.strikes)) strikes[i]=row.strikes.filter(x=>validPick(i,x));
+  }
+  history = Array.isArray(d.history) ? d.history.slice(-20) : [];
+  const first = ans.findIndex(x=>x===null); cur = first<0 ? N-1 : first;
+}
+function lsLoad(){ try{ return JSON.parse(localStorage.getItem(LS_KEY)||"null"); }catch(e){ return null; } }
+function lsSave(){ try{ localStorage.setItem(LS_KEY, JSON.stringify(bodyOf())); }catch(e){} }
+async function persist(){
+  lsSave();
+  if(!db || !uid) return;
+  dirty = true; if(writing) return; writing = true;
+  while(dirty){
+    dirty = false;
+    setSave("Saving…");
+    try{ await db.doc("attempts/"+uid).set(bodyOf()); setSave("Progress saved to your account.","ok"); }
+    catch(e){
+      if(e && e.code==="invalid_argument"){ db=null; setSave("Progress saves in this browser only.","bad"); break; }
+      setSave("Could not save to your account. Progress saves in this browser.","bad");
+    }
+  }
+  writing = false;
+}
+async function connect(){
+  try{
+    if(!window.claude || !window.claude.use) return;
+    const [u, d] = await Promise.all([window.claude.use("user"), window.claude.use("db")]);
+    if(!u || !d) return;
+    const id = await u.id(); if(!id) return;
+    db = d; uid = id;
+    const snap = await db.doc("attempts/"+uid).get();
+    if(snap.exists){ applySaved(snap.data()); render(); setSave("Progress saved to your account.","ok"); }
+    else if(answered() || tries.some(t=>t.length)){ persist(); }
+    else setSave("Progress saves to your account.","ok");
+  }catch(e){ /* keep local-only mode */ }
+}
+
+/* Flagged: flagged questions live in one shared list ("differential-anki", the key predates the rename)
+   that the Flagged tab reads. Each card keeps a copy of its question, so the tab works without loading every quiz. */
+const SET = {"slug": "week-15-question-bank", "title": "Week 15 Question Bank", "b": 4, "href": "fom/block-4/question-bank/week-15-question-bank"};
+const ANKI_KEY = "differential-anki";
+function ankiAll(){ try{ const d=JSON.parse(localStorage.getItem(ANKI_KEY)||"null"); return d && Array.isArray(d.cards) ? d.cards : []; }catch(e){ return []; } }
+function ankiPut(cards){ try{ localStorage.setItem(ANKI_KEY, JSON.stringify({v:1, cards})); return true; }catch(e){ setSave("Could not flag. Browser storage is full or blocked.","bad"); return false; } }
+function ankiId(i){ return SET.slug+"#"+(i+1); }
+function ankiCard(i){
+  const q=QUESTIONS[i];
+  return {id:ankiId(i), slug:SET.slug, set:SET.title, b:SET.b, href:SET.href, n:i+1, c:q.c, p:q.p, o:q.o, a:q.a, e:q.e, l:q.l, obj:q.l.map(x=>OBJECTIVES[x]||"")};
+}
+function ankiHas(i, cards){ return (cards||ankiAll()).some(c=>c.id===ankiId(i)); }
+function ankiButton(i){ const s=ankiHas(i); return `<button class="ankibtn" id="anki" aria-pressed="${s}" title="${s?"Remove the flag":"Flag this question for review"}">${s?"Flagged":"Flag"}</button>`; }
+function ankiToggle(i){
+  let cards=ankiAll();
+  if(ankiHas(i,cards)) cards=cards.filter(c=>c.id!==ankiId(i));
+  else cards.push(Object.assign(ankiCard(i), {at:new Date().toISOString()}));
+  ankiPut(cards); render(false);
+}
+function ankiAdd(list){
+  const cards=ankiAll(), have=new Set(cards.map(c=>c.id)), at=new Date().toISOString();
+  list.forEach(i=>{ if(!have.has(ankiId(i))) cards.push(Object.assign(ankiCard(i), {at})); });
+  ankiPut(cards);
+}
+function missedIdx(){ return QUESTIONS.map((q,i)=>((ans[i]!==null && ans[i]!==q.a) || (tries[i].length && !tries[i][0].ok)) ? i : -1).filter(i=>i>=0); }
+function ankiMissedRow(){
+  const m=missedIdx(); if(!m.length) return "";
+  const cards=ankiAll(), left=m.filter(i=>!ankiHas(i,cards)).length;
+  return `<div class="ankirow">${left ? `<button class="btn ghost" id="ankimissed">Flag ${left} missed question${left===1?"":"s"} for review</button>` : `<span class="hint">All ${m.length} missed questions are flagged.</span>`}</div>`;
+}
+/* Keep saved copies current when a question is corrected, without touching review progress. */
+function ankiRefresh(){
+  const cards=ankiAll(); let changed=false;
+  cards.forEach(c=>{
+    if(c.slug!==SET.slug) return;
+    const i=c.n-1; if(!(i>=0 && i<N)) return;
+    const fresh=ankiCard(i);
+    for(const k of ["set","b","href","c","p","o","a","e","l","obj"]) if(JSON.stringify(c[k])!==JSON.stringify(fresh[k])){ c[k]=fresh[k]; changed=true; }
+  });
+  if(changed) ankiPut(cards);
+}
+addEventListener("storage", e=>{ if(e.key===ANKI_KEY || e.key===OFF_KEY) render(false); });
+
+/* Not in course content: questions you report land in "differential-offcontent".
+   The Flagged tab lists them with a Copy list button, so they can be sent in for removal. */
+const OFF_KEY = "differential-offcontent";
+function offAll(){ try{ const d=JSON.parse(localStorage.getItem(OFF_KEY)||"null"); return d && Array.isArray(d.items) ? d.items : []; }catch(e){ return []; } }
+function offHas(i){ return offAll().some(x=>x.id===ankiId(i)); }
+function offButton(i){ const s=offHas(i); return `<button class="offbtn" id="off" aria-pressed="${s}">${s?"Reported as not in course content. Undo":"Not in course content?"}</button>`; }
+function offToggle(i){
+  let items=offAll();
+  if(offHas(i)) items=items.filter(x=>x.id!==ankiId(i));
+  else { const q=QUESTIONS[i]; items.push({id:ankiId(i), slug:SET.slug, set:SET.title, b:SET.b, href:SET.href, n:i+1, c:q.c, p:q.p, key:q.o[q.a], at:new Date().toISOString()}); }
+  try{ localStorage.setItem(OFF_KEY, JSON.stringify({v:1, items})); }catch(e){ setSave("Could not save the report. Browser storage is full or blocked.","bad"); }
+  render(false);
+}
+
+function render(top=true){ renderHeader(); showResults?renderResults():renderQ(); if(top) window.scrollTo({top:0}); }
+applySaved(lsLoad());
+ankiRefresh();
+render();
+connect();
+</script>
+
+</body></html>

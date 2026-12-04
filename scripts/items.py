@@ -109,6 +109,33 @@ ITEMS = [
   "40 questions: 28 discrete, 12 cases. Lymphadenopathy, lymphoma, myeloma, mediastinal mass, radiation therapy."
  ],
  [
+  4,
+  "week-13-question-bank",
+  "Week 13 Question Bank",
+  None,
+  None,
+  "quiz",
+  "31 questions: 13 discrete, 18 cases. Micro lab, organisms, susceptibility, antimicrobials, transmission, IPAC, outbreaks."
+ ],
+ [
+  4,
+  "week-14-question-bank",
+  "Week 14 Question Bank",
+  None,
+  None,
+  "quiz",
+  "32 questions: 14 discrete, 18 cases. Fever, rash, respiratory and soft tissue infection, sepsis, inflammation, immunodeficiency."
+ ],
+ [
+  4,
+  "week-15-question-bank",
+  "Week 15 Question Bank",
+  None,
+  None,
+  "quiz",
+  "30 questions: 12 discrete, 18 cases. Vaccine reactions, hesitancy, allergy, autoimmunity, HIV and fungal infections."
+ ],
+ [
   1,
   "block-1-practice-test-1",
   "Block 1 Practice Test 1",
