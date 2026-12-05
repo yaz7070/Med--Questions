@@ -1,0 +1,211 @@
+{
+ "title": "Week 7 Quiz",
+ "context": "Elentra Week 7 quiz, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 2,
+ "week": 7,
+ "set": "Quiz",
+ "elentraExamId": 3022,
+ "questions": [
+  {
+   "c": "Longevity",
+   "p": "Which of the following is a factor associated with living beyond 100 years of age?",
+   "o": [
+    "Substantial smoking history is common",
+    "Score high on introversion",
+    "Having a child with Down's syndrome after age 35.",
+    "Having a very old relative",
+    "Abstaining from alcohol after age 50"
+   ],
+   "a": 3,
+   "e": "Correct: D. People who have relatives who have reached very old age are more likely to live to 100",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Neuro localization",
+   "p": "A 65 year old man complains of difficulty walking for the last 2 months. He has been stumbling frequently while walking and has had a few near falls. He denies weakness and sensory symptoms. His symptoms have been progressively worsening over time. His medical history includes congestive heart failure, hypertension, and renal stones. He drinks two beers per night and quit smoking years ago. His examination demonstrates full power in his upper extremities, slight bilateral hip flexion weakness, and slight dorsiflexion weakness of his ankles bilaterally. His reflexes are normal in his arms and hyperreflexic his legs. His plantar responses are upgoing bilaterally. Pin prick sensation is unremarkable. Vibration sensation is impaired diffusely over the legs. Gait is wide-based and unsteady. What is the best localization for his symptoms and signs?",
+   "o": [
+    "Brainstem",
+    "Cervical spinal cord",
+    "Thoracic spinal cord",
+    "Lumbar spinal cord",
+    "Peripheral nerves"
+   ],
+   "a": 2,
+   "e": "Correct: C. As in all neurology questions, the first step is determining if this is an UMN or LMN problem. This patient has hyperreflexia in his legs and upgoing plantar responses, which suggests that it is an UMN problem. Because there are bilateral leg symptoms and no arm symptoms, the best localization is thoracic spinal cord. In adults, the spinal cord ends at approximately the L1 level. Below the L1 level in the spinal canal is the “cauda equina” which is the collection of the lumbar and sacral spinal roots. Spinal roots are part of the LMN pathway. So, if there is a lesion in the lumbar spine, the patient’s cauda equina/spinal roots are compromised and they will present with LMN findings (aflexia or hyporeflexia).",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Visual pathway",
+   "p": "A patient is involved in a car accident, whereby she rear ends a parked car on the right. She claims she did not see the parked car. Her family is worried about her, and so they take her to the ER. The emergency physician notes that the patient cannot count fingers in the right hemi visual field when either the right or left eye is closed. What is the best localization for her problem?",
+   "o": [
+    "Right retinal lesion",
+    "Right optic nerve lesion",
+    "Left optic chiasm lesion",
+    "Left occipital lobe lesion",
+    "Right occipital lobe lesion"
+   ],
+   "a": 3,
+   "e": "Correct: D. She cannot see the right visual field with either eye, so this is a right homonymous field loss. A lesion behind the chiasm on the left side causes it, here the left occipital lobe, which handles vision (Nicole's Notes, Visual System Pathway). A retinal or optic nerve lesion affects one eye only, and a chiasm lesion causes bitemporal loss.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Cognitive impairment",
+   "p": "Which criteria below distinguishes mild cognitive impairment from dementia?",
+   "o": [
+    "Amnesia",
+    "MoCA score",
+    "Irritability",
+    "Change in daily function",
+    "Word finding difficulties"
+   ],
+   "a": 3,
+   "e": "Correct: D. MCI crosses over to dementia when the cognitive change impacts usual function",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Frailty",
+   "p": "Which 2 of the following statements are true about frailty (choose all that apply)?",
+   "o": [
+    "Frailty is an inevitable part of growing older",
+    "A patient who is disabled is also frail",
+    "Patients with frailty are at risk of adverse outcomes",
+    "Frailty is a syndrome that includes sarcopenia",
+    "Frail patients have reduced activity levels leading to weight gain"
+   ],
+   "a": [
+    2,
+    3
+   ],
+   "e": "Correct: C and D. Fraility is not inevitable. Frail patients tend to lose rather than gain weight. Disability does not equal frailty.",
+   "explainedBy": "elentra",
+   "l": [],
+   "multi": true
+  },
+  {
+   "c": "Falls",
+   "p": "You are assessing an 80 year old for multiple falls. What suggestions would you make to reduce the future risk of falls? (choose 2)",
+   "o": [
+    "Reduce alcohol",
+    "Reduce smoking",
+    "Avoid sleeping pills",
+    "Avoid driving",
+    "Increase sleep",
+    "Reduce weight"
+   ],
+   "a": [
+    0,
+    2
+   ],
+   "e": "Correct: A and C. Two common extrinsic risk factors for falls are alcohol and sedating medications such as sleeping pills. The other recommendations for smoking, sleep and weight loss are relevant to general health, but not specifically to reduce the risk of falls.",
+   "explainedBy": "elentra",
+   "l": [],
+   "multi": true
+  },
+  {
+   "c": "Aging physiology",
+   "p": "You are assessing an 85 year old who has just spent 30 minutes gardening during a heat wave. They have come to your emergency department with presumed heat stroke/exhaustion. What is a normal changes with age thating puts older patients at risk in extreme heat?",
+   "o": [
+    "Increased thirst drive",
+    "Increased nocturia",
+    "Decreased ability to thermoregulate",
+    "Decreased ability to shiver"
+   ],
+   "a": 2,
+   "e": "Correct: C. Aging reduces thermoregulation (Nicole's Notes, Physiological and Anatomical Changes Due to Aging: ↓ thermoregulation), so older adults are at risk in extreme heat. Thirst drive decreases with age, it does not increase.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Medication adherence",
+   "p": "John is a 70 year old male on multiple medications. He takes a blood pressure pill three times daily with meals. He takes a cholesterol pill and sleeping pill at bedtime. He takes a water pill at 8am and 2pm. He takes a calcium and vitamin D supplement in the morning with his thyroid pill. Recently he’s been experiencing nausea and describes having a difficult time remembering to take all of his medications. What change can you make to improve John’s medication adherence?",
+   "o": [
+    "Take all medications on an empty stomach to avoid nausea",
+    "Switch to name-brand medications as they have fewer side effects",
+    "Space administration through the day to avoid drug-drug interactions",
+    "Switch blood pressure medication to a once daily formulation",
+    "Take dimenhydrinate (gravol) for nausea"
+   ],
+   "a": 3,
+   "e": "Correct: D. Simplifying this very complicated medication regime is the first step to improve medication adherence. This can be achieved by switching to once daily formulations where possible. Name-brand medications have no fewer side effects than generic brands. Using a new drug to treat a potential side effect of medications only complicates the regime further (creating a prescribing cascade)",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Depression in older adults",
+   "p": "What is true about screening for depression in older adults?",
+   "o": [
+    "Screening tools are not useful when there is cognitive impairment or dementia",
+    "Screening should be done in a tearful patient who was admitted to hospital 2 days ago with an acute stroke.",
+    "Screening tools alone are not adequate to diagnose depression",
+    "Somatic symptoms common in older adults make screening tools for depression not helpful"
+   ],
+   "a": 2,
+   "e": "Correct: C. Screening tools such as the PHQ, GDS and Cornell are not diagnostic of depression, a further history of DSM symptoms is required. These tools however are validated to screen for depression in older adults. Screening in hospital should only be done when the patient’s medical issues have stabilized.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Older adult PHE",
+   "p": "Which safety topic should be regularly discussed during a periodic health encounter for a healthy older adult?",
+   "o": [
+    "Water safety",
+    "Medication use/abuse",
+    "Firearm safety",
+    "Food safety"
+   ],
+   "a": 1,
+   "e": "Correct: B. safety issues that are relevant to screen for in all older adults include their medication use/abuse and falls history and/or risk. Although safety concerns, water, food and firearm safety would not be necessary to assess in all well older adults. Incontinence is an important geriatric syndrome but would not be considered a safety concern.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Drug allergy",
+   "p": "Rose is a 75 year-old female who presents with a symptomatic urinary tract infection. The causative organism is sensitive to all antibiotics. Rose’s health record reports the following under the allergy section of her medication history: amoxicillin caused wheezing and hypotension, trimethoprim-sulfamethoxazole caused transient renal impairment, ciprofloxacin caused diarrhea, nitrofurantoin caused nausea. To which drug is Rose most likely to have a true allergy to?",
+   "o": [
+    "Ciprofloxacin",
+    "Timethoprim-Sulphamethoxazole",
+    "Nitrofurantoin",
+    "Amoxicillin"
+   ],
+   "a": 3,
+   "e": "Correct: D. The symptoms that the patient experienced with trimethoprim-sulfamethoxazole, ciprofloxacin and nitrofurantoin are consistent with adverse drug reactions or intolerances. These are not considered true allergies. The wheezing and hypotension that occurred with amoxicillin is consistent with an anaphylactic allergic reaction.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Cognitive screening",
+   "p": "Fatima is a 72 year old female who recently immigrated to Canada from Syria. She worked as a baker after completing the equivalent of grade 7 in Syria. She is currently enrolled in English as a Second Language course. Her daughter reports increasing forgetfulness including forgetting to take her blood pressure pills. She recently had a small oven fire that was very concerning to her daughter. After completing a history and physical exam, which screening tool would you use to assess her cognition?",
+   "o": [
+    "Montreal Cognitive Assessment (MoCA)",
+    "Mini-Cog",
+    "Geriatric Depression Scale (GDS)",
+    "Rapid Clinical Test for Delirium (4-AT)",
+    "Rowland Universal Dementia Assessment (RUDAS)"
+   ],
+   "a": 4,
+   "e": "Correct: E. This patient has a lower education level and English is her second language. The MoCA would therefore not be an appropriate test. The RUDAS is less affected by cultural and linguistic factors. The mini-cog needs to be followed by another screening tool. The 4-AT assesses for delirium and the GDS screens for depression.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "MoCA",
+   "p": "Francesca is a 91 year old female who was born in Italy and moved to Canada 15 years ago after being widowed. She learned conversational English when she moved here. She received a grade 3 level of education in Italy and worked as a seamstress until she had her three children, she then stayed home to care for them. She now lives with her daughter and son-in-law. She has never driven. Her husband managed the finances in Italy, and her daughter has paid the bills since Francesca moved to Canada. She continues to cook complex Italian dinners from scratch and manages her few medications using a dossette she fills herself. Her family doctor administered a MoCA in English and she scored 20+1 out 30. What does this MoCA score mean?",
+   "o": [
+    "It is abnormal because it is less than 26",
+    "It may be normal",
+    "It is consistent with a diagnosis of dementia",
+    "It is consistent with a diagnosis of mild cognitive impairment"
+   ],
+   "a": 1,
+   "e": "Correct: B. Francesca’s level of education, first language being italian and history of manual work will impact her performance on standardized testing, particularly a MoCA. There is no evidence of functional decline so she would not meet the criteria for dementia. It hard to know what her baseline MoCA is. If this MoCA was lower a prior we could consider a diagnosis of mild cognitive impairment.",
+   "explainedBy": "elentra",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

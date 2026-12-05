@@ -1,0 +1,356 @@
+{
+ "title": "Week 2 Quiz",
+ "context": "Elentra Week 2 quiz, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 1,
+ "week": 2,
+ "set": "Quiz",
+ "elentraExamId": 3026,
+ "questions": [
+  {
+   "c": "Study design",
+   "p": "In 2007, investigators wish to study the effects of exposure to polyvinyl chloride on solid tumor cancer risk. They use personnel files obtained from chemical companies for the period 1950 - 1990 to assign employees a PVC exposure score, based on where they worked in the plants and for how long. They use telephone interviews, tumor registries, death certificates and physician billing data to measure cancers diagnosed between 1955 and 2007. This most closely resembles which research design?",
+   "o": [
+    "Case-control",
+    "Prospective cohort",
+    "Retrospective cohort",
+    "Cross sectional",
+    "Case series"
+   ],
+   "a": 2,
+   "e": "Correct: C. The investigators did not assign exposure, therefore it’s an Observational design. However they did start by determining who had been exposed, therefore it’s a Cohort design. And they went back into past records to gather the necessary study data, therefore it’s a Retrospective Cohort design.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Study design",
+   "p": "Which of the following technique reduces confounding by both known and unknown factors in a randomized controlled trial?",
+   "o": [
+    "Double-blinding",
+    "Hypothesis testing",
+    "Increased sample size",
+    "Randomization",
+    "Matching"
+   ],
+   "a": 3,
+   "e": "Correct: D. Randomization is the only study design technique that attempts to balance confounders (both known an unknown) equally between the two comparison groups in a trial.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Anatomical planes",
+   "p": "During a slasher movie, a victim was hit with an axe and a coronal cut was made through his head. This cut most likely separated which of the following structures?",
+   "o": [
+    "One nostril from the other",
+    "The brain from the spinal cord",
+    "The entire outer ear (auricle) from the head",
+    "The lobule of the outer ear (auricle) from the rest of the auricle",
+    "The tip of the nose from the rest of the nose and face"
+   ],
+   "a": 4,
+   "e": "Correct: E. A coronal plane slices through the body from left to right, creating a front and back portion.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Imaging",
+   "p": "Which of the following would be a contraindication for a patient to have an MRI?",
+   "o": [
+    "Artificial heart valve",
+    "Metal dental fillings",
+    "Pacemaker",
+    "Total hip replacement",
+    "Vascular stent"
+   ],
+   "a": 2,
+   "e": "Correct: C. The powerful magnetic field may cause damage to implanted devices such as cardiac pacemakers and cochlear implants and thus patients with these devices are contraindicated from MR imaging.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Lymphatic system",
+   "p": "Which of the following organ systems is responsible for returning excess interstitial fluid to systemic circulation?",
+   "o": [
+    "Cardiovascular System",
+    "Digestive System",
+    "Endocrine System",
+    "Lymphatic System",
+    "Urinary System"
+   ],
+   "a": 3,
+   "e": "Correct: D. Tissue fluid arises from blood filtered through the capillary walls and consists of the small molecules of blood plasma, including water, various ions, nutrient molecules, and respiratory gases. For complex reasons slightly more fluid exits from the arteriole end of each capillary bed than reenters the blood at the venule end. The lymphatic vessels function to collect this excess tissue fluid from the loose connective tissue around capillaries and return it to the bloodstream.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Anatomical movement",
+   "p": "A young boy uses his right hand to screw-in a light bulb. Which of the following terms best describes the screw-home movement of his forearm?",
+   "o": [
+    "Abduction",
+    "Adduction",
+    "Flexion",
+    "Pronation",
+    "Supination"
+   ],
+   "a": 4,
+   "e": "Correct: E. The screw-home mechanism is the clockwise motion that drives a screw into a receptacle. When using the right hand, the palm and forearm turn laterally and the palm moves from facing posterior to facing anterior, which is supination.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Imaging",
+   "p": "Which of the following descriptions best fits this image?",
+   "o": [
+    "Coronal CT of the lumbar spine",
+    "Coronal MRI of the lumbar spine",
+    "Lateral projection radiograph of the lumbar spine",
+    "Sagittal CT of the lumbar spine",
+    "Sagittal MRI of the lumbar spine"
+   ],
+   "a": 3,
+   "e": "Correct: D. A sagittal plane slices through the body from front to back, creating a right and left portion. On CT images, bone is visualized well appearing as white, soft tissue structures appear various shades of grey. On MRI, more anatomical detail of the intervertebral discs would be evident. The lumbar spine is identifiable by the large vertebral bodies and thick spinous processes as well as the presence of the sacrum.",
+   "explainedBy": "elentra",
+   "l": [],
+   "img": [
+    "../elentra/elentra-w2-quiz-q7-1.jpg"
+   ]
+  },
+  {
+   "c": "Epithelium",
+   "p": "Identify the site of this epithelium:",
+   "o": [
+    "Intestine (colon)",
+    "Large airways",
+    "Kidney",
+    "Retina (eye)",
+    "Urinary bladder"
+   ],
+   "a": 1,
+   "e": "Correct: B. Answer b) – cilia present on the apex of the epithelial cells indicate that this epithelium participates in motility.",
+   "explainedBy": "elentra",
+   "l": [],
+   "img": [
+    "../elentra/elentra-w2-quiz-q8-2.jpg"
+   ]
+  },
+  {
+   "c": "Muscle tissue",
+   "p": "The function of the tissue pictured below is most likely to:",
+   "o": [
+    "Line the air spaces of the lungs",
+    "Form the outer barrier of the surface of the body",
+    "Support other tissues by conveying blood vessels and nerves",
+    "Carry the nerve cell processes to a target muscle",
+    "Form the contractile unit of skeletal muscles such as biceps brachii"
+   ],
+   "a": 4,
+   "e": "Correct: E. Skeletal muscle is striated and all the fibres are organized into bundles running in the same direction.",
+   "explainedBy": "elentra",
+   "l": [],
+   "img": [
+    "../elentra/elentra-w2-quiz-q9-3.jpg"
+   ]
+  },
+  {
+   "c": "Connective tissue",
+   "p": "What are the three basic components from which all types of connective tissue are constructed?",
+   "o": [
+    "Arteries, vein, and capillaries",
+    "Collagen, hyaluronic acid, and keratin",
+    "Fibroblasts, adipocytes, and mesenchymal stem cells",
+    "Cells, fibers, and non-fiber components",
+    "Elastin, reticular fibers, and proteoglycans"
+   ],
+   "a": 3,
+   "e": "Correct: D. D is correct as all types of connective tissue have varying proportions of cell, fibers and non-fiber components to meet the demand of the specific type of connective tissue. For example, dense regular connective tissue is packed with fibers with few cells and little non-fiber components.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Nerve repair",
+   "p": "A man decides to use a utility knife to cut through a plastic pipe. His hand slips and he cuts the tip of his pinky finger completely off. A surgeon may be able to reattach the fingertip and restore skeletal muscle function in the fingertip providing the following healing occurs:",
+   "o": [
+    "Neurons divide and Schwann cells proliferate",
+    "Oligodendrocytes proliferate and nerve fibers grow",
+    "Nerve fibers grow and Schwann cells proliferate",
+    "Nerve fibers grow and Schwann cells secrete neurotransmitters",
+    "Schwann cells and astrocytes migrate into the damage area"
+   ],
+   "a": 2,
+   "e": "Correct: C. C is correct as the axon of peripheral nerves that are severed have the capacity to grow and extend nerve fibers into a conduit formed from proliferating Schwann cells. If all goes well the nerve fiber will innervate the distal muscle restoring function.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Action potential",
+   "p": "Which of the following concerning the hyperpolarizing phase of the action potential is correct?",
+   "o": [
+    "It occurs due to increased activity of the Na+/K+ pump",
+    "It is a result of sodium inactivation gate closing",
+    "It is caused by the diffusion of calcium (Ca++) out of the cell",
+    "The membrane potential approaches the K+ equilibrium potential",
+    "It is caused by the diffusion of Na+ out of the cell"
+   ],
+   "a": 3,
+   "e": "Correct: D. the exit of potassium out of the neuronal cell, down its concentration gradient, is the main event responsible for the hyperpolarization of the cell membrane",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Bone cells",
+   "p": "The following is the best description of osteoclasts",
+   "o": [
+    "Cells that differentiate into osteocytes",
+    "Cells that differentiate into osteoblasts that deposit bone matrix",
+    "Multinucleated cells that are derived from monocytes and resorb bone",
+    "Multinucleated cells that differentiate into osteocytes found in lacunae",
+    "Multinucleated cells that are derived from osteoblasts and resorb bone"
+   ],
+   "a": 2,
+   "e": "Correct: C. Osteoclasts form from the fusion of peripheral blood monocytes/macrophages. They are multinucleated, sit in Howship's lacunae and resorb bone (Nicole's Notes, Bone Cells). Osteoblasts deposit matrix and become osteocytes. Osteoclasts do not come from osteoblasts.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Body fluids",
+   "p": "Which of the following statements is correct?",
+   "o": [
+    "Most of the total body water and highest Na+ concentration is found in the extracellular fluid",
+    "Most of the total body water and highest K+ concentration is found in the intracellular fluid",
+    "The body water compartment with the least amount of water is the interstitial compartment",
+    "Proteins are found in higher concentration in interstitial fluid than in plasma",
+    "The inside/lumen of the gastrointestinal (GI) tract is part of the internal environment"
+   ],
+   "a": 1,
+   "e": "Correct: B. Most of the total body water is found in the intracellular fluid. The compartment with the least amount of water id the plasma. The concentration of proteins is higher in the plasma as these molecules are too big to cross the endothelial barrier. The lumen of the GI tract is directly connected to the external environment",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Homeostasis",
+   "p": "Which of the following describes the correct role of the components of the control systems that regulate body temperature?",
+   "o": [
+    "the effector detects the actual body temperature",
+    "the comparator/control centre receives signals directly from the effector",
+    "the controlled variable is the skeletal muscle and blood vessels",
+    "temperature sensors send signals directly to the effector",
+    "high levels of the controlled variable shut off the effector through the comparator/control centre"
+   ],
+   "a": 4,
+   "e": "Correct: E. In the negative feedback control of body temperature, the sensors detect the change in temperature, which is the controlled variable; the control centre receives signals from the sensors (not effectors) and once the temperature is back to normal, the effectors are shut off via the control centre.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Darrow-Yannet",
+   "p": "The diagrams below represent various states of abnormal hydration. In each diagram, the abnormal state (dashed lines) is superimposed on the normal state (solid lines) to illustrate the shifts in the volumes (length of rectangles) and total osmolality (height of rectangles) of extracellular fluid (ECF) and intracellular fluid (ICF) compartments.\nEach of the questions that follow describes a situation that leads to abnormal hydration after equilibrium has occurred but before the kidneys have responded. Match each question to a lettered diagram that best represents the appropriate state of abnormal hydration.\n\nWhich of the above diagrams would be the result of dehydration?",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "a": 2,
+   "e": "Correct: C. Typically, in dehydration, there is more loss of fluids than electrolytes; this results in decreased ECF volume which increases its osmolarity. After osmotic equilibrium, both ECF and ICF compartments will have decreased volume and increased osmolality (option C).\nThe ingestion of isotonic saline will result in increased ECF volume but no change in osmolality. This is because isotonic saline has the same osmolarity as the ECF. Since the osmolarity of the ECF compartment is not changing, there won’t be significant changes in the volume and osmolarity for the ICF compartment. This is a way to replace ECF fluid loss. Diagram D.",
+   "explainedBy": "elentra",
+   "l": [],
+   "img": [
+    "../elentra/elentra-w2-quiz-q16-4.jpg"
+   ]
+  },
+  {
+   "c": "Darrow-Yannet",
+   "p": "The diagrams below represent various states of abnormal hydration. In each diagram, the abnormal state (dashed lines) is superimposed on the normal state (solid lines) to illustrate the shifts in the volumes (length of rectangles) and total osmolality (height of rectangles) of extracellular fluid (ECF) and intracellular fluid (ICF) compartments.\nEach of the questions that follow describes a situation that leads to abnormal hydration after equilibrium has occurred but before the kidneys have responded. Match each question to a lettered diagram that best represents the appropriate state of abnormal hydration.\n\nWhich of the above diagrams would be the result of drinking 1 L of fluid that is isotonic to body fluids?",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "a": 3,
+   "e": "Correct: D. Typically, in dehydration, there is more loss of fluids than electrolytes; this results in decreased ECF volume which increases its osmolarity. After osmotic equilibrium, both ECF and ICF compartments will have decreased volume and increased osmolality (option C).\nThe ingestion of isotonic saline will result in increased ECF volume but no change in osmolality. This is because isotonic saline has the same osmolarity as the ECF. Since the osmolarity of the ECF compartment is not changing, there won’t be significant changes in the volume and osmolarity for the ICF compartment. This is a way to replace ECF fluid loss. Diagram D.",
+   "explainedBy": "elentra",
+   "l": [],
+   "img": [
+    "../elentra/elentra-w2-quiz-q17-4.jpg"
+   ]
+  },
+  {
+   "c": "Cell specialization",
+   "p": "Cells may NOT be modified for specialized functions by:",
+   "o": [
+    "enhancing their endoplasmic reticulum for increased protein synthesis",
+    "increasing their surface area by forming microvilli for added absorption",
+    "establishing open cell surface pores for rapid release of large molecules",
+    "synthesizing pigment to absorb light",
+    "undergoing cell fusion to establish large multinucleated cells"
+   ],
+   "a": 2,
+   "e": "Correct: C. Answer c) constituently open large pores will destroy the integrity of the cell cytoplasm and lead to cell death",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Skeletal muscle",
+   "p": "Which of the following concerning skeletal muscle is correct?",
+   "o": [
+    "Relaxation is due to passive Ca++ uptake by sarcoplasmic reticulum",
+    "Contraction is due to Ca++ release from T tubules",
+    "Contraction is due to Ca++ binding to tropomyosin",
+    "Z lines move apart during relaxation",
+    "The thin and thick myofilaments get shorter during a muscle contraction"
+   ],
+   "a": 3,
+   "e": "Correct: D. The uptake of calcium by the sarcoplasmic reticulum (SR) is mediated by an active transporter. This process required ATP and thus, it is not passive. The T-tubules propagate the depolarization of the membrane (action potential) that will open the calcium channels in the SR. Calcium is released from the SR not the T tubules. Ca++ binds to troponin causing tropomyosin to roll off myosin binding sites found on actin. Myosin attaches to Actin (crossbridge formation) and power stroke occurs. Actin (thin filaments) slides over Myosin (thick filaments) and muscle contracts (sliding filaments – sarcomeres shorten). The length of the myofilaments (thin and thick) doesn’t change but the sarcomeres shorten during muscle contraction.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Excitation-contraction coupling",
+   "p": "In skeletal muscle, which of the following events occurs after the opening of the calcium channels in the sarcoplasmic reticulum membrane?",
+   "o": [
+    "Opening of voltage-gated sodium channels in the motor end plate",
+    "Binding of actin and myosin",
+    "Generation of an end plate potential (EPP)",
+    "Release of acetylcholine by the motor neuron",
+    "Depolarization of the t-tubules membrane"
+   ],
+   "a": 1,
+   "e": "Correct: B. All the other events happen before the opening of the calcium channels in the SR membrane.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Biochemistry",
+   "p": "Which of the following are building blocks of proteins?",
+   "o": [
+    "Amino acids",
+    "monosaccharides",
+    "nucleotides",
+    "peptides",
+    "fatty acids"
+   ],
+   "a": 0,
+   "e": "Correct: A. Amino acids are the building blocks (monomers) of proteins. Monosaccharides build carbohydrates, nucleotides build nucleic acids, and fatty acids build lipids. Peptides are short chains of amino acids, not the basic unit.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Biochemistry",
+   "p": "You are studying a newly discovered species and want to analyze its genetic information. What type of molecule would you analyze?",
+   "o": [
+    "Lipid",
+    "Nucleic acid",
+    "Carbohydrate",
+    "Protein"
+   ],
+   "a": 1,
+   "e": "Correct: B. Genetic information is stored in nucleic acids (DNA and RNA). Nicole's Notes lists nucleic acids under genetics and protein sequencing (Biochemistry).",
+   "explainedBy": "nexus",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

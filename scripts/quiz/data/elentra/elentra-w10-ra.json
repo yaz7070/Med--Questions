@@ -1,0 +1,152 @@
+{
+ "title": "Week 10 Readiness assessment",
+ "context": "Elentra Week 10 readiness assessment, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 3,
+ "week": 10,
+ "set": "Readiness assessment",
+ "elentraExamId": 3078,
+ "questions": [
+  {
+   "c": "ITP",
+   "p": "The first line of treatment of an adult patient with chronic Immune Thrombocytopenia, also called Idiopathic Thrombocytopenic Purpura (ITP) is:",
+   "o": [
+    "Prednisone",
+    "Splenectomy",
+    "Rituximab",
+    "Rh immune globulin"
+   ],
+   "a": 0,
+   "e": "Correct: A. Corticosteroids such as prednisone or dexamethasone are often utilized as first line management in ITP. The rest of answer options are often utilized in second line or beyond",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Anticoagulants",
+   "p": "What is an advantage of one of the new oral anticoagulants compared to warfarin?",
+   "o": [
+    "Cheaper",
+    "Can be given intravenously and orally",
+    "Safer in renal dysfunction",
+    "No need for monitoring"
+   ],
+   "a": 3,
+   "e": "Correct: D. The new oral anticoagulants also known as direct oral anticoagulants has a wide therapeutic window and does not require monitoring to determine efficacy unlike warfarin with a narrow therapeutic window requiring monitoring with the INR",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Primary hemostasis",
+   "p": "The mechanism involved in primary hemostasis is:",
+   "o": [
+    "Venous thrombosis",
+    "Formation of the platelet hemostatic plug",
+    "Activation of the humoral coagulation factors (\"coagulation cascade\")",
+    "Decrease in protein C and S"
+   ],
+   "a": 1,
+   "e": "Correct: B. The formation of the platelet hemostatic plug is deemed primary hemostasis",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Lupus anticoagulant",
+   "p": "A 25 year old woman with a history of menorrhagia is about to undergo an elective hysterectomy to remove some uterine fibroids. The preoperative blood work reveals Normal CBC, INR 1.1 [0.9 - 1.1] and PTT 49 [25-37s]. Which of the following causes for the elevated PTT would result in a higher risk of clotting rather than bleeding?",
+   "o": [
+    "Von Willebrand's disease",
+    "Lupus anticoagulant",
+    "Factor VIII deficiency",
+    "Acquired Factor IX inhibitor"
+   ],
+   "a": 1,
+   "e": "Correct: B. Lupus anticoagulant often leads to clotting (VTE/ATE) instead of bleeding as oppose to the rest of the answers whereby bleeding is the predominant presentation",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "DIC",
+   "p": "A 12 year old boy has been admitted with meningococcemia. He has extensive bruising over his body and is also bleeding from venipuncture sites. Blood work shows: Hb 75 g/L [Normal 115-160 g/L], WBC 15.9 x 109/L [Normal 4-10 x 109/L], Platelet 45 x 109/L [Normal 150-400 x 109/L], INR 2.7 [Normal 0.9-1.2], PTT 67 [Normal 29-37]. Peripheral blood smear shows RBC fragments. The MOST likely diagnosis is:",
+   "o": [
+    "Thrombotic thrombocytopenic purpura.",
+    "Hemolytic uremic syndrome.",
+    "Disseminated intravascular coagulation.",
+    "Vitamin K deficiency."
+   ],
+   "a": 2,
+   "e": "Correct: C. TTP and HUS may lead to fragmentation but does not lead to derangement of PTT or INR. Also, bleeding is uncommon in this situation. Vit K deficiency can lead to prolongation of the PTT and INR in severe deficiency but may not lead to bleeding and does not lead to fragmentation on blood smear. Therefore, DIC is the most appropriate answer which fits the clinical presentation",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Blood supply in Canada",
+   "p": "The major supplier of blood products in Canada is:",
+   "o": [
+    "Canadian Red Cross Society and Hema-Quebec",
+    "Canadian Blood Services and Hema-Quebec",
+    "International Red Cross Society",
+    "Hospital Blood based Blood Banks"
+   ],
+   "a": 1,
+   "e": "Correct: B. Canadian Blood Services and Hema-Quebec",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Anticoagulants",
+   "p": "Which of the following is an ADVANTAGE of low molecular weight heparin compared to warfarin?",
+   "o": [
+    "It is an oral agent.",
+    "A lower risk of thrombocytopenia.",
+    "It can be used in pregnancy.",
+    "It can be used in renal failure."
+   ],
+   "a": 2,
+   "e": "Correct: C. Warfarin has teratogenic potential. LMWH is not an oral agent. Both warfarin and LMWH can be utilized in renal failure. Although, in patients with severe renal dysfunction, warfarin is suggested more so than LMWH. LMWH can be associated with HIT and has a higher likelihood for thrombocytopenia than warfarin",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Anticoagulants",
+   "p": "The anticoagulant effect of warfarin is BEST measured by which blood test?",
+   "o": [
+    "aPTT",
+    "INR",
+    "Fibrinogen Level",
+    "D-Dimer"
+   ],
+   "a": 1,
+   "e": "Correct: B. INR is the appropriate answer",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Anticoagulants",
+   "p": "Which anticoagulation agent works by means of Factor Xa inhibition only?",
+   "o": [
+    "Rivaroxaban",
+    "Warfarin",
+    "Low molecular weight heparin",
+    "Hirudin"
+   ],
+   "a": 0,
+   "e": "Correct: A. Warfarin inhibits the vitamin K-dependent synthesis of biologically active forms of the clotting factors II, VII, IX and X, as well as the regulatory factors protein C, protein S.\nLMWH exerts its anticoagulation properties via antithrombin III\nHirudin is the most potent natural inhibitor of thrombin",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Vitamin K deficiency",
+   "p": "A 56 year old healthy man awaiting a hernia repair surgery was found to have an INR of 1.8 [0.9-1.1] and aPTT 32 [25-37s] preoperatively. He has no history of bleeding and is not on any medications. His physical examination was unremarkable except for the left inguinal hernia that was found. Kidney and liver functions are normal. Which of the following is the MOST likely explanation for his abnormal coagulation testing now?",
+   "o": [
+    "Heparin exposure",
+    "Vitamin K deficiency",
+    "Hereditary Factor XIII deficiency",
+    "Acquired factor X inhibitor"
+   ],
+   "a": 1,
+   "e": "Correct: B. Heparin should affect the PTT more so than INR.\nFXIII deficiency should not affect the INR or PTT\nAcquired FX inhibitor will cause prolongation of both INR and PTT\nEarly forms of Vit K deficiency often leads to prolongation of the INR first due to the shorter half life of FVII. In prolonged severe Vit K deficiency, both the INR and PTT can be affected",
+   "explainedBy": "elentra",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

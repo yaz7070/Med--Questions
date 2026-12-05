@@ -1,0 +1,468 @@
+{
+ "title": "Week 8 Quiz",
+ "context": "Elentra Week 8 quiz, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 2,
+ "week": 8,
+ "set": "Quiz",
+ "elentraExamId": 3034,
+ "questions": [
+  {
+   "c": "Rational prescribing",
+   "p": "A patient presents with the complaint of passing bright red blood per rectum. What would be the first step in developing a therapeutic plan to address this?",
+   "o": [
+    "Endoscopy to visualize the GI tract",
+    "History and physical exam",
+    "Blood work to evaluate coagulation profile and potential blood loss",
+    "Consultation with General Surgery",
+    "Hospital admission to a Gastroenterology Service"
+   ],
+   "a": 1,
+   "e": "Correct: B. As per the WHO 6 step system as well as Oslerian primacy the foundation and first step in management is understanding the problem, i.e. a careful history and physical examination",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Pharmacodynamics",
+   "p": "Which of the following statements regarding the principles of pharmacodynamic is FALSE?",
+   "o": [
+    "Intracellular enzymes and cell membrane transport proteins can act as receptors for drugs",
+    "A partial agonist can act as an antagonist in the presence of the receptor full agonist",
+    "A competitive antagonist can bind to the same or to an allosteric site as the agonist",
+    "Drug tolerance can be caused by a reduction in the number of receptors upon continued treatment",
+    "A non-competitive antagonist affects the efficacy of an agonist"
+   ],
+   "a": 2,
+   "e": "Correct: C. By definition, a competitive antagonist competes with the agonist for the same binding site in the receptor. On the other hand, a noncompetitive antagonist can bind to the same or to an allosteric site of a receptor as the agonist. If the antagonist binds irreversible to the same binding site as the agonist, the agonist wont be able to displace the antagonist. Therefore, although binding to the same site, there is no competition. A non-competitive antagonist can also bind to an allosteric site, changing the conformation of the receptor in a way that impairs its activation by an agonist. A competitive antagonist decreases the potency of an agonist while a non-competitive antagonist decreased the efficacy of an agonist. B: in the presence of a full agonist, a partial agonist can act as an antagonist as it competes with the agonist for the receptor site but can’t promote the maximum effect.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Routes of administration",
+   "p": "Asthma, a common condition among children, is characterized by the constriction of the airways manifested as wheezing and difficulty breathing. Which of the following route of administration would be preferred method of drug delivery for an acute asthma attack?",
+   "o": [
+    "Sublingual",
+    "Oral",
+    "Intravenous",
+    "Intramuscular",
+    "Pulmonary (inhaled)"
+   ],
+   "a": 4,
+   "e": "Correct: E. The correct answer is E – Topical or inhaled. The oral route would require longer time to onset and while onset may be quicker with sublingual than oral it is still slower than inhaled. Both intravenous and intramuscular routes are invasive and require special expertise and preparations. In the case of all routes other than inhaled, the drug would be seen by the entire body and not primarily the lung, which is the target organ.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Routes of administration",
+   "p": "Which of the following statements represent a disadvantage of the intravenous route compared to oral administration of drugs? Select all that apply.",
+   "o": [
+    "The bioavailability is greater with intravenous than oral administration",
+    "Intravenous administration bears risk of additional infection",
+    "Drugs act more rapidly when given intravenously than orally",
+    "Intravenous drug preparations tend to cost more than oral preparations",
+    "The dose of a drug administered intravenously needs to be higher than the one administered orally"
+   ],
+   "a": [
+    1,
+    3
+   ],
+   "e": "Correct: B and D. IV bioavailability is considered 100% which is always greater that oral bioavailability. All parenteral routes bear the risk of infection as they are invasive. Since IV drugs bypass the absorption phase, the effects can be seen faster than for oral drugs. In general, an IV preparation will cost more than a tablet of the same drug. As IV drugs bypass absorption, the dose is smaller compared to the same drug given orally.",
+   "explainedBy": "elentra",
+   "l": [],
+   "multi": true
+  },
+  {
+   "c": "Drug metabolism",
+   "p": "Neonatal jaundice is a condition in the newborn that arises due to breakdown of foetal haemoglobin and immaturity of glucuronidation in the newborn liver. If this newborn requires therapy with a drug that is subjected to Phase II metabolism reactions, what would be a potential consequence of the impaired glucuronidation for therapy?",
+   "o": [
+    "There would be no consequences for therapy",
+    "The therapy would be less effective because the drug would be excreted more rapidly",
+    "This drug could potentially accumulate in the body",
+    "This drug could lose its ability to cross the blood brain barrier",
+    "The therapy would be less effective because the drug wouldn’t be converted into its active form during first-pass metabolism"
+   ],
+   "a": 2,
+   "e": "Correct: C. The correct answer is C. Phase II metabolism reactions (glucuronidation included) usually convert drugs into inactive metabolites that are more water soluble. In the presence of impaired or immature glucuronidation, this drug could potentially accumulate in the body because it wouldn’t be efficiently converted into the water-soluble metabolites that are excreted in the urine. One of the factors that determines the ability of a drug to cross the BBB is its lipophilicity. Phase II reactions decrease the lipophilicity of drugs. An impaired glucuronidation could result in the accumulation of metabolites that would cross the BBB more easily than the final product. First-pass metabolism is mainly accomplished by the Phase I enzymes (CYPs). This is well known for the drug chloramphenicol and the Grey Baby Syndrome which resulted from accumulation of the antibiotic chloramphenicol due to high dosing and immature glucuronidation, causing accumulation of chloramphenicol and resulting in cardiac failure.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Pharmacokinetics",
+   "p": "Changes in the ADME processes are most likely in which of the following populations?",
+   "o": [
+    "Adolescents",
+    "Adults with early onset liver disease",
+    "Women in the peri-menopausal stage",
+    "The very young and the very old",
+    "Adult male smokers"
+   ],
+   "a": 3,
+   "e": "Correct: D. The correct answer is D – The very young and the very old. There are minimal changes in drug elimination in early onset liver disease or in the peri-menopausal region, and while smoking can induce metabolism of some drugs overall there is little difference in clearance for most drugs. The most prominent changes in ADME are in the very young and very old, primarily being impactful in the areas of metabolism and excretion.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Potency and efficacy",
+   "p": "Which of the following statements is CORRECT?",
+   "o": [
+    "For drugs binding to the same pharmacological target, the most potent is the one that requires the lowest dose to cause its maximal effect",
+    "Drugs that bind to the same pharmacological target are equally efficacious",
+    "Drugs with a wide therapeutic window are more prone to cause adverse effects",
+    "For drugs with narrow therapeutic window, the ED50 will not cause adverse effects",
+    "The time to achieve a steady state concentration is longer for drugs with a narrow therapeutic window as smaller, more frequent doses are required"
+   ],
+   "a": 0,
+   "e": "Correct: A. The potency of a drug is related to its affinity to its receptor. Potency is represented by the EC50 which is the concentration at which the drug elicits 50% of its maximal response. The lowest the EC50 of a drug or the lowest the concentration to achieve its maximal effect compared to other drugs in the same class, the highest its potency. Drugs that target the same receptor can present completely different efficacies. The efficacy is a reflection of the conformational changes a ligand can promote to a receptor, which can vary considerably from ligand to ligand. Drugs with a narrow therapeutic window are more prone to cause adverse reactions as the different between the minimal effective concentration and the minimal toxic concentration is small compared to drugs with a wide therapeutic window. For drugs with a narrow therapeutic window, the dose at which 50% of the population responds (ED50) can certainly cause adverse effects in some individuals. This is also true for drugs with a wide therapeutic window. A drug with a narrow therapeutic window may require smaller, more frequent doses to avoid peaks of plasma concentrations that are too close to or above the MEC. However, the time to achieve the steady state concentration is dependent on the half-life of a drug, which is independent of the size of the dose.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Pharmacokinetics",
+   "p": "Repaglinide is an antihyperglycemic drug that is metabolized by the liver into inactive metabolites that are eliminated primarily in the feces. Which of the following would be expected if a patient taking this drug develops severe liver failure? Select all that apply.",
+   "o": [
+    "If the dosage and/or dosing interval are not adjusted, the plasma concentration of repaglinide could achieve toxic levels",
+    "The half-life of repaglinide would be increased",
+    "If the dosage and/or dosing interval are not adjusted, the plasma concentration of repaglinide at the site of action would be lower",
+    "The new steady state concentration of repaglinide would fall below the therapeutic range",
+    "Dose adjustment would not be required as the liver impairment would not affect the active form of the drug"
+   ],
+   "a": [
+    0,
+    1
+   ],
+   "e": "Correct: A and B. the correct answers are A and B. The half-life of a drug is dependent on the volume of distribution and clearance. Since the excretion of repaglinide is heavily dependent on hepatic metabolism, its half-life would increase as a result of decreased clearance. The accumulation of the active form of this drug could result in adverse effects as the plasma concentration may achieve toxic levels if dosage and/or dosing interval are not adjusted. The accumulation of repaglinide on its active form would result in higher plasma concentrations at the site of action. The new steady concentration would fall within the therapeutic range and potentially achieve the toxic levels. The dose adjustment or even discontinuation of this drug would be required not because of lack of efficacy but because of toxicity.",
+   "explainedBy": "elentra",
+   "l": [],
+   "multi": true
+  },
+  {
+   "c": "Prescribing in renal impairment",
+   "p": "Mrs. Stephanec, our patient of the week, suffers from lower back pain. She was prescribed Tylenol 3, 1-2 tablets q4-6h PRN to help control the pain. Her current medications include:\n• Ramipril, 5mg daily\n• Alendronate, 70mg weekly\n• Cholecalciferol, 1,000mg daily\n• Donepezil 10 mg daily\n• Ibuprofen, 600 mg TID\n• Paroxetine, 40 mg daily\n• Tums, a few tablets taken PRN\nMrs. Stephanec's back pain remains poorly controlled despite taking Tylenol #3, and she is showing signs of impaired renal function. Which of the following should NOT be recommended as part of her therapeutic plan?",
+   "o": [
+    "Increase ibuprofen daily dose",
+    "Consider prescribing other non-NSAID, non-opioid medications for her back pain",
+    "Replace Tylenol #3 with another opioid medication that doesn’t require bioactivation (e.g. morphine) on an as-needed basis",
+    "Reduce dose of paroxetine or replace it with another antidepressant",
+    "Recommend non-pharmacological management (physiotherapy, exercise, surgery)"
+   ],
+   "a": 0,
+   "e": "Correct: A. The answer is A. Mrs. Stephanec is already at maximum recommended doses of ibuprofen and it is already causing renal impairment. For answer B, medications other than NSAIDs and opioids could alleviate the pain without causing the renal impairment and interactions. For answer C, opioids are recommended for acute pain but their chronic use may be concerning. For answer D, paroxetine inhibits CYP2D6-mediated bioactivation of codeine to morphine, so lowering dose can reduce enzyme inhibition.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Adverse drug reactions",
+   "p": "Salbutalmol is the most common beta-blocker used for the treatment of acute exacerbations of asthma. It acts via activating the beta receptors in the lung. When taking salbutamol some patients experience a fine tremor in the hand as salbutamol can also activate beta receptors in skeletal muscle. What type of adverse effect would this be",
+   "o": [
+    "Type A adverse drug reaction",
+    "Type B adverse drug reaction",
+    "Allergy",
+    "Idiosyncratic Reaction",
+    "This is not an adverse effect"
+   ],
+   "a": 0,
+   "e": "Correct: A. This is a type A ADR as it is predictable based on the pharmacological actions of beta-blockers. It is an off-target effect of beta-agonist activity in skeletal muscle, and as such is commonly called a side effect; it is self limited and will diminish with time.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Drug interactions",
+   "p": "A patient has been taking Drug B chronically. Drug A is then added, which inhibits the metabolism of Drug B, reducing its elimination. Which of the following adverse effects would you anticipate?",
+   "o": [
+    "Adverse effects are unlikely",
+    "Decreased pharmacological effects of Drug B",
+    "Increased pharmacological effects of Drug B",
+    "Increased pharmacological effects and possible toxicity of Drug B",
+    "It is unlikely that there will be a clinically relevant impact on Drug"
+   ],
+   "a": 3,
+   "e": "Correct: D. Inhibition of metabolism will result in decreased clearance of Drug B, which will increase the concentration in the blood and relevant tissues. Thus, given usual dose-response curves it is likely that its pharmacological effects will be increased as well as the risk of toxicity.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Variable drug response",
+   "p": "Which of the following statements about sex as a determinant of drug response is FALSE?",
+   "o": [
+    "On average, adverse drug events in men are more serious than in women.",
+    "Longer drug half-lives in women compared to men with equivalent weights are may be due to higher body fat composition.",
+    "Women have greater sensitivity to opioid medications than men.",
+    "The sleeping pill, zolpidem, should be started at a reduced dose in women compared to men due to possibility of next-day impairment."
+   ],
+   "a": 0,
+   "e": "Correct: A. A is false. Nicole's Notes (Causes of Variable Drug Response) lists sex differences that run the other way: women have increased sensitivity to opioid analgesia, longer half-lives for fat-stored drugs because of more body fat, and zolpidem causes more next-day sedation in women, so it is started at a lower dose. Adverse drug events are on average more frequent and serious in women, not men (outside the notes).",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Deprescribing",
+   "p": "Which are barriers to deprescribing?\ni. Awareness\nii. Inertia\niii. Self-efficacy\niv. Feasibility",
+   "o": [
+    "i), ii), and iii)",
+    "i), ii), and iv)",
+    "ii), iii), and iv)",
+    "i), ii), iii), and iv)"
+   ],
+   "a": 3,
+   "e": "Correct: D. Barriers to deprescribing:\n•Awareness\nThe prescriber’s insight into the appropriateness of their prescribing\n•Inertia\nFailure to act despite awareness\n•Self-efficacy\nHaving the skills, knowledge, attitudes and information to deprescribe\n•Feasibility\nIncluding regulatory, patient, resources, time and medical culture influences",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Drug payment in Canada",
+   "p": "In the Canadian Health Care system drug payment is made by:",
+   "o": [
+    "Federal government alone",
+    "Provincial government alone",
+    "Private insurance plans and direct payment by patients",
+    "Provincial government, private insurance plans, and direct payments by patients",
+    "Federal government, provincial government, private insurance plans, and direct payments"
+   ],
+   "a": 4,
+   "e": "Correct: E. Drugs in Canada are currently funded by a mix of private and public sources. Provincial drug plans, which generally cover the highest users of medications, cover the plurality of these costs, but smaller portions are paid by private drug plans, and by patients out of pocket. While it is important to remember that healthcare is primarily the constitutional purview of provinces, there are a few exceptions where funding is provided directly by the Federal government including inmates in federal prisons, active Canadian Armed Services personnel and certain veterans, some refugees, as well as some First Nations and Inuit groups.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Drug utilization",
+   "p": "Canadians spend approximately $1200 per capita on medication and as a nation we spend approximately $40 billion a year on medications. What is the single greatest determinant on drug utilization by patients?",
+   "o": [
+    "Age",
+    "Province of residence",
+    "Presence of chronic disease",
+    "Sex",
+    "Availability of new therapeutic agents"
+   ],
+   "a": 0,
+   "e": "Correct: A. While new drugs and chronic diseases are cost pressures, age is the major driver for cost as it is the major driver of drug utilization",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Drug interactions",
+   "p": "A 14-year-old teenage girl with a history of epilepsy, and good response to a stable dose of carbamazepine (an anti-epileptic drug) suddenly develops seizures and requires a visit to the ER. Which of the following is NOT a potential explanation for these breakthrough seizures?",
+   "o": [
+    "The plasma concentration of the drug may have decreased below therapeutic levels due to failure to increase the dose to account for the growth spurt",
+    "Poor adherence to drug treatment may have led to lack of therapeutic effect",
+    "Recent use of St John’s wort (a naturopathic herb that can induce CYP activity in the liver) led to an increase in the clearance of the anti-epileptic drug (i.e. to lower plasma levels)",
+    "Treatment with minocycline (an antibiotic that can inhibit CYP metabolism in the liver) lead to a decrease in liver clearance of carbamazepine (i.e. to higher plasma levels)",
+    "Use of a topical high-potency steroid (e.g. clobetasol) for 2 weeks for eczema led to CYP induction and decreased carbamazepine plasma levels"
+   ],
+   "a": 3,
+   "e": "Correct: D. Carbamazepine is metabolized in the liver mainly by CYP3A4, inhibition of CYPs by minocycline would lead to higher (i.e. not sub-therapeutic) carbamazepine plasma levels, and possibly toxicity (but not therapeutic failure, as described in the case).\nAll other options are possible explanations for therapeutic failure (growth in a teenager should usually be accompanied by dose adjustments to avoid a fall in therapeutic levels in plasma; poor adherence is common at any stage of life, but seems more common in adolescence; St John's wort, and strong steroids like clobetasol (which can be absorbed and have systemic effects even if applied topically), can induce CYP expression, increasing carbamazepine clearance.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Drug development",
+   "p": "Over the past decade an increasing number of New Drug Approvals in Canada have been for biologic and antibodies compared to small molecular drugs. As more and more biologic, antibody and gene therapies are approved what is likely to be the major issue in determining the place of these agents in therapy?",
+   "o": [
+    "Efficacy",
+    "Safety",
+    "Availability in Canada versus other countries",
+    "Cost compared to small molecular therapies",
+    "Ability of the health care system to effectively monitor and delivery therapy"
+   ],
+   "a": 3,
+   "e": "Correct: D. The current average per capita cost of prescription drugs for a Canadian is about$1200 per year. Given drugs that can cost $20,000 to $50,000 or more per year, cost will be a major issue in determining if these agents are likely to be practical elements in therapeutic plans for Canadian patients. As an example, over the past decade biologics targeted for Tumour Necrosis Factor have replaced cardiovascular drugs as the most expensive therapeutic class for provincial drug benefit plans.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Dose-response curve",
+   "p": "Consider the dose-response curves for the drugs represented in the following graph. Which of the following statements is correct?",
+   "o": [
+    "Drug A is most effective",
+    "Drug B is least potent",
+    "Drug C is most potent",
+    "Drug B is more potent than drug C and more effective than drug A",
+    "Drug A is more potent than drug B and more effective than drug C"
+   ],
+   "a": 3,
+   "e": "Correct: D. The most effective drug is the one that achieves the maximal effect the system can afford. Based on these curves, Drug B is the most efficacious. The most potent drug is the one that requires the lowest dose to achieve 50% of its maximal effect. Based on these curves, Drug A is the most potent. Drug C is the least potent but it is more effective than Drug A.",
+   "explainedBy": "elentra",
+   "l": [],
+   "img": [
+    "../elentra/elentra-w8-quiz-q18-7.jpg"
+   ]
+  },
+  {
+   "c": "ADME",
+   "p": "Extended match question\nTheme: Pharmacology\nFor each of the following statements, choose one corresponding answer. You may use an answer more than once.\nScore: 0.6 mark for each correct answer, 3.0 marks total.\n\nThis process can activate, inactivate and convert drugs into a water-soluble product.",
+   "o": [
+    "Absorption",
+    "Distribution",
+    "Metabolism",
+    "Excretion"
+   ],
+   "a": 2,
+   "e": "Correct: C. Metabolism (biotransformation) can activate, inactivate or convert drugs into water-soluble products for excretion.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "ADME",
+   "p": "Extended match question\nTheme: Pharmacology\nFor each of the following statements, choose one corresponding answer. You may use an answer more than once.\nScore: 0.6 mark for each correct answer, 3.0 marks total.\n\nThis process is affected by blood flow, first-pass metabolism and the intrinsic physicochemical properties of drugs.",
+   "o": [
+    "Absorption",
+    "Distribution",
+    "Metabolism",
+    "Excretion"
+   ],
+   "a": 0,
+   "e": "Correct: A. Absorption depends on blood flow at the site, first-pass metabolism and the drug's physicochemical properties.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "ADME",
+   "p": "Extended match question\nTheme: Pharmacology\nFor each of the following statements, choose one corresponding answer. You may use an answer more than once.\nScore: 0.6 mark for each correct answer, 3.0 marks total.\n\nThis process is affected by binding to plasma proteins and the ability of drugs to cross the blood brain barrier.",
+   "o": [
+    "Absorption",
+    "Distribution",
+    "Metabolism",
+    "Excretion"
+   ],
+   "a": 1,
+   "e": "Correct: B. Distribution depends on plasma protein binding and the drug's ability to cross barriers such as the blood-brain barrier.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "ADME",
+   "p": "Extended match question\nTheme: Pharmacology\nFor each of the following statements, choose one corresponding answer. You may use an answer more than once.\nScore: 0.6 mark for each correct answer, 3.0 marks total.\n\nThis process takes place in the cytosol and smooth endoplasmic reticulum of liver and intestinal cells.",
+   "o": [
+    "Absorption",
+    "Distribution",
+    "Metabolism",
+    "Excretion"
+   ],
+   "a": 2,
+   "e": "Correct: C. Metabolism takes place in the cytosol and smooth endoplasmic reticulum of liver and intestinal cells, where CYP enzymes act (Nicole's Notes, Drug Metabolism: hepatic metabolism, CYP enzymes).",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "ADME",
+   "p": "Extended match question\nTheme: Pharmacology\nFor each of the following statements, choose one corresponding answer. You may use an answer more than once.\nScore: 0.6 mark for each correct answer, 3.0 marks total.\n\nOne example of this process is the active transport of drugs from the hepatocytes into bile.",
+   "o": [
+    "Absorption",
+    "Distribution",
+    "Metabolism",
+    "Excretion"
+   ],
+   "a": 3,
+   "e": "Correct: D. Excretion includes biliary excretion: liver to gallbladder to bile duct to duodenum, then out in feces (Nicole's Notes, Drug Excretion). Active transport into bile is an example.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Pediatric pharmacology",
+   "p": "A premature newborn baby is treated with a wide-spectrum antibiotic (meropenem) due to a suspected infection (sepsis) with a hospital acquired pathogen. The antibiotic is mostly eliminated by the kidney. Which of the following statements is correct?",
+   "o": [
+    "The elimination rate of this drug will slow down as the baby gains weight (i.e. doses should be decreased to avoid accumulation to toxic levels)",
+    "The maturation of CYP3A4 will take over for CYP3A7 metabolism rapidly, and lead to decrease in plasma levels of this medication",
+    "Kidney maturation in the weeks after birth will lead to an increase in the clearance rate of the drug, and to lower drug plasma levels",
+    "This baby is at high risk of toxicity by this drug (e.g seizures) due to a low degree of liver elimination in premature babies",
+    "Drug-drug interactions with this medication are unlikely because all drug interactions require CYP inhibition"
+   ],
+   "a": 2,
+   "e": "Correct: C. Kidney function is low in newborns, and lower in premature babies. The elimination of drugs through the kidney is therefore slow in premature newborns, but increases relatively rapidly during the first weeks after delivery. Meropenem, the antibiotic mentioned, is eliminated almost exclusively by the kidney, and increasing kidney function will lead to lower plasma levels (unless the dose is increased)",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Pharmacology in aging",
+   "p": "Which statement is true about pharmacokinetic changes due to normal aging?",
+   "o": [
+    "Increased body water:fat ratio",
+    "Increased glomerular filtration rate",
+    "Decreased liver mass",
+    "Decreased absorption in the stomach",
+    "Increased enzymatic metabolism in the liver"
+   ],
+   "a": 2,
+   "e": "Correct: C. Liver mass and blood flow decrease with age, which lowers hepatic clearance. Aging also brings more body fat and less total body water, and lower GFR (Nicole's Notes, Therapeutics in Older Adults: ↑ body fat, ↓ total body water). Enzymatic metabolism does not increase.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Drug interactions",
+   "p": "Mario is a 43-year-old man with a medical history of hypertension. For the past 3 years, his blood pressure has been well controlled using a calcium channel blocker (CCB). However, in the last follow-up visit, the family physician added one more antihypertensive drug to Mario's regimen as his blood pressure was off target.\nTwo weeks later, Mario was brought to the emergency department with a headache, dizziness, shortness of breath and chest pain. His blood pressure measured 180/120 mmHg at the time of his admission.\nWhich of the following statements best explains the most likely cause of Mario's adverse drug reactions (ADR)?",
+   "o": [
+    "He developed an idiosyncratic ADR as high blood pressure is not an expected pharmacological effect of antihypertensives",
+    "His ADRs are a result of a pharmacodynamic type of interaction in which the second drug increased the effect on the first antihypertensive drug",
+    "His ADRs are a result of a pharmacokinetic type of interaction in which the second drug decreased the bioavailability of the first antihypertensive drug",
+    "His ADRs are a result of a pharmacokinetic type of interaction in which the second drug decreased the clearance of the first antihypertensive drug",
+    "The symptoms developed by Mario are not considered an ADR as there were no errors in how the drugs were prescribed"
+   ],
+   "a": 2,
+   "e": "Correct: C. A: An idiosyncratic ADR is an unpredictable reaction that cannot be explained based on the known pharmacological actions of a drug. They tend to be severe. The hypertensive crisis developed by Mario aligns more with a lack of or reduced efficacy of the antihypertensive medication than with an idiosyncratic type of reaction.\nB: An increase in the effect of any of the antihypertensives would not have resulted in high blood pressure.\nC: Correct. A decrease in the bioavailability of the first antihypertensive drug would have decreased its plasma drug concentration and, thus, clinical efficacy.\nD: An increase in the clearance of the first antihypertensive drug would have potentially increased its plasma drug concentration and, thus, caused an increase in its hypotensive effect (due to accumulation).\nE: Even when drugs are prescribed and taken correctly, they are still associated with the risk of ADR due to their pharmacological and toxic actions in the body. When an error occurs, we call is an Adverse Drug Event.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Pharmacogenetics",
+   "p": "Mrs. Lewis is one of your elderly patients. She has been taking paroxetine, an antidepressant drug that inhibits CYP2D6 in the liver, for many years. Despite using ibuprofen for her arthritis, you recently prescribed her Tylenol 3 (acetaminophen, caffeine and codeine) to further alleviate the pain. She comes back to your office complaining that the Tylenol 3 didn't work at all for her. Which TWO of the following statements explains why codeine was ineffective for Mrs. Lewis? (0.5 marks each, 1.0 mark total)",
+   "o": [
+    "Ibuprofen is reducing the renal elimination of codeine",
+    "Paroxetine is inhibiting the enzyme that bioactivates inactive codeine into active morphine",
+    "Mrs. Lewis is genetically deficient in the enzyme that bioactivates inactive codeine into active morphine",
+    "Mrs. Lewis is a genetic “ultra-rapid metabolizer” of the enzymes that metabolizes inactive codeine into active morphine",
+    "Mrs. Lewis was taking more Tylenol 3 than recommended by you"
+   ],
+   "a": [
+    1,
+    2
+   ],
+   "e": "Correct: B and C. if ibuprofen was reducing the renal elimination of codeine, Mrs. Lewis would have more codeine circulating for a longer period of time. With more circulating codeine, more morphine (one of the forms) would also be available for longer. Moreover, the other active metabolites that are renally excreted would accumulate. Thus, I would expect higher not lower response. If the enzyme (CYP2D6) that metabolizes codeine into its active form is inhibited, that means less active drug is available. In this case, codeine would be ineffective or less efficacious than expected. This would occur in the presence of paroxetine (CYP2D6 inhibitor). If Mrs. Lewis is a poor metabolizer than she would convert less codeine to morphine, making this drug ineffective or less efficacious for her. If she decided to take more tablets than recommended, assuming that everything else is working, I would expect more not less response.",
+   "explainedBy": "elentra",
+   "l": [],
+   "multi": true
+  },
+  {
+   "c": "Rational prescribing",
+   "p": "You are seeing a patient for the first time in your family practice office. You ordered screening bloodwork and see that the HbA1C is elevated at 8.6%. What is the first best step to take in managing this patient?",
+   "o": [
+    "Initiate non-pharmacologic management",
+    "Identify the problem and set a goal",
+    "Consider a combination therapy pill to reduce polypharmacy",
+    "Discuss a pill-organizer"
+   ],
+   "a": 1,
+   "e": "Correct: B. Using the framework for appropriate prescribing (Pollock et al., 2007), before considering specific therapies, even non-pharmacologic ones, we must evaluate and clearly define the patient’s problem and specify the therapeutic objective. That we know what we target we are trying to meet with our therapy. The other options may be a good choice further along in the process.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Older adult prescribing",
+   "p": "What is a primary goal of \"optimal prescribing\" in older patients?",
+   "o": [
+    "Increasing the number of medications",
+    "Reducing medication costs",
+    "Improving patient adherence to therapy",
+    "Enhancing therapeutic efficacy while minimizing risks"
+   ],
+   "a": 3,
+   "e": "Correct: D. Rationale: Enhancing therapeutic efficacy while minimizing risks. Optimal prescribing focuses on finding the right balance between the benefits and risks of medications to improve patient outcomes",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Pharmacodynamics",
+   "p": "Consider the following statements below: 1. Changes in the pharmacokinetic processes impact the effect of a drug in the body as there is a quantitative relation between the dose, drug plasma concentration and effect2. The bioavailability of drugs given orally is affected by their degree of absorption and their susceptibility to first-pass metabolism3. Half-life can impact the duration of action of a drug as it determines the length of time that the drug concentration is above the minimal therapeutic concentration4. The potency of a drug, represented by the LD50 value, is a measure of its maximal efficacy Which of these statements are correct?",
+   "o": [
+    "1 and 2",
+    "1, 2 and 3",
+    "1 and 4",
+    "2 and 3",
+    "3 and 4"
+   ],
+   "a": 1,
+   "e": "Correct: B. Rationale: Rationale: The correct answer is B. 1, 2 and 3\nStatement 4 is incorrect, as the LD50 represents the concentration of a drug that is lethal to 50% of the studied population.",
+   "explainedBy": "elentra",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

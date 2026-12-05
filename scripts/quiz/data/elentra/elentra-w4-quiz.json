@@ -1,0 +1,261 @@
+{
+ "title": "Week 4 Quiz",
+ "context": "Elentra Week 4 quiz, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 1,
+ "week": 4,
+ "set": "Quiz",
+ "elentraExamId": 3024,
+ "questions": [
+  {
+   "c": "School behaviour",
+   "p": "You are seeing Anne, a 5-year-old child, for immunizations. She is part way through her first year of school. Anne’s mother lets you know that the school sent home a note indicating that Anne was having difficulty sitting at circle time, following instructions and waiting her turn. She asks for your advice on what to do next. In this scenario the best NEXT STEP would be to",
+   "o": [
+    "Wait until the school year is complete to get a full picture",
+    "Review behavior in the home and community settings",
+    "Advise that this is typical 5-year-old behavior",
+    "Arrange a referral for a complete developmental assessment",
+    "calls the teacher and ask for more information"
+   ],
+   "a": 1,
+   "e": "Correct: B. The first step is to determine how pervasive the behavoiur is (ie is it only happening at school or elsewhere as well)",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Puberty",
+   "p": "Marco is a 12-year-old adolescent boy who presents with concerns about being short. You complete a physical examination. He is at the 50 % ile for both height and weight. He is in the early stages of puberty. In this scenario",
+   "o": [
+    "his will have a growth spurt in the later part of puberty",
+    "he will likely be shorter than average at completion of growth",
+    "he will continue to grow at a stable velocity until adulthood",
+    "he will have a growth spurt in the next 6 months",
+    "assessing growth hormone levels is needed"
+   ],
+   "a": 0,
+   "e": "Correct: A. The peak of growth velocity is in the later stages of puberty on boys",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Adolescent development",
+   "p": "At this stage of development, which of the following is MOST LIKELY to influence Marco’s feelings about his stature?",
+   "o": [
+    "limitations to Marco’s future career opportunities",
+    "reassurance that his physical health is normal",
+    "presence of other family members who are short",
+    "his ability to fit in with a peer group",
+    "reassurance from his parents"
+   ],
+   "a": 3,
+   "e": "Correct: D. Finding an identity within a peer group is an important part of adolescent development and often takes precedence over the opinion of adults.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Cognitive development",
+   "p": "Mathew is a 4-year-old boy who will be starting junior kindergarten in the fall. He has visited the school and met his teacher in June. He can tell you that he starts school in September. Despite this he asks his mother most days if today is a school day. This is MOST likely due to:",
+   "o": [
+    "lack of a stimulating environment at home",
+    "delayed school readiness skills",
+    "excessive attention seeking behaviour",
+    "his level of cognitive development",
+    "insecure attachment"
+   ],
+   "a": 3,
+   "e": "Correct: D. Mathew's expected cognitive development at age 4 years does not include an accurate understanding of time.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Upstream approach",
+   "p": "Which of the following is the best example of applying an upstream approach to health?",
+   "o": [
+    "Asking a family about medication compliance and past drug use",
+    "Asking a family history using three-generation pedigree to gather detailed information",
+    "Asking a family about the illness timeline to identify the onset of the problem",
+    "Asking a family about their home, neighbourhood and access to transportation",
+    "asking a family about the couple’s lifestyle before they had children"
+   ],
+   "a": 3,
+   "e": "Correct: D. Upstream implies potential causal and preventive factors related to the social and community environment.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Developmental conditions",
+   "p": "In children with developmental conditions the goals of treatment usually include",
+   "o": [
+    "achieving a typical developmental trajectory",
+    "optimizing participation in age-appropriate activities",
+    "ensuring that all surgical interventions are complete before school entry",
+    "delaying school entry until the child is cognitively at a kindergarten level",
+    "finding the most appropriate segregated school"
+   ],
+   "a": 1,
+   "e": "Correct: B. Participation in day to day activities is the main goal rather than a specific treatment or achievement of \"normality\"",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "ADHD",
+   "p": "You are seeing an 8 year old girl regarding concerns about possible Attention deficit Hyperactivity Disorder (ADHD). Which of the following is MOST supportive of this diagnosis?",
+   "o": [
+    "She fidgets during math class",
+    "She interrupts her parents when they are in the phone",
+    "She can only shop with her mother for 30 minutes",
+    "She was asked to stop coming to gymnastics due to risky behaviours on the equipment",
+    "She was not able sit through her older brother’s graduation ceremony last year"
+   ],
+   "a": 3,
+   "e": "Correct: D. The behavior is significantly interfering with activities that are typical for age (ie she is no longer able to attend gymnastics)",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Immunization",
+   "p": "Invasive childhood infections due to Haemophilus influenzae type b have almost disappeared in developed countries mainly due to",
+   "o": [
+    "improved hygiene",
+    "better diagnosis",
+    "vaccination",
+    "improved nutrition",
+    "reasons unknown"
+   ],
+   "a": 2,
+   "e": "Correct: C. The near-elimination of invasive Haemophilus influenzae type b (Hib) infections in developed countries is primarily due to the introduction of routine Hib vaccination programs.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Vaccine types",
+   "p": "Which of the following is a live vaccine and therefore is contraindicated in immunocompromised patients?",
+   "o": [
+    "Haemophilus influenzae b",
+    "Polysaccharide pneumococcal vaccine",
+    "Measles",
+    "Hepatitis B",
+    "Hepatitis A"
+   ],
+   "a": 2,
+   "e": "Correct: C. Measles vaccine is live attenuated. Live vaccines give an immune response similar to natural infection but may cause vaccine-strain disease, so they are avoided in immunocompromised patients (Nicole's Notes, Vaccine Types). Hib, polysaccharide pneumococcal, hepatitis A and hepatitis B vaccines are not live.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Milestones",
+   "p": "You are seeing a 2-year-old for a well child visit. You would expect him to be able to",
+   "o": [
+    "Hop on one foot",
+    "Ride a tricycle",
+    "Use pronouns correctly when speaking",
+    "Jump from a low step",
+    "Play cooperatively with another child"
+   ],
+   "a": 3,
+   "e": "Correct: D. Jumping on 2 feet is a 2 year motor milestone",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "HEADSS",
+   "p": "When obtaining a history from an adolescent patient, which of the following statements is correct?",
+   "o": [
+    "Parents must be present during the entire interview to ensure accurate information.",
+    "Asking about self-harm may trigger the behavior and should be avoided.",
+    "Sexual orientation and gender identity should only be discussed if the patient brings it up.",
+    "Screening for body image concerns is only necessary if the patient presents with an eating disorder.",
+    "Adolescents should be screened for substance use at every visit."
+   ],
+   "a": 4,
+   "e": "Correct: E. E is correct: Routine screening for substance use is a key part of adolescent care and is included in the HEADSSS assessment.\nA is incorrect: Confidentiality is crucial; adolescents should be interviewed alone for part of the visit to encourage honest disclosure.\nB is incorrect: Asking about self-harm and suicidal ideation is essential and does not increase risk—it allows for early intervention.\nC is incorrect: Sexual orientation and gender identity should be explored respectfully as part of a comprehensive psychosocial history.\nD is incorrect: Body image concerns are common and should be screened for routinely, not just when an eating disorder is suspected.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Social determinants",
+   "p": "You are a clinical clerk shadowing in a family medicine clinic. The resident tells you that the next patient is a 33-year-old man from East London who was late to his appointment because the bus was delayed. Before meeting the patient, you assume he may have low income and limited access to transportation. However, during the visit, you learn that he lives in a newly developed suburb, owns a car, and chose to take the bus because his daughter borrowed the car and he wanted to save money.\nWhat is the most appropriate reflection regarding this scenario?",
+   "o": [
+    "Living in East London is a reliable indicator of poor health outcomes.",
+    "The patient’s use of public transit confirms he lacks financial resources.",
+    "Social determinants of health should be used to predict patient behavior.",
+    "Avoiding assumptions and reflecting on personal bias is essential in clinical care."
+   ],
+   "a": 3,
+   "e": "Correct: D. The scenario illustrates how assumptions based on limited social information (e.g., location, transportation method) can lead to bias. While Social Determinants of Health (SDH) are important in understanding health disparities, they do not guarantee outcomes and should not be used to stereotype individuals.\nThe correct approach is to recognize the influence of SDH while also remaining open-minded and reflective about personal biases.\nOptions A, B, and C reflect common misconceptions or misuses of SDH in clinical reasoning.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Childhood behaviours",
+   "p": "A 2-year-old child is brought to your clinic by his parents who are concerned about frequent episodes of intense emotional outbursts. They describe the child screaming, stomping, hitting, and occasionally banging his head on the floor. These episodes last less than 5 minutes and typically resolve on their own. The parents also mention that sometimes the child holds his breath during these episodes. Developmental milestones are otherwise normal. What is the most likely explanation for this behavior?",
+   "o": [
+    "Autism Spectrum Disorder",
+    "Normal toddler tantrums",
+    "Oppositional Defiant Disorder",
+    "Seizure disorder"
+   ],
+   "a": 1,
+   "e": "Correct: B. Temper tantrums are common behaviors especially between ages 18 months-3 years. It is typically brief (< 5 minutes) and it improves with age. It can occasionally associate with breath-holding spells",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "ADHD",
+   "p": "Ava, age 9, has 2 months of inattention symptoms at school. What is required for ADHD diagnosis?",
+   "o": [
+    "Symptoms for at least 2 months",
+    "Symptoms for ≥6 months",
+    "Symptoms only at school",
+    "Symptoms only reported by parents"
+   ],
+   "a": 1,
+   "e": "Correct: B. DSM-5 (Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition) requires ≥6 months of symptoms. The duration requirement helps differentiate: Temporary stressors, Situational issues, and true chronic neurodevelopmental disorder",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "ADHD",
+   "p": "Maya, age 11, is being evaluated for ADHD.What is the MOST appropriate diagnostic approach?",
+   "o": [
+    "Brain MRI",
+    "Clinical interview with multiple information sources",
+    "Blood tests",
+    "Genetic testing"
+   ],
+   "a": 1,
+   "e": "Correct: B. Diagnosis is based on: Clinical interview, Parent + teacher input with symptoms occurring in multiple settings. No single test confirms ADHD—this is a clinical diagnosis.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Autism screening",
+   "p": "Cole, age 18 months, has poor eye contact, does not respond to his name, and uses his parents’ hand to communicate needs.\nWhich tool is most appropriate for screening?",
+   "o": [
+    "SNAP-IV (Swanson, Nolan, and Pelham Rating Scale)",
+    "M-CHAT (Modified Checklist for Autism in Toddlers)",
+    "PHQ-9 (Patient Health Questionnaire-9)",
+    "MMSE (Mini-Mental State Examination)"
+   ],
+   "a": 1,
+   "e": "Correct: B. M-CHAT is a Level II autism-specific screening tool for toddlers. Used at 18–24 months. Helps identify children needing further assessment",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Herd immunity",
+   "p": "A community achieves high vaccination coverage against measles. A non-immunized child is still protected. What explains this?",
+   "o": [
+    "Passive immunity",
+    "Herd immunity",
+    "Genetic resistance",
+    "Cross-immunity"
+   ],
+   "a": 1,
+   "e": "Correct: B. Herd immunity occurs when enough of the population is immune, reducing spread. Protects vulnerable populations (e.g., infants, immunocompromised).",
+   "explainedBy": "elentra",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

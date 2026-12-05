@@ -1,0 +1,87 @@
+{
+ "title": "Week 6 Readiness assessment",
+ "context": "Elentra Week 6 readiness assessment, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 2,
+ "week": 6,
+ "set": "Readiness assessment",
+ "elentraExamId": 3074,
+ "questions": [
+  {
+   "c": "Pathology report",
+   "p": "Choose the most important component of a pathology report:",
+   "o": [
+    "clinical information",
+    "diagnosis line",
+    "microscopic description",
+    "pathologist’s signature",
+    "specimen type"
+   ],
+   "a": 1,
+   "e": "Correct: B. The diagnosis line gives the overall summary of the most important findings in the specimen which will ultimately influence patient management. The microscopic description includes pathology language and is useful to pathologists to communicate their findings to each other, but has little impact on clinical outcome. Clinical information, specimen type and pathologist's signature are also essential in the report but are not the most important components.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Cancer staging",
+   "p": "The most important predictor of a cancer's behaviour is its:",
+   "o": [
+    "grade",
+    "location",
+    "size",
+    "stage",
+    "type"
+   ],
+   "a": 3,
+   "e": "Correct: D. Stage ultimately trumps all other factors in predicting cancer's behaviour. Grade and type are still important, but are not the most important critical predictor. Size is often incorporated into the stage for some cancers.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Cancer staging",
+   "p": "The pathology report for a cancer resection indicates that the carcinoma is low grade and pT1N0M0 stage. You would explain to your patient that their cancer:",
+   "o": [
+    "exhibits rapid proliferation",
+    "has lymph node involvement",
+    "is confined to site of origin",
+    "shows spread to body",
+    "will have an aggressive course"
+   ],
+   "a": 2,
+   "e": "Correct: C. Given the N0M0 status, the cancer is not in the lymph nodes (N0) and has not spread to the body (M0).The low T stage indicates the cancer is confined to its site of origin and does not equate with an aggressive course. Low grade does not equate with rapid proliferation or an aggressive course.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Synoptic report",
+   "p": "Kiaria asks to see her pathology report and at a follow-up visit she asks what the purpose of the synoptic report is? You would tell her that the synoptic report:",
+   "o": [
+    "describes the external appearance of the tissue removed",
+    "details the clinical and operative findings",
+    "includes all the detailed microscopic findings",
+    "outlines her options for treatment and next steps",
+    "summarizes the most important information about her cancer"
+   ],
+   "a": 4,
+   "e": "Correct: E. The gross description describes the external appearance of the tissue removed, while the microscopic description includes all of the nitty gritty microscopic findings. THE clinical and operative findings are not part of the synoptic report. The synoptic report summarizes the critical and most important information about her cancer, but does not outline management options.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Synoptic report",
+   "p": "A cancer synoptic report is prepared by a/an:",
+   "o": [
+    "oncologist",
+    "pathologist",
+    "radiologist",
+    "surgeon",
+    "technologist"
+   ],
+   "a": 1,
+   "e": "Correct: B. A synoptic report is part of a pathology report and is prepared by a physician who specializes in pathology (pathologist).",
+   "explainedBy": "elentra",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

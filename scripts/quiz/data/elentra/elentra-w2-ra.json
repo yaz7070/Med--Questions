@@ -1,0 +1,87 @@
+{
+ "title": "Week 2 Readiness assessment",
+ "context": "Elentra Week 2 readiness assessment, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 1,
+ "week": 2,
+ "set": "Readiness assessment",
+ "elentraExamId": 3027,
+ "questions": [
+  {
+   "c": "Action potential",
+   "p": "Which of the following statements is correct about action potentials?",
+   "o": [
+    "Action potentials are transient changes of the resting membrane potential characterized by the opening of voltage-gated ion channels.",
+    "Three phases characterize action potentials: depolarization, repolarization and inactivation phases.",
+    "The opening of the voltage-gated potassium channels brings the membrane to positive potential values.",
+    "Changes in the concentration of ions in the plasma don’t affect action potentials' generation.",
+    "The refractory periods restore ions' concentration gradients, allowing for action potentials to be triggered on demand."
+   ],
+   "a": 0,
+   "e": "Correct: A. In the nerve cells, action potentials are characterized by the transient opening of voltage-gated sodium channels, leading to a rapid depolarization of the cell membrane. In other excitable cells, other ion channels contribute to the generation of action potentials.\nThe 3 key phases of an action potential are depolarization, repolarization and hyperpolarization. In each of these phases, we observe the opening, closing and inactivation (when applicable) of specific channels.\nThe electrochemical gradient for potassium drives this ion out of the cells when its channels are opened. When positive charges leave the cells, the membrane potential becomes more negative.\nChanges in the concentration of ions in the plasma do affect the generation of action potentials. For example, increasing the plasma concentration of potassium favours the depolarization of excitable cells.\nThe refractory periods are essential to control the frequency of action potentials per unit of time. The sodium-potassium pump restores the gradient of these ions, allowing action potentials to proceed uninterruptedly (at a frequency limited by the refractory periods).",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Resting membrane potential",
+   "p": "Which of the graphs represents a situation of hyperkalemia?\n\nGraph A is the first image and Graph B is the second.",
+   "o": [
+    "Graph A",
+    "Graph B"
+   ],
+   "a": 0,
+   "e": "Correct: A. Answer A. If the concentration of potassium is increased there will be less potassium leaving the neurons through the leak channels. With more potassium in the outside, the concentration gradient is reduced, and K will be less willing to leave the cell. The net result is accumulation of positive charges inside the cell which brings the membrane potential closer to the threshold. Therefore, this neuron is more likely to fire an AP. If, for some reason, the levels of K are low, the membrane potential will be shifted to more negative values. With lower levels of K in the ECF, the chemical gradient for this ion has increased, favoring K to leave the cell. With more K leaving, the membrane becomes hyperpolarized and in order to have the same action, the stimulus needs to be stronger.",
+   "explainedBy": "elentra",
+   "l": [],
+   "img": [
+    "../elentra/elentra-w2-ra-q2-5.jpg",
+    "../elentra/elentra-w2-ra-q2-6.jpg"
+   ]
+  },
+  {
+   "c": "Myelination",
+   "p": "In demyelinating diseases such as Multiple Sclerosis the propagation of the action potential, in certain areas of the nervous system, will progressively become slower. Which of the following statements better explains the slower conduction of the action potential in this condition?",
+   "o": [
+    "The loss of myelin affects the release of neurotransmitters by the neurons",
+    "The loss of myelin results in increased membrane resistance",
+    "The loss of myelin prevents the leakage of ions to the ECF",
+    "The loss of myelin results in loss of saltatory conduction"
+   ],
+   "a": 3,
+   "e": "Correct: D. the presence of myelin does not affect the release of neurotransmitter. Myelin increases the membrane resistance by preventing potassium ions from moving out of the cell; a process that speeds up the conductance of an action potential. The presence of myelin forces the positive charges to move rapidly throughout the axon. These charges depolarize the next axonal segment that is covered by myelin strengthening the action potential being conducted. The new incoming positive charges will then “jump” to the next node. This saltatory conduction speeds up the propagation of an action potential. Thus, the loss of myelin in degenerative diseases such as MS, leads to slower and impaired conduction.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Neuromuscular junction",
+   "p": "If the voltage-gated sodium channels in the motor end plate were blocked, which of the following events would be impaired?",
+   "o": [
+    "the release of acetylcholine by the motor neuron",
+    "the generation of the end plate potentials by the motor end plate",
+    "the opening of the voltage-gated calcium channels in the axon terminal",
+    "the activation of the nicotinic receptors in the motor end plate",
+    "the generation of an action potential by the muscle fiber"
+   ],
+   "a": 4,
+   "e": "Correct: E. If we were able to specifically inhibit the VG-sodium channels in the motor end plate, no action potential would be generated by the muscle fiber. This inhibition would not affect the release of acetylcholine or the opening of the VG-calcium channels as these processes are happening in the pre-synaptic cell. If the release of ACh is normal, then the nicotinic receptors in motor end plate will be activated and the muscle will be able to generate an end plate potential. However, since the VG-sodium channels are blocked, the EPPs won’t lead to an action potential.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Neuromuscular junction",
+   "p": "Marina, a 27-year-old woman, was admitted to the hospital presenting nausea, vomiting, generalized muscle weakness that progressed to paralysis and difficulty swallowing. Laboratory tests showed infection by Clostridium botulinum. Which of the following statements best describes the physiological basis of the muscle weakness & paralysis caused by the botulinum toxin?",
+   "o": [
+    "Blockage of specific motor units",
+    "Blockage of acetylcholine release by the motor neurons",
+    "Competitive inhibition of the acetylcholinesterase enzyme",
+    "Enhanced activity of the calcium pump in the muscle fiber",
+    "Enhanced activity of the transporter that recycles choline back into the axon terminal"
+   ],
+   "a": 1,
+   "e": "Correct: B. Acetylcholine is the primary neurotransmitter of the neuromuscular junction. This is the neurotransmitter that, upon binding to its nicotinic receptor, initiates the endplate potential that will trigger action potentials resulting in muscle contraction. If a toxin prevents the release of this neurotransmitter, muscle weakness will occur.\nInhibiting acetylcholinesterase activity can also lead to muscle weakness and paralysis if the body cannot overcome this inhibition. That is what we see with pesticides that bind irreversibly to this enzyme. Excessive amounts of acetylcholine can lead to desensitization and inactivation of the nicotinic receptors. This option is somewhat correct, but option B best explains the muscle weakness & paralysis in this case.\nThe calcium ATPase or calcium pump located in the sarcoplasmic reticulum act by pumping calcium back into the reticulum. This is a mechanism by which the muscle cells “relax”. Enhancing the activity of this pump would potentially decrease the force of contraction, but it would not prevent muscle contraction.\nThe reuptake of choline and acetate (acetylcholine products) is limited by the capacity of the transporter but also the number of molecules available. If diet and the release if acetylcholine remains the same, enhancing the activity of the choline transporter should not cause muscle weakness & paralysis.\nIf only specific motor units were blocked, we would most likely observe localized and not generalized weakness & paralysis.",
+   "explainedBy": "elentra",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

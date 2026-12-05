@@ -1,0 +1,218 @@
+{
+ "title": "Week 5 Quiz",
+ "context": "Elentra Week 5 quiz, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 2,
+ "week": 5,
+ "set": "Quiz",
+ "elentraExamId": 3025,
+ "questions": [
+  {
+   "c": "Hypertension",
+   "p": "Which of the following is not a complication of prolonged elevated blood pressure?",
+   "o": [
+    "Erectile dysfunction",
+    "Impaired renal function",
+    "Cerebrovascular disease",
+    "Liver cirrhosis",
+    "Retinal Hemorrhages"
+   ],
+   "a": 3,
+   "e": "Correct: D. Long-standing high blood pressure damages blood vessels in target organs: brain (cerebrovascular disease), eyes (retinal hemorrhage), kidneys (impaired renal function) and penile vessels (erectile dysfunction). Liver cirrhosis is not a complication of hypertension. (Outside the notes: target organ damage in hypertension.)",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Health equity",
+   "p": "Khadijah is a 56-year-old woman new to your practice who recently came to Canada from Syria as a refugee. As part of your new patient visit, you are attempting to update her preventative care screening. You order a series of tests and ask her to get bloodwork done. You check her chart 2 months later and see that the bloodwork has not been completed. Which of the following are possible explanations for this?",
+   "o": [
+    "Childcare limitations",
+    "Access to transit",
+    "Understanding of the procedure and why it is important",
+    "Employment status",
+    "All of the above"
+   ],
+   "a": 4,
+   "e": "Correct: E. All of the above may impact one's ability to seek care.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Baroreceptor reflex",
+   "p": "If you stand up suddenly after lying down for a long period of time, you can suddenly feel faint due to a decrease in blood pressure and blood flow to the brain. Which of the following mechanisms will occur rapidly through the baroreceptor reflex to return your blood pressure back to normal?",
+   "o": [
+    "Decreasing heart rate and dilation of blood vessels.",
+    "Decreasing heart rate and constriction of blood vessels.",
+    "Increasing heart rate and constriction of blood vessels",
+    "Increasing heart rate and dilation of blood vessels",
+    "Decreasing heart rate and no change to blood vessels"
+   ],
+   "a": 2,
+   "e": "Correct: C. In order to return blood pressure (Mean arterial pressure or MAP) back to normal you must increase cardiac output (CO) and total peripheral resistance (TPR). Recall that MAP = CO x TPR. The baroreceptors in the carotid sinus detect the drop in MAP and they signal the cardiovascular center in the brainstem. This center, in turn, increase sympathetic output to the heart, which will increase both heart rate and stroke volume resulting in an increase in cardiac output. The cardiovascular center will also increase sympathetic output to the blood vessels (mainly arterioles) causing them to vasoconstrict. This will increase the total peripheral resistance, which will also help to increase MAP back to normal.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Blood pressure",
+   "p": "Which of the following is correct?",
+   "o": [
+    "Borderline high blood pressure = 140+/90+mmHg",
+    "Vasoconstriction will lead to an increase in mean arterial pressure",
+    "Capillaries are considered capacitance vessels",
+    "The autonomic nervous is generally under voluntary control",
+    "A decrease in stroke volume will cause an increase in mean arterial pressure"
+   ],
+   "a": 1,
+   "e": "Correct: B. Constriction of a blood vessel will decrease the radius of the vessel. This will in turn increase the total peripheral resistance (TPR), the total resistance the blood will encounter in the systemic circulatory system. If TPR increases, we know that the mean arterial pressure (MAP) will also increase because it is directly related to TPR; Recall the equation MAP = Co x TPR (where CO = Cardiac Output). Therefore, when blood vessels in the peripheral circulation vasoconstrict, MAP will increase.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "RAAS",
+   "p": "Which of the following hormones regulates blood pressure by indirectly increasing the reabsorption of sodium, promoting vasoconstriction and increasing thirst?",
+   "o": [
+    "Angiotensin II",
+    "Aldosterone",
+    "ANP",
+    "BNP",
+    "Vasopressin"
+   ],
+   "a": 0,
+   "e": "Correct: A. The RAA pathway is activated when blood pressure drops. Aldosterone is the hormone that directly activate the mineralocorticoid receptors, leading in increased reabsorption of sodium by the kidney. Angiotensin II has the potential to increase sodium reabsorption by stimulating the secretion of aldosterone by the adrenal glands (indirect effect). Angiotensin II is a potent vasoconstrictor and acts in the hypothalamus, stimulating thirst via the release of ADH or vasopressin. Vasopressin can also promote vasoconstriction; however, its actions are focused on increasing water retention. Atrial natriuretic peptide (ANP) and B-type natriuretic peptide (BNP) have opposite actions of angiotensin; these peptides promote vasodilation and promote natriuresis (sodium excretion).",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Baroreceptor reflex",
+   "p": "Which of the following is correct concerning the baroreceptor reflex?",
+   "o": [
+    "It relies on the release of hormones from the adrenal gland to cause vasodilation",
+    "High pressure receptors in the aortic arch and carotid sinus continuously monitor blood pressure",
+    "Signals from low pressure baroreceptors are sent to the cardiovascular centre to monitor blood pressure and blood volume",
+    "The aortic arch detects low pressure conditions while the carotid sinuses detect high pressure conditions",
+    "All the above are correct"
+   ],
+   "a": 2,
+   "e": "Correct: C. Low pressure (volume) receptors in the atria and great veins signal the cardiovascular centre about blood volume and pressure. The reflex is neural, not driven by adrenal hormones, and both the aortic arch and carotid sinus sense high pressure, so A and D are wrong. B is close, since high pressure receptors also monitor arterial pressure, but Elentra keyed C. (Outside the notes: baroreceptor physiology.)",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Specimen collection",
+   "p": "The following results were obtained during a routine follow-up appointment:\nAnalyte\nResult\nReference Interval\nsodium\n137 mmol/L\n135-145 mmol/L\npotassium\nCH >10.00 mmol/L\n3.5-5.0 mmol/L\nchloride\n102 mmol/L\n98-107 mmol/L\nbicarbonate (TCO2)\n26 mmol/L\n22-29 mmol/L\nanion gap\n9 mmol/L\n3-13 mmol/L\ncreatinine\nH 104 µmol/L\n55-100 µmol/L\nprotein, total\n70 g/L\n64-83 g/L\nalbumin\n43 g/L\n35-52 g/L\ncalcium\nCL <0.20 mmol/L\n2.15-2.55 mmol/L\nmagnesium\nCL <0.10 mmol/L\n0.65-1.05 mmol/L\nphosphate\n0.98 mmol/L\n0.80-1.35 mmol/L\nurate\n293 µmol/L\n143-339 µmol/L\nbilirubin, total\n10.2 µmol/L\n3.4-17.1 µmol/L\nglucose, random\n6.1 mmol/L\n3.4-11.0 mmol/L\nHgb A1c percent\n5.1 %\n≤6.0 %\nALT\n18 U/L\n≤33 U/L\nalk phos\n68 U/L\n35-104 U/L\ngamma GT\n33 U/L\n≤40 U/L\nCK\n10 U/L\n≤170 U/L\nC = critical, H = high, L = low\nYou are concerned about these results since the patient appeared to be doing well. You call the patient and he comes back to your office. You repeat some of the tests and obtain these results:\nAnalyte\nResult\nReference Interval\nsodium\n138 mmol/L\n135-145 mmol/L\npotassium\n4.5 mmol/L\n3.5-5.0 mmol/L\nchloride\n102 mmol/L\n98-107 mmol/L\nbicarbonate (TCO2)\n27 mmol/L\n22-29 mmol/L\nanion gap\n9 mmol/L\n3-13 mmol/L\ncalcium\n2.45 mmol/L\n2.15-2.55 mmol/L\nmagnesium\n0.80 mmol/L\n0.65-1.05 mmol/L\nWhat is the most likely explanation for the discrepancy in results?",
+   "o": [
+    "The patient has hypocalcemia and hypomagnesemia, but drank some milk before the second test",
+    "An incorrect blood collection tube was used, resulting in K-EDTA contamination for the first test",
+    "The first sample was grossly hemolyzed",
+    "There is no significant difference between the results on the first and second samples"
+   ],
+   "a": 1,
+   "e": "Correct: B. K-EDTA from the lavender top tube would increase the potassium concentration and the EDTA would chelate the calcium and magnesium in the patient's blood, resulting in critically high results for potassium and critically low results for calcium and magnesium. Drinking milk would not cause the calcium or magnesium results to go from so low to normal. Hemolysis could significantly increase the potassium result (because of the high intracellular potassium content in cells such as red blood cells), but would not have a significant effect on calcium or magnesium results. The reference intervals have not changed between the two analyses and have nothing to do with the discrepancies.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Mental health screening",
+   "p": "If you wanted to use a screening questionnaire in your office to inquire about symptoms of depression, which of the following would be the most appropriate?",
+   "o": [
+    "GAD-7 (Generalized Anxiety Disorder Questionnaire-7)",
+    "PHQ-9 (Patient Health Questionnaire-9)",
+    "CAGE Questionnaire",
+    "DAST-10 (Depression and Anxiety Screening Tool -10)",
+    "Bio-Psycho-Social Symptoms Questionnaire (BPS-12)"
+   ],
+   "a": 1,
+   "e": "Correct: B. The PHQ-9 asks questions aimed at evaluating the presence and severity of depressive symptoms. The GAD7 asks about anxiety symptoms, screening for anxiety disorders, including generalized anxiety disorder and panic disorder. The CAGE questionnaire screens for alcohol use disorders. The DAST-10 is actually the Drug Abuse Screening Tool (not the Depression and Anxiety screening tool) and screens for Drug Abuse. the BPS does not exist.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Cell death",
+   "p": "Which of the following mechanisms of cell death does not induce a host inflammatory response?",
+   "o": [
+    "Apoptosis",
+    "Necrosis"
+   ],
+   "a": 0,
+   "e": "Correct: A. Apoptosis (programmed cell death) is a tightly regulated process, designed to avoid damage to the surrounding tissues. Necrosis involves loss of cell membrane integrity and spillage of cellular contents into the surrounding tissues, and results in an inflammatory response to clear up the damage.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Body systems",
+   "p": "A 20-year-old male with a known history of urinary tract disease presents to the urologist. The urologist’s examination and laboratory test results reveal that she has difficulty in removing wastes from the blood and in producing urine. Which of the following organ may have abnormal functions?",
+   "o": [
+    "Ureter",
+    "Spleen",
+    "Bladder",
+    "Liver",
+    "Kidney"
+   ],
+   "a": 4,
+   "e": "Correct: E. The kidneys remove wastes from the blood and produce urine, because the patient is not producing urine properly, the malfunctioning organs are the kidneys.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Venous embolism",
+   "p": "A 49-year-old man develops blood clots in his right leg. If one of these were to break loose and flow through the venous system, it would embed in capillaries in which of the following locations?",
+   "o": [
+    "Brain",
+    "Kidneys",
+    "Lungs",
+    "Liver",
+    "Heart"
+   ],
+   "a": 2,
+   "e": "Correct: C. Vascular drainage of the lower limbs is through the systemic veins into the right side of the heart. The right ventricle sends blood to the lungs, where the first capillary beds are encountered. Thus, the thrombus (blood clot) would lodge in the capillary beds of the lungs, producing a thromboembolism.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Portal circulation",
+   "p": "A 64-year-old man presents to his family doctor’s clinic with symptoms of portal hypertension. This condition results in a back-up of blood through the portal vein. This vein drains the blood from which of the following systems?",
+   "o": [
+    "Respiratory System",
+    "Lymphatic System",
+    "Gastrointestinal System",
+    "Endocrine System",
+    "Musculoskeletal System"
+   ],
+   "a": 2,
+   "e": "Correct: C. All blood from the gastrointestinal system is drained through the portal system to be processed in the liver.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Nervous system",
+   "p": "Synapses are absent in or on which of the following structures?",
+   "o": [
+    "Anterior Horn of the Spinal Cord",
+    "Dorsal Root Ganglia",
+    "Sympathetic Chain Ganglia",
+    "On Dendrites",
+    "On Cell Bodies"
+   ],
+   "a": 1,
+   "e": "Correct: B. Dorsal root ganglia consist of cell bodies of the unipolar general sensory (afferent) neurons and have no synapses.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Referred pain",
+   "p": "A 49-year-old man presents with pain in his lower left abdomen and proximal medial thigh, but the pain also radiates to his left shoulder. Physical examination of the left shoulder reveals no structural abnormalities or weakness. The plain abdominal radiograph provided reveals a left renal and perirenal abscess. Which of the following organs is irritated by the abscess, resulting in the radiating pain to the left shoulder?",
+   "o": [
+    "Transverse Colon",
+    "Diaphragm",
+    "Pancreas",
+    "Duodenum",
+    "Liver"
+   ],
+   "a": 1,
+   "e": "Correct: B. Superior spread of the abscess would cause visceral pain derived from the diaphragm because the diaphragm is closely related to the superior pole of the left kidney. The visceral sensory fibres conveying pain from the kidney are derived from the T12-L1 vertebral levels, which leads to referred pain in the lower abdomen and proximal medial thigh. Involvement of the diaphragm would refer pain to the left lower cervical and shoulder regions because the phrenic nerve, derived from vertebral levels C3-5, innervates the diaphragm.",
+   "explainedBy": "elentra",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

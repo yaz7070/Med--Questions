@@ -1,0 +1,99 @@
+{
+ "title": "Week 9 Quiz",
+ "context": "Elentra Week 9 quiz, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 3,
+ "week": 9,
+ "set": "Quiz",
+ "elentraExamId": 3061,
+ "questions": [
+  {
+   "c": "Sickle cell disease",
+   "p": "A 22 year old male with homozygous sickle cell anemia presents to the emergency room with cough shortness of breath and chest pain. His vitals showed tachycardia, tachypnea and low oxygen saturation at 85% on room air and low grade fever at 38.5 Celsius. He is diaphoretic and uncomfortable with crackles on the posterior-basal lung fields.\nInvestigations revealed elevated white blood cell count, hemoglobin 66 gm/l (at his baseline with good reticulocyte response) and chest x-ray with bilateral pulmonary infiltrates. Blood cultures were drawn and he was started on IV antibiotics.\nWhat other serious complication of sickle cell disease should be considered in this patient?",
+   "o": [
+    "Asthma attack",
+    "Acute chest syndrome",
+    "Parvo virus infection",
+    "Emphysema"
+   ],
+   "a": 1,
+   "e": "Correct: B. Acute chest syndrome would be the main consideration especially in a patient with sickle cell disease with hypoxemia and lung infiltrates. ACS is a particular risk factor for patients with sickle cell anemia given that they are relatively immunosuppressed from functional asplenia. We would not typically expect bilateral lung infiltrates with an asthma attack alone, and in parvovirus infections, there is often reticulocytopenia given the association between sickle cell disease and parvovirus B19 related aplastic crisis.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "RBC parameters",
+   "p": "A 25 year-old woman with severe iron deficiency anemia with hemoglobin of 35 g/L from severe menstrual bleeding. She needs a red cell transfusion.\nWhich of the following values is most likely going to be elevated?",
+   "o": [
+    "RDW",
+    "MCV",
+    "Ferritin",
+    "Transferrin saturation"
+   ],
+   "a": 0,
+   "e": "Correct: A. We would expect RDW to be elevated in iron deficiency anemia. In iron deficiency anemia we would expect the MCV to be low, the ferritin to be low and the transferrin saturation to be low.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Macrocytic anemia",
+   "p": "A 50-year-old man has had progressive weakness and dyspnea with exertion for 3 months. He appears malnourished; the conjunctivae are pale, and there are scattered petechiae. Laboratory studies show:\nHemoglobin 60 g/L (normal 135-180); MCV: 120 fl (normal 80-100); leukocyte count: 2.5 (normal 4-10) with hypersegmented neutrophils; reticulocyte count: 5; platelet count: 60 x 10^9/L (normal 150-400)\nThe most likely cause of his condition is deficiency of which of the following?",
+   "o": [
+    "Vitamin B12",
+    "Iron",
+    "Vitamin B1",
+    "Vitamin B6"
+   ],
+   "a": 0,
+   "e": "Correct: A. Pancytopenia with megaloblastic anemia based on lab testing. Clinical picture concerning for malnutrition. Therefore considerations would include deficiency in folic acid or Vit B12.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Hemolytic anemia",
+   "p": "The following blood smear is of a patient with fatigue. Which of the following causes can lead to this peripheral blood film?",
+   "o": [
+    "Cold agglutin disease",
+    "Warm autoimmune hemolytic anemia",
+    "Myeloma",
+    "Severe infection"
+   ],
+   "a": 0,
+   "e": "Correct: A. RBC agglutination seen on blood smear. Therefore, Cold Agglutinin Disease would be most appropriate. WAIHA causes spherocytosis, myeloma may show rouleaux, severe infection may show toxic neutrophils.",
+   "explainedBy": "elentra",
+   "l": [],
+   "img": [
+    "../elentra/elentra-w9-quiz-q4-8.jpg"
+   ]
+  },
+  {
+   "c": "Iron deficiency",
+   "p": "Robert is a 58 year old gentleman who presents to your family doctor’s clinic with a 3 month history of feeling fatigued, lightheaded and short of breath. He has a history of hypertension and gastric bypass surgery. His medications include ramipril, amlodipine and ferrous sulfate. His vitals are stable, but he has some conjunctival pallor. CBC identifies a Hgb 81g/L (normal 135-170 g/L), white blood cell count 5.6 x109/L (normal) and platelets 400 x109/L (normal). His MCV 75 fL (low). Further investigations are pending. What will be your most likely treatment plan?",
+   "o": [
+    "Red blood cell transfusion",
+    "Ferrous fumarate",
+    "IV iron sucrose",
+    "Lucky iron fish"
+   ],
+   "a": 2,
+   "e": "Correct: C. The CBC is suggestive of iron deficiency anemia despite ferrous sulfate (oral iron supplementation). He likely has poor oral absorption given his history of gastric bypass surgery which is why the ferrous sulfate may not be adequate. Another oral option with similar iron content is not likely to be helpful. The lucky iron fish has only a small amount of iron meant more for prophylaxis purposes and similarly will be affected by oral absorption. IV iron will avoid the absorption issue and is appropriate after a good trial of oral iron. A red cell transfusion would not be appropriate in a stable patient with iron deficiency anemia.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Sickle cell disease",
+   "p": "Which treatment is used in the management of patients with Sickle Cell Anemia?",
+   "o": [
+    "Stem cell transplant",
+    "Hydroxyurea",
+    "Antibiotic prophylaxis",
+    "All of the above"
+   ],
+   "a": 3,
+   "e": "Correct: D. Hydroxyurea is recommended in sickle cell anemia to increase the fraction of fetal hemoglobin and has been shown to reduce frequency of pain crises and hospitalizations. Stem cell transplant is a curative treatment. Penicillin prophylaxis is given to children with sickle cell disease until age 5 to reduce the incidence of streptococcus pneumoniae infections.",
+   "explainedBy": "elentra",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

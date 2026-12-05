@@ -1,0 +1,111 @@
+{
+ "title": "Week 12 Quiz",
+ "context": "Elentra Week 12 quiz, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 3,
+ "week": 12,
+ "set": "Quiz",
+ "elentraExamId": 3064,
+ "questions": [
+  {
+   "c": "Lymphoma staging",
+   "p": "A 30 year old man with Hodgkin lymphoma has lymphadenopathy involving his neck, right axilla, mediastinum, and abdomen, as well as an enlarged spleen. No other organs are involved. He has mild fatigue and has lost 5 pounds over 6 months (from a starting weight of 175 pounds). There are no night sweats or fevers.\nWhat stage is his lymphoma?",
+   "o": [
+    "2B",
+    "3B",
+    "3A",
+    "4A"
+   ],
+   "a": 2,
+   "e": "Correct: C. The patient has enlarged lymph nodes on both sides of the diaphragm and a big spleen but no other organ involvement. That makes him stage 3. He has no B-symptoms; he has lost 5 pounds but this does not represent more than 10% of his baseline weight so would not be considered a B-symptom. He is therefore stage 3A.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Radiation toxicity",
+   "p": "A young lymphoma patient receives 30 Gy of radiation to their mediastinum following chemotherapy. Which of the following potential side effects would NOT be attributable to the radiation?",
+   "o": [
+    "Infertility",
+    "Breast cancer",
+    "Pericarditis",
+    "Hypothyroidism"
+   ],
+   "a": 0,
+   "e": "Correct: A. Radiation therapy is localized to the tissue of interest but side effects may occur if radiation affects normal tissue which leads to unwanted toxicity. Therefore, the approach to this question has to be to review the anatomy surrounding the radiation field. In this case, radiation of the mediastinum may lead to toxicity to breast tissue, pericardium and thyroid.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Chemotherapy",
+   "p": "Alkylating Agents (eg. Cyclophosphamide, cisplatin):",
+   "o": [
+    "Bind covalently via alkyl groups to DNA causing cell cycle arrest",
+    "Affect cells at G1 part of the cell cycle",
+    "Are used in the treatment of hematological malignancies",
+    "All of the above"
+   ],
+   "a": 3,
+   "e": "Correct: D. Alkylating agents prevent cell division primarily by cross-linking strands of DNA. Because of continued synthesis of other cell constituents, such as RNA and protein, growth is unbalanced, and the cell dies. Alkylating agents can work in any phase of the cell cycle",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Oncologic emergencies",
+   "p": "An 18 year old woman was seen in the emergency room complaining of a 2 day history of swelling of her arms and face. She has also been experiencing progressive shortness of breath, a dry cough and night sweats for the past 2 weeks. Chest x-ray shows a widened mediastinum in keeping with a large mass. What medical emergency are you most concerned about in this setting?",
+   "o": [
+    "Tumor Lysis Syndrome",
+    "Hypercalcemia",
+    "Superior Vena Cava Syndrome",
+    "Leukostasis"
+   ],
+   "a": 2,
+   "e": "Correct: C. The case describes development of SVC syndrome: The superior vena cava is formed by the junction of the left and right innominate (brachiocephalic) veins and is tasked with returning blood from the head, neck, upper extremities and torso back to the heart. In SVC syndrome, the SVC is blocked. In this case, likely from a mediastinal mass as per the CXR. The resulting venous congestion produces a clinical scenario relating to increased upper body venous pressures. The most common signs and symptoms include face or neck swelling, upper extremity swelling, dyspnea, cough, and dilated chest vein collaterals.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Tumor lysis syndrome",
+   "p": "An 80 year old woman presents with fatigue, a 20 pound weight loss, and enlarged lymph nodes in her neck and groin. Laboratory investigations reveal a mild anemia (Hb 110), an elevated LDH level (380) and elevated uric acid level (490). PET-CT scan shows multiple FDG-avid enlarged lymph nodes above and below the diaphragm, including a large mass in the abdomen measuring 8 x 12 cm. Biopsy of one of the cervical nodes shows diffuse large B-cell lymphoma. How will you counsel this patient about her lymphoma?",
+   "o": [
+    "This type of lymphoma is treatable but not curable",
+    "Treatment will consist of radiation alone",
+    "She is at risk of developing tumor lysis syndrome with chemotherapy",
+    "The lymphoma is slow growing, so treatment can be deferred for several months"
+   ],
+   "a": 2,
+   "e": "Correct: C. DLBCL is potentially curable in ~2/3 of patients with chemoimmunotherapy. Radiation in DLBCL is often reserved in limited stage disease but often in combination with chemoimmunotherapy – rarely alone. DLBCL is an aggressive lymphoma with rapid cell growth. With therapy, due to her heavy burden of disease as well as the high efficacy of chemoimmunotherapy, tumor lysis syndrome may develop from rapid breakdown of the cancer cells with their contents released into the blood.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Lymphoma workup",
+   "p": "The typical diagnostic workup for a patient with lymphoma includes",
+   "o": [
+    "A bone scan",
+    "A PET –CT scan",
+    "Allergy testing",
+    "A mammogram"
+   ],
+   "a": 1,
+   "e": "Correct: B. PET CT staging has been shown to be both diagnostic and prognosticating in the management of lymphoma. Also, PET guided biopsy has been shown to improve on the diagnostic accuracies in some lymphomas such as transformed lymphoma.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Plasma cell disorders",
+   "p": "A 50 year old man is referred for an IgA kappa monoclonal gammopathy of 31 g/L. On work-up, his hemoglobin, calcium and kidney function are normal. Skeletal survey and MRI spine and pelvis did not show any lytic lesions. Serum free light chain ratio was 67. Bone marrow biopsy showed 25% clonal plasma cells. What is his diagnosis?",
+   "o": [
+    "Smoldering myeloma",
+    "Solitary Plasmacytoma",
+    "Multiple Myeloma (overt)",
+    "Monoclonal gammopathy of unknown significance",
+    "Plasma cell leukemia"
+   ],
+   "a": 0,
+   "e": "Correct: A. This patient has no CRAB features (hypercalcemia, renal impairment, anemia or bony lytic lesions. Bone marrow biopsy plasma cell content was 10-60% and free light chain ratio is low in keeping with smoldering myeloma.",
+   "explainedBy": "elentra",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

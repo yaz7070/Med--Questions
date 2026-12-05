@@ -1,0 +1,148 @@
+{
+ "title": "Week 5 Readiness assessment",
+ "context": "Elentra Week 5 readiness assessment, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 2,
+ "week": 5,
+ "set": "Readiness assessment",
+ "elentraExamId": 3073,
+ "questions": [
+  {
+   "c": "Cell adaptation",
+   "p": "What is the term for successful cellular response to stress?",
+   "o": [
+    "Adaptation",
+    "Apoptosis",
+    "CDK inhibition",
+    "Necrosis"
+   ],
+   "a": 0,
+   "e": "Correct: A. Adaptation describes the different mechanisms cells can use to respond to stress / injury. The adaptive mechanisms are hyperplasia, hypertrophy, atrophy and metaplasia. Apoptosis is controlled / programmed cell death and necrosis is uncontrolled cell death, both of which may occur in response to irreversible cell injury. CDK inhibition is a mechanism of cell cycle inhibition whereby the cell cycle is delayed at certain checkpoints to check for DNA damage.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Cell death",
+   "p": "Which of the following mechanisms of cell death results in a host inflammatory response?",
+   "o": [
+    "Apoptosis",
+    "Necrosis"
+   ],
+   "a": 1,
+   "e": "Correct: B. Apoptosis (programmed cell death) is a tightly regulated process, designed to avoid damage to the surrounding tissues. Necrosis involves loss of cell membrane integrity and spillage of cellular contents into the surrounding tissues, and results in an inflammatory response to clear up the damage.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Inflammation",
+   "p": "Which are essential components of the immediate host inflammatory response?",
+   "o": [
+    "Blood vessels and leukocytes",
+    "Cyclins and CDK inhibitors",
+    "Leukocytes and stem cells",
+    "Stem cells and blood vessels"
+   ],
+   "a": 0,
+   "e": "Correct: A. The immediate host inflammatory response involves dilation and opening of capillary beds, increased permeability of blood vessels, increased expression of endothelial adhesion molecules to attract and stop leukocytes, and contraction of endothelial cells in response to histamine to allow leukocytes to pass through interendothelial spaces into the surrounding tissues. Once recruited and activated, leukocytes become able to ingest microbes, dead cells and foreign material.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Inflammation",
+   "p": "Which of the cardinal signs of inflammation results from fluid leakage into tissues?",
+   "o": [
+    "Calor",
+    "Dolor",
+    "Rubor",
+    "Tumor"
+   ],
+   "a": 3,
+   "e": "Correct: D. Calor = heat, Dolor = pain, Rubor = red discolouration, Tumor = swelling / mass",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Repair",
+   "p": "Which is the more likely healing mechanism for severe tissue injury?",
+   "o": [
+    "Regeneration",
+    "Repair"
+   ],
+   "a": 1,
+   "e": "Correct: B. Even in tissues with regenerative capacity, if an injury is severe / large, healing is primarily by repair with scar formation, although some regeneration may also occur.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Repair",
+   "p": "Which healing mechanism(s) is / are most likely in tissues composed of permanent cells?",
+   "o": [
+    "Predominantly regeneration",
+    "Predominantly repair",
+    "Regeneration and repair in roughly equal measure",
+    "Neither regeneration nor repair"
+   ],
+   "a": 1,
+   "e": "Correct: B. Permanent cells have very limited regenerative capacity. Tissues composed of permanent cells must therefore heal predominantly by repair, resulting in formation of a fibrous scar.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Cell adaptation",
+   "p": "Match the appropriate adaptive response to the scenario:\n\nExcessive estrogen stimulation causes increased growth of endometrial glands",
+   "o": [
+    "Atrophy",
+    "Hyperplasia",
+    "Hypertrophy",
+    "Metaplasia"
+   ],
+   "a": 1,
+   "e": "Correct: B. Hyperplasia is an increase in cell number. It is common in the endometrium, for example under excess estrogen (Nicole's Notes, Adaptation).",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Cell adaptation",
+   "p": "Match the appropriate adaptive response to the scenario:\n\nAcid reflux in the lower esophagus causes an intestinal type lining (rather than squamous)",
+   "o": [
+    "Atrophy",
+    "Hyperplasia",
+    "Hypertrophy",
+    "Metaplasia"
+   ],
+   "a": 3,
+   "e": "Correct: D. Metaplasia is a change from one specialized cell type to another. Barrett esophagus, where squamous lining becomes intestinal-type in response to acid, is the classic example (Nicole's Notes, Adaptation).",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Cell adaptation",
+   "p": "Match the appropriate adaptive response to the scenario:\n\nReduced blood flow to an elderly brain causes a reduction in brain volume",
+   "o": [
+    "Atrophy",
+    "Hyperplasia",
+    "Hypertrophy",
+    "Metaplasia"
+   ],
+   "a": 0,
+   "e": "Correct: A. Atrophy is a decrease in cell size and number. Reduced blood supply to the aging brain shrinks brain volume.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Cell adaptation",
+   "p": "Match the appropriate adaptive response to the scenario:\n\nA medical student \"pumps iron\" to relieve stress; friends comment that she's beefed up!",
+   "o": [
+    "Atrophy",
+    "Hyperplasia",
+    "Hypertrophy",
+    "Metaplasia"
+   ],
+   "a": 2,
+   "e": "Correct: C. Hypertrophy is an increase in cell size. Skeletal muscle fibres are permanent cells, so they grow by hypertrophy with weight training rather than by dividing.",
+   "explainedBy": "nexus",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

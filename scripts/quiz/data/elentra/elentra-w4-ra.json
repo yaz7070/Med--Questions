@@ -1,0 +1,236 @@
+{
+ "title": "Week 4 Readiness assessment",
+ "context": "Elentra Week 4 readiness assessment, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 1,
+ "week": 4,
+ "set": "Readiness assessment",
+ "elentraExamId": 3072,
+ "questions": [
+  {
+   "c": "Infant colic",
+   "p": "Liam is a 7-week-old infant brought by his parents due to daily episodes of intense crying lasting several hours, usually in the evening. He is otherwise feeding well, gaining weight, and has no fever or signs of illness. His parents report they are unable to console him during these episodes.\nWhat is the most likely diagnosis?",
+   "o": [
+    "Gastroesophageal reflux disease",
+    "Infant colic",
+    "Cow’s milk protein allergy",
+    "Infantile spasms"
+   ],
+   "a": 1,
+   "e": "Correct: B. This presentation fits Rome IV criteria for infant colic: Age < 5 months. Prolonged unexplained crying. No growth faltering or illness. While distressing, it is a normal developmental phenomenon, likely related to immature neurologic regulation. GERD or allergy would typically include feeding issues, vomiting, or poor growth. Infantile spasms would involve abnormal movements and developmental regression—not prolonged crying.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Infant colic",
+   "p": "Amira, a 2-month-old infant, is diagnosed with colic. Her parents ask about giving probiotics or over-the-counter remedies.\nWhat is the most appropriate management?",
+   "o": [
+    "Start probiotics daily",
+    "Initiate acid-suppressive therapy",
+    "Reassurance and parent education",
+    "Switch to hydrolyzed formula"
+   ],
+   "a": 2,
+   "e": "Correct: C. There is no evidence that probiotics or OTC treatments are effective, and colic is benign. Management focuses on: Parental coping strategies. Preventing caregiver burnout. Validating distress. Unnecessary medications should be avoided due to lack of benefit and potential harm.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Childhood behaviours",
+   "p": "Noah is an 18-month-old toddler who repeatedly bangs his head against his crib when upset or being told “no.” He is otherwise meeting developmental milestones.\nWhat is the most appropriate management?",
+   "o": [
+    "Immediate neuroimaging",
+    "Behavioral redirection after connection",
+    "Benzodiazepine therapy",
+    "Referral for urgent neurology consultation"
+   ],
+   "a": 1,
+   "e": "Correct: B. Headbanging in toddlers is typically attention-seeking, avoidance, or self-soothing behavior. The “connect then redirect” strategy: Validate emotion (connection). Shift to safer behavior (redirection). Remember to look for red flags on assessment and those would include developmental delay, or regression—otherwise, reassurance is appropriate.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Childhood behaviours",
+   "p": "Sofia, a 14-month-old, has episodes of rocking, thigh squeezing, and facial flushing. These events stop when she is distracted. Parents worry about seizures.\nWhat is the best next step?",
+   "o": [
+    "Order EEG",
+    "Start anticonvulsant therapy",
+    "Reassure and educate parents",
+    "Refer for movement disorder evaluation"
+   ],
+   "a": 2,
+   "e": "Correct: C. This describes infant masturbation, often mistaken for seizures. Key distinguishing features: Consciousness preserved. Stops with distraction. No postictal state. Education prevents unnecessary investigations and anxiety.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Childhood behaviours",
+   "p": "Ethan is a 2-year-old with tantrums lasting 3–4 minutes, occurring when frustrated. He recovers quickly and is otherwise developing normally.\nWhat is the best interpretation?",
+   "o": [
+    "Oppositional defiant disorder",
+    "Typical development",
+    "Autism spectrum disorder",
+    "Conduct disorder"
+   ],
+   "a": 1,
+   "e": "Correct: B. Tantrums between 18 months–3 years that are brief (<5 minutes) are normal. Red flags for atypical tantrums:15 minutes. Multiple daily episodes. Associated aggression or injury\nShort tantrums reflect poor emotional regulation, which improves with development.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "School refusal",
+   "p": "Oliver, age 8, refuses school. He complains of stomachaches every morning but is fine on weekends. He has a shy temperament and difficulty separating from his mother.\nWhat is the most likely contributing factor?",
+   "o": [
+    "Learning disability",
+    "Separation anxiety",
+    "Conduct disorder",
+    "Substance use"
+   ],
+   "a": 1,
+   "e": "Correct: B. School avoidance is commonly linked to separation anxiety and shy temperament. Physical symptoms (e.g., abdominal pain) are often somatic expressions of anxiety.\nGradual reinforcement of attendance is key.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Well baby assessment",
+   "p": "Luca, age 18 months, is brought for a routine visit. Which tool is MOST appropriate to guide his assessment?",
+   "o": [
+    "Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition)",
+    "Rourke Baby Record",
+    "Patient Health Questionnaire-9 for depression screening)",
+    "Mini-Mental State Examination"
+   ],
+   "a": 1,
+   "e": "Correct: B. The Rourke Baby Record is a standardized tool for well-child visits. It includes: Growth tracking. Developmental milestones. Immunizations. Anticipatory guidance. It is widely used in Canada for structured pediatric care.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Adolescent assessment",
+   "p": "Aiden, a 15-year-old, comes for an annual check-up. What is an ESSENTIAL component of his assessment?",
+   "o": [
+    "Only physical exam",
+    "Mental health and risk behavior screening",
+    "Growth alone",
+    "Vision testing only"
+   ],
+   "a": 1,
+   "e": "Correct: B. Adolescent visits include physical, mental, social, and behavioral assessment. Adolescence is a high-risk period for Risk-taking behaviors. Screening can be life-saving.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Adolescent confidentiality",
+   "p": "Maya, age 16, asks to speak with the physician alone. What is the best response?",
+   "o": [
+    "Refuse and keep parent present",
+    "Allow discussion with assurance of confidentiality and explain limits",
+    "Call child protection services",
+    "Document refusal"
+   ],
+   "a": 1,
+   "e": "Correct: B. Adolescent care involves building trust and explaining confidentiality limits. Confidentiality improves: Disclosure of risk behaviors, and healthcare engagement. Limits include risk of harm to self/others.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "ADHD",
+   "p": "Liam is an 8-year-old boy who has persistent inattention, hyperactivity, and impulsivity that interfere with his school performance and relationships. Which of the following best defines ADHD?",
+   "o": [
+    "A behavioral problem due to poor parenting",
+    "A neurodevelopmental disorder causing impaired functioning",
+    "A normal variation in child temperament",
+    "A psychiatric condition only affecting attention"
+   ],
+   "a": 1,
+   "e": "Correct: B. ADHD is defined as a neurodevelopmental disorder with persistent inattention and/or hyperactivity-impulsivity causing functional impairment. Not just “high energy”, diagnosis requires functional impairment. Must affect school, social, or home functioning. Multifactorial etiology (genetics + environment)\nRationale:\nADHD treatment should be multimodal, including: Psychoeducation, Behavioral therapy, and Medications (with stimulants being first line). ~90% respond to stimulant medications. Behavioral interventions improve long-term outcomes. School accommodations are essential as well.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Developmental delay",
+   "p": "Maya, a 20-month-old, has delays in speech, motor skills, and social interaction. What is the most appropriate term to describe her condition?",
+   "o": [
+    "Isolated speech delay",
+    "Global developmental delay",
+    "Autism spectrum disorder",
+    "ADHD"
+   ],
+   "a": 1,
+   "e": "Correct: B. Global developmental delay (GDD) refers to delays in more than one developmental domain. The newer term is Early Developmental Impairment (EDI). Important to identify early because some children catch up with intervention. Requires evaluation across domains (motor, language, social)",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Developmental regression",
+   "p": "Ava, age 2, previously used words but now has stopped speaking and avoids eye contact.\nWhat is the MOST concerning feature?",
+   "o": [
+    "Shyness",
+    "Developmental Regression",
+    "Normal toddler behavior",
+    "Speech delay"
+   ],
+   "a": 1,
+   "e": "Correct: B. Correct answer: B. Developmental Regression. Loss of previously acquired skills is a major developmental red flag. Regression is strongly associated with: Autism, Neurologic disorders. Requires urgent assessment.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Autism",
+   "p": "Ben, age 2, is suspected to have autism spectrum disorder. What is the most appropriate next step?",
+   "o": [
+    "Wait for diagnostic confirmation before intervention",
+    "Start medication",
+    "Refer for early intervention and developmental support services",
+    "Reassure parents"
+   ],
+   "a": 2,
+   "e": "Correct: C. Early intervention should begin before diagnosis is confirmed. These include speech therapy, Occupational therapy, physiotherapy and behavioural analysis. Early therapy improves long-term outcomes substantially.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Immunity",
+   "p": "Olivia receives the MMR (measles, mumps, rubella) vaccine at 12 months. What type of immunity is she developing?",
+   "o": [
+    "Passive immunity",
+    "Innate immunity",
+    "Active immunity",
+    "Temporary immunity"
+   ],
+   "a": 2,
+   "e": "Correct: C. Vaccines stimulate the body to actively produce antibodies, leading to immunologic memory. Active immunity: Takes time to develop, Produces memory B and T cells. Can last years to lifelong. Passive immunity (e.g., immunoglobulin) provides immediate but short-lived protection.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Immunization",
+   "p": "Ethan, a medical student, learns that poliomyelitis is now rare globally, with only a few countries reporting cases. What is the primary reason for this?",
+   "o": [
+    "Improved sanitation",
+    "Genetic resistance",
+    "Vaccination programs",
+    "Antibiotic use"
+   ],
+   "a": 2,
+   "e": "Correct: C. Polio control is a classic example of global vaccine success, with disease nearly eradicated in most countries. Mass immunization programs interrupted transmission chains, demonstrating that vaccination is the most powerful public health intervention for infectious diseases.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Waning immunity",
+   "p": "Noah, a 15-year-old, develops a prolonged cough and is diagnosed with pertussis. He was fully vaccinated as a child but did not receive a booster.\nWhat explains this?",
+   "o": [
+    "Vaccine failure",
+    "Waning immunity",
+    "New mutation",
+    "Incorrect diagnosis"
+   ],
+   "a": 1,
+   "e": "Correct: B. Pertussis can occur due to waning immunity, especially without boosters. This highlights the importance of adolescence booster doses (Tdap).",
+   "explainedBy": "elentra",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

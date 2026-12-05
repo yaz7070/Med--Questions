@@ -1,0 +1,176 @@
+{
+ "title": "Week 9 Readiness assessment",
+ "context": "Elentra Week 9 readiness assessment, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 3,
+ "week": 9,
+ "set": "Readiness assessment",
+ "elentraExamId": 3077,
+ "questions": [
+  {
+   "c": "B12 and folate",
+   "p": "An 88 year-old woman with a rather poor diet of tea and toast is being worked up for a chronic macrocytic anemia. The physician suspects a nutritional deficiency for the macrocytic anemia but recalls that it is important to differentiate between vitamin B12 and folate deficiency. Which of the following investigations is in keeping with vitamin B12 deficiency rather than folate deficiency?",
+   "o": [
+    "High serum methylmalonic acid levels",
+    "High serum homocysteine levels",
+    "Peripheral blood film showing hypersegmented neutrophils",
+    "Megaloblasts present on a bone marrow aspirate"
+   ],
+   "a": 0,
+   "e": "Correct: A. Both B12 and folate deficiency raise homocysteine and cause hypersegmented neutrophils and megaloblasts. Only B12 deficiency raises methylmalonic acid, because B12 is the cofactor that converts methylmalonyl-CoA. (Outside the notes: MMA as the distinguishing test.)",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Thalassemia",
+   "p": "What are the three features that can be seen in a patient with Thalassemia major? (0.67 marks each, 2.0 marks total)",
+   "o": [
+    "Short stature",
+    "Koilonychias",
+    "Esophageal web",
+    "Splenomegaly",
+    "Chelitis",
+    "Jaundice",
+    "Hyperthyroidism"
+   ],
+   "a": [
+    0,
+    3,
+    5
+   ],
+   "e": "Correct: A, D and F. Thalassemia major causes severe ineffective erythropoiesis and hemolysis: short stature and growth delay, splenomegaly (extramedullary hematopoiesis and RBC destruction) and jaundice. Koilonychia, esophageal webs and cheilitis are features of iron deficiency. (Outside the notes.)",
+   "explainedBy": "nexus",
+   "l": [],
+   "multi": true
+  },
+  {
+   "c": "Hemolytic anemia",
+   "p": "A 6 year old previously healthy boy is assessed for progressive lethargy and pallor. CBC showed normocytic anemia. The physician suspects hemolysis as the cause of his anemia. Which three of the following are likely in keeping with this suspicion? (0.67 marks each, 2.0 marks total)",
+   "o": [
+    "High LDH",
+    "High serum iron",
+    "Blood film showing spherocytes",
+    "Increase in serum free hemoglobin",
+    "Decreased thrombocytes",
+    "High serum folate",
+    "High serum B12 level"
+   ],
+   "a": [
+    0,
+    2,
+    3
+   ],
+   "e": "Correct: A, C and D. Hemolysis raises LDH and free hemoglobin as red cells break down, and the blood film may show spherocytes (Nicole's Notes, Hemolytic Anemia: spherocytes in hereditary spherocytosis and AIHA). Serum iron, folate and B12 are not markers of hemolysis.",
+   "explainedBy": "nexus",
+   "l": [],
+   "multi": true
+  },
+  {
+   "c": "Macrocytic anemia",
+   "p": "An 84-year-old widower is brought to the emergency room by a relative due to shortness of breath. On examination he is thin and looks malnourished. His skin is pale and there is evidence of bruises on his lower extremities. There is no clinical evidence of heart failure and no hepatomegaly. Neurological examination is within normal limits. Lab data shows: Hemoglobin 55 g/L [normal 135-160g/L]; MCV 115 fl [normal 80-97]; WBCs 3.5 x 109/L [normal 4-10 x 109/L] with normal differential; platelets (thrombocytes) 75 x 109/L [normal 150-400 X 109/L]. Three of the following can cause this patient’s condition and laboratory findings: (0.67 marks each, 2.0 marks total)",
+   "o": [
+    "Hyperthyroidism",
+    "Severe iron deficiency anemia",
+    "Myelodysplastic syndrome",
+    "Folate and/or B12 deficiency",
+    "Severe disease of the terminal ileum",
+    "Myeloproliferative neoplasm",
+    "Prostate cancer with bone marrow metastasis"
+   ],
+   "a": [
+    2,
+    3,
+    4
+   ],
+   "e": "Correct: C, D and E. This is a macrocytic anemia with pancytopenia. Myelodysplastic syndrome, folate or B12 deficiency, and terminal ileum disease (B12 malabsorption, for example Crohn) all fit (Nicole's Notes, Macrocytic Anemia and Cobalamin Metabolism: intestinal absorption, Crohn's, ileum). Iron deficiency is microcytic.",
+   "explainedBy": "nexus",
+   "l": [],
+   "multi": true
+  },
+  {
+   "c": "Blood film",
+   "p": "A peripheral blood film was reported with the finding of polychromasia. What does this indicate?",
+   "o": [
+    "Increased number of reticulocytes in the peripheral blood",
+    "Increased number of nucleated red blood cells in the peripheral blood",
+    "Increased white blood cells granules",
+    "Increased eosinophils and basophils in the peripheral blood"
+   ],
+   "a": 0,
+   "e": "Correct: A. Polychromasia (blue-tinged red cells) reflects reticulocytes, so it means more reticulocytes are in the blood (Nicole's Notes, CBC: polychromic = blue; reticulocytes).",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "CBC",
+   "p": "The hematocrit value represents:",
+   "o": [
+    "Total value of hemoglobin / total blood volume",
+    "Total RBC volume / total blood volume",
+    "Total value of hemoglobin / total RBC volume",
+    "Total RBC volume / total value of hemoglobin"
+   ],
+   "a": 1,
+   "e": "Correct: B. Hematocrit is the volume of blood occupied by red cells, so it is total RBC volume over total blood volume (Nicole's Notes, CBC).",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Transfusion iron overload",
+   "p": "A 72 year old patient is diagnosed with myelodysplastic syndrome [MDS]. He has received about 50 units of packed red cell transfusions over the last 5 years. What is the major concern for this patient?",
+   "o": [
+    "Sepsis",
+    "Bleeding",
+    "Iron overload",
+    "Thrombosis"
+   ],
+   "a": 2,
+   "e": "Correct: C. Repeated red cell transfusion over years leads to iron overload. Nicole's Notes lists managing iron overload as part of lower-risk MDS care (Myelodysplastic Syndromes).",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Reticulocytes",
+   "p": "Decreased number of reticulocytes may indicate:",
+   "o": [
+    "Immune-related destruction of red blood cells in peripheral blood",
+    "Hypersplenism",
+    "Insufficient or decreased bone marrow erythropoiesis",
+    "Initial response to iron supplementation in an iron deficient patient"
+   ],
+   "a": 2,
+   "e": "Correct: C. A low reticulocyte count means decreased production. A high count means increased turnover, as in hemolysis, hypersplenism or response to iron (Nicole's Notes, Anemia: decreased production = normal/low reticulocyte count).",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Thalassemia",
+   "p": "A 25 year old female presents to your office with microcytic hypochromic anemia, normal RDW and normal platelet count. Examination of peripheral blood smear revealed target cells, basophilic stippling and uniform microcytes. What is the most likely diagnosis for this patient?",
+   "o": [
+    "Thalassemia",
+    "Iron deficiency anemia",
+    "Hypothyroidism",
+    "Chronic renal disease with impaired APO production"
+   ],
+   "a": 0,
+   "e": "Correct: A. Microcytosis with normal RDW, uniform microcytes, target cells and basophilic stippling points to thalassemia. Iron deficiency usually has a high RDW (Nicole's Notes, Microcytic Anemia: high RDW in iron deficiency).",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Macrocytic anemia",
+   "p": "A 50 year-old man with fatigue was found to have a macrocytic anemia. On the peripheral blood film there were target cells noted. What is the MOST likely cause of his anemia?",
+   "o": [
+    "Iron deficiency anemia",
+    "Thalassemia",
+    "Myelodysplastic syndrome",
+    "Alcohol or liver disease"
+   ],
+   "a": 3,
+   "e": "Correct: D. Macrocytosis with target cells suggests liver disease or alcohol (Nicole's Notes, blood film: target cells, liver disease, alcohol). Iron deficiency and thalassemia are microcytic.",
+   "explainedBy": "nexus",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

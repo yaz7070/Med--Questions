@@ -1,0 +1,209 @@
+{
+ "title": "Week 3 Readiness assessment",
+ "context": "Elentra Week 3 readiness assessment, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 1,
+ "week": 3,
+ "set": "Readiness assessment",
+ "elentraExamId": 3028,
+ "questions": [
+  {
+   "c": "Autosomal dominant",
+   "p": "You are in a clinic seeing a previously healthy 30-year old who is presenting with abdominal pain and distension. She had a high blood pressure reading (140/ 90). Her other vitals are stable.She is very worried as she recalls that her mother had similar presentation before she was diagnosed with Autosomal Dominant polycystic kidney disease. What is her chance of having that genetic condition (based on the mode of inheritance)?",
+   "o": [
+    "1%",
+    "25%",
+    "50%",
+    "75%"
+   ],
+   "a": 2,
+   "e": "Correct: C. Answer is 50% (C) as it is an autosomal dominant condition",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Chromosome disorders",
+   "p": "What is the karyotype for Klinefelter Syndrome?",
+   "o": [
+    "45X",
+    "47,XXY",
+    "Trisomy 13",
+    "Trisomy 18"
+   ],
+   "a": 1,
+   "e": "Correct: B. Klinefelter syndrome is 47,XXY: tall stature, gynecomastia, small testes, learning disability and infertility (Nicole's Notes, Chromosome Disorders). 45,X is Turner syndrome. Trisomy 13 is Patau and trisomy 18 is Edwards.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Autosomal recessive",
+   "p": "Which of those conditions is an example of Autosomal Recessive disorder?",
+   "o": [
+    "Cystic Fibrosis",
+    "Patau Syndrome",
+    "Turner Syndrome",
+    "Down Syndrome"
+   ],
+   "a": 0,
+   "e": "Correct: A. Cystic fibrosis is autosomal recessive, caused by CFTR mutations such as ΔF508 (Nicole's Notes, Medical Conditions and Disorders). Patau, Turner and Down syndromes are chromosome number disorders, not single-gene recessive conditions.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "X-linked inheritance",
+   "p": "You are seeing a 33-year old who is coming in for her routine check-up. She has a son with Duchenne muscular dystrophy. She was found to be carrier for the DMD mutation that was identified for her son. How is Duchenne muscular dystrophy inherited?",
+   "o": [
+    "X-linked inheritance",
+    "Autosomal Dominant",
+    "Mitochondrial",
+    "Autosomal Recessive"
+   ],
+   "a": 0,
+   "e": "Correct: A. Duchenne muscular dystrophy is X-linked (Nicole's Notes, Dystrophy (DMD)). A carrier mother passes the affected X to half her children.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "X-linked inheritance",
+   "p": "What is her chance of having another child with that diagnosis?",
+   "o": [
+    "All of her daughters will be affected",
+    "All of her daughters will be carriers",
+    "All of her sons will be affected",
+    "She has a 50% chance of passing that mutation to her children"
+   ],
+   "a": 3,
+   "e": "Correct: D. A carrier mother has one affected X. Each child has a 50% chance of inheriting it. Sons who inherit it are affected and daughters who inherit it are carriers, so not all sons are affected and not all daughters are carriers.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Developmental delay",
+   "p": "A 2-year-old child is brought for a well-child visit. Developmental screening shows delays across multiple domains. Which of the following is a well-established biological risk factor for global developmental delay?",
+   "o": [
+    "Limited access to early childhood education",
+    "Poor parent–child attachment",
+    "Prematurity with very low birth weight",
+    "Family instability due to caregiver stress"
+   ],
+   "a": 2,
+   "e": "Correct: C. Prematurity, particularly when associated with very low birth weight, is a well-established biological risk factor for developmental delay. Preterm infants are at increased risk for brain injury, chronic lung disease, metabolic disturbances, and neurodevelopmental impairment due to interrupted brain maturation and exposure to neonatal complications.\nOption C is correct because it directly represents a biological risk factor affecting neurological development, as emphasized in the image (e.g., prematurity, birth complications).\nOption A (limited access to education) is a social risk factor, which may influence development but is not biological.\nOption B (poor parent–child attachment) is categorized as a psychological risk factor.\nOption D (family instability/caregiver stress) is a social risk factor that can contribute to delay but does not directly impair neurodevelopment in the same mechanistic way as prematurity.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Early intervention",
+   "p": "As a primary care physician, you decide to initiate early intervention while further diagnostic assessments are underway for a child with suspected developmental delay. Which of the following are appropriate examples of early intervention for a child with suspected or confirmed developmental delay?",
+   "o": [
+    "Referral to local publicly funded developmental services, including occupational therapy (OT), physiotherapy (PT), and speech–language pathology (SLP)",
+    "Encouraging enrollment in daycare or early childhood education programs to promote language, social interaction, and play-based skill development",
+    "Advising Arun’s caregiver to attend drop‑in play centres or public library early‑years programs, allowing Arun to interact and play with other children",
+    "Providing parent coaching and caregiver education, including strategies to support communication, behavior regulation, and developmental skills within daily routines",
+    "All of the above"
+   ],
+   "a": 4,
+   "e": "Correct: E. Early intervention for developmental delay is most effective when it is early, multidisciplinary, family-centred, and embedded in a child’s natural environments.\nTherapist-led services (OT, PT, SLP) address specific delays in motor, language, feeding, sensory processing, and functional skills.\nDaycare and early learning settings provide rich opportunities for peer interaction, language exposure, and adaptive skill development.\nCommunity-based programs such as drop‑in play centres and library programs reduce isolation and foster social play in developmentally supportive environments.\nParent and caregiver coaching equips families to reinforce developmental skills consistently during everyday activities, which is a core principle of effective early intervention.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Infant nutrition",
+   "p": "You are seeing Noah, a 2-week-old term infant, in your clinic for his first well-baby visit. He was born via uncomplicated vaginal delivery and has been feeding well. His mother asks you for advice about the best feeding approach going forward and wants to ensure she is doing what is recommended for her baby’s health.\nWhich of the following is the most appropriate recommendation?",
+   "o": [
+    "Exclusive breastfeeding for 3 months, then introduce solids",
+    "Exclusive breastfeeding for 6 months",
+    "Switch to formula after 1 month",
+    "Begin mixed feeding with solids at 4 months"
+   ],
+   "a": 1,
+   "e": "Correct: B. Current recommendations support exclusive breastfeeding for the first 6 months, with continued breastfeeding alongside complementary foods up to 2 years. However, it’s important to emphasize that “fed is best.” Breastfeeding should be a positive experience for both the infant and the parent—it should not cause significant stress, physical strain, or negatively impact a parent’s mental well-being. When breastfeeding becomes challenging, it can affect milk production and make feeding more difficult for the infant.\nAs clinicians, we should take an open, supportive approach and give parents permission to consider mixed feeding or formula when needed. Many parents may feel guilt or a sense of failure if they are unable to breastfeed, and they often need reassurance from their healthcare provider that choosing an alternative is still providing excellent care for their child.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Breastfeeding",
+   "p": "You are attending a delivery and later follow up on Ava, a newborn delivered vaginally without complications. Her mother expresses concern about whether breastfeeding will be successful and asks what can be done early in life to improve the chances of success.\nWhich of the following interventions is most effective to support breastfeeding initiation?",
+   "o": [
+    "Delay feeding for the first 12 hours to allow rest",
+    "Encourage early pacifier use",
+    "Promote skin-to-skin contact and early breastfeeding initiation",
+    "Supplement immediately with formula"
+   ],
+   "a": 2,
+   "e": "Correct: C. Skin-to-skin contact at birth and early initiation of breastfeeding significantly increase breastfeeding success and duration.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Vitamin D",
+   "p": "Ethan, a 3-month-old exclusively breastfed infant, presents for a routine well-child visit. He is growing well and has no medical concerns. His mother asks if any supplements are needed at this stage.\nWhat is the most appropriate recommendation?",
+   "o": [
+    "Start iron supplementation",
+    "Provide vitamin D supplementation",
+    "Start multivitamins",
+    "No supplementation is needed"
+   ],
+   "a": 1,
+   "e": "Correct: B. Breast milk is low in vitamin D, so all breastfed infants require supplementation to prevent rickets.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Growth faltering",
+   "p": "You are seeing Amir, a 14‑month-old toddler, for poor weight gain. His parents report limited food intake over several months. On exam, his weight has dropped to below the 5th percentile from the 50th percentile, but his height is still preserved at the 50th percentile.\nWhich of the following best describes his current nutritional state?",
+   "o": [
+    "Stunting",
+    "Growth faltering",
+    "Marasmus",
+    "Kwashiorkor"
+   ],
+   "a": 1,
+   "e": "Correct: B. Growth faltering is a new term replacing the old term “failure to thrive” describing a child’s drop in weight percentiles.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Malnutrition",
+   "p": "Samuel, an 18-month-old child recently weaned from breastfeeding, presents with generalized edema and irritability. His diet is primarily carbohydrates with minimal protein intake.\nWhat is the most likely diagnosis?",
+   "o": [
+    "Marasmus",
+    "Kwashiorkor",
+    "Iron deficiency anemia",
+    "Vitamin D deficiency"
+   ],
+   "a": 1,
+   "e": "Correct: B. Kwashiorkor results from protein deficiency and presents with edema due to low plasma proteins, often after weaning.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Iron deficiency",
+   "p": "Maya, a 10‑month-old infant, presents with pallor and fatigue. She was exclusively breastfed and has not yet been introduced to iron-rich foods.\nWhich of the following is the most likely diagnosis?",
+   "o": [
+    "Vitamin B12 deficiency",
+    "Microcytic anemia due to iron deficiency",
+    "Folate deficiency",
+    "Vitamin C deficiency"
+   ],
+   "a": 1,
+   "e": "Correct: B. Iron deficiency leads to microcytic anemia, especially after 6 months when iron stores are depleted.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Vitamin D",
+   "p": "Ethan, a 6-month-old infant living in Canada, presents with delayed milestones and bowing of his legs. He is exclusively breastfed without supplementation.\nWhich deficiency is most likely?",
+   "o": [
+    "Iron",
+    "Vitamin A",
+    "Vitamin D",
+    "Zinc"
+   ],
+   "a": 2,
+   "e": "Correct: C. Vitamin D deficiency causes rickets, especially in breastfed infants in northern climates.",
+   "explainedBy": "elentra",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

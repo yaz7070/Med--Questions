@@ -1,0 +1,245 @@
+{
+ "title": "Week 3 Quiz",
+ "context": "Elentra Week 3 quiz, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 1,
+ "week": 3,
+ "set": "Quiz",
+ "elentraExamId": 3003,
+ "questions": [
+  {
+   "c": "Genetic referral",
+   "p": "All of the following prenatal patients should be offered a referral for genetic assessment, counselling, and chromosome analysis EXCEPT:",
+   "o": [
+    "The husband is a carrier of a robertsonian translocation involving chromosomes 13 and 14.",
+    "The wife is a carrier of a balanced translocation involving chromosomes 17 and 6.",
+    "The wife’s parents are first cousins.",
+    "The couple has had three previous miscarriages.",
+    "The wife’s mother is a carrier of a balanced translocation."
+   ],
+   "a": 2,
+   "e": "Correct: C. History of consanguinity in the couple ( not their parents) would be an indication to refer.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "X-linked inheritance",
+   "p": "Marissa, a 34 year old accountant, arrives in the genetics clinic at 12 weeks gestation. Her main concern is with regards to her family history of a relative, Gerry, with Duchenne muscular dystrophy. Given the following possible relationships between Gerry and Marissa, which would have a direct bearing on genetic risks for her pregnancy?",
+   "o": [
+    "Gerry is her first cousin (her paternal aunt’s son)",
+    "Gerry is her first cousin (her maternal aunt’s son)",
+    "Gerry is her uncle (her father’s brother)",
+    "Gerry is her husband’s sister’s son",
+    "Gerry is her nephew (her brother’s son)"
+   ],
+   "a": 1,
+   "e": "Correct: B. We would expect her to inherit the X chromosome from her mother who might be a carrier for that X linked condition",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Cytogenetic tests",
+   "p": "Unlike a microarray a G-band analysis (commonly known as Karyotype) will be able to detect:",
+   "o": [
+    "Balanced chromosomal rearrangements",
+    "Imbalanced chromosomal rearrangements",
+    "Microdeletions",
+    "MIcroduplications"
+   ],
+   "a": 0,
+   "e": "Correct: A. Balanced chromosomal rearrangements are missed on microarray.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Newborn screening",
+   "p": "A baby has tested positive for one of the disorders on the provincial newborn screening test. Which of the following statements is correct?",
+   "o": [
+    "The baby needs to be clinically assessed and undergo definitive testing to determine whether the baby is affected.",
+    "Most diseases on the newborn screening panel are so rare that there is very little likelihood of the baby being affected.",
+    "If only one mutation is found in the gene causing the disorder, then the baby is not affected",
+    "The baby is affected and needs to be started on therapy immediately to prevent complications.",
+    "The provincial newborn screening test is designed to detect disorders which are particularly prevalent in Ontario"
+   ],
+   "a": 0,
+   "e": "Correct: A. Screening tests are not diagnostic. We need to assess.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Cytogenetic tests",
+   "p": "You see a 5 year old girl with severe global developmental delay to determine if there could be an underlying genetic syndrome. You decide to order chromosomal microarray. Which of the following chromosome differences will NOT be detected by microarray?",
+   "o": [
+    "Turner syndrome",
+    "Chromosome 15q11.2 deletion",
+    "Balanced translocation t(11;22)",
+    "Trisomy 21 mosaic",
+    "A 500kb duplication in the DMD gene"
+   ],
+   "a": 2,
+   "e": "Correct: C. A microarray will not detect a balanced translocation",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Hearing screening",
+   "p": "Adam is a six-month-old male who has been well. He passed his newborn hearing screening test. Adam’s mother is worried about his hearing, however. Adam does not seem to respond to sounds consistently.\nIn this scenario:",
+   "o": [
+    "a repeat hearing test is not required since the first one was normal",
+    "a follow up visit in three months to see if the concern persists is the best approach",
+    "if the ear examination is normal, hearing loss is unlikely",
+    "Arrange for a hearing test now"
+   ],
+   "a": 3,
+   "e": "Correct: D. Hearing should be assessed whenever there is concern—whether due to developmental delays or parental observations. Early identification is crucial, as timely intervention (such as cochlear implantation, when appropriate) can significantly improve speech and language development. The earlier hearing loss is addressed, the greater the potential for optimal outcomes due to the brain’s heightened receptivity to auditory input during early childhood.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Developmental red flags",
+   "p": "An 18-month-old child is brought to your office for a well-baby check-up. When reviewing the child’s development, by history from the mother and examination in your office, you would be MOST concerned about:",
+   "o": [
+    "the child only has 16 words with meaning",
+    "the child is walking but is unable to run",
+    "the child makes minimal eye contact",
+    "the child has temper tantrums"
+   ],
+   "a": 2,
+   "e": "Correct: C. you should be concerned about a child wtih minimal eye contact at 18 months as that can be a sign of ASD",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Newborn exam",
+   "p": "When examining a healthy newborn infant you would expect",
+   "o": [
+    "symmetrical posture and movement",
+    "the infant to breathe through their mouth at rest",
+    "no evidence of acrocyanosis",
+    "a rooting reflex to develop at 48 hours of age"
+   ],
+   "a": 0,
+   "e": "Correct: A. Symmetry is an important physical finding in infants. Asymmetry warrants a careful examination to determine the cause",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Infant growth",
+   "p": "You are examining an infant at 1 week of age. His mother has no concerns although she wonders if he is getting enough breastmilk. His current weight is 3.50 kg. The birth weight at term was 3.57 kg. In this scenario you would conclude that",
+   "o": [
+    "supplementation with infant formula is warranted",
+    "growth in weight is normal",
+    "a lactation consultant will be needed",
+    "there is something lacking in the mother’s diet",
+    "support is needed to help with infant attachment behaviors"
+   ],
+   "a": 1,
+   "e": "Correct: B. Infants regain their birth weight by 10 days of age",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Growth faltering",
+   "p": "You are seeing an 18-month toddler that you have been following since birth. Birth weight was 3.45 kg (50 %ile). At the 12-month visit length and weight were at the 50 %ile. Today's length is 78 cm (25%ile) and weight is 9.4 kg (3-10%ile). In this scenario you would be concerned about",
+   "o": [
+    "Growth faltering",
+    "Short stature",
+    "Obesity",
+    "Overfeeding",
+    "Hypothyroidism"
+   ],
+   "a": 0,
+   "e": "Correct: A. When growth rate decreases and weight plotted on the correct growth chart crosses two major percentile lines we describe this as failure to thrive for which there is a large differential diagnosis.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Milestones",
+   "p": "You are seeing a 2-year-old for a well child visit. You would expect him to be able to",
+   "o": [
+    "Hop on one foot",
+    "Ride a tricycle",
+    "Use pronouns correctly when speaking",
+    "Jump from a low step",
+    "Play cooperatively with another child"
+   ],
+   "a": 3,
+   "e": "Correct: D. Jumping on 2 feet is a 2 year motor milestone",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Language milestones",
+   "p": "Kazem is a young boy from Afghanistan, who has been in Canada for the past 6 months. He has four words with meaning and he uses a lot of jargon which sounds like he is speaking Farsi. He points to things he wants and shakes his head “no”. He can follow a simple instruction without a gesture. This description of language is:",
+   "o": [
+    "Typical of 6 month",
+    "typical of age 9 months",
+    "typical of age 15 months",
+    "typical of age two years",
+    "not appropriate to assess as he has only been in Canada 6 months"
+   ],
+   "a": 2,
+   "e": "Correct: C. Language should be assessed in the language that the child knows best. The description is typical of 15 months",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Infant nutrition",
+   "p": "The recommended diet for infants in the first 6 months of life is:",
+   "o": [
+    "breast milk",
+    "cow's milk",
+    "a combination of breast milk and infant formula",
+    "infant formula",
+    "breastmilk and rice cereal"
+   ],
+   "a": 0,
+   "e": "Correct: A. Breast is best for the first 6 months",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "X-linked inheritance",
+   "p": "Susan is a 23-year-old healthy female who is visiting her family physician for a prenatal session. She and her partner, Mike, a 25- year- old healthy gentleman, are planning a pregnancy.\nSusan and Mike are concerned as Mike recently found out that his paternal uncle died many years ago because of cardiac complications secondary to Deschene Muscular Dystrophy. According to Mike the diagnosis was clinical based on high CK levels and calf pseudohypertrophy. Genetic testing was not an option at that time. Mike’s father has no other siblings and has been healthy all his life.\n\nWhat mode of inheritance is associated with Deschene Muscular Dystrophy?",
+   "o": [
+    "Autosomal Dominant",
+    "Autosomal Recessive",
+    "X-Linked",
+    "Mitochondrial"
+   ],
+   "a": 2,
+   "e": "Correct: C. Answer is c- DMD is a classic example of X linked Inheritance.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Genetic risk",
+   "p": "Susan is a 23-year-old healthy female who is visiting her family physician for a prenatal session. She and her partner, Mike, a 25- year- old healthy gentleman, are planning a pregnancy.\nSusan and Mike are concerned as Mike recently found out that his paternal uncle died many years ago because of cardiac complications secondary to Deschene Muscular Dystrophy. According to Mike the diagnosis was clinical based on high CK levels and calf pseudohypertrophy. Genetic testing was not an option at that time. Mike’s father has no other siblings and has been healthy all his life.\n\nGiven that history, what is the risk for Susan and Mike to have a child with the diagnosis of Deschene Muscular Dystrophy?",
+   "o": [
+    "Very low (general population risk)",
+    "25%",
+    "50%",
+    "50% for a boy"
+   ],
+   "a": 0,
+   "e": "Correct: A. A- they are down to population risk. Mike would have inherited the Y chromosome from his father who is healthy and an affected. They are therefore down to population risk",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Early intervention",
+   "p": "Which of the following is NOT a typical component of early intervention services?",
+   "o": [
+    "Developmental therapists working with the children to develope new skills",
+    "Family training and counseling to support the children",
+    "Diagnostic imaging to further investigate the reasons for the dealy",
+    "Service coordination to help families navigate the healthcare system"
+   ],
+   "a": 2,
+   "e": "Correct: C. Answer: c as this is not a component of early intervention",
+   "explainedBy": "elentra",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

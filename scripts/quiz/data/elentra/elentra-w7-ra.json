@@ -1,0 +1,103 @@
+{
+ "title": "Week 7 Readiness assessment",
+ "context": "Elentra Week 7 readiness assessment, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 2,
+ "week": 7,
+ "set": "Readiness assessment",
+ "elentraExamId": 3075,
+ "questions": [
+  {
+   "c": "Delirium",
+   "p": "Which of the following tasks is part of the 4AT assessment for delirium?",
+   "o": [
+    "Naming animals",
+    "Reciting the months of the year in reverse order",
+    "Copying intersecting pentagons",
+    "Drawing a clock showing a specific time"
+   ],
+   "a": 1,
+   "e": "Correct: B. The 4AT is a rapid screening tool used to detect delirium and cognitive impairment, particularly in older adults. It has four components: Alertness, AMT4 – Abbreviated Mental Test with 4 questions (age, date of birth, current year, and place), Attention – typically tested by asking the patient to recite months of the year backward and Acute change or fluctuating course – based on collateral history\nObjective: Apply the 4-AT to screen for delirium",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Delirium",
+   "p": "Which risk factor predisposes a patient to develop delirium?",
+   "o": [
+    "Younger age",
+    "Rheumatoid arthritis",
+    "Alcohol misuse",
+    "COPD"
+   ],
+   "a": 2,
+   "e": "Correct: C. Alcohol misuse increases a patient's risk of delirium. Other common medical conditions such as rheumatoid arthritis and COPD do not increase the risk.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Delirium",
+   "p": "Which feature best differentiates a diagnosis of delirium from dementia?",
+   "o": [
+    "Difficulty performing IADLS",
+    "agitation",
+    "acute onset over hours to days",
+    "apathy",
+    "presence of delusions"
+   ],
+   "a": 2,
+   "e": "Correct: C. Both deliruim and dementia can impact function and present with agitation, apathy or delusions, these are not helpful in differentiating them. However dementia doesn't appear over hours to days.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Delirium",
+   "p": "Which outcome is associated with delirium?",
+   "o": [
+    "Reduced mortality",
+    "Lower risk of dementia",
+    "Increased risk of institutionalization and death",
+    "No long-term consequences if treated"
+   ],
+   "a": 2,
+   "e": "Correct: C. Patients with delirium have increased risks of: Death, Institutionalization, Future dementia, Persistent cognitive impairment\nObjective: Identify adverse outcomes associated with delirium",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Delirium",
+   "p": "Which of the following 2 factors predispose a patient to develop delirium?",
+   "o": [
+    "Younger age",
+    "Visual impairment",
+    "Rheumatoid arthritis",
+    "Alcoholism",
+    "COPD"
+   ],
+   "a": [
+    1,
+    3
+   ],
+   "e": "Correct: B and D. Older patients with sensory impairments (both visual and hearing) are at higher risk of developing delirium. Alcoholism also increases a patient's risk of delirium. Other common medical conditions such as rheumatoid arthritis and COPD do not increase the risk.",
+   "explainedBy": "elentra",
+   "l": [],
+   "multi": true
+  },
+  {
+   "c": "Delirium",
+   "p": "Mr. Chan is a 87 year old who presented to hospital with a fall. He has a history of mild dementia and lives independently. When you meet him in the emergency department he is confused and has a hard time answering your questions. You call his son who describes this as a change occurring over the last 3 days. What screening test would support your presumptive diagnosis?",
+   "o": [
+    "Geriatric Depression Scale (GDS)",
+    "Montreal Cognitive Assessment (MoCA)",
+    "Rapid Clinical Test for Delirium (4-AT)",
+    "Mini Mental State Examination (MMSE)",
+    "Patient Health Questionnaire-9 (PHQ-9)"
+   ],
+   "a": 2,
+   "e": "Correct: C. This patient is suspected of having delirium. 4-AT screens for delirium",
+   "explainedBy": "elentra",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

@@ -1,0 +1,170 @@
+{
+ "title": "Week 11 Quiz",
+ "context": "Elentra Week 11 quiz, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 3,
+ "week": 11,
+ "set": "Quiz",
+ "elentraExamId": 3063,
+ "questions": [
+  {
+   "c": "APL",
+   "p": "A 40 year-old woman presents with pancytopenia and has disseminated intravascular coagulation (DIC). On her bone marrow, there are numerous myeloblasts with multiple Auer rods in their cytoplasm. What is the most likely cytogenetic abnormality that you are going to find?",
+   "o": [
+    "t(9;22)",
+    "t(11;14)",
+    "t(15;17)",
+    "t(8;21)"
+   ],
+   "a": 2,
+   "e": "Correct: C. DIC with myeloblasts full of Auer rods suggests acute promyelocytic leukemia. APL is confirmed by t(15;17), the PML/RARα fusion (Nicole's Notes, Acute Promyelocytic Leukemia). t(9;22) is the Philadelphia chromosome of CML.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Bone marrow testing",
+   "p": "A 5 year-old boy presents with fevers, night sweats, weight loss, easy bleeding, and severe fatigue. He is found to have pancytopenia and the physician is suspicious of an underlying bone marrow process. Which of the following is an investigation on the bone marrow aspirate?",
+   "o": [
+    "Flow cytometry",
+    "Complete blood count",
+    "Immunochemical staining",
+    "Coagulation parameters"
+   ],
+   "a": 0,
+   "e": "Correct: A. The CBC and standard screening coagulation parameters are completed from peripheral blood. Immunohistochemical staining are completed from soft tissues such as lymph nodes or the bone marrow biopsy. Flow cytometry from the bone marrow aspirate is an integral component of the BM evaluation.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Bone marrow aspirate",
+   "p": "A 7 year-old boy requires a work-up his underlying pancytopenia. Where is the safest location to take an aspirate from?",
+   "o": [
+    "Posterior superior iliac spine",
+    "Fibula",
+    "Sternum",
+    "Tibia"
+   ],
+   "a": 0,
+   "e": "Correct: A. PSIS under sedation would be most appropriate. In patients younger than 18 months, potentially the tibia may be utilized. Sternal aspirate is possible however, reserved in patients that is unable to complete biopsy via PSIS only. This is in part due to the inability to complete a biopsy of the sternum but also the increased risk for complications due to the proximity of surrounding vasculature and heart.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Bone marrow",
+   "p": "A bone marrow aspirate and biopsy is performed in a patient for work-up of their underlying anemia and thrombocytopenia. What hematopoietic cells are seen in the bone marrow, but not usually in the peripheral blood?",
+   "o": [
+    "Blasts",
+    "Lymphocytes",
+    "Reticulocytes",
+    "Monocytes"
+   ],
+   "a": 0,
+   "e": "Correct: A. Blasts are not usually seen in the peripheral blood. Unexplained blasts in the peripheral blood requires further work up to rule out an underlying bone marrow process.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Myelofibrosis",
+   "p": "An 80 year-old woman presents with fatigue with the following blood film. Which of the following is the MOST likely cause of this patient’s fatigue?",
+   "o": [
+    "A drinking problem",
+    "Iron deficiency anemia",
+    "Myelofibrosis",
+    "Microangiopathic hemolytic anemia"
+   ],
+   "a": 2,
+   "e": "Correct: C. Tear drops are seen. Tear drop cells are found primarily in diseases with bone marrow fibrosis, such as: primary myelofibrosis, myelodysplastic syndromes during the late course of the disease, rare form of acute leukemias and myelophthisis caused by metastatic cancers.",
+   "explainedBy": "elentra",
+   "l": [],
+   "img": [
+    "../elentra/elentra-w11-quiz-q5-10.jpg"
+   ]
+  },
+  {
+   "c": "Flow cytometry",
+   "p": "An 85-year-old man has an increase in lymphocytes in the peripheral blood and a bone marrow is performed for underlying anemia. On morphologic assessment of the bone marrow, there is an infiltration of small mature appearing lymphocytes. What diagnostic test of the bone marrow will determine if these lymphocytes could be monoclonal B-lymphocytes?",
+   "o": [
+    "Morphology is sufficient to determine if these are monoclonal",
+    "Karyotype showing the typical 23 pairs of chromosomes with an X and Y chromosome",
+    "Flow cytometry showing that the antigens are the same on these B-lymphocytes",
+    "Marrow cellularity showing that there is an increase in the same type of B-lymphocytes"
+   ],
+   "a": 2,
+   "e": "Correct: C. Flow cytometry is the ideal test for quick and accurate assessment of clonality for most malignant B cell disorders. Clinical history is concerning for a malignant process especially with constitutional B symptoms. Therefore, further work up is necessary including staging CTs, biopsy for histologic evaluation including lab investigations. Reassurance and watchful waiting is inappropriate here as reactive nodes are not often associated with constitutional B symptoms. Also, other features concerning for malignant adenopathy includes: immobile node, non tender node including involvement by multiple nodal regions as well as bilateral involvement",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Essential thrombocythemia",
+   "p": "Essential thrombocytosis is most commonly associated with:",
+   "o": [
+    "TET2 mutation",
+    "Increased risk of bleeding and thrombosis",
+    "Increased risk of disseminated intravascular coagulation (DIC)",
+    "Philadelphia chromosome"
+   ],
+   "a": 1,
+   "e": "Correct: B. The JAK2 V617F mutation is the most common mutation seen in ET, followed by CALR and MPL. TET2 is associated with other myeloid neoplasms.\nPh chromosome has to be negative before the diagnosis of ET\nDIC is not a common phenomenon for ET\nET is associated with both bleeding and clotting. Clotting is a common feature shared in the MPNs. The bleeding due to excessive increase in platelets which consumes VWF and the development of acquired von Willebrand disease is less common.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "CML",
+   "p": "The Philadelphia chromosome is:",
+   "o": [
+    "Only found in chronic myeloid leukemia (CML)",
+    "Diagnostic of Polycythemia Vera",
+    "Characterized by t(9;22) translocation",
+    "Produces an abnormal JAK2 kinase"
+   ],
+   "a": 2,
+   "e": "Correct: C. The Philadelphia chromosome is a specific genetic abnormality in chromosome 22 of leukemia cancer cells (particularly CML and a subset of ALL). This chromosome is defective and unusually short because of reciprocal translocation, t(9;22)(q34;q11), of genetic material between chromosome 9 and chromosome 22, and contains a fusion gene called BCR-ABL1. This gene is the ABL1 gene of chromosome 9 juxtaposed onto the breakpoint cluster region BCR gene of chromosome 22, coding for a hybrid protein: a tyrosine kinase signalling protein that is \"always on\", causing the cell to divide uncontrollably by interrupting the stability of the genome and impairing various signaling pathways governing the cell cycle.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Polycythemia vera",
+   "p": "What is treatment of choice for a 80 year-old man with newly diagnosed polycythemia vera with a hemoglobin of 200 g/L (normal 135 –170 g/L) who is otherwise healthy and fit?",
+   "o": [
+    "Imatinib",
+    "Hydroxyurea",
+    "Watchful waiting",
+    "Rituximab"
+   ],
+   "a": 1,
+   "e": "Correct: B. Due to his age, he should be started on hydroxyurea. Imatinib is used in CML. Rituximab has no role in the treatment of the MPNs, it is used in B-cell lymphomas. Watchful waiting is not appropriate as we may risk arterial or venous thrombotic events. Phlebotomy would also be correct to perform in conjunction with starting Hydroxyurea.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Pancytopenia",
+   "p": "Which of the following cause of pancytopenia is more common in elderly patients rather than children?",
+   "o": [
+    "Myelodysplastic syndrome",
+    "Polycythemia Vera",
+    "Acute lymphoblastic leukemia",
+    "Dyskeratosis congenita"
+   ],
+   "a": 0,
+   "e": "Correct: A. MDS and ALL can cause pancytopenia. However, MDS tends to occur in the adult population as opposed to children. PV is a proliferative disorder and does not present with pancytopenia unless the disease has transformed to myelofibrosis. Dyskeratosis congenita may lead to bone marrow failure however, once again, this should occur earlier in life instead of the elderly. Hence, MDS is the most appropriate answer",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "CML",
+   "p": "A 66 year old woman is seen by her family physician for extensive bruising. She has previously been healthy. Initial CBC showed:\nWBC: 260.9 x 109/L [Normal: 4.0 –10.0 x 109/L]\nHemoglobin: 101 g/L [Normal: 115 –160 g/L]\nMCV: 85 fL [Normal: 80.0 –97.0 fL]\nPlatelets: 92 x 109/L [Normal: 150 –400 x 109/L]\nBlast 0.2 x 109/L [High]\nMyelocyte 20.8 x 109/L [High]\nMetamyelocyte 10.3 x 109/L [High]\nBand 31.9 x 109/L [High]\nNeutrophils 142.0 x 109/L [Normal: 2.0 –7.5 x 109/L]\nLymphocytes 1.7 x 109/L [Normal: 1.0 –3.5 x 109/L]\nMonocytes 6.1 x 109/L [Normal: 0.2 –1.0 x 109/L]\nEosinophils 12.4 x 109/L [Normal: 0.0 –0.5 x 109/L]\nBasophils 18.6 x 109/L [Normal: 0.0 –0.2 x 109/L]\nThe MOST LIKELY diagnosis is:",
+   "o": [
+    "Chronic myeloid leukemia",
+    "Chronic lymphocytic leukemia",
+    "Overwhelming bacterial infection",
+    "Acute promyelocytic leukemia",
+    "Acute myeloid leukemia"
+   ],
+   "a": 0,
+   "e": "Correct: A. The CBC+D is in keeping with a significant leukocytosis with a left shift and increase in the myeloid fraction including an eosinophilia and basophilia. There are a few blast cells, however the overwhelming majority are mature myeloid cells. It would be unlikely to a see reactive leukocytosis to this degree and with peripheral blast cells.",
+   "explainedBy": "elentra",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}
