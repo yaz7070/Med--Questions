@@ -1166,60 +1166,6 @@ a.wk {
   }
 }
 
-// ---------- Home: how Nexus works, for first-time visitors ----------
-
-.howto {
-  margin: 1.6rem 0 0;
-  padding: 0.9rem 1.2rem;
-  border: 1px solid var(--lightgray);
-  border-radius: var(--r);
-  background: var(--paper);
-  box-shadow: var(--shadow);
-  & summary {
-    cursor: pointer;
-    font-family: var(--title);
-    font-weight: 700;
-    font-size: 1.05rem;
-    color: var(--dark);
-  }
-  & .steps {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
-    gap: 0.8rem 1.5rem;
-    margin: 0.9rem 0 0.3rem;
-    padding: 0;
-    list-style: none;
-    counter-reset: step;
-  }
-  & .steps li {
-    counter-increment: step;
-    position: relative;
-    padding-left: 2.3rem;
-    color: var(--darkgray);
-    font-size: 0.95rem;
-    line-height: 1.55;
-    &::before {
-      content: counter(step);
-      position: absolute;
-      left: 0;
-      top: 0.05rem;
-      width: 1.6rem;
-      height: 1.6rem;
-      display: grid;
-      place-items: center;
-      border-radius: 50%;
-      background: color-mix(in srgb, var(--pri) 12%, var(--paper));
-      color: var(--pri);
-      font-family: var(--title);
-      font-weight: 800;
-      font-size: 0.85rem;
-    }
-    & b {
-      display: block;
-      color: var(--dark);
-    }
-  }
-}
 .wk-cap {
   margin-top: 0.4rem;
   font-size: 0.8rem;

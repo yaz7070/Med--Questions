@@ -11,12 +11,6 @@ description: "Practice questions, flowcharts and notes for Schulich Foundations 
 <p class="progress-line"><span class="pg-bar wide" aria-hidden="true"><i data-sum-bar="all"></i></span><span data-sum="all"></span></p>
 </div><svg class="ring" viewBox="0 0 190 190" role="img" aria-label="Progress by block"><circle class="track" cx="95" cy="95" r="78" stroke="var(--b1)" stroke-dasharray="108.52 999" transform="rotate(-84.86 95 95)"/><circle class="fill" cx="95" cy="95" r="78" stroke="var(--b1)" stroke-dasharray="0 999" style="opacity:0" data-ring="1" data-len="108.52" transform="rotate(-84.86 95 95)"/><circle class="track" cx="95" cy="95" r="78" stroke="var(--b2)" stroke-dasharray="108.52 999" transform="rotate(5.14 95 95)"/><circle class="fill" cx="95" cy="95" r="78" stroke="var(--b2)" stroke-dasharray="0 999" style="opacity:0" data-ring="2" data-len="108.52" transform="rotate(5.14 95 95)"/><circle class="track" cx="95" cy="95" r="78" stroke="var(--b3)" stroke-dasharray="108.52 999" transform="rotate(95.14 95 95)"/><circle class="fill" cx="95" cy="95" r="78" stroke="var(--b3)" stroke-dasharray="0 999" style="opacity:0" data-ring="3" data-len="108.52" transform="rotate(95.14 95 95)"/><circle class="track" cx="95" cy="95" r="78" stroke="var(--b4)" stroke-dasharray="108.52 999" transform="rotate(185.14 95 95)"/><circle class="fill" cx="95" cy="95" r="78" stroke="var(--b4)" stroke-dasharray="0 999" style="opacity:0" data-ring="4" data-len="108.52" transform="rotate(185.14 95 95)"/><text class="pct" x="95" y="100" text-anchor="middle" data-pct="all">0%</text><text class="lbl" x="95" y="124" text-anchor="middle">answered</text></svg></section>
 
-<details class="howto" id="howto" open><summary>New here? How Nexus works</summary><ol class="steps">
-<li><b>Pick a block.</b> Each block covers three or four weeks of the course. Open one to see its question banks, practice tests, flowcharts and notes.</li>
-<li><b>Answer questions.</b> Pick an answer to see the explanation. Progress saves in this browser, so use the same device to pick up where you left off.</li>
-<li><b>Review what you missed.</b> Press Flag on any question to save it. Redo your flagged questions on the Flagged tab.</li>
-</ol></details>
-
 <section class="group" id="blocks"><h2 class="section-title">Blocks</h2>
 <p class="section-lede">Each card shows how much of the block you have answered. Open the block for everything in it.</p>
 <ul class="cards big">
@@ -79,8 +73,6 @@ description: "Practice questions, flowcharts and notes for Schulich Foundations 
     }
     each("[data-ring]", el => { const v = sums[el.dataset.ring] || {a: 0, n: 0}, f = v.n ? v.a / v.n : 0; el.setAttribute("stroke-dasharray", (f * el.dataset.len) + " 999"); el.style.opacity = f ? 1 : 0; });
     each("[data-pct]", el => { const v = sums[el.dataset.pct] || {a: 0, n: 0}; el.textContent = (v.n ? Math.round(100 * v.a / v.n) : 0) + "%"; });
-    const ht = document.getElementById("howto");
-    if (ht && sums.all.a && !ht.dataset.seen) { ht.open = false; ht.dataset.seen = 1; }
     const el = document.getElementById("resume");
     if (el && last) { el.hidden = false; el.textContent = "Continue " + last.q.t; el.setAttribute("href", last.q.href || last.q.h); el.dataset.b = last.q.b; const st = document.getElementById("start"); if (st) st.hidden = true; }
   }
