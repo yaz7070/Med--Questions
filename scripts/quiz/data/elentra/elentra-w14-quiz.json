@@ -1,0 +1,144 @@
+{
+ "title": "Week 14 Quiz",
+ "context": "Elentra Week 14 quiz, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 4,
+ "week": 14,
+ "set": "Quiz",
+ "elentraExamId": 3112,
+ "questions": [
+  {
+   "c": "Sepsis",
+   "p": "A patient sustains an iatrogenic bowel perforation during colonoscopy and subsequently develops clinical features of sepsis. The proposed investigations include arterial blood gases, a complete blood count, blood and urine cultures, a chest radiograph, and serum troponin. Which investigation is least directly useful in supporting the diagnosis or initial evaluation of sepsis in this patient?",
+   "o": [
+    "Serum troponin",
+    "Arterial blood gases",
+    "Complete blood cell count",
+    "Blood and urine cultures",
+    "Chest radiograph"
+   ],
+   "a": 0,
+   "e": "Correct: A. Arterial blood gases can identify impaired oxygenation or metabolic acidosis, a complete blood count may show an inflammatory response, cultures may identify the causative organism, and chest imaging may assess an alternative source or complication. Troponin is primarily used to assess myocardial injury and is not a core investigation for establishing sepsis, although it may be helpful when cardiac injury is suspected.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Sepsis",
+   "p": "A patient sustains an iatrogenic bowel perforation during colonoscopy and subsequently develops fever, tachycardia, and suspected infection. Which finding most directly indicates associated organ dysfunction?",
+   "o": [
+    "fever",
+    "Recent procedure",
+    "Tachycardia",
+    "Low urine output",
+    "Mild shortness of breath"
+   ],
+   "a": 3,
+   "e": "Correct: D. Low urine output may reflect renal hypoperfusion or acute kidney dysfunction and therefore provides direct evidence of organ dysfunction. Fever and tachycardia are systemic responses to infection but do not, by themselves, establish organ dysfunction. The term “severe sepsis” was used historically for sepsis accompanied by organ dysfunction; current terminology generally uses “sepsis” for infection with life-threatening organ dysfunction.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Antibiotic mechanisms",
+   "p": "Which group contains three antibiotics that inhibit bacterial cell-wall synthesis?",
+   "o": [
+    "Vancomycin, ciprofloxacin, and cloxacillin",
+    "Cloxacillin, clindamycin, and gentamicin",
+    "Imipenem, cefazolin, and amoxicillin",
+    "Doxycycline, clarithromycin, and vancomycin",
+    "Clindamycin, imipenem, and amoxicillin–clavulanate"
+   ],
+   "a": 2,
+   "e": "Correct: C. Imipenem, cefazolin, and amoxicillin are all beta-lactam antibiotics that inhibit peptidoglycan cross-linking during bacterial cell-wall synthesis. The other groups include agents that primarily inhibit DNA replication or protein synthesis.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Immunization",
+   "p": "Invasive childhood infections caused by Haemophilus influenzae type b have become uncommon in countries with established immunization programs mainly because of which intervention?",
+   "o": [
+    "Improved hygiene",
+    "Better diagnosis",
+    "Routine vaccination",
+    "Improved nutrition",
+    "Reduced antimicrobial resistance"
+   ],
+   "a": 2,
+   "e": "Correct: C. Routine immunization with the Haemophilus influenzae type b conjugate vaccine has markedly reduced invasive disease, including meningitis, epiglottitis, and bacteremia. The conjugate vaccine produces an effective immune response in infants and young children.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Vaccine types",
+   "p": "Which of the following is a live attenuated vaccine and is generally contraindicated in patients with severe immunocompromise?",
+   "o": [
+    "Haemophilus influenzae type b vaccine",
+    "Pneumococcal polysaccharide vaccine",
+    "Measles-containing vaccine, such as MMR",
+    "Hepatitis B vaccine",
+    "Inactivated hepatitis A vaccine"
+   ],
+   "a": 2,
+   "e": "Correct: C. Measles-containing vaccines are live attenuated vaccines. In patients with severe immunocompromise, the weakened vaccine virus may replicate excessively, so these vaccines are generally avoided. The other listed vaccines are non-live vaccines.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Antibiotic choice",
+   "p": "A 45-year-old man who injects opioids presents with fever. Blood cultures show Gram-positive cocci in clusters. Which antibiotic is the most appropriate empiric treatment while organism identification and susceptibility results are pending?",
+   "o": [
+    "Piperacillin-Tazobactam",
+    "Cefazolin",
+    "Ciprofloxacin",
+    "Vancomycin",
+    "Clindamycin"
+   ],
+   "a": 3,
+   "e": "Correct: D. Gram-positive cocci in clusters suggest Staphylococcus species. A person who injects drugs is at increased risk of Staphylococcus aureus bacteremia and infective endocarditis, including infection caused by methicillin-resistant S. aureus. Vancomycin provides appropriate initial MRSA coverage. Therapy should be narrowed when identification and susceptibility results become available.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Transmission",
+   "p": "Which statement best describes droplet transmission in the traditional infection-control model?",
+   "o": [
+    "It involves only particles smaller than 5 micrometres that remain suspended for prolonged periods.",
+    "It involves relatively large respiratory droplets that usually travel a short distance before settling.",
+    "It requires particles to remain suspended and disperse widely through air currents.",
+    "An organism transmitted by droplets cannot also spread by contact or other routes."
+   ],
+   "a": 1,
+   "e": "Correct: B. Droplet transmission traditionally refers to respiratory particles produced during coughing, sneezing, or speaking that generally travel over a short distance and contact the eyes, nose, or mouth of another person. Unlike classic airborne particles, they are not defined by prolonged suspension and wide dispersal through air currents. In practice, respiratory particles exist along a continuum rather than at a single strict size cutoff.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Transmission",
+   "p": "What is the primary mode of transmission of measles?",
+   "o": [
+    "Direct contact only",
+    "Airborne transmission",
+    "Droplet transmission only",
+    "Vector-borne transmission"
+   ],
+   "a": 1,
+   "e": "Correct: B. Measles spreads through infectious respiratory particles that can remain suspended in the air and may be inhaled by susceptible individuals. Because of this efficient airborne spread, patients with suspected or confirmed measles require airborne precautions.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Vaccines",
+   "p": "Which of the following would be the most appropriate target for a vaccine intended to prevent a viral infection before exposure?",
+   "o": [
+    "A host-cell transcription factor used by the virus",
+    "A receptor on the host cell that the virus uses for entry",
+    "A viral surface protein required for attachment to or entry into the host cell",
+    "A cytokine produced by the host after infection"
+   ],
+   "a": 2,
+   "e": "Correct: C. Vaccines commonly generate neutralizing antibodies against accessible viral surface proteins. These antibodies can block viral attachment or entry before infection is established. Targeting host-cell proteins could disrupt normal host functions, while a cytokine produced after infection would not provide specific pre-exposure protection.",
+   "explainedBy": "elentra",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

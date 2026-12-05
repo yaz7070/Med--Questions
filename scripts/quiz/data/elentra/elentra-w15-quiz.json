@@ -1,0 +1,204 @@
+{
+ "title": "Week 15 Quiz",
+ "context": "Elentra Week 15 quiz, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 4,
+ "week": 15,
+ "set": "Quiz",
+ "elentraExamId": 3115,
+ "questions": [
+  {
+   "c": "Allergy",
+   "p": "Which of the following treatment options is not included in action plans for both allergic rhinitis and asthma?",
+   "o": [
+    "Environmental control",
+    "Beta-2 agonists",
+    "Corticosteroids",
+    "Allergen immunotherapy"
+   ],
+   "a": 1,
+   "e": "Correct: B. Beta-2 agonists function as vasodilators to promote dilation of bronchial passages. This type of drug would be effective for asthma but would not alleviate symptoms of allergic rhinitis (sneezing, itchy nose, runny nose, watery eyes).",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Autoimmunity",
+   "p": "Which of the following correctly describes the term Autoimmunity?",
+   "o": [
+    "Loss of B-cell tolerance to all foreign antigens",
+    "Loss of T-cell tolerance to all foreign antigens",
+    "Increased B-cell responses to microbial antigens",
+    "Increased T-cell responses to microbial antigens",
+    "An immune response directed against self-molecules"
+   ],
+   "a": 4,
+   "e": "Correct: E. Autoimmunity is thought to result from loss of mechanisms that would normally eliminate auto-reactive immune cells or restrict their amplification. The first four answers are inconsistent with this explanation, and Option E is the only valid choice.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Hypersensitivity",
+   "p": "Penicillin reactions can include all types of Gell &Coombs hypersensitivity reactions. A reaction that would result in hemolytic anemia would be best characterized as:",
+   "o": [
+    "Type-I",
+    "Type-II",
+    "Type-III",
+    "Type-IV"
+   ],
+   "a": 1,
+   "e": "Correct: B. An antigen is a molecule which is the target of an immune response. An immunogen is an antigen that can elicit an immune (antibody and/or T cell) response. A hapten is a small molecule (antigen) which when combined with a larger carrier molecule such as a protein, can illicit an immune response (immunogen). Penicilin, when injected or ingested, reacts chemically with proteins (hapten) on red blood cells to form a hapten-carrier complex that can now illicit an antibody response. Once the antibody is bound to red cells (hapten and/or carrier), it can cause hemolysis by fixing complement or via phagocytosis by macrophages. All immunogens are antigen but not all antigens are immunogens. Some antigens are too small to stimulate an immune response and",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Herpesviruses",
+   "p": "Which of the following statements about Epstein-Barr virus (EBV) is correct?",
+   "o": [
+    "It commonly causes recurrent genital blisters.",
+    "It is diagnosed by blood culture.",
+    "It is preventable with a routinely available vaccine.",
+    "It is the most common viral cause associated with post-transplant lymphoproliferative disease.",
+    "It usually causes symptomatic disease following perinatal infection."
+   ],
+   "a": 3,
+   "e": "Correct: D. EBV is strongly associated with post-transplant lymphoproliferative disease, particularly in immunosuppressed transplant recipients. It does not cause recurrent genital blisters, is diagnosed using serology or molecular testing rather than blood culture, and no routinely available vaccine prevents EBV infection.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Primary immunodeficiency",
+   "p": "A two-month-old infant presents with prolonged diarrhea, severe dehydration, and Cryptosporidium parvum infection. Serum IgG and IgA levels are low. B-cell and monocyte numbers are normal, but HLA class II molecules are absent from their surfaces, and the number of T cells is decreased. Bare lymphocyte syndrome type II is suspected. Which of the following statements is correct?",
+   "o": [
+    "It is caused by mutations in genes encoding the HLA class II molecules themselves.",
+    "It is an X-linked disorder.",
+    "It can be caused by a mutation in regulatory factor X (RFX).",
+    "It primarily causes a deficiency of CD8+ T cells.",
+    "It is caused by a CD40 mutation."
+   ],
+   "a": 2,
+   "e": "Correct: C. Bare lymphocyte syndrome type II is an autosomal recessive immunodeficiency caused by defects in transcription factors, such as RFX or CIITA, that regulate MHC class II expression. The absence of MHC class II impairs CD4+ T-cell development and activation, leading to susceptibility to multiple types of infection and reduced T-cell-dependent antibody production.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Primary immunodeficiency",
+   "p": "A patient with bare lymphocyte syndrome type II has absent MHC class II expression, reduced CD4+ T-cell function, and low serum IgG and IgA. What best explains the hypogammaglobulinemia?",
+   "o": [
+    "An inherent inability of plasma cells to secrete immunoglobulins",
+    "Absence of adequate CD4+ T-cell help for antibody production and isotype switching",
+    "A primary defect in CD40-CD40 ligand interactions",
+    "Failure of B-cell maturation in the bone marrow",
+    "Inability of macrophages and dendritic cells to phagocytose microbes"
+   ],
+   "a": 1,
+   "e": "Correct: B. MHC class II is required for antigen presentation to CD4+ T cells. Without effective CD4+ T-cell help, B cells cannot mount normal T-cell-dependent antibody responses or undergo effective isotype switching, resulting in reduced IgG and IgA levels.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Transplant rejection",
+   "p": "A 50-year-old man with blood group O receives an HLA-identical kidney from his sister. Immediately after transplantation, the graft fails to become well perfused and produces no urine. A surgical cause is excluded, and it is subsequently discovered that the donor was blood group A because of a typing error. What is the most likely cause of the immediate graft failure?",
+   "o": [
+    "Pre-existing anti-HLA antibodies",
+    "Cytomegalovirus infection",
+    "Epstein-Barr virus infection",
+    "Acute cellular rejection",
+    "Pre-existing anti-ABO antibodies"
+   ],
+   "a": 4,
+   "e": "Correct: E. This is hyperacute rejection caused by pre-existing anti-A antibodies in the group O recipient. These antibodies bind to donor vascular antigens, activate complement, and rapidly cause endothelial injury and graft thrombosis. Hyperacute rejection develops within minutes to hours after transplantation.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Anaphylaxis",
+   "p": "Albert was cutting the lawn and was stung by an insect in the leg. He developed hives, and shortness of breath within minutes. Which of the following suggests that the patient was stung by a yellow jacket?",
+   "o": [
+    "The is a large insect nest in a near by tree near to where he was stung.",
+    "The lawn mower went over a nest while cutting the lawn.",
+    "His partner reports seeing many venomous insects flying around the time he was stung.",
+    "Albert was wearing a brightly colored shirt.",
+    "The insect that stung Albert was all black."
+   ],
+   "a": 1,
+   "e": "Correct: B. Yellow jackets have their nests underground. The lawn mover went over the nest. This suggests that a yellow jacket stung him. Large nest in a tree is a hornet and they are not particularly aggressive and will not sting if you walk by their nest. Seeing a venomous insect is nonspecific, the color of clothing is not relevant, and yellow jackets are yellow and black.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Primary immunodeficiency",
+   "p": "Which of the following represents a pediatric warning-sign threshold rather than the adult threshold used when screening a 22-year-old patient for primary immunodeficiency?",
+   "o": [
+    "Two or more new ear infections within one year",
+    "Chronic diarrhea with weight loss",
+    "One pneumonia per year for more than one year",
+    "A family history of primary immunodeficiency",
+    "Four or more new ear infections within one year"
+   ],
+   "a": 4,
+   "e": "Correct: E. The commonly used warning signs differ for children and adults. Four or more new ear infections within one year is a pediatric threshold, whereas two or more new ear infections within one year is used as an adult warning sign. The patient's age must therefore be considered when applying these screening criteria.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Allergy",
+   "p": "Ava is a 12-year-old girl. She has a known diagnosis of allergic rhinitis sensitized to tree pollen, grass pollen and cat. The family recently got a cat 10 months ago. For the past 3 months, Ava has been having cough with activity and in the middle of the night. Sometimes she can also have wheeze. What is the most likely cause for her new respiratory symptoms?",
+   "o": [
+    "Cat allergen in the home has triggered asthma symptoms",
+    "She has developed new onset asthma",
+    "She has a viral infection",
+    "She has a habit cough from stress at school",
+    "She has acid reflux"
+   ],
+   "a": 0,
+   "e": "Correct: A. Asthma is commonly associated with patient with environmental allergies (40%). Cat is a persistent allergen trigger and her symptoms started since the cat has been in the home. It is not uncommon for respiratory symptoms to start a few months after the cat comes into the home.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Antifungals",
+   "p": "What is the mechanism of action of Fluconazole?",
+   "o": [
+    "It binds directly to ergosterol and forms pores in the fungal cell membrane.",
+    "It inhibits beta-1,3-D-glucan synthase and disrupts the fungal cell wall.",
+    "It inhibits fungal 14-alpha-demethylase and reduces ergosterol synthesis.",
+    "It inhibits squalene epoxidase and causes toxic squalene accumulation.",
+    "It disrupts fungal microtubules and inhibits mitosis."
+   ],
+   "a": 2,
+   "e": "Correct: C. Fluconazole is an azole antifungal that inhibits the fungal cytochrome P450 enzyme 14-alpha-demethylase. This blocks conversion of lanosterol to ergosterol, an essential component of the fungal cell membrane.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Fungi",
+   "p": "Which pair includes two medically important yeasts that commonly cause human disease?",
+   "o": [
+    "Candida and Cryptococcus",
+    "Aspergillus and Mucor",
+    "Histoplasma and Coccidioides",
+    "Microsporum and Trichophyton",
+    "Pneumocystis and Rhizopus"
+   ],
+   "a": 0,
+   "e": "Correct: A. Candida and Cryptococcus are medically important yeasts. Candida species commonly cause mucosal and invasive infections, while Cryptococcus species can cause pulmonary infection and meningitis, particularly in immunocompromised patients.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Allergy",
+   "p": "Jax is a seven-year-old boy who has been having a congested nose and sneezing. Symptoms have been happening daily for the past year. Which is of following is the most likely allergen?",
+   "o": [
+    "Dust mite",
+    "Tree pollen",
+    "Grass pollen",
+    "Horse"
+   ],
+   "a": 0,
+   "e": "Correct: A. The patient has persistent symptoms throughout the entire year. Dust mite is the only persistent allergen trigger listed. Other persistent allergen triggers can be cat or dog if they are in the home.",
+   "explainedBy": "elentra",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

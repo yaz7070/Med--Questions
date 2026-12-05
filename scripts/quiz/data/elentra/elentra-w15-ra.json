@@ -1,0 +1,116 @@
+{
+ "title": "Week 15 Readiness assessment",
+ "context": "Elentra Week 15 readiness assessment, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 4,
+ "week": 15,
+ "set": "Readiness assessment",
+ "elentraExamId": 3083,
+ "questions": [
+  {
+   "c": "Immune tolerance",
+   "p": "Define Immunologic Tolerance",
+   "o": [
+    "An exaggerated immune response to a harmless antigen",
+    "Unresponsiveness of the immune system to an antigen that normally can elicit an immune response",
+    "Loss of all immune function after chemotherapy",
+    "Antibody production without T-cell help"
+   ],
+   "a": 1,
+   "e": "Correct: B. Elentra's short-answer key: A state of unresponsiveness of the immune system to an antigen that normally has the capacity to elicit an immune response\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "explainedBy": "elentra",
+   "format": "converted-short-answer",
+   "l": []
+  },
+  {
+   "c": "Immune tolerance",
+   "p": "Name 2 types of immunologic tolerance:",
+   "o": [
+    "Active and passive",
+    "Innate and adaptive",
+    "Central and peripheral",
+    "Humoral and cellular"
+   ],
+   "a": 2,
+   "e": "Correct: C. Elentra's short-answer key: i. Central Tolerance, ii. Peripheral Tolerance\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "explainedBy": "elentra",
+   "format": "converted-short-answer",
+   "l": []
+  },
+  {
+   "c": "Secondary immunodeficiency",
+   "p": "Name 2 categories of secondary immunodeficiency:",
+   "o": [
+    "Immunosuppression (transplant, chemotherapy) and infection (HIV, CMV), plus splenectomy",
+    "X-linked agammaglobulinemia and DiGeorge syndrome",
+    "Severe combined immunodeficiency and chronic granulomatous disease",
+    "Allergic rhinitis and asthma"
+   ],
+   "a": 0,
+   "e": "Correct: A. Elentra's short-answer key: a. Immunosuppression – Transplant, Chemotherapy, b. Infection – HIV, CMV, c. Splenectomy\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "explainedBy": "elentra",
+   "format": "converted-short-answer",
+   "l": []
+  },
+  {
+   "c": "Antifungals",
+   "p": "What is the mechanism of action of Fluconazole?",
+   "o": [
+    "Binds ergosterol and forms membrane pores",
+    "Inhibits 14-α-demethylase (a cytochrome P450 enzyme), blocking conversion of lanosterol to ergosterol",
+    "Inhibits β-1,3-D-glucan synthase",
+    "Inhibits fungal DNA synthesis"
+   ],
+   "a": 1,
+   "e": "Correct: B. Elentra's short-answer key: Inhibits Ergosterol synthesis (It blocks 14- demethylase, a cytochrome P-450 enzyme, which converts lanosterol to ergosterol). This inhibits cell wall synthesis\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "explainedBy": "elentra",
+   "format": "converted-short-answer",
+   "l": []
+  },
+  {
+   "c": "Anaphylaxis",
+   "p": "Define Anaphylaxis:",
+   "o": [
+    "A delayed T-cell rash appearing days after exposure",
+    "A life-threatening allergic reaction with mast cell and basophil mediator release, causing angioedema, urticaria, hypotension, vomiting and bronchospasm",
+    "A local reaction limited to swelling at a sting site",
+    "A viral exanthem with fever"
+   ],
+   "a": 1,
+   "e": "Correct: B. Elentra's short-answer key: A life-threatening allergic reaction involving the release of mast cells, basophils and a recruitment of immune cells. The common symptoms include angioedema, urticarial rash, hypotension, nausea and vomiting, and bronchospasm\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "explainedBy": "elentra",
+   "format": "converted-short-answer",
+   "l": []
+  },
+  {
+   "c": "Fungi",
+   "p": "What are two important yeasts that cause clinical disease?",
+   "o": [
+    "Aspergillus and Mucor",
+    "Candida and Cryptococcus",
+    "Trichophyton and Microsporum",
+    "Histoplasma and Blastomyces"
+   ],
+   "a": 1,
+   "e": "Correct: B. Elentra's short-answer key: Candida, Cryptococcus\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "explainedBy": "elentra",
+   "format": "converted-short-answer",
+   "l": []
+  },
+  {
+   "c": "Allergy",
+   "p": "Jax is a seven-year-old boy who has been having a congested nose and sneezing. Symptoms have been happening daily for the past year. Which is of following is the most likely allergen?",
+   "o": [
+    "Dust mite",
+    "Tree pollen",
+    "Grass pollen",
+    "Horse"
+   ],
+   "a": 0,
+   "e": "Correct: A. The patient has persistent symptoms throughout the entire year. Dust mite is the only persistent allergen trigger listed. Other persistent allergen triggers can be cat or dog if they are in the home.",
+   "explainedBy": "elentra",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

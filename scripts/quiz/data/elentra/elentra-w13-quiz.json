@@ -1,0 +1,191 @@
+{
+ "title": "Week 13 Quiz",
+ "context": "Elentra Week 13 quiz, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 4,
+ "week": 13,
+ "set": "Quiz",
+ "elentraExamId": 3084,
+ "questions": [
+  {
+   "c": "Blood cultures",
+   "p": "Which organism is most likely to represent contamination when it is isolated from only one of several blood culture sets?",
+   "o": [
+    "Staphylococcus aureus",
+    "Coagulase-negative staphylococci",
+    "Escherichia coli",
+    "Enterococcus species"
+   ],
+   "a": 1,
+   "e": "Correct: B. Coagulase-negative staphylococci are common skin flora and may contaminate a blood culture during collection, especially when only one of several sets is positive. By contrast, S. aureus, E. coli, and Enterococcus species are more often clinically significant when recovered from blood. Interpretation must still consider the patient's symptoms, intravascular devices, and the number and timing of positive cultures.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "T-helper cytokines",
+   "p": "Which cytokine is most strongly associated with a T-helper 2 (Th2), rather than a T-helper 1 (Th1), immune response?",
+   "o": [
+    "Interferon-gamma",
+    "Interleukin-4",
+    "Lymphotoxin",
+    "Interleukin-2",
+    "Interleukin-12"
+   ],
+   "a": 1,
+   "e": "Correct: B. Interleukin-4 promotes Th2 differentiation and supports antibody-mediated responses. Interferon-gamma, interleukin-2, and lymphotoxin are associated with Th1 activity. Interleukin-12 is produced mainly by antigen-presenting cells and promotes differentiation toward a Th1 response.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Antigen presentation",
+   "p": "A student has a prolonged cough and low-grade fever, and Mycoplasma pneumoniae is suspected. After bacterial proteins are ingested by a macrophage, which pathway is primarily used to present these antigens to T cells?",
+   "o": [
+    "HLA class II molecules",
+    "HLA class I molecules",
+    "Cytosolic proteases",
+    "The endoplasmic reticulum",
+    "TAP transporters"
+   ],
+   "a": 0,
+   "e": "Correct: A. Extracellular antigens taken up by phagocytosis are processed in endosomal or lysosomal compartments and are presented on HLA class II molecules to CD4-positive T cells. HLA class I presentation typically involves cytosolic proteins processed by proteasomes and transported into the endoplasmic reticulum by TAP.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Pharyngitis",
+   "p": "Which statement about acute pharyngitis is correct?",
+   "o": [
+    "Most cases of acute pharyngitis are caused by viruses.",
+    "Streptococcus pyogenes pharyngitis can lead to acute rheumatic fever.",
+    "Timely antibiotic treatment of S. pyogenes pharyngitis can prevent acute rheumatic fever.",
+    "A throat culture can be used to confirm S. pyogenes pharyngitis.",
+    "All of the above are correct."
+   ],
+   "a": 4,
+   "e": "Correct: E. Viruses cause most episodes of acute pharyngitis. Group A streptococcal pharyngitis can be followed by acute rheumatic fever, and timely antibiotic therapy reduces this risk. Throat culture is a standard laboratory method for confirming S. pyogenes, although rapid antigen tests and nucleic acid amplification tests may also be used depending on local practice.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Gram-negative rods",
+   "p": "A hospitalized patient develops severe pneumonia and sepsis. The predominant organism in the sputum is a motile, non-fermenting, oxidase-positive Gram-negative rod that produces the blue-green pigment pyocyanin and has a grape-like odor. Which organism is most likely?",
+   "o": [
+    "Escherichia coli",
+    "Yersinia pestis",
+    "Salmonella enterica serovar Typhi",
+    "Shigella flexneri",
+    "Pseudomonas aeruginosa"
+   ],
+   "a": 4,
+   "e": "Correct: E. Pseudomonas aeruginosa is a motile, oxidase-positive, non-fermenting Gram-negative rod. Pyocyanin production, a grape-like odor, hospital-associated infection, and substantial intrinsic or acquired antimicrobial resistance are classic clues.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "T-cell co-stimulation",
+   "p": "Which cellular effect is promoted by co-stimulation during T-cell activation?",
+   "o": [
+    "Enhanced loading of antigen onto MHC class II molecules",
+    "Induction of T-cell anergy",
+    "Upregulation of pro-survival proteins such as Bcl-xL",
+    "Inhibition of interleukin-2 gene transcription",
+    "Reduced glucose uptake and cellular metabolism"
+   ],
+   "a": 2,
+   "e": "Correct: C. Co-stimulatory signaling, such as CD28 binding to B7 molecules, supports T-cell survival, interleukin-2 production, proliferation, and increased cellular metabolism. Inadequate co-stimulation can instead result in anergy.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "UTI and STI testing",
+   "p": "A 52-year-old woman presents with three days of dysuria, urinary frequency, and urgency. She has no fever or flank pain and reports a new sexual partner. Which combination of investigations would evaluate both cystitis and possible sexually transmitted urethritis?",
+   "o": [
+    "Urinalysis only",
+    "Urine culture and antimicrobial susceptibility testing only",
+    "Nucleic acid amplification testing for Neisseria gonorrhoeae and Chlamydia trachomatis only",
+    "Urinalysis, urine culture, and nucleic acid amplification testing",
+    "No investigations; treat empirically for cystitis"
+   ],
+   "a": 3,
+   "e": "Correct: D. Urinalysis can support a diagnosis of cystitis, and urine culture can identify the organism and its antimicrobial susceptibility pattern. Because a new sexual partner raises the possibility of urethritis, nucleic acid amplification testing for N. gonorrhoeae and C. trachomatis should also be considered. In routine practice, urine culture is not required for every uncomplicated cystitis case, so testing should be adapted to the clinical context and local guidelines.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Innate immunity",
+   "p": "Which substance is least likely to be recognized directly as a conserved pathogen-associated molecular pattern by an innate immune pattern-recognition receptor?",
+   "o": [
+    "Fungal mannans",
+    "Bacterial LPS/lipopolysaccharide",
+    "Viral RNA",
+    "Pertussis toxin",
+    "Peptidoglycan"
+   ],
+   "a": 3,
+   "e": "Correct: D. Pattern-recognition receptors detect conserved microbial structures such as mannans, lipopolysaccharide, viral nucleic acids, and peptidoglycan. Pertussis toxin is a secreted virulence protein rather than one of the classic conserved structural patterns recognized by these receptors.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Staphylococci",
+   "p": "The coagulase test is most useful for differentiating which two organisms?",
+   "o": [
+    "Streptococcus pneumoniae from Staphylococcus aureus",
+    "Staphylococcus aureus from Staphylococcus epidermidis",
+    "Streptococcus pyogenes from Enterococcus faecalis",
+    "Staphylococcus aureus from Neisseria gonorrhoeae",
+    "Staphylococcus epidermidis from Streptococcus pyogenes"
+   ],
+   "a": 1,
+   "e": "Correct: B. Staphylococcus aureus is typically coagulase positive, whereas Staphylococcus epidermidis and most other coagulase-negative staphylococci are coagulase negative. The test is therefore used after identifying a Gram-positive, catalase-positive coccus as a staphylococcus.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Thermoregulation",
+   "p": "Which statement about the homeostatic control of body temperature is correct?",
+   "o": [
+    "Thermoreceptors, sweat glands, and skeletal muscle cells are all effectors in the temperature-control pathway.",
+    "Increased metabolism of brown adipose tissue is a response to heat exposure.",
+    "The hypothalamus integrates temperature signals from peripheral and central thermoreceptors.",
+    "Cutaneous arterioles sense temperature changes and then initiate vasoconstriction or vasodilation."
+   ],
+   "a": 2,
+   "e": "Correct: C. Thermoreceptors are sensors, whereas sweat glands, skeletal muscles, and cutaneous blood vessels act as effectors. Brown adipose tissue generates heat in response to cold, not heat. The hypothalamus serves as the integrating control centre and coordinates responses such as sweating, shivering, vasodilation, and vasoconstriction.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Diagnostic methods",
+   "p": "A patient with cough and fever has a nasopharyngeal swab tested for COVID-19. The report states that SARS-CoV-2 RNA was detected by real-time PCR. What type of diagnostic test is this?",
+   "o": [
+    "Molecular test",
+    "Antigen-detection test",
+    "Serologic test",
+    "None of the above"
+   ],
+   "a": 0,
+   "e": "Correct: A. Real-time reverse-transcription PCR detects viral RNA, so it is a molecular test. Antigen tests detect viral proteins, whereas serologic tests detect antibodies produced by the patient.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Gram stain",
+   "p": "Which description best matches the organisms shown in this Gram stain?",
+   "o": [
+    "Gram-positive cocci in chains",
+    "Gram-positive bacilli",
+    "Gram-positive cocci in clusters",
+    "Gram-negative cocci"
+   ],
+   "a": 2,
+   "e": "Correct: C. The organisms retain the purple crystal-violet stain, indicating that they are Gram positive. Their spherical shape and grape-like clustered arrangement are characteristic of staphylococci.",
+   "explainedBy": "elentra",
+   "l": [],
+   "img": [
+    "../elentra/elentra-w13-quiz-q12.jpg"
+   ]
+  }
+ ],
+ "objectives": {}
+}
