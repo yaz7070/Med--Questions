@@ -152,6 +152,11 @@ h2.ph{font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:-
 .opt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .opt:disabled{cursor:default}
 .opt .k{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:6px;background:var(--soft);color:var(--accent);font-family:var(--display);font-weight:700;font-size:14px}
+.opt.sel{border-color:var(--accent);background:var(--soft)}
+.opt.sel .k{background:var(--accent);color:var(--paper)}
+.imgs{display:flex;flex-wrap:wrap;gap:10px}
+.imgs img{max-width:100%;max-height:460px;border-radius:10px;border:1px solid var(--line);background:#fff}
+.lk.multi{width:auto;padding:0 8px;border-radius:11px}
 .opt.right{border-color:var(--ok);background:var(--okw)}
 .opt.right .k{background:var(--ok);color:var(--paper)}
 .opt.wrong{border-color:var(--bad);background:var(--badw)}
@@ -234,7 +239,12 @@ td:last-child,th:last-child{text-align:right;white-space:nowrap;padding-left:12p
 
 <script>
 const ROOT = "../../";                       // this page is served at static/pages/bank.html
-const L = "ABCDE";
+const L = "ABCDEFGHIJK";
+/* Select-all questions (some Elentra items) list every right option in "a". */
+const multi = q => Array.isArray(q.a);
+const keyOf = q => multi(q) ? q.a : [q.a];
+function right(q, pick){ if(pick===null||pick===undefined) return false; const k=keyOf(q), p=Array.isArray(pick)?pick:[pick]; return p.length===k.length && k.every(x=>p.includes(x)); }
+const imgs = list => (list&&list.length) ? `<div class="imgs">${list.map(src=>`<img src="${esc(src)}" alt="Image for this question" loading="lazy">`).join("")}</div>` : "";
 const ANKI_KEY = "differential-anki", OFF_KEY = "differential-offcontent";
 const PREF_KEY = "differential-bank-prefs", SES_KEY = "differential-bank-session";
 const $ = s => document.querySelector(s);
@@ -257,16 +267,19 @@ async function boot(){
     BYID[x.id] = x; return x;
   });
   prefs = Object.assign({src:{nexus:true, elentra:true}, weeks:[], status:"all", count:20, order:"random"}, get(PREF_KEY)||{});
-  // A link can preselect one week (#w9) or one block (#b3), or reopen the current session (#resume).
-  const h = location.hash.slice(1), m = h.match(/^([wb])(\d+)$/);
-  if(m && m[1]==="w" && D.weeks[m[2]]) prefs.weeks = [+m[2]];
-  else if(m && m[1]==="b") prefs.weeks = Object.keys(D.weeks).map(Number).filter(w=>WEEK_BLOCK(w)===+m[2]);
   if(!prefs.weeks.length) prefs.weeks = Object.keys(D.weeks).map(Number);
   ses = get(SES_KEY);
   if(ses && (!Array.isArray(ses.ids) || !ses.ids.every(id=>BYID[id]))) ses = null;
   refreshFlags();
-  if(ses && !ses.done && h==="resume") view="ses";
-  if(h) history.replaceState(null, "", location.pathname);
+  applyHash();
+  addEventListener("hashchange", applyHash);
+}
+/* A link can preselect one week (#w9) or one block (#b3), or reopen the current session (#resume). */
+function applyHash(){
+  const h = location.hash.slice(1), m = h.match(/^([wb])(\d+)$/);
+  if(m && m[1]==="w" && D.weeks[m[2]]){ prefs.weeks = [+m[2]]; view="build"; }
+  else if(m && m[1]==="b"){ prefs.weeks = Object.keys(D.weeks).map(Number).filter(w=>WEEK_BLOCK(w)===+m[2]); view="build"; }
+  else if(h==="resume" && ses && !ses.done) view="ses";
   render();
 }
 
@@ -276,7 +289,7 @@ function setData(slug){ if(!(slug in cache)) cache[slug] = get("differential-"+s
 function state(q){
   const d = setData(q.set.slug), r = d && d.answers && d.answers["q"+q.n];
   if(!r || r.pick===null || r.pick===undefined) return "new";
-  return r.pick===q.a ? "ok" : "bad";
+  return right(q, r.pick) ? "ok" : "bad";
 }
 function flags(){ const d=get(ANKI_KEY); return d && Array.isArray(d.cards) ? d.cards : []; }
 function flagSet(){ return new Set(flags().map(c=>c.id)); }
@@ -288,8 +301,8 @@ function record(q, pick){
   d.answers = d.answers || {};
   const old = d.answers["q"+q.n] || {};
   const tries = Array.isArray(old.tries) ? old.tries : [];
-  if(pick!==null) tries.push({pick, ok:pick===q.a, at:new Date().toISOString()});
-  d.answers["q"+q.n] = {pick, ok:pick!==null && pick===q.a, l:q.l, tries:tries.slice(-10), strikes:[]};
+  if(pick!==null) tries.push({pick, ok:right(q,pick), at:new Date().toISOString()});
+  d.answers["q"+q.n] = {pick, ok:right(q,pick), l:q.l, tries:tries.slice(-10), strikes:[]};
   let a=0, c=0; for(const k in d.answers){ const r=d.answers[k]; if(r && r.pick!==null && r.pick!==undefined){ a++; if(r.ok) c++; } }
   Object.assign(d, {total:q.set.n, answered:a, score:c, updatedAt:new Date().toISOString()});
   put(key, d); cache[q.set.slug] = d;
@@ -425,7 +438,7 @@ function newSession(ids, label){
 function sq(){ return BYID[ses.ids[ses.cur]]; }
 function picked(id){ const p=ses.picks[id]; return p===undefined ? null : p; }
 function answeredN(){ return ses.ids.filter(id=>picked(id)!==null).length; }
-function scoreN(){ return ses.ids.filter(id=>picked(id)===BYID[id].a).length; }
+function scoreN(){ return ses.ids.filter(id=>right(BYID[id], picked(id))).length; }
 function saveSes(){ ses.u=new Date().toISOString(); put(SES_KEY, ses); }
 
 function renderSesHead(){
@@ -436,15 +449,15 @@ function renderSesHead(){
     <div class="stats"><span>Question <b>${ses.results?"–":ses.cur+1}</b> of <b>${N}</b></span><span>Answered <b>${a}</b></span><span>Score <b>${scoreN()} / ${a}</b></span></div>
     <div class="bar" aria-hidden="true"><span style="width:${100*a/N}%"></span></div>
     <details class="map" ${N<=80?"open":""}><summary>Question map</summary><div class="ticks">${ses.ids.map((id,i)=>{
-      const p=picked(id), st=p===null?"":p===BYID[id].a?"ok":"bad";
+      const p=picked(id), st=p===null?"":right(BYID[id],p)?"ok":"bad";
       return `<button class="tick ${st} ${!ses.results&&i===ses.cur?"cur":""}" data-i="${i}" aria-label="Question ${i+1}"></button>`; }).join("")}</div></details>
   </div>`;
 }
 function fmtLine(t){
   let m;
-  if((m=t.match(/^Correct:\s*([A-E])\.?\s*(.*)$/)) || (m=t.match(/^([A-E]) is correct\.?\s*(.*)$/)))
-    return `<p class="why"><span class="lk ok">${m[1]}</span><span>${esc(m[2])}</span></p>`;
-  if((m=t.match(/^([A-E]):\s*(.*)$/))) return `<p class="alt"><span class="lk">${m[1]}</span><span>${esc(m[2])}</span></p>`;
+  if((m=t.match(/^Correct:\s*([A-K](?:(?:, | and )[A-K])*)\.?\s*(.*)$/)) || (m=t.match(/^([A-K]) is correct\.?\s*(.*)$/)))
+    return `<p class="why"><span class="lk ok ${m[1].length>1?"multi":""}">${m[1]}</span><span>${esc(m[2])}</span></p>`;
+  if((m=t.match(/^([A-K]):\s*(.*)$/))) return `<p class="alt"><span class="lk">${m[1]}</span><span>${esc(m[2])}</span></p>`;
   if((m=t.match(/^(Takeaway|High yield|High-yield|Key point|Clues|Red herring):\s*(.*)$/i))) return `<p class="take"><b>${esc(m[1])}.</b> ${esc(m[2])}</p>`;
   return `<p>${esc(t)}</p>`;
 }
@@ -453,25 +466,26 @@ function renderSes(){
   const q = sq(), a = picked(q.id), done = a!==null, st = ses.strikes[q.id]||[], N = ses.ids.length, last = ses.cur===N-1;
   document.documentElement.dataset.b = q.b;
   const opts = q.o.map((o,i)=>{
-    let c=""; if(done){ if(i===q.a) c="right"; else if(i===a) c="wrong"; }
+    const pk = Array.isArray(a) ? a : [a], dr = (ses.draft&&ses.draft[q.id])||[];
+    let c=""; if(done){ if(keyOf(q).includes(i)) c="right"; else if(pk.includes(i)) c="wrong"; } else if(dr.includes(i)) c="sel";
     const struck = !done && st.includes(i);
     const sb = done ? "" : `<button class="strike" data-s="${i}" aria-pressed="${struck}" aria-label="${struck?"Restore":"Strike out"} option ${L[i]}" title="${struck?"Restore":"Strike out"} option">${struck?"↺":"✕"}</button>`;
     return `<div class="optrow ${struck?"struck":""}"><button class="opt ${c}" data-i="${i}" ${done?"disabled":""}><span class="k">${L[i]}</span><span>${esc(o)}</span></button>${sb}</div>`;
   }).join("");
   let fb = "";
   if(done){
-    const ok=a===q.a;
+    const ok=right(q,a);
     const objs=(q.l||[]).map(id=>`<div class="obj"><b>Objective ${esc(id)}</b> ${esc(D.objectives[id]||"")}</div>`).join("");
-    const xby = q.src==="elentra" && q.x==="nexus" ? `<p class="xby">Question from Elentra. Explanation written for Nexus from Nicole's Notes.</p>` : "";
-    fb = `<div class="fb" role="status"><div class="verdict ${ok?"ok":"bad"}">${ok?"Correct.":"Incorrect. The answer is "+L[q.a]+"."}</div>${q.e.split("\n").map(fmtLine).join("")}${objs}${xby}<div class="fbtools"><button class="btn ghost" id="redo">Reset and redo this question</button></div></div>`;
+    const xby = q.src==="elentra" && q.x==="nexus" ? `<p class="xby">Explanation written by Nexus</p>` : "";
+    fb = `<div class="fb" role="status"><div class="verdict ${ok?"ok":"bad"}">${ok?"Correct.":"Incorrect. The answer is "+keyOf(q).map(i=>L[i]).join(", ")+"."}</div>${q.e.split("\n").map(fmtLine).join("")}${imgs(q.eimg)}${objs}${xby}<div class="fbtools"><button class="btn ghost" id="redo">Reset and redo this question</button></div></div>`;
   }
   const srcTag = q.src==="elentra" ? `<span class="tag src el">${esc(q.set.label)}</span>` : `<span class="tag src">Nexus</span>`;
   $("#app").className = "wrap narrow";
   $("#app").innerHTML = renderSesHead() + `<article class="card">
     <div class="chead"><span class="tags"><span class="tag">Week ${q.w} &middot; ${esc(q.c)}</span>${srcTag}</span><span class="chead-r">${ankiButton(q)}<span class="qn">${ses.cur+1} of ${N}</span></span></div>
-    <p class="stem">${esc(q.p)}</p>
-    ${done?"":`<div class="hint">Tap ✕ to strike out an option. Keys A to E pick an answer.</div>`}
-    <div class="opts">${opts}</div>
+    <p class="stem">${esc(q.p)}</p>${imgs(q.img)}
+    ${done?"":multi(q)?`<div class="hint">Select all that apply, then check your answer.</div>`:`<div class="hint">Tap ✕ to strike out an option. Letter keys pick an answer.</div>`}
+    <div class="opts">${opts}</div>${!done && multi(q) ? `<div><button class="btn" id="check" ${((ses.draft&&ses.draft[q.id])||[]).length?"":"disabled"}>Check answer</button></div>` : ""}
     <div class="offrow">${offButton(q)}</div>${fb}
     <div class="nav"><button class="btn ghost" id="prev" ${ses.cur===0?"disabled":""}>Previous</button>
     <button class="btn" id="next" ${done?"":"disabled"}>${last?"See results":"Next"}</button></div>
@@ -482,6 +496,7 @@ function renderSes(){
     b.oncontextmenu=e=>{ if(done) return; e.preventDefault(); strike(+b.dataset.i); };
   });
   document.querySelectorAll(".strike").forEach(b=>b.onclick=()=>strike(+b.dataset.s));
+  const ck=$("#check"); if(ck) ck.onclick=()=>submit(q, ses.draft[q.id].slice().sort((x,y)=>x-y));
   $("#anki").onclick=()=>{ flagToggle(q); renderSes(); };
   $("#off").onclick=()=>{ offToggle(q); renderSes(); };
   const r=$("#redo"); if(r) r.onclick=()=>{ ses.picks[q.id]=null; saveSes(); record(q,null); renderSes(); };
@@ -496,18 +511,23 @@ function wireHead(){
 function go(i){ ses.cur=Math.max(0,Math.min(ses.ids.length-1,i)); saveSes(); renderSes(); scrollTo({top:0}); }
 function choose(i){
   const q=sq(); if(picked(q.id)!==null) return;
-  ses.picks[q.id]=i; if(!(q.id in ses.firstTry)) ses.firstTry[q.id]=i===q.a; delete ses.strikes[q.id];
-  saveSes(); record(q,i); renderSes();
+  if(multi(q)){ ses.draft=ses.draft||{}; const d=ses.draft[q.id]=ses.draft[q.id]||[], k=d.indexOf(i); if(k<0) d.push(i); else d.splice(k,1); saveSes(); return renderSes(); }
+  submit(q, i);
+}
+function submit(q, pick){
+  if(picked(q.id)!==null) return;
+  ses.picks[q.id]=pick; if(!(q.id in ses.firstTry)) ses.firstTry[q.id]=right(q,pick); delete ses.strikes[q.id]; if(ses.draft) delete ses.draft[q.id];
+  saveSes(); record(q,pick); renderSes();
 }
 function strike(i){ const q=sq(), s=ses.strikes[q.id]=ses.strikes[q.id]||[], k=s.indexOf(i); if(k<0) s.push(i); else s.splice(k,1); saveSes(); renderSes(); }
 
 function renderResults(){
   document.documentElement.removeAttribute("data-b");
   const ids=ses.ids, N=ids.length, s=scoreN(), a=answeredN();
-  const group = key => { const g={}; ids.forEach(id=>{ const q=BYID[id], k=key(q); g[k]=g[k]||{r:0,t:0,b:q.b}; g[k].t++; if(picked(id)===q.a) g[k].r++; }); return g; };
+  const group = key => { const g={}; ids.forEach(id=>{ const q=BYID[id], k=key(q); g[k]=g[k]||{r:0,t:0,b:q.b}; g[k].t++; if(right(q,picked(id))) g[k].r++; }); return g; };
   const byW = group(q=>q.w), byS = group(q=>q.src==="elentra"?q.set.label:"Nexus");
   const rows = (g, lab) => Object.entries(g).sort((x,y)=>isNaN(x[0])?x[0].localeCompare(y[0]):x[0]-y[0]).map(([k,v])=>`<tr data-b="${v.b}"><td>${esc(lab(k))}<span class="meter"><i style="width:${Math.round(100*v.r/v.t)}%"></i></span></td><td>${v.r} / ${v.t}</td></tr>`).join("");
-  const missed = ids.filter(id=>{ const p=picked(id); return (p!==null && p!==BYID[id].a) || ses.firstTry[id]===false; });
+  const missed = ids.filter(id=>{ const p=picked(id); return (p!==null && !right(BYID[id],p)) || ses.firstTry[id]===false; });
   const objs = {};
   missed.forEach(id=>(BYID[id].l||[]).forEach(o=>{ const w=BYID[id].w; objs[w]=objs[w]||new Set(); objs[w].add(o); }));
   const objHtml = Object.keys(objs).length ? Object.keys(objs).sort((x,y)=>x-y).map(w=>`<h3>Week ${w}: ${esc(D.weeks[w]||"")}</h3><ul class="miss">${[...objs[w]].map(o=>`<li><code>${esc(o)}</code>${esc(D.objectives[o]||"")}</li>`).join("")}</ul>`).join("") : "<p>No missed objectives.</p>";
@@ -532,7 +552,7 @@ function renderResults(){
 
 /* ---------- flags and reports (shared with the Flagged tab) ---------- */
 function card(q){
-  return {id:q.id, slug:q.set.slug, set:q.src==="elentra"?q.set.title:q.set.title, b:q.b, w:q.w, src:q.src, href:q.set.href, n:q.n, c:q.c, p:q.p, o:q.o, a:q.a, e:q.e, l:q.l, obj:(q.l||[]).map(x=>D.objectives[x]||"")};
+  return {id:q.id, slug:q.set.slug, set:q.src==="elentra"?q.set.title:q.set.title, b:q.b, w:q.w, src:q.src, href:q.set.href, n:q.n, c:q.c, p:q.p, o:q.o, a:q.a, e:q.e, l:q.l, img:q.img, eimg:q.eimg, obj:(q.l||[]).map(x=>D.objectives[x]||"")};
 }
 function ankiButton(q){ const s=flagSet().has(q.id); return `<button class="ankibtn" id="anki" aria-pressed="${s}" title="${s?"Remove the flag":"Flag this question for review"}">${s?"Flagged":"Flag"}</button>`; }
 function flagToggle(q){
@@ -544,7 +564,7 @@ function flagToggle(q){
 function refreshFlags(){
   const cs=flags(); let changed=false;
   cs.forEach(c=>{ const q=BYID[c.id]; if(!q) return; const f=card(q);
-    for(const k of ["set","b","w","src","href","c","p","o","a","e","l","obj"]) if(JSON.stringify(c[k])!==JSON.stringify(f[k])){ c[k]=f[k]; changed=true; } });
+    for(const k of ["set","b","w","src","href","c","p","o","a","e","l","img","eimg","obj"]) if(JSON.stringify(c[k])!==JSON.stringify(f[k])){ c[k]=f[k]; changed=true; } });
   if(changed) put(ANKI_KEY,{v:1,cards:cs});
 }
 function offAll(){ const d=get(OFF_KEY); return d && Array.isArray(d.items) ? d.items : []; }
@@ -552,16 +572,17 @@ function offButton(q){ const s=offAll().some(x=>x.id===q.id); return `<button cl
 function offToggle(q){
   let it=offAll();
   if(it.some(x=>x.id===q.id)) it=it.filter(x=>x.id!==q.id);
-  else it.push({id:q.id, slug:q.set.slug, set:q.set.title, b:q.b, href:q.set.href, n:q.n, c:q.c, p:q.p, key:q.o[q.a], at:new Date().toISOString()});
+  else it.push({id:q.id, slug:q.set.slug, set:q.set.title, b:q.b, href:q.set.href, n:q.n, c:q.c, p:q.p, key:keyOf(q).map(i=>q.o[i]).join(" + "), at:new Date().toISOString()});
   put(OFF_KEY,{v:1,items:it});
 }
 
 /* ---------- keys ---------- */
 addEventListener("keydown", e=>{
   if(view!=="ses" || !ses || ses.results || e.metaKey || e.ctrlKey || e.altKey || /INPUT|TEXTAREA/.test(e.target.tagName)) return;
-  const q=sq(), k=e.key.toUpperCase(), i=L.indexOf(k);
-  if(i>=0 && i<q.o.length && k.length===1){ choose(i); e.preventDefault(); }
-  else if(/^[1-5]$/.test(e.key) && +e.key<=q.o.length){ choose(+e.key-1); e.preventDefault(); }
+  const q=sq(), k=e.key.toUpperCase(), i=k.length===1 ? L.indexOf(k) : -1;
+  if(i>=0 && i<q.o.length){ choose(i); e.preventDefault(); }
+  else if(/^[1-9]$/.test(e.key) && +e.key<=q.o.length){ choose(+e.key-1); e.preventDefault(); }
+  else if(e.key==="Enter" && multi(q) && $("#check") && !$("#check").disabled){ $("#check").click(); e.preventDefault(); }
   else if(e.key==="ArrowRight" && picked(q.id)!==null){ $("#next").click(); }
   else if(e.key==="ArrowLeft" && ses.cur>0){ go(ses.cur-1); }
 });

@@ -49,7 +49,8 @@ def build(path):
 def check(d, name):
     for n, q in enumerate(d["questions"], 1):
         assert {"c", "p", "o", "a", "e", "l"} <= q.keys(), f"{name} q{n} missing fields"
-        assert 0 <= q["a"] < len(q["o"]), f"{name} q{n} bad answer index"
+        keys = q["a"] if isinstance(q["a"], list) else [q["a"]]  # select-all questions list every right option
+        assert keys and all(0 <= k < len(q["o"]) for k in keys), f"{name} q{n} bad answer index"
 
 
 def build_bank():
@@ -71,6 +72,9 @@ def build_bank():
                 row["w"] = qw
             if q.get("explainedBy"):
                 row["x"] = q["explainedBy"]
+            for k in ("img", "eimg"):  # image paths, relative to static/pages
+                if q.get(k):
+                    row[k] = q[k]
             qs.append(row)
 
     for b, slug, title, _a, _u, kind, _blurb in ITEMS:
@@ -82,6 +86,7 @@ def build_bank():
         d = json.loads(f.read_text())
         w = int(d["week"])
         label = "Elentra " + (d.get("set") or "quiz").lower()
+        d = dict(d, title="Elentra " + d["title"])
         add(f.stem, d, "elentra", label, int(d.get("block", WEEK_BLOCK[w])), w, f"question-bank/#w{w}")
     data = {"blocks": {b: v[0] for b, v in BLOCKS.items()}, "weeks": WEEKS,
             "sets": sets, "questions": qs, "objectives": obj}

@@ -115,6 +115,9 @@ details[open] .s{display:block;-webkit-line-clamp:unset;color:var(--ink);white-s
 .ropt:hover:not(:disabled){border-color:var(--accent)}
 .ropt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .ropt:disabled{cursor:default}
+.lk.multi{width:auto;padding:0 8px;border-radius:11px}
+.ropt.sel{border-color:var(--accent);background:var(--soft)}
+.imgs{display:flex;flex-wrap:wrap;gap:10px}.imgs img{max-width:100%;max-height:420px;border-radius:8px;border:1px solid var(--line);background:#fff}
 .ropt.right{border-color:var(--ok);background:var(--okw)}
 .ropt.right .k{background:var(--ok);color:var(--paper)}
 .ropt.wrong{border-color:var(--bad);background:var(--badw)}
@@ -156,7 +159,12 @@ details[open] .s{display:block;-webkit-line-clamp:unset;color:var(--ink);white-s
 <script>
 const KEY = "differential-anki";
 const ROOT = "../../";            // this page is served at static/pages/flagged.html
-const L = "ABCDE";
+const L = "ABCDEFGHIJK";
+/* Select-all questions (Elentra) store the key as a list of indexes. */
+const keyOf = c => Array.isArray(c.a) ? c.a : [c.a];
+const isMulti = c => Array.isArray(c.a);
+function isRight(c, pick){ if(pick===undefined||pick===null) return false; const k=keyOf(c), p=Array.isArray(pick)?pick:[pick]; return p.length===k.length && k.every(x=>p.includes(x)); }
+const imgs = (list, cls) => (list&&list.length) ? `<div class="${cls||"imgs"}">${list.map(src=>`<img src="${esc(src)}" alt="Image for this question" loading="lazy">`).join("")}</div>` : "";
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
@@ -178,17 +186,17 @@ function lastLabel(c){
 
 function fmtLine(t){
   let m;
-  if((m=t.match(/^Correct:\s*([A-E])\.?\s*(.*)$/))) return `<p class="why"><span class="lk ok">${m[1]}</span><span>${esc(m[2])}</span></p>`;
-  if((m=t.match(/^([A-E]):\s*(.*)$/))) return `<p class="alt"><span class="lk">${m[1]}</span><span>${esc(m[2])}</span></p>`;
+  if((m=t.match(/^Correct:\s*([A-K](?:(?:, | and )[A-K])*)\.?\s*(.*)$/))) return `<p class="why"><span class="lk ok ${m[1].length>1?"multi":""}">${m[1]}</span><span>${esc(m[2])}</span></p>`;
+  if((m=t.match(/^([A-K]):\s*(.*)$/))) return `<p class="alt"><span class="lk">${m[1]}</span><span>${esc(m[2])}</span></p>`;
   if((m=t.match(/^(Takeaway|High yield|High-yield|Key point|Clues):\s*(.*)$/i))) return `<p class="take"><b>${esc(m[1])}.</b> ${esc(m[2])}</p>`;
   return `<p>${esc(t)}</p>`;
 }
 function optsHtml(c, reveal){
-  return `<ol class="olist">${c.o.map((o,i)=>`<li class="${reveal && i===c.a ? "right" : ""}"><span class="k">${L[i]}</span><span>${esc(o)}</span></li>`).join("")}</ol>`;
+  return `<ol class="olist">${c.o.map((o,i)=>`<li class="${reveal && keyOf(c).includes(i) ? "right" : ""}"><span class="k">${L[i]}</span><span>${esc(o)}</span></li>`).join("")}</ol>`;
 }
 function backHtml(c){
   const objs=(c.l||[]).map((id,k)=>`<div class="obj"><b>Objective ${esc(id)}</b> ${esc((c.obj||[])[k]||"")}</div>`).join("");
-  return `<div class="ex">${String(c.e||"").split("\n").map(fmtLine).join("")}${objs}</div>`;
+  return `<div class="ex">${String(c.e||"").split("\n").map(fmtLine).join("")}${imgs(c.eimg)}${objs}</div>`;
 }
 
 /* ---------- header ---------- */
@@ -245,7 +253,7 @@ function renderList(){
 /* ---------- redo: the saved questions as a quiz ---------- */
 function startReview(list){
   if(!list.length) return;
-  review={ids:list.map(c=>c.id), i:0, pick:{}, right:0};
+  review={ids:list.map(c=>c.id), i:0, pick:{}, draft:{}, right:0};
   status(""); render(); scrollTo({top:0});
 }
 function endReview(){ review=null; document.documentElement.removeAttribute("data-b"); render(); scrollTo({top:0}); }
@@ -257,12 +265,15 @@ function renderReview(){
   const pick=review.pick[c.id], done=pick!==undefined, last=review.i===review.ids.length-1;
   $("#main").innerHTML = `<article class="card">
     <div class="chead"><b>${esc(c.set)}, Q${c.n}</b><span>${review.i+1} of ${review.ids.length}</span></div>
-    <p class="stem">${esc(c.p)}</p>
+    <p class="stem">${esc(c.p)}</p>${imgs(c.img)}
+    ${isMulti(c) && !done ? `<p class="help">Select all that apply, then check your answer.</p>` : ""}
     <div class="ropts" role="group" aria-label="Answer options">${c.o.map((o,i)=>{
-      const cls = !done ? "" : i===c.a ? "right" : i===pick ? "wrong" : "";
-      return `<button class="ropt ${cls}" data-i="${i}" ${done?"disabled":""}><span class="k">${L[i]}</span><span>${esc(o)}</span></button>`;
+      const pk = Array.isArray(pick) ? pick : [pick], dr = (review.draft[c.id]||[]);
+      const cls = !done ? (dr.includes(i) ? "sel" : "") : keyOf(c).includes(i) ? "right" : pk.includes(i) ? "wrong" : "";
+      return `<button class="ropt ${cls}" data-i="${i}" ${done?"disabled":""} ${isMulti(c)&&!done?`aria-pressed="${dr.includes(i)}"`:""}><span class="k">${L[i]}</span><span>${esc(o)}</span></button>`;
     }).join("")}</div>
-    ${done ? `<p class="verdict ${pick===c.a?"ok":"bad"}">${pick===c.a ? "Correct." : "Not quite. The answer is "+L[c.a]+"."}</p>${backHtml(c)}` : ""}
+    ${isMulti(c) && !done ? `<div><button class="btn" id="check" ${(review.draft[c.id]||[]).length?"":"disabled"}>Check answer</button></div>` : ""}
+    ${done ? `<p class="verdict ${isRight(c,pick)?"ok":"bad"}">${isRight(c,pick) ? "Correct." : "Not quite. The answer is "+keyOf(c).map(i=>L[i]).join(", ")+"."}</p>${backHtml(c)}` : ""}
     <div class="rowbtns">
       <button class="btn ghost" id="end">End</button>
       <span class="rowbtns">${done ? `<button class="linkbtn" id="rmc">Remove flag</button>` : ""}
@@ -270,24 +281,30 @@ function renderReview(){
     </div>
   </article>`;
   document.querySelectorAll(".ropt").forEach(b=>b.onclick=()=>choose(+b.dataset.i));
+  const ck=$("#check"); if(ck) ck.onclick=()=>submit(c, (review.draft[c.id]||[]).slice().sort((x,y)=>x-y));
   $("#nx").onclick=()=>{ review.i++; renderReview(); scrollTo({top:0}); };
   $("#end").onclick=endReview;
   const rm=$("#rmc"); if(rm) rm.onclick=()=>{
     const k=cards.findIndex(x=>x.id===c.id); if(k<0) return;
-    cards.splice(k,1); save(); review.ids.splice(review.i,1); if(pick===c.a) review.right--;
+    cards.splice(k,1); save(); review.ids.splice(review.i,1); if(isRight(c,pick)) review.right--;
     status(`Removed Q${c.n} of ${esc(c.set)}.`); renderTop(); renderReview();
   };
   if(done) $("#nx").focus();
 }
 function choose(i){
   const c=cards.find(x=>x.id===review.ids[review.i]); if(!c || review.pick[c.id]!==undefined) return;
-  review.pick[c.id]=i; if(i===c.a) review.right++;
-  c.last={ok:i===c.a, at:new Date().toISOString()}; save();
+  if(isMulti(c)){ const d=review.draft[c.id]=review.draft[c.id]||[], k=d.indexOf(i); if(k<0) d.push(i); else d.splice(k,1); return renderReview(); }
+  submit(c, i);
+}
+function submit(c, pick){
+  if(review.pick[c.id]!==undefined) return;
+  review.pick[c.id]=pick; const ok=isRight(c,pick); if(ok) review.right++;
+  c.last={ok, at:new Date().toISOString()}; save();
   renderReview();
 }
 function renderDone(){
   document.documentElement.removeAttribute("data-b");
-  const n=review.ids.length, right=review.ids.filter(id=>{ const c=cards.find(x=>x.id===id); return c && review.pick[id]===c.a; });
+  const n=review.ids.length, right=review.ids.filter(id=>{ const c=cards.find(x=>x.id===id); return c && isRight(c, review.pick[id]); });
   $("#main").innerHTML = `<article class="card"><h2>${right.length} of ${n} right</h2>
     <p>${right.length===n ? "You got every one. Remove the flags if you no longer need them." : "The ones you missed stay marked, so Redo the missed brings them back."}</p>
     <div class="rowbtns"><button class="btn" id="end">Back to list</button>
@@ -300,7 +317,7 @@ function renderDone(){
 }
 addEventListener("keydown", e=>{
   if(!review || e.altKey || e.ctrlKey || e.metaKey) return;
-  const k=e.key.toUpperCase(), idx="ABCDE".indexOf(k)>=0 ? "ABCDE".indexOf(k) : "12345".indexOf(e.key);
+  const k=e.key.toUpperCase(), idx=k.length===1 && L.indexOf(k)>=0 ? L.indexOf(k) : "123456789".indexOf(e.key);
   const b=idx>=0 && document.querySelector(`.ropt[data-i="${idx}"]:not([disabled])`);
   if(b){ e.preventDefault(); b.click(); }
   else if(e.key==="Escape"){ endReview(); }
@@ -316,7 +333,7 @@ function download(list){
   const rows=list.map(c=>{
     const front = `${esc(c.p)}<br><br>${c.o.map((o,i)=>`<b>${L[i]}.</b> ${esc(o)}`).join("<br>")}<br><br><small style="color:#888">${esc(c.set)}, Q${c.n}</small>`;
     const objs=(c.l||[]).map((id,k)=>`<small style="color:#888">Objective ${esc(id)}: ${esc((c.obj||[])[k]||"")}</small>`).join("<br>");
-    const back = `<b>${L[c.a]}. ${esc(c.o[c.a])}</b><br><br>${String(c.e||"").split("\n").map(esc).join("<br>")}${objs?"<br><br>"+objs:""}`;
+    const back = `<b>${keyOf(c).map(i=>L[i]+". "+esc(c.o[i])).join("<br>")}</b><br><br>${String(c.e||"").split("\n").map(esc).join("<br>")}${objs?"<br><br>"+objs:""}`;
     const tags = ["Nexus", "Block"+c.b, tag(c.set), tag(c.c), ...(c.l||[]).map(tag)].filter(Boolean).join(" ");
     return [field(front), field(back), field(tags), field("nexus-"+c.slug+"-"+c.n)].join("\t");
   });

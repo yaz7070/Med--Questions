@@ -401,7 +401,7 @@ for old in ("flowcharts", "progress"):
     fm("Question bank", f'description: "Every Nexus and Elentra question in one bank. Filter by block, week and source."\n')
     + '<iframe class="embed-page bank" src="/static/pages/bank.html" title="Question bank"></iframe>\n\n'
     # A link like /question-bank/#w9 (one week), #b3 (one block) or #resume passes on to the bank.
-    + '<script>(function(){var f=document.querySelector("iframe.embed-page");if(f&&location.hash)f.src=f.getAttribute("src")+location.hash;})();</script>\n'
+    + '<script>(function(){var f=document.querySelector("iframe.embed-page");function go(){if(f&&location.hash)f.src=f.getAttribute("src").split("#")[0]+location.hash;}go();addEventListener("hashchange",go);})();</script>\n'
 )
 
 # ---------- Practice tests page: every test, by block ----------
