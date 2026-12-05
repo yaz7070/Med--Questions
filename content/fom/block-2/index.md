@@ -79,8 +79,6 @@ description: "Weeks 5 to 8. Adult screening, cancer, aging, therapeutics and pre
     }
     each("[data-ring]", el => { const v = sums[el.dataset.ring] || {a: 0, n: 0}, f = v.n ? v.a / v.n : 0; el.setAttribute("stroke-dasharray", (f * el.dataset.len) + " 999"); el.style.opacity = f ? 1 : 0; });
     each("[data-pct]", el => { const v = sums[el.dataset.pct] || {a: 0, n: 0}; el.textContent = (v.n ? Math.round(100 * v.a / v.n) : 0) + "%"; });
-    const ht = document.getElementById("howto");
-    if (ht && sums.all.a && !ht.dataset.seen) { ht.open = false; ht.dataset.seen = 1; }
     const el = document.getElementById("resume");
     if (el && last) { el.hidden = false; el.textContent = "Continue " + last.q.t; el.setAttribute("href", last.q.href || last.q.h); el.dataset.b = last.q.b; const st = document.getElementById("start"); if (st) st.hidden = true; }
   }
