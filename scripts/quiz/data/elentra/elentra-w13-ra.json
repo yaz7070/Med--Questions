@@ -1,0 +1,162 @@
+{
+ "title": "Week 13 Readiness assessment",
+ "context": "Elentra Week 13 readiness assessment, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 4,
+ "week": 13,
+ "set": "Readiness assessment",
+ "elentraExamId": 3081,
+ "questions": [
+  {
+   "c": "UTI organisms",
+   "p": "The most common organisms causing urinary tract infection in an otherwise healthy person are?",
+   "o": [
+    "Streptococcus pneumoniae and Haemophilus influenzae",
+    "E. coli, Klebsiella and Proteus (Gram negative), plus Enterococcus and Staphylococcus saprophyticus (Gram positive)",
+    "Pseudomonas aeruginosa and Candida albicans",
+    "Staphylococcus aureus and Streptococcus pyogenes"
+   ],
+   "a": 1,
+   "e": "Correct: B. Elentra's short-answer key: Gram Negatives: E. coli, Klebsiella, Proteus; Gram positives: Enterococcus, Staphylococcus saprophyticus\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "explainedBy": "elentra",
+   "format": "converted-short-answer",
+   "l": []
+  },
+  {
+   "c": "Fever differential",
+   "p": "Name the broad categories for the differential diagnosis of non-infectious fever?",
+   "o": [
+    "Malignancy, inflammatory/autoimmune, drug/iatrogenic, thrombosis, endocrine, hematoma/hemorrhage",
+    "Bacteria, viruses, fungi and parasites",
+    "Typical bacteria, atypical bacteria and mycobacteria",
+    "Dehydration, anxiety and exercise only"
+   ],
+   "a": 0,
+   "e": "Correct: A. Elentra's short-answer key: Malignancy; Inflammatory/Autoimmune; Drug/Iatrogenic; Thrombosis; Endocrine; Hematoma/Hemorrhage\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "explainedBy": "elentra",
+   "format": "converted-short-answer",
+   "l": []
+  },
+  {
+   "c": "Fever differential",
+   "p": "What is your broad differential diagnosis for fever?",
+   "o": [
+    "Viral versus bacterial only",
+    "Infectious (by site, and by organism: typical and atypical bacteria, viruses, mycobacteria, fungi, parasites) versus non-infectious",
+    "Localized versus generalized rash",
+    "Acute versus chronic inflammation only"
+   ],
+   "a": 1,
+   "e": "Correct: B. Elentra's short-answer key: Infectious vs Non-Infectious; Infectious:; By location: dependent on symptoms; By organisms:; Typical Bacteria; Atypical Bacteria; Viruses; Mycobacteria; Fungi; Parasites\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "explainedBy": "elentra",
+   "format": "converted-short-answer",
+   "l": []
+  },
+  {
+   "c": "Cytokines",
+   "p": "Name some cytokines responsible for systemic inflammatory response?",
+   "o": [
+    "IL-4, IL-5 and IL-13",
+    "IL-10 and TGF-β",
+    "TNF-α, IL-1 and IL-6",
+    "Interferon-α and interferon-β only"
+   ],
+   "a": 2,
+   "e": "Correct: C. Elentra's short-answer key: TNF-a, IL-1, IL-6\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "explainedBy": "elentra",
+   "format": "converted-short-answer",
+   "l": []
+  },
+  {
+   "c": "B-cell activation",
+   "p": "True/False: B-cell activation always require T-cell help.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 1,
+   "e": "Correct: B. Some B-cell responses, such polysaccharide antigens do not require T-cell stimulation",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Fever and rash",
+   "p": "What are some viruses that cause fever and rash in children?",
+   "o": [
+    "Influenza, RSV and rhinovirus",
+    "Hepatitis A, B and C",
+    "Parvovirus B19, HHV-6 and coxsackievirus (vaccinated children), plus measles, rubella and varicella (unvaccinated)",
+    "HIV, HTLV-1 and HPV"
+   ],
+   "a": 2,
+   "e": "Correct: C. Elentra's short-answer key: Vaccinated: Parvo B19 (Erythema infectiosum (fifth disease)), HHV-6 (Roseola), Coxsackie virus (Hand, Foot and Mouth Disease); Unvaccinated: Measles, Rubella, Varicella; https://www.aafp.org/afp/2000/0815/p804.html\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "explainedBy": "elentra",
+   "format": "converted-short-answer",
+   "l": []
+  },
+  {
+   "c": "Staphylococci",
+   "p": "Differentiate between coagulase positive and cuagulase negative organisms and the function of coagulase as a virulence factor?",
+   "o": [
+    "S. aureus is coagulase positive. Coagulase-negative staphylococci include S. epidermidis and S. saprophyticus. Coagulase activates prothrombin and promotes clot formation.",
+    "S. epidermidis is coagulase positive. Coagulase breaks down clots so bacteria can spread.",
+    "Streptococci are coagulase positive. Coagulase lyses red blood cells.",
+    "All staphylococci are coagulase positive. Coagulase inactivates complement."
+   ],
+   "a": 0,
+   "e": "Correct: A. Elentra's short-answer key: Staphylococcus aureus and Coagulase negative Staphylococcus (S. epidermidis, S. saprophyticus); Activates prothrombin and promotes clot formation\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "explainedBy": "elentra",
+   "format": "converted-short-answer",
+   "l": []
+  },
+  {
+   "c": "Blood cultures",
+   "p": "Which of the following organism is most likely contaminant if isolated from one of several blood cultures?",
+   "o": [
+    "S.aureus",
+    "Coagulase-negative staphylococcus",
+    "E. Coli",
+    "Enterococcus"
+   ],
+   "a": 1,
+   "e": "Correct: B. The following organisms are part of the normal flora and may represent contamination if isolated from one of several blood cultures: Bacillus spp. (not anthracis), Corynebacterium spp., Propionibacterium acnes, or coagulase-negative staphylococci.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Diagnostic methods",
+   "p": "Mike presented to ER with a history of cough and fever for a few days. A nasopharyngeal swab was collected and sent to the lab for COVID-19 testing. You receive the following report.\nWhat type of test is this?",
+   "o": [
+    "Molecular",
+    "Antigen Detection",
+    "Serology",
+    "None of the Above"
+   ],
+   "a": 0,
+   "e": "Correct: A. This is a PCR test for COVID-19 detection which is a molecular test.",
+   "explainedBy": "elentra",
+   "l": [],
+   "img": [
+    "../elentra/elentra-w13-ra-q9.jpg"
+   ]
+  },
+  {
+   "c": "Gram stain",
+   "p": "Interpret this gram stain:",
+   "o": [
+    "Gram positive cocci in chains",
+    "Gram positive Bacilli",
+    "Gram positive cocci in clusters",
+    "Gram negative cocci"
+   ],
+   "a": 2,
+   "e": "Correct: C. Organisms in this stain are purple ( gram positive) and are arranged in groups ( clusters). This is most likely a Staphylococcal species.",
+   "explainedBy": "elentra",
+   "l": [],
+   "img": [
+    "../elentra/elentra-w13-ra-q10.jpg"
+   ]
+  }
+ ],
+ "objectives": {}
+}
