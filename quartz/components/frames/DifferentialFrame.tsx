@@ -58,7 +58,10 @@ export const DifferentialFrame: PageFrame = {
                       class={slug === "index" ? "home active" : "home"}
                       aria-current={slug === "index" ? "page" : undefined}
                     >
-                      Home
+                      <svg class="nav-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z" />
+                      </svg>
+                      <span class="nav-lbl">Home</span>
                     </a>
                   </li>
                   {NAV.map(([name, path, b]) => (
@@ -71,8 +74,10 @@ export const DifferentialFrame: PageFrame = {
                         class={path === current ? "active" : undefined}
                         aria-current={path === current ? "page" : undefined}
                       >
-                        <span class="nav-word">Block </span>
-                        {b}
+                        <span class="nav-lbl">
+                          <span class="nav-word">Block </span>
+                          {b}
+                        </span>
                       </a>
                     </li>
                   ))}
@@ -82,7 +87,11 @@ export const DifferentialFrame: PageFrame = {
                       class={current === "flagged/" ? "anki active" : "anki"}
                       aria-current={current === "flagged/" ? "page" : undefined}
                     >
-                      Flagged<span class="anki-count" id="anki-count" hidden></span>
+                      <svg class="nav-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M5 21V4M5 4h11l-2 4 2 4H5" />
+                      </svg>
+                      <span class="nav-lbl">Flagged</span>
+                      <span class="anki-count" id="anki-count" hidden></span>
                     </a>
                   </li>
                 </ul>

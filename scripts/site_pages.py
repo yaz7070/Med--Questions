@@ -25,6 +25,13 @@ BLOCKS = {
     3: ("Hematology", "Weeks 9 to 12", "Anemia, bleeding, myeloid disorders, lymphadenopathy and lymphoid disorders."),
     4: ("Infection and immunity", "Weeks 13 to 15", "Fever, antibiotics, sepsis and immune dysfunction."),
 }
+# Short topic for each week. Question bank cards use it as their title.
+WEEKS = {
+    1: "Tasks of a physician", 2: "The human body", 3: "Early life", 4: "The well child and adolescent",
+    5: "Adult screening", 6: "Cancer", 7: "Aging", 8: "Therapeutics and prescribing",
+    9: "Anemia", 10: "Bleeding and clotting", 11: "Myeloid disorders", 12: "Lymphoid disorders",
+    13: "Microbes and antimicrobials", 14: "Fever and sepsis", 15: "Immune dysfunction",
+}
 FOLDER = {"quiz": "question-bank", "test": "practice-tests", "flow": "flowcharts", "summary": "summaries", "notes": "lecture-notes"}
 SECTIONS = [("quiz", "Weekly question banks"), ("test", "Practice tests"), ("flow", "Flowcharts"), ("notes", "Lecture notes"), ("summary", "Summaries"), ("download", "Downloads")]
 # Downloads are files in quartz/static/downloads/<slug>. The row links straight to the file.
@@ -111,6 +118,7 @@ PROG_JS = """<script>
       sums[q.b] = sums[q.b] || {a: 0, n: 0};
       sums[q.b].a += s.a; sums[q.b].n += q.n; sums.all.a += s.a; sums.all.n += q.n;
       if (s.a && s.a < q.n && (!last || s.u > last.u)) last = {q: q, u: s.u};
+      each('[data-wk="' + q.s + '"]', el => { el.style.setProperty("--p", s.a / q.n); el.classList.toggle("done", s.a >= q.n); });
       const row = document.querySelector('[data-quiz="' + q.s + '"]');
       if (!row) continue;
       q.href = row.getAttribute("href");
@@ -273,6 +281,10 @@ def card(b, kind, slug, title, blurb):
                 f'<span class="card-title">{e(name)}</span><span class="card-desc">{e(blurb)}</span>'
                 f'<span class="card-foot"><span class="set-go">Download</span></span></a></li>')
     n = qcount(slug)
+    if kind == "quiz" and week_key(slug) in WEEKS:
+        kick = icon(kind) + f"Week {week_key(slug)} &middot; {n} questions"
+        name = WEEKS[week_key(slug)]
+        desc = re.sub(r"^\d+ discrete, \d+ (CBC )?cases\.\s*", "", desc)
     return (f'<li><a class="card" data-b="{b}" href="{href(b, kind, slug)}" data-quiz="{slug}"><span class="card-kicker">{kick}</span>'
             f'<span class="card-title">{e(name)}</span><span class="card-desc">{e(desc)}</span>'
             f'<span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">{n} questions</span></span>'
@@ -313,9 +325,18 @@ for b, (name, wk, about) in BLOCKS.items():
     for k, label, items in groups:
         body += (f'<section class="group" id="{k}"><h2 class="section-title">{label}<span class="n">{len(items)}</span></h2>\n'
                  f'<p class="section-lede">{LEDE[k]}</p>\n'
-                 '<ul class="cards">\n' + "\n".join(card(b, k, s_, t, bl) for s_, t, bl in items) + "\n</ul></section>\n\n")
+                 f'<ul class="cards{"" if k in ("quiz", "test") else " compact"}">\n' + "\n".join(card(b, k, s_, t, bl) for s_, t, bl in items) + "\n</ul></section>\n\n")
     if not groups:
         body += '<p class="empty-note">Nothing here yet. Question banks and flowcharts for this block are on the way.</p>\n'
+    pager = []
+    for nb, cls, arrow in ((b - 1, "prev", "&lsaquo;"), (b + 1, "next", "&rsaquo;")):
+        if nb in BLOCKS:
+            k = f"{arrow} Block {nb}" if cls == "prev" else f"Block {nb} {arrow}"
+            pager.append(f'<a class="bp {cls}" data-b="{nb}" href="/fom/block-{nb}/" rel="{cls}">'
+                         f'<span class="bp-k">{k}</span><span class="bp-t">{e(BLOCKS[nb][0])}</span></a>')
+        else:
+            pager.append(f'<span class="bp {cls} off"></span>')
+    body += '<nav class="block-pager" aria-label="Other blocks">' + "".join(pager) + "</nav>\n\n"
     if has_sets:
         body += prog_js(b)
     (d / "index.md").write_text(fm(f"Block {b}: {name}", f"tags:\n  - block-{b}\ndescription: \"{wk}. {about}\"\n") + body)
@@ -346,14 +367,22 @@ for b, (name, wk, about) in BLOCKS.items():
     dl = by.get((b, "download"), [])
     if dl:
         has.append(plural(len(dl), "download", "downloads"))
+    pills = "".join(
+        f'<a class="wk" href="{href(b, "quiz", s_)}" data-wk="{s_}" title="Week {week_key(s_)}: {e(WEEKS.get(week_key(s_), ""))}">'
+        f'<span>W{week_key(s_)}</span><i aria-hidden="true"></i></a>' for s_, _t, _b in q)
+    pills += "".join(
+        f'<a class="wk test" href="{href(b, "test", s_)}" data-wk="{s_}" title="{e(t_)}">'
+        f'<span>T{i + 1}</span><i aria-hidden="true"></i></a>' for i, (s_, t_, _b) in enumerate(t))
     if q or t:
         foot = (f'<span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i data-sum-bar="{b}"></i></span>'
-                f'<span data-sum="{b}"></span></span><span class="set-go">Open</span></span>')
+                f'<span data-sum="{b}"></span></span><span class="set-go">Open block</span></span>')
     else:
-        foot = '<span class="card-foot"><span class="set-pg">' + ('No question banks yet' if has else 'Coming soon') + '</span><span class="set-go">Open</span></span>'
+        foot = '<span class="card-foot"><span class="set-pg">' + ('No question banks yet' if has else 'Coming soon') + '</span><span class="set-go">Open block</span></span>'
     rows.append(
-        f'<li><a class="card" data-b="{b}" href="/fom/block-{b}/"><span class="card-kicker">Block {b} &middot; {wk}</span>'
-        f'<span class="card-title">{e(name)}</span><span class="card-desc">{", ".join(has) + "." if has else e(about)}</span>{foot}</a></li>')
+        f'<li><div class="card bcard" data-b="{b}"><span class="card-kicker">Block {b} &middot; {wk}</span>'
+        f'<a class="card-title stretch" href="/fom/block-{b}/">{e(name)}</a><span class="card-desc">{", ".join(has) + "." if has else e(about)}</span>'
+        + (f'<span class="wk-row" aria-label="Jump to a question bank or practice test">{pills}</span>' if pills else "")
+        + f'{foot}</div></li>')
 
 total_q = sum(x["n"] for x in QUIZZES)
 
@@ -361,14 +390,14 @@ flow_tiles = []
 for b in BLOCKS:
     for slug, title, blurb in by.get((b, "flow"), []):
         flow_tiles.append(
-            f'<li><a class="card" data-b="{b}" href="{href(b, "flow", slug)}"><span class="card-kicker">{icon("flow")}Block {b} &middot; Flowchart</span>'
-            f'<span class="card-title">{e(title)}</span><span class="card-desc">{e(topics("flow", blurb))}</span>'
-            f'<span class="card-foot"><span class="set-go">Open map</span></span></a></li>')
+            f'<li><a class="card" data-b="{b}" href="{href(b, "flow", slug)}" title="{e(topics("flow", blurb))}"><span class="card-kicker">{icon("flow")}Block {b}</span>'
+            f'<span class="card-title">{e(title)}</span>'
+            f'<span class="set-go">Open map</span></a></li>')
 flow_html = ""
 if flow_tiles:
     flow_html = ('<section class="group" id="flowcharts"><h2 class="section-title">Flowcharts<span class="n">' + str(len(flow_tiles)) + '</span></h2>\n'
                  '<p class="section-lede">One-page workup maps. Start at the top and follow the findings down to the answer.</p>\n'
-                 '<ul class="cards">\n' + "\n".join(flow_tiles) + "\n</ul></section>\n")
+                 '<ul class="cards compact">\n' + "\n".join(flow_tiles) + "\n</ul></section>\n")
 latest = max(BLOCKS)
 home = fm("Nexus", 'description: "Practice questions, flowcharts and notes for Schulich Foundations of Medicine."\n') + f'''<section class="hero" style="--bc:var(--pri)"><div>
 <p class="crumb">Schulich MD 2030 &middot; Foundations of Medicine</p>
