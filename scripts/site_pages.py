@@ -3,15 +3,19 @@
 Run from the repo root: python3 scripts/site_pages.py
 Reads ITEMS from scripts/items.py. Raw HTML lives in quartz/static/pages/<slug>.html.
 
-Site map: Home lists the four blocks with progress. Each block page lists its weekly
-banks, practice tests and flowcharts with progress on every row. Each quiz or flowchart
-has one wrapper page that embeds it. There are no other pages.
+Site map: Home lists the four blocks with progress. The Question bank page (/question-bank/)
+embeds static/pages/bank.html, where every weekly question sits in one pool you filter by
+block, week and source. The Practice tests page lists every practice test. Each block page
+lists its weeks (links into the bank), practice tests, flowcharts, notes and summaries.
+Each practice test, flowchart, note and summary has one wrapper page that embeds it.
+The old weekly bank pages forward to the bank with their week ticked.
 """
 import html, json, pathlib, re, shutil, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from items import ITEMS  # noqa: E402
+from catalog import BLOCKS, WEEKS, WEEK_BLOCK  # noqa: E402
 
 C = ROOT / "content"
 SITE = json.loads((ROOT / "scripts" / "site.json").read_text())
@@ -19,21 +23,8 @@ FOM = C / "fom"
 QDATA = ROOT / "scripts" / "quiz" / "data"
 e = html.escape
 
-BLOCKS = {
-    1: ("Early life and foundations", "Weeks 1 to 4", "Tasks of a physician, the human body, early life, the well child and adolescent."),
-    2: ("Screening, cancer, aging and prescribing", "Weeks 5 to 8", "Adult screening, cancer, aging, therapeutics and prescribing."),
-    3: ("Hematology", "Weeks 9 to 12", "Anemia, bleeding, myeloid disorders, lymphadenopathy and lymphoid disorders."),
-    4: ("Infection and immunity", "Weeks 13 to 15", "Fever, antibiotics, sepsis and immune dysfunction."),
-}
-# Short topic for each week. Question bank cards use it as their title.
-WEEKS = {
-    1: "Tasks of a physician", 2: "The human body", 3: "Early life", 4: "The well child and adolescent",
-    5: "Adult screening", 6: "Cancer", 7: "Aging", 8: "Therapeutics and prescribing",
-    9: "Anemia", 10: "Bleeding and clotting", 11: "Myeloid disorders", 12: "Lymphoid disorders",
-    13: "Microbes and antimicrobials", 14: "Fever and sepsis", 15: "Immune dysfunction",
-}
 FOLDER = {"quiz": "question-bank", "test": "practice-tests", "flow": "flowcharts", "summary": "summaries", "notes": "lecture-notes"}
-SECTIONS = [("quiz", "Weekly question banks"), ("test", "Practice tests"), ("flow", "Flowcharts"), ("notes", "Lecture notes"), ("summary", "Summaries"), ("download", "Downloads")]
+SECTIONS = [("quiz", "Question bank"), ("test", "Practice tests"), ("flow", "Flowcharts"), ("notes", "Lecture notes"), ("summary", "Summaries"), ("download", "Downloads")]
 # Downloads are files in quartz/static/downloads/<slug>. The row links straight to the file.
 # Summary pages are hand-written HTML in quartz/static/pages/<slug>.html, embedded like a flowchart.
 
@@ -50,6 +41,8 @@ def week_key(slug):
 def href(b, kind, slug=""):
     if kind == "download":
         return f"/static/downloads/{slug}"
+    if kind == "quiz":  # weekly banks live in the central question bank now
+        return f"/question-bank/#w{week_key(slug)}"
     return f"/fom/block-{b}/{FOLDER[kind]}/{slug}"
 
 
@@ -87,18 +80,37 @@ def item_week(x):
 for k in by:
     by[k].sort(key=lambda x: (item_week(x), x[0]))
 
-# Every scored set, for the progress script.
+def bank_href(w=None, b=None):
+    return "/question-bank/" + (f"#w{w}" if w else f"#b{b}" if b else "")
+
+
+# Every scored set, for the progress script. k "bank" sets feed the question bank (by week w),
+# k "test" sets are practice tests.
 QUIZZES = []
 for b in BLOCKS:
-    for kind in ("quiz", "test"):
-        for slug, title, blurb in by.get((b, kind), []):
-            QUIZZES.append({"s": slug, "n": qcount(slug), "b": b, "t": title, "h": href(b, kind, slug).lstrip("/")})
+    for slug, title, blurb in by.get((b, "quiz"), []):
+        QUIZZES.append({"s": slug, "n": qcount(slug), "b": b, "w": week_key(slug), "k": "bank", "src": "nexus", "t": title})
+    for slug, title, blurb in by.get((b, "test"), []):
+        QUIZZES.append({"s": slug, "n": qcount(slug), "b": b, "k": "test", "t": title, "h": href(b, "test", slug).lstrip("/")})
+# Elentra quizzes and readiness assessments (scripts/quiz/data/elentra/) join the bank by week.
+for f in sorted((QDATA / "elentra").glob("*.json")):
+    d = json.loads(f.read_text())
+    w = int(d["week"])
+    QUIZZES.append({"s": f.stem, "n": len(d["questions"]), "b": int(d.get("block", WEEK_BLOCK[w])), "w": w, "k": "bank", "src": "elentra", "t": d["title"]})
+
+
+def week_n(w, src=None):
+    return sum(x["n"] for x in QUIZZES if x["k"] == "bank" and x.get("w") == w and (src is None or x["src"] == src))
+
+
+BANK_N = sum(x["n"] for x in QUIZZES if x["k"] == "bank")
+TEST_N = sum(x["n"] for x in QUIZZES if x["k"] == "test")
 
 # Progress script. Reads what each quiz saved in this browser ("differential-<slug>")
 # and fills rows, block totals and the Continue link. Keep it free of blank lines.
 PROG_JS = """<script>
 (function(){
-  const Q = __Q__;
+  const Q = __Q__, ROOT = __ROOT__;
   function stat(q){
     let d = null;
     try { d = JSON.parse(localStorage.getItem("differential-" + q.s) || "null"); } catch(e) {}
@@ -111,13 +123,14 @@ PROG_JS = """<script>
   }
   function each(sel, fn){ document.querySelectorAll(sel).forEach(fn); }
   function run(){
-    const sums = {all: {a: 0, n: 0}};
+    const sums = {all: {a: 0, n: 0}}, wk = {};
     let last = null;
     for (const q of Q) {
       const s = stat(q);
       sums[q.b] = sums[q.b] || {a: 0, n: 0};
       sums[q.b].a += s.a; sums[q.b].n += q.n; sums.all.a += s.a; sums.all.n += q.n;
-      if (s.a && s.a < q.n && (!last || s.u > last.u)) last = {q: q, u: s.u};
+      if (q.w) { const w = wk[q.w] = wk[q.w] || {a: 0, c: 0, n: 0}; w.a += s.a; w.c += s.c; w.n += q.n; }
+      if (q.k === "test" && s.a && s.a < q.n && (!last || s.u > last.u)) last = {q: q, u: s.u};
       each('[data-wk="' + q.s + '"]', el => { el.style.setProperty("--p", s.a / q.n); el.classList.toggle("done", s.a >= q.n); });
       const row = document.querySelector('[data-quiz="' + q.s + '"]');
       if (!row) continue;
@@ -129,6 +142,22 @@ PROG_JS = """<script>
       row.querySelector(".set-go").textContent = !s.a ? "Start" : s.a < q.n ? "Continue" : "Review";
       row.classList.toggle("done", s.a >= q.n);
     }
+    for (const w in wk) {
+      const v = wk[w];
+      each('[data-wkn="' + w + '"]', el => { el.style.setProperty("--p", v.a / v.n); el.classList.toggle("done", v.a >= v.n); });
+      each('[data-week="' + w + '"]', row => {
+        row.querySelector(".pg-txt").textContent = !v.a ? v.n + " questions" : v.a + " of " + v.n + " answered, " + v.c + " correct";
+        row.querySelector(".pg-bar i").style.width = (100 * v.a / v.n) + "%";
+        row.querySelector(".set-go").textContent = !v.a ? "Practice" : v.a < v.n ? "Keep going" : "Practice again";
+        row.classList.toggle("done", v.a >= v.n);
+      });
+    }
+    let ses = null;
+    try { ses = JSON.parse(localStorage.getItem("differential-bank-session") || "null"); } catch(e) {}
+    if (document.body.dataset.slug === "index" && ses && !ses.done && Array.isArray(ses.ids) && (!last || String(ses.u || ses.at) > last.u)) {
+      const n = Object.keys(ses.picks || {}).filter(k => ses.picks[k] !== null).length;
+      last = {q: {t: "question bank session (" + n + " of " + ses.ids.length + ")", h: "question-bank/#resume", b: ""}, u: ses.u};
+    }
     for (const k in sums) {
       const v = sums[k];
       each('[data-sum="' + k + '"]', el => { el.textContent = v.a ? v.a + " of " + v.n + " questions answered" : v.n + " questions, none answered yet"; });
@@ -137,7 +166,7 @@ PROG_JS = """<script>
     each("[data-ring]", el => { const v = sums[el.dataset.ring] || {a: 0, n: 0}, f = v.n ? v.a / v.n : 0; el.setAttribute("stroke-dasharray", (f * el.dataset.len) + " 999"); el.style.opacity = f ? 1 : 0; });
     each("[data-pct]", el => { const v = sums[el.dataset.pct] || {a: 0, n: 0}; el.textContent = (v.n ? Math.round(100 * v.a / v.n) : 0) + "%"; });
     const el = document.getElementById("resume");
-    if (el && last) { el.hidden = false; el.textContent = "Continue " + last.q.t; el.setAttribute("href", last.q.href || last.q.h); el.dataset.b = last.q.b; const st = document.getElementById("start"); if (st) st.hidden = true; }
+    if (el && last) { el.hidden = false; el.textContent = "Continue " + last.q.t; el.setAttribute("href", (last.q.href || (ROOT + last.q.h))); if (last.q.b) el.dataset.b = last.q.b; const st = document.getElementById("start"); if (st) st.hidden = true; }
   }
   run();
   window.addEventListener("storage", run);
@@ -147,9 +176,10 @@ PROG_JS = """<script>
 """
 
 
-def prog_js(block=None):
-    q = [x for x in QUIZZES if block is None or x["b"] == block]
-    return PROG_JS.replace("__Q__", json.dumps(q))
+def prog_js(block=None, root="./", kind=None):
+    """root: path from the page to the site root, for links the script builds."""
+    q = [x for x in QUIZZES if (block is None or x["b"] == block) and (kind is None or x["k"] == kind)]
+    return PROG_JS.replace("__Q__", json.dumps(q)).replace("__ROOT__", json.dumps(root))
 
 
 def moved(label, target):
@@ -160,7 +190,7 @@ def moved(label, target):
 
 
 # ---------- clear generated pages that no longer exist ----------
-for old in ("question-bank", "flowcharts", "progress"):
+for old in ("question-bank", "practice-tests", "flowcharts", "progress"):
     shutil.rmtree(C / old, ignore_errors=True)
 (FOM / "index.md").unlink(missing_ok=True)
 for b in BLOCKS:
@@ -174,8 +204,8 @@ KICKER = {"quiz": "Question bank", "test": "Practice test", "flow": "Flowchart",
           "summary": "Summary", "download": "Download"}
 GO = {"flow": "Open map", "notes": "Read notes", "summary": "Read summary", "download": "Download"}
 LEDE = {
-    "quiz": "One bank per week. Pick an answer to see why it is right or wrong. Progress saves in this browser.",
-    "test": "Mixed questions from every week of the block, set out like the exam. Try one after the weekly banks.",
+    "quiz": "Each week opens the question bank with that week ticked. Add more weeks or sources there.",
+    "test": "Mixed questions from every week of the block, set out like the exam. Each test keeps its own score, apart from the question bank.",
     "flow": "One-page workup maps. Start at the top and follow the findings down to the answer.",
     "notes": "Notes on the block's lectures. Read them before or after you try the questions.",
     "summary": "Key points from the block's ISGL sessions on one page.",
@@ -205,6 +235,10 @@ for b, slug, title, aid, _unused, kind, blurb in ITEMS:
         continue
     folder = FOM / f"block-{b}" / FOLDER[kind]
     folder.mkdir(parents=True, exist_ok=True)
+    if kind == "quiz":
+        # The weekly bank page is now a week in the central bank. Old links and flags forward there.
+        (folder / f"{slug}.md").write_text(moved(f"Week {week_key(slug)} in the question bank", href(b, kind, slug)))
+        continue
     tag = {"quiz": "quiz", "test": "practice-test", "flow": "flowchart", "summary": "summary", "notes": "lecture-note"}[kind]
     # What this is, and its neighbours in the same section of the block page.
     sibs = by.get((b, kind), [])
@@ -222,10 +256,12 @@ for b, slug, title, aid, _unused, kind, blurb in ITEMS:
             return f'<a class="sib {rel}" href="{href(b, kind, s_)}" rel="{rel}" title="{lab}: {e(nm)}" aria-label="{lab}: {e(nm)}">{inner}</a>'
         nav = (f'<span class="sibs">{sib(i - 1, "prev", "&lsaquo;")}'
                f'<span class="pos">{i + 1} of {len(sibs)}</span>{sib(i + 1, "next", "&rsaquo;")}</span>')
+    back = (f'<a class="back" href="/practice-tests/#block-{b}" title="Back to all practice tests">&lsaquo; Practice tests</a>' if kind == "test" else
+            f'<a class="back" href="/fom/block-{b}/#{kind}" title="Back to Block {b}: {e(SECTION[kind])}">'
+            f'&lsaquo; Block {b}<span class="back-sec"> / {e(SECTION[kind])}</span></a>')
     (folder / f"{slug}.md").write_text(
         fm(title, f"tags:\n  - block-{b}\n  - {tag}\ndescription: \"{blurb}\"\n")
-        + f'<div class="embed-bar" data-b="{b}"><a class="back" href="/fom/block-{b}/#{kind}" title="Back to Block {b}: {e(SECTION[kind])}">'
-        + f'&lsaquo; Block {b}<span class="back-sec"> / {e(SECTION[kind])}</span></a>'
+        + f'<div class="embed-bar" data-b="{b}">{back}'
         + f'<span class="here-wrap"><span class="kind">{icon(kind)}{what}</span><span class="here">{e(title)}</span></span>'
         + nav
         + f'<a class="full" href="/static/pages/{slug}.html" target="_blank" rel="noopener" title="Open in a new tab without the site bar">Open in new tab</a></div>\n\n'
@@ -281,10 +317,18 @@ def card(b, kind, slug, title, blurb):
                 f'<span class="card-title">{e(name)}</span><span class="card-desc">{e(blurb)}</span>'
                 f'<span class="card-foot"><span class="set-go">Download</span></span></a></li>')
     n = qcount(slug)
-    if kind == "quiz" and week_key(slug) in WEEKS:
-        kick = icon(kind) + f"Week {week_key(slug)} &middot; {n} questions"
-        name = WEEKS[week_key(slug)]
+    if kind == "quiz":
+        # One card per week. It opens the central bank with that week ticked and adds up every source.
+        w = week_key(slug)
+        n, el = week_n(w), week_n(w, "elentra")
+        kick = icon(kind) + f"Week {w} &middot; {n} questions"
         desc = re.sub(r"^\d+ discrete, \d+ (CBC )?cases\.\s*", "", desc)
+        if el:
+            desc += f" Includes {el} Elentra questions."
+        return (f'<li><a class="card" data-b="{b}" href="{href(b, kind, slug)}" data-week="{w}"><span class="card-kicker">{kick}</span>'
+                f'<span class="card-title">{e(WEEKS.get(w, name))}</span><span class="card-desc">{e(desc)}</span>'
+                f'<span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">{n} questions</span></span>'
+                f'<span class="set-go">Practice</span></span></a></li>')
     return (f'<li><a class="card" data-b="{b}" href="{href(b, kind, slug)}" data-quiz="{slug}"><span class="card-kicker">{kick}</span>'
             f'<span class="card-title">{e(name)}</span><span class="card-desc">{e(desc)}</span>'
             f'<span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">{n} questions</span></span>'
@@ -299,7 +343,9 @@ for b, (name, wk, about) in BLOCKS.items():
     first = next((x for k in ("quiz", "test") for x in by.get((b, k), [])[:1]), None)
     first_kind = next((k for k in ("quiz", "test") if by.get((b, k))), None)
     acts = '<a id="resume" class="btn pri" hidden></a>'
-    if first:
+    if by.get((b, "quiz")):
+        acts += f'<a id="start" class="btn pri" href="{bank_href(b=b)}">Practice Block {b} questions</a>'
+    elif first:
         acts += f'<a id="start" class="btn pri" href="{href(b, first_kind, first[0])}">Start {e(short_name(b, first_kind, first[0], first[1]))}</a>'
     elif groups:
         k0, _l, it0 = groups[0]
@@ -338,22 +384,54 @@ for b, (name, wk, about) in BLOCKS.items():
             pager.append(f'<span class="bp {cls} off"></span>')
     body += '<nav class="block-pager" aria-label="Other blocks">' + "".join(pager) + "</nav>\n\n"
     if has_sets:
-        body += prog_js(b)
+        body += prog_js(b, "../../")
     (d / "index.md").write_text(fm(f"Block {b}: {name}", f"tags:\n  - block-{b}\ndescription: \"{wk}. {about}\"\n") + body)
     # Old folder addresses (block-N/question-bank/ and so on) forward to the block page.
     for folder in FOLDER.values():
         if (d / folder).exists():
             (d / folder / "index.md").write_text(moved(f"Block {b}", f"/fom/block-{b}/"))
 (FOM / "index.md").write_text(moved("the home page", "/"))
-for old in ("question-bank", "flowcharts", "progress"):
+for old in ("flowcharts", "progress"):
     (C / old).mkdir(exist_ok=True)
     (C / old / "index.md").write_text(moved("the home page", "/"))
+
+# ---------- Question bank page: the bank fills the page ----------
+(C / "question-bank").mkdir(exist_ok=True)
+(C / "question-bank" / "index.md").write_text(
+    fm("Question bank", f'description: "Every Nexus and Elentra question in one bank. Filter by block, week and source."\n')
+    + '<iframe class="embed-page bank" src="/static/pages/bank.html" title="Question bank"></iframe>\n\n'
+    # A link like /question-bank/#w9 (one week), #b3 (one block) or #resume passes on to the bank.
+    + '<script>(function(){var f=document.querySelector("iframe.embed-page");if(f&&location.hash)f.src=f.getAttribute("src")+location.hash;})();</script>\n'
+)
+
+# ---------- Practice tests page: every test, by block ----------
+pt = []
+for b, (name, wk, about) in BLOCKS.items():
+    t = by.get((b, "test"), [])
+    pt.append(f'<section class="group" id="block-{b}" data-b="{b}"><h2 class="section-title"><span class="dot" aria-hidden="true"></span>Block {b}: {e(name)}<span class="n">{len(t)}</span></h2>\n'
+              f'<p class="section-lede">{wk}. ' + (f'Mixed questions from every week of the block.' if t else 'No practice test yet. Use the question bank for this block.') + '</p>\n'
+              + (f'<ul class="cards">\n' + "\n".join(card(b, "test", s_, t_, bl) for s_, t_, bl in t) + "\n</ul>" if t else
+                 f'<p><a class="btn" data-b="{b}" href="{bank_href(b=b)}">Practise Block {b} in the bank</a></p>')
+              + '</section>\n')
+(C / "practice-tests").mkdir(exist_ok=True)
+(C / "practice-tests" / "index.md").write_text(
+    fm("Practice tests", 'description: "Exam-style practice tests for each block. Each test stands on its own."\n')
+    + '<section class="hero slim" style="--bc:var(--pri)"><div>'
+    + '<p class="crumb"><a class="crumb-link" href="/">Nexus</a><span class="sep">/</span>Practice tests</p>'
+    + '<h1 class="hero-title">Practice tests</h1>'
+    + f'<p class="hero-lede">{sum(len(by.get((b, "test"), [])) for b in BLOCKS)} exam-style tests with {TEST_N} questions. Each test mixes every week of its block and keeps its own score, apart from the question bank.</p>'
+    + '<p class="hero-actions"><a id="resume" class="btn pri" hidden></a></p></div></section>\n\n'
+    + '<nav class="jump" aria-label="Blocks on this page">' + "".join(
+        f'<a class="chip" data-b="{b}" href="#block-{b}"><span class="dot" aria-hidden="true"></span>Block {b}<span class="n">{len(by.get((b, "test"), []))}</span></a>' for b in BLOCKS) + '</nav>\n\n'
+    + "\n".join(pt) + "\n" + prog_js(None, "../", "test"))
+
 
 # ---------- home ----------
 rows = []
 for b, (name, wk, about) in BLOCKS.items():
     q, t, fl = by.get((b, "quiz"), []), by.get((b, "test"), []), by.get((b, "flow"), [])
-    has = [plural(len(q), "question bank", "question banks")] if q else []
+    bn = sum(week_n(week_key(s_)) for s_, _t, _b in q)
+    has = [f"{bn} bank questions"] if q else []
     if t:
         has.append(plural(len(t), "practice test", "practice tests"))
     if fl:
@@ -368,7 +446,7 @@ for b, (name, wk, about) in BLOCKS.items():
     if dl:
         has.append(plural(len(dl), "download", "downloads"))
     pills = "".join(
-        f'<a class="wk" href="{href(b, "quiz", s_)}" data-wk="{s_}" title="Week {week_key(s_)}: {e(WEEKS.get(week_key(s_), ""))}">'
+        f'<a class="wk" href="{href(b, "quiz", s_)}" data-wkn="{week_key(s_)}" title="Week {week_key(s_)}: {e(WEEKS.get(week_key(s_), ""))}">'
         f'<span>W{week_key(s_)}</span><i aria-hidden="true"></i></a>' for s_, _t, _b in q)
     pills += "".join(
         f'<a class="wk test" href="{href(b, "test", s_)}" data-wk="{s_}" title="{e(t_)}">'
@@ -381,11 +459,10 @@ for b, (name, wk, about) in BLOCKS.items():
     rows.append(
         f'<li><div class="card bcard" data-b="{b}"><span class="card-kicker">Block {b} &middot; {wk}</span>'
         f'<a class="card-title stretch" href="/fom/block-{b}/">{e(name)}</a><span class="card-desc">{", ".join(has) + "." if has else e(about)}</span>'
-        + (f'<span class="wk-cap">Go straight to a week (W) or practice test (T)</span>'
+        + (f'<span class="wk-cap">Practise a week (W) or take a practice test (T)</span>'
            f'<span class="wk-row" aria-label="Go straight to a week or practice test">{pills}</span>' if pills else "")
         + f'{foot}</div></li>')
 
-total_q = sum(x["n"] for x in QUIZZES)
 
 flow_tiles = []
 for b in BLOCKS:
@@ -399,17 +476,37 @@ if flow_tiles:
     flow_html = ('<section class="group" id="flowcharts"><h2 class="section-title">Flowcharts<span class="n">' + str(len(flow_tiles)) + '</span></h2>\n'
                  '<p class="section-lede">One-page workup maps. Start at the top and follow the findings down to the answer.</p>\n'
                  '<ul class="cards compact">\n' + "\n".join(flow_tiles) + "\n</ul></section>\n")
-latest = max(BLOCKS)
+n_tests = sum(len(by.get((b, "test"), [])) for b in BLOCKS)
+n_el = sum(x["n"] for x in QUIZZES if x.get("src") == "elentra")
+bank_chips = "".join(f'<a class="wk" data-b="{b}" href="{bank_href(b=b)}" title="Practise Block {b}: {e(BLOCKS[b][0])}"><span>Block {b}</span></a>'
+                     for b in BLOCKS if by.get((b, "quiz")))
+test_chips = "".join(f'<a class="wk test" data-b="{b}" href="/practice-tests/#block-{b}" title="Block {b} practice tests"><span>Block {b}</span></a>'
+                     for b in BLOCKS if by.get((b, "test")))
+src_line = f"{BANK_N - n_el} Nexus" + (f" and {n_el} Elentra" if n_el else "") + " questions"
+duo = f"""<section class="group" id="start-here"><ul class="cards duo">
+<li><div class="card bcard fcard" style="--bc:var(--pri)"><span class="card-kicker">{icon("quiz")}Question bank &middot; {BANK_N} questions</span>
+<a class="card-title stretch" href="/question-bank/">Build a practice session</a>
+<span class="card-desc">All {src_line} in one bank. Tick whole blocks or single weeks, pick a source, then go.</span>
+<span class="wk-row" aria-label="Open the bank with one block ticked">{bank_chips}</span>
+<span class="card-foot"><span class="set-pg">Answers save in this browser</span><span class="set-go">Open bank</span></span></div></li>
+<li><div class="card bcard fcard" style="--bc:var(--dark)"><span class="card-kicker">{icon("test")}Practice tests &middot; {n_tests} tests</span>
+<a class="card-title stretch" href="/practice-tests/">Sit a practice test</a>
+<span class="card-desc">Mixed questions from every week of a block, set out like the exam. Each test stands on its own.</span>
+<span class="wk-row" aria-label="Practice tests by block">{test_chips}</span>
+<span class="card-foot"><span class="set-pg">{TEST_N} questions</span><span class="set-go">See tests</span></span></div></li>
+</ul></section>
+"""
 home = fm("Nexus", 'description: "Practice questions, flowcharts and notes for Schulich Foundations of Medicine."\n') + f'''<section class="hero" style="--bc:var(--pri)"><div>
 <p class="crumb">Schulich MD 2030 &middot; Foundations of Medicine</p>
 <h1 class="hero-title">Nexus</h1>
-<p class="hero-lede">Practice questions, flowcharts and notes for Schulich Foundations of Medicine, made with Claude for the class of 2030. {total_q} questions so far. Pick a block below to start.</p>
-<p class="hero-actions"><a id="resume" class="btn pri" hidden></a><a id="start" class="btn pri" href="/fom/block-{latest}/">Open Block {latest}</a><a class="btn" href="/flagged/">Review flagged questions</a></p>
+<p class="hero-lede">Practice questions, flowcharts and notes for Schulich Foundations of Medicine, made with Claude for the class of 2030. {BANK_N} questions in one bank, plus {n_tests} practice tests.</p>
+<p class="hero-actions"><a id="resume" class="btn pri" hidden></a><a id="start" class="btn pri" href="/question-bank/">Open the question bank</a><a class="btn" href="/practice-tests/">Practice tests</a></p>
 <p class="progress-line"><span class="pg-bar wide" aria-hidden="true"><i data-sum-bar="all"></i></span><span data-sum="all"></span></p>
 </div>{ring([(str(b), f"var(--b{b})") for b in BLOCKS], "Progress by block")}</section>
 
+{duo}
 <section class="group" id="blocks"><h2 class="section-title">Blocks</h2>
-<p class="section-lede">Each card shows how much of the block you have answered. Open the block for everything in it.</p>
+<p class="section-lede">Each block holds its weeks, practice tests, flowcharts and notes. The bar shows how much you have answered.</p>
 <ul class="cards big">
 {chr(10).join(rows)}
 </ul></section>
@@ -424,4 +521,4 @@ y = cfg.read_text()
 y = re.sub(r"(\n  baseUrl: ).*", lambda m: m.group(1) + SITE["base_url"], y, count=1)
 cfg.write_text(y)
 
-print("ok", {f"B{k[0]} {k[1]}": len(v) for k, v in sorted(by.items())}, "questions:", total_q)
+print("ok", {f"B{k[0]} {k[1]}": len(v) for k, v in sorted(by.items())}, "bank:", BANK_N, "tests:", TEST_N)

@@ -4,13 +4,19 @@ import { pathToRoot } from "../../util/path"
 
 const Header = HeaderConstructor()
 
-// Top navigation: one link per block. Paths are relative to the site root,
-// so links work at any address (GitHub Pages subpath, a custom domain, or localhost).
-const NAV: [string, string, number][] = [
-  ["Early life and foundations", "fom/block-1/", 1],
-  ["Screening, cancer, aging and prescribing", "fom/block-2/", 2],
-  ["Hematology", "fom/block-3/", 3],
-  ["Infection and immunity", "fom/block-4/", 4],
+// Top navigation: four tabs. Paths are relative to the site root, so links work at any
+// address (GitHub Pages subpath, a custom domain, or localhost). Blocks are reached from Home.
+const ICONS: Record<string, string> = {
+  home: "M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z",
+  bank: "M4 6h10M4 12h10M4 18h10M17 5.5l1.5 1.5 3-3M17 11.5l1.5 1.5 3-3",
+  tests: "M7 4h10a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM9 4V3h6v1M9 10h6M9 14h6M9 18h3",
+  flagged: "M5 21V4M5 4h11l-2 4 2 4H5",
+}
+const NAV: [string, string, string, string][] = [
+  ["home", "Home", "", "Home: blocks, flowcharts and your progress"],
+  ["bank", "Question bank", "question-bank/", "Every question in one bank. Filter by block, week and source"],
+  ["tests", "Practice tests", "practice-tests/", "Exam-style practice tests for each block"],
+  ["flagged", "Flagged", "flagged/", "Questions you flagged to review"],
 ]
 
 // The Flagged tab shows how many questions are flagged. Quizzes write the list to
@@ -21,10 +27,12 @@ const ANKI_COUNT = `(function(){
   show(); addEventListener("storage", show); addEventListener("pageshow", show);
 })();`
 
-// The block you are in is highlighted, including on its quiz and flowchart pages.
-function activeTab(slug: string): string | undefined {
-  if (slug.startsWith("flagged/")) return "flagged/"
-  return NAV.find(([, path]) => slug.startsWith(path))?.[1]
+// The tab for the page you are on. Block pages and their flowcharts and notes sit under Home.
+function activeTab(slug: string): string {
+  if (slug.startsWith("flagged/")) return "flagged"
+  if (slug.startsWith("question-bank/") || /^fom\/block-\d+\/question-bank\//.test(slug)) return "bank"
+  if (slug.startsWith("practice-tests/") || slug.includes("/practice-tests/")) return "tests"
+  return "home"
 }
 
 /**
@@ -52,50 +60,25 @@ export const DifferentialFrame: PageFrame = {
               {First && <First {...componentData} />}
               <nav class="site-nav" aria-label="Main">
                 <ul>
-                  <li>
-                    <a
-                      href={`${root}/`}
-                      class={slug === "index" ? "home active" : "home"}
-                      title="Home: all blocks and your progress"
-                      aria-current={slug === "index" ? "page" : undefined}
-                    >
-                      <svg class="nav-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z" />
-                      </svg>
-                      <span class="nav-lbl">Home</span>
-                    </a>
-                  </li>
-                  {NAV.map(([name, path, b]) => (
+                  {NAV.map(([key, label, path, hint]) => (
                     <li>
                       <a
                         href={`${root}/${path}`}
-                        data-b={b}
-                        aria-label={`Block ${b}: ${name}`}
-                        title={`Block ${b}: ${name}`}
-                        class={path === current ? "active" : undefined}
-                        aria-current={path === current ? "page" : undefined}
+                        class={`${key}${key === current ? " active" : ""}`}
+                        title={hint}
+                        aria-current={key === current ? "page" : undefined}
                       >
+                        <svg class="nav-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d={ICONS[key]} />
+                        </svg>
                         <span class="nav-lbl">
-                          <span class="nav-word">Block </span>
-                          {b}
+                          <span class="nav-long">{label}</span>
+                          <span class="nav-short">{key === "bank" ? "Bank" : key === "tests" ? "Tests" : label}</span>
                         </span>
+                        {key === "flagged" && <span class="anki-count" id="anki-count" hidden></span>}
                       </a>
                     </li>
                   ))}
-                  <li>
-                    <a
-                      href={`${root}/flagged/`}
-                      class={current === "flagged/" ? "anki active" : "anki"}
-                      title="Questions you flagged to review"
-                      aria-current={current === "flagged/" ? "page" : undefined}
-                    >
-                      <svg class="nav-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M5 21V4M5 4h11l-2 4 2 4H5" />
-                      </svg>
-                      <span class="nav-lbl">Flagged</span>
-                      <span class="anki-count" id="anki-count" hidden></span>
-                    </a>
-                  </li>
                 </ul>
               </nav>
               {rest.map((HeaderComponent) => (

@@ -93,6 +93,7 @@ article {
   margin: 2rem 0 0.5rem;
 }
 body[data-slug="index"],
+body[data-slug^="practice-tests/"],
 body[data-slug^="fom/block-"],
 body[data-slug^="flagged/"] {
   & .article-title {
@@ -250,16 +251,17 @@ header .site-nav {
       background: color-mix(in srgb, var(--bc) 13%, var(--paper)) !important;
       box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--bc) 30%, transparent);
     }
-    &.home.active,
-    &.anki.active {
+    &.active {
       --bc: var(--pri);
     }
     &:focus-visible {
       outline: 2px solid var(--bc);
       outline-offset: 2px;
     }
-    &.anki::before,
-    &.home::before {
+    &::before {
+      display: none;
+    }
+    & .nav-short {
       display: none;
     }
   }
@@ -307,9 +309,14 @@ header .site-nav {
         box-shadow: none;
         background: color-mix(in srgb, var(--bc) 14%, transparent) !important;
       }
-      &.home.active,
-      &.anki.active {
+      &.active {
         color: var(--pri) !important;
+      }
+      & .nav-long {
+        display: none;
+      }
+      & .nav-short {
+        display: inline;
       }
     }
     & .anki-count {
@@ -755,6 +762,7 @@ a.card.done .set-go {
 // ---------- Wrapper pages: one slim bar, then the embedded page ----------
 
 body[data-slug^="flagged/"],
+body[data-slug^="question-bank/"],
 body[data-slug*="/question-bank/"],
 body[data-slug*="/practice-tests/"],
 body[data-slug*="/flowcharts/"],
@@ -1173,4 +1181,47 @@ a.wk {
 }
 .wk-cap + .wk-row {
   margin-top: 0.3rem;
+}
+
+// ---------- Question bank page: the bank fills the page under the top bar ----------
+
+.embed-page.bank {
+  height: calc(100vh - 3.6rem);
+  border-top: 0;
+  @media #{$mobile} {
+    height: calc(100dvh - 3.4rem - 4rem - env(safe-area-inset-bottom));
+  }
+}
+
+// ---------- Home: question bank and practice test cards side by side ----------
+
+.cards.duo {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  & .card-title {
+    font-size: 1.45rem;
+  }
+}
+.cards.duo .wk[data-b="1"] { --bc: var(--b1); }
+.cards.duo .wk[data-b="2"] { --bc: var(--b2); }
+.cards.duo .wk[data-b="3"] { --bc: var(--b3); }
+.cards.duo .wk[data-b="4"] { --bc: var(--b4); }
+
+// ---------- Practice tests page ----------
+
+.hero.slim {
+  grid-template-columns: minmax(0, 1fr);
+  padding-bottom: 0.6rem;
+}
+.section-title .dot,
+.chip .dot {
+  display: inline-block;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--bc);
+  margin-right: 0.5rem;
+  vertical-align: 0.1em;
+}
+.chip .dot {
+  margin-right: 0.1rem;
 }

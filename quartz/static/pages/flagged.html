@@ -167,7 +167,7 @@ function load(){ try{ const d=JSON.parse(localStorage.getItem(KEY)||"null"); car
 function save(){ try{ localStorage.setItem(KEY, JSON.stringify({v:1, cards})); return true; }catch(e){ status("Could not save. Browser storage is full or blocked."); return false; } }
 function status(html){ $("#status").innerHTML = html || ""; }
 
-function week(c){ const m=String(c.slug).match(/week-(\d+)/); return m ? +m[1] : 99; }
+function week(c){ if(c.w) return +c.w; const m=String(c.slug).match(/week-(\d+)/); return m ? +m[1] : 99; }
 function order(a,b){ return (a.b-b.b) || (week(a)-week(b)) || String(a.set).localeCompare(String(b.set)) || (a.n-b.n); }
 function shown(){ return cards.filter(c=>filter==="all" || String(c.b)===filter).sort(order); }
 /* The list shows how you did the last time you redid each question. */

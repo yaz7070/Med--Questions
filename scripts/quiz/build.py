@@ -3,6 +3,10 @@
 Run from the repo root: python3 scripts/quiz/build.py
 Data file shape: {"title", "context", "questions": [{c, p, o, a, e, l}], "objectives": {id: text}}
 Output: quartz/static/pages/<slug>.html, plus flagged.html copied from scripts/quiz/flagged.html
+
+The central question bank (quartz/static/pages/bank.html, source scripts/quiz/bank.html) loads
+bank-data.json, written here from every weekly bank in items.py (source "nexus") and every file in
+scripts/quiz/data/elentra/ (source "elentra"). Practice tests stay out of the bank.
 """
 import html, json, pathlib, sys
 
@@ -12,6 +16,8 @@ OUT = ROOT / "quartz" / "static" / "pages"
 TEMPLATE = (QDIR / "template.html").read_text()
 sys.path.insert(0, str(ROOT / "scripts"))
 from items import ITEMS  # noqa: E402
+from catalog import BLOCKS, WEEKS, WEEK_BLOCK  # noqa: E402
+import re  # noqa: E402
 BLOCK = {it[1]: it[0] for it in ITEMS}  # slug -> block number, sets the quiz colour
 FOLDER = {"quiz": "question-bank", "test": "practice-tests"}
 HREF = {it[1]: f"fom/block-{it[0]}/{FOLDER[it[5]]}/{it[1]}" for it in ITEMS if it[5] in FOLDER}  # wrapper page, root-relative
@@ -40,6 +46,50 @@ def build(path):
     return len(qs)
 
 
+def check(d, name):
+    for n, q in enumerate(d["questions"], 1):
+        assert {"c", "p", "o", "a", "e", "l"} <= q.keys(), f"{name} q{n} missing fields"
+        assert 0 <= q["a"] < len(q["o"]), f"{name} q{n} bad answer index"
+
+
+def build_bank():
+    """One data file for the bank page. Each question keeps its set slug and number, so saved answers
+    ("differential-<slug>") and flags ("<slug>#<n>") are shared with the old weekly pages."""
+    sets, qs, obj = [], [], {}
+
+    def add(slug, d, src, label, b, w, href):
+        check(d, slug)
+        si = len(sets)
+        sets.append({"slug": slug, "title": d["title"], "src": src, "label": label, "b": b, "w": w,
+                     "n": len(d["questions"]), "href": href})
+        for k, v in d.get("objectives", {}).items():
+            obj.setdefault(k, v)
+        for n, q in enumerate(d["questions"], 1):
+            qw = int(q.get("week", w))
+            row = {"s": si, "n": n, "c": q["c"], "p": q["p"], "o": q["o"], "a": q["a"], "e": q["e"], "l": q["l"]}
+            if qw != w:
+                row["w"] = qw
+            if q.get("explainedBy"):
+                row["x"] = q["explainedBy"]
+            qs.append(row)
+
+    for b, slug, title, _a, _u, kind, _blurb in ITEMS:
+        if kind != "quiz":
+            continue
+        w = int(re.search(r"week-(\d+)", slug).group(1))
+        add(slug, json.loads((QDIR / "data" / f"{slug}.json").read_text()), "nexus", "Nexus", b, w, f"question-bank/#w{w}")
+    for f in sorted((QDIR / "data" / "elentra").glob("*.json")):
+        d = json.loads(f.read_text())
+        w = int(d["week"])
+        label = "Elentra " + (d.get("set") or "quiz").lower()
+        add(f.stem, d, "elentra", label, int(d.get("block", WEEK_BLOCK[w])), w, f"question-bank/#w{w}")
+    data = {"blocks": {b: v[0] for b, v in BLOCKS.items()}, "weeks": WEEKS,
+            "sets": sets, "questions": qs, "objectives": obj}
+    (OUT / "bank-data.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+    (OUT / "bank.html").write_text((QDIR / "bank.html").read_text())
+    return len(qs)
+
+
 if __name__ == "__main__":
     files = [QDIR / "data" / f"{a}.json" for a in sys.argv[1:]] or sorted((QDIR / "data").glob("*.json"))
     for f in files:
@@ -51,3 +101,4 @@ if __name__ == "__main__":
         '<script>location.replace("flagged.html"+location.search+location.hash)</script>'
         '<p>This page moved. <a href="flagged.html">Go to Flagged</a>.</p>')
     print("flagged")
+    print("bank", build_bank())
