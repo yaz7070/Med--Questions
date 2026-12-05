@@ -1,0 +1,172 @@
+{
+ "title": "Week 11 Readiness assessment",
+ "context": "Elentra Week 11 readiness assessment, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 3,
+ "week": 11,
+ "set": "Readiness assessment",
+ "elentraExamId": 3079,
+ "questions": [
+  {
+   "c": "Myelofibrosis",
+   "p": "Match the following clinical feature to the condition: Enlarged spleen and a leukoerythroblastic blood film (nucleated RBC, immature myeloid cells) and teardrop RBC.",
+   "o": [
+    "Polycythemia Vera",
+    "Essential Thrombocytosis",
+    "Myelofibrosis",
+    "Chronic Myeloid Leukemia"
+   ],
+   "a": 2,
+   "e": "Correct: C. Leukoerythroblastic is seen in cases of marrow infiltration or fibrosis -for example, in metastatic malignancy, myelofibrosis and severe infections. The constellation of Leukoerythroblastic changes on blood film including enlarged spleen and teardrops are most consistent with myelofibrosis",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Polycythemia vera",
+   "p": "Match the following clinical feature to the condition: Post bath pruritus, JAK2 mutation present, treated with phlebotomy.",
+   "o": [
+    "Polycythemia Vera",
+    "Essential Thrombocytosis",
+    "Myelofibrosis",
+    "Chronic Myeloid Leukemia"
+   ],
+   "a": 0,
+   "e": "Correct: A. A is the only correct answer. Plus, it would be unlikely to phlebotomize in B, C or D",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "AML",
+   "p": "A 23 year old man complaining of fatigue and easy bruising is found to have a hemoglobin of 80 g/L [Normal 135-160 g/L] with a MCV of 80 fL [Normal 79-97 fL]. His WBC is 2.6 x 109/L [Normal 4.0-10.0 x 109/L] with neutrophils of 1.0 x 109/L [normal 2.0-7.5 x 109/L], and a platelet count of 54 x 109/L [normal 150-400 x 109/L]. Reticulocyte count is 15 [Normal 70-100]. Peripheral blood smear shows left shift and myeloblasts. The MOST likely diagnosis is:",
+   "o": [
+    "Autoimmune hemolytic anemia.",
+    "Acute myeloid leukemia.",
+    "Megaloblastic anemia.",
+    "Chronic lymphocytic leukemia."
+   ],
+   "a": 1,
+   "e": "Correct: B. Pancytopenia with inappropriately low retic count plus presence of myeloblasts in peripheral blood is concerning for AML unless proven otherwise. You expect high retic with normo/macro-cytic anemia in AIHA, Megaloblastic anemia should have a high MCV. CLL should lead to increased WBC due to increase in lymphocytic fraction; plus, myeloblast should not be present in A, C or D",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Multiple myeloma",
+   "p": "A 56 year old female presents in your clinic with severe back pain. On examination, several tender vertebrae were felt. Her blood work reveals Hb of 92 g/L (normal = 140-180 g/L) g/L), a white count of 3.1 x 109/L [5.0-12.0], neutrophil count of 1.2 x 109/L [2.0 - 7.5 x 109/L], and platelet count of 198 (150 - 400 x 109 /L). His blood smear reveals rouleaux formation. The most likely diagnosis is:",
+   "o": [
+    "Multiple myeloma",
+    "Follicular lymphoma",
+    "Acute myeloid leukemia",
+    "Myelodysplastic syndrome"
+   ],
+   "a": 0,
+   "e": "Correct: A. Back pain with tender vertebrae, anemia and rouleaux on the blood smear point to multiple myeloma. The abnormal protein causes rouleaux and drives bone thinning, with the spine most commonly affected (Nicole's Notes, Multiple Myeloma).",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "CLL",
+   "p": "The following case scenario and image apply to questions 5 and 6:\nAn 82 year old healthy man comes in for his yearly physical. On examination, he has mild axillary lymphadenopathy and slight splenomegaly. Complete blood count [CBC] showed a WBC of 30x109/L [4-10 x 109/L], platelet count of 140x 109/L [150-400 x 109/L], normal MCV, and normal hematocrit. His peripheral blood smear is shown.\nWhat is the most likely diagnosis?",
+   "o": [
+    "Infectious mononucleosis (Epstein Barr virus infection)",
+    "T-lymphoblastic leukemia",
+    "Chronic lymphocytic leukemia",
+    "Chronic myeloid leukemia"
+   ],
+   "a": 2,
+   "e": "Correct: C. Blood firm reveals smudge cells and increase in small looking mature lymphocytes. This is most consistent with C (CLL) especially with clinical picture of the following: Asymptomatic, mild adenopathy with splenomegaly.\nCML would lead to increase in myeloid fractions such as left shift with myelocytes. T-ALL should lead to larger appearing cells and patients are often very symptomatic. Infectious mono is unlikely in an asymptomatic patient. Plus blood film is not consistent with atypical lymphocytosis.",
+   "explainedBy": "elentra",
+   "l": [],
+   "img": [
+    "../elentra/elentra-w11-ra-q5-13.jpg"
+   ]
+  },
+  {
+   "c": "CLL",
+   "p": "Consider the case scenario and image attached to question 5.\nThe BEST non-invasive test that you can use to reach the diagnosis is:",
+   "o": [
+    "Lymph node aspiration biopsy of the lymph node.",
+    "Flow cytometric study on peripheral blood sample.",
+    "Flow cytometric study on bone marrow aspirate material.",
+    "Bone marrow core/films for histological examination."
+   ],
+   "a": 1,
+   "e": "Correct: B. B is the only correct answer. Tip - non invasive. In clinical practice, BM and lymph node biopsy is not always necessary for diagnosis in CLL",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "ALL",
+   "p": "A 12 year old patient presents with generalized lymphadenopathy. His physical exam is otherwise unremarkable. CBC shows the following: White cell count: 1.9 x 109/L [normal: 4-10 x 109/L]; Hemoglobin 89 g/L [normal: 135-165 g/L]; platelets 30 x 109/L [normal: 150-400 x 109/L]. What is his MOST likely diagnosis?",
+   "o": [
+    "Follicular lymphoma",
+    "Acute lymphoblastic lymphoma",
+    "Chronic myeloid leukemia",
+    "Nodular sclerosis Hodgkin lymphoma"
+   ],
+   "a": 1,
+   "e": "Correct: B. A, B and D are possible for his presentation. However, as ALL tends to predominate in the pediatric setting, this is the MOST likely answer",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "AML",
+   "p": "Which of the following cell types can go into maturation arrest and give rise to acute myeloid leukemia?",
+   "o": [
+    "Myeloblast",
+    "Myelocytes",
+    "Metamyelocytes",
+    "Bands and segmented granulocytes"
+   ],
+   "a": 0,
+   "e": "Correct: A. AML is a disorder of myeloid blasts",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "CML",
+   "p": "Cytogenetic studies confirm the diagnosis of CML. Which three of the following could be used as potential treatment options for the patient? (0.33 marks each, 1 mark total)",
+   "o": [
+    "Hydroxyurea",
+    "Rituximab",
+    "Allogenic stem cell transplant",
+    "Supportive transfusions",
+    "Aspirin",
+    "Tyrosine kinase inhibitors",
+    "All-trans retinoic acid"
+   ],
+   "a": [
+    0,
+    2,
+    5
+   ],
+   "e": "Correct: A, C and F. Rituximab is used in B cell disorders; Aspirin are often necessary in PV and potentially ET (MPNs); ATRA is used in APL.",
+   "explainedBy": "elentra",
+   "l": [],
+   "multi": true
+  },
+  {
+   "c": "Multiple myeloma",
+   "p": "A 67 year old male presents in your clinic with fever, fatigue, loss of appetite and severe shoulder and knee pain. He has lost 10% of his body weight over the past two months, and also complains of frequent infections over that time period. His blood work reveals Hb of 95 g/L [normal = 140-180 g/L], a white count of 2.2 x 109/L [5.0-12.0], neutrophil count of 1.2 x 109/L [2.0 - 7.5], and platelet count of 198 (150 - 400 x 109 /L). His blood smear reveals neoplastic plasma cells and stacks of RBCs. You suspect the patient has a plasma cell dyscrasia. What are four features that would help confirm a diagnosis of multiple myeloma. (0.5 marks each, 2 marks total)",
+   "o": [
+    ">10% plasma cells in bone marrow",
+    "<10% plasma cells in bone marrow",
+    "Renal failure",
+    "Monoclonal protein in serum",
+    ">30g/L M-protein",
+    "Bone lytic lesions",
+    "Hypocalcemia"
+   ],
+   "a": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "e": "Correct: A, C, D and F. Myeloma defining events include \"CRAB\", SFLC ratio >100 with involved light chain ratio of >100, BM plasma cells >60% and 2 or more MRI myelomatous lesions of 5mm or larger. Therefore, C and F would be correct. A and D would be indicative of presence of a clonal plasma cell disorder. Lymphadenopathy is an uncommon feature in myeloma. Hypercalcemia instead of hypocalcemia occurs in myeloma.",
+   "explainedBy": "elentra",
+   "l": [],
+   "multi": true
+  }
+ ],
+ "objectives": {}
+}

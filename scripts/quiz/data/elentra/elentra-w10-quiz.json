@@ -1,0 +1,188 @@
+{
+ "title": "Week 10 Quiz",
+ "context": "Elentra Week 10 quiz, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 3,
+ "week": 10,
+ "set": "Quiz",
+ "elentraExamId": 3062,
+ "questions": [
+  {
+   "c": "von Willebrand disease",
+   "p": "13-year-old girl developed iron deficiency anemia. She has heavy periods. Growing up she had frequent nose bleeds that subsided. Which diagnosis is more likely and what is the mode of inheritance?",
+   "o": [
+    "Von Willebrand disease, autosomal dominant",
+    "Protein C deficiency, autosomal dominant",
+    "Factor V Leiden, autosomal recessive",
+    "Haemophilia A, X-linked",
+    "Haemophilia secondary to factor XIII deficiency, recessive"
+   ],
+   "a": 0,
+   "e": "Correct: A. Answer B and C is associated with a thrombotic disorder and not bleeding. Hemophilia A tends to affect males however, female carriers may have a bleeding phenotype. FXIII deficiency is rare. Statistically, VWD is most likely and except for VWD2N and 3, is inherited mostly in an autosomal dominant manner",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Hemolytic anemia",
+   "p": "A 45 year-old man presents with acute onset fatigue and shortness of breath in the emergency room. His white count is 6.2 x 10^9/L(normal 4-10), hemoglobin of 66 g/L (normal 135-170) and MCV of 95 g/L (normal 80-100) and platelets of 3 x 10^9/L (normal 150-400). His INR and PTT are both elevated and his reticulocytes are 350 (normal 10-110). Which of the following morphologic changes should you look for on the peripheral blood film?",
+   "o": [
+    "Target cells",
+    "Spherocytes",
+    "Schistocytes",
+    "Rouleaux"
+   ],
+   "a": 2,
+   "e": "Correct: C. Based on low hemoglobin and an elevated retic count, we are concerned with hemolysis or blood loss. Together with thrombocytopenia, it would be imperative to rule out an underlying microangiopathic hemolytic anemia. Therefore, assessment of schistocytes on blood smear would be required. His clinical picture with prolonged PTT and elevated INR would be consistent with DIC",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Anticoagulants",
+   "p": "For the management of acute deep vein thrombosis (DVT) or pulmonary embolism (PE) which of the following medications requires laboratory monitoring?",
+   "o": [
+    "Warfarin",
+    "Low molecular weight heparin",
+    "Apixaban",
+    "Rivaroxaban",
+    "Fondaparinux"
+   ],
+   "a": 0,
+   "e": "Correct: A. Warfarin requires monitoring of the INR due to the narrow therapeutic window. Other listed anticoagulants may not require monitoring.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "TTP",
+   "p": "The following blood smear is of a patient with thrombocytopenia. The most likely diagnosis is:",
+   "o": [
+    "Thrombotic thrombocytopenic purpura",
+    "Immune thrombocytopenia",
+    "Hypersplenism",
+    "Chronic lymphocytic leukemia"
+   ],
+   "a": 0,
+   "e": "Correct: A. Schistocytes seen in the setting of thrombocytopenia. Hence, most concerning for MAHA – (Disseminated Intravascular Coagulation (DIC); Thrombotic Thrombocytopenic Purpura (TTP); Hemolytic Uremic Syndrome (HUS)\nHELLP syndrome; Malignant hypertension; Scleroderma;\nAntiphospholipid Syndrome (APS)\nOther medical causes: malignancy, renal allograft rejection, vasculitides\nDrugs: chemotherapy; Clopidogrel (Plavix) associated with TTP\nNonvascular causes: prosthetic valve (more common with mechanical, more common at aortic valve), LVAD, TIPS, coil embolization, patched AV shunt, AVM)",
+   "explainedBy": "elentra",
+   "l": [],
+   "img": [
+    "../elentra/elentra-w10-quiz-q4-9.jpg"
+   ]
+  },
+  {
+   "c": "Primary hemostasis",
+   "p": "The mechanisms involved in PRIMARY hemostasis are:",
+   "o": [
+    "Fibrinolysis",
+    "Interaction of Von Willebrand protein with platelets",
+    "Activation of the humoral coagulation factors (‘coagulation cascade’)",
+    "Fibrin polymerization"
+   ],
+   "a": 1,
+   "e": "Correct: B. Interaction of Von Willebrand protein with platelets is associated with Primary hemostasis with the goal of forming a platelet plug.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "TTP",
+   "p": "What are the most appropriate treatment options for thrombotic thrombocytopenic purpura (TTP)?",
+   "o": [
+    "Plasma exchange, steroids, and/or rituximab",
+    "Plasma exchange, platelet transfusions, and/or red cell transfusions",
+    "Steroids, rituximab, and platelet transfusions",
+    "Avoid antibiotics, supportive management and treat underlying cause"
+   ],
+   "a": 0,
+   "e": "Correct: A. Platelet transfusions has been shown to be deleterious with concerns for thrombotic events. Plasma exchange is key to replace the deficient ADAMTS13 in TTP. Steroids and rituximab are utilized to remove autoantibodies against ADAMTS13",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Bleeding disorders",
+   "p": "Which bleeding disorder is associated with normal PT, aPTT, and umbilical stump bleeding?",
+   "o": [
+    "Factor IX deficiency",
+    "Protein S deficiency",
+    "Factor V Leiden",
+    "Factor XIII deficiency"
+   ],
+   "a": 3,
+   "e": "Correct: D. F9 deficiency will cause isolate prolonged aPTT, Protein S deficiency will not affect INR/aPTT and is a thrombotic condition, F5 Leiden will not affect INR/aPTT and is a thrombotic condition. F13 deficiency is the right answer and an important differential for neonatal bleeding.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Blood products",
+   "p": "Which of the following blood products is stored at room temperature?",
+   "o": [
+    "Red blood cells",
+    "Platelets",
+    "Plasma",
+    "Cryoprecipitate"
+   ],
+   "a": 1,
+   "e": "Correct: B. Platelets, unlike red blood cells, cryoppt and plasma, are stored at room temperature because platelets transfused after refrigeration at 4 degrees C are rapidly cleared from the circulation",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Anticoagulants",
+   "p": "Which of the following is not an oral therapy?",
+   "o": [
+    "Warfarin",
+    "Edoxaban",
+    "Dalteparin",
+    "Rivaroxaban",
+    "Dabigatran"
+   ],
+   "a": 2,
+   "e": "Correct: C. Dalteparin (LMWH) is available as IV or subcutaneous administration. The rest are oral therapy – warfarin, edoxaban, rivaroxaban and dabigatran",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "DIC",
+   "p": "Which of the following is MOST characteristic of disseminated intravascular coagulation (DIC)?",
+   "o": [
+    "Normal D-dimer",
+    "Polycythemia",
+    "Low fibrinogen",
+    "Decreased INR and PTT"
+   ],
+   "a": 2,
+   "e": "Correct: C. In DIC, fibrinogen decreases with increase in INR and prolonged aPTT. Also, as fibrin degradation occurs, D-dimer is elevated. As DIC can induce hemolysis, anemia can occur instead of polycythemia",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Hemophilia",
+   "p": "A 1-year-old boy presents with a swollen and painful elbow joint after falling on the floor. His older brother has had bleeding in his joints and is on prophylactic replacement with “factor”. Which mode of inheritance is more likely?",
+   "o": [
+    "Autosomal dominant",
+    "Autosomal recessive",
+    "X-linked",
+    "Multifactorial",
+    "Chromosomal"
+   ],
+   "a": 2,
+   "e": "Correct: C. Severe hemophilia A and B is most likely which are inherited in an x-linked recessive manner. Severe hemophilia may cause spontaneous joint bleeding. Prophylactic factor replacement could help reduce bleeding events and preserve joint function",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Coagulation factors",
+   "p": "Which of the following coagulation factors is NOT vitamin K dependent?",
+   "o": [
+    "Factor IX",
+    "Factor II",
+    "Factor XI",
+    "Protein C",
+    "Factor VII"
+   ],
+   "a": 2,
+   "e": "Correct: C. The vitamin K dependent factors are II, VII, IX and X, plus proteins C and S (Nicole's Notes, Hemostasis: vitamin K dependent X, IX, VII, II). Factor XI is not vitamin K dependent.",
+   "explainedBy": "nexus",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

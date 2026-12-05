@@ -1,0 +1,488 @@
+{
+ "title": "Week 6 Quiz",
+ "context": "Elentra Week 6 quiz, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 2,
+ "week": 6,
+ "set": "Quiz",
+ "elentraExamId": 3023,
+ "questions": [
+  {
+   "c": "Breast mass",
+   "p": "Which of these is the most likely description for a palpable mass due to carcinoma?",
+   "o": [
+    "Firm, fixed, painless",
+    "Firm, pulsatile",
+    "Firm, mobile, tender",
+    "Soft, fixed, tender",
+    "Soft, pulsatile"
+   ],
+   "a": 0,
+   "e": "Correct: A. Carcinomas are infiltrative lesions that invade the tissue around them. For this reason, they often feel firm and fixed to the surrounding tissue. They are not usually tender to touch unless there is an associated inflammatory component. A pulsatile mass suggests a vascular lesion.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Breast mass",
+   "p": "Clinical Scenario: Part 1 of 3\nNicola is a 28 year old breastfeeding mother to her 4 month old daughter. She complains of a lump in her right breast. It has been present for at least 3 months and she is worried that she has an abscess. There is no change in size or pain during / after breastfeeding. On examination there is a firm, mobile, non-tender mass in her right breast, measuring approximately 2.5 cm.\nQuestion 1: Which one of the following will be your initial step in the clinic?",
+   "o": [
+    "Do a punch biopsy",
+    "Examine the axilla for masses",
+    "Get an infection work-up",
+    "Order a tumour marker",
+    "Refer for surgical excisional biopsy"
+   ],
+   "a": 1,
+   "e": "Correct: B. Axillary lymphadenopathy raises a red flag for malignancy, although it’s important to remember that lymph nodes may also be enlarged in infectious / inflammatory conditions. A broad infectious work up is not indicated for her presenting complaint; there is no useful circulating tumour marker for breast cancer; a core needle biopsy is the appropriate diagnostic test so that the appropriate surgical procedure can be performed once the diagnosis is known, or so that no surgery is performed depending on the result; you would not refer to an oncologist without a confirmed diagnosis of cancer.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Breast mass",
+   "p": "Clinical Scenario: Part 2 of 3\nNicola is a 28 year old breastfeeding mother to her 4 month old daughter. She complains of a lump in her right breast. It has been present for at least 3 months and she is worried that she has an abscess. There is no change in size or pain during / after breastfeeding. On examination there is a firm, mobile, non-tender mass in her right breast, measuring approximately 2.5 cm.\nQuestion 2: Which one of the following is your next step?",
+   "o": [
+    "Core needle biopsy",
+    "CT scan",
+    "Nipple swab",
+    "Blood culture",
+    "Watchful waiting"
+   ],
+   "a": 0,
+   "e": "Correct: A. Ultrasound is the usual first line radiologic test for a breast mass (depends on age) and allows a targeted core needle biopsy to be performed. CT scan is used for staging purposes when a malignancy has been diagnosed.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Breast mass",
+   "p": "Clinical Scenario: Part 3 of 3\nNicola is a 28 year old breastfeeding mother to her 4 month old daughter. She complains of a lump in her right breast. It has been present for at least 3 months and she is worried that she has an abscess. There is no change in size or pain during / after breastfeeding. On examination there is a firm, mobile, non-tender mass in her right breast, measuring approximately 2.5 cm.\nQuestion 3: Based on the clinical history and examination, which one of the following is the most likely diagnosis?",
+   "o": [
+    "Abscess",
+    "Enlarged lymph node",
+    "Benign neoplasm",
+    "Invasive mammary carcinoma",
+    "Normal pregnancy changes"
+   ],
+   "a": 2,
+   "e": "Correct: C. The most likely diagnosis in a patient of this young age is still a benign neoplasm, even though we have to remain suspicious about the possibility of a malignancy and imaging features are used to determine if the appearance is enough to warrant tissue biopsy.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Cancer staging",
+   "p": "Kiaria is a young woman with breast cancer. The least useful tool to stage her breast cancer would include:",
+   "o": [
+    "Chest X-ray",
+    "Mammogram of other breast",
+    "Pathology report",
+    "Whole body MRI scan",
+    "Physical examination"
+   ],
+   "a": 3,
+   "e": "Correct: D. An MRI scan is useful for local imaging of the breasts in this scenario, but not a whole body MRI scan which is not appropriate testing using Choosing Wisely in this scenario.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Cancer epidemiology",
+   "p": "Regarding cancer incidence and mortality statistics, which of the following statement(s) is/are true?\ni)    Lung cancer is one of the most important causes of cancer death in Canada\nii)   Cervical cancer is a common cause of cancer death in women worldwide\niii)   Approximately 1 in 4 Canadians will die from cancer\niv)   A person in a high income country is more likely to be diagnosed with cancer in their lifetime than a person in a low income country",
+   "o": [
+    "Only i) is a true statement",
+    "Only ii) is a true statement",
+    "Only i) and ii) are true statements",
+    "Only i), ii), and iii) are true statements",
+    "All of the above are true statements"
+   ],
+   "a": 4,
+   "e": "Correct: E. As outlined in the macro to micro lecture, the # 1 cause of cancer death in Canada is lung cancer. Burden of cervical cancer is higher in the developing world, but remains an issue in Canada despite the availability of vaccination and screening programs.  1 in 2 Canadians will be diagnosed with cancer, while 1 in 4 will die from it. High income countries diagnose cancer more likely related to the medical system, screening, access to care; while there is reduced mortality as well due to the medical system of care compared to low income countries. The other reason is that in low income countries many people do not reach an age where cancer manifests, since they die from infection, trauma, or other causes.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Cancer risk factors",
+   "p": "Regarding risk factors for the development of cancer, which of the following statement is true?",
+   "o": [
+    "Modifiable risk factors for cancer include sex, smoking and age",
+    "Lung cancer is the only important smoking-related cancer",
+    "Human herpes virus is an important cause of lower anogenital tract cancers",
+    "Radiation exposure during radiation therapy may lead to another cancer"
+   ],
+   "a": 3,
+   "e": "Correct: D. Age and sex are non-modifiable risk factors. There are many smoking related cancers in addition to lung cancer, including squamous cell carcinoma of the head & neck, cervical cancer, and urothelial carcinoma of the bladder. Human papillomavirus is a cause of some lower anogenital tract cancers , not human herpes virus. Radiation exposure during radiation therapy may lead to another cancer years later, and patients must be informed of this risk.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Carcinogenesis",
+   "p": "True or false: The two hit hypothesis of cancer causation implies that for most tumour suppressor genes, both alleles must be mutated. However, if a person inherits one mutated allele, for example a mutated copy of Rb tumour suppressor gene from one parent, they are more likely to develop a given cancer in their lifetime.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "a": 0,
+   "e": "Correct: A. There is increased likelihood of development of cancer if a person has a mutated allele of a suppressor gene (germ line mutation) and then has the usual population’s risk of a somatic tissue mutation to get the second allele mutated.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Cancer grading",
+   "p": "The pathology report on a breast biopsy indicates that there is a poorly differentiated carcinoma. This term equates with:",
+   "o": [
+    "Degree of spread",
+    "Lymph node status",
+    "Metastasis",
+    "Behaviour",
+    "Tumour stage"
+   ],
+   "a": 3,
+   "e": "Correct: D. The grade (differentiation) of a cancer helps give information about how it will behave. Remember grade is separate from stage, and not part of the staging system, but is included in the pathology report. Answers a-c and e are staging parameters and not related to grade in this question.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Cancer grading",
+   "p": "The aggressiveness of a tumour is based on",
+   "o": [
+    "Molecular features",
+    "Grade",
+    "Histologic subtype",
+    "Invasive potential",
+    "All of the above"
+   ],
+   "a": 4,
+   "e": "Correct: E. A tumour becomes more aggressive with higher grade and with more molecular abnormalities (becomes less like normal tissue). Some histological subtypes are more aggressive than others, which is why the pathologist reports specific subtypes. The higher a tumour’s invasive potential, the more aggressively it will behave.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Cancer genetics",
+   "p": "Audrey develops colon cancer at age 43. She has a healthy brother and parents. Her maternal grandfather was diagnosed at age 60 with colon cancer. Her maternal grandmother’s brother has a daughter with colon cancer, diagnosed at age 50.\nShe undergoes genetic testing for a panel of genes associated with colon cancer. Premature truncation of protein translation in any of the genes can cause colon cancer. Results are reported as:\nMSH2: c.1373T>G; p. L458X\nWhich statement is true?",
+   "o": [
+    "This is an example of genetic anticipation.",
+    "This is a nonsense mutation.",
+    "This is an example of autosomal recessive inheritance.",
+    "Audrey’s sister cannot be offered predictive genetic testing.",
+    "The amino acid change results in a substitution of xanthine."
+   ],
+   "a": 1,
+   "e": "Correct: B. p.L458X means leucine 458 is replaced by a stop codon (X), so translation ends early. That is a nonsense mutation. Lynch syndrome (MSH2) is autosomal dominant. Her sister can be offered predictive testing now that the family variant is known. (Outside the notes: variant nomenclature.)",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Cancer genetic testing",
+   "p": "A healthy 30 year old woman has a family history of colon cancer affecting her father who was diagnosed at age 50, had a recurrence, and died at 70 years, her paternal grandfather who was diagnosed at 45 years and died at 50 years, and her paternal uncle, who was recently diagnosed at 60 years. She wants to have genetic testing to determine if she is at risk. You would:",
+   "o": [
+    "Offer testing with a colon gene panel",
+    "Tell her to have her uncle tested first",
+    "Suggest that testing be deferred unless she develops colon cancer",
+    "Tell her not to worry since she is still young",
+    "Reassure her that she is not at risk since the cancer only affects males in her family."
+   ],
+   "a": 1,
+   "e": "Correct: B. The accepted approach is to have the relative who is still alive, and most recently diagnosed with the cancer to be tested, given that he has already developed cancer and is likely to display the genetic abnormality. The 30 year old woman can then make an informed decision about testing depending on whether or not a recognized abnormality is present in her family.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Cancer team",
+   "p": "Theme: interprofessional health care team\nFor each of the following statements, choose one corresponding answer.\nYou may use an answer more than once.\nScore: 1 mark for each correct answer.\n\nAssists patients with cancer with fertility and pregnancy options.",
+   "o": [
+    "Clinical geneticist",
+    "General surgeon",
+    "Indigenous Health Navigator",
+    "Medical oncologist",
+    "Obstetrician-gynecologist",
+    "Palliative care physician",
+    "Pathologist",
+    "Primary care physician",
+    "Radiation oncologist",
+    "Radiologist",
+    "Social worker"
+   ],
+   "a": 4,
+   "e": "Correct: E. The obstetrician gynecologist specializes in fertility treatment & management, as well as pregnancy related decisions and is able to deal with more complex issues than the primary care physician.\nThe primary care physician cares for patients with cancer regarding relief of symptoms, palliation and counselling. As well, they play a role in cancer screening.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Cancer team",
+   "p": "Theme: interprofessional health care team\nFor each of the following statements, choose one corresponding answer.\nYou may use an answer more than once.\nScore: 1 mark for each correct answer.\n\nPlays general role in cancer screening, symptom relief, counseling and palliation.",
+   "o": [
+    "Clinical geneticist",
+    "General surgeon",
+    "Indigenous Health Navigator",
+    "Medical oncologist",
+    "Obstetrician-gynecologist",
+    "Palliative care physician",
+    "Pathologist",
+    "Primary care physician",
+    "Radiation oncologist",
+    "Radiologist",
+    "Social worker"
+   ],
+   "a": 7,
+   "e": "Correct: H. The obstetrician gynecologist specializes in fertility treatment & management, as well as pregnancy related decisions and is able to deal with more complex issues than the primary care physician.\nThe primary care physician cares for patients with cancer regarding relief of symptoms, palliation and counselling. As well, they play a role in cancer screening.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Cancer therapy",
+   "p": "Theme: General management of breast cancer\nFor each of the following statements, choose one corresponding answer from the above list.\nYou may use an answer more than once.\nScore: 1 mark for each correct answer.\n\nApproach used to reduce size of breast cancer prior to possible surgery.",
+   "o": [
+    "Radiation",
+    "Chemotherapy",
+    "Hormonal therapy",
+    "Curative intent",
+    "Adjuvant intent",
+    "Palliative intent",
+    "Neoadjuvant intent",
+    "Surgical resection"
+   ],
+   "a": 6,
+   "e": "Correct: G. If a cancer is reduced in size by non-surgical means, then it is called neoadjuvant intent. Remember that adjuvant intent happens after surgery. For low stage breast cancer, treatment approach is for cure, not palliation (this would be for advanced stage / incurable cancer).",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Cancer therapy",
+   "p": "Theme: General management of breast cancer\nFor each of the following statements, choose one corresponding answer from the above list.\nYou may use an answer more than once.\nScore: 1 mark for each correct answer.\n\nUsed to reduce spread of breast cancer to body when lymph node metastases present",
+   "o": [
+    "Radiation",
+    "Chemotherapy",
+    "Hormonal therapy",
+    "Curative intent",
+    "Adjuvant intent",
+    "Palliative intent",
+    "Neoadjuvant intent",
+    "Surgical resection"
+   ],
+   "a": 1,
+   "e": "Correct: B. If a cancer is reduced in size by non-surgical means, then it is called neoadjuvant intent. Remember that adjuvant intent happens after surgery. For low stage breast cancer, treatment approach is for cure, not palliation (this would be for advanced stage / incurable cancer).",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Pathology requisition",
+   "p": "Your 68 year old patient has a non-resolving lung consolidation for which your differential diagnosis is lung cancer versus chronic pneumonia. The patient is a smoker, and her past medical history is significant for colon cancer (2 years ago) and renal cell carcinoma (18 years ago). What information should you include in the pathology requisition?",
+   "o": [
+    "Differential diagnosis of lung cancer vs pneumonia; smoking status; history of colon cancer; history of renal cell carcinoma",
+    "Differential diagnosis of lung cancer vs pneumonia; smoking status; history of colon cancer. (The renal cell carcinoma is too remote to be of any relevance & does not need to be indicated on the requisition.)",
+    "Smoking status; history of colon cancer; history of renal cell carcinoma",
+    "Differential diagnosis of lung cancer vs pneumonia",
+    "None of the above; the information provided on the requisition should be limited so as not to bias the pathologist"
+   ],
+   "a": 0,
+   "e": "Correct: A. All relevant clinical information including any previous cancers (no matter how remote) should be included on the pathology report. The pathologist may not be able to access all the clinical information depending on where they practise, and failure to be provided with clinical details is a recognised source of error in pathology. Depending on the clinical history and clinical differential diagnosis, the pathologist may order additional tests on the specimen that they would not otherwise order. Pathologic diagnoses are usually a result of clinicopathologic correlation; please provide all relevant information on the requisition and don’t hesitate to call the pathologist if the case is unusual or if the report doesn’t seem to fit with the clinical scenario.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "SPIKES",
+   "p": "In the SPIKES framework for breaking bad news, which step number (1 to 6) is this?\n\nSetting up the interview",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "a": 0,
+   "e": "Correct: A. SPIKES order: Setting, Perception, Invitation, Knowledge, Emotions (empathy), Strategy and summary (Nicole's Notes, Communicating Bad News – SPIKES). Setting up the interview is step 1.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "SPIKES",
+   "p": "In the SPIKES framework for breaking bad news, which step number (1 to 6) is this?\n\nAssessing the patient's perception",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "a": 1,
+   "e": "Correct: B. SPIKES order: Setting, Perception, Invitation, Knowledge, Emotions, Strategy and summary. Assessing the patient's perception (before you tell, ask) is step 2.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "SPIKES",
+   "p": "In the SPIKES framework for breaking bad news, which step number (1 to 6) is this?\n\nObtaining the patient's invitation",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "a": 2,
+   "e": "Correct: C. SPIKES order: Setting, Perception, Invitation, Knowledge, Emotions, Strategy and summary. Obtaining the patient's invitation (permission to share) is step 3.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "SPIKES",
+   "p": "In the SPIKES framework for breaking bad news, which step number (1 to 6) is this?\n\nGiving knowledge and information to the patient",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "a": 3,
+   "e": "Correct: D. SPIKES order: Setting, Perception, Invitation, Knowledge, Emotions, Strategy and summary. Giving knowledge and information is step 4.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "SPIKES",
+   "p": "In the SPIKES framework for breaking bad news, which step number (1 to 6) is this?\n\nAddressing the patient's emotions with empathic responses",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "a": 4,
+   "e": "Correct: E. SPIKES order: Setting, Perception, Invitation, Knowledge, Emotions, Strategy and summary. Addressing emotions with empathic responses is step 5.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "SPIKES",
+   "p": "In the SPIKES framework for breaking bad news, which step number (1 to 6) is this?\n\nStrategy and summary",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "a": 5,
+   "e": "Correct: F. SPIKES order: Setting, Perception, Invitation, Knowledge, Emotions, Strategy and summary. Strategy and summary closes the conversation at step 6.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Serious illness conversation",
+   "p": "In the Serious Illness Conversation framework, which step number (1 to 6) is this?\n\nExplore key topics",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "a": 3,
+   "e": "Correct: D. Serious Illness Conversation order: 1 set up the conversation, 2 assess illness understanding and information preferences, 3 share the prognosis, 4 explore key topics, 5 close the conversation, 6 document and communicate with key clinicians. Explore key topics is step 4. (Outside the notes: Serious Illness Conversation Guide.)",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Serious illness conversation",
+   "p": "In the Serious Illness Conversation framework, which step number (1 to 6) is this?\n\nAssess illness understanding and information preferences",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "a": 1,
+   "e": "Correct: B. Serious Illness Conversation order: set up, assess understanding and preferences, share prognosis, explore key topics, close, document. Assessing understanding and preferences is step 2. (Outside the notes.)",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Serious illness conversation",
+   "p": "In the Serious Illness Conversation framework, which step number (1 to 6) is this?\n\nSet up the conversation",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "a": 0,
+   "e": "Correct: A. Serious Illness Conversation order: set up, assess understanding and preferences, share prognosis, explore key topics, close, document. Setting up the conversation is step 1. (Outside the notes.)",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Serious illness conversation",
+   "p": "In the Serious Illness Conversation framework, which step number (1 to 6) is this?\n\nDocument the conversation and communicate with key clinicians",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "a": 5,
+   "e": "Correct: F. Serious Illness Conversation order: set up, assess understanding and preferences, share prognosis, explore key topics, close, document. Documenting and communicating with key clinicians is the last step, 6. (Outside the notes.)",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Serious illness conversation",
+   "p": "In the Serious Illness Conversation framework, which step number (1 to 6) is this?\n\nShare the prognosis",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "a": 2,
+   "e": "Correct: C. Serious Illness Conversation order: set up, assess understanding and preferences, share prognosis, explore key topics, close, document. Sharing the prognosis is step 3. (Outside the notes.)",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Serious illness conversation",
+   "p": "In the Serious Illness Conversation framework, which step number (1 to 6) is this?\n\nClose the conversation",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "a": 4,
+   "e": "Correct: E. Serious Illness Conversation order: set up, assess understanding and preferences, share prognosis, explore key topics, close, document. Closing the conversation is step 5. (Outside the notes.)",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Cancer screening",
+   "p": "The following are barriers to cancer screening, prevention and treatment:",
+   "o": [
+    "Stereotyping",
+    "Health literacy",
+    "Discrimination",
+    "Service inequity",
+    "All of the above"
+   ],
+   "a": 4,
+   "e": "Correct: E. Statistics show that patients who have low health literacy have a lower likelihood of pursuing screening & preventative care, and treatment of cancer. Stereotyping & discrimination are related to bias and system related issues which do influence access to screening, prevention & treatment. Service inequity, also known as health inequity is the difference in health status or distribution of health resources between different population groups, arising from the social conditions in which people are born, grow, live, work and age.",
+   "explainedBy": "elentra",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

@@ -1,0 +1,162 @@
+{
+ "title": "Week 1 Quiz",
+ "context": "Elentra Week 1 quiz, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 1,
+ "week": 1,
+ "set": "Quiz",
+ "elentraExamId": 3006,
+ "questions": [
+  {
+   "c": "History of medicine",
+   "p": "According to Hippocrates’ humoral theory, what were the four bodily humors that required a state of balance in the body for good health?",
+   "o": [
+    "Blood, phlegm, yellow bile, black bile",
+    "Blood, phlegm, pneuma, water",
+    "Blood, pneuma, water, black bile",
+    "Blood, water, yellow bile, black bile"
+   ],
+   "a": 0,
+   "e": "Correct: A. As outlined in the Hippocratic Corpus, specifically Volume I (Ancient Medicine. Airs, Waters, Places) and Volume II (Prognostic. Regimen in Acute Diseases. The Sacred Disease. The Art. Breaths. Law. Decorum. Physician), the four humors of Hippocratic medicine are black bile (Greek: μέλαινα χολή, melaina chole), yellow bile (Greek: ξανθη χολή, xanthe chole), phlegm (Greek: φλέγμα, phlegma), and blood (Greek: αἷμα, haima). Each corresponds to one of the traditional four temperaments. Based on Hippocratic medicine, it was believed that the four humors were to be in balanced proportions with regard to amount and strength of each humor for a body to be healthy.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "History of medicine",
+   "p": "According to medieval medical handbooks, what tool or instrument was synonymous with the medieval physician’s medical expertise and specialized knowledge?",
+   "o": [
+    "The stethoscope",
+    "The urine-flask",
+    "The leech",
+    "The scalpel"
+   ],
+   "a": 1,
+   "e": "Correct: B. Gazing at a patient's urine collected in a urine-flask was one of the few methods that physicians had of studying the condition of a patient’s interior organs. Along with urine wheels (charts), the physician looked to the thickness and colour of urine as a way to understand internal disease processes. It was an indicator of the profession. The chief task and skill of early medicine lay in correctly “reading” a urine: arriving at a full diagnosis and competent prognosis by gazing studiously at an ample specimen.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Cultural competence",
+   "p": "Judge the following statements as TRUE or FALSE.\n1) If a family member speaks English as well as the patient’s native language and is willing to act as interpreter, this is the best possible solution to the problem of interpreting.\n2) Cross-cultural misunderstandings between providers and patients can lead to mistrust and frustration but are unlikely to have an impact on objectively measured clinical outcomes.",
+   "o": [
+    "1) True, 2) True",
+    "1) False, 2) False",
+    "1) True, 2) False",
+    "1) False, 2) True"
+   ],
+   "a": 1,
+   "e": "Correct: B. Family members may not be able to be objective when interpreting, and may not accurately convey the patient's words/wishes/feelings.\nCross-cultural misunderstandings have been shown to negatively impact clinical outcomes.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Epidemiologic transition",
+   "p": "Which statement about the epidemiologic transition is FALSE?",
+   "o": [
+    "The pestilence and famine stage is associated with low prevalence of infectious disease and high rates of malnutrition and infectious disease.",
+    "The period of delayed degenerative diseases occurs when major chronic diseases are cured, such as cardiovascular disease and cancer",
+    "The Caribbean is currently in the receding pandemics stage, where improved nutrition and public health measures are reducing the rates of infectious disease",
+    "The final stage of the epidemiologic transition is associated with lower fertility rates",
+    "None of the above"
+   ],
+   "a": 1,
+   "e": "Correct: B. B is false. In the delayed degenerative diseases stage, cardiovascular disease and cancer are not cured. They stay the leading causes of death, but prevention delays their onset and treatment prolongs survival (Nicole's Notes, Epidemiological Transition). The pestilence and famine stage is dominated by malnutrition and infectious disease, the receding pandemics stage includes parts of the Caribbean, and later stages have lower fertility.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Causation",
+   "p": "What is a necessary cause of disease?",
+   "o": [
+    "Having the cause is sufficient to precipitate the disease",
+    "The cause will appear as a component of any causal pie for the disease",
+    "The cause occurs in >99% of patients who have the disease",
+    "The disease cannot occur unless the cause is present",
+    "Both b and d"
+   ],
+   "a": 4,
+   "e": "Correct: E. A necessary cause must be present for the disease to occur, so it appears in every sufficient-cause pie for that disease. Both B and D describe this. A describes a sufficient cause, and C describes a strong association, not necessity. (Outside the notes: Rothman's causal pie model.)",
+   "explainedBy": "nexus",
+   "l": [],
+   "eimg": [
+    "../elentra/elentra-w1-quiz-q5-0.jpg"
+   ]
+  },
+  {
+   "c": "Patient context",
+   "p": "Which of the following is part of the patient’s Proximal Context?",
+   "o": [
+    "The COVID-19 pandemic",
+    "Their employment status",
+    "Their level of physical fitness",
+    "Their degree of illness or health",
+    "Their cultural background"
+   ],
+   "a": 1,
+   "e": "Correct: B. Proximal context involves those elements of a patient's home, work, or social life that have an influence on their health. Distal context involves a patient's background, beliefs, community or society in which they live. COVID-19 and cultural background would be elements of distal context. Physical fitness and degree of illness or health are not context, but rather direct elements of the patient's health.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Patient centred method",
+   "p": "Which of the following is NOT a component of the Patient Centered Clinical Method (PCCM)?",
+   "o": [
+    "Understanding the whole person",
+    "Finding common ground",
+    "Limiting unnecessary tests",
+    "Incorporating prevention and health promotion",
+    "Taking a complete history and performing an appropriate physical exam"
+   ],
+   "a": 2,
+   "e": "Correct: C. Limiting unnecessary tests is an important consideration in the diagnostic pathway, however is NOT part of the Patient Centred Clinical Method",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Rational prescribing",
+   "p": "Determining how to treat a patient can be complex. What is the crucial first step in determining which treatment to use?",
+   "o": [
+    "Determining a monitoring strategy",
+    "Setting a therapeutic goal",
+    "Evaluating treatment benefit/risk",
+    "Assessing treatment availability",
+    "Identifying the problem to be treated"
+   ],
+   "a": 4,
+   "e": "Correct: E. All of these are correct HOWEVER the first step - without which the other steps are moot - is problem identification and careful diagnosis.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Choosing Wisely",
+   "p": "What is the Choosing Wisely principle for selecting appropriate diagnostic investigations in patient care?",
+   "o": [
+    "Order additional tests as a precaution to cover all possibilities.",
+    "Request daily routine blood panels for all admitted patients.",
+    "Rely on a pre-determined strategy that waives individual case evaluations.",
+    "Use automatic broad panels to minimize financial burden on the system.",
+    "Ensure there is a clear, justifiable clinical indication for every test ordered."
+   ],
+   "a": 4,
+   "e": "Correct: E. To reduce financial and volume burden on health care system and answer the specific clinical question, you need to have a clear indication for tests. Routine and additional tests for reassurance have been shown to be overuse of health care system.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Choosing Wisely",
+   "p": "A healthy patient named Hana presents to your clinic to discuss her pre-operative plan for an upcoming cataract removal. She insists on getting routine blood work, urinalysis, and chest X-ray before the procedure. Since this is a routine, low-risk operation and she has no remarkable medical history, your next step is to explain that ordering these tests in this situation:",
+   "o": [
+    "rarely changes perioperative management",
+    "informs the decision on whether to operate",
+    "significantly reduces the risk of surgical complications",
+    "acts as a useful baseline for long-term health monitoring",
+    "may show false positives that delay surgery"
+   ],
+   "a": 0,
+   "e": "Correct: A. Given that this is a low risk procedure, there is no indication to order bloodwork, do a Chest Xray or urinalysis or multiple baseline tests. Pre-op tests in a low risk patient have been shown in the literature to be normal usually, do not impact or change surgery time or outcomes, and do not reduce patient anxiety about their procedure. Check out Choosing Wisely Canada, drop the pre-op.",
+   "explainedBy": "elentra",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

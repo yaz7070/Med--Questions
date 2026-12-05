@@ -1,0 +1,236 @@
+{
+ "title": "Week 12 Readiness assessment",
+ "context": "Elentra Week 12 readiness assessment, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 3,
+ "week": 12,
+ "set": "Readiness assessment",
+ "elentraExamId": 3080,
+ "questions": [
+  {
+   "c": "Lymphoma diagnosis",
+   "p": "What additional test must you order alongside the FNAB [fine needle aspiration biopsy] to confirm a diagnosis of lymphoma?",
+   "o": [
+    "Flow cytometric analysis",
+    "Cytogenetic study",
+    "Molecular study",
+    "EBV studies"
+   ],
+   "a": 0,
+   "e": "Correct: A. Flow cytometry would be the most appropriate answer as it would rapidly provide and confirm clonality of lymphoid cells on biopsy based on flow immunophenotype (i.e. clonal B or T cells)",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Targeted therapy",
+   "p": "A 67 year old man was diagnosed with an indolent B cell lymphoma decades ago. He understands that the drug is a monoclonal antibody that binds to an antigen on the surface of the mature B-cell, and would like to start on it. Which of the following represents the mechanism of action of this drug?",
+   "o": [
+    "Topoisomerase inhibition",
+    "CD20 targeted therapy",
+    "DNA alkylator agent",
+    "Tyrosine kinase inhibition"
+   ],
+   "a": 1,
+   "e": "Correct: B. The stem indicates the use of anti CD 20 monoclonal antibody such as Rituximab which is commonly utilized for the treatment of B cell lymphomas",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Lymphoma staging",
+   "p": "A 45 year old male presents with persistent axillary lymph node enlargement for three months. He is referred to a surgeon who performed an excisional biopsy and the diagnosis of diffuse large B cell lymphoma was made. What initial staging investigations should be ordered for this patient?",
+   "o": [
+    "CT scan chest, abdomen and pelvis, bone scan, PET scan, gallium scan and bone marrow biopsy",
+    "CT scan chest, abdomen and pelvis, gallium scan, MRI scan, bone marrow biopsy and blood LDH",
+    "CT scan chest, abdomen and pelvis, ultrasound of abdomen, bone marrow biopsy and blood LDH",
+    "PET/CT scan and blood LDH"
+   ],
+   "a": 3,
+   "e": "Correct: D. PET CT would provide accurate staging (often more accurate than CT body in aggressive B cell lymphomas) of the disease including the presence of marrow involvement or involvement of other extranodal sites. Together with the LDH, this would provide sufficient indices for the prognostic scoring used in DLBCL - the R-IPI score",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Lymph node and spleen",
+   "p": "The major structural difference between lymph node and the spleen is:",
+   "o": [
+    "The lymph node has a capsule, but the spleen does not",
+    "The lymph node has lymphoid follicles, but the spleen does not",
+    "The lymph node has afferent lymphatics, but the spleen does not",
+    "The lymph node has sinuses and cavities, but the spleen does not"
+   ],
+   "a": 2,
+   "e": "Correct: C. The spleen does not have afferent lymphatic vessels that lymph nodes have, therefore it collects the white blood cells only from the blood",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Lymphoma staging",
+   "p": "A 60 year-old woman with a new diagnosis of lymphoma has enlarged lymph nodes in the neck and axilla bilaterally. Staging CT scans do not reveal any other areas of involvement and she has a normal bone marrow. She is otherwise asymptomatic. What is her Ann-Arbor stage?",
+   "o": [
+    "Stage IIA",
+    "Stage IIAE",
+    "Stage IIAX",
+    "Stage IVA"
+   ],
+   "a": 0,
+   "e": "Correct: A. The involvement of one side of the diaphragm with bilateral nodal involvement is indicative of Stage II disease. If there were B symptoms (constitutional symptoms), one may indicate a Stage IIB as per the Ann-Arbor stage.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Hodgkin vs non-Hodgkin",
+   "p": "Three major differences between Hodgkin and Non-Hodgkin lymphomas are: (0.33 marks each, 1 mark total)",
+   "o": [
+    "Hodgkin lymphoma spreads contiguously, but non Hodgkin lymphoma does not.",
+    "Non Hodgkin lymphoma spread contiguously, but Hodgkin lymphoma does not.",
+    "Non Hodgkin lymphoma is monoclonal by flow cytometry, but Hodgkin lymphoma is polyclonal by flow cytometry.",
+    "Hodgkin lymphoma have classic chromosomal translocations, but Non Hodgkin lymphoma does not.",
+    "At the present time, all Hodgkin lymphomas must be treated, but some non-Hodgkin lymphomas are not treatable or curable.",
+    "Ann Arbor staging system can be used for Non-Hodgkin lymphoma, but cannot be used in Hodgkin lymphoma."
+   ],
+   "a": [
+    0,
+    2,
+    4
+   ],
+   "e": "Correct: A, C and E. Hodgkin Lymphoma tends to spread contiguously. On flow cytometry for Hodgkin Lymphoma, the Reed Sternberg cells which are the hallmark tumour cells represent less than 1% of the tumour tissue and therefore, unselected screening flow cytometry may not identify any abnormalities. Often, morphologic evaluation with immunohistochemistry staining is required for the diagnosis of Hodgkin Lymphoma. Most indolent non-Hodgkin lymphomas are deemed non-curable if beyond stage I where radiation could be applied for curative intent. In those situations, watchful waiting is first applied and treatment is indicated if the disease becomes symptomatic.",
+   "explainedBy": "elentra",
+   "l": [],
+   "multi": true
+  },
+  {
+   "c": "Lymph node biopsy",
+   "p": "Two major advantages of an excisional biopsy over fine needle aspiration to diagnose lymphoma are: (0.5 marks each, 1 mark total)",
+   "o": [
+    "Obtain faster results",
+    "More convenient for the surgeon",
+    "Decrease the size of the tumour",
+    "Pathologists are able to determine size of cells and pattern accurately",
+    "Less cost of the procedure",
+    "Get ample of tissue to cytogenetic, flow cytometry and other studies",
+    "Best used in abdominal and pelvic lymph node regions"
+   ],
+   "a": [
+    3,
+    5
+   ],
+   "e": "Correct: D and F. Answer A, B, E and F would be appropriate for the benefits of FNA. Decreasing the size of a tumour via biopsy is rarely pertinent in hematologic malignancies.",
+   "explainedBy": "elentra",
+   "l": [],
+   "multi": true
+  },
+  {
+   "c": "Targeted therapy",
+   "p": "Match the targeted therapy to the targets:\n\nImatinib",
+   "o": [
+    "PD-1",
+    "CD20",
+    "BCR-ABL tyrosine kinase",
+    "Bruton’s Kinase",
+    "Retinoic Acid Receptor alpha"
+   ],
+   "a": 2,
+   "e": "Correct: C. Imatinib - BCR-ABL Tyrosine Kinase\nRituximab - CD 20\nATRA - Retinoic Acid Receptor Alpha\nNivolumab - PD1\nIbrutinib - Bruton's Tyrosine Kinase",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Targeted therapy",
+   "p": "Match the targeted therapy to the targets:\n\nRituximab",
+   "o": [
+    "PD-1",
+    "CD20",
+    "BCR-ABL tyrosine kinase",
+    "Bruton’s Kinase",
+    "Retinoic Acid Receptor alpha"
+   ],
+   "a": 1,
+   "e": "Correct: B. Imatinib - BCR-ABL Tyrosine Kinase\nRituximab - CD 20\nATRA - Retinoic Acid Receptor Alpha\nNivolumab - PD1\nIbrutinib - Bruton's Tyrosine Kinase",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Targeted therapy",
+   "p": "Match the targeted therapy to the targets:\n\nAll trans retinoic acid (ATRA)",
+   "o": [
+    "PD-1",
+    "CD20",
+    "BCR-ABL tyrosine kinase",
+    "Bruton’s Kinase",
+    "Retinoic Acid Receptor alpha"
+   ],
+   "a": 4,
+   "e": "Correct: E. Imatinib - BCR-ABL Tyrosine Kinase\nRituximab - CD 20\nATRA - Retinoic Acid Receptor Alpha\nNivolumab - PD1\nIbrutinib - Bruton's Tyrosine Kinase",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Targeted therapy",
+   "p": "Match the targeted therapy to the targets:\n\nNivolumab",
+   "o": [
+    "PD-1",
+    "CD20",
+    "BCR-ABL tyrosine kinase",
+    "Bruton’s Kinase",
+    "Retinoic Acid Receptor alpha"
+   ],
+   "a": 0,
+   "e": "Correct: A. Imatinib - BCR-ABL Tyrosine Kinase\nRituximab - CD 20\nATRA - Retinoic Acid Receptor Alpha\nNivolumab - PD1\nIbrutinib - Bruton's Tyrosine Kinase",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Targeted therapy",
+   "p": "Match the targeted therapy to the targets:\n\nIbrutinib",
+   "o": [
+    "PD-1",
+    "CD20",
+    "BCR-ABL tyrosine kinase",
+    "Bruton’s Kinase",
+    "Retinoic Acid Receptor alpha"
+   ],
+   "a": 3,
+   "e": "Correct: D. Imatinib - BCR-ABL Tyrosine Kinase\nRituximab - CD 20\nATRA - Retinoic Acid Receptor Alpha\nNivolumab - PD1\nIbrutinib - Bruton's Tyrosine Kinase",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Lymphadenopathy",
+   "p": "An 83 year old male patient presents to your office complaining of an enlarged lymph node. What are three \"red flags\" that would make you suspicious of a malignancy? (0.33 marks each, 1 mark total)",
+   "o": [
+    "Accompanied by splenomegaly",
+    "Appeared less than two weeks ago",
+    "Feels tender",
+    "Located in infraclavicular chain",
+    "Mobile under the skin",
+    "Redness over the lymph node",
+    "Size >2.5cm"
+   ],
+   "a": [
+    0,
+    3,
+    6
+   ],
+   "e": "Correct: A, D and G. Non-malignant adenopathy tends to be mobile, tender and associated with inflammatory changes (erythema of overlying skin). Malignant adenopathy tends to be non-mobile, pathogenic in size (generally >1-1.5 cm) and may involve other sites such as the spleen including nodal chains which are often not involved during reactive adenopathy such as the infraclavicular chain",
+   "explainedBy": "elentra",
+   "l": [],
+   "multi": true
+  },
+  {
+   "c": "Mediastinal mass",
+   "p": "All of the following can present as a mediastinal mass except:",
+   "o": [
+    "Lung cancer",
+    "Lymphoma",
+    "Thymoma",
+    "Terotoma",
+    "Thyroid tumor"
+   ],
+   "a": 0,
+   "e": "Correct: A. “4 Ts:” thymoma, teratoma, “terrible” lymphoma, and thyroid; mnemonic for differential for anterior mediastinal mass",
+   "explainedBy": "elentra",
+   "l": []
+  }
+ ],
+ "objectives": {}
+}

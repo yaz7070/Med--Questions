@@ -1,0 +1,134 @@
+{
+ "title": "Week 8 Readiness assessment",
+ "context": "Elentra Week 8 readiness assessment, with Elentra's answer key. Explanations come from Elentra unless marked as written by Nexus.",
+ "source": "elentra",
+ "block": 2,
+ "week": 8,
+ "set": "Readiness assessment",
+ "elentraExamId": 3076,
+ "questions": [
+  {
+   "c": "Routes of administration",
+   "p": "While oral administration is the commonest way drugs are administered, some drugs are given by the sub lingual (under the tongue) route. What would be the implication of sublingual drug administration for a drug that is subject to first-pass metabolism?",
+   "o": [
+    "There would be much less drug absorbed",
+    "There would be the same amount of drug absorbed",
+    "There would be more drug absorbed",
+    "There would be essentially no drug absorption",
+    "It is impossible to predict the effect"
+   ],
+   "a": 2,
+   "e": "Correct: C. The correct answer is C – there would be more drug absorbed as most of the drug dose enters circulation through the vascular beds in the oral cavity without seeing the liver first. The fraction of the dose that is swallowed will be subjected to first pass metabolism.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Pharmacogenetics",
+   "p": "One of the most commonly used oral opiates was codeine which is 6-methyl morphine. Codeine is fairly inactive but demethylation by CYP2D6 produces morphine, a highly active opiate. CYP2D6 exists in a number of forms, including an ultrarapid metabolizer phenotype. What would be the expected effect over several days on a patient who is an ultrarapid metabolizer if you gave them codeine?",
+   "o": [
+    "No appreciable effect",
+    "Less effective pain relief, serious side effects",
+    "Less effective pain relief, fewer side effects",
+    "More effective pain relief, serious side effects",
+    "More effective pain relief, fewer side effects"
+   ],
+   "a": 3,
+   "e": "Correct: D. The correct answer is D – More effective pain relief but with the risk of serious side effects including respiratory depression and potentially death. A single dose may not produce any appreciable effects but over time the increased metabolism will result in more morphine and the risk of morphine side effects.",
+   "explainedBy": "elentra",
+   "l": []
+  },
+  {
+   "c": "Pharmacokinetics",
+   "p": "For each of the statements below, select the most appropriate definition.\n\nis the time for the blood concentration of a drug to decline by one-half.",
+   "o": [
+    "Half-life",
+    "Loading Dose",
+    "Therapeutic Window",
+    "Steady-state concentration"
+   ],
+   "a": 0,
+   "e": "Correct: A. Half-life (t1/2) is the time for the blood concentration of a drug to decline by one-half. A dose is usually removed after 3 to 5 half-lives (Nicole's Notes, Clinical Pharmacology).",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Pharmacokinetics",
+   "p": "For each of the statements below, select the most appropriate definition.\n\nis the plasma drug concentration that reflects equal rates of input and elimination of a drug.",
+   "o": [
+    "Half-life",
+    "Loading Dose",
+    "Therapeutic Window",
+    "Steady-state concentration"
+   ],
+   "a": 3,
+   "e": "Correct: D. Steady-state concentration is reached when the rate of drug input equals the rate of elimination.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Pharmacokinetics",
+   "p": "For each of the statements below, select the most appropriate definition.\n\nis a range in which the plasma drug concentration is above the minimum effective concentration but bellow the toxic concentration.",
+   "o": [
+    "Half-life",
+    "Loading Dose",
+    "Therapeutic Window",
+    "Steady-state concentration"
+   ],
+   "a": 2,
+   "e": "Correct: C. The therapeutic window is the range between the minimum effective concentration and the toxic concentration.",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Pharmacokinetics",
+   "p": "For each of the statements below, select the most appropriate definition.\n\nis used when a high plasma concentration of a drug or therapeutic levels of a drug is needed faster than normal.",
+   "o": [
+    "Half-life",
+    "Loading Dose",
+    "Therapeutic Window",
+    "Steady-state concentration"
+   ],
+   "a": 1,
+   "e": "Correct: B. A loading dose is larger than the maintenance dose and reaches therapeutic concentrations more rapidly (Nicole's Notes, Clinical Pharmacology).",
+   "explainedBy": "nexus",
+   "l": []
+  },
+  {
+   "c": "Agonists and antagonists",
+   "p": "In the event of an opiate overdose, the antidote naloxone is often administered. The dose response curve for morphine in dose versus effect is shown below. The orange line represents morphine alone and the blue turquoise line represents morphine in the presence of naloxone. What type of drug is naloxone?",
+   "o": [
+    "Full agonist",
+    "Partial agonist",
+    "Inverse agonist",
+    "Competitive antagonist",
+    "Non-competitive antagonist"
+   ],
+   "a": 3,
+   "e": "Correct: D. The answer is D – Competitive antagonist; Note that naloxone has shifted the dose response curve for morphine to the right. That means that a higher concentration of morphine is needed to promote the maximal effect. Since morphine can still achieve Emax in the presence of naloxone, this is a competitive antagonist. If you add more morphine you can displace naloxone. The purple curve represents morphine in the presence of a non-competitive antagonist (same EC50 but lower Emax). It could also represent a partial agonist.",
+   "explainedBy": "elentra",
+   "l": [],
+   "img": [
+    "../elentra/elentra-w8-ra-q7-11.jpg"
+   ]
+  },
+  {
+   "c": "Variable drug response",
+   "p": "Warfarin is an anticoagulant drug that competitively inhibits an enzyme that is fundamental for the activation of clotting factors. This figure represents the dose-response curves of warfarin for two different patients. Based on these results, which of the following statements is correct?",
+   "o": [
+    "Given the dose-response relationship for warfarin, doubling the dose would produce double of the effect in the INR value",
+    "Patient B is more sensitive to warfarin which may be related to their genetic background",
+    "Given the same dose of warfarin, patient A is at higher risk of developing bleeding than patient B",
+    "Warfarin is more efficacious for patient B than for patient A",
+    "At higher concentrations, the pharmacological targets (enzyme molecules) are saturated and thus, an increase in dose has little effect in the response"
+   ],
+   "a": 1,
+   "e": "Correct: B. the correct answer is B. Some drugs present a close to linear dose-response relationship; for those, the response is proportional to the changes in dose. For other drugs, doubling the dose produce an effect that is much lower or much higher than double. For warfarin, if you compare two concentrations (200 and 400 ng/ml), the response seems to be lower than expected. If you then compare it at higher concentrations, doubling the dose produces a response that is much higher than expected. At higher concentrations, warfarin dose-response curve seems to present an exponential relationship. Therefore, options A and E are incorrect. Patient B is more sensitive to warfarin than patient A. Patient B need 400 ng/ml of warfarin to achieve and INR of 2.5 while patient A required a higher dose (close to 600 nm/ml). This can be related to the patient genetic background. Since this patient is more sensitive to warfarin, they are at a higher risk of developing and adverse effect than patient A when given the same dose. If you interpret efficacy as the ability to achieve an INR of 5 (maximal response presented in this figure), then warfarin is equally efficacious in both patients. The difference is that the dose required to achieve and INR of 5 is different in both patients.",
+   "explainedBy": "elentra",
+   "l": [],
+   "img": [
+    "../elentra/elentra-w8-ra-q8-12.jpg"
+   ]
+  }
+ ],
+ "objectives": {}
+}
