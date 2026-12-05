@@ -136,6 +136,8 @@ PROG_JS = """<script>
     }
     each("[data-ring]", el => { const v = sums[el.dataset.ring] || {a: 0, n: 0}, f = v.n ? v.a / v.n : 0; el.setAttribute("stroke-dasharray", (f * el.dataset.len) + " 999"); el.style.opacity = f ? 1 : 0; });
     each("[data-pct]", el => { const v = sums[el.dataset.pct] || {a: 0, n: 0}; el.textContent = (v.n ? Math.round(100 * v.a / v.n) : 0) + "%"; });
+    const ht = document.getElementById("howto");
+    if (ht && sums.all.a && !ht.dataset.seen) { ht.open = false; ht.dataset.seen = 1; }
     const el = document.getElementById("resume");
     if (el && last) { el.hidden = false; el.textContent = "Continue " + last.q.t; el.setAttribute("href", last.q.href || last.q.h); el.dataset.b = last.q.b; const st = document.getElementById("start"); if (st) st.hidden = true; }
   }
@@ -174,12 +176,12 @@ KICKER = {"quiz": "Question bank", "test": "Practice test", "flow": "Flowchart",
           "summary": "Summary", "download": "Download"}
 GO = {"flow": "Open map", "notes": "Read notes", "summary": "Read summary", "download": "Download"}
 LEDE = {
-    "quiz": "One bank per week. Pick an answer to see the explanation. Progress saves in this browser.",
-    "test": "Mixed questions from the whole block, set out like the exam.",
+    "quiz": "One bank per week. Pick an answer to see why it is right or wrong. Progress saves in this browser.",
+    "test": "Mixed questions from every week of the block, set out like the exam. Try one after the weekly banks.",
     "flow": "One-page workup maps. Start at the top and follow the findings down to the answer.",
-    "notes": "Lecture notes to read and review.",
-    "summary": "Short summaries of the block's sessions.",
-    "download": "Files to save to your device, such as Anki decks.",
+    "notes": "Notes on the block's lectures. Read them before or after you try the questions.",
+    "summary": "Key points from the block's ISGL sessions on one page.",
+    "download": "Files to save to your device. Open an .apkg file in the Anki app to import the deck.",
 }
 
 
@@ -228,7 +230,7 @@ for b, slug, title, aid, _unused, kind, blurb in ITEMS:
         + f'&lsaquo; Block {b}<span class="back-sec"> / {e(SECTION[kind])}</span></a>'
         + f'<span class="here-wrap"><span class="kind">{icon(kind)}{what}</span><span class="here">{e(title)}</span></span>'
         + nav
-        + f'<a class="full" href="/static/pages/{slug}.html" target="_blank" rel="noopener" title="Open in a new tab without the site bar">Full screen</a></div>\n\n'
+        + f'<a class="full" href="/static/pages/{slug}.html" target="_blank" rel="noopener" title="Open in a new tab without the site bar">Open in new tab</a></div>\n\n'
         + f'<iframe class="embed-page" src="/static/pages/{slug}.html" title="{e(KICKER[kind])}: {e(title)}"></iframe>\n'
     )
 
@@ -238,7 +240,7 @@ for b, slug, title, aid, _unused, kind, blurb in ITEMS:
 (C / "flagged" / "index.md").write_text(
     fm("Flagged", 'description: "Questions you flagged for review, plus any you reported as not in course content."\n')
     + '<div class="embed-bar"><span class="here-wrap"><span class="kind">Your review list</span><span class="here">Flagged questions</span></span>'
-    + '<a class="full" href="/static/pages/flagged.html" target="_blank" rel="noopener" title="Open in a new tab without the site bar">Full screen</a></div>\n\n'
+    + '<a class="full" href="/static/pages/flagged.html" target="_blank" rel="noopener" title="Open in a new tab without the site bar">Open in new tab</a></div>\n\n'
     + '<iframe class="embed-page" src="/static/pages/flagged.html" title="Flagged"></iframe>\n'
 )
 (C / "anki").mkdir(exist_ok=True)
@@ -381,7 +383,8 @@ for b, (name, wk, about) in BLOCKS.items():
     rows.append(
         f'<li><div class="card bcard" data-b="{b}"><span class="card-kicker">Block {b} &middot; {wk}</span>'
         f'<a class="card-title stretch" href="/fom/block-{b}/">{e(name)}</a><span class="card-desc">{", ".join(has) + "." if has else e(about)}</span>'
-        + (f'<span class="wk-row" aria-label="Jump to a question bank or practice test">{pills}</span>' if pills else "")
+        + (f'<span class="wk-cap">Go straight to a week (W) or practice test (T)</span>'
+           f'<span class="wk-row" aria-label="Go straight to a week or practice test">{pills}</span>' if pills else "")
         + f'{foot}</div></li>')
 
 total_q = sum(x["n"] for x in QUIZZES)
@@ -402,12 +405,19 @@ latest = max(BLOCKS)
 home = fm("Nexus", 'description: "Practice questions, flowcharts and notes for Schulich Foundations of Medicine."\n') + f'''<section class="hero" style="--bc:var(--pri)"><div>
 <p class="crumb">Schulich MD 2030 &middot; Foundations of Medicine</p>
 <h1 class="hero-title">Nexus</h1>
-<p class="hero-lede">New practice questions, flowcharts and notes for every block, generated with Claude for the class of 2030. {total_q} questions so far.</p>
-<p class="hero-actions"><a id="resume" class="btn pri" hidden></a><a id="start" class="btn pri" href="/fom/block-{latest}/">Open Block {latest}</a><a class="btn" href="/flagged/">Flagged questions</a></p>
+<p class="hero-lede">Practice questions, flowcharts and notes for Schulich Foundations of Medicine, made with Claude for the class of 2030. {total_q} questions so far. Pick a block below to start.</p>
+<p class="hero-actions"><a id="resume" class="btn pri" hidden></a><a id="start" class="btn pri" href="/fom/block-{latest}/">Open Block {latest}</a><a class="btn" href="/flagged/">Review flagged questions</a></p>
 <p class="progress-line"><span class="pg-bar wide" aria-hidden="true"><i data-sum-bar="all"></i></span><span data-sum="all"></span></p>
 </div>{ring([(str(b), f"var(--b{b})") for b in BLOCKS], "Progress by block")}</section>
 
+<details class="howto" id="howto" open><summary>New here? How Nexus works</summary><ol class="steps">
+<li><b>Pick a block.</b> Each block covers three or four weeks of the course. Open one to see its question banks, practice tests, flowcharts and notes.</li>
+<li><b>Answer questions.</b> Pick an answer to see the explanation. Progress saves in this browser, so use the same device to pick up where you left off.</li>
+<li><b>Review what you missed.</b> Press Flag on any question to save it. Redo your flagged questions on the Flagged tab.</li>
+</ol></details>
+
 <section class="group" id="blocks"><h2 class="section-title">Blocks</h2>
+<p class="section-lede">Each card shows how much of the block you have answered. Open the block for everything in it.</p>
 <ul class="cards big">
 {chr(10).join(rows)}
 </ul></section>

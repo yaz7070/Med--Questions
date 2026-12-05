@@ -10,7 +10,7 @@ description: "Weeks 13 to 15. Fever, antibiotics, sepsis and immune dysfunction.
 <nav class="jump" aria-label="Sections on this page"><a class="chip" href="#quiz"><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M4 12h10M4 18h10"/><path d="M17 5.5l1.5 1.5 3-3M17 11.5l1.5 1.5 3-3"/></svg>Weekly question banks<span class="n">3</span></a><a class="chip" href="#flow"><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="3" y="16" width="6" height="5" rx="1"/><rect x="15" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/></svg>Flowcharts<span class="n">3</span></a><a class="chip" href="#notes"><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7M8 11h7"/></svg>Lecture notes<span class="n">1</span></a><a class="chip" href="#summary"><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg>Summaries<span class="n">1</span></a><a class="chip" href="#download"><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Downloads<span class="n">1</span></a></nav>
 
 <section class="group" id="quiz"><h2 class="section-title">Weekly question banks<span class="n">3</span></h2>
-<p class="section-lede">One bank per week. Pick an answer to see the explanation. Progress saves in this browser.</p>
+<p class="section-lede">One bank per week. Pick an answer to see why it is right or wrong. Progress saves in this browser.</p>
 <ul class="cards">
 <li><a class="card" data-b="4" href="/fom/block-4/question-bank/week-13-question-bank" data-quiz="week-13-question-bank"><span class="card-kicker"><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M4 12h10M4 18h10"/><path d="M17 5.5l1.5 1.5 3-3M17 11.5l1.5 1.5 3-3"/></svg>Week 13 &middot; 31 questions</span><span class="card-title">Microbes and antimicrobials</span><span class="card-desc">Micro lab, organisms, susceptibility, antimicrobials, transmission, IPAC, outbreaks.</span><span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">31 questions</span></span><span class="set-go">Start</span></span></a></li>
 <li><a class="card" data-b="4" href="/fom/block-4/question-bank/week-14-question-bank" data-quiz="week-14-question-bank"><span class="card-kicker"><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M4 12h10M4 18h10"/><path d="M17 5.5l1.5 1.5 3-3M17 11.5l1.5 1.5 3-3"/></svg>Week 14 &middot; 32 questions</span><span class="card-title">Fever and sepsis</span><span class="card-desc">Fever, rash, respiratory and soft tissue infection, sepsis, inflammation, immunodeficiency.</span><span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">32 questions</span></span><span class="set-go">Start</span></span></a></li>
@@ -26,19 +26,19 @@ description: "Weeks 13 to 15. Fever, antibiotics, sepsis and immune dysfunction.
 </ul></section>
 
 <section class="group" id="notes"><h2 class="section-title">Lecture notes<span class="n">1</span></h2>
-<p class="section-lede">Lecture notes to read and review.</p>
+<p class="section-lede">Notes on the block's lectures. Read them before or after you try the questions.</p>
 <ul class="cards compact">
 <li><a class="card" data-b="4" href="/fom/block-4/lecture-notes/block-4-lecture-notes"><span class="card-kicker"><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7M8 11h7"/></svg>Lecture notes</span><span class="card-title">Immunity and Infection: All Lectures</span><span class="card-desc">All 26 Week 13 to 15 lectures with notes, visuals, flashcards and quizzes.</span><span class="card-foot"><span class="set-go">Read notes</span></span></a></li>
 </ul></section>
 
 <section class="group" id="summary"><h2 class="section-title">Summaries<span class="n">1</span></h2>
-<p class="section-lede">Short summaries of the block's sessions.</p>
+<p class="section-lede">Key points from the block's ISGL sessions on one page.</p>
 <ul class="cards compact">
 <li><a class="card" data-b="4" href="/fom/block-4/summaries/block-4-isgl-summary"><span class="card-kicker"><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg>Summary</span><span class="card-title">ISGL Summary</span><span class="card-desc">Key points from the Week 13 and 14 ISGL sessions.</span><span class="card-foot"><span class="set-go">Read summary</span></span></a></li>
 </ul></section>
 
 <section class="group" id="download"><h2 class="section-title">Downloads<span class="n">1</span></h2>
-<p class="section-lede">Files to save to your device, such as Anki decks.</p>
+<p class="section-lede">Files to save to your device. Open an .apkg file in the Anki app to import the deck.</p>
 <ul class="cards compact">
 <li><a class="card" data-b="4" href="/static/downloads/fom-block-4-yazedits.apkg" download><span class="card-kicker"><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download</span><span class="card-title">Anki Deck (.apkg)</span><span class="card-desc">Modified Daniels Deck, tagged and reorganized for class of 2030. Includes a high-yield tag (FoM_HighYield::Block_4).</span><span class="card-foot"><span class="set-go">Download</span></span></a></li>
 </ul></section>
@@ -85,6 +85,8 @@ description: "Weeks 13 to 15. Fever, antibiotics, sepsis and immune dysfunction.
     }
     each("[data-ring]", el => { const v = sums[el.dataset.ring] || {a: 0, n: 0}, f = v.n ? v.a / v.n : 0; el.setAttribute("stroke-dasharray", (f * el.dataset.len) + " 999"); el.style.opacity = f ? 1 : 0; });
     each("[data-pct]", el => { const v = sums[el.dataset.pct] || {a: 0, n: 0}; el.textContent = (v.n ? Math.round(100 * v.a / v.n) : 0) + "%"; });
+    const ht = document.getElementById("howto");
+    if (ht && sums.all.a && !ht.dataset.seen) { ht.open = false; ht.dataset.seen = 1; }
     const el = document.getElementById("resume");
     if (el && last) { el.hidden = false; el.textContent = "Continue " + last.q.t; el.setAttribute("href", last.q.href || last.q.h); el.dataset.b = last.q.b; const st = document.getElementById("start"); if (st) st.hidden = true; }
   }

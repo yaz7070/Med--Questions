@@ -56,6 +56,7 @@ export const DifferentialFrame: PageFrame = {
                     <a
                       href={`${root}/`}
                       class={slug === "index" ? "home active" : "home"}
+                      title="Home: all blocks and your progress"
                       aria-current={slug === "index" ? "page" : undefined}
                     >
                       <svg class="nav-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -85,6 +86,7 @@ export const DifferentialFrame: PageFrame = {
                     <a
                       href={`${root}/flagged/`}
                       class={current === "flagged/" ? "anki active" : "anki"}
+                      title="Questions you flagged to review"
                       aria-current={current === "flagged/" ? "page" : undefined}
                     >
                       <svg class="nav-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -124,7 +126,7 @@ export const DifferentialFrame: PageFrame = {
             <p class="disclaimer">
               For study use only. This site is not medical advice and is not an official Schulich or
               Western University resource. Questions and notes come from student summaries and practice
-              quizzes and may contain errors. Always check against your lectures, course materials and
+              quizzes and might contain errors. Always check against your lectures, course materials and
               current guidelines.
             </p>
           </footer>
