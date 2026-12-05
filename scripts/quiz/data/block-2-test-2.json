@@ -1,0 +1,723 @@
+{
+ "title": "Block 2 Practice Test 2",
+ "context": "Foundations of Medicine, Block 2, Weeks 5 to 8",
+ "questions": [
+  {
+   "c": "Week 5",
+   "p": "Mr. Liam Fraser, 42, an engineer, comes in at his wife's urging. For six weeks he has stayed in bed most mornings and has missed eight days of work. He has lost interest in cycling, which he loved. He says he feels worthless and that his family \"would be better off without me,\" although he has no plan. He has lost 5 kg without trying and wakes at 4 a.m. most days.\n\nHis father died of a heart attack five months ago. Liam says he still thinks of him daily. He drinks two beers on weekends and does not use drugs. He had a concussion playing hockey at 19. He takes no medications.\n\nHe completes the PHQ-9 in the clinic. He scores 3 on six items and 2 on two items, and 0 on one item. His total is 22. His GAD-7 is 9.\n\nVitals: BP 122/78, HR 70, RR 14, T 36.6°C, weight down 5 kg.\nExam: Flat affect, slowed speech. Normal neurological exam. No thyroid enlargement.\n\nWhat does his PHQ-9 score indicate, and what management does it call for?",
+   "o": [
+    "Severe depression, with pharmacotherapy, CBT and psychiatrist referral",
+    "Moderately severe depression, with pharmacotherapy and CBT but no referral",
+    "Moderate depression, consider pharmacotherapy or CBT",
+    "A normal grief response that is not a mental disorder",
+    "Mild depression, with watchful waiting and repeat at follow-up"
+   ],
+   "a": 0,
+   "e": "Correct: A. A PHQ-9 of 20-27 is severe depression. The plan is pharmacotherapy, CBT and psychiatrist referral. His total is 22.\nB: Moderately severe is 15-19.\nC: Moderate is 10-14.\nD: His symptoms are severe and interfere with work. Grief is an expectable response, but his level of interference and distress fits a disorder.\nE: Mild is 5-9.\nRed herring: His father's recent death tempts a grief label, and his old concussion tempts a brain injury cause. His GAD-7 of 9 is mild anxiety. The PHQ-9 total sets the band.\nTakeaway: PHQ-9: 0-4 minimal, 5-9 mild, 10-14 moderate, 15-19 moderately severe, 20-27 severe.",
+   "l": [
+    "W5 3.2",
+    "W5 3.1"
+   ]
+  },
+  {
+   "c": "Week 5",
+   "p": "Ms. Jade Morin, 27, a bartender, comes in for a sore wrist after a fall at a party two weeks ago. The wrist has healed well. While you take her history, she mentions that she uses cocaine on weekends and takes her roommate's prescription pills to sleep \"a few times a month.\" She drinks one or two drinks on the nights she works.\n\nShe says she has missed two shifts this year after nights out and has had arguments with her partner about drug use. She once tried to stop and was unable to. She has never had a seizure or an overdose. She smokes cannabis rarely. Her mother has depression. Her PHQ-9 is 6.\n\nYou ask her to complete the DAST-10, about the past 12 months. She answers \"yes\" to 7 of the 10 questions.\n\nVitals: BP 126/80, HR 82, RR 14, T 36.7°C.\nExam: Normal wrist range of motion. No needle marks. Normal heart and lung exam.\n\nWhat level of problems does her DAST-10 score show, and what is the suggested action?",
+   "o": [
+    "Low level, needing feedback and advice",
+    "Substantial level, needing intensive assessment and referral",
+    "Medium risk on alcohol, needing advice to cut down on drinking",
+    "No problems reported, needing encouragement and education",
+    "Moderate level, needing feedback and counselling"
+   ],
+   "a": 1,
+   "e": "Correct: B. A DAST-10 score of 6-8 shows a substantial level of problems. The suggested action is intensive assessment and referral. She scored 7.\nA: Low is 1-2.\nC: The DAST-10 screens for non-alcohol drug use. Her alcohol use is not what this score measures.\nD: No problems reported is a score of 0.\nE: Moderate is 3-5.\nRed herring: Her drinking at work tempts an alcohol tool answer. Her mother's depression and her PHQ-9 of 6 are distractors. The DAST-10 count of 7 sets the band.\nTakeaway: DAST-10: 0 none, 1-2 low, 3-5 moderate, 6-8 substantial.",
+   "l": [
+    "W5 3.2",
+    "W5 2.3"
+   ]
+  },
+  {
+   "c": "Week 5",
+   "p": "Mrs. Sunita Rao, 52, an elementary school teacher, comes for a periodic health encounter. She feels well. She walks 45 minutes most days and does yoga twice a week. She eats a mostly vegetarian diet. She has never smoked and drinks one glass of wine a month.\n\nHer mother had a stroke at 82 and her father has type 2 diabetes. A friend at work started a statin last month and told Sunita she \"should be on one too.\" Sunita asks whether she needs a cholesterol pill. She has no chest pain, no shortness of breath and no leg pain on walking.\n\nYou order a non-fasting lipid panel. You enter her results into the Framingham risk calculator, which gives a 10-year cardiovascular risk of 6%.\n\nVitals: BP 118/74, HR 64, RR 14, T 36.6°C, BMI 23.\nExam: Normal heart sounds. No carotid bruits. Normal peripheral pulses.\n\nLabs:\nTotal cholesterol 5.4 mmol/L\nLDL-C 3.2 mmol/L\nHDL-C 1.6 mmol/L\nFasting plasma glucose 5.2 mmol/L\n\nWhat is the best plan for her cholesterol?",
+   "o": [
+    "Lifestyle interventions and retest in 5 years with risk estimation",
+    "A statin, since her father has type 2 diabetes",
+    "Annual lipid panels, since her mother had a stroke",
+    "Lifestyle interventions and a moderate-potency statin now",
+    "Lifestyle interventions, a high-potency statin, and consider aspirin"
+   ],
+   "a": 0,
+   "e": "Correct: A. A Framingham risk below 10% is low. The plan is lifestyle interventions and a retest in 5 years with risk estimation. Her risk is 6%.\nB: Her father's diabetes does not change her calculated low risk.\nC: The lipid panel interval is every 5 years, not yearly.\nD: A moderate-potency statin is for medium risk, 10-19%.\nE: A high-potency statin and aspirin are for high risk, 20% or more.\nRed herring: Her friend's advice and her parents' illnesses push toward a statin. Her normal glucose rules out diabetes as a compelling risk factor. The 6% risk sets the plan.\nTakeaway: Low risk below 10%: lifestyle and retest in 5 years.",
+   "l": [
+    "W5 11.1",
+    "W5 8.1"
+   ]
+  },
+  {
+   "c": "Week 5",
+   "p": "Mr. Owen Pritchard, 55, a mail carrier, has a routine liver panel. One liver enzyme comes back five times higher than his result last year. He feels well. He drinks two beers a week and takes no medications or supplements. He has no abdominal pain, no jaundice and no weight loss. His other liver tests and his CBC are normal. His brother has fatty liver disease.\n\nYou work through the approach to unexpected lab results. The result does not fit his other tests, his past values or his presentation. You check pre-analytical factors: he fasted as asked, the tube was correct and full, and the courier delivered it on time without hemolysis. You check analytical factors: the lab's controls that day were in range and his tube label matched. You check post-analytical factors: the value in his chart matches the lab report, and the reference interval is the correct one for his age and sex.\n\nYou still cannot explain the result.\n\nVitals: BP 126/80, HR 70, RR 14, T 36.6°C, BMI 27.\nExam: No jaundice. Liver not enlarged. No tenderness.\n\nWhat is the next step in the approach?",
+   "o": [
+    "Consider that the result is correct",
+    "Order an ultrasound for fatty liver disease",
+    "Consult with a lab professional",
+    "Reconsider pre-analytical explanations",
+    "Consider additional testing with a different method"
+   ],
+   "a": 2,
+   "e": "Correct: C. After pre-analytical, analytical and post-analytical explanations, step 5 is to consult with a lab professional. They explain the result or suggest other tests.\nA: Accepting the result as correct is step 7, the last step.\nB: His brother's fatty liver is a distractor, and the approach comes before new imaging.\nD: You have already checked pre-analytical factors fully.\nE: Additional testing is step 6, after consulting the lab.\nRed herring: His brother's fatty liver disease tempts imaging, and his beer intake tempts an alcohol cause. The approach says to consult a lab professional next.\nTakeaway: Unexpected results: understand, pre-, analytical, post-analytical, consult lab, more testing, consider it correct.",
+   "l": [
+    "W5 7.4",
+    "W5 7.3"
+   ]
+  },
+  {
+   "c": "Week 5",
+   "p": "Dr. Imani, a pathology resident, reviews a slide from a lymph node in a patient whose infection has cleared. Her supervisor asks her to describe how the extra immune cells made during the infection were removed once they were no longer needed.\n\nThe slide shows scattered single cells that have shrunk. Their nuclei are condensed and broken into fragments. Nearby macrophages have engulfed small cell fragments. There are no neutrophils, no swelling of the tissue and no leakage of cell contents into the surrounding tissue. The cell membranes of the dying cells look intact until the fragments are eaten.\n\nOn the next slide, from a different patient, she sees a patch of heart muscle with swollen dead cells, broken membranes and many neutrophils. Her supervisor says that slide is for next week.\n\nThe patient whose lymph node is on the first slide is a 40-year-old woman. She had a sore throat and swollen neck glands that resolved three weeks ago. She has no fever now. She takes no medications.\n\nWhich process best explains the cell death on the first slide?",
+   "o": [
+    "Hyperplasia",
+    "Metaplasia",
+    "Atrophy",
+    "Apoptosis",
+    "Necrosis"
+   ],
+   "a": 3,
+   "e": "Correct: D. Apoptosis is a controlled suicide program. Dead cells and fragments are devoured before contents leak out, with no inflammation. It is often physiologic, eliminating unwanted cells.\nA: Hyperplasia is an increase in cell number, the opposite of this process.\nB: Metaplasia is a change from one specialized cell type to another.\nC: Atrophy is a reduction in cell size or number as an adaptation, not cell death with fragments.\nE: Necrosis causes loss of membrane integrity, leakage and inflammation. That fits the second slide, not the first.\nRed herring: The heart muscle slide with neutrophils is a necrosis distractor. The cleared infection tempts an inflammatory answer, but this slide shows no inflammation.\nTakeaway: Necrosis: membrane loss, leakage, inflammation. Apoptosis: controlled, no inflammation.",
+   "l": [
+    "W5 9.8"
+   ]
+  },
+  {
+   "c": "Week 5",
+   "p": "Mr. Tobias Klein, 61, a retired machinist, had surgery and radiation for a cancer in his chest five months ago. The treatment damaged the main lymphatic channel that runs up through his chest and drains into the left subclavian and internal jugular veins.\n\nHe now has swelling of both legs, his abdomen wall and his left arm. The swelling has grown slowly over two months. His right arm, the right side of his face and the right side of his chest look normal. He has no shortness of breath when lying flat and no chest pain. His heart was normal on a recent echocardiogram. He has mild high blood pressure treated with one medication that has not changed in years.\n\nHis brother had a blood clot in one leg after a long flight. Tobias has not travelled. He says his ankles also swelled one hot summer years ago and went down on their own.\n\nVitals: BP 128/78, HR 74, RR 14, T 36.7°C, SpO2 98%.\nExam: Non-pitting swelling of both legs and the left arm. No calf tenderness. Normal heart sounds. No neck vein distension.\n\nWhich structure's blockage best explains his swelling pattern?",
+   "o": [
+    "Superior vena cava",
+    "Thoracic duct",
+    "Right lymphatic duct",
+    "Cisterna chyli alone",
+    "Left subclavian artery"
+   ],
+   "a": 1,
+   "e": "Correct: B. The thoracic duct drains three quarters of the body, including the left upper limb and the lower body, into the left subclavian and internal jugular veins. His left arm and both legs swell, and his right upper quadrant is spared.\nA: The SVC is a vein, and his neck veins are not distended.\nC: The right lymphatic duct drains only the right head, neck, thorax and upper limb, which are normal.\nD: The cisterna chyli collects lymph from the lower body, but a block there would spare the left arm.\nE: An artery does not drain tissue fluid.\nRed herring: His brother's clot tempts a vein cause in one leg, but both legs and the left arm swell. His old summer ankle swelling and his BP drug are distractors. The pattern matches thoracic duct drainage.\nTakeaway: Thoracic duct: three quarters of the body. Right lymphatic duct: right upper quadrant.",
+   "l": [
+    "W5 9.1",
+    "W5 9.14"
+   ]
+  },
+  {
+   "c": "Week 5",
+   "p": "A lab compares two new screening tests for the same disease. For each test it plots the true positive rate against the false positive rate across many cut-offs. Test A's curve has a larger area under it than Test B's curve. Test B costs less. Which conclusion is correct?",
+   "o": [
+    "Test B is more effective",
+    "Test A has a higher prevalence",
+    "Test A is more effective",
+    "Both tests are equally effective"
+   ],
+   "a": 2,
+   "e": "Correct: C. On an ROC curve, a larger area under the curve means greater effectiveness.\nA: Lower cost does not make a test more effective.\nB: Prevalence is a property of the population, not of a test.\nD: A larger area under the curve shows a difference.\nRed herring: Test B's lower cost tempts B. The area under the curve is the measure of effectiveness.",
+   "l": [
+    "W5 7.1"
+   ]
+  },
+  {
+   "c": "Week 5",
+   "p": "A hospital committee wants to judge the quality of a new national practice guideline on cholesterol screening before adopting it. They need a tool built to rate how rigorously and transparently the guideline was developed, scored on a 7-point scale. Which tool fits?",
+   "o": [
+    "QUADAS-2",
+    "STARD",
+    "AGREE II",
+    "Framingham risk score"
+   ],
+   "a": 2,
+   "e": "Correct: C. AGREE II assesses the methodological rigor and transparency of guideline development. Each of six domains is rated on a 7-point scale.\nA: QUADAS-2 rates the quality of published diagnostic accuracy studies.\nB: STARD is a 30-item checklist for reporting diagnostic accuracy studies.\nD: The Framingham score estimates a patient's cardiovascular risk.\nRed herring: The cholesterol topic tempts Framingham. The object being rated is a guideline.",
+   "l": [
+    "W5 7.4",
+    "W5 6.6"
+   ]
+  },
+  {
+   "c": "Week 5",
+   "p": "A 30-year-old man has worried about his job, health and finances for three months. The worry interferes with his work, and he has muscle tension and insomnia. His friend says he has an anxiety disorder. Using the notes, how long do anxiety disorder symptoms usually last before the label applies?",
+   "o": [
+    "About 6 months",
+    "About 1 month",
+    "About 12 months",
+    "About 2 weeks"
+   ],
+   "a": 0,
+   "e": "Correct: A. Anxiety disorder needs sustained symptoms, usually 6 months, that are excessive and interfere with functioning.\nB: One month is not the duration the notes give.\nC: One year is longer than the notes require.\nD: About 2 weeks is the usual duration for major depressive disorder.\nRed herring: His interference with work tempts a disorder label now. Three months is short of the usual 6 months.",
+   "l": [
+    "W5 3.1"
+   ]
+  },
+  {
+   "c": "Week 5",
+   "p": "A 66-year-old woman has had high blood pressure for 20 years. An echocardiogram shows a thick left ventricular wall. A pathologist explains that the heart muscle cells are larger, but no new heart muscle cells have formed. Which adaptation is this?",
+   "o": [
+    "Hyperplasia",
+    "Hypertrophy",
+    "Metaplasia",
+    "Atrophy"
+   ],
+   "a": 1,
+   "e": "Correct: B. Hypertrophy is an increase in cell size that enlarges the organ. No new cells form, the cells only grow larger.\nA: Hyperplasia is an increase in cell number, and permanent cells such as cardiac myocytes cannot use it.\nC: Metaplasia is a change of cell type.\nD: Atrophy is a reduction in size or number.\nRed herring: A thicker organ tempts hyperplasia. Heart muscle cells are permanent and grow larger, not more numerous.",
+   "l": [
+    "W5 9.9",
+    "W5 9.14"
+   ]
+  },
+  {
+   "c": "Week 6",
+   "p": "Mrs. Carmen Ortiz, 47, an office manager, found a lump in her right breast two weeks ago. It feels tender at times. She has no nipple discharge and no skin changes. Her periods are regular. She is not breastfeeding.\n\nHer cousin was diagnosed with breast cancer at 52. Carmen had a bruise on her right breast after a car seatbelt pressed on it during a sudden stop a month ago. She has no fever. She has had no weight loss or night sweats.\n\nVitals: BP 120/76, HR 74, RR 14, T 36.7°C.\nExam: A 2 cm smooth, round, well circumscribed, slightly mobile mass in the upper outer quadrant of the right breast. No skin redness or dimpling. No axillary lymph nodes.\n\nUltrasound: A 2 cm well demarcated, fluid-filled sac with smooth margins. No solid component.\n\nThe radiologist inserts a needle and drains clear fluid. The mass collapses completely and no lump remains. The fluid is sent to the lab and contains no blood.\n\nWhat is the most likely diagnosis?",
+   "o": [
+    "Fibroadenoma",
+    "Malignant neoplasm",
+    "Cyst",
+    "Fat necrosis",
+    "Abscess"
+   ],
+   "a": 2,
+   "e": "Correct: C. A cyst is a sac filled with air, fluid or semi-solid that collapses when the fluid is removed. It is well demarcated with smooth margins.\nA: A fibroadenoma is a firm solid nodule. It does not collapse with drainage.\nB: The mass is fluid-filled with no solid part and disappeared after drainage.\nD: Fat necrosis follows trauma, but it does not drain clear fluid and collapse.\nE: An abscess contains pus with acute inflammation. Her fluid is clear and she has no fever.\nRed herring: The seatbelt bruise points to fat necrosis. Her cousin's cancer points to E. Clear fluid and complete collapse confirm a cyst.",
+   "l": [
+    "W6 2.4",
+    "W6 3.1"
+   ]
+  },
+  {
+   "c": "Week 6",
+   "p": "Mr. Daniel Osei, 56, a bus driver, comes for a periodic health encounter. He feels well. He has no abdominal pain, no change in bowel habits, no blood in his stool and no weight loss. A CBC last month was normal with no anemia.\n\nHis father was diagnosed with colorectal cancer at 61 and had surgery. His wife saw an advertisement for the FIT program and brought a kit home for him. Daniel asks whether he should do the FIT kit like his co-workers. He has never had a colonoscopy. He has no history of inflammatory bowel disease or polyps.\n\nHe smokes half a pack a day and eats red meat most days. His BMI is 31. He drinks four beers on weekends.\n\nVitals: BP 134/84, HR 76, RR 14, T 36.7°C.\nExam: Normal abdominal exam. No masses.\n\nHe asks whether average-risk FIT screening fits him.\n\nIs he eligible for average-risk colorectal screening with FIT?",
+   "o": [
+    "No, his BMI of 31 makes him high risk",
+    "No, he is too old to start screening at 56",
+    "No, his first-degree relative with colorectal cancer excludes him",
+    "Yes, he is 50-74 and has no symptoms, so he should do FIT every 2 years",
+    "Yes, but only after he stops smoking"
+   ],
+   "a": 2,
+   "e": "Correct: C. A first-degree relative with colorectal cancer is listed under who is out of average-risk screening. His father had colorectal cancer.\nA: Obesity is a modifiable risk factor, but it is not an exclusion in the screening table.\nB: Colorectal screening runs from 50 to 74.\nD: He meets the age and symptom criteria, but his father's cancer excludes him.\nE: Smoking does not decide eligibility for colorectal screening.\nRed herring: His age, his co-workers and the kit at home push toward FIT. His lifestyle risks are distractors. His father's cancer moves him out of average-risk screening.\nTakeaway: Colorectal who is out: previous CRC or polyps, IBD, symptoms, first-degree relative with CRC or a hereditary syndrome.",
+   "l": [
+    "W6 7.11",
+    "W6 3.3"
+   ]
+  },
+  {
+   "c": "Week 6",
+   "p": "Ms. Priya Nair, 23, a nursing student, comes for a sexual health visit. She has had one male partner for two years and uses an oral contraceptive. She had both doses of the HPV vaccine in grade 8. She has no abnormal bleeding, no pelvic pain and no discharge.\n\nHer older sister, 29, had an abnormal Pap test last year that led to a colposcopy. Priya asks for a Pap test today because she is worried after her sister's result. She read on a forum that all sexually active women should start Pap tests at 21. Her mother had a hysterectomy for fibroids.\n\nShe smokes two cigarettes a week at parties. She has no other medical history and no allergies.\n\nVitals: BP 112/70, HR 72, RR 14, T 36.7°C, BMI 22.\nExam: Normal abdominal exam. A pelvic exam is not needed today.\n\nShe asks when she should start Pap tests and how often.\n\nWhat is the correct advice for her cervical screening?",
+   "o": [
+    "Start Pap tests today, since she is sexually active",
+    "No Pap tests, since she had the HPV vaccine",
+    "Start at 21 and repeat every year",
+    "Start at 30, with a Pap test every 5 years",
+    "Start Pap tests at age 25, every 3 years"
+   ],
+   "a": 4,
+   "e": "Correct: E. Cervical screening is for sexually active women 25-70, with a Pap test every 3 years. She is 23.\nA: Being sexually active is required, but screening starts at 25.\nB: HPV vaccination prevents infection but does not replace the Pap test.\nC: Starting at 21 yearly is not in the notes' screening table.\nD: Age 30 and every 5 years do not match the table.\nRed herring: Her sister's abnormal Pap and the forum post push toward testing now. Her HPV vaccine tempts D. The screening table sets 25 and every 3 years.\nTakeaway: Cervical: women 25-70, sexually active, Pap every 3 years. Exit after 70 with 3+ negatives in 10 years.",
+   "l": [
+    "W6 7.11",
+    "W6 8.2"
+   ]
+  },
+  {
+   "c": "Week 6",
+   "p": "Mrs. Grace Whitfield, 55, sees you because she worries about cancer in her family. Her father had colon cancer at 74. Her paternal aunt had colon cancer at 78. Her older brother had colon cancer at 70. All three were smokers who ate a diet high in red meat. No relative had cancer before 65. No relative had more than one primary cancer.\n\nShe is of English descent. Her mother's side has no cancer history. A friend told her that cancer \"in the genes\" means she should get a genetic panel. Grace has no symptoms. She had a normal colonoscopy two years ago. She exercises daily and has never smoked.\n\nYou review three generations on both sides. You note late-onset common cancers on one side and shared lifestyle factors.\n\nVitals: BP 122/78, HR 66, RR 14, T 36.6°C, BMI 24.\nExam: Normal.\n\nShe asks what type of cancer pattern her family shows, and whether she has a higher risk than the general population.\n\nWhich category best fits this family's cancer pattern?",
+   "o": [
+    "Hereditary cancer, with a mutation in every cell",
+    "Hereditary cancer, needing a 37-gene hereditary cancer panel first",
+    "Familial cancer, with no added risk to her",
+    "Sporadic cancer, with no added risk to her",
+    "Familial cancer, with a risk 2-3 times the general population"
+   ],
+   "a": 4,
+   "e": "Correct: E. Familial cancer is clustering of common cancers in relatives through shared genes and environment. First-degree relatives have 2-3 times the general population risk. Her family has late-onset cancers and shared lifestyle factors.\nA: Hereditary cancer shows early onset, multiple primaries or a Mendelian pattern. Her family's cancers came late with no multiple primaries.\nB: Without hereditary features, a panel is not the first step.\nC: First-degree relatives in familial cancer do have added risk.\nD: Sporadic cancer arises in one person. Three relatives on one side suggests clustering.\nRed herring: Three affected relatives tempt hereditary cancer, and her friend's advice tempts a panel. Late onset, single primaries and shared lifestyle point to familial cancer.\nTakeaway: Sporadic 70-85%, familial 10-20%, hereditary 5-10%.",
+   "l": [
+    "W6 7.5",
+    "W6 6.3"
+   ]
+  },
+  {
+   "c": "Week 6",
+   "p": "Mr. Joseph Morningstar, 62, is a member of a First Nation in northern Ontario. He was recently diagnosed with lung cancer after a referral to a city hospital four hours from his home. He has met the surgeon, the medical oncologist and the radiation oncologist. His family doctor in his community follows him closely.\n\nHe tells his family doctor that he feels lost in the city hospital. He does not know which clinic to go to, he missed an appointment because the letter went to the wrong address, and he is unsure how to arrange travel. He says staff speak quickly and he does not feel his culture is understood. His daughter helps when she gets time off work.\n\nHis pain is controlled with acetaminophen. He has no fever. His mood is low but he has no thoughts of self-harm. He has mild COPD and uses an inhaler.\n\nVitals: BP 128/78, HR 80, RR 18, T 36.8°C, SpO2 94%.\nExam: Reduced breath sounds at the right base. No new findings.\n\nWhich team member is best placed to help him navigate the health care system?",
+   "o": [
+    "Palliative care physician",
+    "Medical oncologist",
+    "Primary care physician in his community",
+    "Indigenous health navigator",
+    "Genetics counsellor"
+   ],
+   "a": 3,
+   "e": "Correct: D. The Indigenous health navigator provides advocacy to navigate the health care system and counselling. Joseph is lost in the system and feels his culture is not understood.\nA: Palliative care relieves suffering and improves quality of life. His main need now is navigation.\nB: The medical oncologist gives systemic therapy, not navigation.\nC: His family doctor gives screening, symptom relief, counselling and referrals. Navigating the city hospital is the navigator's role.\nE: A genetics counsellor handles risk assessment and testing of family members.\nRed herring: His low mood and COPD distract toward medical roles. His missed appointment and travel problems point to a navigation role.",
+   "l": [
+    "W6 12.1",
+    "W6 10.2"
+   ]
+  },
+  {
+   "c": "Week 6",
+   "p": "Mr. Andre Dubois, 41, a graphic designer, has had HIV for 12 years. He stopped his HIV medications two years ago after losing his drug coverage when he changed jobs. He comes in because purple patches have appeared on his legs and inside his mouth over two months. They are not painful or itchy.\n\nHe has had a dry cough for a week after his niece had a cold. He spent three weeks in Brazil last year. He has no fever and no night sweats. He has lost 3 kg. He had hepatitis B vaccines years ago. He smokes a few cigarettes a day. His mother had melanoma at 70.\n\nVitals: BP 118/72, HR 84, RR 16, T 36.9°C, SpO2 97%.\nExam: Several flat to raised purple lesions on both shins and on the hard palate. No lymph node enlargement. Clear lungs.\n\nA skin biopsy shows Kaposi sarcoma.\n\nHis CD4 count is low.\n\nWhich virus is linked to this cancer?",
+   "o": [
+    "Human papillomavirus",
+    "Human herpesvirus 8",
+    "Hepatitis B virus",
+    "HTLV-1",
+    "Epstein-Barr virus"
+   ],
+   "a": 1,
+   "e": "Correct: B. HHV8, the Kaposi sarcoma-associated herpesvirus, causes Kaposi sarcoma, typically in people with HIV.\nA: HPV is linked to cervical, anal and oropharyngeal cancers.\nC: Hepatitis B is linked to hepatocellular carcinoma.\nD: HTLV-1 is linked to adult T-cell lymphoma.\nE: EBV is linked to nasopharyngeal cancer, Burkitt and Hodgkin lymphoma.\nRed herring: His mother's melanoma tempts a skin cancer link, and the mouth lesions tempt HPV. His recent cold and travel are distractors. Kaposi sarcoma with HIV points to HHV8.",
+   "l": [
+    "W6 7.7",
+    "W6 2.4"
+   ]
+  },
+  {
+   "c": "Week 6",
+   "p": "In the two stage clonal expansion model, a pool of premalignant cells has formed and grown in a smoker's airway. A second, rapid genetic alteration then turns one of these cells into a malignant cell. Which step of the model does this describe?",
+   "o": [
+    "Initiation",
+    "Progression",
+    "Transformation",
+    "Promotion"
+   ],
+   "a": 2,
+   "e": "Correct: C. Transformation is the second rapid alteration that produces a malignant cell from the pool of premalignant cells.\nA: Initiation is the first genetic alteration that makes a premalignant cell.\nB: Progression runs from the malignant cell to clinical cancer.\nD: Promotion is the growth of premalignant cells.\nRed herring: A genetic alteration tempts initiation. This is the second alteration, after the premalignant pool exists.",
+   "l": [
+    "W6 7.4",
+    "W6 7.3"
+   ]
+  },
+  {
+   "c": "Week 6",
+   "p": "A pathologist reviews a tumour from a 60-year-old man. She notes that the cells show little or no coordinated differentiation and no longer resemble the tissue they came from. Which of the four defining characteristics of cancer cells does this describe?",
+   "o": [
+    "Autonomy",
+    "Metastasis",
+    "Anaplasia",
+    "Clonality"
+   ],
+   "a": 2,
+   "e": "Correct: C. Anaplasia means cell differentiation is less or not at all coordinated.\nA: Autonomy means growth resists normal regulation.\nB: Metastasis means malignant cells spread and grow elsewhere.\nD: Clonality means one cell gives rise to many malignant cells.\nRed herring: Poor differentiation also links to grade, which tempts autonomy. The definition matches anaplasia.",
+   "l": [
+    "W6 7.2",
+    "W6 4.1"
+   ]
+  },
+  {
+   "c": "Week 6",
+   "p": "A health reporter writes that breast cancer causes more deaths in Canada than any other cancer except lung. A statistician corrects the ranking of cancer mortality in Canada, using national data for men and women combined. Which cancer ranks third, after lung and colorectum?",
+   "o": [
+    "Breast",
+    "Pancreas",
+    "Prostate",
+    "Stomach"
+   ],
+   "a": 1,
+   "e": "Correct: B. Canadian cancer mortality ranks lung, colorectum, pancreas, breast, then prostate.\nA: Breast ranks fourth in Canadian mortality.\nC: Prostate ranks fifth.\nD: Stomach ranks third in worldwide mortality, not Canadian.\nRed herring: The reporter's claim tempts breast. Stomach is the worldwide third.",
+   "l": [
+    "W6 7.1"
+   ]
+  },
+  {
+   "c": "Week 6",
+   "p": "A 34-year-old woman has a 30% personal lifetime risk of breast cancer based on her family history. She has no known gene mutation. She asks which breast screening test the notes list for high-risk groups like hers, in addition to mammography. Which test fits?",
+   "o": [
+    "Fine needle aspiration",
+    "Breast MRI",
+    "Contrast enhanced mammography alone",
+    "Full body CT"
+   ],
+   "a": 1,
+   "e": "Correct: B. MRI is used for screening high-risk groups, including a personal lifetime risk of 25% or more based on family history.\nA: Fine needle aspiration samples a lesion. It is not a screening test.\nC: Contrast enhanced mammography is a form of mammogram, not the high-risk screening test listed.\nD: Full body CT is for staging after biopsy, never for screening.\nRed herring: Having no known mutation tempts average-risk screening. Her lifetime risk above 25% qualifies her for MRI.",
+   "l": [
+    "W6 3.2",
+    "W6 7.11"
+   ]
+  },
+  {
+   "c": "Week 7",
+   "p": "Mr. Harold Jensen, 79, is on day 2 after a knee replacement. Last night he became confused and agitated. He pulled at his IV, did not know he was in hospital and tried to climb out of bed. This morning he is drowsy and then restless by turns. Before surgery he lived alone, managed his own finances and drove.\n\nHe received a spinal anesthetic and has taken acetaminophen only for pain since surgery. He has had no opioids, sedatives or new drugs. His sodium, calcium and glucose this morning are normal. He has no fever, no cough and a clean surgical wound. He had a bowel movement yesterday. His pain is 2 out of 10.\n\nHis urine catheter was removed 18 hours ago, and he has not passed urine since. His wife says he has had a weak urine stream for years from an enlarged prostate.\n\nVitals: BP 148/88, HR 94, RR 18, T 36.9°C, SpO2 96%.\nExam: Distracted, cannot list months backwards. Tender, firm swelling above the pubic bone. A bladder scan shows 950 mL of urine.\n\nWhich delirium precipitant from DIMESPPP is most likely?",
+   "o": [
+    "Pee, from urinary retention",
+    "Metabolic, from an electrolyte problem",
+    "Infection",
+    "Drugs",
+    "Pain"
+   ],
+   "a": 0,
+   "e": "Correct: A. Pee in DIMESPPP includes urinary retention. He has not voided for 18 hours, has a large prostate and a bladder scan of 950 mL.\nB: His sodium, calcium and glucose are normal.\nC: He has no fever, cough or wound infection.\nD: He has taken only acetaminophen, with no sedatives or opioids.\nE: His pain is controlled at 2 out of 10.\nRed herring: Recent surgery and anesthesia tempt drugs. A normal bowel movement rules out poo. The full bladder and retention point to pee.\nTakeaway: DIMESPPP: drugs, infection, metabolic, environmental, structural, pee, poo, pain.",
+   "l": [
+    "W7 8.2",
+    "W7 8.1"
+   ]
+  },
+  {
+   "c": "Week 7",
+   "p": "Mrs. Doris Campbell, 82, is in hospital after a fall at home that bruised her hip. X-rays show no fracture. She lives alone in a bungalow. She has fallen twice in six months, once in the bathroom and once on her front steps.\n\nSince the fall she is afraid to walk and holds onto furniture. She has never used a cane or walker. She has osteoarthritis of both knees. Her medications were reviewed by the pharmacist yesterday, and her sleeping pill was stopped. Her eye exam three months ago was normal. Her daughter set up meal delivery last week, and the dietitian found her nutrition adequate.\n\nThe team wants a full assessment of her falls risk, whether she needs a gait aid and how to address her fear of falling before she goes home.\n\nVitals: BP 132/78 lying, 128/76 standing, HR 76, RR 16, T 36.6°C.\nExam: Slow, cautious gait. Reduced knee range of motion. Bruised left hip with full range of motion. Normal strength. MoCA 27.\n\nWhich team member is best suited for this assessment?",
+   "o": [
+    "Speech and language pathologist",
+    "Social worker",
+    "Pharmacist",
+    "Registered dietitian",
+    "Physiotherapist"
+   ],
+   "a": 4,
+   "e": "Correct: E. The physiotherapist completes a full assessment of falls risk, gait aid needs and fear of falling, and gives tools to improve mobility.\nA: Speech and language pathology addresses speech and swallowing.\nB: The social worker supports safety, caregiver burden and future planning, not gait assessment.\nC: The pharmacist already reviewed her drugs.\nD: The dietitian already found her nutrition adequate.\nRed herring: Her stopped sleeping pill tempts the pharmacist, and meal delivery tempts the dietitian. Both are done. Her gait, gait aid and fear of falling point to the physiotherapist.",
+   "l": [
+    "W7 10.1",
+    "W7 9.8"
+   ]
+  },
+  {
+   "c": "Week 7",
+   "p": "Mrs. Mabel Turner, 84, has moderate Alzheimer disease and lives in long-term care. Over two months she has become agitated each afternoon. She paces, calls out and twice pushed a staff member. She cries and says she is worthless.\n\nThe team has used DICE. They described the symptoms and recorded when they happen. They investigated causes: she has no pain, no constipation and no urinary retention, and no drugs have changed. They created a plan with music therapy, afternoon walks and a quiet room. After six weeks, they evaluated the plan and found the behaviour has not improved.\n\nHer daughter asks for \"something to calm her down, like the antipsychotic my friend's mother got.\" A nurse suggests a sleeping pill at bedtime.\n\nVitals: BP 126/74, HR 78, RR 16, T 36.7°C.\nExam: No signs of pain. Soft abdomen. Bladder not palpable. No new neurological signs.\n\nNon-drug measures have failed. Which drug option fits the notes as the next step for her behavioural symptoms?",
+   "o": [
+    "An SSRI such as citalopram",
+    "An antipsychotic such as risperidone",
+    "An anticholinergic such as dimenhydrinate",
+    "A benzodiazepine at bedtime",
+    "A cholinesterase inhibitor at a double dose"
+   ],
+   "a": 0,
+   "e": "Correct: A. For BPSD, the notes list SSRIs such as citalopram and escitalopram for pharmacologic management, with antipsychotics as a last resort.\nB: Antipsychotics are a last resort, and Choosing Wisely advises against them as first choice for BPSD.\nC: Anticholinergics are high-risk drugs that cause falls and drowsiness.\nD: Choosing Wisely advises against benzodiazepines as first choice for agitation.\nE: Doubling her cholinesterase inhibitor is not in the BPSD plan.\nRed herring: Her daughter's request tempts an antipsychotic, and the nurse's suggestion tempts a sedative. The notes put SSRIs before antipsychotics.\nTakeaway: BPSD: non-drug first with DICE, then SSRIs, antipsychotics last.",
+   "l": [
+    "W7 7.6"
+   ]
+  },
+  {
+   "c": "Week 7",
+   "p": "Mr. Kenneth Roy, 63, a retired plumber, has had weakness in his right foot for three weeks. He trips on the stairs because his toes catch. Before it started, he lifted a heavy water heater and felt a sharp pain in his low back that spread down his right leg. The pain has eased but the weakness remains.\n\nHe has type 2 diabetes for ten years with good control. He has high blood pressure and his father had a stroke at 75. He has no trouble speaking and no weakness in his arms or face. His bladder and bowels work normally.\n\nVitals: BP 138/82, HR 72, RR 14, T 36.6°C.\nExam: Weakness only in the muscles that lift the right foot and big toe. Strength is normal elsewhere, including the left leg. Mild wasting of the muscles on the front of the right shin. Normal tone. Reduced reflex at the right ankle. Plantar response flexor. A few fasciculations in the right shin. Numbness over the top of the right foot in a single band. Normal sensation elsewhere.\n\nWhere is the lesion most likely?",
+   "o": [
+    "Thoracic spinal cord",
+    "Muscle",
+    "Neuromuscular junction",
+    "Spinal root",
+    "Brain"
+   ],
+   "a": 3,
+   "e": "Correct: D. He has LMN signs (atrophy, reduced reflex, flexor plantar, fasciculations) in a single myotome after back strain. Weakness only in the distribution of a root localizes to a spinal root.\nA: The thoracic cord gives paraparesis with UMN signs in both legs.\nB: Muscle disease gives generalized proximal weakness.\nC: The NMJ gives eye and swallowing weakness.\nE: A brain lesion gives UMN signs such as hyperreflexia and a Babinski response.\nRed herring: His father's stroke and his blood pressure tempt the brain. His diabetes tempts nerves. LMN signs in one myotome after lifting point to a root.\nTakeaway: UMN: hyperreflexia, Babinski, spasticity. LMN: atrophy, fasciculations, low reflexes.",
+   "l": [
+    "W7 6.3",
+    "W7 6.4"
+   ]
+  },
+  {
+   "c": "Week 7",
+   "p": "Mrs. Lucille Bergeron, 74, was watching television with her husband when, within two minutes, her right arm went weak and her speech became jumbled. She understood him but was unable to get her words out. He called 911.\n\nShe has atrial fibrillation and stopped her blood thinner a month ago because of a nosebleed. She has high blood pressure. She had migraines with visual aura in her 30s, which faded over minutes, but none in 30 years. She had a cold last week. She did not hit her head.\n\nVitals in the emergency department, 40 minutes after onset: BP 178/96, HR 104 irregular, RR 18, T 36.9°C, glucose 6.2 mmol/L.\nExam: Right face and arm weakness. Brisk reflexes on the right. Right extensor plantar response. Effortful, halting speech with good comprehension. Normal left side.\n\nHer symptoms have not improved over the 40 minutes.\n\nWhich localization and cause best fit her presentation?",
+   "o": [
+    "Brain, migraine aura",
+    "Brain, hyperacute stroke",
+    "Cervical spinal cord, tumour",
+    "Spinal root, inflammation",
+    "Brain, acute infection"
+   ],
+   "a": 1,
+   "e": "Correct: B. Language impairment with right face and arm UMN signs localizes to the brain. Onset over seconds to minutes is hyperacute, which fits stroke.\nA: Migraine aura is also hyperacute, but it resolves over minutes. Hers has lasted 40 minutes, and her aura history is decades old.\nC: Cord lesions do not cause language impairment, and tumours are subacute.\nD: A root lesion gives LMN signs in one myotome.\nE: Infection is acute or subacute, over hours to days, not minutes.\nRed herring: Her past migraine aura and last week's cold point to B and E. Her stopped blood thinner and the persistent deficit point to stroke.\nTakeaway: Hyperacute: stroke, migraine aura, trauma. Subacute: inflammation, infection, tumour, toxic.",
+   "l": [
+    "W7 6.5",
+    "W7 6.4"
+   ]
+  },
+  {
+   "c": "Week 7",
+   "p": "Mr. Albert Singh, 89, lives with his son and daughter-in-law. He has advanced Parkinson-like stiffness and moderate dementia. He now needs help with all personal care, including bathing, dressing, toileting and eating. His son works nights and his daughter-in-law has back pain from lifting him.\n\nThe family has used personal support workers through home care, but the hours do not cover his needs. They ask the social worker about other living options. They want full care. They have limited savings and hope for government help with costs. Albert enjoys music and his family visits daily.\n\nHis daughter-in-law has heard that retirement homes provide meals and cleaning. A neighbour suggested a seniors apartment in their building.\n\nVitals: BP 118/70, HR 74, RR 16, T 36.6°C.\nExam: Rigid limbs, slow movements. Needs two people to transfer. MoCA 11.\n\nThe social worker reviews the options with the family.\n\nWhich living option best fits his needs and the family's finances?",
+   "o": [
+    "Seniors apartment",
+    "An adult day program alone",
+    "Staying home with more meal delivery",
+    "Nursing home or long-term care",
+    "Retirement home"
+   ],
+   "a": 3,
+   "e": "Correct: D. Nursing homes and long-term care provide full care, with personal finances and Ontario government subsidies. He needs full care and the family needs financial help.\nA: Seniors apartments are independent units with private pay.\nB: A day program does not provide overnight full care.\nC: Meal delivery does not meet his personal care needs.\nE: Retirement homes provide meals and cleaning but are expensive private pay and do not give full care.\nRed herring: The daughter-in-law's view of retirement homes and the neighbour's apartment suggestion distract. Full care plus government subsidies point to LTC.",
+   "l": [
+    "W7 10.3",
+    "W7 10.1"
+   ]
+  },
+  {
+   "c": "Week 7",
+   "p": "An 86-year-old man has a cough and crackles at his right lung base. His chest X-ray shows pneumonia. His temperature is 36.9°C and has been normal all week. A student asks why he has no fever. Which age-related change best explains this?",
+   "o": [
+    "Decreased immune function, with afebrile infections",
+    "Diastolic dysfunction from stiff ventricles",
+    "Decreased forced expiratory volume",
+    "Decreased thirst drive and less ADH production at night"
+   ],
+   "a": 0,
+   "e": "Correct: A. Aging decreases immune function, which includes afebrile infections.\nB: Diastolic dysfunction is a cardiovascular change and does not affect fever.\nC: Decreased forced expiratory volume is a respiratory change and does not explain the missing fever.\nD: Decreased thirst and ADH affect volume regulation, not fever.\nRed herring: His lung findings tempt the respiratory change. The missing fever is an immune change.",
+   "l": [
+    "W7 1.6",
+    "W7 9.6"
+   ]
+  },
+  {
+   "c": "Week 7",
+   "p": "A researcher studies factors linked to living past 100 years. She compares several women in her study who have a family history of reaching extreme old age. Which feature in a woman is listed in the notes as linked to becoming a centenarian?",
+   "o": [
+    "A BMI below 20",
+    "Extra snacks between meals to keep weight up",
+    "High neuroticism",
+    "Naturally having a child after age 40"
+   ],
+   "a": 3,
+   "e": "Correct: D. The notes list females who naturally have a child after 40 among features of centenarians.\nA: Healthy aging lists a BMI of 24-30.\nB: Healthy aging advises no snacking between meals.\nC: Low neuroticism, not high, is linked to longevity.\nRed herring: A low BMI sounds healthy, but the notes give 24-30.",
+   "l": [
+    "W7 1.1"
+   ]
+  },
+  {
+   "c": "Week 7",
+   "p": "A clinic screens all patients over 60 for depression with the PHQ-2. A 71-year-old widower scores 3. He has no thoughts of self-harm. His family doctor wants to know whether this is a positive screen. What is the PHQ-2 cut-off in the notes?",
+   "o": [
+    "5",
+    "2",
+    "10",
+    "3"
+   ],
+   "a": 3,
+   "e": "Correct: D. The PHQ-2 cut-off is 3. His score of 3 is a positive screen.\nA: 5 is not a PHQ-2 cut-off in the notes.\nB: 2 is below the cut-off.\nC: 10 is the PHQ-9 cut-off.\nRed herring: The PHQ-9 cut-off of 10 tempts confusion between the two tools.",
+   "l": [
+    "W7 5.3",
+    "W7 5.2"
+   ]
+  },
+  {
+   "c": "Week 7",
+   "p": "A 68-year-old woman has a stroke that damages her right optic tract. She has normal eyes and a normal optic chiasm. Her visual field testing shows loss in the same half of the visual field in each eye. Which half of the field is lost?",
+   "o": [
+    "The right hemifield in each eye",
+    "The left hemifield in each eye",
+    "The outer half of each eye's field",
+    "The left eye only"
+   ],
+   "a": 1,
+   "e": "Correct: B. Left hemifield information from each eye travels to the right optic tract. A right optic tract lesion loses the left hemifield in both eyes.\nA: The right hemifield travels in the left optic tract.\nC: Loss of both outer halves fits a chiasm lesion, which she does not have.\nD: A single eye loss comes from the optic nerve, before the chiasm.\nRed herring: A right-sided lesion tempts right-sided loss. The tracts carry the opposite hemifield.",
+   "l": [
+    "W7 6.2"
+   ]
+  },
+  {
+   "c": "Week 8",
+   "p": "Mrs. Joan Mercer, 71, has atrial fibrillation and has taken warfarin for four years. Her INR has been steady between 2 and 3. She comes in with bruises on her arms and legs and bleeding from her gums when she brushes her teeth for three days.\n\nTen days ago a walk-in clinic prescribed fluconazole for a fungal infection. She did not mention her warfarin there. She has not changed her diet. She eats the same amount of leafy green salad each day, as she has for years. She takes acetaminophen now and then for knee pain. She has not had alcohol in months. Her sister had a bleeding disorder diagnosed in her 20s. Joan has never had bleeding problems before.\n\nVitals: BP 132/78, HR 82 irregular, RR 16, T 36.7°C.\nExam: Several bruises on the limbs. Bleeding gums. No joint swelling. No blood in the stool on exam.\n\nLabs:\nINR 6.8\nHemoglobin 124 g/L\nPlatelets 230\n\nWhat is the most likely explanation for her high INR?",
+   "o": [
+    "Leafy green vegetables blunt warfarin's effect",
+    "An inherited bleeding disorder like her sister's",
+    "Fluconazole induces CYP2C9, lowering warfarin levels",
+    "Fluconazole inhibits CYP2C9, raising warfarin levels",
+    "Acetaminophen induces CYP2C9, raising warfarin levels"
+   ],
+   "a": 3,
+   "e": "Correct: D. Fluconazole is a CYP2C9 inhibitor. Warfarin is metabolized by CYP2C9. Enzyme inhibition gives higher drug levels, so her INR rose after starting fluconazole.\nA: Leafy greens decrease warfarin's effect and would lower the INR. Her intake is unchanged.\nB: She has had no bleeding for 71 years, and her platelets are normal.\nC: Fluconazole inhibits CYP2C9. An inducer would lower the INR.\nE: Acetaminophen is not listed as a CYP2C9 inducer, and inducers lower levels.\nRed herring: Her sister's bleeding disorder points to an inherited cause. Her salads point to a food interaction, but that lowers the INR. The new fluconazole fits the timing.\nTakeaway: CYP2C9 inhibitors: fluconazole, amiodarone. Inducers: rifampin, phenytoin.",
+   "l": [
+    "W8 O45",
+    "W8 O46"
+   ]
+  },
+  {
+   "c": "Week 8",
+   "p": "Mr. Edward Collins, 78, is brought to the emergency department by his daughter. Over two days he has become confused and sleepy, with a dry mouth and trouble passing urine. He sees insects on the wall that are not there.\n\nHe has taken amitriptyline, a tricyclic antidepressant, at bedtime for nerve pain for a year. Three days ago he started an over-the-counter antihistamine for a runny nose and itchy eyes from seasonal allergies. He also takes a blood pressure pill and a statin, both unchanged for years. He has no fever and no cough. He fell once last year when he got up quickly at night.\n\nHis daughter wonders if he has \"the start of dementia,\" since his memory has been a little slower this year.\n\nVitals: BP 136/80, HR 104, RR 16, T 37.2°C, SpO2 97%.\nExam: Drowsy and disoriented. Dry mouth. Bladder palpable. Normal chest exam. No focal neurological signs.\n\nWhat is the most likely mechanism of his confusion?",
+   "o": [
+    "A pharmacokinetic interaction that raises his statin levels to a toxic range",
+    "A pharmacodynamic interaction causing anticholinergic effects and delirium",
+    "Orthostatic hypotension from his blood pressure pill",
+    "An infection causing delirium without fever",
+    "Dementia, given his slower memory this year"
+   ],
+   "a": 1,
+   "e": "Correct: B. TCAs combined with antihistamines are a pharmacodynamic interaction that causes anticholinergic effects and delirium. His symptoms began after the antihistamine.\nA: The statin has not changed and does not explain anticholinergic signs.\nC: His blood pressure is normal and his drugs have not changed.\nD: Older adults have afebrile infections, but his dry mouth and retention fit anticholinergic effects after a new drug.\nE: Dementia has an insidious onset over months to years. His change came over two days.\nRed herring: His slower memory tempts dementia, and afebrile infection in the elderly tempts D. The new antihistamine with his TCA explains the timing and signs.",
+   "l": [
+    "W8 O46",
+    "W8 O38"
+   ]
+  },
+  {
+   "c": "Week 8",
+   "p": "Mr. Marcus Thompson, 45, is a Black Canadian man who had a kidney transplant two months ago. He takes tacrolimus to prevent rejection, along with a steroid and a blood pressure pill. He takes his tacrolimus every 12 hours as directed and has not missed a dose. He shows you his phone alarm and pill organizer.\n\nHis tacrolimus blood levels have been below the target range at every check, even though he takes the standard starting dose used for most patients. His transplant team is concerned about rejection. He drinks no grapefruit juice and takes no herbal products. His kidney function is stable. He has no diarrhea. He smokes no cigarettes.\n\nHis brother, who had a transplant at another centre, needed a higher dose too. A friend told him the low levels mean he is \"not absorbing it because of the steroid.\"\n\nVitals: BP 134/84, HR 76, RR 14, T 36.7°C.\nExam: Healed transplant incision. No tenderness over the graft. No edema.\n\nWhat is the most likely explanation for his low tacrolimus levels?",
+   "o": [
+    "The steroid blocking tacrolimus absorption",
+    "Poor adherence to his twice-daily dosing",
+    "Genetic variation in CYP2D6, so he needs a lower dose than usual",
+    "Grapefruit juice inhibiting CYP3A4",
+    "Genetic variation in CYP3A5, so he needs about twice the dose"
+   ],
+   "a": 4,
+   "e": "Correct: E. Tacrolimus is metabolized by CYP3A5, which varies genetically. African Americans need 2 times the dose of non-African-Americans. His brother's similar need supports this.\nA: Steroid absorption blocking is not in the notes. His friend's idea is a distractor.\nB: His alarm and pill organizer show good adherence.\nC: CYP2D6 is not the tacrolimus enzyme, and he needs more drug, not less.\nD: He drinks no grapefruit juice, and inhibition would raise levels.\nRed herring: His friend's steroid theory and the grapefruit question distract. His race and his brother's history point to CYP3A5 variation.\nTakeaway: Race-linked dosing: warfarin, tacrolimus, rosuvastatin, ACE inhibitors, BiDil.",
+   "l": [
+    "W8 O36",
+    "W8 O35"
+   ]
+  },
+  {
+   "c": "Week 8",
+   "p": "Mrs. Ida Fontaine, 83, has moderate frailty and lives in a retirement home. She takes nine medications. One is a proton pump inhibitor that a hospital doctor started six years ago during a short stay for a stomach bleed from a pain drug she no longer takes. She has had no stomach symptoms since. Current guidelines say the drug is no longer needed in her case.\n\nAt her annual review, her family doctor agrees the drug is likely no longer needed. He knows the guidelines and has a tapering plan he trusts. He has time in the visit, and the pharmacist offered to help. Still, he decides to leave it, saying, \"She has done well on it for years, and I don't want to rock the boat.\"\n\nIda takes her pills from a blister pack. She has mild hearing loss. Her son is her power of attorney and supports fewer pills.\n\nVitals: BP 124/70, HR 72, RR 16, T 36.6°C.\nExam: Thin, frail woman. Soft, non-tender abdomen.\n\nWhich barrier to deprescribing best describes the doctor's decision?",
+   "o": [
+    "Patient refusal",
+    "Awareness",
+    "Inertia",
+    "Self-efficacy",
+    "Feasibility"
+   ],
+   "a": 2,
+   "e": "Correct: C. The notes list four barriers to deprescribing: awareness, inertia, self-efficacy and feasibility. He knows the drug is unneeded, has a plan he trusts and has the time and help, yet keeps the status quo. That is inertia.\nA: Ida and her son support fewer pills.\nB: Awareness is not knowing the drug is inappropriate. He knows.\nD: Self-efficacy is doubt in one's ability to stop the drug. He trusts his plan.\nE: Feasibility is a lack of time or resources. He has both.\nRed herring: Her frailty and hearing loss distract, and her son's support rules out refusal. His knowledge, plan and resources rule out the other barriers.\nTakeaway: Deprescribing barriers: awareness, inertia, self-efficacy, feasibility.",
+   "l": [
+    "W8 O53",
+    "W8 O52"
+   ]
+  },
+  {
+   "c": "Week 8",
+   "p": "Mr. Felix Romero, 50, a construction site supervisor, has high blood pressure. His readings remain high at 150/94 despite a drug that is taken three times a day. He admits he takes the morning dose but often misses the midday and evening doses. He is on job sites from 6 a.m. and forgets to carry his pills.\n\nHe understands why he needs the drug and is not worried about side effects. He has drug coverage through work, so cost is not a problem. He has no side effects. He has no other medical problems and no allergies. His father had a stroke at 68. He smokes and wants to quit later this year.\n\nYou find an equally effective drug in the same class that is taken once a day, with similar safety and price.\n\nVitals: BP 152/94, HR 78, RR 14, T 36.7°C, BMI 28.\nExam: Normal heart sounds. No edema. Normal fundi.\n\nYou switch him to the once-daily drug.\n\nWhich STEPS factor guided your choice most?",
+   "o": [
+    "Price",
+    "Tolerability",
+    "Safety",
+    "Simplicity",
+    "Effectiveness"
+   ],
+   "a": 3,
+   "e": "Correct: D. Simplicity in STEPS means making a regimen as simple as possible to improve adherence, such as q.d. versus b.i.d. The new drug is once daily.\nA: Price is similar and his coverage pays.\nB: Tolerability covers side effects and quality of life. He has none.\nC: Safety covers toxicity and ADRs, which are similar.\nE: Effectiveness is the same for both drugs.\nRed herring: His father's stroke points to effectiveness, and his smoking is a distractor. His missed midday doses point to simplicity.",
+   "l": [
+    "W8 O54",
+    "W8 O15"
+   ]
+  },
+  {
+   "c": "Week 8",
+   "p": "Mrs. Lena Fischer, 64, took a single low-dose aspirin tablet for a headache yesterday. Within two hours she noticed ringing in both ears that lasted most of the evening. She has never taken aspirin before. She took the dose on the bottle and no more. The ringing has now faded.\n\nShe has no hives, no lip or tongue swelling, no wheeze and no rash. She has no hearing loss and no ear pain. She takes a statin and vitamin D. She had a rash with penicillin as a child. Her husband takes daily aspirin with no problems. She has no kidney or liver disease. She does not have G6PD deficiency.\n\nVitals: BP 126/78, HR 74, RR 14, T 36.6°C.\nExam: Normal ear exam. Normal hearing to whisper. No rash or swelling.\n\nShe asks whether this was an allergy and whether she took too much.\n\nHow is her reaction best classified?",
+   "o": [
+    "Unpredictable ADR, pseudoallergic",
+    "Unpredictable ADR, idiosyncratic",
+    "Unpredictable ADR, intolerance",
+    "Predictable ADR, drug overdose",
+    "Immunologic ADR, antibody-mediated"
+   ],
+   "a": 2,
+   "e": "Correct: C. Intolerance is an unpredictable non-immunologic ADR. The notes' example is tinnitus after a single, small dose of aspirin.\nA: Pseudoallergic is an anaphylactoid reaction, such as after radiocontrast.\nB: Idiosyncratic is the G6PD deficiency example, which she does not have.\nD: She took the labelled dose, so it is not an overdose.\nE: She has no hives, swelling or rash.\nRed herring: Her childhood penicillin rash points to an immune reaction. Her worry about the dose points to overdose. One small dose causing tinnitus is intolerance.",
+   "l": [
+    "W8 O43",
+    "W8 O42"
+   ]
+  },
+  {
+   "c": "Week 8",
+   "p": "A pharmacist reads a new prescription for a 60-year-old man with stomach upset: \"Ṫ Ṫ p.o. q.i.d. a.c.\" The patient asks how to take it, since his last drug was taken after meals and he wants to get the timing right. What does the prescription instruct?",
+   "o": [
+    "Two tablets orally once a day at bedtime with food",
+    "Two tablets orally four times a day before meals",
+    "Two tablets orally four times a day after meals",
+    "One tablet orally every four hours as needed"
+   ],
+   "a": 1,
+   "e": "Correct: B. Ṫ Ṫ is two, p.o. is orally, q.i.d. is four times a day, and a.c. is before meals.\nA: Once a day is q.d. and bedtime is q.h.s.\nC: After meals is p.c., not a.c.\nD: Every four hours is q.4h and as needed is prn.\nRed herring: His last drug after meals tempts p.c. The order says a.c., before meals.",
+   "l": [
+    "W8 O28"
+   ]
+  },
+  {
+   "c": "Week 8",
+   "p": "In a lab, an agonist gives a full dose-response curve. A reversible antagonist that binds the active site is added. The agonist curve shifts right, but at high doses the agonist still reaches the same maximal response. What does the antagonist change?",
+   "o": [
+    "Decreases efficacy without changing potency",
+    "Decreases both potency and efficacy",
+    "Increases potency and efficacy",
+    "Decreases potency without changing efficacy"
+   ],
+   "a": 3,
+   "e": "Correct: D. Competitive antagonists decrease the potency of agonists but do not change the efficacy.\nA: Lower efficacy with unchanged potency is the non-competitive pattern.\nB: The maximal response is unchanged, so efficacy is the same.\nC: Antagonists do not increase agonist effect.\nRed herring: A rightward shift tempts a loss of effect. The same maximum shows efficacy is unchanged.",
+   "l": [
+    "W8 O6",
+    "W8 O4"
+   ]
+  },
+  {
+   "c": "Week 8",
+   "p": "A company develops a new vaccine against a respiratory virus. It submits its data to the Health Products and Food Branch of Health Canada for approval. A student asks which directorate within that branch reviews vaccines and biologics. Which directorate is it?",
+   "o": [
+    "Biologic and Genetic Therapies Directorate",
+    "Therapeutics Product Directorate",
+    "Patented Medicine Prices Review Board",
+    "Canadian Agency for Drugs and Technologies in Health"
+   ],
+   "a": 0,
+   "e": "Correct: A. The Biologic and Genetic Therapies Directorate reviews vaccines and biologics.\nB: The Therapeutics Product Directorate reviews drugs.\nC: The PMPRB sets price ceilings for patented drugs.\nD: CADTH evaluates value for money.\nRed herring: The Therapeutics Product Directorate sounds broad. Vaccines go to the biologics directorate.",
+   "l": [
+    "W8 O21"
+   ]
+  },
+  {
+   "c": "Week 8",
+   "p": "A new heart drug has passed pre-clinical animal testing. It is about to be given to people for the first time. The company has funded the study and the ethics board has approved it. A student asks who usually takes part in this first phase in humans. Which description fits?",
+   "o": [
+    "Large groups in a head-to-head trial against standard care",
+    "Patients with the target disease",
+    "About 20 male volunteers aged 21-30",
+    "The general public after approval, through post-market surveillance"
+   ],
+   "a": 2,
+   "e": "Correct: C. Phase I is the first phase in humans, typically 20 male volunteers aged 21-30.\nA: Head-to-head comparison with standard of care is Phase III.\nB: Patients with the disease enter in Phase II.\nD: Post-market surveillance is Phase IV.\nRed herring: A heart drug tempts patients with heart disease. Phase I uses healthy young volunteers.",
+   "l": [
+    "W8 O47",
+    "W8 O21"
+   ]
+  }
+ ],
+ "objectives": {
+  "W5 2.3": "Identify clues and findings in a screening well adult history (including mental health) & physical examination to identify risk factors for age and gender-specific conditions",
+  "W5 3.1": "Identify stressors and differentiate situational stress from a true anxiety disorder",
+  "W5 3.2": "Build an approach to evaluating patients for depression, anxiety and alcohol and substance use using published mental health screening templates",
+  "W5 6.6": "Outline the principles of and background of Choosing Wisely",
+  "W5 7.1": "Define screening lab test performance parameters (e.g. accuracy, precision, predictive value, sensitivity, specificity)",
+  "W5 7.3": "Explain the impact of pre-analytical, analytical and post-analytical factors affecting the integrity of lab test results, including collection and transport and the proper pre- analytical process to reduce errors",
+  "W5 7.4": "Develop an approach to investigations using a template, including consideration of test error",
+  "W5 8.1": "Build a screening plan for an adult in the age groups (20-55 years)",
+  "W5 9.1": "Describe the integration between cardiovascular and all other body systems",
+  "W5 9.8": "Describe the different mechanisms of short- and long-term cellular responses to injury, potential end-organ effects and mechanisms of repair",
+  "W5 9.9": "Identify the appropriate adaptive response to cellular stress / injury",
+  "W5 9.14": "Explain common clinical findings associated with risk factors and their complications",
+  "W5 11.1": "Propose primary and secondary prevention interventions for patients with risk factors, with emphasis on lifestyle modification",
+  "W6 2.4": "Identify clues in history & physical examination to narrow differential diagnosis of a mass in general and a breast mass specifically",
+  "W6 3.1": "Build an approach to selecting investigation",
+  "W6 3.2": "Select appropriate investigations from a diagnostic toolkit using a Choosing Wisely approach",
+  "W6 3.3": "Apply Choosing Wisely principles to reduce inappropriate test utilization & unnecessary testing",
+  "W6 4.1": "Explain common pathology terminology",
+  "W6 6.3": "Explain benefits of referral for cancer genetic counseling, including risk assessment, informed consent for genetic testing, and screening of additional family members",
+  "W6 7.1": "Compare & contrast Canadian versus global cancer health burden statistics",
+  "W6 7.2": "Describe the macroscopic, histologic, genetic and molecular features of cancer",
+  "W6 7.3": "Outline general principles of carcinogenesis",
+  "W6 7.4": "Describe the basic steps of carcinogenesis from premalignant cell to invasive cancer",
+  "W6 7.5": "Outline risk factors for development of cancer",
+  "W6 7.7": "Match important viral/microbial carcinogens with their corresponding cancers",
+  "W6 7.11": "Use knowledge of cancer screening programs in Canada to prepare cancer screening plans for adults with diverse risk profiles",
+  "W6 8.2": "Evaluate the impact of a patient’s health literacy on their outcomes for cancer screening, prevention and treatment",
+  "W6 10.2": "Evaluate cultural barriers for patients navigating the health care system for cancer screening, prevention and treatment",
+  "W6 12.1": "Demonstrate an understanding of the roles of the interprofessional health care team in the treatment and follow-up of cancer patients including end of life care",
+  "W7 1.1": "Define healthy aging and the factors and behaviours associated with healthy aging and longevity",
+  "W7 1.6": "Summarize the physiological and anatomical changes that occur in humans due to aging",
+  "W7 5.2": "Evaluate the major risk factors for late-life depression",
+  "W7 5.3": "Select an appropriate standardized tool to screen for late-life depression",
+  "W7 6.2": "Describe the basic motor, sensory and visual pathways within the nervous system",
+  "W7 6.3": "Distinguish between upper motor neuron vs lower motor neuron signs",
+  "W7 6.4": "Develop an approach to localization of lesions in the nervous system",
+  "W7 6.5": "Apply an approach to differential diagnosis of lesions within the nervous system in case scenarios",
+  "W7 7.6": "Describe basic approaches for the management of mild cognitive impairment and dementia",
+  "W7 8.1": "Differentiate between delirium, mild cognitive impairment and dementia",
+  "W7 8.2": "Identify risk factors and precipitants of delirium",
+  "W7 9.6": "Discuss how diseases can present in an atypical way in frail older adults",
+  "W7 9.8": "Describe an approach to the assessment of falls",
+  "W7 10.1": "Describe the roles of interdisciplinary team members in caring for an older adult",
+  "W7 10.3": "Recommend appropriate community resources to older adults taking into account the unique needs of the older individual, and the mandate, cost, and entry criteria of the agency",
+  "W8 O4": "Compare and contrast the actions of an agonist (full, partial and inverse) and antagonist (competitive and noncompetitive)",
+  "W8 O6": "Describe potency and efficacy of drugs",
+  "W8 O15": "Outline a basic approach to evidence-based prescribing",
+  "W8 O21": "Summarize the process and regulatory control of drug development and funding",
+  "W8 O28": "Describe the terminology used in prescription",
+  "W8 O35": "Explain the human genetic variation in the context of variable drug response",
+  "W8 O36": "Provide examples of how human genetic variation(s) can affect the efficacy and safety of drugs",
+  "W8 O38": "Identify factors that lead to adverse drug reactions across the lifespan",
+  "W8 O42": "List and explain the common causes of adverse drug reactions (physician-, patient-, pharmacological-, and drug-related factors).",
+  "W8 O43": "Differentiate between Type A and Type B adverse drug reactions and provide clinical examples of each.",
+  "W8 O45": "Explain the pharmacological basis of adverse drug reactions, including pharmacokinetic and pharmacodynamic mechanisms.",
+  "W8 O46": "Describe potential outcomes of pharmacokinetic and pharmacodynamic drug interactions, including both harmful and beneficial effects.",
+  "W8 O47": "Summarize the phases of drug development and identify how adverse drug reactions are studied and detected at each stage.",
+  "W8 O52": "Define deprescribing and identify the types of patients that benefit most from this strategy",
+  "W8 O53": "Identify barriers to deprescribing",
+  "W8 O54": "Identify barriers to treatment compliance"
+ }
+}

@@ -1,0 +1,11 @@
+---
+title: "Week 6 Question Bank"
+tags:
+  - block-2
+  - quiz
+description: "28 questions: 12 discrete, 16 cases. Breast mass, neoplasia, staging, carcinogens, screening, cancer genetics, SPIKES."
+---
+
+<div class="embed-bar" data-b="2"><a class="back" href="/fom/block-2/#quiz" title="Back to Block 2: Weekly question banks">&lsaquo; Block 2<span class="back-sec"> / Weekly question banks</span></a><span class="here-wrap"><span class="kind"><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M4 12h10M4 18h10"/><path d="M17 5.5l1.5 1.5 3-3M17 11.5l1.5 1.5 3-3"/></svg>Question bank &middot; 28 questions</span><span class="here">Week 6 Question Bank</span></span><span class="sibs"><a class="sib prev" href="/fom/block-2/question-bank/week-5-bank" rel="prev" title="Previous: Week 5" aria-label="Previous: Week 5">&lsaquo;<span class="sib-t">Week 5</span></a><span class="pos">2 of 4</span><a class="sib next" href="/fom/block-2/question-bank/week-7-bank" rel="next" title="Next: Week 7" aria-label="Next: Week 7"><span class="sib-t">Week 7</span>&rsaquo;</a></span><a class="full" href="/static/pages/week-6-bank.html" target="_blank" rel="noopener" title="Open in a new tab without the site bar">Full screen</a></div>
+
+<iframe class="embed-page" src="/static/pages/week-6-bank.html" title="Question bank: Week 6 Question Bank"></iframe>

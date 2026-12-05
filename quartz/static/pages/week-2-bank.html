@@ -1,0 +1,417 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Week 2 Question Bank</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Inter+Tight:wght@600;700;800&display=swap">
+<style>
+/* Nexus quiz page. Matches the site: neutral greys, one typeface, and the block's colour as --accent. */
+:root{
+  --bg:#faf9f6;--paper:#ffffff;--ink:#1b1e25;--muted:#5a606e;--faint:#8d929d;--line:#e5e1d6;
+  --accent:#0b8f6a;--soft:#f3f1eb;
+  --ok:#1d7a46;--okw:#e7f4ec;--bad:#b42318;--badw:#fcecea;--tick:#dfe2e7;
+  --display:"Inter Tight","Atkinson Hyperlegible Next","Segoe UI",system-ui,-apple-system,sans-serif;
+  --body:"Atkinson Hyperlegible Next","Segoe UI",system-ui,-apple-system,sans-serif;
+  --r:12px;
+}
+:root[data-b="2"]{--accent:#4f46c8}:root[data-b="3"]{--accent:#b02a72}:root[data-b="4"]{--accent:#c2560c}
+:root[data-theme="dark"]{
+  --bg:#0f1217;--paper:#171b23;--ink:#eceef3;--muted:#a4acbc;--faint:#6f7787;--line:#2c3241;
+  --accent:#3ed6a6;--soft:#1f2430;
+  --ok:#5ccf8f;--okw:#13301f;--bad:#f2877c;--badw:#3a1c1a;--tick:#30353e;color-scheme:dark}
+:root[data-theme="dark"][data-b="2"]{--accent:#a49df6}:root[data-theme="dark"][data-b="3"]{--accent:#f08fc4}:root[data-theme="dark"][data-b="4"]{--accent:#ff9a5c}
+.btn:hover:not(:disabled){filter:brightness(.92)}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+.wrap{max-width:820px;margin:0 auto;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:20px}
+
+/* Header */
+header{display:flex;flex-direction:column;gap:10px}
+.context{margin:0;color:var(--faint);font-size:14px;font-weight:600}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,5vw,40px);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.stats{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+.stats b{color:var(--ink);font-weight:700}
+.bar{height:6px;border-radius:999px;background:var(--tick);overflow:hidden}
+.bar span{display:block;height:100%;width:0;background:var(--accent);border-radius:999px;transition:width .25s ease}
+.map summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:14px;width:max-content;list-style:none;padding:2px 0}
+.map summary::-webkit-details-marker{display:none}
+.map summary::before{content:"▸";display:inline-block;margin-right:6px;transition:transform .15s ease}
+.map[open] summary::before{transform:rotate(90deg)}
+.map summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.ticks{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.tick{width:14px;height:14px;border:0;border-radius:4px;background:var(--tick);padding:0;cursor:pointer}
+.tick:hover{background:var(--faint)}
+.tick.ok{background:var(--ok)}.tick.bad{background:var(--bad)}
+.tick.cur{outline:2px solid var(--accent);outline-offset:2px}
+.tick.redo{box-shadow:inset 0 -3px 0 var(--accent)}
+.tick:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.saverow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.save{font-size:13px;color:var(--faint)}
+.resetbtn{font:inherit;font-size:13px;font-weight:700;color:var(--muted);background:none;border:1px solid var(--line);border-radius:6px;padding:3px 10px;cursor:pointer}
+.resetbtn:hover{color:var(--bad);border-color:var(--bad)}
+.resetbtn.armed{color:#fff;background:var(--bad);border-color:var(--bad)}
+.resetbtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.save.ok{color:var(--ok)}.save.bad{color:var(--bad)}
+
+/* Question card */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 1px 2px rgba(27,30,37,.04),0 4px 14px rgba(27,30,37,.05);padding:26px;display:flex;flex-direction:column;gap:18px}
+.chead{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tag{font-size:13px;font-weight:700;color:var(--accent);background:var(--soft);padding:3px 9px;border-radius:4px}
+.chead-r{display:flex;align-items:center;gap:12px}
+.ankibtn{font:inherit;font-size:13.5px;font-weight:700;color:var(--muted);background:transparent;border:1.5px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.ankibtn::before{content:"";width:9px;height:11px;background:currentColor;clip-path:polygon(0 0,100% 30%,0 60%);border-left:2px solid currentColor;box-sizing:content-box}
+.ankibtn:hover{border-color:var(--accent);color:var(--accent)}
+.ankibtn[aria-pressed="true"]{border-color:var(--accent);background:var(--soft);color:var(--accent)}
+.ankibtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ankirow{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.qn{font-family:var(--display);font-weight:700;font-size:15px;color:var(--faint);font-variant-numeric:tabular-nums}
+.stem{font-size:18.5px;line-height:1.6;margin:0;white-space:pre-line;max-width:70ch}
+.hint{font-size:13px;color:var(--faint)}
+.tries{font-size:13px;color:var(--muted)}
+.tries .bad{color:var(--bad);font-weight:600}.tries .ok{color:var(--ok);font-weight:600}
+
+/* Options */
+.opts{display:flex;flex-direction:column;gap:10px}
+.optrow{display:flex;gap:8px;align-items:stretch}
+.optrow .opt{flex:1;min-width:0}
+.opt{display:flex;gap:14px;align-items:center;text-align:left;width:100%;background:var(--paper);color:var(--ink);border:1.5px solid var(--line);border-radius:var(--r);padding:12px 16px;font:inherit;font-size:16.5px;line-height:1.45;cursor:pointer;transition:border-color .12s ease,background .12s ease}
+.opt:hover:not(:disabled){border-color:var(--accent);background:var(--soft)}
+.opt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.opt:disabled{cursor:default}
+.opt .k{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:6px;background:var(--soft);color:var(--accent);font-family:var(--display);font-weight:700;font-size:14px}
+.opt.right{border-color:var(--ok);background:var(--okw)}
+.opt.right .k{background:var(--ok);color:var(--paper)}
+.opt.wrong{border-color:var(--bad);background:var(--badw)}
+.opt.wrong .k{background:var(--bad);color:var(--paper)}
+.strike{flex:none;width:44px;border:1.5px solid var(--line);border-radius:var(--r);background:var(--paper);color:var(--faint);font-size:14px;cursor:pointer;display:grid;place-items:center}
+.strike:hover{border-color:var(--accent);color:var(--accent)}
+.strike:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.strike[aria-pressed="true"]{background:var(--soft);color:var(--ink)}
+.optrow.struck .opt > span:last-child{text-decoration:line-through;color:var(--faint)}
+.optrow.struck .opt .k{opacity:.45}
+
+/* Feedback */
+.fb{background:var(--bg);border-radius:var(--r);padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.verdict{font-family:var(--display);font-weight:700;font-size:18px;display:flex;align-items:center;gap:8px}
+.verdict::before{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;font-size:13px;color:var(--paper)}
+.verdict.ok{color:var(--ok)}.verdict.ok::before{content:"✓";background:var(--ok)}
+.verdict.bad{color:var(--bad)}.verdict.bad::before{content:"✕";background:var(--bad)}
+.fb p{margin:0;max-width:72ch}
+.fb .why,.fb .alt{display:flex;gap:10px;align-items:baseline}
+.fb .why{font-weight:600}
+.lk{flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--line);color:var(--muted);font-family:var(--display);font-weight:700;font-size:12px;transform:translateY(-1px)}
+.lk.ok{background:var(--ok);color:var(--paper)}
+.fb .alt{color:var(--muted)}
+.fb .take{border-left:3px solid var(--accent);padding:2px 0 2px 12px;color:var(--ink)}
+.fb .take b{color:var(--accent)}
+.obj{font-size:13.5px;color:var(--faint);line-height:1.5}
+.obj b{color:var(--muted)}
+.fbtools{display:flex;justify-content:flex-end}
+.offrow{display:flex;justify-content:flex-start}
+.offbtn{font:inherit;font-size:13.5px;color:var(--faint);background:none;border:0;padding:2px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.offbtn:hover{color:var(--bad)}
+.offbtn[aria-pressed="true"]{color:var(--bad);font-weight:700}
+.offbtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Buttons */
+.nav{display:flex;justify-content:space-between;gap:10px}
+.btn{font-family:var(--display);font-weight:700;font-size:15px;padding:10px 20px;border:1.5px solid var(--accent);border-radius:6px;background:var(--accent);color:var(--paper);cursor:pointer}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn.ghost:hover:not(:disabled){background:var(--soft);color:var(--accent);border-color:var(--accent)}
+.btn:disabled{opacity:.35;cursor:default}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+/* Results */
+.big{font-family:var(--display);font-size:clamp(48px,9vw,72px);font-weight:700;line-height:1;letter-spacing:-.03em;color:var(--accent);font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{text-align:left;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;vertical-align:middle}
+th{font-size:13px;font-weight:700;color:var(--faint)}
+td:last-child,th:last-child{text-align:right;white-space:nowrap;padding-left:12px}
+.meter{display:block;height:5px;border-radius:999px;background:var(--tick);margin-top:6px;max-width:320px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--accent);border-radius:999px}
+h2{font-family:var(--display);font-size:21px;font-weight:700;margin:6px 0 0}
+h3{font-size:14px;font-weight:700;color:var(--faint);margin:6px 0 0}
+.miss{margin:0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:15px}
+.miss code{font-family:var(--display);font-weight:700;font-size:13px;color:var(--bad);background:var(--badw);padding:1px 7px;border-radius:999px;margin-right:8px}
+
+@media (max-width:560px){.card{padding:18px}.stem{font-size:17.5px}.opt{padding:11px 12px;gap:10px}.strike{width:40px}}
+@media (prefers-reduced-motion:no-preference){.fb{animation:in .2s ease-out}@keyframes in{from{opacity:.3;transform:translateY(4px)}to{opacity:1;transform:none}}}
+@media (prefers-reduced-motion:reduce){.bar span,.opt,.map summary::before{transition:none}}
+</style>
+
+<script>
+/* Block colour, and the same light or dark choice as the site's toggle. */
+(function(){
+  const r=document.documentElement; r.dataset.b="1";
+  function theme(){ let t=null; try{ t=localStorage.getItem("theme"); }catch(e){}
+    r.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); }
+  theme(); addEventListener("storage",theme);
+})();
+</script>
+<div class="wrap">
+  <header>
+    <p class="context">Foundations of Medicine, Block 1, Week 2</p>
+    <h1>Week 2 Question Bank</h1>
+    <div class="stats" id="stats"></div>
+    <div class="bar" aria-hidden="true"><span id="barfill"></span></div>
+    <details class="map" id="map"><summary>Question map</summary><div class="ticks" id="ticks" aria-label="Question map"></div></details>
+    <div class="saverow"><div class="save" id="save" role="status">Progress saves in this browser.</div><button class="resetbtn" id="resetall" type="button">Reset all answers</button></div>
+  </header>
+  <main id="main"></main>
+</div>
+
+<script>
+const QUESTIONS = [{"c": "Connective tissue disease", "p": "Kayla, 19, a university dancer, sees you after dislocating her right shoulder for the third time this year. Each time it slipped out during stretching and went back in on its own.\n\nShe has always been \"double-jointed\" and bends her thumb back to touch her forearm. Her skin stretches far when pinched and springs back. She bruises easily, and a cut on her knee last year healed into a wide, thin scar.\n\nHer father is 6'4\" and was told he had a \"leaky heart valve.\" Her younger brother broke his arm twice playing hockey. She has normal hearing and white sclerae. She has no skin tightening or trouble swallowing.\n\nVitals: T 36.6°C, HR 68, BP 112/70, height 165 cm.\nExam: Hypermobile elbows, knees and fingers. Soft, highly stretchy skin. Normal arm span for her height. No lens problems reported.\n\nCollagen fibrils on a skin biopsy are misaligned and poorly packed.\n\nWhat is the most likely diagnosis?", "o": ["Scleroderma", "Osteogenesis imperfecta", "Achondroplasia", "Ehlers-Danlos syndrome", "Marfan syndrome"], "a": 3, "e": "Correct: D. Joint hypermobility, hyperelastic skin and mis- and poorly aligned collagen fibrils fit Ehlers-Danlos syndrome, a defect in lysyl hydroxylase or procollagen peptidase.\nA: Scleroderma causes hardening and tightening of skin from excess collagen. Her skin is soft and stretchy.\nB: Osteogenesis imperfecta causes fractures, blue or grey sclera and hearing loss. She has white sclerae and normal hearing.\nC: Achondroplasia causes short stature from an FGFR3 gain of function mutation. Her stature is normal.\nE: Marfan syndrome is a fibrillin 1 mutation with loss of elastic fiber organization and cardiovascular and skeletal disease. She is average height with a normal arm span.\nRed herring: Her tall father with a valve problem tempts Marfan, and her brother's fractures tempt osteogenesis imperfecta. Her own normal height, white sclerae, normal hearing and hyperelastic skin point away from both.\nTakeaway: Collagen synthesis needs peptidase removal of non-helical domains and lysyl oxidase cross-linking.", "l": ["W2 7.3", "W2 5.5"]}, {"c": "Connective tissue disease", "p": "Theo, 7, is brought in after breaking his left forearm falling off a low step at school. It is his fourth fracture since age 2. His parents are upset because a social worker asked about abuse after the last fracture.\n\nHis mother had several broken bones as a child and now wears hearing aids at 38. Theo's front teeth look grey and translucent and chip easily. He is on the 25th percentile for height. His growth has followed that line since birth, and his arms and legs are in proportion to his trunk.\n\nHis father is healthy. His older sister has never broken a bone.\n\nHe has no joint hypermobility and his skin is normal. He has no rash, no bruising in unusual places and no retinal findings. His diet includes milk and cheese daily.\n\nVitals: T 36.8°C, HR 92, BP 98/60.\nExam: Swollen, tender left forearm. Blue-grey sclerae. Normal skin texture. No skin tightening.\n\nX-ray: Mid-shaft fracture of the left radius. Thin cortices.\n\nWhat is the most likely diagnosis?", "o": ["Achondroplasia with an FGFR3 mutation", "Osteogenesis imperfecta", "Scleroderma", "Ehlers-Danlos syndrome", "Marfan syndrome"], "a": 1, "e": "Correct: B. Repeated fractures, blue-grey sclerae, early hearing loss in a parent and dentinogenesis imperfecta fit osteogenesis imperfecta, an autosomal dominant type I collagen disorder.\nA: Achondroplasia causes short stature. He is on the 25th percentile.\nC: Scleroderma causes skin hardening, which he lacks.\nD: Ehlers-Danlos causes joint hypermobility and hyperelastic skin. His skin and joints are normal.\nE: Marfan syndrome causes cardiovascular and skeletal disease with loss of elastic fiber organization, not fractures with blue sclera.\nRed herring: The social worker's concern tempts non-accidental injury, and his height on the 25th percentile tempts achondroplasia. Blue-grey sclerae, grey teeth and his mother's fractures and hearing loss point to a dominant collagen disorder.\nTakeaway: Osteogenesis imperfecta: bone fractures, blue or grey sclera, hearing loss, dentinogenesis imperfecta.", "l": ["W2 7.3"]}, {"c": "Neuromuscular junction", "p": "Gordon, 62, a retired electrician, has had leg weakness for four months. Climbing stairs is hard, and he has trouble getting up from a low chair. He notices that his grip feels stronger after he squeezes for a few seconds.\n\nHe is a smoker of 45 pack-years. He has lost 6 kg without trying. His dry mouth makes it hard to eat crackers. He has mild double vision at the end of the day. His brother has Charcot Marie Tooth disease.\n\nHe takes no medications and drinks two beers on weekends. His wife says he falls asleep in his chair each evening, and he blames his age. A chest x-ray ordered by a walk-in clinic last month was reported as showing a mass, and he has not yet followed up.\n\nVitals: T 36.7°C, HR 80, BP 134/82.\nExam: Proximal leg weakness 4/5. Reflexes reduced. Normal sensation. No muscle wasting in the feet. Mild ptosis.\n\nNerve conduction: normal speed\nCompound muscle amplitude: low at rest, rising after brief exercise\nAntibodies: present against voltage-gated Ca2+ channels\n\nWhat is the most likely diagnosis?", "o": ["Becker muscular dystrophy, late onset", "Lambert-Eaton myasthenic syndrome", "Myasthenia gravis", "Duchenne muscular dystrophy", "Charcot Marie Tooth disease"], "a": 1, "e": "Correct: B. Antibodies against voltage-gated Ca2+ channels at the NMJ define Lambert-Eaton myasthenic syndrome. Less Ca2+ entry means less ACh released, since a larger Ca2+ concentration gives more ACh.\nA: Becker is an X-linked in-frame dystrophy with progressive degeneration. It does not cause Ca2+ channel antibodies.\nC: Myasthenia gravis fails at low levels of ACh quantal release or rundown and causes ocular symptoms. His antibodies target Ca2+ channels.\nD: Duchenne is an X-linked frameshift dystrophy that presents in childhood.\nE: Charcot Marie Tooth is a connexin 32 mutation with progressive weakness and atrophy. His conduction speed is normal and he has no foot wasting.\nRed herring: His ptosis and double vision tempt myasthenia gravis, and his brother tempts Charcot Marie Tooth. The Ca2+ channel antibodies and normal nerve conduction settle it.\nTakeaway: At the NMJ, the AP opens voltage-gated Ca2+ channels and Ca2+ influx releases ACh.", "l": ["W2 4.6", "W2 4.4"]}, {"c": "Neuromuscular junction", "p": "Priya, 31, a graduate student, has had drooping eyelids and double vision for two months. Both are worse in the evening and after long hours reading. Last week she choked on a piece of steak, and her voice becomes slurred when she talks for a long time.\n\nShe had a viral illness in the spring. Her aunt has scleroderma. She does not smoke and has not lost weight. She has no numbness or tingling.\n\nShe takes an oral contraceptive. Her symptoms are best when she wakes and worst after an evening of studying. Her roommate noticed that her smile looks flat in photos taken late in the day.\n\nVitals: T 36.8°C, HR 74, BP 110/70, RR 16.\nExam: Bilateral ptosis that worsens after one minute of looking upward. Weak neck flexion. Normal sensation and reflexes. No skin tightening.\n\nRepetitive nerve stimulation: decrement in compound muscle amplitude with repeated stimuli\nNerve conduction speed: normal\nAntibodies to voltage-gated Ca2+ channels: negative\n\nWhat is the most likely diagnosis?", "o": ["Scleroderma", "Lambert-Eaton myasthenic syndrome", "Becker muscular dystrophy", "Charcot Marie Tooth disease", "Myasthenia gravis"], "a": 4, "e": "Correct: E. Ocular myasthenia, ptosis, diplopia, trouble swallowing and dysarthria that fatigue with use fit myasthenia gravis. Transmission fails at low ACh quantal release or rundown, which repetitive nerve stimulation shows.\nA: Scleroderma hardens skin. Her aunt's diagnosis is not her own.\nB: Lambert-Eaton is an attack on voltage-gated Ca2+ channels. Her antibodies are negative.\nC: Becker dystrophy causes progressive muscle degeneration, not fatigable ptosis.\nD: Charcot Marie Tooth causes progressive weakness and atrophy. Her nerve conduction is normal.\nRed herring: Her aunt's scleroderma and her recent viral illness are distractors. Fatigable eye and bulbar weakness with a decrement on repetitive stimulation point to myasthenia gravis.\nTakeaway: Myasthenia gravis: do repetitive nerve stimulation.", "l": ["W2 4.6"]}, {"c": "Electrodiagnostic testing", "p": "Lucas, 15, sees you for trouble keeping up in gym class. Over three years his legs have grown weaker. He now walks on his toes and has trouble running. He still walks on his own and plays games with his friends.\n\nHis maternal uncle had similar weakness that started in his teens. The uncle is now 48 and still works as a teacher using a cane. Lucas's mother is healthy. His father has diabetes with numb feet. Lucas has two sisters who are well. His mother had a blood test years ago that showed a mildly high muscle enzyme, but she has no weakness.\n\nHe has no numbness himself, no ptosis and no double vision. He has no rash.\n\nVitals: T 36.7°C, HR 76, BP 116/72.\nExam: Enlarged calves. Proximal weakness 4/5. Normal sensation. Normal eye movements.\n\nNerve conduction: normal speed and amplitude in the sensory nerves\nCompound muscle amplitude: reduced\nGenetic test: in-frame mutation on the X chromosome\n\nWhat is the most likely diagnosis?", "o": ["Lambert-Eaton myasthenic syndrome", "Myasthenia gravis", "Becker muscular dystrophy", "Duchenne muscular dystrophy", "Charcot Marie Tooth disease"], "a": 2, "e": "Correct: C. An X-linked in-frame mutation with progressive weakness, an affected maternal uncle still working at 48, and a myopathic pattern fit Becker muscular dystrophy, which is not genetic lethal.\nA: Lambert-Eaton is an autoimmune Ca2+ channel attack in adults.\nB: Myasthenia gravis causes fatigable ocular and bulbar weakness, which he lacks.\nD: Duchenne is an X-linked frameshift mutation and is genetic lethal. His mutation is in-frame.\nE: Charcot Marie Tooth is a neuropathy, so nerve conduction would be abnormal. His conduction is normal.\nRed herring: His father's numb feet tempt a neuropathy such as Charcot Marie Tooth. Normal nerve conduction with reduced muscle amplitude is a myopathy, and the in-frame mutation is Becker.\nTakeaway: Myopathy: nerve conduction is often normal, but compound muscle amplitude is reduced. Neuropathy: nerve conduction is abnormal.", "l": ["W2 4.6", "W2 4.3"]}, {"c": "Body fluids", "p": "Mr. Ferreira, 45, a roofer, is brought in after working eight hours in a heat wave. He sweated heavily and drank only two cans of cola. He feels dizzy when he stands.\n\nHe has hypertension treated with a diuretic. His brother has Addison's disease. He has not had vomiting or diarrhea. He has had no headache or confusion. His coworker brought him in because he stopped sweating in the last hour and looked pale. He passed only a small amount of dark urine all day.\n\nHe had a salty sandwich at lunch.\n\nYou think of his body fluids using a Darrow-Yannet diagram. Sweat in this case is a loss of water in excess of solute, so the extracellular fluid becomes concentrated.\n\nVitals: T 37.6°C, HR 112, BP 104/66 lying, 88/58 standing.\nExam: Dry mucous membranes. Normal neurological exam.\n\nSerum Na+ 151 mmol/L (high)\nECF osmolarity: above 290 mOsM\n\nWhat change occurs in his fluid compartments?", "o": ["ECF volume falls and water moves into cells, so ICF volume rises", "ECF volume falls and ICF volume stays the same as before", "ECF volume falls and water moves out of cells, so ICF volume also falls", "ICF changes first, then the ECF follows the same direction", "ECF volume rises and ICF volume falls"], "a": 2, "e": "Correct: C. A hyperosmotic ECF draws water out of cells by osmosis, so both compartments shrink and both become more concentrated. Changes always occur to the ECF compartment first.\nA: Water moves into cells only when the ECF becomes hypotonic.\nB: ICF stays the same only when the fluid lost is isotonic to the ECF.\nD: Changes always occur to the ECF compartment first.\nE: The ECF cannot rise when he lost fluid.\nRed herring: His diuretic and his brother's Addison's disease tempt a sodium-losing process with low Na+. His Na+ is high, so the ECF is hypertonic and pulls water from cells.\nTakeaway: ECF osmolarity is 290 mOsM. Tonicity is the ability of a solution to cause osmosis across a membrane.", "l": ["W2 2.7", "W2 2.6"]}, {"c": "Body fluids", "p": "Sophie, 23, ran a marathon on a hot day. She drank large amounts of plain water at every station because a friend warned her about dehydration. Near the finish she became nauseated and confused.\n\nShe takes no medications. She has no kidney disease. Her mother has diabetes insipidus. She had a mild cold the week before. She trained for six months and never had trouble on long runs. She ate little during the race because her stomach felt unsettled. A runner beside her at the finish was given salt tablets for cramps.\n\nIn the medical tent the team suspects she has diluted her extracellular fluid with water.\n\nVitals: T 37.4°C, HR 96, BP 118/74.\nExam: Mild confusion. Puffy fingers. No neck stiffness.\n\nSerum Na+ 124 mmol/L (low)\nECF osmolarity: below 290 mOsM\n\nWhat happens to her cells?", "o": ["Water moves into cells and they swell", "Na+ moves into cells and they shrink", "Water moves out of cells and they shrink", "Cell volume stays the same", "Cells swell from K+ loss"], "a": 0, "e": "Correct: A. Water moves down its concentration gradient. A hypotonic ECF has more water than the ICF, so water enters cells and they swell.\nB: Water, not Na+, follows the osmotic gradient here, and the gradient favours swelling.\nC: Cells shrink in a hypertonic ECF, as in water loss.\nD: Cell volume stays the same in an isotonic solution.\nE: K+ is the main ICF ion, but her problem is a hypotonic ECF.\nRed herring: Her mother's diabetes insipidus tempts a high Na+ picture, and her cold is a distractor. Her Na+ of 124 and the water intake show a hypotonic ECF.\nTakeaway: Hypo or hypernatremia relates to Addison's disease and diabetes insipidus in the notes.", "l": ["W2 2.6", "W2 3.1"]}, {"c": "Imaging", "p": "Mr. Novak, 70, twisted his right knee while gardening. The knee is swollen and catches when he walks. His surgeon wants to look at the menisci and ligaments inside the joint.\n\nHe had a heart attack eight years ago and has a cardiac pacemaker. He also had cataract surgery. He has kidney disease, and a nurse is worried about radiation from repeated scans. He has no cochlear implant.\n\nAn x-ray last week showed mild arthritis but did not show the inside of the joint. He wants the fastest test, since he cares for his wife at home. He is not claustrophobic. He has no metal implants other than the pacemaker.\n\nVitals: BP 136/80, HR 70 (paced).\nExam: Knee effusion. Joint line tenderness. Positive catch on flexion.\n\nWhich statement about imaging the inside of his knee is correct?", "o": ["A repeat radiograph taken at 90° would show the menisci and ligaments", "MRI would show internal joint structures best, but his pacemaker is a contraindication", "CT would show the menisci and ligaments best and avoids any radiation dose", "MRI is the lowest-cost option and is safe for a patient with a pacemaker", "CT is contraindicated because of his past cataract surgery and kidney disease"], "a": 1, "e": "Correct: B. Radiographs and CT cannot visualize internal joint structures. MRI shows them, but cardiac pacemakers are a contraindication to MRI.\nA: Radiographs cannot differentiate muscles and tendons or show internal joint structures.\nC: CT cannot visualize internal joint structures, and it uses a much larger dose of ionizing radiation.\nD: MRI is the most expensive modality, and pacemakers are a contraindication.\nE: Cataract surgery is not a CT contraindication in the notes. CT is not recommended in pregnancy.\nRed herring: The nurse's radiation worry tempts a CT answer, and his kidney disease is a distractor. The pacemaker is the deciding fact.\nTakeaway: Ultrasound is diverse, safe and lowest cost.", "l": ["W2 9.1", "W2 9.2"]}, {"c": "Imaging", "p": "Dr. Ahmed reviews an MRI of the brain of a 52-year-old woman with a new seizure. One set of images is mostly grey and black, and the fluid-filled ventricles look dark. On a second set the CSF and an area of swelling in the left temporal lobe are bright.\n\nThe radiology resident says the second set was taken with a long echo time and a long repetition time. A student asks if this is a proton density image, since the patient also has knee pain and had a knee MRI last year.\n\nShe has no history of cancer. She takes no blood thinners. Her husband says she had a fever and headache for three days before the seizure.\n\nVitals: BP 142/88, HR 84.\nExam: Mild word-finding difficulty. No weakness.\n\nWhich weighting was used for the second set of images?", "o": ["Ultrasound", "Proton density weighted", "T1-weighted", "CT with contrast", "T2-weighted"], "a": 4, "e": "Correct: E. T2-weighted images have long TE and TR and show damaged or pathologic tissue and fluids best, with a bright signal.\nA: Ultrasound uses sound waves.\nB: Proton density images have a short TE and long TR and reveal dense tissue such as cartilage and tendon.\nC: T1-weighted images have short TE and TR and are mostly grey or black.\nD: CT uses x-rays, not echo and repetition times.\nRed herring: The knee MRI tempts proton density, which suits cartilage and tendon. A long TE and long TR with bright fluid is T2.\nTakeaway: T1: short TE and TR. T2: long TE and TR. PD: short TE, long TR.", "l": ["W2 9.3", "W2 9.1"]}, {"c": "Study design", "p": "A team wants to know whether working night shifts is linked to breast cancer. They have a small budget and two years. Breast cancer is uncommon in young women, so following a large group forward would take decades.\n\nThey identify 300 women newly diagnosed with breast cancer at three hospitals. They pick 600 women of similar age without breast cancer from the same areas. They ask both groups about past shift work.\n\nA reviewer notes that using newly diagnosed women means they must wait to gather enough cases and that women who died quickly will be missed. A third reviewer asks whether they should have used women diagnosed years ago, since the study would then start at once. A second reviewer asks whether this is a retrospective cohort study, since exposure is taken from the past.\n\nWhich study design is this?", "o": ["Prospective cohort study", "Case-control study with prevalent cases", "Case-control study with incident cases", "Retrospective cohort study", "Cross-sectional study"], "a": 2, "e": "Correct: C. Cases are compared with controls with respect to exposure. Newly diagnosed cases are incident cases, which identify risk factors but require waiting and exclude deaths.\nA: A prospective cohort confirms exposure as it occurs during the study.\nB: Prevalent cases have been diagnosed for a period of time and allow the study to start right away.\nD: A retrospective cohort confirms exposure from past records and follows exposed and unexposed groups to the outcome. This study starts from the outcome.\nE: A cross-sectional study measures exposure and outcome at the same point in time.\nRed herring: The second reviewer's comment about past exposure tempts retrospective cohort. Groups chosen by disease status make it case-control.\nTakeaway: Prevalent cases tend to identify characteristics of survival rather than risk.", "l": ["W2 10.5"]}, {"c": "Study design", "p": "A trial randomizes 400 adults with high blood pressure to a new drug or placebo. In the drug group, 60 patients stop taking it because of dizziness and 20 never fill their prescription. In the placebo group, 15 patients stop.\n\nThe sponsor wants to report results only for patients who took the full course they were assigned, because this shows a larger drug effect. The statistician insists on analyzing all 400 patients in the groups they were randomized to, whether or not they took the drug.\n\nA third investigator worries that the patients who stopped are different from those who stayed. Neither patients nor doctors knew who got the drug. The trial used block randomization to keep the groups the same size.\n\nWhich analysis does the statistician want?", "o": ["Intention-to-treat", "Stratified randomization", "Meta-analysis", "Single blind", "Per-protocol"], "a": 0, "e": "Correct: A. Intention-to-treat analyzes groups according to the treatment they were assigned, not what they received, if any.\nB: Stratified randomization is a way to allocate, not to analyze.\nC: Meta-analysis combines the effects of several studies.\nD: Single blind describes who is unaware of allocation.\nE: Per-protocol includes only patients who completed the treatment they were originally allocated. That is the sponsor's request.\nRed herring: The sponsor's request describes per-protocol, which tempts the reader. The statistician keeps every patient in the assigned group.\nTakeaway: Randomization types: simple, block and stratified.", "l": ["W2 10.2", "W2 10.4"]}, {"c": "Test performance", "p": "A new rapid blood test for a heart condition is studied in 1,000 emergency patients. Of 200 patients who truly have the condition, 180 test positive. Of 800 who do not, 80 test positive.\n\nThe study was done at a single university hospital in a major city. A family doctor in a rural town wants to use the test for her older patients, many of whom have kidney disease. The paper does not mention kidney disease.\n\nThe authors also report that the test costs $40 and gives a result in 15 minutes. They report a likelihood ratio and note that a third of patients were women. Funding came from the company that makes the test.\n\nWhat is the sensitivity of the test?", "o": ["90%", "80%", "20%", "10%", "69%"], "a": 0, "e": "Correct: A. Sensitivity is positive with disease divided by all with disease. 180 of 200 is 90%.\nB: 80% does not match the 2x2 table. Specificity is 720 of 800, which is 90%, not 80%.\nC: 20% is 200 of 1,000, the share of patients with the condition.\nD: 10% is the false negative share, 20 of 200.\nE: 69% is the PPV: 180 of 260 positives.\nRed herring: The cost, the 15-minute result and the rural doctor's kidney disease patients are distractors. The kidney point raises external validity but does not change the calculation.\nTakeaway: PPV: positive with disease over all positives. NPV: negative without disease over all negatives.", "l": ["W2 10.3", "W2 10.6"]}, {"c": "Cell transport", "p": "Ethan, 4, is seen for poor weight gain and a cough that never seems to clear. He has had pneumonia three times. His mother says his skin tastes salty when she kisses him.\n\nHis older cousin has asthma. He was born at term and had a normal newborn screen at a hospital overseas that did not test for every condition. He eats well and has large, greasy stools. He attends daycare, where colds spread often. His family moved to Canada two years ago.\n\nHis parents are healthy, and neither has the condition. They are not related.\n\nVitals: T 37.2°C, HR 110, RR 30, SpO2 95%.\nExam: Weight below the 3rd percentile. Wheeze and crackles at both bases.\n\nSweat test: high chloride\nGenetic test: two copies of the ∆F508 mutation\n\nWhich defect explains his disease?", "o": ["Connexin 32 mutation affecting gap junctions", "Defective V.G. Ca2+ channels at the NMJ", "Loss of elastic fiber organization from a fibrillin 1 mutation", "Excess collagen from an autoimmune process", "Impaired Cl- transport from a CFTR gene mutation"], "a": 4, "e": "Correct: E. Salty skin, recurrent lung infections and poor weight gain fit cystic fibrosis, an autosomal recessive CFTR mutation (∆F508) with impaired Cl- transport.\nA: Connexin 32 mutation is Charcot Marie Tooth.\nB: An attack on V.G. Ca2+ channels is Lambert-Eaton.\nC: Fibrillin 1 mutation is Marfan syndrome.\nD: Excess collagen from autoimmunity is scleroderma.\nRed herring: His cousin's asthma tempts an airway diagnosis, and his healthy parents seem to argue against a genetic cause. Two carrier parents fit autosomal recessive inheritance.\nTakeaway: Cystic fibrosis also causes male infertility.", "l": ["W2 3.2", "W2 7.1"]}, {"c": "Action potential", "p": "A research student records from a single nerve fiber. The fiber rests at -70 mV. She delivers a stimulus that brings the membrane to -55 mV and an action potential fires, peaking at +45 mV.\n\nDuring the falling phase the membrane passes -70 mV and reaches -90 mV. While the membrane is near -90 mV she gives a second stimulus of normal strength and nothing happens. A stronger than normal stimulus at the same moment does fire a second action potential.\n\nHer lab partner suggests the nerve is in the absolute refractory period because the first stimulus failed. A third student thinks the pump has run out of energy, though the bath has plenty of glucose and oxygen. The temperature of the bath stays constant throughout.\n\nWhich statement explains her findings?", "o": ["The nerve is in the absolute refractory period because all V.G. Na+ channels are inactivated", "The nerve fails because the Na+/K+ pump has stopped moving ions", "The nerve fails because the AP is graded and not all-or-none", "The nerve is in the relative refractory period because some V.G. Na+ channels have recovered", "The nerve fails because all of its V.G. K+ channels have already closed"], "a": 3, "e": "Correct: D. In the relative refractory period a stronger than normal stimulus is required because some V.G. Na+ channels have recovered. The stronger stimulus fired an AP, which rules out the absolute period.\nA: In the absolute refractory period no stimulus will excite the nerve. The stronger stimulus worked.\nB: The pump maintains gradients but does not explain a higher threshold after an AP.\nC: The AP is all-or-none and unidirectional.\nE: During hyperpolarization V.G. K+ channels are still closing slowly, which makes the membrane more negative.\nRed herring: The lab partner's claim tempts the absolute refractory period. The success of the stronger stimulus proves the relative period.\nTakeaway: Hyperpolarization to -90 mV happens because K+ keeps leaving as V.G. K+ channels close slowly.", "l": ["W2 4.2", "W2 4.3"]}, {"c": "Bone", "p": "Mrs. Cohen, 66, has a hip fracture after a minor fall. A bone biopsy taken during surgery is reviewed with students.\n\nThe pathologist points to large multinucleated cells sitting in shallow pits on the bone surface. These cells are breaking down bone. Elsewhere, cells lining the surface are laying down new unmineralized matrix. Deep within the matrix, other cells sit in spaces and connect to each other through tiny channels.\n\nA student says the multinucleated cells must come from osteoblasts, since they sit next to bone. Mrs. Cohen also takes calcium tablets and had a thyroid problem in the past. She went through menopause at 50 and walks little. Her sister has osteoarthritis of both knees.\n\nWhich statement about the multinucleated cells is correct?", "o": ["They come from osteoblasts and connect to each other through canaliculi", "They come from osteoprogenitor cells and actively secrete new osteoid", "They are chondrocytes that divide to form isogenous groups in matrix", "They are osteocytes that sense mechanical load and regulate other cells", "They come from fusion of blood monocytes or macrophages and sit in Howship's lacunae"], "a": 4, "e": "Correct: E. Osteoclasts originate from fusion of peripheral blood monocytes or macrophages. They sit in Howship's lacunae, are multinucleated and resorb bone.\nA: Osteocytes come from osteoblasts and contact each other through canaliculi. These are the cells deep in the matrix.\nB: Osteoprogenitors become osteoblasts, which secrete osteoid. These are the surface lining cells.\nC: Chondrocytes form isogenous groups in cartilage, not bone.\nD: Osteocytes are mechanosensory, but they are not multinucleated cells in surface pits.\nRed herring: The student's claim that cells next to bone come from osteoblasts tempts option B. Her calcium tablets and thyroid history are distractors.\nTakeaway: Osteoclasts matter in remodelling and calcium and phosphate homeostasis.", "l": ["W2 5.7", "W2 5.9"]}, {"c": "Cartilage", "p": "Mr. Gill, 58, a former soccer player, has knee pain that worsens with walking. An x-ray shows narrowing of the joint space. His surgeon explains that the smooth cartilage covering the ends of his bones has worn down and has little ability to repair itself.\n\nA student asks why. The surgeon says this cartilage type lacks a perichondrium. He adds that the meniscus in the same knee is a different, tougher type of cartilage built to resist compression, and that the cartilage in the patient's ear is a third type.\n\nMr. Gill also had a slipped disc in his back last year. He is overweight and works as a delivery driver. His knee has no redness or warmth, and he has no fever. His mother had rheumatoid arthritis.\n\nWhich cartilage covers the ends of his bones?", "o": ["Elastic cartilage, with type II collagen and elastin", "Dense regular connective tissue, with type I collagen", "Hyaline cartilage, with type II collagen", "Hematopoietic tissue, with type III collagen", "Fibrocartilage, with type I and II collagen"], "a": 2, "e": "Correct: C. Hyaline cartilage gives a smooth surface for joint movement and covers articular ends. It lacks perichondrium, so it regenerates poorly, as in osteoarthritis.\nA: Elastic cartilage gives shape and elasticity in the ear and epiglottis.\nB: Dense regular tissue forms tendons and ligaments.\nD: Hematopoietic tissue is bone marrow, lymph nodes and spleen.\nE: Fibrocartilage resists compression and forms menisci and intervertebral disks.\nRed herring: The meniscus and his slipped disc point to fibrocartilage. The articular surface with poor repair is hyaline.\nTakeaway: Hyaline: epiphyseal plates, articular ends, walls of the respiratory system.", "l": ["W2 5.6"]}, {"c": "Excitation contraction coupling", "p": "A muscle physiology lab studies an isolated skeletal muscle fiber. The nerve is stimulated and an AP spreads over the sarcolemma and down the T-tubules. Voltage sensors in the T-tubules change shape.\n\nThe team adds a drug that blocks the Ca2+ channels on the lateral sacs of the sarcoplasmic reticulum. The nerve still fires, ACh is still released, and an end plate potential still forms. A student predicts that the muscle will still contract because the NMJ works.\n\nA second student thinks the drug must act on acetylcholinesterase, since that enzyme ends the signal. The bath holds normal Ca2+, Na+ and K+, and the fiber has plenty of ATP. Recordings show a normal action potential spreading along the sarcolemma after the drug is added.\n\nWhich step of excitation contraction coupling fails first?", "o": ["Ca2+ release from the sarcoplasmic reticulum to bind troponin", "Opening of V.G. Ca2+ channels in the motor axon terminal", "Breakdown of ACh by acetylcholinesterase in the cleft", "Generation of an end plate potential at the motor end plate", "ACh binding to nicotinic receptors on the end plate"], "a": 0, "e": "Correct: A. The voltage sensor opens Ca2+ channels on the lateral sac of the SR. Ca2+ then binds troponin so tropomyosin rolls off the myosin binding sites. Blocking those channels stops contraction even though the NMJ works.\nB: Axon terminal Ca2+ channels release ACh, which still happens.\nC: ACh breakdown causes relaxation, not failure of contraction.\nD: The EPP still forms.\nE: ACh binding happens before ECC and is intact.\nRed herring: The student's prediction that a working NMJ guarantees contraction is the distractor. ECC needs SR Ca2+ release after the NMJ.\nTakeaway: Relaxation: Ca2+ ATPase pumps Ca2+ back into the SR.", "l": ["W2 4.5", "W2 4.9"]}, {"c": "Genetics of tissue", "p": "Mr. Barnes, 34, has had slowly worsening weakness in his feet and lower legs for ten years. He trips on curbs and his calves have become thin. His hands are now weak too.\n\nHis mother and grandfather had similar problems. He has no ptosis and no trouble swallowing. He has no skin hyperelasticity. He has no enlarged calves.\n\nHe works as a mail carrier and walks 15 km a day. He drinks little alcohol and has no diabetes. His B12 level is normal.\n\nA nerve conduction study is abnormal. Genetic testing shows a mutation in a gene that codes for a protein that forms channels between neighbouring cells.\n\nVitals: BP 124/80, HR 70.\nExam: Distal weakness and wasting. High arches. Reduced reflexes.\n\nWhat is the most likely diagnosis?", "o": ["Myasthenia gravis", "Ehlers-Danlos syndrome", "Charcot Marie Tooth disease", "Lambert-Eaton myasthenic syndrome", "Becker muscular dystrophy"], "a": 2, "e": "Correct: C. Progressive muscle weakness and atrophy with an abnormal nerve conduction study and a connexin 32 mutation fit Charcot Marie Tooth. Connexins form gap junction channels.\nA: Myasthenia gravis causes fatigable ocular and bulbar weakness.\nB: Ehlers-Danlos is a collagen fibril defect with hyperelastic skin.\nD: Lambert-Eaton is an autoimmune Ca2+ channel attack.\nE: Becker is a myopathy with normal conduction and enlarged calves.\nRed herring: The family history tempts an X-linked dystrophy, but his mother is affected and his calves are thin. The abnormal conduction and channel-forming protein point to a connexin defect.\nTakeaway: Gap junctions: connexins intermix and form channels for intercellular communication.", "l": ["W2 7.2", "W2 5.4"]}, {"c": "Cell junctions", "p": "A skin disease causes blisters because the basal cells of the epidermis detach from the basement membrane. Under the microscope the cells still stick firmly to each other above the split. A student guesses desmosomes are the problem.\n\nWhich junction is most likely defective?", "o": ["Tight junctions", "Hemidesmosomes", "Adherens junctions", "Desmosomes"], "a": 1, "e": "Correct: B. Hemidesmosomes give cell-matrix adhesion, attaching intermediate filaments to protein complexes linking to the basement membrane.\nA: Tight junctions form a barrier and set polarity.\nC: Adherens junctions give cell-cell adhesion with cadherins.\nD: Desmosomes give cell-cell adhesion. The cells still stick to each other.\nRed herring: Desmosomes share a name and filament link, but they join cells to cells. The defect is between cells and basement membrane.", "l": ["W2 5.4"]}, {"c": "Epithelia", "p": "A pathology slide shows an epithelium lining a hollow organ that must expand and stretch as it fills. The surface cells change shape when the organ is full. A student first labels it stratified squamous because it has several layers.\n\nWhich epithelium is this, and where is it found?", "o": ["Simple cuboidal, lining renal tubules", "Pseudostratified, lining the trachea", "Transitional, lining the bladder", "Stratified squamous, lining the esophagus"], "a": 2, "e": "Correct: C. Transitional epithelium allows urinary organs to expand and stretch and lines the bladder, urethra and ureters.\nA: Simple cuboidal absorbs and secretes in renal tubules.\nB: Pseudostratified secretes mucus and lines the trachea.\nD: Stratified squamous protects against abrasion in the skin, mouth and esophagus.\nRed herring: Several layers tempt stratified squamous. Stretching with filling is the transitional clue.", "l": ["W2 5.3", "W2 6.1"]}, {"c": "Stains", "p": "On an H&E slide of a plasma cell, the nucleus and the cytoplasm packed with ribosomes both stain deep blue. A nearby skeletal muscle fiber stains bright pink. A student says the blue color means the structures are basic.\n\nWhich statement is correct?", "o": ["Hematoxylin is an acid stain that colours basic structures such as nuclei blue", "Eosin is an acid stain that colours ribosomes and RNA in the cytoplasm blue", "Eosin is a basic stain that colours acidic structures such as DNA pink", "Hematoxylin is a basic stain that colours acidic structures such as RNA blue"], "a": 3, "e": "Correct: D. Hematoxylin is a basic stain that stains acids blue. DNA, RNA and ribosomes are basophilic.\nA: Hematoxylin is basic, and it stains acids.\nB: Ribosomes are basophilic and stain blue with hematoxylin.\nC: Eosin is an acid stain that colours bases pink, such as cytoplasmic proteins.\nRed herring: The student's claim that blue structures are basic reverses the rule.", "l": ["W2 6.1"]}, {"c": "Muscle types", "p": "A smooth muscle in the eye contracts only when its nerve fires, and it has no gap junctions. The smooth muscle of the intestine nearby shows spontaneous peristalsis. A student calls the eye muscle visceral smooth muscle because both are involuntary.\n\nWhich type is the eye muscle?", "o": ["Skeletal muscle, striated", "Visceral smooth muscle", "Multiunit smooth muscle", "Cardiac muscle, single nucleus"], "a": 2, "e": "Correct: C. Multiunit smooth muscle requires nerve stimulation to contract and has no gap junctions, as in the iris.\nA: Skeletal muscle is voluntary and striated.\nB: Visceral smooth muscle has spontaneous contractions and gap junctions, as in the intestine.\nD: Cardiac muscle is exclusively in the heart and striated.\nRed herring: Both being involuntary tempts visceral. The need for nerve firing and no gap junctions marks multiunit.", "l": ["W2 5.12"]}, {"c": "Sarcomere", "p": "An electron micrograph compares a relaxed and a contracted skeletal muscle fiber. The fiber was stimulated through its nerve. A student measures each band and assumes the A band must shorten since the whole sarcomere shortens.\n\nWhich change occurs during contraction?", "o": ["The thick filaments shorten as they pull", "The I bands and H zones shorten", "The Z lines move apart from each other", "The A band shortens with the sarcomere"], "a": 1, "e": "Correct: B. I bands and H zones shorten during contraction, and the sarcomere shortens as actin slides over myosin.\nA: Filaments slide. They do not shorten.\nC: Z lines move closer as the sarcomere shortens.\nD: The A band does not shorten in the sliding filament model.\nRed herring: Assuming every band shortens with the sarcomere is the trap.", "l": ["W2 4.8", "W2 5.13"]}, {"c": "Myelination", "p": "A young woman has episodes of vision loss and leg weakness. Her disease destroys the cells that myelinate many axons at once in the brain and spinal cord. Peripheral nerves stay intact. A student suggests Schwann cells are the target.\n\nWhich cells are lost?", "o": ["Ependymal cells", "Oligodendrocytes", "Schwann cells", "Astrocytes"], "a": 1, "e": "Correct: B. Oligodendrocytes myelinate many axons in the CNS.\nA: Ependymal cells line the ventricles and move CSF.\nC: Schwann cells myelinate a segment of a single axon in the PNS.\nD: Astrocytes form a scaffold and maintain the blood-brain barrier.\nRed herring: Schwann cells are the best-known myelin cells, which tempts B. The CNS location and many axons point to oligodendrocytes.", "l": ["W2 5.14", "W2 6.4"]}, {"c": "Cell transport", "p": "A cell takes up glucose against its gradient using the energy of a Na+ gradient, with both moving in the same direction. The Na+ gradient is kept up by the Na+/K+ pump. A student calls the glucose uptake primary active transport.\n\nWhich term fits the glucose uptake?", "o": ["Facilitated diffusion", "Primary active transport", "Secondary active transport by antiport", "Secondary active transport by symport"], "a": 3, "e": "Correct: D. Secondary transport uses the potential energy of a gradient made by primary transport. Same direction is symport.\nA: Facilitated diffusion moves down a gradient, not against it.\nB: Primary transport takes energy directly from ATP. That is the Na+/K+ pump.\nC: Antiport moves substances in opposite directions.\nRed herring: The Na+/K+ pump in the setup is primary, which tempts B. Glucose uses the Na+ gradient indirectly.", "l": ["W2 2.5"]}, {"c": "Resting membrane potential", "p": "A toxin blocks leak potassium channels in a neuron, and the resting potential becomes less negative. The Na+/K+ pump still runs, moving its usual ions. A student says the pump alone sets the resting potential.\n\nWhat best describes the role of the pump?", "o": ["It moves Cl- into the cell, which sets the negative RMP", "It maintains the gradients by moving 3 Na+ out and 2 K+ in", "It maintains the gradients by moving 3 K+ out and 2 Na+ in", "It sets the RMP alone, without any help from leak channels"], "a": 1, "e": "Correct: B. The Na+/K+ pump maintains the gradient by moving 3 Na+ out and 2 K+ in. Leak K+ channels help set a negative RMP.\nA: The pump does not move Cl-.\nC: The ion numbers and directions are reversed.\nD: Leak potassium channels contribute to the negative RMP.\nRed herring: The student's claim that the pump alone sets the RMP ignores the leak channels.", "l": ["W2 2.4", "W2 4.2"]}, {"c": "Cell signalling", "p": "During wound healing, a cell releases a chemical messenger that acts on neighbouring cells a short distance away. It does not enter the bloodstream and does not act on the cell that made it. A student calls it endocrine because a chemical is released.\n\nWhich type of signalling is this?", "o": ["Endocrine", "Synaptic", "Autocrine", "Paracrine"], "a": 3, "e": "Correct: D. Paracrine signalling releases messengers over relatively short distances.\nA: Endocrine hormones enter the bloodstream.\nB: Synaptic signalling uses neurotransmitters from nerve cells.\nC: Autocrine signals act on the same cell.\nRed herring: Any chemical release tempts endocrine. No bloodstream and a short distance mean paracrine.", "l": ["W2 4.1"]}, {"c": "Adipose tissue", "p": "A newborn kept in a cool nursery keeps a stable temperature. A biopsy of her fat would show cells with many small lipid droplets. A student expects one large droplet per cell, as in adult fat.\n\nWhich tissue keeps her warm?", "o": ["Brown fat, with multilocular adipocytes and abundant mitochondria", "Dense irregular tissue, with type I and III collagen in a mat", "White fat, with unilocular adipocytes for insulation and storage", "Hyaline cartilage, with type II collagen in isogenous groups"], "a": 0, "e": "Correct: A. Brown fat stores energy for newborns and provides thermoregulation. Its adipocytes are multilocular with abundant mitochondria.\nB: Dense irregular tissue forms the dermis and capsules.\nC: White fat is unilocular and provides insulation and energy storage for adults.\nD: Hyaline cartilage gives shape and flexibility.\nRed herring: Adult fat tempts the student's picture. The newborn's thermoregulation points to brown fat.", "l": ["W2 5.10"]}, {"c": "Anatomy terms", "p": "A radiologist reviews an MRI of the brain and describes a slice that divides the body into left and right parts. A student wants to call it coronal because the slice is vertical.\n\nWhich plane is described?", "o": ["Sagittal", "Transverse", "Coronal", "Axial"], "a": 0, "e": "Correct: A. The sagittal plane divides left and right.\nB: The transverse plane divides superior and inferior.\nC: The coronal plane divides anterior and posterior.\nD: Axial is the same as transverse.\nRed herring: Both sagittal and coronal planes are vertical, which tempts coronal.", "l": ["W2 8.1"]}, {"c": "Imaging", "p": "A clerk looks at a chest radiograph, then an ultrasound of the same patient. On the radiograph, air in the lungs is black. She expects air to be black on the ultrasound too.\n\nHow does air appear on each modality?", "o": ["White on radiograph and black on ultrasound", "Black on radiograph and bright on ultrasound", "Black on radiograph and black on ultrasound", "Grey on radiograph and grey on ultrasound"], "a": 1, "e": "Correct: B. Air is least dense and black, but bright on ultrasound.\nA: Bone and metal are white on radiographs.\nC: Air is bright on ultrasound, not black.\nD: Soft tissue is grey.\nRed herring: The student's expectation that air is black everywhere is the trap.", "l": ["W2 9.3"]}, {"c": "Evidence-based medicine", "p": "A study of 5,000 adults finds that coffee drinkers have more lung cancer. Coffee drinkers in the study also smoke more. A reviewer says smoking distorts the link so it does not reflect the real relationship.\n\nWhat is smoking in this study?", "o": ["Publication bias", "Lead time", "A confounder", "A type II error"], "a": 2, "e": "Correct: C. A confounder is an extraneous variable whose presence affects the variables studied so results do not reflect the actual relationship.\nA: Publication bias concerns which studies get published.\nB: Lead time is the interval between screening diagnosis and clinical diagnosis.\nD: A type II error shows no difference when one exists.\nRed herring: Lung cancer and screening language tempt lead time.", "l": ["W2 10.6"]}, {"c": "Evidence-based medicine", "p": "A small trial of 40 patients finds no difference between a new pain drug and placebo. A larger trial of 900 patients later shows the drug works. The first team had set alpha at 0.05.\n\nWhich error did the first trial make?", "o": ["Medical reversal", "Type I error", "Confounding", "Type II error"], "a": 3, "e": "Correct: D. A type II error shows no difference between groups when a difference exists. Power is 1 minus beta.\nA: Medical reversal is a better trial contradicting current practice.\nB: A type I error shows a difference when none exists.\nC: Confounding distorts a relationship through an extra variable.\nRed herring: The alpha value tempts type I error. The trial missed a true effect.", "l": ["W2 10.4"]}];
+const OBJECTIVES = {"W2 2.4": "Describe the composition and functions of the cell membrane", "W2 2.5": "Summarize the main mechanisms by which substances cross the cell membrane", "W2 2.6": "Predict the change in volume that will occur when a cell is exposed to a hypotonic, isotonic and hypertonic solution", "W2 2.7": "Predict the movement of fluids across the cell membrane in given scenarios", "W2 3.1": "List factors that affect the chemical composition and distribution of different body fluids relate it with diseases processes", "W2 3.2": "List factors that affect the rate of transport through the cell membrane, and relate these mechanisms with disease processes", "W2 4.1": "Summarize different mechanisms of cellular communication and how it relates to maintaining homeostasis", "W2 4.2": "Describe the sequence of events that take place during the generation and propagation of an action potential", "W2 4.3": "Explain how alterations in the action potential generation and propagation can lead to diseases", "W2 4.4": "Describe the sequence of events from the nerves to the neuromuscular junction during transmission of an action potential", "W2 4.5": "Describe the sequence of events at the motor end plate during the Excitation Contraction Coupling", "W2 4.6": "Given clinical scenarios, relate clinical findings with the basic physiology of the NMJ, motor neurons and muscle fibers", "W2 4.8": "Explain the sliding filament theory of muscle contraction", "W2 4.9": "Describe the events that occur within the muscle during excitation contraction coupling and how muscle contractions can be graded", "W2 5.3": "List the common types of epithelia and name their main functions", "W2 5.4": "Describe cell junctions and explain the importance of cell junctions in cell function", "W2 5.5": "Describe the general organization, components and functions of connective tissue, cartilage and bone", "W2 5.6": "List the 3 types of cartilage and describe their distinguishing features", "W2 5.7": "Describe the structure and functions of osteoblast, osteocytes, and osteoclasts", "W2 5.9": "Describe how bone remodeling occurs", "W2 5.10": "Compare and contract the characteristics and properties of white and brown fat", "W2 5.12": "Compare and contrast the similarities and differences between contraction of the three muscle tissue types", "W2 5.13": "Explain the morphological and molecular basis of the cross-striations seen in skeletal muscle fibers", "W2 5.14": "Describe the organization of a neuron and myelination", "W2 6.1": "Identify the common types of epithelium and their specific histologic features", "W2 6.4": "Identify neuroglia cells and explain their function", "W2 7.1": "Describe how cellular structures are related to disease processes", "W2 7.2": "Comprehend how disease can occur if cell junctions are defective", "W2 7.3": "Describe two pathological conditions caused by connective tissue abnormalities", "W2 8.1": "Demonstrate the anatomical position, anatomical planes (i.e., median, sagittal, coronal, and transverse), terms of direction, relationship and comparison (e.g., superior, dorsum, proximal), terms of laterality (e.g., bilateral, contralateral), and terms of movement (e.g., dorsiflexion, circumduction, pronation) used in anatomical descriptions", "W2 9.1": "Demonstrate a basic awareness of various imaging modalities, their advantages and risks, and the principles upon which they are based, including conventional radiography (plain films), computed tomography (CT), magnetic resonance imaging (MRI), and Ultrasound (US)", "W2 9.2": "Compare the general differences between conventional radiography, CT, MRI, and US imaging", "W2 9.3": "Recognize and distinguish bone, air, fluid, and soft tissues as they appear in plain film, CT, MRI, and US", "W2 10.2": "Formulate the advantages and disadvantages of an intention-to-treat analysis", "W2 10.3": "Contrast internal and external validity", "W2 10.4": "Describe the different sources of bias in clinical trials", "W2 10.5": "Outline the designs of cohort and case-control studies", "W2 10.6": "Summarize the concepts of confounding and publication bias"};
+const L = "ABCDE";
+const N = QUESTIONS.length;
+let cur = 0, showResults = false;
+let ans = new Array(N).fill(null);           // current pick per question
+let tries = QUESTIONS.map(()=>[]);           // every locked attempt: {pick, ok, at}
+let strikes = QUESTIONS.map(()=>[]);         // struck option indexes for the open attempt
+let history = [], db = null, uid = null, writing = false, dirty = false;
+const MAP=document.getElementById("map"); if(MAP && QUESTIONS.length<=60) MAP.open=true;
+const LS_KEY = "differential-week-2-bank";
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+
+function score(){ return ans.reduce((n,a,i)=>n+(a!==null&&a===QUESTIONS[i].a?1:0),0); }
+function answered(){ return ans.filter(a=>a!==null).length; }
+function firstTryScore(){ return tries.reduce((n,t)=>n+(t.length&&t[0].ok?1:0),0); }
+function firstTryCount(){ return tries.filter(t=>t.length).length; }
+
+function renderHeader(){
+  const bf=$("#barfill"); if(bf) bf.style.width=(100*answered()/N)+"%";
+  $("#stats").innerHTML = `<span>Question <b>${showResults?"–":cur+1}</b> of <b>${N}</b></span><span>Answered <b>${answered()}</b></span><span>Score <b>${score()} / ${answered()}</b></span>`;
+  $("#ticks").innerHTML = QUESTIONS.map((q,i)=>{
+    const st = ans[i]===null?"":(ans[i]===q.a?"ok":"bad");
+    const redo = tries[i].length>1 || (ans[i]===null && tries[i].length>0);
+    return `<button class="tick ${st} ${redo?"redo":""} ${(!showResults&&i===cur)?"cur":""}" data-i="${i}" aria-label="Question ${i+1}"></button>`;
+  }).join("");
+  document.querySelectorAll(".tick").forEach(b=>b.onclick=()=>{cur=+b.dataset.i;showResults=false;render();});
+}
+
+function triesLine(i, includeCurrent){
+  const t = includeCurrent ? tries[i] : tries[i];
+  if(!t.length) return "";
+  const parts = t.map((x,k)=>`<span class="${x.ok?"ok":"bad"}">${k+1}: ${L[x.pick]} ${x.ok?"correct":"wrong"}</span>`).join(" · ");
+  return `<div class="tries">Attempts ${parts}</div>`;
+}
+
+function fmtLine(t){
+  let m;
+  if((m=t.match(/^Correct:\s*([A-E])\.?\s*(.*)$/)) || (m=t.match(/^([A-E]) is correct\.?\s*(.*)$/)))
+    return `<p class="why"><span class="lk ok">${m[1]}</span><span>${esc(m[2])}</span></p>`;
+  if((m=t.match(/^([A-E]):\s*(.*)$/)))
+    return `<p class="alt"><span class="lk">${m[1]}</span><span>${esc(m[2])}</span></p>`;
+  if((m=t.match(/^(Takeaway|High yield|High-yield|Key point|Clues):\s*(.*)$/i)))
+    return `<p class="take"><b>${esc(m[1])}.</b> ${esc(m[2])}</p>`;
+  return `<p>${esc(t)}</p>`;
+}
+
+function renderQ(){
+  const q = QUESTIONS[cur], a = ans[cur], done = a!==null, st = strikes[cur];
+  const opts = q.o.map((o,i)=>{
+    let c = "";
+    if(done){ if(i===q.a) c="right"; else if(i===a) c="wrong"; }
+    const struck = !done && st.includes(i);
+    const strikeBtn = done ? "" : `<button class="strike" data-s="${i}" aria-pressed="${struck}" aria-label="${struck?"Restore":"Strike out"} option ${L[i]}" title="${struck?"Restore":"Strike out"} option">${struck?"↺":"✕"}</button>`;
+    return `<div class="optrow ${struck?"struck":""}"><button class="opt ${c}" data-i="${i}" ${done?"disabled":""}><span class="k">${L[i]}</span><span>${esc(o)}</span></button>${strikeBtn}</div>`;
+  }).join("");
+  let fb = "";
+  if(done){
+    const ok = a===q.a;
+    const lines = q.e.split("\n").map(fmtLine).join("");
+    const objs = q.l.map(id=>`<div class="obj"><b>Objective ${esc(id)}</b> ${esc(OBJECTIVES[id]||"")}</div>`).join("");
+    fb = `<div class="fb" role="status"><div class="verdict ${ok?"ok":"bad"}">${ok?"Correct.":"Incorrect. The answer is "+L[q.a]+"."}</div>${lines}${objs}${triesLine(cur)}<div class="fbtools"><button class="btn ghost" id="redo">Reset and redo this question</button></div></div>`;
+  }
+  const pre = (!done && tries[cur].length) ? `<div class="hint">Redo. Your earlier attempts are saved.</div>${triesLine(cur)}` : (!done ? `<div class="hint">Tap ✕ to strike out an option. Right-click works too.</div>` : "");
+  const last = cur===N-1;
+  $("#main").innerHTML = `<article class="card">
+    <div class="chead"><span class="tag">${esc(q.c)}</span><span class="chead-r">${ankiButton(cur)}<span class="qn">${cur+1} of ${N}</span></span></div>
+    <p class="stem">${esc(q.p)}</p>
+    ${pre}
+    <div class="opts">${opts}</div>
+    <div class="offrow">${offButton(cur)}</div>${fb}
+    <div class="nav"><button class="btn ghost" id="prev" ${cur===0?"disabled":""}>Previous</button>
+    <button class="btn" id="next" ${done?"":"disabled"}>${last?"See results":"Next"}</button></div>
+  </article>`;
+  document.querySelectorAll(".opt").forEach(b=>{
+    b.onclick=()=>{ const p=+b.dataset.i; ans[cur]=p; tries[cur].push({pick:p, ok:p===q.a, at:new Date().toISOString()}); tries[cur]=tries[cur].slice(-10); strikes[cur]=[]; render(false); persist(); };
+    b.oncontextmenu=(e)=>{ if(done) return; e.preventDefault(); toggleStrike(+b.dataset.i); };
+  });
+  document.querySelectorAll(".strike").forEach(b=>b.onclick=()=>toggleStrike(+b.dataset.s));
+  const ab=$("#anki"); if(ab) ab.onclick=()=>ankiToggle(cur);
+  const ob=$("#off"); if(ob) ob.onclick=()=>offToggle(cur);
+  const r=$("#redo"); if(r) r.onclick=()=>{ ans[cur]=null; strikes[cur]=[]; render(false); persist(); };
+  $("#prev").onclick=()=>{cur--;render();};
+  $("#next").onclick=()=>{ if(last){showResults=true;} else cur++; render(); };
+}
+
+function toggleStrike(i){
+  const s = strikes[cur], k = s.indexOf(i);
+  if(k<0) s.push(i); else s.splice(k,1);
+  render(false); persist();
+}
+
+function renderResults(){
+  const s = score(), pct = Math.round(100*s/N);
+  const cats = {};
+  QUESTIONS.forEach((q,i)=>{ cats[q.c]=cats[q.c]||[0,0]; cats[q.c][1]++; if(ans[i]===q.a) cats[q.c][0]++; });
+  const rows = Object.entries(cats).map(([c,[r,t]])=>`<tr><td>${esc(c)}<span class="meter"><i style="width:${Math.round(100*r/t)}%"></i></span></td><td>${r} / ${t}</td></tr>`).join("");
+  const missed = {};
+  QUESTIONS.forEach((q,i)=>{ const wrongFirst = tries[i].length && !tries[i][0].ok; if(ans[i]!==q.a || wrongFirst) q.l.forEach(id=>{ const w=id.split(" ")[0]; missed[w]=missed[w]||new Set(); missed[w].add(id); }); });
+  const weeks = Object.keys(missed).sort((x,y)=>parseInt(x.slice(1))-parseInt(y.slice(1)));
+  const missHtml = weeks.length ? weeks.map(w=>`<h3>Week ${w.slice(1)}</h3><ul class="miss">${[...missed[w]].map(id=>`<li><code>${esc(id)}</code>${esc(OBJECTIVES[id]||"")}</li>`).join("")}</ul>`).join("") : "<p>No missed objectives.</p>";
+  const redone = tries.filter(t=>t.length>1).length;
+  const un = N - answered();
+  $("#main").innerHTML = `<article class="card">
+    <div class="chead"><span class="tag">Results</span><span>${un?un+" unanswered":"Complete"}</span></div>
+    <div><div class="big">${s} / ${N}</div><div class="stats"><span><b>${pct}%</b> correct now</span><span>First try <b>${firstTryScore()} / ${firstTryCount()}</b></span><span>Redone <b>${redone}</b></span></div></div>
+    <table><thead><tr><th>Topic</th><th>Score</th></tr></thead><tbody>${rows}</tbody></table>
+    ${ankiMissedRow()}<h2>Objectives to review</h2><p class="hint">Includes questions you missed on the first try, even if a redo got them right.</p>${missHtml}${history.length?`<h2>Past attempts</h2><table><thead><tr><th>Date</th><th>Score</th></tr></thead><tbody>${history.slice().reverse().map(h=>`<tr><td>${new Date(h.date).toLocaleDateString()}</td><td>${h.score} / ${h.total}</td></tr>`).join("")}</tbody></table>`:""}
+    <div class="nav"><button class="btn ghost" id="back">Back to questions</button><button class="btn" id="restart">Restart all</button></div>
+  </article>`;
+  $("#back").onclick=()=>{showResults=false;render();};
+  const am=$("#ankimissed"); if(am) am.onclick=()=>{ ankiAdd(missedIdx()); renderResults(); };
+  $("#restart").onclick=resetAll;
+}
+/* Clear every answer, redo and strike-out. The attempt is kept in Past attempts. Flags are not touched. */
+function resetAll(){
+  if(answered() || tries.some(t=>t.length)){
+    history.push({date:new Date().toISOString(), score:score(), answered:answered(), total:N, firstTry:firstTryScore(),
+      missed:QUESTIONS.map((q,i)=>ans[i]!==null&&ans[i]!==q.a?"q"+(i+1):null).filter(Boolean)});
+    history=history.slice(-20);
+  }
+  ans.fill(null); tries=QUESTIONS.map(()=>[]); strikes=QUESTIONS.map(()=>[]); cur=0; showResults=false; render(); persist();
+}
+/* Header button: first tap arms it, second tap within 4 seconds resets. No browser dialog. */
+(function(){
+  const b=document.getElementById("resetall"); let timer=null;
+  const disarm=()=>{ b.classList.remove("armed"); b.textContent="Reset all answers"; clearTimeout(timer); timer=null; };
+  b.onclick=()=>{
+    if(!b.classList.contains("armed")){ b.classList.add("armed"); b.textContent="Tap again to reset"; timer=setTimeout(disarm,4000); return; }
+    disarm(); resetAll(); setSave("All answers cleared. Your score is saved in Past attempts.","ok");
+  };
+})();
+
+function setSave(text, cls){ const el=$("#save"); if(el){ el.textContent=text; el.className="save "+(cls||""); } }
+function bodyOf(){
+  const a = {};
+  QUESTIONS.forEach((q,i)=>{
+    if(ans[i]===null && !tries[i].length && !strikes[i].length) return;
+    a["q"+(i+1)] = {pick:ans[i], ok:ans[i]!==null && ans[i]===q.a, l:q.l, tries:tries[i], strikes:strikes[i]};
+  });
+  return {answers:a, history, total:N, answered:answered(), score:score(), firstTry:firstTryScore(), updatedAt:new Date().toISOString()};
+}
+function validPick(i,p){ return Number.isInteger(p) && p>=0 && p<QUESTIONS[i].o.length; }
+function applySaved(d){
+  if(!d || typeof d!=="object") return;
+  ans.fill(null); tries=QUESTIONS.map(()=>[]); strikes=QUESTIONS.map(()=>[]);
+  const a = d.answers || {};
+  for(const k in a){
+    const i = parseInt(k.slice(1),10)-1, row = a[k];
+    if(!(i>=0 && i<N) || !row || typeof row!=="object") continue;
+    if(validPick(i,row.pick)) ans[i]=row.pick;
+    if(Array.isArray(row.tries)) tries[i]=row.tries.filter(t=>t&&validPick(i,t.pick)).map(t=>({pick:t.pick, ok:t.pick===QUESTIONS[i].a, at:String(t.at||"")})).slice(-10);
+    else if(ans[i]!==null) tries[i]=[{pick:ans[i], ok:ans[i]===QUESTIONS[i].a, at:""}];
+    if(Array.isArray(row.strikes)) strikes[i]=row.strikes.filter(x=>validPick(i,x));
+  }
+  history = Array.isArray(d.history) ? d.history.slice(-20) : [];
+  const first = ans.findIndex(x=>x===null); cur = first<0 ? N-1 : first;
+}
+function lsLoad(){ try{ return JSON.parse(localStorage.getItem(LS_KEY)||"null"); }catch(e){ return null; } }
+function lsSave(){ try{ localStorage.setItem(LS_KEY, JSON.stringify(bodyOf())); }catch(e){} }
+async function persist(){
+  lsSave();
+  if(!db || !uid) return;
+  dirty = true; if(writing) return; writing = true;
+  while(dirty){
+    dirty = false;
+    setSave("Saving…");
+    try{ await db.doc("attempts/"+uid).set(bodyOf()); setSave("Progress saved to your account.","ok"); }
+    catch(e){
+      if(e && e.code==="invalid_argument"){ db=null; setSave("Progress saves in this browser only.","bad"); break; }
+      setSave("Could not save to your account. Progress saves in this browser.","bad");
+    }
+  }
+  writing = false;
+}
+async function connect(){
+  try{
+    if(!window.claude || !window.claude.use) return;
+    const [u, d] = await Promise.all([window.claude.use("user"), window.claude.use("db")]);
+    if(!u || !d) return;
+    const id = await u.id(); if(!id) return;
+    db = d; uid = id;
+    const snap = await db.doc("attempts/"+uid).get();
+    if(snap.exists){ applySaved(snap.data()); render(); setSave("Progress saved to your account.","ok"); }
+    else if(answered() || tries.some(t=>t.length)){ persist(); }
+    else setSave("Progress saves to your account.","ok");
+  }catch(e){ /* keep local-only mode */ }
+}
+
+/* Flagged: flagged questions live in one shared list ("differential-anki", the key predates the rename)
+   that the Flagged tab reads. Each card keeps a copy of its question, so the tab works without loading every quiz. */
+const SET = {"slug": "week-2-bank", "title": "Week 2 Question Bank", "b": 1, "href": "fom/block-1/question-bank/week-2-bank"};
+const ANKI_KEY = "differential-anki";
+function ankiAll(){ try{ const d=JSON.parse(localStorage.getItem(ANKI_KEY)||"null"); return d && Array.isArray(d.cards) ? d.cards : []; }catch(e){ return []; } }
+function ankiPut(cards){ try{ localStorage.setItem(ANKI_KEY, JSON.stringify({v:1, cards})); return true; }catch(e){ setSave("Could not flag. Browser storage is full or blocked.","bad"); return false; } }
+function ankiId(i){ return SET.slug+"#"+(i+1); }
+function ankiCard(i){
+  const q=QUESTIONS[i];
+  return {id:ankiId(i), slug:SET.slug, set:SET.title, b:SET.b, href:SET.href, n:i+1, c:q.c, p:q.p, o:q.o, a:q.a, e:q.e, l:q.l, obj:q.l.map(x=>OBJECTIVES[x]||"")};
+}
+function ankiHas(i, cards){ return (cards||ankiAll()).some(c=>c.id===ankiId(i)); }
+function ankiButton(i){ const s=ankiHas(i); return `<button class="ankibtn" id="anki" aria-pressed="${s}" title="${s?"Remove the flag":"Flag this question for review"}">${s?"Flagged":"Flag"}</button>`; }
+function ankiToggle(i){
+  let cards=ankiAll();
+  if(ankiHas(i,cards)) cards=cards.filter(c=>c.id!==ankiId(i));
+  else cards.push(Object.assign(ankiCard(i), {at:new Date().toISOString()}));
+  ankiPut(cards); render(false);
+}
+function ankiAdd(list){
+  const cards=ankiAll(), have=new Set(cards.map(c=>c.id)), at=new Date().toISOString();
+  list.forEach(i=>{ if(!have.has(ankiId(i))) cards.push(Object.assign(ankiCard(i), {at})); });
+  ankiPut(cards);
+}
+function missedIdx(){ return QUESTIONS.map((q,i)=>((ans[i]!==null && ans[i]!==q.a) || (tries[i].length && !tries[i][0].ok)) ? i : -1).filter(i=>i>=0); }
+function ankiMissedRow(){
+  const m=missedIdx(); if(!m.length) return "";
+  const cards=ankiAll(), left=m.filter(i=>!ankiHas(i,cards)).length;
+  return `<div class="ankirow">${left ? `<button class="btn ghost" id="ankimissed">Flag ${left} missed question${left===1?"":"s"} for review</button>` : `<span class="hint">All ${m.length} missed questions are flagged.</span>`}</div>`;
+}
+/* Keep saved copies current when a question is corrected, without touching review progress. */
+function ankiRefresh(){
+  const cards=ankiAll(); let changed=false;
+  cards.forEach(c=>{
+    if(c.slug!==SET.slug) return;
+    const i=c.n-1; if(!(i>=0 && i<N)) return;
+    const fresh=ankiCard(i);
+    for(const k of ["set","b","href","c","p","o","a","e","l","obj"]) if(JSON.stringify(c[k])!==JSON.stringify(fresh[k])){ c[k]=fresh[k]; changed=true; }
+  });
+  if(changed) ankiPut(cards);
+}
+addEventListener("storage", e=>{ if(e.key===ANKI_KEY || e.key===OFF_KEY) render(false); });
+
+/* Not in course content: questions you report land in "differential-offcontent".
+   The Flagged tab lists them with a Copy list button, so they can be sent in for removal. */
+const OFF_KEY = "differential-offcontent";
+function offAll(){ try{ const d=JSON.parse(localStorage.getItem(OFF_KEY)||"null"); return d && Array.isArray(d.items) ? d.items : []; }catch(e){ return []; } }
+function offHas(i){ return offAll().some(x=>x.id===ankiId(i)); }
+function offButton(i){ const s=offHas(i); return `<button class="offbtn" id="off" aria-pressed="${s}">${s?"Reported as not in course content. Undo":"Not in course content?"}</button>`; }
+function offToggle(i){
+  let items=offAll();
+  if(offHas(i)) items=items.filter(x=>x.id!==ankiId(i));
+  else { const q=QUESTIONS[i]; items.push({id:ankiId(i), slug:SET.slug, set:SET.title, b:SET.b, href:SET.href, n:i+1, c:q.c, p:q.p, key:q.o[q.a], at:new Date().toISOString()}); }
+  try{ localStorage.setItem(OFF_KEY, JSON.stringify({v:1, items})); }catch(e){ setSave("Could not save the report. Browser storage is full or blocked.","bad"); }
+  render(false);
+}
+
+function render(top=true){ renderHeader(); showResults?renderResults():renderQ(); if(top) window.scrollTo({top:0}); }
+applySaved(lsLoad());
+ankiRefresh();
+render();
+connect();
+</script>
+
+</body></html>

@@ -1,0 +1,465 @@
+{
+ "title": "Week 1 Question Bank",
+ "context": "Foundations of Medicine, Block 1, Week 1",
+ "questions": [
+  {
+   "c": "Clinical presentations",
+   "p": "Farah, 46, books a visit at her family practice. She works as a school bus driver and cares for her mother, who has dementia. She says she came in because her sister was recently diagnosed with colon cancer and she wants to know what she should be doing.\n\nShe mentions she has felt tired for a few months, but she links it to broken sleep from getting up at night for her mother. She has no weight loss, no change in bowel habit and no blood in her stool. She had a cough two weeks ago that has settled.\n\nShe takes no medications. She does not smoke and drinks one glass of wine on weekends. Her last Pap test was four years ago.\n\nVitals: T 36.8°C, HR 72, BP 124/78, RR 14, SpO2 99% on room air.\nExam: Well appearing. Abdomen soft and non-tender. No pallor.\n\nHer reason for the visit is the main problem you address today.\n\nWhich type of clinical presentation best describes this visit?",
+   "o": [
+    "Undifferentiated",
+    "Preventative care or health promotion",
+    "Life threatening",
+    "Single typical",
+    "Multiple problems or multisystem"
+   ],
+   "a": 1,
+   "e": "Correct: B. She came for screening advice after a family diagnosis, with a normal exam. Cancer and metabolic screening such as a Pap test or fecal blood test is the preventative care or health promotion presentation.\nA: Undifferentiated means a symptom not specific to one body system, such as fatigue. Her fatigue has a clear cause and is not why she came.\nC: Life threatening relates to the ABCs. Her vitals and exam are normal.\nD: Single typical means a symptom specific to one body system, such as diarrhea. She has no bowel symptoms.\nE: Multiple problems means several symptoms across body systems. Her cough has settled and her fatigue is explained.\nRed herring: The fatigue tempts undifferentiated, and the recent cough plus fatigue tempts multisystem. Both are explained or resolved, and her stated reason for the visit is screening.\nTakeaway: The five types are undifferentiated, single typical, multiple problems or multisystem, life threatening, and preventative care or health promotion.",
+   "l": [
+    "W1 3.3"
+   ]
+  },
+  {
+   "c": "Clinical presentations",
+   "p": "Desmond, 68, is brought to the emergency department by his daughter. Over the last hour he has become short of breath and is now struggling to finish a sentence. He had been tired for a week and blamed it on poor sleep after a move into a new condo.\n\nHe has type 2 diabetes and high blood pressure. He takes metformin and ramipril. His daughter mentions he has had some knee pain for a month, which he treats with acetaminophen. He also reports loose stools for two days after a restaurant meal.\n\nHe is a former smoker who quit 10 years ago.\n\nVitals: T 37.1°C, HR 124, BP 88/52, RR 32, SpO2 84% on room air.\nExam: Using accessory muscles. Lips dusky. Crackles at both lung bases. Left knee has a small effusion, non-tender.\n\nWhich type of clinical presentation should drive your first step?",
+   "o": [
+    "Preventative care or health promotion",
+    "Undifferentiated",
+    "Multiple problems or multisystem",
+    "Single typical",
+    "Life threatening"
+   ],
+   "a": 4,
+   "e": "Correct: E. Low oxygen saturation, low blood pressure and fast breathing point to a breathing and circulation problem. A life threatening presentation is managed by the ABCs first, and the diagnostic pathway starts with asking if the patient is stable.\nA: Screening has no place while his airway, breathing and circulation are failing.\nB: His week of tiredness is undifferentiated, but it is not what threatens him now.\nC: He has symptoms in several systems, but the unstable vitals take priority over sorting them.\nD: Knee swelling or diarrhea alone would be single typical. Neither explains his vitals.\nRed herring: The fatigue, knee effusion and loose stools tempt undifferentiated, single typical or multisystem labels. His SpO2 of 84% and BP of 88/52 make this a life threatening presentation that comes first.\nTakeaway: Step one of the diagnostic pathway is: Is the patient stable? Vitals?",
+   "l": [
+    "W1 3.2",
+    "W1 3.3"
+   ]
+  },
+  {
+   "c": "Patient centered method",
+   "p": "Mr. Okafor, 59, has had low back pain for six weeks. He is a carpenter and has missed two weeks of work. He has no leg weakness, no bladder or bowel change, no fever and no weight loss. His exam shows tender paraspinal muscles and a normal neurological exam.\n\nYou ask him what he thinks is causing the pain. He says his father had a \"slipped disc\" that ended his working life, and he is afraid the same thing is happening to him. He tells you he is no longer able to lift his grandson and has stopped going to his weekly hockey game.\n\nHe asks for an MRI. You explain that imaging would not change management right now. You agree together that he will start a walking program, see a physiotherapist and return to light duties in two weeks. You both agree to review his progress then.\n\nVitals: T 36.7°C, HR 70, BP 130/80.\nExam: Paraspinal tenderness, full strength, normal reflexes.\n\nWhich component of the Patient Centered Clinical Method does the agreed plan best show?",
+   "o": [
+    "Exploring both disease and illness experiences",
+    "Incorporating prevention and health promotion",
+    "Understanding the whole person",
+    "Finding common ground",
+    "Being realistic"
+   ],
+   "a": 3,
+   "e": "Correct: D. Agreeing on problems, goals, roles and a mutual decision about the walking program, physiotherapy and return to work is finding common ground, component 3.\nA: Exploring disease and illness uses the history, exam, investigations and FIFE. Asking what he fears is that step, but the question asks about the agreed plan.\nB: Prevention and health promotion would add screening or risk reduction, which is not the focus here.\nC: Understanding the whole person looks at proximal and distal contexts, such as his job and family.\nE: Being realistic is component 6 and concerns time and resources, not a shared decision.\nRed herring: His fears about his father's disc and his lost hockey game tempt the illness experience and whole person components. The question asks about the plan both parties agreed on, which is common ground.\nTakeaway: The six components in order: illness and disease, whole person, common ground, prevention, relationship, realistic.",
+   "l": [
+    "W1 5.1"
+   ]
+  },
+  {
+   "c": "FIFE",
+   "p": "Lena, 34, sees you for headaches that started three months ago. They come in the afternoon, feel like a tight band and ease with ibuprofen. She has no vision change, no weakness and no morning vomiting. Her neurological exam is normal.\n\nShe works long shifts as an accountant during tax season. She sleeps five hours a night and drinks four coffees a day. Her aunt had a brain tumour found at age 60.\n\nYou have finished the history of presenting illness. You now want to find out what she hopes to get out of today's visit before you discuss a plan. She seems anxious and keeps glancing at a list on her phone.\n\nVitals: T 36.6°C, HR 78, BP 118/74.\nExam: Normal fundi. Normal cranial nerves, power and reflexes.\n\nWhich question best explores the FIFE component you are after?",
+   "o": [
+    "How do these headaches make you feel?",
+    "What were you hoping to get from today's visit?",
+    "Has anyone in your family had a brain tumour?",
+    "How are the headaches affecting your work and your evenings?",
+    "What do you think is causing these headaches?"
+   ],
+   "a": 1,
+   "e": "Correct: B. Expectations ask what the patient hopes to get out of the medical visit. Asking what she hoped to get from the visit targets that component directly.\nA: Asking how the symptom makes her feel explores Feelings.\nC: Family history is part of the history, not FIFE.\nD: Asking about the effect on work and enjoyment explores Function.\nE: Asking what she thinks is wrong explores Ideas.\nRed herring: Her aunt's brain tumour tempts a fear question, which is Ideas or family history. You already know you want her hopes for the visit, which is Expectations.\nTakeaway: FIFE: Feelings, Ideas, Function, Expectations.",
+   "l": [
+    "W1 5.1",
+    "W1 5.3"
+   ]
+  },
+  {
+   "c": "Choosing Wisely",
+   "p": "You are a clerk on a family medicine rotation. A 28-year-old man presents with three days of a sore throat, runny nose and mild cough. He has no fever, no shortness of breath and no exposure to anyone with strep throat. He is otherwise healthy.\n\nYour preceptor is running late. Last week she ordered a throat swab and chest x-ray for a similar patient. You have never seen a chest x-ray ordered from start to finish, and you think it would help you learn the requisition process.\n\nThe patient asks whether he needs \"a scan or blood work\" to be sure it is nothing serious.\n\nVitals: T 37.0°C, HR 74, RR 14, SpO2 99% on room air.\nExam: Mild pharyngeal redness without exudate. Clear lungs.\n\nYour plan is to recommend no tests and explain why to the patient.\n\nWhich pair of Choosing Wisely principles best supports your plan?",
+   "o": [
+    "Only order tests which will change patient management, and do NOT recommend tests in anticipation of preceptor preference",
+    "Seek clarification if a test was ordered unnecessarily, and discuss whether tests are necessary",
+    "Consider the least invasive testing option first, and seek clarification if a test was ordered unnecessarily",
+    "Do NOT recommend tests exclusively for the learning experience, and consider the least invasive testing option first",
+    "Only order tests which will change patient management, and seek clarification if a test was ordered unnecessarily"
+   ],
+   "a": 0,
+   "e": "Correct: A. No test would change management for a mild viral picture, and ordering the x-ray because the preceptor did last week would be anticipating her preference. Both principles support ordering nothing.\nB: Discussing necessity with the patient fits, but no test was ordered for you to question.\nC: The least invasive option still assumes a test is needed. No test has been ordered for you to question.\nD: The learning experience principle fits your wish to see a requisition, but least invasive testing does not apply when no test is needed.\nE: Changing management fits, but no test has been ordered for you to question.\nRed herring: Your wish to learn the requisition tempts the learning experience principle, and the patient's request tempts the discussion principle. The two that best justify ordering nothing are management change and not anticipating preceptor preference, since the preceptor's past habit is what would drive the order.\nTakeaway: Choosing Wisely Canada lists six principles for learners.",
+   "l": [
+    "W1 7.3",
+    "W1 7.5"
+   ]
+  },
+  {
+   "c": "Differential diagnosis",
+   "p": "Mrs. Bianchi, 72, sees you for new confusion. Her son says that over two weeks she has been forgetting to take her pills and has twice left the stove on. Before this she managed her own finances and drove.\n\nThree weeks ago she started oxybutynin for urinary urgency. She has high blood pressure and hypothyroidism on levothyroxine. Her TSH was normal four months ago. She fell on the ice a month ago and hit her head but did not lose consciousness. She has had no fever, cough or urinary burning.\n\nShe lives alone. Her husband died last year and her son worries she is lonely.\n\nVitals: T 36.9°C, HR 82, BP 148/86, RR 16, SpO2 97%.\nExam: Oriented to person only. No focal weakness. Dry mouth. No neck stiffness.\n\nYou use VITAMIN C&D to build a broad differential. You think the new medication is the most likely cause.\n\nUnder which VITAMIN C&D category does your leading cause fall?",
+   "o": [
+    "Vascular",
+    "Iatrogenic",
+    "Degenerative",
+    "Traumatic or toxic",
+    "Metabolic or mental health"
+   ],
+   "a": 1,
+   "e": "Correct: B. A medication started by a clinician three weeks before the confusion is an iatrogenic cause. The I in VITAMIN C&D stands for iatrogenic.\nA: Vascular causes are possible with her blood pressure, but she has no focal weakness.\nC: Degenerative causes develop slowly. She was managing her finances until two weeks ago.\nD: Her head injury fits traumatic, but she had no loss of consciousness and the confusion followed the new drug.\nE: Thyroid disease or grief would fall under metabolic or mental health. Her TSH was normal and grief does not explain a two-week change.\nRed herring: The fall tempts traumatic, the thyroid history and bereavement tempt metabolic or mental health, and her high blood pressure tempts vascular. The timing after a new drug and the dry mouth point to an iatrogenic cause.\nTakeaway: VITAMIN C&D: vascular, infection or inflammation, traumatic or toxic, autoimmune, metabolic or mental health, iatrogenic, neoplastic, congenital, degenerative.",
+   "l": [
+    "W1 6.3",
+    "W1 6.4"
+   ]
+  },
+  {
+   "c": "Diagnostic pathway",
+   "p": "Mr. Tran, 55, has a 2 cm firm, painless lump in the left side of his neck that he noticed a month ago. It has not changed in size. He has no fever, no night sweats and no sore throat. He quit smoking five years ago.\n\nHis wife had a cold last month and he wonders if the lump is a swollen gland from that. He also has a mole on his back that his wife thinks looks darker, though it is flat and 3 mm across.\n\nYou decide the neck lump needs a tissue sample. Your preceptor asks you to pick a method that samples cells from this palpable lesion with the least invasion, before any surgery is planned.\n\nVitals: T 36.8°C, HR 76, BP 128/82.\nExam: Firm, non-tender, 2 cm node in the left anterior neck. Normal oropharynx. Flat 3 mm brown mole on the back.\n\nWhich biopsy best fits your preceptor's request?",
+   "o": [
+    "Needle core biopsy",
+    "Excisional biopsy",
+    "Fine needle aspiration biopsy",
+    "Incisional biopsy",
+    "Punch biopsy"
+   ],
+   "a": 2,
+   "e": "Correct: C. Fine needle aspiration samples cells and suits a palpable or deep lesion. That matches a palpable neck node and a request for cells with the least invasion.\nA: Needle core biopsy samples tissue and suits deeper lesions.\nB: Excisional biopsy removes tissue for diagnosis and treatment, which goes beyond the request.\nD: Incisional biopsy removes tissue for diagnosis and is more invasive than an aspirate.\nE: Punch biopsy takes a shallow tissue sample of skin lesions, which would suit the mole, not the node.\nRed herring: The darker mole tempts a punch biopsy, and his wife's cold suggests a reactive node that needs no biopsy. The question asks about the neck node and a cell sample, which is fine needle aspiration.\nTakeaway: FNA gives cells. Core, punch, incisional and excisional give tissue.",
+   "l": [
+    "W1 7.1",
+    "W1 7.2"
+   ]
+  },
+  {
+   "c": "4 Ps",
+   "p": "Jordan, 22, a university student, sees you for low mood for three months. His symptoms started after his girlfriend ended their relationship in October.\n\nHis mother has depression treated with an SSRI, and his grandfather had alcohol use disorder. He says that since the breakup he has stopped going to the gym and now spends most evenings alone in his room playing video games, which keeps him isolated and makes him feel worse. He has a close friend who calls him every Sunday and a part-time job he enjoys.\n\nHe drinks two beers on weekends. He has no thoughts of self-harm.\n\nVitals: T 36.7°C, HR 70, BP 116/72.\nExam: Flat affect, good eye contact, linear thought.\n\nYou organize his problem with the 4 Ps.\n\nWhich factor is a perpetuating factor?",
+   "o": [
+    "His grandfather's alcohol use disorder",
+    "The breakup in October",
+    "Evenings alone in his room that keep him isolated",
+    "His friend who calls every Sunday",
+    "His mother's depression"
+   ],
+   "a": 2,
+   "e": "Correct: C. A perpetuating factor maintains the problem once it is established. His isolation keeps him withdrawn and makes his mood worse.\nA: A family history of alcohol use disorder puts him at risk, which is predisposing.\nB: The breakup is the specific trigger to onset, which is precipitating.\nD: A supportive friend reduces severity, which is protective.\nE: A family history of depression puts him at risk, which is predisposing.\nRed herring: The breakup tempts as the most dramatic factor, but it started the problem. The isolation is what keeps it going.\nTakeaway: Predisposing puts at risk, precipitating triggers, perpetuating maintains, protective reduces severity.",
+   "l": [
+    "W1 8.1"
+   ]
+  },
+  {
+   "c": "ADL and IADL",
+   "p": "Mr. Kowalski, 81, comes with his daughter for a check-up. He lives alone in a bungalow. His daughter says he has lost weight because he no longer cooks, and she found unpaid bills on his table. He stopped driving last year and now takes a taxi to the grocery store.\n\nHe says he is fine. He showers on his own each morning, dresses himself and walks around the block daily with a cane. He feeds himself without help.\n\nHe has arthritis in both hands, which makes buttons slow, but he manages. He had a mild stroke four years ago with no lasting weakness.\n\nVitals: T 36.5°C, HR 66, BP 138/80.\nExam: Thin. Heberden nodes in both hands. Normal gait with a cane.\n\nWhich statement best describes his functional status?",
+   "o": [
+    "Impaired ADLs with preserved IADLs",
+    "Impaired ADLs and impaired IADLs",
+    "Preserved ADLs and preserved IADLs",
+    "Impaired IADLs with preserved ADLs",
+    "Impaired walking, an IADL"
+   ],
+   "a": 3,
+   "e": "Correct: D. Cooking, managing finances and transportation are IADLs, and he struggles with all three. Feeding, dressing, bathing and walking are ADLs, and he does these on his own.\nA: He feeds, dresses, bathes and walks himself, so his ADLs are preserved.\nB: His ADLs are intact, so this overstates his impairment.\nC: Unpaid bills and no cooking show impaired IADLs.\nE: Walking is an ADL, not an IADL, and he walks daily with a cane.\nRed herring: His arthritis and old stroke tempt impaired ADLs such as dressing. He still dresses and walks on his own, so his ADLs are preserved.\nTakeaway: ADL deficits suggest home healthcare or a nursing facility. IADLs relate to quality of life.",
+   "l": [
+    "W1 8.3"
+   ]
+  },
+  {
+   "c": "WHO 6 steps",
+   "p": "Anita, 41, has a urine culture that confirms a bladder infection. She has no fever or flank pain. She is allergic to sulfa drugs and takes an oral contraceptive. She is breastfeeding her 8-month-old.\n\nYou and Anita agree the goal is to cure the infection. You review her allergy, her other medications and the fact that she is breastfeeding, and choose nitrofurantoin. You write the prescription.\n\nYou now tell her to take each dose with food, to finish the full course and to come back if she develops fever or back pain.\n\nVitals: T 36.9°C, HR 78, BP 120/76.\nExam: Mild suprapubic tenderness. No costovertebral angle tenderness.\n\nWhich step of the WHO 6 steps of rational prescribing are you doing now?",
+   "o": [
+    "Step 5, give patient information",
+    "Step 4, start treatment",
+    "Step 3, treatment choice",
+    "Step 6, monitor treatment",
+    "Step 2, therapeutic objective"
+   ],
+   "a": 0,
+   "e": "Correct: A. Instructions and warnings such as taking the drug with food and returning with fever are step 5, give patient information.\nB: Start treatment is writing the prescription, which you already did.\nC: Treatment choice weighs contraindications, interactions and comedications, which you already did.\nD: Monitor treatment means deciding to continue, adjust or stop at follow-up.\nE: The therapeutic objective, a cure, was agreed earlier.\nRed herring: The return precautions tempt monitoring, and the review of her allergy and breastfeeding tempts treatment choice. Telling her what to do and what to watch for is giving information.\nTakeaway: 1 problem, 2 objective, 3 choice, 4 start, 5 information, 6 monitor.",
+   "l": [
+    "W1 9.3"
+   ]
+  },
+  {
+   "c": "Levels of prevention",
+   "p": "Mr. Haddad, 50, has hypertension and high cholesterol. He has no chest pain and no history of heart attack or stroke. His father had a heart attack at 52.\n\nHe works as a truck driver and eats most meals at roadside restaurants. He smokes half a pack a day. His BMI is 31.\n\nYou start him on a statin, refer him to a smoking cessation program and work with him on a plan to bring home-cooked meals on his routes. Your goal is to keep him from developing heart disease.\n\nHis employer also runs a company-wide campaign that puts healthy food in all its depots for every worker.\n\nVitals: BP 148/92, HR 80.\nExam: No carotid bruits. Normal heart sounds.\n\nWhich level of prevention describes your plan for Mr. Haddad?",
+   "o": [
+    "Primary prevention",
+    "Population strategy",
+    "Health promotion or primordial prevention",
+    "Tertiary prevention",
+    "Secondary prevention"
+   ],
+   "a": 0,
+   "e": "Correct: A. He has 1 or more risk factors and no disease. Managing risk factors to prevent disease from developing is primary prevention.\nB: The population strategy is a public health approach that shifts the risk distribution of a whole group, not a plan for one patient.\nC: Health promotion targets the entire population before risk factors exist, such as the employer's campaign.\nD: Tertiary prevention targets symptomatic or advanced disease to reduce complications.\nE: Secondary prevention targets limited disease with early diagnosis and prompt treatment. He has no heart disease.\nRed herring: The employer's depot campaign tempts health promotion and the population strategy. It targets every worker, while your plan targets one man with risk factors.\nTakeaway: Primordial, primary, secondary and tertiary prevention match no risk, risk factors, limited disease and advanced disease.",
+   "l": [
+    "W1 12.3",
+    "W1 11.1"
+   ]
+  },
+  {
+   "c": "Ethics",
+   "p": "A regional hospital has one ICU bed left during a severe flu season. Two patients need it. One is a 30-year-old with pneumonia who is expected to recover fully with ICU care. The other is an 85-year-old with advanced dementia and pneumonia whose family wants everything done.\n\nThe ethics committee meets. One member argues the bed should go to the patient whose care will produce the most total benefit and the least harm across the community, counting expected years of life gained and the strain on staff.\n\nAnother member says each patient has a right to care that should never be traded against outcomes. A third member suggests looking for a creative third option, such as moving a stable patient to a step-down unit.\n\nWhich ethical theory does the first member's argument reflect?",
+   "o": [
+    "Virtue ethics",
+    "Deontology or Kantianism",
+    "Pragmatism",
+    "Principlism",
+    "Utilitarianism"
+   ],
+   "a": 4,
+   "e": "Correct: E. Maximizing utility and minimizing bad across the community is utilitarianism.\nA: Virtue ethics focuses on the character of the person acting.\nB: Deontology is based on duty and never treating others merely as a means. That is the second member's view.\nC: Pragmatism looks for a third outside-the-box solution. That is the third member's step-down idea.\nD: Principlism balances autonomy, beneficence, non-maleficence and justice, not total benefit alone.\nRed herring: The second and third members voice deontology and pragmatism, which tempt a quick pick. Only the first member's argument is the question.\nTakeaway: Casuistry reasons from similar past cases. Narrative ethics uses storytelling and context.",
+   "l": [
+    "W1 14.6"
+   ]
+  },
+  {
+   "c": "Physician-patient relationship",
+   "p": "Mrs. Lindqvist, 63, has early breast cancer. She has two options with similar survival: a lumpectomy with radiation, or a mastectomy.\n\nShe tells you she is torn. She values keeping her body as it is, but she also hates hospital visits and wants to be done with treatment quickly. She says she is not sure which of these matters more to her.\n\nHer oncologist sits with her over two visits. He asks about her life, her past choices and what she wants the next year to look like. He helps her see that being done quickly matters most to her. He then explains the facts of each option and carries out the mastectomy she chooses. He never tells her what he thinks she ought to value.\n\nWhich model of the physician-patient relationship does the oncologist use?",
+   "o": [
+    "Informative",
+    "Deliberative",
+    "Paternalistic",
+    "Casuistic",
+    "Interpretive"
+   ],
+   "a": 4,
+   "e": "Correct: E. Her values are inchoate and conflicting. He elucidates and interprets them, informs her, and carries out her choice. That is the interpretive model, with the physician as counsellor or advisor.\nA: The informative model assumes values are defined, fixed and known to the patient. Hers were not.\nB: The deliberative model persuades the patient of the most admirable values. He never says what she ought to value.\nC: The paternalistic model promotes well-being independent of the patient's current preferences.\nD: Casuistry is an ethical theory, not a relationship model.\nRed herring: The two visits and the values discussion tempt deliberative. The oncologist never argues for which value is better, so this is interpretive.\nTakeaway: Informative: technical expert. Interpretive: counsellor. Deliberative: friend or teacher. Paternalistic: guardian.",
+   "l": [
+    "W1 14.1"
+   ]
+  },
+  {
+   "c": "Practical ethics",
+   "p": "A 79-year-old man with advanced lung cancer is admitted with pneumonia. His daughter asks the team not to tell him his cancer has spread, because she fears he will give up. The patient has capacity and has asked his nurse twice what his scans showed.\n\nThe team meets. The resident first gathers the facts and the relevant values: the patient's wishes, the daughter's fears and the hospital's disclosure policy. Next the team clarifies the goals and describes the conflict between respect for the patient's right to know and the daughter's request.\n\nThe resident now explains why the problem exists: the daughter's cultural view of protecting elders from bad news, and the patient's direct questions. She highlights the ethical issues of autonomy and truth-telling.\n\nWhich step of practical ethical decision-making is the resident doing now?",
+   "o": [
+    "Designation",
+    "Clarification",
+    "Evaluation",
+    "Recognition",
+    "Determination"
+   ],
+   "a": 2,
+   "e": "Correct: C. Explaining why the problem exists, distinguishing the cause and highlighting ethical issues is evaluation, step 3.\nA: Designation, step 2, clarifies goals and describes the conflict. The team already did this.\nB: Clarification, step 4, evaluates the feasible options and their implications.\nD: Recognition, step 1, gathers data and relevant values. The team already did this.\nE: Determination, step 5, decides the best solution.\nRed herring: The word clarifies in the designation step and the name of step 4 both tempt clarification. Explaining the cause and naming the issues is evaluation.\nTakeaway: Recognition, designation, evaluation, clarification, determination, implementation.",
+   "l": [
+    "W1 14.4"
+   ]
+  },
+  {
+   "c": "Refugee health",
+   "p": "Amira, 38, arrived in Canada as a refugee from Syria eight months ago with her three children. She sees you for her first full check-up. She speaks some English and her 14-year-old son offers to interpret.\n\nShe has no chronic illness. She sleeps poorly and has nightmares about the journey. Her husband works long hours in a meat-packing plant and recently cut his hand at work. She asks whether she needs any cancer screening.\n\nShe tells you she has never had a Pap test. She does not smoke.\n\nVitals: T 36.7°C, HR 76, BP 116/70, BMI 26.\nExam: Normal.\n\nBased on the WHO list of 10 things to know about refugee and migrant health, which statement about her risk is correct?",
+   "o": [
+    "Her risk of diabetes is lower than the host population",
+    "Refugees are usually less healthy than the host population on arrival",
+    "Her risk of all cancers is lower than the host population, so she needs no screening",
+    "Her risk of cervical cancer is not lower than the host population, unlike her risk of other cancers",
+    "PTSD is less prevalent among refugees than the host population"
+   ],
+   "a": 3,
+   "e": "Correct: D. The WHO list says refugees and migrants have a lower risk for all forms of cancer, except cervical cancer. She has never had a Pap test, so cervical screening matters.\nA: Refugees and migrants have more diabetes than the host population.\nB: Refugees and migrants are likely to be healthy in general.\nC: The exception for cervical cancer makes this wrong.\nE: PTSD seems more prevalent among refugees and asylum seekers.\nRed herring: Her husband's work injury points to the labour migrant item, and her son interpreting points to access barriers. Both are true points on the list but do not answer her cancer risk question.\nTakeaway: Labour migrants are the largest group of migrants globally and have more work-related injuries.",
+   "l": [
+    "W1 16.5"
+   ]
+  },
+  {
+   "c": "MCC",
+   "p": "A patient tells you his left calf has felt \"tight and wrong\" for two days. You examine him and find the calf is swollen and warm, though he had not noticed the swelling. His wife is worried because her brother had a blood clot.\n\nWhich finding in this encounter is a sign rather than a symptom?",
+   "o": [
+    "The swelling and warmth you find on exam",
+    "His sense that the leg feels wrong",
+    "The tight feeling in his calf",
+    "His wife's worry about a clot"
+   ],
+   "a": 0,
+   "e": "Correct: A. A sign is what the health care practitioner identifies on physical exam. You found the swelling and warmth.\nB: Feeling that the leg is wrong is also a symptom.\nC: A tight feeling is what the patient perceives as not normal, a symptom.\nD: A relative's worry is history, not a sign or symptom of the patient.\nRed herring: The wife's family history of a clot draws attention but is neither a sign nor a symptom.\nTakeaway: Symptom: what the patient perceives as not normal for them.",
+   "l": [
+    "W1 3.1"
+   ]
+  },
+  {
+   "c": "Prevention",
+   "p": "A city council adds a sugar tax to all soft drinks. Over five years the average sugar intake of the whole city falls a little. A councillor complains that most residents barely notice any benefit to their own health, even though the city's diabetes rate has dropped.\n\nWhich concept explains the councillor's complaint?",
+   "o": [
+    "The high-risk strategy",
+    "The prevention paradox",
+    "Secondary prevention",
+    "The clinical or individual-centered approach"
+   ],
+   "a": 1,
+   "e": "Correct: B. The prevention paradox says prevention that brings large benefits to the community offers little to each participating individual.\nA: The high-risk strategy targets susceptible individuals, not the whole city.\nC: Secondary prevention is early diagnosis and prompt treatment of limited disease.\nD: The clinical approach studies causes of cases, not population incidence.\nRed herring: The drop in diabetes tempts a disease-focused answer such as secondary prevention. The tax acts on everyone before disease, which is a population strategy that creates the paradox.\nTakeaway: Population strategy shifts the whole distribution of risk factors.",
+   "l": [
+    "W1 12.3"
+   ]
+  },
+  {
+   "c": "Chronic disease continuum",
+   "p": "A 49-year-old woman smokes, has a BMI of 33 and has been told she has pre-diabetes. She walks only to her car and eats fast food four times a week.\n\nWhich item on her list is a risk condition rather than a risk factor?",
+   "o": [
+    "Fast food four times a week",
+    "Smoking",
+    "Pre-diabetes",
+    "Low physical activity"
+   ],
+   "a": 2,
+   "e": "Correct: C. A risk condition is a chronic condition that contributes to risk of disease. Pre-diabetes is listed as a risk condition, with obesity and hypertension.\nA: Diet is a behaviour, which makes it a risk factor.\nB: Smoking is a behaviour, which makes it a risk factor.\nD: Physical activity is a behaviour, which makes it a risk factor.\nRed herring: Her BMI of 33 is also a risk condition but is not an option. The three behaviours are all risk factors.\nTakeaway: Risk factors: smoking, alcohol, diet, physical activity. Risk conditions: obesity, hypertension, pre-diabetes, high cholesterol, metabolic syndrome.",
+   "l": [
+    "W1 11.2"
+   ]
+  },
+  {
+   "c": "Chronic disease continuum",
+   "p": "A 70-year-old man has COPD, osteoarthritis and depression. His family doctor sees him for an acute COPD flare. For this visit the COPD is treated as the main disease and his other conditions are managed around it.\n\nWhich term best describes how his conditions are framed at this visit?",
+   "o": [
+    "Multimorbidity",
+    "Risk condition",
+    "Co-morbidity",
+    "Undifferentiated presentation"
+   ],
+   "a": 2,
+   "e": "Correct: C. Co-morbidity means an index disease holds priority over other co-occurring chronic diseases. The COPD is the index disease at this visit.\nA: Multimorbidity is the co-existence of 2 or more chronic conditions without one taking priority.\nB: A risk condition contributes to risk of disease, such as hypertension.\nD: An undifferentiated presentation is a symptom not specific to one body system.\nRed herring: Three chronic conditions tempt multimorbidity. The visit gives one disease priority, which is co-morbidity.\nTakeaway: Multimorbidity: 2 or more chronic conditions. Co-morbidity: an index disease takes priority.",
+   "l": [
+    "W1 11.1"
+   ]
+  },
+  {
+   "c": "Epidemiological transition",
+   "p": "A country has a life expectancy near 60 years. Tobacco and alcohol use have risen, followed by higher fat and calorie intake, and deaths from chronic conditions now outnumber deaths from infection. A visiting team notes that Alzheimer's disease is not yet common.\n\nWhich stage of the epidemiological transition fits this country?",
+   "o": [
+    "Degenerative and man-made diseases",
+    "Receding pandemics",
+    "Delayed degenerative diseases",
+    "Pestilence and famine"
+   ],
+   "a": 0,
+   "e": "Correct: A. The degenerative and man-made diseases stage has a life expectancy of 60. Rising tobacco, alcohol, fat and calorie intake cause chronic deaths to overtake infectious deaths.\nB: Receding pandemics has a life expectancy of 50, with infection falling and people living long enough for chronic disease.\nC: Delayed degenerative diseases has a life expectancy of 70 or more, with more aging conditions such as Alzheimer's.\nD: Pestilence and famine has a life expectancy of 35, with malnutrition and infection.\nRed herring: The comment about Alzheimer's points at the delayed degenerative stage, but its rarity and the life expectancy of 60 rule that stage out.\nTakeaway: Life expectancy by stage: 35, 50, 60, 70 or more.",
+   "l": [
+    "W1 13.2",
+    "W1 10.2"
+   ]
+  },
+  {
+   "c": "Ethics",
+   "p": "A palliative care physician teaches residents to ask what a wise and compassionate doctor would do, aiming for a balance between cowardice and recklessness when breaking bad news. A resident points out that this sounds like weighing past similar cases.\n\nWhich ethical approach is the physician teaching?",
+   "o": [
+    "Casuistry",
+    "Deontology",
+    "Virtue ethics",
+    "Narrative ethics"
+   ],
+   "a": 2,
+   "e": "Correct: C. Virtue ethics focuses on the character of the individual and balances character traits between vices.\nA: Casuistry reasons bottom-up from similar past cases, which is the resident's comment, not the teaching.\nB: Deontology is based on pure reason and duty.\nD: Narrative ethics uses personal identity and storytelling.\nRed herring: The resident's comment about past cases points to casuistry. The teaching itself is about character and balance between vices.\nTakeaway: Virtue ethics pursues eudaemonia.",
+   "l": [
+    "W1 14.7",
+    "W1 14.6"
+   ]
+  },
+  {
+   "c": "Ethics",
+   "p": "A doctor is asked whether to give antibiotics to a patient who wants them for a cold. She feels an instant sense that it is wrong, says no, and then builds reasons to defend her answer afterward. A colleague says she should have reasoned it through first.\n\nWhich model of ethical reasoning describes the doctor's process?",
+   "o": [
+    "Ethical deliberation",
+    "Social intuitionism",
+    "Casuistry",
+    "Principlism"
+   ],
+   "a": 1,
+   "e": "Correct: B. Social intuitionism runs moral dilemma, then moral judgement, then rationalization. She judged first and rationalized after.\nA: Ethical deliberation runs dilemma, then rational deliberation, then judgement. That is what the colleague suggests.\nC: Casuistry infers from similar past cases.\nD: Principlism weighs autonomy, beneficence, non-maleficence and justice.\nRed herring: The colleague's advice describes ethical deliberation, which tempts the reader. The doctor judged before reasoning.\nTakeaway: Intuitionism: judgement before reasons. Deliberation: reasons before judgement.",
+   "l": [
+    "W1 14.2"
+   ]
+  },
+  {
+   "c": "Cultural competence",
+   "p": "A clinic manager says, \"We treat every patient exactly the same, so culture is not an issue here.\" The clinic offers forms only in English and has no interpreters, though a third of its patients speak Punjabi.\n\nWhere on the cultural competence continuum does this clinic sit?",
+   "o": [
+    "Cultural pre-competence",
+    "Cultural incapacity",
+    "Cultural blindness",
+    "Cultural destructiveness"
+   ],
+   "a": 2,
+   "e": "Correct: C. Cultural blindness ignores differences, treats everyone the same and only meets the needs of dominant groups.\nA: Cultural pre-competence exposes cultural issues and assesses needs.\nB: Cultural incapacity involves racism, stereotypes and unfair hiring practices.\nD: Cultural destructiveness involves forced assimilation and subjugation.\nRed herring: English-only forms tempt incapacity or destructiveness. There is no racism or forced assimilation here, only ignoring differences.\nTakeaway: Cultural humility: our own perspective is not the only one, and not necessarily correct.",
+   "l": [
+    "W1 16.1"
+   ]
+  },
+  {
+   "c": "Cultural competence",
+   "p": "A resident caring for a Cree elder admits she had assumed her own view of a good death was the right one. She now asks the elder and his family what matters to them and accepts that her perspective is not the only valid one. Her clinic is also working to make its space spiritually safe.\n\nWhich concept best describes the resident's personal shift?",
+   "o": [
+    "Cultural competence",
+    "Cultural safety",
+    "Cultural proficiency",
+    "Cultural humility"
+   ],
+   "a": 3,
+   "e": "Correct: D. Cultural humility is the recognition that our own perspective is not the only and not necessarily the correct one.\nA: Cultural competence means recognizing differences, seeking advice and interacting effectively.\nB: Cultural safety means fostering a spiritually, socially and emotionally safe environment. That is the clinic's work.\nC: Cultural proficiency means implementing changes to improve services.\nRed herring: The clinic's work on a spiritually safe space points to cultural safety. The question asks about the resident's own shift.\nTakeaway: Safety is about the environment. Humility is about the clinician's stance.",
+   "l": [
+    "W1 16.1"
+   ]
+  },
+  {
+   "c": "History of medicine",
+   "p": "A lecture on history traces how one physician took clinical Hippocratic medicine and placed it within a wider framework of anatomy and physiology. A student confuses him with the physician who stressed bedside manner and the doctor-patient relationship.\n\nWhich physician does the lecture describe?",
+   "o": [
+    "William Osler",
+    "Galen",
+    "Hippocrates",
+    "The founder of germ theory"
+   ],
+   "a": 1,
+   "e": "Correct: B. Galen took clinical Hippocratic medicine and set it within a wider anatomy and physiology framework.\nA: Osler emphasized the doctor-patient relationship and bedside manner. That is the student's confusion.\nC: Hippocrates rejected magical healing and introduced the practitioner as diagnostician and therapist.\nD: Germ theory focuses on identifying the organism, a lab test and a chemotherapeutic agent.\nRed herring: The bedside manner detail points to Osler. The anatomy and physiology framework is Galen.\nTakeaway: Humoral theory: blood, yellow bile, black bile, phlegm.",
+   "l": [
+    "W1 15.3"
+   ]
+  },
+  {
+   "c": "Diagnostic pathway",
+   "p": "A clerk orders a biopsy but sends it in the wrong container without the patient's ID. The lab rejects it. Her preceptor uses the ABCDE approach to investigations to review what went wrong. The clerk says she did talk to the lab afterward.\n\nWhich ABCDE step did the clerk miss?",
+   "o": [
+    "Communicate",
+    "Acquire",
+    "Expedite",
+    "Be aware"
+   ],
+   "a": 3,
+   "e": "Correct: D. Be aware means knowing collection techniques: container, fixative, patient ID and ordering the test.\nA: Communicate is talking to the lab, patient and family. She did that afterward.\nB: Acquire is preparing for the sample, specimen or test.\nC: Expedite is contacting the lab or imaging about urgency.\nRed herring: Her call to the lab points at communicate, which she did. The wrong container and missing ID are be aware errors.\nTakeaway: ABCDE: acquire, be aware, communicate, diagnose, expedite.",
+   "l": [
+    "W1 5.2",
+    "W1 7.1"
+   ]
+  },
+  {
+   "c": "Diagnostic pathway",
+   "p": "A clerk presents a patient with chest pain. She covers the history of presenting illness, past medical and surgical history, medications, allergies, family history and social history. The attending asks which part of the history covers a head-to-toe check of HEENT, CVS, RS, GI, GU, MSK, skin, neurologic and psychiatric symptoms.\n\nWhich part of the history is the attending asking about?",
+   "o": [
+    "Review of systems",
+    "History of presenting illness",
+    "Physical examination",
+    "Past medical history"
+   ],
+   "a": 0,
+   "e": "Correct: A. The review of systems covers general, HEENT, CVS, RS, GI, GU, MSK, skin, neurologic system and psychiatric.\nB: The HPI describes the chief complaint in detail.\nC: The physical exam is a separate step after the history.\nD: Past medical history lists previous illnesses.\nRed herring: The list of body systems tempts physical examination. These are symptoms asked about in the history, which is the review of systems.\nTakeaway: The diagnostic pathway: stable, Hx, PEx, Ix, DDx, Tx and follow-up.",
+   "l": [
+    "W1 5.3"
+   ]
+  }
+ ],
+ "objectives": {
+  "W1 3.1": "Classify MCC type presentations into 3 categories (symptom/sign, test, diagnosis)",
+  "W1 3.2": "Contrast definitions of life threatening acute and chronic clinical presentations",
+  "W1 3.3": "Categorize clinical presentations into 5 main types in preparation for clinical decision-making questions",
+  "W1 5.1": "Describe the concepts of the Patient Centered Clinical Method and how they apply to clinical reasoning",
+  "W1 5.2": "Create a general diagnostic pathway template",
+  "W1 5.3": "Outline the key components of a medical history, including a mental health screen, and physical examination",
+  "W1 6.3": "Develop a generic list of problems that can lead to a differential diagnosis",
+  "W1 6.4": "Create a differential diagnosis using the history and physical examination presented in the case scenario",
+  "W1 7.1": "Create an outline of a diagnostic toolkit",
+  "W1 7.2": "Build an approach to selecting investigations",
+  "W1 7.3": "Outline the principles of Choosing Wisely",
+  "W1 7.5": "Apply Choosing Wisely principles to reduce inappropriate test utilization & unnecessary testing",
+  "W1 8.1": "Identify how psychological and social factors can influence the causation, presentation and impact of illness or wellness",
+  "W1 8.3": "Define the activities of daily living (ADL) and instrumental activities of daily living (IADL)",
+  "W1 9.3": "Outline the 6-steps of the World Health Organization’s framework to rational prescribing",
+  "W1 10.2": "Explore epidemiological transitions and global burden of disease",
+  "W1 11.1": "Discuss the chronic disease continuum",
+  "W1 11.2": "Outline the differences between risk factors and risk conditions",
+  "W1 12.3": "Outline the differences between clinical and population preventive approaches",
+  "W1 13.2": "Describe the epidemiological transition in global perspective",
+  "W1 14.1": "Describe models of ethical reasoning",
+  "W1 14.2": "Describe the relation between facts and values in ethical inquiry",
+  "W1 14.4": "Describe the strengths and weaknesses of procedural frameworks for ethical decision-making",
+  "W1 14.6": "Describe theoretical approaches to ethics (e.g. utilitarianism, deontology, principlism)",
+  "W1 14.7": "Describe anti-theoretical approaches to ethics (e.g. virtue ethics, narrative ethics, communitarian ethics)",
+  "W1 15.3": "Describe the historical evolution of concepts of disease, germ theory, and bacteriology, the role of the doctor in diagnosis, the physician-patient relationship as a contract of expectations and privileges, public health measures as the product and legacy of prior epidemics",
+  "W1 16.1": "Define culture, cultural competence, cultural safety and cultural humility",
+  "W1 16.5": "Demonstrate understanding of the special needs of refugees and the factors that impact their health care"
+ }
+}

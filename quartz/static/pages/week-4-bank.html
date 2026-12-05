@@ -1,0 +1,417 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Week 4 Question Bank</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Inter+Tight:wght@600;700;800&display=swap">
+<style>
+/* Nexus quiz page. Matches the site: neutral greys, one typeface, and the block's colour as --accent. */
+:root{
+  --bg:#faf9f6;--paper:#ffffff;--ink:#1b1e25;--muted:#5a606e;--faint:#8d929d;--line:#e5e1d6;
+  --accent:#0b8f6a;--soft:#f3f1eb;
+  --ok:#1d7a46;--okw:#e7f4ec;--bad:#b42318;--badw:#fcecea;--tick:#dfe2e7;
+  --display:"Inter Tight","Atkinson Hyperlegible Next","Segoe UI",system-ui,-apple-system,sans-serif;
+  --body:"Atkinson Hyperlegible Next","Segoe UI",system-ui,-apple-system,sans-serif;
+  --r:12px;
+}
+:root[data-b="2"]{--accent:#4f46c8}:root[data-b="3"]{--accent:#b02a72}:root[data-b="4"]{--accent:#c2560c}
+:root[data-theme="dark"]{
+  --bg:#0f1217;--paper:#171b23;--ink:#eceef3;--muted:#a4acbc;--faint:#6f7787;--line:#2c3241;
+  --accent:#3ed6a6;--soft:#1f2430;
+  --ok:#5ccf8f;--okw:#13301f;--bad:#f2877c;--badw:#3a1c1a;--tick:#30353e;color-scheme:dark}
+:root[data-theme="dark"][data-b="2"]{--accent:#a49df6}:root[data-theme="dark"][data-b="3"]{--accent:#f08fc4}:root[data-theme="dark"][data-b="4"]{--accent:#ff9a5c}
+.btn:hover:not(:disabled){filter:brightness(.92)}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+.wrap{max-width:820px;margin:0 auto;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:20px}
+
+/* Header */
+header{display:flex;flex-direction:column;gap:10px}
+.context{margin:0;color:var(--faint);font-size:14px;font-weight:600}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,5vw,40px);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.stats{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+.stats b{color:var(--ink);font-weight:700}
+.bar{height:6px;border-radius:999px;background:var(--tick);overflow:hidden}
+.bar span{display:block;height:100%;width:0;background:var(--accent);border-radius:999px;transition:width .25s ease}
+.map summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:14px;width:max-content;list-style:none;padding:2px 0}
+.map summary::-webkit-details-marker{display:none}
+.map summary::before{content:"▸";display:inline-block;margin-right:6px;transition:transform .15s ease}
+.map[open] summary::before{transform:rotate(90deg)}
+.map summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.ticks{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.tick{width:14px;height:14px;border:0;border-radius:4px;background:var(--tick);padding:0;cursor:pointer}
+.tick:hover{background:var(--faint)}
+.tick.ok{background:var(--ok)}.tick.bad{background:var(--bad)}
+.tick.cur{outline:2px solid var(--accent);outline-offset:2px}
+.tick.redo{box-shadow:inset 0 -3px 0 var(--accent)}
+.tick:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.saverow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.save{font-size:13px;color:var(--faint)}
+.resetbtn{font:inherit;font-size:13px;font-weight:700;color:var(--muted);background:none;border:1px solid var(--line);border-radius:6px;padding:3px 10px;cursor:pointer}
+.resetbtn:hover{color:var(--bad);border-color:var(--bad)}
+.resetbtn.armed{color:#fff;background:var(--bad);border-color:var(--bad)}
+.resetbtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.save.ok{color:var(--ok)}.save.bad{color:var(--bad)}
+
+/* Question card */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 1px 2px rgba(27,30,37,.04),0 4px 14px rgba(27,30,37,.05);padding:26px;display:flex;flex-direction:column;gap:18px}
+.chead{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tag{font-size:13px;font-weight:700;color:var(--accent);background:var(--soft);padding:3px 9px;border-radius:4px}
+.chead-r{display:flex;align-items:center;gap:12px}
+.ankibtn{font:inherit;font-size:13.5px;font-weight:700;color:var(--muted);background:transparent;border:1.5px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.ankibtn::before{content:"";width:9px;height:11px;background:currentColor;clip-path:polygon(0 0,100% 30%,0 60%);border-left:2px solid currentColor;box-sizing:content-box}
+.ankibtn:hover{border-color:var(--accent);color:var(--accent)}
+.ankibtn[aria-pressed="true"]{border-color:var(--accent);background:var(--soft);color:var(--accent)}
+.ankibtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ankirow{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.qn{font-family:var(--display);font-weight:700;font-size:15px;color:var(--faint);font-variant-numeric:tabular-nums}
+.stem{font-size:18.5px;line-height:1.6;margin:0;white-space:pre-line;max-width:70ch}
+.hint{font-size:13px;color:var(--faint)}
+.tries{font-size:13px;color:var(--muted)}
+.tries .bad{color:var(--bad);font-weight:600}.tries .ok{color:var(--ok);font-weight:600}
+
+/* Options */
+.opts{display:flex;flex-direction:column;gap:10px}
+.optrow{display:flex;gap:8px;align-items:stretch}
+.optrow .opt{flex:1;min-width:0}
+.opt{display:flex;gap:14px;align-items:center;text-align:left;width:100%;background:var(--paper);color:var(--ink);border:1.5px solid var(--line);border-radius:var(--r);padding:12px 16px;font:inherit;font-size:16.5px;line-height:1.45;cursor:pointer;transition:border-color .12s ease,background .12s ease}
+.opt:hover:not(:disabled){border-color:var(--accent);background:var(--soft)}
+.opt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.opt:disabled{cursor:default}
+.opt .k{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:6px;background:var(--soft);color:var(--accent);font-family:var(--display);font-weight:700;font-size:14px}
+.opt.right{border-color:var(--ok);background:var(--okw)}
+.opt.right .k{background:var(--ok);color:var(--paper)}
+.opt.wrong{border-color:var(--bad);background:var(--badw)}
+.opt.wrong .k{background:var(--bad);color:var(--paper)}
+.strike{flex:none;width:44px;border:1.5px solid var(--line);border-radius:var(--r);background:var(--paper);color:var(--faint);font-size:14px;cursor:pointer;display:grid;place-items:center}
+.strike:hover{border-color:var(--accent);color:var(--accent)}
+.strike:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.strike[aria-pressed="true"]{background:var(--soft);color:var(--ink)}
+.optrow.struck .opt > span:last-child{text-decoration:line-through;color:var(--faint)}
+.optrow.struck .opt .k{opacity:.45}
+
+/* Feedback */
+.fb{background:var(--bg);border-radius:var(--r);padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.verdict{font-family:var(--display);font-weight:700;font-size:18px;display:flex;align-items:center;gap:8px}
+.verdict::before{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;font-size:13px;color:var(--paper)}
+.verdict.ok{color:var(--ok)}.verdict.ok::before{content:"✓";background:var(--ok)}
+.verdict.bad{color:var(--bad)}.verdict.bad::before{content:"✕";background:var(--bad)}
+.fb p{margin:0;max-width:72ch}
+.fb .why,.fb .alt{display:flex;gap:10px;align-items:baseline}
+.fb .why{font-weight:600}
+.lk{flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--line);color:var(--muted);font-family:var(--display);font-weight:700;font-size:12px;transform:translateY(-1px)}
+.lk.ok{background:var(--ok);color:var(--paper)}
+.fb .alt{color:var(--muted)}
+.fb .take{border-left:3px solid var(--accent);padding:2px 0 2px 12px;color:var(--ink)}
+.fb .take b{color:var(--accent)}
+.obj{font-size:13.5px;color:var(--faint);line-height:1.5}
+.obj b{color:var(--muted)}
+.fbtools{display:flex;justify-content:flex-end}
+.offrow{display:flex;justify-content:flex-start}
+.offbtn{font:inherit;font-size:13.5px;color:var(--faint);background:none;border:0;padding:2px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.offbtn:hover{color:var(--bad)}
+.offbtn[aria-pressed="true"]{color:var(--bad);font-weight:700}
+.offbtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Buttons */
+.nav{display:flex;justify-content:space-between;gap:10px}
+.btn{font-family:var(--display);font-weight:700;font-size:15px;padding:10px 20px;border:1.5px solid var(--accent);border-radius:6px;background:var(--accent);color:var(--paper);cursor:pointer}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn.ghost:hover:not(:disabled){background:var(--soft);color:var(--accent);border-color:var(--accent)}
+.btn:disabled{opacity:.35;cursor:default}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+/* Results */
+.big{font-family:var(--display);font-size:clamp(48px,9vw,72px);font-weight:700;line-height:1;letter-spacing:-.03em;color:var(--accent);font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{text-align:left;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;vertical-align:middle}
+th{font-size:13px;font-weight:700;color:var(--faint)}
+td:last-child,th:last-child{text-align:right;white-space:nowrap;padding-left:12px}
+.meter{display:block;height:5px;border-radius:999px;background:var(--tick);margin-top:6px;max-width:320px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--accent);border-radius:999px}
+h2{font-family:var(--display);font-size:21px;font-weight:700;margin:6px 0 0}
+h3{font-size:14px;font-weight:700;color:var(--faint);margin:6px 0 0}
+.miss{margin:0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:15px}
+.miss code{font-family:var(--display);font-weight:700;font-size:13px;color:var(--bad);background:var(--badw);padding:1px 7px;border-radius:999px;margin-right:8px}
+
+@media (max-width:560px){.card{padding:18px}.stem{font-size:17.5px}.opt{padding:11px 12px;gap:10px}.strike{width:40px}}
+@media (prefers-reduced-motion:no-preference){.fb{animation:in .2s ease-out}@keyframes in{from{opacity:.3;transform:translateY(4px)}to{opacity:1;transform:none}}}
+@media (prefers-reduced-motion:reduce){.bar span,.opt,.map summary::before{transition:none}}
+</style>
+
+<script>
+/* Block colour, and the same light or dark choice as the site's toggle. */
+(function(){
+  const r=document.documentElement; r.dataset.b="1";
+  function theme(){ let t=null; try{ t=localStorage.getItem("theme"); }catch(e){}
+    r.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); }
+  theme(); addEventListener("storage",theme);
+})();
+</script>
+<div class="wrap">
+  <header>
+    <p class="context">Foundations of Medicine, Block 1, Week 4</p>
+    <h1>Week 4 Question Bank</h1>
+    <div class="stats" id="stats"></div>
+    <div class="bar" aria-hidden="true"><span id="barfill"></span></div>
+    <details class="map" id="map"><summary>Question map</summary><div class="ticks" id="ticks" aria-label="Question map"></div></details>
+    <div class="saverow"><div class="save" id="save" role="status">Progress saves in this browser.</div><button class="resetbtn" id="resetall" type="button">Reset all answers</button></div>
+  </header>
+  <main id="main"></main>
+</div>
+
+<script>
+const QUESTIONS = [{"c": "ADHD", "p": "Ethan, 8, is brought in by his parents after his grade 3 teacher sent home a note. She says he does not finish his work, loses his pencils and books, and seems not to listen when spoken to. He often gets out of his seat and blurts out answers before she finishes asking.\n\nHis parents say the same thing happens at home. He cannot sit through dinner, loses his shoes every morning and starts chores without finishing them. His grandmother, who watches him after school, says he talks nonstop and cannot wait his turn in games. These problems began in kindergarten.\n\nHis grades have dropped from Bs to Ds, and he has lost two friends who say he interrupts their games. His father had trouble in school and dropped out at 16. Ethan had a normal hearing and vision screen last month. He sleeps 10 hours a night and snores rarely.\n\nHis parents recently separated, and his mother wonders if that caused the problem. He has no low mood, no worries about the separation that he will voice, and no tics.\n\nVitals: Normal for age.\nExam: Normal. Fidgets and climbs on the exam table.\n\nSNAP-IV ratings from parents and teacher: 7 inattentive and 7 hyperactive-impulsive items rated often\n\nWhat is the most likely diagnosis?", "o": ["Normal behaviour for an 8-year-old", "Specific learning disability", "ADHD, combined presentation", "Hearing impairment affecting attention", "Adjustment to parental separation"], "a": 2, "e": "Correct: C. He has 6 or more inattentive and 6 or more hyperactive-impulsive symptoms for over 6 months, starting before age 12, in two or more settings, with clear harm to school and friendships. That meets the criteria for ADHD with both symptom groups.\nA: Symptoms are inconsistent with developmental level and impair function.\nB: A specific learning disability needs a significant academic deficit of 2 grades below expectations and does not explain the hyperactivity.\nD: His hearing and vision screen was normal.\nE: The symptoms started in kindergarten, years before the separation.\nRed herring: The recent separation tempts an adjustment problem, and his father's school trouble tempts a learning disability. The early onset, two settings and both symptom groups point to ADHD.\nTakeaway: ADHD criteria: 6 or more symptoms, 6 months, before age 12, 2 or more settings, functional impact, not better explained by another disorder.", "l": ["W4 7.2", "W4 7.3"]}, {"c": "ADHD", "p": "Olivia, 10, is referred because her teacher thinks she has ADHD. In class she daydreams, makes careless mistakes and does not finish worksheets. Her teacher says she is a quiet girl who never disrupts anyone.\n\nAt home her parents see no problem. She plays piano for an hour, finishes her chores and keeps her room tidy. She focuses for hours on puzzles and reads novels for fun. On weekends at her grandparents' farm she is described as calm and helpful.\n\nHer older brother has ADHD and takes a stimulant. Her mother asks if Olivia should try her brother's medicine. Olivia's grades have dropped from As to Bs this term since a new boy started teasing her at recess. She says she feels nervous at school and has stomach aches on Sunday nights.\n\nShe sleeps well and has no learning concerns in reading or math tests done in grade 2.\n\nVitals: Normal.\nExam: Normal. Calm, polite and engaged.\n\nTeacher SNAP-IV: 6 inattentive items rated often. Parent SNAP-IV: 1 inattentive item rated often.\n\nWhich ADHD criterion does Olivia clearly fail to meet?", "o": ["Several symptoms present before age 12", "Symptoms not caused by schizophrenia or psychosis", "Six or more inattentive symptoms on any one rating", "Several symptoms present in two or more settings", "Symptoms present for at least 6 months"], "a": 3, "e": "Correct: D. Criterion C needs several symptoms in two or more settings. Her symptoms appear only at school, while home and the farm show sustained attention.\nA: She is 10, so any symptoms are before age 12.\nB: She has no psychotic disorder.\nC: Her teacher's rating reaches 6 inattentive items, so this is met on one rating.\nE: The question asks which criterion she clearly fails. Duration is uncertain, but the single setting is clear.\nRed herring: Her brother's ADHD tempts a family diagnosis, and the teacher's rating tempts acceptance. The teasing and Sunday stomach aches suggest an anxiety or bullying cause limited to school.\nTakeaway: Criterion E: not better explained by another disorder, such as anxiety.", "l": ["W4 7.2", "W4 7.1"]}, {"c": "HEADSS", "p": "Sofia, 15, comes in with her mother for a sports physical. Her mother answers most questions for her. Sofia plays volleyball and wants to try out for the provincial team.\n\nYou explain confidentiality and ask her mother to step out for part of the visit. Alone, Sofia says she lives with her mother and stepfather and gets along with them. Her grades are mostly As and Bs and she works weekends at a coffee shop. She spends her free time at practice and with friends.\n\nWhen you ask about substances she says she tried vaping at a party but did not like it. She says she has a boyfriend and they have not had sex. When you ask how her mood has been, she goes quiet. She says she has felt down for two months since a friend group shut her out, and sometimes she wishes she would fall asleep and not wake up.\n\nVitals: BP 108/66, HR 64, BMI 20.\nExam: Normal. Healed linear marks on the left forearm.\n\nWhich part of the HEADSS interview needs urgent follow-up?", "o": ["Home and environment", "Suicide and depression", "Education and employment", "Drugs", "Sexuality"], "a": 1, "e": "Correct: B. Low mood for two months, a passive wish to not wake up and healed forearm marks point to the suicide and depression domain. Early detection and intervention in emerging mental health disorders matter.\nA: She reports a stable home.\nC: Her grades and job are going well.\nD: She tried vaping once and did not like it.\nE: She has a boyfriend and is not sexually active.\nRed herring: The vaping and the boyfriend draw attention, and her good grades and sport reassure. The passive death wish and forearm marks need follow-up now.\nTakeaway: HEADSS: home, education, activities, drugs, sexuality, suicide or depression. Interview without parents when safe.", "l": ["W4 3.1", "W4 3.4"]}, {"c": "Vaccines", "p": "Mrs. Haddad brings her 12-month-old son for his routine shots. He was well until he started chemotherapy for leukemia two months ago. His oncologist says his immune system is severely suppressed for at least six more months.\n\nHis 4-year-old sister is fully vaccinated and well. His mother is 20 weeks pregnant with her third child. The family plans a trip to visit relatives in a country with yellow fever in the spring. An aunt says the measles vaccine caused her son's autism. His mother asks whether he should skip all vaccines until chemotherapy ends. He had all his vaccines on schedule until 10 months, including rotavirus by mouth.\n\nThe nurse has measles, mumps and rubella, varicella, pneumococcal conjugate and meningococcal C vaccines ready.\n\nVitals: T 36.8°C, HR 120.\nExam: Bald from chemotherapy. Central line in place. No fever.\n\nCBC: low WBC and neutrophils, in keeping with chemotherapy\n\nWhich vaccine on the tray should he not receive now?", "o": ["Varicella", "Hepatitis B subunit", "Pneumococcal conjugate", "Inactivated polio (IPV)", "Meningococcal C"], "a": 0, "e": "Correct: A. Varicella is a live attenuated vaccine. Live vaccines are contraindicated in immunocompromised people because they risk vaccine-strain disease.\nB: Hepatitis B is a protein subunit vaccine.\nC: Pneumococcal conjugate is non-live and safe in immunocompromise.\nD: IPV is an inactivated whole cell vaccine and cannot cause the disease.\nE: Meningococcal C conjugate is non-live.\nRed herring: His mother's pregnancy tempts a pregnancy contraindication, but she is not the one being vaccinated. The aunt's autism claim is a distractor. His own chemotherapy is the contraindication to a live vaccine.\nTakeaway: Live vaccine contraindications: immunocompromised, pregnant women, neonates. MMR is also live and should also wait.", "l": ["W4 11.3", "W4 11.1"]}, {"c": "Post-exposure prophylaxis", "p": "A daycare worker calls public health. A child at the daycare was diagnosed with measles yesterday. The exposure happened three days ago, 74 hours before this call.\n\nAmong the exposed are Maria, a 30-year-old pregnant teacher with no record of measles immunity, and Kai, a 4-month-old infant. There is also Leo, a healthy 3-year-old who has had one MMR dose, and Ben, a healthy unvaccinated 18-month-old whose parents had deferred vaccines.\n\nMaria's blood test shows no measles antibody. Kai's mother had measles vaccine as a child. The daycare director asks who needs immunoglobulin. None of the exposed people has a fever or rash yet. Maria works with 20 children and wants to know if she should stay home. Ben's parents now want him vaccinated but worry it is too late. Leo's mother asks whether one dose is enough.\n\nVitals: Not applicable.\nExam: Not applicable.\n\nWhich exposed person should receive immunoglobulin within 4 to 6 days?", "o": ["Only Ben, since vaccine will no longer work", "Ben, the unvaccinated 18-month-old", "Maria, the pregnant teacher", "Leo, the 3-year-old with one MMR", "None of them, since 72 hours have passed"], "a": 2, "e": "Correct: C. Measles PEP with IG within 4 to 6 days is for immunocompromised people, pregnant women and infants under 6 months. Maria is pregnant with no immunity. Kai, under 6 months, would also qualify.\nA: Ben is not an IG group in the notes.\nB: Ben is immunocompetent and over 6 months. Vaccine within 72 hours is his PEP, and IG is not the listed option for him.\nD: A healthy child older than 6 months is a vaccine candidate, not IG.\nE: IG works within 4 to 6 days, so the 72-hour vaccine window does not close the IG window.\nRed herring: The 72-hour vaccine window tempts saying it is too late for everyone. IG has a 4 to 6 day window for pregnant women and infants under 6 months.\nTakeaway: Measles vaccine PEP within 72 hours is for immunocompetent people over 6 months.", "l": ["W4 11.1", "W4 11.4"]}, {"c": "Rabies PEP", "p": "Tom, 34, wakes to find a bat flying in his cabin bedroom at a lake in northern Ontario. He does not feel a bite and sees no mark. His friend caught the bat and released it outside.\n\nTom is healthy and takes no medications. He has never had a rabies vaccine. His friend, a veterinarian, had a rabies vaccine series five years ago and was also in the room. Tom's sister says bats rarely carry rabies and he should ignore it.\n\nHe arrives at the emergency department the next morning. He slept deeply after drinking two beers, so he is not sure whether he would have woken if bitten. The bat was not kept for testing. He has a trip to a cottage in two weeks and asks whether he must cancel.\n\nVitals: T 36.7°C, HR 72, BP 122/78.\nExam: No visible bite or scratch on the face, scalp, arms or legs.\n\nWhich plan is correct for Tom?", "o": ["Two rabies vaccine booster doses only, with no IG needed", "No treatment, since he has no visible bite or scratch", "A 5-dose rabies vaccine series started now, without IG", "Rabies IG as soon as possible plus a 4-dose vaccine series", "Rabies IG alone today, with no vaccine series afterward"], "a": 3, "e": "Correct: D. An unvaccinated person with a high-risk bat exposure needs rabies IG as soon as possible and vaccine as soon as possible. Unvaccinated people get a 4-dose primary series.\nA: Two boosters are for previously vaccinated people, like his friend.\nB: Exposure to a bat is a high-risk exposure in the notes, even without a visible bite.\nC: A 5-dose series is for immunosuppressed people, and he still needs IG.\nE: IG and vaccine are both needed.\nRed herring: His sister's reassurance and the absent bite mark tempt no treatment. His friend's past vaccination tempts the booster plan, which applies only to the friend.\nTakeaway: Rabies PrEP: vaccine 30 days before travel or wildlife work.", "l": ["W4 11.1"]}, {"c": "Herd immunity", "p": "A public health team in a small town reviews vaccine coverage. Measles vaccine coverage in the elementary school is 85%. Tetanus coverage is also 85%. A measles outbreak starts after a traveller returns, while no tetanus cases occur.\n\nA council member asks why the same 85% coverage protects against tetanus spreading in the community but not measles. A parent argues that if 85% is enough for one disease it must be enough for all.\n\nThe team also notes that measles vaccine is 97% effective in controlled studies but works slightly less well in the town's children, some of whom had their vaccines stored in a broken fridge.\n\nThe outbreak spread mostly among unvaccinated children in two classrooms. No vaccinated adult staff were infected. The traveller had been in a country with ongoing measles.\n\nWhich statement best explains why measles spread?", "o": ["Herd immunity does not apply to viral diseases, only to bacterial infections", "Measles vaccine has low efficacy in controlled studies, so coverage fails", "Measles has a high R0, so it needs higher coverage to reach herd immunity", "Herd immunity depends only on the number of vaccine doses given to each child", "Tetanus has a higher R0 than measles, so the same coverage protects better"], "a": 2, "e": "Correct: C. The proportion immune needed for herd immunity depends on transmissibility. Highly infectious diseases with a high R0, such as measles, need higher coverage.\nA: Herd immunity applies to any specific infectious disease.\nB: The 97% figure is efficacy in controlled studies, which is high.\nD: Herd immunity depends on the percentage immune and the chance susceptible people meet an infected person.\nE: Measles is the notes' example of a high R0 disease.\nRed herring: The broken fridge points to vaccine effectiveness, which is real but small here. The main reason is the high R0 of measles.\nTakeaway: Efficacy: controlled studies. Effectiveness: real world.", "l": ["W4 11.1", "W4 11.4"]}, {"c": "MHC", "p": "A 25-year-old man has influenza. A virus infects the cells lining his airway and makes viral proteins in their cytoplasm. A cytotoxic T cell recognizes one infected cell and kills it with perforin and granzyme.\n\nAt the same time, a dendritic cell in his lung takes up free virus particles by phagocytosis. It travels to a lymph node and shows viral peptides to helper T cells.\n\nHis brother had a kidney transplant and takes drugs that block T cells. A classmate says the airway cell must use MHC class II because it is presenting a virus. Over the next week his body also makes antibodies against the virus. He had a flu shot two years ago but not this season. He has no chronic illness and does not smoke.\n\nVitals: T 38.9°C, HR 104, RR 20.\nExam: Red throat. Clear lungs.\n\nHow did the infected airway cell present viral peptides to the cytotoxic T cell?", "o": ["MHC class II through the exogenous pathway", "MHC class I through the endogenous pathway", "MHC class I through the exogenous pathway", "MHC class II through the endogenous pathway", "Fc receptors through opsonization"], "a": 1, "e": "Correct: B. MHC class I is on all nucleated cells, binds CD8 cytotoxic T cells and presents peptides from cytosolic proteins through the endogenous pathway, including intracellular pathogens.\nA: MHC class II presents external proteins to CD4 T cells, as the dendritic cell does.\nC: Class I uses the endogenous pathway, not the exogenous one.\nD: Class II uses the exogenous pathway.\nE: Fc receptors bind antibody-coated targets for phagocytosis.\nRed herring: The dendritic cell's role tempts class II, and the classmate's claim repeats it. The airway cell made the protein in its own cytoplasm and spoke to a CD8 cell, so it used class I.\nTakeaway: Class I gene products: HLA-A, HLA-B, HLA-C. Class II: DP, DQ, DR.", "l": ["W4 11.6", "W4 11.7"]}, {"c": "Immunity", "p": "A 7-year-old girl steps on a rusty nail at a farm. Within hours the area is red, swollen, warm and painful, and she limps. Neutrophils and macrophages arrive at the wound.\n\nOver the next week her body begins to make antibodies specific to a protein on the bacteria. Her doctor notes she had all her routine vaccines.\n\nHer mother asks which part of the response happened first and how it knew something was wrong. Her father, a nurse, says the first cells must have recognized the exact bacterial protein. Her last tetanus shot was at age 4. She has eczema on her hands. She was playing barefoot near a barn where animals are kept, and the wound was cleaned with soap an hour later.\n\nVitals: T 37.9°C, HR 102.\nExam: Small puncture wound on the sole with surrounding redness.\n\nHow did the first responding cells recognize the bacteria?", "o": ["T-cell receptors for a unique antigen", "Pattern recognition receptors detecting PAMPs", "B-cell receptors after clonal selection", "MHC class I on all nucleated cells", "Antibodies made after past vaccines"], "a": 1, "e": "Correct: B. Innate immunity acts immediately or within hours and recognizes general evidence of infection, PAMPs, through pattern recognition receptors such as Toll-like receptors.\nA: TCRs are antigen-specific and adaptive.\nC: BCRs are antigen-specific and part of adaptive immunity, which develops over time.\nD: MHC class I presents antigen to CD8 T cells and is not how phagocytes first detect bacteria.\nE: Her vaccines target other pathogens, and antibodies appeared later.\nRed herring: The father's claim tempts an antigen-specific receptor, and her vaccines tempt prior antibody. The response within hours is innate, using PRRs.\nTakeaway: Signs of inflammation: swelling, redness, heat, pain, loss of function.", "l": ["W4 11.5", "W4 11.6"]}, {"c": "School readiness", "p": "Noor, 5, is due to start senior kindergarten. Her preschool teacher is worried. Noor cries for an hour after her mother leaves each morning and will not join group activities. When the teacher corrects her she hides under a table. She has no friends at preschool.\n\nNoor knows her letters, counts to 30 and rhymes words. She holds a pencil well and draws a person with six body parts. She sits and listens to a story for 15 minutes.\n\nHer family moved from Syria a year ago and speak Arabic at home. Her parents value school highly and want her to start on time. She had a normal hearing and vision screen. She has asthma that is well controlled on an inhaler. Her older brother started school on time and did well. Noor sleeps well and eats a varied diet.\n\nVitals: Normal for age.\nExam: Normal. Shy, clings to her mother.\n\nWhich area of school readiness is most of concern?", "o": ["Attentional readiness", "Cultural readiness", "Academic readiness", "Emotional readiness", "Physical health and fitness"], "a": 3, "e": "Correct: D. Emotional readiness means tolerating separation from a parent, allowing correction and making friends. Noor struggles with all three.\nA: She sits and listens for 15 minutes.\nB: Her family values school highly.\nC: She rhymes, counts and holds a pencil well, so academic readiness is good.\nE: Her hearing and vision are normal and her asthma is controlled.\nRed herring: Her recent move and home language tempt cultural readiness, and her asthma tempts physical health. Her family values school, and her asthma is controlled.\nTakeaway: If a child is not ready: smaller groups, remediation, delayed entry or specialized programming.", "l": ["W4 5.2", "W4 4.4"]}, {"c": "Colic", "p": "Baby Isla is 6 weeks old. Her parents say she cries for about four hours most evenings, five or six days a week, and has done so for a month. She pulls up her legs and goes red in the face. Between episodes she feeds well and is content.\n\nShe is exclusively breastfed. She has gained 900 g since birth and has six wet diapers a day. Her stools are soft and yellow. She has had no fever, vomiting or blood in her stool.\n\nHer grandmother insists she must have a milk allergy and wants her switched to formula. Her father worries about a hair caught around a toe, which he read about online. Her mother is exhausted.\n\nVitals: T 36.9°C, HR 150, RR 40.\nExam: Well, vigorous baby. Growth on the 50th percentile. Normal ears, mouth and abdomen. No hair tourniquet on fingers or toes. No skin breakdown.\n\nWhat is the most likely explanation, and what is the best management?", "o": ["Hair tourniquet, managed by finding and removing the hair quickly", "Milk allergy, managed by switching her from breastmilk to formula", "Colic, managed with evaluation, reassurance and support or respite", "Gastroenteritis, managed with oral rehydration and close follow-up", "Night waking, managed with sleep hygiene and removing the bottle"], "a": 2, "e": "Correct: C. Colic is crying over 3 hours a day, over 3 days a week, for over 3 weeks, especially evenings, peaking at 6 weeks, in a baby without underlying illness. Treatment is careful evaluation for discomfort, reassurance and support or respite.\nA: No hair tourniquet was found on exam.\nB: Normal growth and stools argue against an allergy, and the notes treat colic with reassurance.\nD: She has no vomiting, diarrhea or fever.\nE: Night waking management is sleep hygiene and removing the bottle at 12 months, in older infants.\nRed herring: The grandmother's allergy idea and the father's hair tourniquet worry are hidden causes worth checking. The exam rules them out, and the pattern fits colic.\nTakeaway: Colic affects 5-20% of infants.", "l": ["W4 B", "W4 C"]}, {"c": "Temper tantrums", "p": "Liam, 2.5, has tantrums when told no. He screams, stomps and falls to the floor for two or three minutes, then calms down. Once he held his breath until his lips went slightly blue, then started breathing again on his own.\n\nHe speaks in two-word phrases and plays well with his cousin. He sleeps through the night. His growth is normal. There is no violence at home.\n\nHis mother is embarrassed by the tantrums in stores and asks if he needs to see a specialist. His uncle had epilepsy, and she wonders if the breath-holding was a seizure. Liam has never lost consciousness or had stiffening or jerking. He attends daycare, where staff say he has fewer tantrums than at home. His hearing was normal at a recent screen. His parents disagree about how to respond, and his father sometimes gives in to stop the screaming.\n\nVitals: Normal for age.\nExam: Normal growth and development. Normal neurological exam.\n\nWhich is the best initial approach?", "o": ["Refer to neurology for a seizure workup because of the breath-holding episode", "Start a stimulant medication to reduce his activity and frustration in stores", "Refer for an autism assessment because of the frequent outbursts when told no", "Report to child protection services because of the severity of the outbursts", "Reassure that this is normal and teach parent behaviour management strategies"], "a": 4, "e": "Correct: E. Temper tantrums at 18 to 36 months are part of normal assertion of independence, brief under 5 minutes, improve with age and sometimes include breath-holding. Management is careful evaluation and parent behaviour management strategies.\nA: He has no loss of consciousness or jerking, and the DDx was considered.\nB: Stimulants treat ADHD in older children.\nC: He uses two-word phrases and plays with his cousin.\nD: There is no sign of abuse or family violence.\nRed herring: The uncle's epilepsy and the breath-holding tempt a seizure workup. Brief tantrums with breath-holding and a normal exam fit typical behaviour.\nTakeaway: Typical behaviour gets anticipatory guidance. Atypical behaviour gets further assessment.", "l": ["W4 5.5", "W4 C"]}, {"c": "Adolescent development", "p": "Twins Ava and Max, 12, come for a check-up. Their parents are worried because Ava is now 8 cm taller than Max, though they were the same height at age 9. Ava's breasts started developing at age 10.\n\nMax has not grown much in two years and his voice has not changed. His testicles have not yet started to enlarge. He plays hockey and eats well. Their father was a \"late bloomer\" who grew a lot at 15.\n\nTheir grandmother wants Max tested for growth hormone deficiency. Max has no headaches or vision change. He has been on the same height percentile line since early childhood. Ava has not had her first period. Their mother reached menarche at 12. Both twins sleep well and eat a balanced diet.\n\nVitals: Ava height 155 cm, Max height 147 cm. Both BMIs normal.\nExam: Ava has breast buds and pubic hair. Max has prepubertal testes.\n\nWhich statement best explains the height difference?", "o": ["Max has growth hormone deficiency and needs testing", "Boys reach their peak height velocity at 12 years", "Max's testicles should have started enlarging by 9", "Girls start their growth spurt about 2 years before boys", "Ava has precocious puberty from early breast budding"], "a": 3, "e": "Correct: D. Girls start their growth spurt at 10.5 years with peak velocity at 12. Boys start at 12.5 with peak velocity at 14. Ava is in her spurt and Max has not started.\nA: Max is growing normally for a boy before his spurt.\nB: Boys reach peak velocity at 14, not 12.\nC: Testicular enlargement starts between 9 and 14 years.\nE: Breast development at 10 is within the normal onset of 8 to 13 years.\nRed herring: The grandmother's growth hormone concern and the twin comparison tempt a disorder. The father's late growth and normal pubertal timing fit normal sex differences.\nTakeaway: Girls gain fat and hip size. Boys lose fat, gain more muscle and shoulder size.", "l": ["W4 4.5", "W4 4.7"]}, {"c": "Acculturation", "p": "Arjun, 16, moved from India to Canada with his family three years ago. He speaks fluent English, plays on the school basketball team and has friends from many backgrounds.\n\nAt home he speaks Punjabi with his grandparents, attends gurdwara every week and helps cook family meals for festivals. He says he feels at home in both cultures and does not want to give up either.\n\nHis cousin, who arrived at the same time, refuses to speak English, avoids Canadian classmates and only spends time with other Punjabi students after being called names at school. His father worries Arjun is losing his roots. His mother is proud that he speaks both languages. Arjun plans to study engineering and hopes to visit India next summer. He feels hurt when classmates mock his patka, but he keeps wearing it.\n\nWhich acculturation strategy best describes Arjun?", "o": ["Reactive ethnicity", "Assimilation", "Integration", "Separation", "Marginalization"], "a": 2, "e": "Correct: C. Integration means accepting the receiving culture and retaining the heritage culture.\nA: Reactive ethnicity is when discrimination leads a minority to hold more tightly to their heritage, as with his cousin.\nB: Assimilation accepts the receiving culture and rejects the heritage culture.\nD: Separation rejects the receiving culture and keeps the heritage culture, as his cousin does.\nE: Marginalization rejects both.\nRed herring: The cousin's story and the father's worry tempt separation or assimilation. Arjun keeps both cultures, which is integration.\nTakeaway: Acculturation is adaptation from intercultural contact.", "l": ["W4 4.7", "W4 3.3"]}, {"c": "Childhood experiences", "p": "Marcus, 45, has type 2 diabetes, depression and alcohol use disorder. His family doctor learns that from age 3 to 10 he lived with a father who drank heavily and was violent. His mother left when he was 6.\n\nHe started using alcohol at 13 after falling in with older friends who drank. He left school at 15 and has worked in low-paid jobs since. He says each problem in his life seemed to lead to the next.\n\nA medical student suggests that one early exposure caused his diabetes directly, decades later, despite later events. Another says his many adverse experiences added up over time. Marcus has two children and worries they will follow the same path. He has been sober for three months with help from a group. His blood sugars have improved since he stopped drinking.\n\nWhich life course concept best fits Marcus's own description of each problem leading to the next?", "o": ["Accumulation", "Pathways", "Prevention paradox", "Critical period", "Latency"], "a": 1, "e": "Correct: B. Pathways describe a sequence where one stage of life influences the probability of later exposures. Early adversity set off a path toward more adversity.\nA: Accumulation is multiple exposures combining over time. That is the second student's idea.\nC: The prevention paradox concerns population prevention.\nD: A critical period refers to brain development, such as vision.\nE: Latency is one exposure affecting health decades later despite intervening experiences. That is the first student's idea.\nRed herring: Both students' ideas are valid life course concepts, which tempts latency or accumulation. The question asks about each problem leading to the next, which is pathways.\nTakeaway: Childhood toxic stress alters brain development and causes negative coping skills.", "l": ["W4 7.3"]}, {"c": "Disability news", "p": "A developmental pediatrician has confirmed that 3-year-old Ruby has autism spectrum disorder. She plans the informing interview with Ruby's parents.\n\nRuby's mother has been coming to the clinic for a year and knows the pediatrician well. Ruby's father works out of town and is only able to come in two weeks. The mother asks for the result today by phone because she is anxious.\n\nThe resident suggests calling the mother today to share the diagnosis and mailing the father a summary. The pediatrician also plans to book a follow-up visit to go over the information again. The father offers to join by video in three days. Ruby's grandmother wants to attend as well. Ruby has a speech therapy waitlist spot opening next month.\n\nWhich plan best matches the principles of the informing interview?", "o": ["Meet both parents together soon, in person, with time for follow-up", "Have a new provider who has not met the family give the news", "Call the mother today and mail the father a written summary later", "Give the diagnosis to the mother alone, in person, later today", "Wait several months until Ruby is older and the picture is clearer"], "a": 0, "e": "Correct: A. The informing interview works best when the provider is familiar to the parents, both parents are present, the diagnosis is given in a timely manner and time is available later to review it.\nB: The provider should be familiar to the parents.\nC: Both parents should be present, and a phone call loses the in-person setting.\nD: Both parents should be present.\nE: The diagnosis should be given in a timely manner.\nRed herring: The mother's anxiety and the resident's suggestion tempt a quick phone call. Waiting a short time for both parents meets the principles while staying timely.\nTakeaway: Giving news: introduce self, sit down, warning phrase, get to the point, allow time, be comfortable with silence.", "l": ["W4 8.8"]}, {"c": "Interventions", "p": "A pediatric clinic in a low-income neighbourhood sees many children with asthma linked to mould in poorly maintained housing.\n\nThe clinic team discusses three projects. One is a social worker in the clinic who helps families apply for housing benefits and food programs. Another is working with the city to inspect and repair mould in rental buildings. A third is lobbying the federal government for a national housing strategy that changes how housing is funded.\n\nThe team also hands out inhalers and asthma action plans to each family. A nurse notes that many families work night shifts and miss clinic visits. Several buildings are owned by one landlord who rarely makes repairs. The local public health unit has funding for housing inspections.\n\nWhich project is a midstream intervention?", "o": ["Handing out inhalers and action plans", "Lobbying for a national housing strategy", "A clinic social worker helping families apply for benefits", "None of these is midstream", "Working with the city to repair mould in rental buildings"], "a": 4, "e": "Correct: E. Midstream interventions reduce exposure to hazards by improving material living conditions at a regional or local level. Mould repair changes the causes.\nA: Inhalers treat the effect of the cause at the individual level, which is downstream.\nB: Reforming national structures that distribute wealth and power is upstream.\nC: Helping individual families access services is downstream, at the service level.\nD: The mould repair project is midstream.\nRed herring: The social worker tempts midstream because it involves social needs, but it works at the family level. The local housing repair is midstream.\nTakeaway: Upstream: causes-of-the-causes. Midstream: the causes. Downstream: effects of the causes.", "l": ["W4 5.5", "W4 7.5"]}, {"c": "School avoidance", "p": "Hannah, 9, has missed 12 days of school this term with stomach aches and headaches on school mornings. The symptoms vanish by noon if she stays home. On weekends and holidays she is well.\n\nShe is shy and cried when starting each new grade. Her mother had an anxiety disorder as a teen. Her teacher says Hannah reads below grade level and avoids reading aloud. She has had no weight loss, vomiting, blood in her stool or night waking.\n\nHer father wants a scope of her stomach. Her pediatrician confirms normal growth and a normal exam. A urinalysis is normal. Her best friend moved away in September. Her younger brother loves school. Her mother lets her watch videos in bed on days she stays home.\n\nVitals: Normal.\nExam: Normal abdomen.\n\nWhich management fits best?", "o": ["Home schooling for the rest of the year until all of her symptoms resolve", "Upper endoscopy to look for a cause of her stomach pain before school returns", "Start a stimulant for inattention and review her reading in six months", "Keep her home on symptomatic days and review the pattern at the end of term", "Return to school, anxiety management, and assessment for a learning disability"], "a": 4, "e": "Correct: E. School avoidance is often linked to shy temperament or separation anxiety. Assess for learning disability, and manage with return to school, anxiety management, coaching and addressing reinforcers.\nA: Staying home reinforces avoidance.\nB: She has no red flags and a normal exam, so a scope is not indicated.\nC: There is no ADHD picture.\nD: Staying home rewards the symptom, which is a reinforcer to address.\nRed herring: Her father's scope request and the physical symptoms tempt a GI workup. Morning-only symptoms, a shy temperament and reading difficulty fit school avoidance.\nTakeaway: School avoidance affects about 5% of children.", "l": ["W4 5.1", "W4 5.5"]}, {"c": "Antibodies", "p": "A child receives tetanus toxoid at a routine visit. Years later after a cut, antibodies bind tetanus toxin and block its activity before it reaches nerves. A student says the antibodies must work by helping phagocytes eat the toxin.\n\nWhich antibody function blocks the toxin's activity?", "o": ["Antibody dependent cell cytotoxicity", "Neutralization", "Opsonization", "Complement activation"], "a": 1, "e": "Correct: B. Neutralization blocks the biological activity of the antigen by binding to its surface.\nA: ADCC is NK cell killing of antibody-coated cells.\nC: Opsonization helps phagocytosis, which is the student's idea.\nD: Complement activation attracts immune cells and aids phagocytosis.\nRed herring: The student's phagocyte idea tempts opsonization.", "l": ["W4 11.7"]}, {"c": "Immunization", "p": "A newborn's mother had high measles antibody levels from childhood vaccines. The baby is protected in the first months of life without ever having been vaccinated. Her father says the baby made the antibodies herself.\n\nWhich type of immunity protects the baby?", "o": ["Herd immunity", "Passive immunity", "Innate immunity", "Active immunity"], "a": 1, "e": "Correct: B. Passive immunity is the transfer of immunoglobulins, including placental transfer.\nA: Herd immunity is population-level protection.\nC: Innate immunity is non-specific and does not use measles antibodies.\nD: Active immunity requires the body to make its own antibodies.\nRed herring: The father's claim tempts active immunity.", "l": ["W4 11.1"]}, {"c": "Vaccine types", "p": "A vaccine given at 2, 4, 6 and 18 months links a bacterial polysaccharide to a carrier protein so that infants mount a stronger response. It protects against Haemophilus influenzae type B. A student calls it a live attenuated vaccine.\n\nWhich type of vaccine is it?", "o": ["Conjugate", "Inactivated bacterial toxin", "Live attenuated", "Inactivated whole cell"], "a": 0, "e": "Correct: A. Hib is a conjugate subunit vaccine.\nB: Toxoids include tetanus and diphtheria.\nC: Live attenuated bacterial vaccines include BCG and oral typhoid.\nD: Inactivated whole cell bacterial vaccines include pertussis and cholera.\nRed herring: The student's guess tempts live attenuated.", "l": ["W4 11.3"]}, {"c": "Vaccine types", "p": "At her baby's 2-month visit, a parent asks which vaccines on the routine Canadian schedule are given by mouth. A friend from abroad told her both polio and rotavirus are oral in Canada.\n\nWhich statement is correct?", "o": ["Both rotavirus and oral polio are routine oral vaccines", "Rotavirus is the only oral vaccine on the routine schedule", "Oral polio is the only oral vaccine on the routine schedule", "No oral vaccines are on the routine Canadian schedule"], "a": 1, "e": "Correct: B. The only oral vaccine on a routine schedule in Canada is rotavirus. Oral polio is not routine.\nA: Only rotavirus is routine and oral.\nC: Oral polio is not routine in Canada.\nD: Rotavirus is routine and oral.\nRed herring: The friend's claim tempts including oral polio.", "l": ["W4 11.3", "W4 11.4"]}, {"c": "Cytotoxicity", "p": "A tumour cell stops expressing normal markers and shows signs of cell stress. It is killed by a cell that uses perforin and granzyme without needing a specific antigen on MHC class I. A student credits CD8 T cells.\n\nWhich cell killed it?", "o": ["CD8 T cell", "CD4 T cell", "B cell", "NK cell"], "a": 3, "e": "Correct: D. NK cells kill with perforin, granzyme and FasL, recognizing evidence of cell stress, as part of innate immunity.\nA: CD8 T cells need a specific antigen on MHC class I.\nB: CD4 T cells produce cytokines.\nC: B cells make antibodies.\nRed herring: Shared perforin and granzyme tempt CD8 T cells.", "l": ["W4 11.7"]}, {"c": "Freud", "p": "A 7-year-old boy plays almost only with boys at recess and has little interest in girls. His mother worries this is a problem and asks his doctor. His older sister went through the same phase.\n\nWhich Freud stage is he in?", "o": ["Anal", "Latency", "Phallic", "Genital"], "a": 1, "e": "Correct: B. The latency stage runs from 6 years to puberty, when children interact mostly with same-sex peers.\nA: Anal is 2 to 3 years, with potty training.\nC: Phallic is 3 to 6 years, with attachment to the opposite-sex parent.\nD: Genital is beyond puberty.\nRed herring: His age near 6 tempts phallic.", "l": ["W4 4.7"]}, {"c": "Aggression", "p": "An 8-year-old boy is sent to the principal's office. He hits a classmate who knocked over his tower the day before. His mother says he never used to hit, though at 4 he grabbed and pushed to get toys.\n\nHow does his aggression fit normal development?", "o": ["Aggression at 8 is always a red flag", "After 6 years, aggression is mostly to get something", "Before 6 years, aggression is mostly to retaliate", "After 6 years, aggression is often to retaliate"], "a": 3, "e": "Correct: D. Under 6 years aggression is to get something. Over 6 years it is to retaliate.\nA: The notes describe retaliation as typical after 6.\nB: After 6, it is to retaliate.\nC: Before 6, aggression is to get something.\nRed herring: His earlier grabbing at 4 tempts confusing the age pattern.", "l": ["W4 B", "W4 8.2"]}, {"c": "Night waking", "p": "A healthy 14-month-old wakes three times a night and falls back asleep only with a bottle of milk. His parents are worn out. A neighbour suggests adding cereal to the night bottle.\n\nWhich management fits?", "o": ["A short course of sleep medication for the child", "Switch the bottle to a sippy cup of milk at night", "Sleep hygiene, limit setting and eliminating the bottle", "Add rice cereal to the night bottle to keep him full"], "a": 2, "e": "Correct: C. Night waking is managed with sleep hygiene, appropriate limit setting, eliminating the bottle at 12 months, and reassurance.\nA: Medication is not in the management plan.\nB: Bottles and sippy cups are discouraged after 12 months.\nD: Cereal in the bottle keeps the bottle habit.\nRed herring: The neighbour's advice tempts a feeding fix.", "l": ["W4 5.5"]}, {"c": "Learning disability", "p": "A grade 4 student reads at a grade 3 level. His parents ask if he has a specific learning disability. His teacher notes he works hard and his math is at grade level.\n\nDoes he meet the threshold for a specific learning disability?", "o": ["No, a significant deficit is 2 grades below expectations", "Yes, because his math is normal while his reading lags", "No, learning disabilities first appear in adolescence", "Yes, any deficit of 1 grade below expectations qualifies"], "a": 0, "e": "Correct: A. A specific learning disability needs a significant academic deficit of 2 grades below expectations. He is 1 grade behind.\nB: Normal math does not make a reading delay qualify.\nC: Learning problems often become evident during the school years.\nD: One grade does not meet the threshold.\nRed herring: His hard work and normal math are distractors.", "l": ["W4 5.3", "W4 8.1"]}, {"c": "Adolescent sexual health", "p": "A 17-year-old asks about birth control at a walk-in visit. You explain confidentiality and use the 7Ps to take a sexual history. You have asked about partners, practices, protection from STIs and past STIs.\n\nWhich item of the 7Ps remains?", "o": ["Pregnancy, permission and personal identity", "Pills, partners, practices and periods", "Puberty, pressure, pain and parents", "Parents, pain, periods and pills"], "a": 0, "e": "Correct: A. The 7Ps are partners, practices, protection from STIs, past history of STIs, pregnancy, permission and personal identity.\nB: Partners and practices were already asked.\nC: Puberty, pressure and pain are not in the 7Ps.\nD: Parents, pain and periods are not in the 7Ps.\nRed herring: The birth control question tempts pills.", "l": ["W4 3.1"]}, {"c": "Ideal vaccine", "p": "A vaccine developer lists goals for a new product. It should be cheap, safe and easy to give. A colleague says it does not matter if it needs many doses.\n\nWhich feature belongs on the list of an ideal vaccine?", "o": ["Several booster doses spread over childhood", "Injection given by a trained specialist only", "Lifelong protection after one dose given at birth", "Strict cold chain storage at every step"], "a": 2, "e": "Correct: C. An ideal vaccine gives lifelong protection after a single dose given at birth, and is stable during shipment and storage.\nA: The ideal is a single dose.\nB: The ideal is easy to administer.\nD: The ideal is stable during shipment and storage.\nRed herring: The colleague's comment tempts accepting multiple doses.", "l": ["W4 11.1"]}, {"c": "Inflammation", "p": "Two weeks after a soccer player sprains an ankle, the swelling settles as cytokines shift and macrophages change from one type to another. A student thinks the switch is from M2 to M1.\n\nWhat change marks the resolution of inflammation?", "o": ["A shift from M2 to M1 macrophages", "Tissue remodelling with loss of function", "A rise in neutrophils", "A shift from M1 to M2 macrophages"], "a": 3, "e": "Correct: D. Resolution involves shifts in cytokines and M1 to M2 macrophages.\nA: The direction is reversed.\nB: Remodelling with loss of function is chronic inflammation.\nC: Neutrophils arrive in acute inflammation.\nRed herring: The student's reversed order tempts M2 to M1.", "l": ["W4 11.2"]}];
+const OBJECTIVES = {"W4 3.1": "Assess adolescent development and determine the stage of adolescence by eliciting and interpreting clinical findings related to: a. Medical history b. Social history c. Developmental trajectory and school progress d. HEADSS history", "W4 3.3": "Integrate the role of cognitive and social development on emotional and behavioral issues in adolescence", "W4 3.4": "Justify the role of early detection and intervention in emerging mental health disorders", "W4 4.4": "Interpret developmental skills to determine school readiness", "W4 4.5": "State the physical changes which occur during adolescence in males and females", "W4 4.7": "List the key aspects of adolescent physical, psychological, sexual and social development", "W4 5.1": "Assess behaviour by eliciting and interpreting clinical findings related to: a. Behavioural trajectory including current developmental milestones and skills b. Risk factors for developmental delay or mental health problems c. Family history d. Medical history e. Social history f. Physical examination", "W4 5.2": "Explain the physician’s role in assessing school readiness. Describe important factors that predict school readiness", "W4 5.3": "Explain how cognitive stages affect behaviour in school age children", "W4 5.5": "Propose a management plan by: a. Providing Anticipatory guidance b. Listing Therapeutic referrals c. Listing Social support resources d. Proposing Follow-up", "W4 7.1": "Elicit the effect of behaviours on the function of a child and family", "W4 7.2": "Describe the role of functional impairment in the diagnosis of psychiatric conditions such as ADHD", "W4 7.3": "Identify risk factors for developmental delay or mental health problems, family, medical and social histories", "W4 7.5": "Propose a primary effective management plan a. Provide anticipatory guidance b. Propose therapeutic and parenting referrals c. List Social support resources d. Propose follow-up strategies", "W4 8.1": "Review different terms that refer to categories of disabilities", "W4 8.2": "Review developmental milestones and red flags", "W4 8.8": "Review the approach to families and patients with disabilities, and how best to support them", "W4 11.1": "Summarize the basics of vaccination and vaccine immunology", "W4 11.2": "Describe basic functions of innate and vaccine immunology", "W4 11.3": "Describe the different types of vaccines (live, subunit, mRNA)", "W4 11.4": "List vaccine preventable disease in Canada", "W4 11.5": "Differentiate between innate and adaptive immune mechanism", "W4 11.6": "Describe at a basic level the mechanisms through which pathogens are recognized by innate and adaptive immune cells", "W4 11.7": "Describe at a basic level the mechanisms that cells of innate and adaptive immunity used to kill pathogens", "W4 B": "Identify the signs of healthy and normal function in a child", "W4 C": "Compare and contrast normal versus abnormal presentations in a child at an introductory level"};
+const L = "ABCDE";
+const N = QUESTIONS.length;
+let cur = 0, showResults = false;
+let ans = new Array(N).fill(null);           // current pick per question
+let tries = QUESTIONS.map(()=>[]);           // every locked attempt: {pick, ok, at}
+let strikes = QUESTIONS.map(()=>[]);         // struck option indexes for the open attempt
+let history = [], db = null, uid = null, writing = false, dirty = false;
+const MAP=document.getElementById("map"); if(MAP && QUESTIONS.length<=60) MAP.open=true;
+const LS_KEY = "differential-week-4-bank";
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+
+function score(){ return ans.reduce((n,a,i)=>n+(a!==null&&a===QUESTIONS[i].a?1:0),0); }
+function answered(){ return ans.filter(a=>a!==null).length; }
+function firstTryScore(){ return tries.reduce((n,t)=>n+(t.length&&t[0].ok?1:0),0); }
+function firstTryCount(){ return tries.filter(t=>t.length).length; }
+
+function renderHeader(){
+  const bf=$("#barfill"); if(bf) bf.style.width=(100*answered()/N)+"%";
+  $("#stats").innerHTML = `<span>Question <b>${showResults?"–":cur+1}</b> of <b>${N}</b></span><span>Answered <b>${answered()}</b></span><span>Score <b>${score()} / ${answered()}</b></span>`;
+  $("#ticks").innerHTML = QUESTIONS.map((q,i)=>{
+    const st = ans[i]===null?"":(ans[i]===q.a?"ok":"bad");
+    const redo = tries[i].length>1 || (ans[i]===null && tries[i].length>0);
+    return `<button class="tick ${st} ${redo?"redo":""} ${(!showResults&&i===cur)?"cur":""}" data-i="${i}" aria-label="Question ${i+1}"></button>`;
+  }).join("");
+  document.querySelectorAll(".tick").forEach(b=>b.onclick=()=>{cur=+b.dataset.i;showResults=false;render();});
+}
+
+function triesLine(i, includeCurrent){
+  const t = includeCurrent ? tries[i] : tries[i];
+  if(!t.length) return "";
+  const parts = t.map((x,k)=>`<span class="${x.ok?"ok":"bad"}">${k+1}: ${L[x.pick]} ${x.ok?"correct":"wrong"}</span>`).join(" · ");
+  return `<div class="tries">Attempts ${parts}</div>`;
+}
+
+function fmtLine(t){
+  let m;
+  if((m=t.match(/^Correct:\s*([A-E])\.?\s*(.*)$/)) || (m=t.match(/^([A-E]) is correct\.?\s*(.*)$/)))
+    return `<p class="why"><span class="lk ok">${m[1]}</span><span>${esc(m[2])}</span></p>`;
+  if((m=t.match(/^([A-E]):\s*(.*)$/)))
+    return `<p class="alt"><span class="lk">${m[1]}</span><span>${esc(m[2])}</span></p>`;
+  if((m=t.match(/^(Takeaway|High yield|High-yield|Key point|Clues):\s*(.*)$/i)))
+    return `<p class="take"><b>${esc(m[1])}.</b> ${esc(m[2])}</p>`;
+  return `<p>${esc(t)}</p>`;
+}
+
+function renderQ(){
+  const q = QUESTIONS[cur], a = ans[cur], done = a!==null, st = strikes[cur];
+  const opts = q.o.map((o,i)=>{
+    let c = "";
+    if(done){ if(i===q.a) c="right"; else if(i===a) c="wrong"; }
+    const struck = !done && st.includes(i);
+    const strikeBtn = done ? "" : `<button class="strike" data-s="${i}" aria-pressed="${struck}" aria-label="${struck?"Restore":"Strike out"} option ${L[i]}" title="${struck?"Restore":"Strike out"} option">${struck?"↺":"✕"}</button>`;
+    return `<div class="optrow ${struck?"struck":""}"><button class="opt ${c}" data-i="${i}" ${done?"disabled":""}><span class="k">${L[i]}</span><span>${esc(o)}</span></button>${strikeBtn}</div>`;
+  }).join("");
+  let fb = "";
+  if(done){
+    const ok = a===q.a;
+    const lines = q.e.split("\n").map(fmtLine).join("");
+    const objs = q.l.map(id=>`<div class="obj"><b>Objective ${esc(id)}</b> ${esc(OBJECTIVES[id]||"")}</div>`).join("");
+    fb = `<div class="fb" role="status"><div class="verdict ${ok?"ok":"bad"}">${ok?"Correct.":"Incorrect. The answer is "+L[q.a]+"."}</div>${lines}${objs}${triesLine(cur)}<div class="fbtools"><button class="btn ghost" id="redo">Reset and redo this question</button></div></div>`;
+  }
+  const pre = (!done && tries[cur].length) ? `<div class="hint">Redo. Your earlier attempts are saved.</div>${triesLine(cur)}` : (!done ? `<div class="hint">Tap ✕ to strike out an option. Right-click works too.</div>` : "");
+  const last = cur===N-1;
+  $("#main").innerHTML = `<article class="card">
+    <div class="chead"><span class="tag">${esc(q.c)}</span><span class="chead-r">${ankiButton(cur)}<span class="qn">${cur+1} of ${N}</span></span></div>
+    <p class="stem">${esc(q.p)}</p>
+    ${pre}
+    <div class="opts">${opts}</div>
+    <div class="offrow">${offButton(cur)}</div>${fb}
+    <div class="nav"><button class="btn ghost" id="prev" ${cur===0?"disabled":""}>Previous</button>
+    <button class="btn" id="next" ${done?"":"disabled"}>${last?"See results":"Next"}</button></div>
+  </article>`;
+  document.querySelectorAll(".opt").forEach(b=>{
+    b.onclick=()=>{ const p=+b.dataset.i; ans[cur]=p; tries[cur].push({pick:p, ok:p===q.a, at:new Date().toISOString()}); tries[cur]=tries[cur].slice(-10); strikes[cur]=[]; render(false); persist(); };
+    b.oncontextmenu=(e)=>{ if(done) return; e.preventDefault(); toggleStrike(+b.dataset.i); };
+  });
+  document.querySelectorAll(".strike").forEach(b=>b.onclick=()=>toggleStrike(+b.dataset.s));
+  const ab=$("#anki"); if(ab) ab.onclick=()=>ankiToggle(cur);
+  const ob=$("#off"); if(ob) ob.onclick=()=>offToggle(cur);
+  const r=$("#redo"); if(r) r.onclick=()=>{ ans[cur]=null; strikes[cur]=[]; render(false); persist(); };
+  $("#prev").onclick=()=>{cur--;render();};
+  $("#next").onclick=()=>{ if(last){showResults=true;} else cur++; render(); };
+}
+
+function toggleStrike(i){
+  const s = strikes[cur], k = s.indexOf(i);
+  if(k<0) s.push(i); else s.splice(k,1);
+  render(false); persist();
+}
+
+function renderResults(){
+  const s = score(), pct = Math.round(100*s/N);
+  const cats = {};
+  QUESTIONS.forEach((q,i)=>{ cats[q.c]=cats[q.c]||[0,0]; cats[q.c][1]++; if(ans[i]===q.a) cats[q.c][0]++; });
+  const rows = Object.entries(cats).map(([c,[r,t]])=>`<tr><td>${esc(c)}<span class="meter"><i style="width:${Math.round(100*r/t)}%"></i></span></td><td>${r} / ${t}</td></tr>`).join("");
+  const missed = {};
+  QUESTIONS.forEach((q,i)=>{ const wrongFirst = tries[i].length && !tries[i][0].ok; if(ans[i]!==q.a || wrongFirst) q.l.forEach(id=>{ const w=id.split(" ")[0]; missed[w]=missed[w]||new Set(); missed[w].add(id); }); });
+  const weeks = Object.keys(missed).sort((x,y)=>parseInt(x.slice(1))-parseInt(y.slice(1)));
+  const missHtml = weeks.length ? weeks.map(w=>`<h3>Week ${w.slice(1)}</h3><ul class="miss">${[...missed[w]].map(id=>`<li><code>${esc(id)}</code>${esc(OBJECTIVES[id]||"")}</li>`).join("")}</ul>`).join("") : "<p>No missed objectives.</p>";
+  const redone = tries.filter(t=>t.length>1).length;
+  const un = N - answered();
+  $("#main").innerHTML = `<article class="card">
+    <div class="chead"><span class="tag">Results</span><span>${un?un+" unanswered":"Complete"}</span></div>
+    <div><div class="big">${s} / ${N}</div><div class="stats"><span><b>${pct}%</b> correct now</span><span>First try <b>${firstTryScore()} / ${firstTryCount()}</b></span><span>Redone <b>${redone}</b></span></div></div>
+    <table><thead><tr><th>Topic</th><th>Score</th></tr></thead><tbody>${rows}</tbody></table>
+    ${ankiMissedRow()}<h2>Objectives to review</h2><p class="hint">Includes questions you missed on the first try, even if a redo got them right.</p>${missHtml}${history.length?`<h2>Past attempts</h2><table><thead><tr><th>Date</th><th>Score</th></tr></thead><tbody>${history.slice().reverse().map(h=>`<tr><td>${new Date(h.date).toLocaleDateString()}</td><td>${h.score} / ${h.total}</td></tr>`).join("")}</tbody></table>`:""}
+    <div class="nav"><button class="btn ghost" id="back">Back to questions</button><button class="btn" id="restart">Restart all</button></div>
+  </article>`;
+  $("#back").onclick=()=>{showResults=false;render();};
+  const am=$("#ankimissed"); if(am) am.onclick=()=>{ ankiAdd(missedIdx()); renderResults(); };
+  $("#restart").onclick=resetAll;
+}
+/* Clear every answer, redo and strike-out. The attempt is kept in Past attempts. Flags are not touched. */
+function resetAll(){
+  if(answered() || tries.some(t=>t.length)){
+    history.push({date:new Date().toISOString(), score:score(), answered:answered(), total:N, firstTry:firstTryScore(),
+      missed:QUESTIONS.map((q,i)=>ans[i]!==null&&ans[i]!==q.a?"q"+(i+1):null).filter(Boolean)});
+    history=history.slice(-20);
+  }
+  ans.fill(null); tries=QUESTIONS.map(()=>[]); strikes=QUESTIONS.map(()=>[]); cur=0; showResults=false; render(); persist();
+}
+/* Header button: first tap arms it, second tap within 4 seconds resets. No browser dialog. */
+(function(){
+  const b=document.getElementById("resetall"); let timer=null;
+  const disarm=()=>{ b.classList.remove("armed"); b.textContent="Reset all answers"; clearTimeout(timer); timer=null; };
+  b.onclick=()=>{
+    if(!b.classList.contains("armed")){ b.classList.add("armed"); b.textContent="Tap again to reset"; timer=setTimeout(disarm,4000); return; }
+    disarm(); resetAll(); setSave("All answers cleared. Your score is saved in Past attempts.","ok");
+  };
+})();
+
+function setSave(text, cls){ const el=$("#save"); if(el){ el.textContent=text; el.className="save "+(cls||""); } }
+function bodyOf(){
+  const a = {};
+  QUESTIONS.forEach((q,i)=>{
+    if(ans[i]===null && !tries[i].length && !strikes[i].length) return;
+    a["q"+(i+1)] = {pick:ans[i], ok:ans[i]!==null && ans[i]===q.a, l:q.l, tries:tries[i], strikes:strikes[i]};
+  });
+  return {answers:a, history, total:N, answered:answered(), score:score(), firstTry:firstTryScore(), updatedAt:new Date().toISOString()};
+}
+function validPick(i,p){ return Number.isInteger(p) && p>=0 && p<QUESTIONS[i].o.length; }
+function applySaved(d){
+  if(!d || typeof d!=="object") return;
+  ans.fill(null); tries=QUESTIONS.map(()=>[]); strikes=QUESTIONS.map(()=>[]);
+  const a = d.answers || {};
+  for(const k in a){
+    const i = parseInt(k.slice(1),10)-1, row = a[k];
+    if(!(i>=0 && i<N) || !row || typeof row!=="object") continue;
+    if(validPick(i,row.pick)) ans[i]=row.pick;
+    if(Array.isArray(row.tries)) tries[i]=row.tries.filter(t=>t&&validPick(i,t.pick)).map(t=>({pick:t.pick, ok:t.pick===QUESTIONS[i].a, at:String(t.at||"")})).slice(-10);
+    else if(ans[i]!==null) tries[i]=[{pick:ans[i], ok:ans[i]===QUESTIONS[i].a, at:""}];
+    if(Array.isArray(row.strikes)) strikes[i]=row.strikes.filter(x=>validPick(i,x));
+  }
+  history = Array.isArray(d.history) ? d.history.slice(-20) : [];
+  const first = ans.findIndex(x=>x===null); cur = first<0 ? N-1 : first;
+}
+function lsLoad(){ try{ return JSON.parse(localStorage.getItem(LS_KEY)||"null"); }catch(e){ return null; } }
+function lsSave(){ try{ localStorage.setItem(LS_KEY, JSON.stringify(bodyOf())); }catch(e){} }
+async function persist(){
+  lsSave();
+  if(!db || !uid) return;
+  dirty = true; if(writing) return; writing = true;
+  while(dirty){
+    dirty = false;
+    setSave("Saving…");
+    try{ await db.doc("attempts/"+uid).set(bodyOf()); setSave("Progress saved to your account.","ok"); }
+    catch(e){
+      if(e && e.code==="invalid_argument"){ db=null; setSave("Progress saves in this browser only.","bad"); break; }
+      setSave("Could not save to your account. Progress saves in this browser.","bad");
+    }
+  }
+  writing = false;
+}
+async function connect(){
+  try{
+    if(!window.claude || !window.claude.use) return;
+    const [u, d] = await Promise.all([window.claude.use("user"), window.claude.use("db")]);
+    if(!u || !d) return;
+    const id = await u.id(); if(!id) return;
+    db = d; uid = id;
+    const snap = await db.doc("attempts/"+uid).get();
+    if(snap.exists){ applySaved(snap.data()); render(); setSave("Progress saved to your account.","ok"); }
+    else if(answered() || tries.some(t=>t.length)){ persist(); }
+    else setSave("Progress saves to your account.","ok");
+  }catch(e){ /* keep local-only mode */ }
+}
+
+/* Flagged: flagged questions live in one shared list ("differential-anki", the key predates the rename)
+   that the Flagged tab reads. Each card keeps a copy of its question, so the tab works without loading every quiz. */
+const SET = {"slug": "week-4-bank", "title": "Week 4 Question Bank", "b": 1, "href": "fom/block-1/question-bank/week-4-bank"};
+const ANKI_KEY = "differential-anki";
+function ankiAll(){ try{ const d=JSON.parse(localStorage.getItem(ANKI_KEY)||"null"); return d && Array.isArray(d.cards) ? d.cards : []; }catch(e){ return []; } }
+function ankiPut(cards){ try{ localStorage.setItem(ANKI_KEY, JSON.stringify({v:1, cards})); return true; }catch(e){ setSave("Could not flag. Browser storage is full or blocked.","bad"); return false; } }
+function ankiId(i){ return SET.slug+"#"+(i+1); }
+function ankiCard(i){
+  const q=QUESTIONS[i];
+  return {id:ankiId(i), slug:SET.slug, set:SET.title, b:SET.b, href:SET.href, n:i+1, c:q.c, p:q.p, o:q.o, a:q.a, e:q.e, l:q.l, obj:q.l.map(x=>OBJECTIVES[x]||"")};
+}
+function ankiHas(i, cards){ return (cards||ankiAll()).some(c=>c.id===ankiId(i)); }
+function ankiButton(i){ const s=ankiHas(i); return `<button class="ankibtn" id="anki" aria-pressed="${s}" title="${s?"Remove the flag":"Flag this question for review"}">${s?"Flagged":"Flag"}</button>`; }
+function ankiToggle(i){
+  let cards=ankiAll();
+  if(ankiHas(i,cards)) cards=cards.filter(c=>c.id!==ankiId(i));
+  else cards.push(Object.assign(ankiCard(i), {at:new Date().toISOString()}));
+  ankiPut(cards); render(false);
+}
+function ankiAdd(list){
+  const cards=ankiAll(), have=new Set(cards.map(c=>c.id)), at=new Date().toISOString();
+  list.forEach(i=>{ if(!have.has(ankiId(i))) cards.push(Object.assign(ankiCard(i), {at})); });
+  ankiPut(cards);
+}
+function missedIdx(){ return QUESTIONS.map((q,i)=>((ans[i]!==null && ans[i]!==q.a) || (tries[i].length && !tries[i][0].ok)) ? i : -1).filter(i=>i>=0); }
+function ankiMissedRow(){
+  const m=missedIdx(); if(!m.length) return "";
+  const cards=ankiAll(), left=m.filter(i=>!ankiHas(i,cards)).length;
+  return `<div class="ankirow">${left ? `<button class="btn ghost" id="ankimissed">Flag ${left} missed question${left===1?"":"s"} for review</button>` : `<span class="hint">All ${m.length} missed questions are flagged.</span>`}</div>`;
+}
+/* Keep saved copies current when a question is corrected, without touching review progress. */
+function ankiRefresh(){
+  const cards=ankiAll(); let changed=false;
+  cards.forEach(c=>{
+    if(c.slug!==SET.slug) return;
+    const i=c.n-1; if(!(i>=0 && i<N)) return;
+    const fresh=ankiCard(i);
+    for(const k of ["set","b","href","c","p","o","a","e","l","obj"]) if(JSON.stringify(c[k])!==JSON.stringify(fresh[k])){ c[k]=fresh[k]; changed=true; }
+  });
+  if(changed) ankiPut(cards);
+}
+addEventListener("storage", e=>{ if(e.key===ANKI_KEY || e.key===OFF_KEY) render(false); });
+
+/* Not in course content: questions you report land in "differential-offcontent".
+   The Flagged tab lists them with a Copy list button, so they can be sent in for removal. */
+const OFF_KEY = "differential-offcontent";
+function offAll(){ try{ const d=JSON.parse(localStorage.getItem(OFF_KEY)||"null"); return d && Array.isArray(d.items) ? d.items : []; }catch(e){ return []; } }
+function offHas(i){ return offAll().some(x=>x.id===ankiId(i)); }
+function offButton(i){ const s=offHas(i); return `<button class="offbtn" id="off" aria-pressed="${s}">${s?"Reported as not in course content. Undo":"Not in course content?"}</button>`; }
+function offToggle(i){
+  let items=offAll();
+  if(offHas(i)) items=items.filter(x=>x.id!==ankiId(i));
+  else { const q=QUESTIONS[i]; items.push({id:ankiId(i), slug:SET.slug, set:SET.title, b:SET.b, href:SET.href, n:i+1, c:q.c, p:q.p, key:q.o[q.a], at:new Date().toISOString()}); }
+  try{ localStorage.setItem(OFF_KEY, JSON.stringify({v:1, items})); }catch(e){ setSave("Could not save the report. Browser storage is full or blocked.","bad"); }
+  render(false);
+}
+
+function render(top=true){ renderHeader(); showResults?renderResults():renderQ(); if(top) window.scrollTo({top:0}); }
+applySaved(lsLoad());
+ankiRefresh();
+render();
+connect();
+</script>
+
+</body></html>

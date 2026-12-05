@@ -1,0 +1,417 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Week 5 Question Bank</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Inter+Tight:wght@600;700;800&display=swap">
+<style>
+/* Nexus quiz page. Matches the site: neutral greys, one typeface, and the block's colour as --accent. */
+:root{
+  --bg:#faf9f6;--paper:#ffffff;--ink:#1b1e25;--muted:#5a606e;--faint:#8d929d;--line:#e5e1d6;
+  --accent:#0b8f6a;--soft:#f3f1eb;
+  --ok:#1d7a46;--okw:#e7f4ec;--bad:#b42318;--badw:#fcecea;--tick:#dfe2e7;
+  --display:"Inter Tight","Atkinson Hyperlegible Next","Segoe UI",system-ui,-apple-system,sans-serif;
+  --body:"Atkinson Hyperlegible Next","Segoe UI",system-ui,-apple-system,sans-serif;
+  --r:12px;
+}
+:root[data-b="2"]{--accent:#4f46c8}:root[data-b="3"]{--accent:#b02a72}:root[data-b="4"]{--accent:#c2560c}
+:root[data-theme="dark"]{
+  --bg:#0f1217;--paper:#171b23;--ink:#eceef3;--muted:#a4acbc;--faint:#6f7787;--line:#2c3241;
+  --accent:#3ed6a6;--soft:#1f2430;
+  --ok:#5ccf8f;--okw:#13301f;--bad:#f2877c;--badw:#3a1c1a;--tick:#30353e;color-scheme:dark}
+:root[data-theme="dark"][data-b="2"]{--accent:#a49df6}:root[data-theme="dark"][data-b="3"]{--accent:#f08fc4}:root[data-theme="dark"][data-b="4"]{--accent:#ff9a5c}
+.btn:hover:not(:disabled){filter:brightness(.92)}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+.wrap{max-width:820px;margin:0 auto;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:20px}
+
+/* Header */
+header{display:flex;flex-direction:column;gap:10px}
+.context{margin:0;color:var(--faint);font-size:14px;font-weight:600}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,5vw,40px);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.stats{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+.stats b{color:var(--ink);font-weight:700}
+.bar{height:6px;border-radius:999px;background:var(--tick);overflow:hidden}
+.bar span{display:block;height:100%;width:0;background:var(--accent);border-radius:999px;transition:width .25s ease}
+.map summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:14px;width:max-content;list-style:none;padding:2px 0}
+.map summary::-webkit-details-marker{display:none}
+.map summary::before{content:"▸";display:inline-block;margin-right:6px;transition:transform .15s ease}
+.map[open] summary::before{transform:rotate(90deg)}
+.map summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.ticks{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.tick{width:14px;height:14px;border:0;border-radius:4px;background:var(--tick);padding:0;cursor:pointer}
+.tick:hover{background:var(--faint)}
+.tick.ok{background:var(--ok)}.tick.bad{background:var(--bad)}
+.tick.cur{outline:2px solid var(--accent);outline-offset:2px}
+.tick.redo{box-shadow:inset 0 -3px 0 var(--accent)}
+.tick:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.saverow{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.save{font-size:13px;color:var(--faint)}
+.resetbtn{font:inherit;font-size:13px;font-weight:700;color:var(--muted);background:none;border:1px solid var(--line);border-radius:6px;padding:3px 10px;cursor:pointer}
+.resetbtn:hover{color:var(--bad);border-color:var(--bad)}
+.resetbtn.armed{color:#fff;background:var(--bad);border-color:var(--bad)}
+.resetbtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.save.ok{color:var(--ok)}.save.bad{color:var(--bad)}
+
+/* Question card */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 1px 2px rgba(27,30,37,.04),0 4px 14px rgba(27,30,37,.05);padding:26px;display:flex;flex-direction:column;gap:18px}
+.chead{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.tag{font-size:13px;font-weight:700;color:var(--accent);background:var(--soft);padding:3px 9px;border-radius:4px}
+.chead-r{display:flex;align-items:center;gap:12px}
+.ankibtn{font:inherit;font-size:13.5px;font-weight:700;color:var(--muted);background:transparent;border:1.5px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.ankibtn::before{content:"";width:9px;height:11px;background:currentColor;clip-path:polygon(0 0,100% 30%,0 60%);border-left:2px solid currentColor;box-sizing:content-box}
+.ankibtn:hover{border-color:var(--accent);color:var(--accent)}
+.ankibtn[aria-pressed="true"]{border-color:var(--accent);background:var(--soft);color:var(--accent)}
+.ankibtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ankirow{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.qn{font-family:var(--display);font-weight:700;font-size:15px;color:var(--faint);font-variant-numeric:tabular-nums}
+.stem{font-size:18.5px;line-height:1.6;margin:0;white-space:pre-line;max-width:70ch}
+.hint{font-size:13px;color:var(--faint)}
+.tries{font-size:13px;color:var(--muted)}
+.tries .bad{color:var(--bad);font-weight:600}.tries .ok{color:var(--ok);font-weight:600}
+
+/* Options */
+.opts{display:flex;flex-direction:column;gap:10px}
+.optrow{display:flex;gap:8px;align-items:stretch}
+.optrow .opt{flex:1;min-width:0}
+.opt{display:flex;gap:14px;align-items:center;text-align:left;width:100%;background:var(--paper);color:var(--ink);border:1.5px solid var(--line);border-radius:var(--r);padding:12px 16px;font:inherit;font-size:16.5px;line-height:1.45;cursor:pointer;transition:border-color .12s ease,background .12s ease}
+.opt:hover:not(:disabled){border-color:var(--accent);background:var(--soft)}
+.opt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.opt:disabled{cursor:default}
+.opt .k{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:6px;background:var(--soft);color:var(--accent);font-family:var(--display);font-weight:700;font-size:14px}
+.opt.right{border-color:var(--ok);background:var(--okw)}
+.opt.right .k{background:var(--ok);color:var(--paper)}
+.opt.wrong{border-color:var(--bad);background:var(--badw)}
+.opt.wrong .k{background:var(--bad);color:var(--paper)}
+.strike{flex:none;width:44px;border:1.5px solid var(--line);border-radius:var(--r);background:var(--paper);color:var(--faint);font-size:14px;cursor:pointer;display:grid;place-items:center}
+.strike:hover{border-color:var(--accent);color:var(--accent)}
+.strike:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.strike[aria-pressed="true"]{background:var(--soft);color:var(--ink)}
+.optrow.struck .opt > span:last-child{text-decoration:line-through;color:var(--faint)}
+.optrow.struck .opt .k{opacity:.45}
+
+/* Feedback */
+.fb{background:var(--bg);border-radius:var(--r);padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.verdict{font-family:var(--display);font-weight:700;font-size:18px;display:flex;align-items:center;gap:8px}
+.verdict::before{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;font-size:13px;color:var(--paper)}
+.verdict.ok{color:var(--ok)}.verdict.ok::before{content:"✓";background:var(--ok)}
+.verdict.bad{color:var(--bad)}.verdict.bad::before{content:"✕";background:var(--bad)}
+.fb p{margin:0;max-width:72ch}
+.fb .why,.fb .alt{display:flex;gap:10px;align-items:baseline}
+.fb .why{font-weight:600}
+.lk{flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--line);color:var(--muted);font-family:var(--display);font-weight:700;font-size:12px;transform:translateY(-1px)}
+.lk.ok{background:var(--ok);color:var(--paper)}
+.fb .alt{color:var(--muted)}
+.fb .take{border-left:3px solid var(--accent);padding:2px 0 2px 12px;color:var(--ink)}
+.fb .take b{color:var(--accent)}
+.obj{font-size:13.5px;color:var(--faint);line-height:1.5}
+.obj b{color:var(--muted)}
+.fbtools{display:flex;justify-content:flex-end}
+.offrow{display:flex;justify-content:flex-start}
+.offbtn{font:inherit;font-size:13.5px;color:var(--faint);background:none;border:0;padding:2px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.offbtn:hover{color:var(--bad)}
+.offbtn[aria-pressed="true"]{color:var(--bad);font-weight:700}
+.offbtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Buttons */
+.nav{display:flex;justify-content:space-between;gap:10px}
+.btn{font-family:var(--display);font-weight:700;font-size:15px;padding:10px 20px;border:1.5px solid var(--accent);border-radius:6px;background:var(--accent);color:var(--paper);cursor:pointer}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn.ghost:hover:not(:disabled){background:var(--soft);color:var(--accent);border-color:var(--accent)}
+.btn:disabled{opacity:.35;cursor:default}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+/* Results */
+.big{font-family:var(--display);font-size:clamp(48px,9vw,72px);font-weight:700;line-height:1;letter-spacing:-.03em;color:var(--accent);font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{text-align:left;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;vertical-align:middle}
+th{font-size:13px;font-weight:700;color:var(--faint)}
+td:last-child,th:last-child{text-align:right;white-space:nowrap;padding-left:12px}
+.meter{display:block;height:5px;border-radius:999px;background:var(--tick);margin-top:6px;max-width:320px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--accent);border-radius:999px}
+h2{font-family:var(--display);font-size:21px;font-weight:700;margin:6px 0 0}
+h3{font-size:14px;font-weight:700;color:var(--faint);margin:6px 0 0}
+.miss{margin:0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:15px}
+.miss code{font-family:var(--display);font-weight:700;font-size:13px;color:var(--bad);background:var(--badw);padding:1px 7px;border-radius:999px;margin-right:8px}
+
+@media (max-width:560px){.card{padding:18px}.stem{font-size:17.5px}.opt{padding:11px 12px;gap:10px}.strike{width:40px}}
+@media (prefers-reduced-motion:no-preference){.fb{animation:in .2s ease-out}@keyframes in{from{opacity:.3;transform:translateY(4px)}to{opacity:1;transform:none}}}
+@media (prefers-reduced-motion:reduce){.bar span,.opt,.map summary::before{transition:none}}
+</style>
+
+<script>
+/* Block colour, and the same light or dark choice as the site's toggle. */
+(function(){
+  const r=document.documentElement; r.dataset.b="2";
+  function theme(){ let t=null; try{ t=localStorage.getItem("theme"); }catch(e){}
+    r.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); }
+  theme(); addEventListener("storage",theme);
+})();
+</script>
+<div class="wrap">
+  <header>
+    <p class="context">Foundations of Medicine, Block 2, Week 5</p>
+    <h1>Week 5 Question Bank</h1>
+    <div class="stats" id="stats"></div>
+    <div class="bar" aria-hidden="true"><span id="barfill"></span></div>
+    <details class="map" id="map"><summary>Question map</summary><div class="ticks" id="ticks" aria-label="Question map"></div></details>
+    <div class="saverow"><div class="save" id="save" role="status">Progress saves in this browser.</div><button class="resetbtn" id="resetall" type="button">Reset all answers</button></div>
+  </header>
+  <main id="main"></main>
+</div>
+
+<script>
+const QUESTIONS = [{"c": "Diabetes screening", "p": "Mr. Raj Patel, 46, comes for a periodic health encounter. He works as an accountant and sits most of the day. He walks his dog for 15 minutes each evening. He feels well and has no thirst, frequent urination or weight loss.\n\nHis father developed diabetes at 60 and his mother has high blood pressure. He is of South Asian background. He drinks two beers on weekends and does not smoke. His wife says he snacks on sweets during tax season.\n\nHe had blood work three years ago that was \"fine.\" He asks whether he needs a full panel of tests every year, since his friend gets one. He also asks whether his blood sugar result means he has diabetes, since his uncle was recently started on insulin.\n\nVitals: BP 128/82, HR 76, BMI 28.\nExam: Normal. No skin changes.\n\nFasting plasma glucose: 6.4 mmol/L\nHbA1c: 6.2%\n\nHow should his glucose results be classified?", "o": ["Normal", "Diabetes", "Prediabetes", "At risk", "Cannot classify without an oral glucose test"], "a": 2, "e": "Correct: C. FPG of 6.1 to 6.9 mmol/L and A1C of 6.0 to 6.4% fall in the prediabetes range. Both his values sit there.\nA: Normal is FPG under 5.6 mmol/L and A1C under 5.5%.\nB: Diabetes is FPG 7.0 mmol/L or more or A1C 6.5% or more.\nD: At risk is FPG 5.6 to 6.0 mmol/L and A1C 5.5 to 5.9%.\nE: FPG and A1C are the screening tests in the notes, and both classify him.\nRed herring: His uncle on insulin tempts a diabetes label, and his friend's yearly panel tempts more testing. His values fall below the diabetes cutoffs.\nTakeaway: Screen adults 40 or older every 3 years, or every 6 to 12 months with risk factors.", "l": ["W5 6.5", "W5 8.1"]}, {"c": "Lipid screening", "p": "Mrs. Lucia Romano, 54, is postmenopausal and comes for a check-up. She feels well. She has no chest pain or shortness of breath and walks 30 minutes most days.\n\nShe smokes eight cigarettes a day and has tried to quit twice. Her mother had a stroke at 78. Her sister takes a statin and keeps telling Lucia she should too. She drinks wine with dinner on weekends.\n\nHer non-fasting lipid panel was done last week. Using the Framingham risk score, her 10-year cardiovascular risk is 14%. She asks whether a statin is needed or whether she should \"wait and see.\"\n\nShe has no diabetes or kidney disease. She eats a mostly Mediterranean diet but has cheese most evenings. She is worried about side effects, since her sister had sore muscles on a statin. Her last lipid panel was 6 years ago.\n\nVitals: BP 134/84, HR 72, BMI 26.\nExam: Normal heart sounds. No bruits.\n\nTotal cholesterol: 6.1 mmol/L\nLDL-C: 4.0 mmol/L\nHDL-C: 1.2 mmol/L\nFramingham 10-year risk: 14%\n\nWhat is the recommended plan for her risk category?", "o": ["No action until LDL-C exceeds 5.0 mmol/L", "Lifestyle interventions only, retest in 5 years", "Lifestyle interventions and a moderate-potency statin", "Lifestyle interventions, high-potency statin and aspirin", "Repeat the lipid panel fasting before deciding"], "a": 2, "e": "Correct: C. A Framingham risk of 10 to 19% is medium risk. The plan is lifestyle interventions and a moderate-potency statin.\nA: The notes base treatment on risk category, not an LDL cutoff.\nB: Lifestyle alone with a 5-year retest is for low risk under 10%.\nD: A high-potency statin and aspirin are for high risk of 20% or more.\nE: The lipid panel is non-fasting in the notes.\nRed herring: Her sister's statin and her mother's stroke tempt the high-risk plan. Her calculated risk of 14% places her in the medium band.\nTakeaway: Screen lipids in men 40 or older and women 50 or older or postmenopausal, every 5 years.", "l": ["W5 6.5", "W5 11.1"]}, {"c": "Mental health screening", "p": "Daniel, 29, a software developer, sees you because he has not been sleeping well. For the past five weeks he wakes at 4 a.m. and cannot get back to sleep. He has lost interest in the climbing gym he used to love and feels like a failure at work. He has trouble concentrating and has lost 3 kg.\n\nHis girlfriend moved out two months ago. He drinks three or four beers most nights to help him sleep. He has no history of mania. His mother had postpartum depression. He says he sometimes thinks his family would be better off without him, but he has no plan.\n\nHe completes the PHQ9 in the waiting room. He also does a GAD7, scoring 7.\n\nVitals: BP 122/78, HR 80, BMI 23.\nExam: Flat affect, slowed speech. No tremor. Thyroid not enlarged.\n\nPHQ9: 17\nGAD7: 7\n\nHow should his PHQ9 result be interpreted and managed?", "o": ["Mild depression, managed with watchful waiting", "Minimal depression, no treatment needed", "Severe depression, managed with a psychiatrist referral", "Moderately severe depression, managed with pharmacotherapy and CBT", "Moderate depression, managed by considering pharmacotherapy or CBT"], "a": 3, "e": "Correct: D. A PHQ9 of 15 to 19 is moderately severe depression, managed with pharmacotherapy and CBT. His score is 17.\nA: Mild is 5 to 9, managed with watchful waiting.\nB: Minimal is 0 to 4.\nC: Severe is 20 to 27, which adds a psychiatrist referral.\nE: Moderate is 10 to 14.\nRed herring: The breakup tempts calling this a normal reaction, and his GAD7 of 7 tempts an anxiety focus. Five weeks of symptoms with impaired function and a score of 17 point to moderately severe depression. His passive death wish also needs a risk assessment.\nTakeaway: Depression needs sustained symptoms usually 2 weeks. Anxiety needs about 6 months.", "l": ["W5 3.2", "W5 3.1"]}, {"c": "Alcohol screening", "p": "Mr. Kevin O'Brien, 52, a construction foreman, sees you for heartburn. While taking his history you ask about alcohol. He says he has a few drinks after work to unwind and more on weekends.\n\nYou ask the CAGE questions. He admits he has felt he should cut down. He gets annoyed when his wife criticizes his drinking. He denies feeling guilty about it. He says he does not drink in the morning.\n\nHis father died of liver disease. He has high blood pressure on amlodipine. He smokes cigars at poker nights. His heartburn worsens after evenings out with friends.\n\nHe says he has never missed work because of drinking. He usually has five or six beers on a Friday night. He has never had a seizure or blackout. His wife asked him to see you because he snores and falls asleep on the couch most nights.\n\nVitals: BP 148/92, HR 88, BMI 30.\nExam: Mild epigastric tenderness. Palm redness. No jaundice.\n\nCAGE: 2 of 4\nAUDIT: 14\n\nHow do you interpret his screening results?", "o": ["High suspicion for alcoholism on CAGE, addiction likely on AUDIT", "High suspicion for alcoholism on CAGE, medium risk on AUDIT", "Low risk of problem drinking on CAGE, low risk on AUDIT", "Virtually diagnostic on CAGE, addiction likely on AUDIT", "Low risk of problem drinking on CAGE, high risk on AUDIT"], "a": 1, "e": "Correct: B. A CAGE of 2 to 3 indicates high suspicion for alcoholism. An AUDIT of 8 to 15 is medium risk, with advice to cut down or stop.\nA: An AUDIT of 20 or more is addiction likely. His score is 14.\nC: A CAGE of 0 to 1 is low risk, and an AUDIT under 8 is low risk.\nD: A CAGE of 4 is virtually diagnostic, and an AUDIT of 20 or more means addiction likely.\nE: His CAGE of 2 is not low risk, and an AUDIT of 16 to 19 is high risk.\nRed herring: His father's liver disease and palm redness tempt the most severe category. His scores sit in the middle bands.\nTakeaway: DAST-10 screens non-alcohol drug use over the last 12 months.", "l": ["W5 3.2", "W5 2.3"]}, {"c": "Unexpected lab results", "p": "Mrs. Ines Silva, 63, has routine blood work before a knee replacement. She feels well. She takes ramipril for blood pressure and a calcium supplement. She has no muscle weakness, palpitations or kidney disease.\n\nHer potassium returns at 6.8 mmol/L. Her potassium was normal six months ago. Her creatinine, sodium and ECG are normal. The phlebotomist noted the draw was difficult, the tube was shaken hard, and it sat in a hot car for three hours before reaching the lab. The lab comment says the sample was hemolyzed.\n\nHer daughter, a nurse, says ramipril raises potassium and wants it stopped today.\n\nShe ate breakfast before the test. Her surgeon wants a clear answer before booking the operating room.\n\nVitals: BP 132/80, HR 70, regular.\nExam: Normal.\n\nPotassium: 6.8 mmol/L (high)\nPrevious potassium: normal\nLab comment: sample hemolyzed\n\nFollowing the approach to unexpected lab results, which step fits best next, after recognizing the result does not fit?", "o": ["Accept the result as correct", "Stop ramipril and treat hyperkalemia", "Consider analytical explanations such as lab sample mix-up", "Consider post-analytical explanations", "Consider pre-analytical explanations"], "a": 4, "e": "Correct: E. Step 2 after understanding the issue is to consider pre-analytical explanations: sample collection, transport and processing. Hemolysis, a hard-shaken tube and heat during transport are pre-analytical errors.\nA: Considering that the result is correct is the last step, step 7.\nB: The result does not fit her presentation or previous values, so act on the likely error first.\nC: Analytical explanations are step 3, after pre-analytical causes.\nD: Post-analytical errors are transcription or reporting errors, step 4.\nRed herring: Her daughter's point about ramipril tempts treatment, and ramipril is a real cause. The hemolyzed, overheated sample and normal ECG make a pre-analytical error the first thing to address.\nTakeaway: Lab errors include hemolysis, under-filled tubes, poor mixing, extreme temperatures and delayed transport.", "l": ["W5 7.3", "W5 7.4"]}, {"c": "Test performance", "p": "A health unit pilots a new blood test to screen for a cancer in 10,000 adults with no symptoms. The cancer is uncommon in this group. A follow-up biopsy is used as the gold standard.\n\nOf the 100 people who have the cancer, 95 test positive. Of the 9,900 without cancer, 495 test positive.\n\nThe team is pleased that the test is 95% sensitive and 95% specific. A family doctor worries about how many of her patients with a positive screen will truly have cancer. The test costs $25 and the biopsy costs $900.\n\nThe health unit plans to offer the test to everyone aged 50 to 74. A patient advocate asks what a positive result means for one person. The biopsy carries a small risk of bleeding, and 10% of people need a day off work afterward. Results take two weeks.\n\nWhat is the positive predictive value of this test in this group?", "o": ["About 5%", "About 99.9%", "95%", "About 84%", "About 16%"], "a": 4, "e": "Correct: E. PPV is TP divided by TP plus FP. That is 95 divided by 590, about 16%. Low prevalence lowers PPV even with a good test.\nA: 5% is the false negative rate among those with cancer.\nB: 99.9% is the NPV, 9,405 of 9,410.\nC: 95% is the sensitivity and the specificity, not the PPV.\nD: 84% is the false share of positives, 495 of 590.\nRed herring: The costs and the 95% figures are distractors. Prevalence of 1% drives the low PPV.\nTakeaway: Predictive value changes with disease prevalence. Higher pretest probability gives higher PPV.", "l": ["W5 7.1", "W5 6.3"]}, {"c": "Screening cut-points", "p": "A lab sets the decision threshold for a screening test at the upper limit of the reference range. A public health committee wants to catch more early cases in an asymptomatic population. One member proposes lowering the cut-point.\n\nAnother member warns that more healthy people will then be called positive and sent for further tests. A third says they should pick a test with a larger area under the ROC curve.\n\nThe committee's plan is to use the screening test first, then follow positives with a second test for diagnosis.\n\nThe current test misses about one in five early cases. A false positive leads to an invasive follow-up test with a small risk of harm. The budget allows one extra test for each positive screen. The disease is serious and treatable if found early.\n\nVitals: Not applicable.\nExam: Not applicable.\n\nWhich effect does lowering the cut-point have, and what kind of test should follow a positive screen?", "o": ["No change in sensitivity, followed by a highly sensitive test", "Higher sensitivity and lower specificity, followed by a highly specific test", "Higher specificity and lower sensitivity, followed by a highly sensitive test", "Lower sensitivity and lower specificity, followed by a highly specific test", "Higher sensitivity and higher specificity, followed by no further test"], "a": 1, "e": "Correct: B. Lowering a screening cut-point increases sensitivity but lowers specificity. Use a highly sensitive test for an asymptomatic population and follow it with a highly specific test for diagnosis.\nA: The cut-point change does alter sensitivity.\nC: This reverses the effect and the order.\nD: Lowering the cut-point raises sensitivity.\nE: Sensitivity and specificity move in opposite directions with a cut-point change.\nRed herring: The ROC curve comment is true but separate. Moving the cut-point trades specificity for sensitivity.\nTakeaway: SPIN SNOUT. A larger ROC area means a more effective test.", "l": ["W5 7.1", "W5 6.4"]}, {"c": "Reference intervals", "p": "A hospital lab plans to adopt a new analyzer. The manufacturer supplies a reference interval based on a large study in healthy adults in another country. The lab wants to make sure this interval fits its local patients.\n\nThe lab director asks how many local patients they need. A technologist suggests they need to establish a brand new interval with over 120 patients per partition. Another says they only need to verify the existing interval.\n\nThe local population includes many older adults and a large number of pregnant patients. A resident points out that 2.5% of healthy people fall outside the range at each end.\n\nThe analyzer measures thyroid hormones, and the lab serves a large maternity unit and two nursing homes. The lab has a limited budget for collecting samples from healthy volunteers. The manufacturer's study used blood donors aged 18 to 65.\n\nWhich statement about verifying the manufacturer's interval is correct?", "o": ["Verification removes the need to consider pregnant or older patients", "Reference intervals include 100% of healthy people", "Verification is not needed if the manufacturer's study was large", "Verification needs more than 20 patients per partition", "Verification needs more than 120 patients per partition"], "a": 3, "e": "Correct: D. Verifying a reference interval needs more than 20 patients per partition. Establishing a new one needs more than 120.\nA: Pregnant and older patients are challenging populations that still need care.\nB: Reference intervals cover the central 95%, excluding 2.5% at each tail.\nC: The lab should determine whether the source population is appropriate for its patients.\nE: More than 120 per partition is for establishing an interval.\nRed herring: The technologist's 120 figure tempts B, and the large manufacturer study tempts skipping verification. Verification needs over 20 per partition.\nTakeaway: Limitations include demographics, tail exclusion, errors, sampling time, sample type and method.", "l": ["W5 7.2.1", "W5 7.2.3"]}, {"c": "Blood pressure regulation", "p": "A 24-year-old woman is in a car crash and loses a large amount of blood from a leg wound. Paramedics find her pale, sweaty and anxious.\n\nHer BP is 96/70 and her heart rate is 128. Her skin is cool. She has no head injury. She takes a beta-blocker for migraines but missed today's dose. She drank one beer two hours ago.\n\nThe trauma team discusses her body's immediate response. A student says the first response is hormonal, through aldosterone. Another says the parasympathetic system constricts her arterioles.\n\nHer last meal was four hours ago. She is otherwise healthy and plays rugby. The paramedics have applied a tourniquet and started an IV. She says she feels thirsty and her mouth is dry. Her heart rate rose from 90 to 128 over five minutes as the bleeding continued.\n\nVitals: BP 96/70, HR 128, RR 24.\nExam: Cool, clammy skin. Deep laceration on the right thigh.\n\nWhich mechanism provides her fastest compensation for the fall in blood pressure?", "o": ["Epinephrine dilating skin vessels through β2-receptors to raise flow", "Aldosterone increasing Na+ reabsorption to expand her blood volume", "ANP release from stretched atria to inhibit the RAAS response", "Parasympathetic activity constricting her arterioles to raise resistance", "Sympathetic activity raising HR, stroke volume and arteriolar constriction"], "a": 4, "e": "Correct: E. The autonomic nervous system gives a short-term, rapid response. The SNS raises HR and contractility to increase CO and constricts arterioles to increase TPR, which raises MAP.\nA: β2-receptor vasodilation occurs in skeletal muscle, cardiac muscle and liver.\nB: Hormonal mechanisms such as aldosterone are long-term and slow.\nC: ANP is a vasodilator released when atria stretch, which lowers MAP.\nD: The PNS does not innervate blood vessels.\nRed herring: Her missed beta-blocker and the beer are distractors. The students' ideas mix up slow hormonal control and the PNS.\nTakeaway: MAP = CO × TPR. CO = HR × SV.", "l": ["W5 9.3", "W5 9.2"]}, {"c": "Mean arterial pressure", "p": "Mr. Ahmed, 70, is in the intensive care unit with pneumonia. The team wants his MAP above a set target. His blood pressure cuff reads 110/65. His heart rate is 102.\n\nHis daughter asks why the nurses keep talking about a number that is not on the monitor. A resident explains that MAP is the average pressure during one cardiac cycle.\n\nHe has a history of heart failure and takes furosemide. His last urine output was low. A student wants to use the simple average of systolic and diastolic pressure.\n\nHis creatinine has risen since admission. The team wants a MAP of at least 65 to protect his kidneys. A nurse notes that his systolic pressure was 125 an hour ago. He is alert and answers questions.\n\nVitals: BP 110/65, HR 102, RR 24, SpO2 92% on 4 L.\nExam: Crackles at the right base. Warm hands.\n\nWhat is his mean arterial pressure?", "o": ["80 mmHg", "45 mmHg", "65 mmHg", "93 mmHg", "87.5 mmHg"], "a": 0, "e": "Correct: A. MAP = DP + 1/3(SP minus DP). That is 65 + 1/3 of 45 = 65 + 15 = 80 mmHg.\nB: 45 is the pulse pressure, SP minus DP.\nC: 65 is the diastolic pressure alone.\nD: 93 is the MAP for a BP of 120/80.\nE: 87.5 is the simple average of systolic and diastolic, the student's error.\nRed herring: The student's simple average and the textbook value of 93 are traps.\nTakeaway: MAP = CO × TPR.", "l": ["W5 9.3"]}, {"c": "Dehydration response", "p": "Jake, 30, runs a 30 km trail race on a hot day and drinks little water. Afterward he is thirsty and dizzy. He has passed only a small amount of dark urine.\n\nHe has no kidney disease. He takes no medications. His friend gave him a sports drink at the finish. He had a coffee and a beer the night before.\n\nThe team describes his body's responses as osmolality rises and blood volume falls.\n\nHe ran with a pack holding a 500 mL bottle, which he emptied in the first hour. The temperature was 31°C. He has had no vomiting or diarrhea. He is alert and walking. His race partner, who drank at every station, feels fine.\n\nA medical student at the finish line explains that several mechanisms kick in, in a set order, as his body tries to correct the problem.\n\nVitals: BP 102/68, HR 108.\nExam: Dry mouth. Normal mental status.\n\nSerum Na+: 148 mmol/L (high)\nUrine: concentrated\n\nWhich response helps restore his osmolality first?", "o": ["The kidneys increase urine output to remove extra sodium", "Increased ECF K+ suppresses renin release from the kidney", "Hypothalamic osmoreceptors increase activity and ADH is released", "Atrial stretch receptors release ANP to inhibit the RAAS", "The parasympathetic system raises his heart rate and output"], "a": 2, "e": "Correct: C. The first step in dehydration is to restore osmolality. The hypothalamus increases osmoreceptor activity, decreases stretch receptor activity and releases ADH.\nA: Kidneys decrease urine output to conserve fluid.\nB: Increased ECF K+ activates RAAS, not suppresses it.\nD: ANP is released when atria stretch, which happens with volume excess.\nE: The PNS lowers heart rate.\nRed herring: The sports drink and the coffee are distractors. Rising Na+ triggers osmoreceptors and ADH.\nTakeaway: Plasma osmolality takes priority over regulation of ECF volume.", "l": ["W5 9.4", "W5 9.3"]}, {"c": "Cell adaptation", "p": "Mr. Gary Lund, 58, has had heartburn most days for 15 years. He takes antacids from the drugstore but has never seen a doctor about it. He now has trouble swallowing dry food.\n\nHe smokes a pack a day and drinks four beers most nights. His brother had a stomach ulcer. He is overweight.\n\nEndoscopy shows salmon-coloured tissue extending up from the stomach into the lower esophagus. The biopsy shows that the normal squamous lining of the lower esophagus has been replaced by a different specialized cell type. There is no invasion.\n\nHe has no weight loss, no vomiting and no black stools. He takes no prescription medications. He sleeps propped up on two pillows because the burning wakes him at night. He eats late meals and often lies down right after dinner.\n\nVitals: BP 136/84, HR 76, BMI 32.\nExam: Normal abdomen.\n\nWhich cellular adaptation has occurred?", "o": ["Hypertrophy", "Necrosis", "Atrophy", "Hyperplasia", "Metaplasia"], "a": 4, "e": "Correct: E. Metaplasia is a change from one type of specialized cell to another, as in Barrett's esophagus.\nA: Hypertrophy is an increase in cell size.\nB: Necrosis is cell death, not an adaptation.\nC: Atrophy is a reduction in cell size or number.\nD: Hyperplasia is an increase in cell number.\nRed herring: His brother's ulcer and trouble swallowing tempt a destructive process. The biopsy shows a change in cell type.\nTakeaway: Adaptation is a reversible change in size, number, phenotype, activity or function.", "l": ["W5 9.9", "W5 9.8"]}, {"c": "Cell death", "p": "A 64-year-old man has a heart attack after a coronary artery blocks. A biopsy of the damaged heart muscle shows cells with burst membranes. Their contents have leaked out, and the area is filled with neutrophils and inflamed tissue.\n\nHis team compares this with the normal turnover of cells in his gut lining, where cells die quietly and fragments are eaten before they leak. He had a fever after the heart attack. His wife wonders if the fever means infection.\n\nHe smoked for 40 years and has high cholesterol. He reached the hospital six hours after the pain began. His ECG showed changes in the front of the heart. His symptoms have settled since a stent was placed.\n\nVitals: T 37.9°C, HR 90, BP 118/72.\nExam: Normal heart sounds. Clear lungs.\n\nTroponin: elevated\nWBC: mildly elevated\n\nWhich form of cell death occurred in his heart muscle?", "o": ["Metaplasia", "Atrophy", "Apoptosis", "Necrosis", "Regeneration"], "a": 3, "e": "Correct: D. Necrosis is pathologic, with loss of membrane integrity, leakage of contents, enzymatic digestion and inflammation in surrounding tissue.\nA: Metaplasia is a change in cell type.\nB: Atrophy is a reduction in cell size or number.\nC: Apoptosis is controlled, with fragments devoured before leaking and no inflammation, as in the gut lining.\nE: Cardiac myocytes cannot regenerate and heal by scarring.\nRed herring: The gut comparison tempts apoptosis, and the fever tempts infection. Membrane rupture with inflammation is necrosis.\nTakeaway: Hypoxia is a cause of cell injury.", "l": ["W5 9.8"]}, {"c": "Regeneration and repair", "p": "Two patients are seen in the same week. Ms. Kaur, 35, scraped the skin off her forearm in a bike fall. Mr. Liu, 66, had a heart attack two months ago.\n\nMs. Kaur's wound healed in 10 days with normal-looking skin. Mr. Liu's echocardiogram shows a thin, non-contracting area of heart wall.\n\nMs. Kaur has diabetes, and her doctor worried her skin would heal poorly. Mr. Liu's son asks if his heart will grow back. A student suggests both tissues heal the same way given enough time.\n\nMs. Kaur's sugars are well controlled and she kept the wound clean. Mr. Liu takes his medications and walks daily. His ejection fraction is reduced. Both patients ask the same question: will my tissue go back to normal?\n\nVitals: Both stable.\nExam: Ms. Kaur has healed skin. Mr. Liu has an S3 gallop.\n\nWhich statement best explains the different outcomes?", "o": ["Skin regenerates from labile cells, while cardiac myocytes are permanent cells that heal by scarring", "Diabetes prevents regeneration, so her healing reflects good luck rather than biology", "Both tissues regenerate fully given enough time, so his heart wall will recover by a year", "Skin always heals by scarring, while cardiac muscle regenerates from tissue stem cells", "Cardiac myocytes are labile cells that regenerate, but his blood supply was too poor"], "a": 0, "e": "Correct: A. Regeneration occurs constantly in epithelia of skin and restores normal function. Permanent cells such as cardiac myocytes cannot regenerate and always heal by scarring.\nB: Diabetes influences repair but did not stop her healing.\nC: Permanent cells never regenerate.\nD: Mild skin injury regenerates.\nE: Cardiac myocytes are permanent cells.\nRed herring: Her diabetes tempts poor healing, and the son's hope tempts regeneration. The cell type decides the outcome.\nTakeaway: Permanent cells: cardiac myocytes, neurons, skeletal muscle cells, RBCs.", "l": ["W5 9.11", "W5 9.12"]}, {"c": "Referred pain", "p": "Ms. Grace Kim, 23, comes to the emergency department with pain that started around her belly button 12 hours ago. It is dull, achy and hard to pin down. She has lost her appetite.\n\nShe had a urinary tract infection last month. Her period ended a week ago. Her roommate had food poisoning yesterday after eating at the same restaurant.\n\nA student asks why the early pain is felt around the umbilicus rather than over the organ. The resident explains how the brain reads visceral afferent signals.\n\nShe has had no vomiting, diarrhea or urinary burning. She is sexually active and uses condoms. Her pregnancy test is negative. She walks slowly and holds her belly when she moves. Six hours after arrival the pain has moved and become sharp in the right lower abdomen.\n\nVitals: T 37.8°C, HR 98, BP 118/74.\nExam: Mild tenderness around the umbilicus. Normal urinalysis.\n\nWhich explanation fits the early pain?", "o": ["Parasympathetic fibres from S2-4 carry the organ's pain to the skin of the umbilicus", "The brain misreads visceral afferent pain as body wall pain at the same spinal levels", "Somatic afferents from the inflamed organ send precise pain signals to the umbilicus", "Visceral pain is well localized, so the organ must sit directly behind the umbilicus", "The pain comes from direct irritation of the skin and muscle of the abdominal wall"], "a": 1, "e": "Correct: B. Referred pain occurs because the brain is used to receiving general sensory information from the body wall, so it misinterprets visceral afferent pain as body wall pain at those spinal levels. It is diffuse and achy.\nA: Visceral pain above the pelvic pain line follows sympathetic fibres to T1-L3.\nC: Somatic afferents carry body wall sensation, not visceral pain.\nD: Visceral pain is diffuse and non-specific.\nE: The skin is not irritated.\nRed herring: The recent UTI and her roommate's food poisoning are distractors. The diffuse umbilical pain is referred visceral pain.\nTakeaway: Below the pelvic pain line, pain follows parasympathetics to S2-4.", "l": ["W5 9.5", "W5 9.7"]}, {"c": "Screening bias", "p": "A new screening program for a cancer reports that screened patients live an average of 7 years after diagnosis. Unscreened patients live 4 years after diagnosis.\n\nA reviewer notes that the age at death is the same in both groups. Screening simply found the cancer 3 years earlier, in its asymptomatic phase. The program director wants to claim that screening extends life.\n\nA second reviewer raises a different concern: screening tends to pick up slow-growing cancers, while fast-growing ones appear between screens with symptoms. The program also costs $300 per person.\n\nThe program screened 50,000 people over 10 years. Both groups were similar in age and sex. The director plans to present the survival figure to the health ministry next month. A third reviewer notes that disease-specific mortality is the same in both groups.\n\nWhich bias does the first reviewer describe?", "o": ["Length bias", "Selection of fast-growing cases", "Lead-time bias", "Publication bias", "Confounding"], "a": 2, "e": "Correct: C. Lead-time bias occurs when screening detects disease earlier than clinical appearance, and the asymptomatic time lag is counted as survival. Age at death is unchanged.\nA: Length bias overestimates survival because screening finds slow-progressing cases. That is the second reviewer's concern.\nB: Screening finds slow-growing cases, not fast-growing ones.\nD: Publication bias concerns which studies get published.\nE: Confounding involves an extra variable distorting a relationship.\nRed herring: The second reviewer's concern is length bias, which tempts B. The first reviewer's point is earlier detection with no change in death.\nTakeaway: Benefits of screening are judged by reduction in disease-specific mortality.", "l": ["W5 6.4", "W5 8.2"]}, {"c": "Choosing Wisely", "p": "Ms. Helen Park, 38, has no symptoms and comes for a periodic health encounter. She read online that she should have a full body scan and a blood panel including tumour markers every year. Her friend found a cyst on a scan that needed three more tests before it was called harmless.\n\nShe has no family history of cancer. She is healthy, exercises and does not smoke. She is up to date on cervical screening.\n\nShe asks why her doctor will not order the panel. The doctor explains the harms of overuse.\n\nShe works as a lawyer and is willing to pay privately. Her husband had a full body scan last year that found a small spot on his kidney. He needed two CT scans and a biopsy before it was called harmless. He missed a week of work and worried the whole time.\n\nVitals: BP 112/70, BMI 22.\nExam: Normal.\n\nWhich statement best explains the harm of unnecessary testing for her?", "o": ["Tests that patients request are appropriate, so the harm is to the doctor-patient bond", "Unnecessary tests never change management, so the only downside is the time they take", "It leads to unnecessary procedures and treatment that cause harm, and adds cost to the system", "More tests always improve outcomes, so the main barrier is the cost to the health system", "Only underutilization of tests causes harm, so the concern is missing a hidden cancer"], "a": 2, "e": "Correct: C. Inappropriate utilization of tests causes unnecessary medical procedures and treatment, which lead to inappropriate care or patient harm, and increases cost to the health care system. Her friend's cyst workup shows this.\nA: Patient pressure, Dr. Google and the idea that more is better drive overuse.\nB: Unnecessary tests trigger more testing and procedures, which causes harm.\nD: More is not always better.\nE: Appropriate use balances under- and overutilization.\nRed herring: Her friend's harmless cyst tempts the idea that tests are harmless. The three extra tests show the downstream harm.\nTakeaway: Choosing Wisely has 348 evidence-based recommendations.", "l": ["W5 6.8", "W5 6.7"]}, {"c": "Health equity", "p": "A city clinic serves two neighbourhoods. One is wealthy. The other has many families on social assistance who work shift jobs and lack cars.\n\nScreening rates for colon cancer are much lower in the poorer neighbourhood. The clinic considers two plans. Plan A gives every patient the same mailed screening kit and reminder letter. Plan B adds evening hours, a bus voucher and phone outreach in several languages for the poorer neighbourhood only.\n\nA board member says Plan B is unfair because it treats people differently.\n\nThe clinic has a fixed budget for the year. The poorer neighbourhood also has more people who speak languages other than English. A nurse notes that many patients there miss mailed letters because they move often. The clinic director wants a plan that narrows the gap in screening rates.\n\nThe board must choose one plan by the end of the month.\n\nWhich concept justifies Plan B?", "o": ["Vertical equity", "Horizontal equity", "Equality of treatment", "The prevention paradox", "Length bias"], "a": 0, "e": "Correct: A. Vertical equity means unequal treatment for those who are unequal in relevant respects. The poorer neighbourhood faces barriers that justify extra support.\nB: Horizontal equity means equal treatment of equals, which is Plan A.\nC: Equal treatment for everyone ignores unequal barriers.\nD: The prevention paradox concerns population prevention benefits.\nE: Length bias concerns screening survival estimates.\nRed herring: The board member's fairness argument tempts horizontal equity.\nTakeaway: The poorest fifth use cancer screening less and have more avoidable deaths.", "l": ["W5 4.1", "W5 4.3"]}, {"c": "Lab performance", "p": "During a quality check, a hospital lab runs the same control sample 10 times on a new analyzer. All results are close together, but every result is 20% above the true value. The supervisor says the analyzer is working well because the results agree.\n\nWhich statement is correct?", "o": ["The results are accurate but not precise", "The results are both accurate and precise", "The results are precise but not accurate", "The results are neither precise nor accurate"], "a": 2, "e": "Correct: C. Precision is how close data are to each other. Accuracy is how well data match the true value. Tight but biased results are precise and inaccurate.\nA: They do not match the true value, so they are not accurate.\nB: They are 20% off, so they are not accurate.\nD: They agree closely, so they are precise.\nRed herring: The supervisor's comment about agreement tempts calling them accurate.", "l": ["W5 7.1"]}, {"c": "BP categories", "p": "At a periodic health encounter, a 41-year-old woman has a blood pressure of 134/86 on three readings taken five minutes apart. She feels well and her father had a stroke at 70.\n\nWhich risk category does her blood pressure fall in?", "o": ["Medium risk", "Low risk", "Normal for her age", "High risk"], "a": 0, "e": "Correct: A. Medium risk is 121-139/80-89. Her reading of 134/86 falls in that band.\nB: Low risk is 120/80.\nC: The notes give risk bands, not age-specific normals.\nD: High risk is 140 or more over 90.\nRed herring: Her father's stroke tempts the high-risk band.", "l": ["W5 2.1"]}, {"c": "Smoking cessation", "p": "A 50-year-old smoker tells you he wants to quit. You have asked about his tobacco use and advised him to quit. He says he is ready to try in two weeks.\n\nWhich step comes next in the approach to smoking?", "o": ["Arrange follow-up care in a month", "Advise him again to stop smoking", "Ask again about his tobacco use", "Assist with the quit attempt"], "a": 3, "e": "Correct: D. The sequence is ask, advise, assess readiness, assist with the quit attempt, then arrange follow-up. He is ready, so assist comes next.\nA: Arrange follow-up comes after assisting.\nB: Advise was already done.\nC: Ask was already done.\nRed herring: Follow-up sounds like the natural next step after a plan, which tempts C.", "l": ["W5 11.2"]}, {"c": "Mental disorder", "p": "A 45-year-old woman cries daily for three weeks after her father's death from cancer. She returns to work, sleeps and eats normally, and enjoys time with her children. Her sister wants her treated for depression.\n\nWhat best describes her state?", "o": ["An expectable response to a common loss, not a mental disorder", "Generalized anxiety disorder, since she is upset most days", "A mental disorder, since any symptom past 2 weeks qualifies", "Major depressive disorder, since her crying lasts beyond 2 weeks"], "a": 0, "e": "Correct: A. An expectable or culturally approved response to a common stressor or loss is not a mental disorder. Her function is preserved.\nB: She has no excess worry.\nC: Duration matters, but so does interference with function.\nD: She keeps her function and interest, so criteria are not met.\nRed herring: The 3-week duration tempts depression.", "l": ["W5 3.1"]}, {"c": "Anxiety", "p": "A 33-year-old accountant has worried excessively about work, money and her health for 8 months, and has trouble shutting off her thoughts at night. She has muscle tension and palpitations, and her work is suffering. Her GAD7 score is 13.\n\nHow should her GAD7 score be read?", "o": ["Minimal anxiety, no action needed now", "Severe anxiety, urgent psychiatric referral", "Mild anxiety, repeat at follow-up only", "Moderate anxiety, further evaluation recommended"], "a": 3, "e": "Correct: D. A GAD7 of 11 to 15 is moderate anxiety, and further evaluation is recommended.\nA: Minimal is 0 to 5.\nB: Severe is 16 to 21.\nC: Mild is 6 to 10.\nRed herring: Her palpitations and impaired work tempt severe.", "l": ["W5 3.1", "W5 3.2"]}, {"c": "Drug screening", "p": "At a campus clinic visit for a sprained wrist, a 22-year-old university student completes the DAST-10 about his non-alcohol drug use over the last 12 months. He answers yes to 4 questions. He says his use is only social.\n\nWhich response fits his score?", "o": ["Intensive assessment and referral", "Encouragement and education", "Feedback and advice", "Feedback and counselling"], "a": 3, "e": "Correct: D. A DAST-10 of 3 to 5 is a moderate level of problems, managed with feedback and counselling.\nA: 6 to 8 is substantial, with intensive assessment and referral.\nB: 0 means no problems, with encouragement and education.\nC: 1 to 2 is a low level, with feedback and advice.\nRed herring: His claim of only social use tempts a lower band.", "l": ["W5 3.2"]}, {"c": "Inflammation", "p": "A splinter in a carpenter's thumb causes redness, warmth, pain and swelling. White cells leave the vessels and attack bacteria. Later the reaction is controlled and switched off.\n\nWhich of the 5 Rs describes the reaction being controlled and terminated?", "o": ["Resolution", "Regulation", "Recruitment", "Removal"], "a": 1, "e": "Correct: B. Regulation is when the reaction is controlled and terminated.\nA: Resolution is when damaged tissue is repaired.\nC: Recruitment brings leukocytes from the circulation.\nD: Removal is when leukocytes destroy the offending agent.\nRed herring: Resolution sounds like an ending, which tempts B.", "l": ["W5 9.10"]}, {"c": "Atherosclerosis", "p": "A pathologist describes an early artery lesion in a smoker with high cholesterol. Monocytes have stuck to the endothelium and moved into the intima. A student asks what these cells become.\n\nWhat do the monocytes become in the vessel wall?", "o": ["Macrophages and foam cells", "Activated platelets on the surface", "Recruited T-cells in the plaque", "Proliferating smooth muscle cells"], "a": 0, "e": "Correct: A. Monocytes adhere to the endothelium, migrate into the intima and transform into macrophages and foam cells.\nB: Platelets adhere to the endothelium but do not come from monocytes.\nC: T-cells are recruited later.\nD: Smooth muscle cells are recruited and proliferate separately.\nRed herring: Smooth muscle proliferation is another step in the sequence.", "l": ["W5 9.8", "W5 9.14"]}, {"c": "Autonomic nervous system", "p": "In anatomy lab, a student traces sympathetic fibres from the spinal cord to the abdominal organs. She expects them to synapse in the sympathetic chain like other sympathetic fibres.\n\nWhere do the presynaptic fibres to abdominopelvic viscera synapse?", "o": ["In the dorsal root ganglion, beside the cell bodies of the sensory neurons", "In the sympathetic chain at the same spinal level, then out through the grey ramus", "In ganglia close to the target organ, after travelling with the vagus nerve", "In a ganglion outside the sympathetic chain, after passing through it without synapsing"], "a": 3, "e": "Correct: D. Abdominopelvic presynaptic fibres pass through the chain with no synapse, travel in splanchnic nerves (T5-L2/3) and synapse in a ganglion outside the chain.\nA: The DRG holds sensory cell bodies.\nB: Trunk fibres synapse in the chain at the same level, not abdominopelvic ones.\nC: Vagal fibres are parasympathetic.\nRed herring: The usual chain synapse tempts B.", "l": ["W5 9.7"]}, {"c": "Lymphatics", "p": "A 60-year-old woman has swelling of her right arm, right side of her face and right chest after surgery and radiation to her right neck. Her left side and both legs are normal. A student suspects the thoracic duct.\n\nWhich lymphatic vessel is most likely blocked?", "o": ["The left subclavian vein", "The right lymphatic duct", "The thoracic duct", "The cisterna chyli"], "a": 1, "e": "Correct: B. The right lymphatic duct drains the right upper quadrant: right head, neck, thorax and upper limb.\nA: The left subclavian vein receives the thoracic duct.\nC: The thoracic duct drains three quarters of the body, including the legs and left side.\nD: The cisterna chyli drains the lower body.\nRed herring: The thoracic duct is the best-known vessel, which tempts B.", "l": ["W5 9.1"]}, {"c": "Appraisal tools", "p": "A team running a systematic review wants to rate the quality of the published diagnostic accuracy studies they found. They plan to judge patient selection, the index test, the reference standard, and flow and timing.\n\nWhich tool fits their task?", "o": ["QUADAS-2", "STARD", "AGREE II", "PICO"], "a": 0, "e": "Correct: A. QUADAS-2 assesses previously published studies in systematic reviews across patient selection, index test, reference standard, and flow and timing.\nB: STARD is a 30-item reporting checklist for authors.\nC: AGREE II appraises practice guidelines.\nD: PICO frames a clinical question.\nRed herring: STARD is also about diagnostic accuracy, which tempts B.", "l": ["W5 7.4"]}, {"c": "Stem cells", "p": "Cells in the inner cell mass of a blastocyst give rise to any cell type in the body. A student compares them with stem cells in adult skin, which make only skin cells.\n\nWhat term describes the blastocyst cells?", "o": ["Totipotent embryonic stem cells", "Tissue stem cells of the epidermis", "Labile cells that divide continuously", "Permanent cells that never divide"], "a": 0, "e": "Correct: A. Embryonic stem cells are totipotent and present in the inner cell mass of the blastocyst.\nB: Tissue stem cells only generate cells of their own tissue.\nC: Labile cells divide continuously but are not totipotent.\nD: Permanent cells cannot divide.\nRed herring: The skin comparison describes tissue stem cells.", "l": ["W5 9.8"]}];
+const OBJECTIVES = {"W5 2.1": "List risk factors for each of the following: common, life threatening and treatable health conditions using a framework", "W5 2.3": "Identify clues and findings in a screening well adult history (including mental health) & physical examination to identify risk factors for age and gender-specific conditions", "W5 3.1": "Identify stressors and differentiate situational stress from a true anxiety disorder", "W5 3.2": "Build an approach to evaluating patients for depression, anxiety and alcohol and substance use using published mental health screening templates", "W5 4.1": "Understand the concepts of inequality and inequity, and the relationship between social determinants and lifetime health experiences", "W5 4.3": "Recognize the role of health system in exacerbating or mitigating health inequities, and the role of health care policy to address these barriers", "W5 6.3": "Define a screening test", "W5 6.4": "Outline the principles of a screening test", "W5 6.5": "List the common screening tests for adult age groups (20-55 years)", "W5 6.7": "Apply Choosing Wisely principles to reduce inappropriate test utilization & unnecessary testing", "W5 6.8": "Review what effects unnecessary testing and treatment may have on patients and health care", "W5 7.1": "Define screening lab test performance parameters (e.g. accuracy, precision, predictive value, sensitivity, specificity)", "W5 7.2.1": "Describe how reference intervals are determined taking into account age, gender and population-based parameters", "W5 7.2.3": "Discuss limitations of reference intervals", "W5 7.3": "Explain the impact of pre-analytical, analytical and post-analytical factors affecting the integrity of lab test results, including collection and transport and the proper pre- analytical process to reduce errors", "W5 7.4": "Develop an approach to investigations using a template, including consideration of test error", "W5 8.1": "Build a screening plan for an adult in the age groups (20-55 years)", "W5 8.2": "Explain the concepts of population health and economic value-for-money pertaining to population -based screening", "W5 9.1": "Describe the integration between cardiovascular and all other body systems", "W5 9.2": "Explain the basic mechanisms of neuronal and endocrine regulation of cardiovascular and renal systems", "W5 9.3": "Explain the basic mechanisms of body fluid & blood pressure regulation", "W5 9.4": "Describe how the cardiovascular system and renal system work to maintain homeostasis", "W5 9.5": "Discuss the importance of understanding referred pain and outline the general pathway of visceral afferents", "W5 9.7": "Describe the general organization and pathways of the somatic and autonomic nervous system", "W5 9.8": "Describe the different mechanisms of short- and long-term cellular responses to injury, potential end-organ effects and mechanisms of repair", "W5 9.9": "Identify the appropriate adaptive response to cellular stress / injury", "W5 9.10": "Outline basic components of the inflammatory response and explain clinical manifestations of localized inflammation", "W5 9.11": "Explain the difference between regeneration and repair", "W5 9.12": "Contrast regeneration and repair", "W5 9.14": "Explain common clinical findings associated with risk factors and their complications", "W5 11.1": "Propose primary and secondary prevention interventions for patients with risk factors, with emphasis on lifestyle modification", "W5 11.2": "Outline strategies to promote healthy behaviours of patients including health promotion, disease prevention and health surveillance"};
+const L = "ABCDE";
+const N = QUESTIONS.length;
+let cur = 0, showResults = false;
+let ans = new Array(N).fill(null);           // current pick per question
+let tries = QUESTIONS.map(()=>[]);           // every locked attempt: {pick, ok, at}
+let strikes = QUESTIONS.map(()=>[]);         // struck option indexes for the open attempt
+let history = [], db = null, uid = null, writing = false, dirty = false;
+const MAP=document.getElementById("map"); if(MAP && QUESTIONS.length<=60) MAP.open=true;
+const LS_KEY = "differential-week-5-bank";
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+
+function score(){ return ans.reduce((n,a,i)=>n+(a!==null&&a===QUESTIONS[i].a?1:0),0); }
+function answered(){ return ans.filter(a=>a!==null).length; }
+function firstTryScore(){ return tries.reduce((n,t)=>n+(t.length&&t[0].ok?1:0),0); }
+function firstTryCount(){ return tries.filter(t=>t.length).length; }
+
+function renderHeader(){
+  const bf=$("#barfill"); if(bf) bf.style.width=(100*answered()/N)+"%";
+  $("#stats").innerHTML = `<span>Question <b>${showResults?"–":cur+1}</b> of <b>${N}</b></span><span>Answered <b>${answered()}</b></span><span>Score <b>${score()} / ${answered()}</b></span>`;
+  $("#ticks").innerHTML = QUESTIONS.map((q,i)=>{
+    const st = ans[i]===null?"":(ans[i]===q.a?"ok":"bad");
+    const redo = tries[i].length>1 || (ans[i]===null && tries[i].length>0);
+    return `<button class="tick ${st} ${redo?"redo":""} ${(!showResults&&i===cur)?"cur":""}" data-i="${i}" aria-label="Question ${i+1}"></button>`;
+  }).join("");
+  document.querySelectorAll(".tick").forEach(b=>b.onclick=()=>{cur=+b.dataset.i;showResults=false;render();});
+}
+
+function triesLine(i, includeCurrent){
+  const t = includeCurrent ? tries[i] : tries[i];
+  if(!t.length) return "";
+  const parts = t.map((x,k)=>`<span class="${x.ok?"ok":"bad"}">${k+1}: ${L[x.pick]} ${x.ok?"correct":"wrong"}</span>`).join(" · ");
+  return `<div class="tries">Attempts ${parts}</div>`;
+}
+
+function fmtLine(t){
+  let m;
+  if((m=t.match(/^Correct:\s*([A-E])\.?\s*(.*)$/)) || (m=t.match(/^([A-E]) is correct\.?\s*(.*)$/)))
+    return `<p class="why"><span class="lk ok">${m[1]}</span><span>${esc(m[2])}</span></p>`;
+  if((m=t.match(/^([A-E]):\s*(.*)$/)))
+    return `<p class="alt"><span class="lk">${m[1]}</span><span>${esc(m[2])}</span></p>`;
+  if((m=t.match(/^(Takeaway|High yield|High-yield|Key point|Clues):\s*(.*)$/i)))
+    return `<p class="take"><b>${esc(m[1])}.</b> ${esc(m[2])}</p>`;
+  return `<p>${esc(t)}</p>`;
+}
+
+function renderQ(){
+  const q = QUESTIONS[cur], a = ans[cur], done = a!==null, st = strikes[cur];
+  const opts = q.o.map((o,i)=>{
+    let c = "";
+    if(done){ if(i===q.a) c="right"; else if(i===a) c="wrong"; }
+    const struck = !done && st.includes(i);
+    const strikeBtn = done ? "" : `<button class="strike" data-s="${i}" aria-pressed="${struck}" aria-label="${struck?"Restore":"Strike out"} option ${L[i]}" title="${struck?"Restore":"Strike out"} option">${struck?"↺":"✕"}</button>`;
+    return `<div class="optrow ${struck?"struck":""}"><button class="opt ${c}" data-i="${i}" ${done?"disabled":""}><span class="k">${L[i]}</span><span>${esc(o)}</span></button>${strikeBtn}</div>`;
+  }).join("");
+  let fb = "";
+  if(done){
+    const ok = a===q.a;
+    const lines = q.e.split("\n").map(fmtLine).join("");
+    const objs = q.l.map(id=>`<div class="obj"><b>Objective ${esc(id)}</b> ${esc(OBJECTIVES[id]||"")}</div>`).join("");
+    fb = `<div class="fb" role="status"><div class="verdict ${ok?"ok":"bad"}">${ok?"Correct.":"Incorrect. The answer is "+L[q.a]+"."}</div>${lines}${objs}${triesLine(cur)}<div class="fbtools"><button class="btn ghost" id="redo">Reset and redo this question</button></div></div>`;
+  }
+  const pre = (!done && tries[cur].length) ? `<div class="hint">Redo. Your earlier attempts are saved.</div>${triesLine(cur)}` : (!done ? `<div class="hint">Tap ✕ to strike out an option. Right-click works too.</div>` : "");
+  const last = cur===N-1;
+  $("#main").innerHTML = `<article class="card">
+    <div class="chead"><span class="tag">${esc(q.c)}</span><span class="chead-r">${ankiButton(cur)}<span class="qn">${cur+1} of ${N}</span></span></div>
+    <p class="stem">${esc(q.p)}</p>
+    ${pre}
+    <div class="opts">${opts}</div>
+    <div class="offrow">${offButton(cur)}</div>${fb}
+    <div class="nav"><button class="btn ghost" id="prev" ${cur===0?"disabled":""}>Previous</button>
+    <button class="btn" id="next" ${done?"":"disabled"}>${last?"See results":"Next"}</button></div>
+  </article>`;
+  document.querySelectorAll(".opt").forEach(b=>{
+    b.onclick=()=>{ const p=+b.dataset.i; ans[cur]=p; tries[cur].push({pick:p, ok:p===q.a, at:new Date().toISOString()}); tries[cur]=tries[cur].slice(-10); strikes[cur]=[]; render(false); persist(); };
+    b.oncontextmenu=(e)=>{ if(done) return; e.preventDefault(); toggleStrike(+b.dataset.i); };
+  });
+  document.querySelectorAll(".strike").forEach(b=>b.onclick=()=>toggleStrike(+b.dataset.s));
+  const ab=$("#anki"); if(ab) ab.onclick=()=>ankiToggle(cur);
+  const ob=$("#off"); if(ob) ob.onclick=()=>offToggle(cur);
+  const r=$("#redo"); if(r) r.onclick=()=>{ ans[cur]=null; strikes[cur]=[]; render(false); persist(); };
+  $("#prev").onclick=()=>{cur--;render();};
+  $("#next").onclick=()=>{ if(last){showResults=true;} else cur++; render(); };
+}
+
+function toggleStrike(i){
+  const s = strikes[cur], k = s.indexOf(i);
+  if(k<0) s.push(i); else s.splice(k,1);
+  render(false); persist();
+}
+
+function renderResults(){
+  const s = score(), pct = Math.round(100*s/N);
+  const cats = {};
+  QUESTIONS.forEach((q,i)=>{ cats[q.c]=cats[q.c]||[0,0]; cats[q.c][1]++; if(ans[i]===q.a) cats[q.c][0]++; });
+  const rows = Object.entries(cats).map(([c,[r,t]])=>`<tr><td>${esc(c)}<span class="meter"><i style="width:${Math.round(100*r/t)}%"></i></span></td><td>${r} / ${t}</td></tr>`).join("");
+  const missed = {};
+  QUESTIONS.forEach((q,i)=>{ const wrongFirst = tries[i].length && !tries[i][0].ok; if(ans[i]!==q.a || wrongFirst) q.l.forEach(id=>{ const w=id.split(" ")[0]; missed[w]=missed[w]||new Set(); missed[w].add(id); }); });
+  const weeks = Object.keys(missed).sort((x,y)=>parseInt(x.slice(1))-parseInt(y.slice(1)));
+  const missHtml = weeks.length ? weeks.map(w=>`<h3>Week ${w.slice(1)}</h3><ul class="miss">${[...missed[w]].map(id=>`<li><code>${esc(id)}</code>${esc(OBJECTIVES[id]||"")}</li>`).join("")}</ul>`).join("") : "<p>No missed objectives.</p>";
+  const redone = tries.filter(t=>t.length>1).length;
+  const un = N - answered();
+  $("#main").innerHTML = `<article class="card">
+    <div class="chead"><span class="tag">Results</span><span>${un?un+" unanswered":"Complete"}</span></div>
+    <div><div class="big">${s} / ${N}</div><div class="stats"><span><b>${pct}%</b> correct now</span><span>First try <b>${firstTryScore()} / ${firstTryCount()}</b></span><span>Redone <b>${redone}</b></span></div></div>
+    <table><thead><tr><th>Topic</th><th>Score</th></tr></thead><tbody>${rows}</tbody></table>
+    ${ankiMissedRow()}<h2>Objectives to review</h2><p class="hint">Includes questions you missed on the first try, even if a redo got them right.</p>${missHtml}${history.length?`<h2>Past attempts</h2><table><thead><tr><th>Date</th><th>Score</th></tr></thead><tbody>${history.slice().reverse().map(h=>`<tr><td>${new Date(h.date).toLocaleDateString()}</td><td>${h.score} / ${h.total}</td></tr>`).join("")}</tbody></table>`:""}
+    <div class="nav"><button class="btn ghost" id="back">Back to questions</button><button class="btn" id="restart">Restart all</button></div>
+  </article>`;
+  $("#back").onclick=()=>{showResults=false;render();};
+  const am=$("#ankimissed"); if(am) am.onclick=()=>{ ankiAdd(missedIdx()); renderResults(); };
+  $("#restart").onclick=resetAll;
+}
+/* Clear every answer, redo and strike-out. The attempt is kept in Past attempts. Flags are not touched. */
+function resetAll(){
+  if(answered() || tries.some(t=>t.length)){
+    history.push({date:new Date().toISOString(), score:score(), answered:answered(), total:N, firstTry:firstTryScore(),
+      missed:QUESTIONS.map((q,i)=>ans[i]!==null&&ans[i]!==q.a?"q"+(i+1):null).filter(Boolean)});
+    history=history.slice(-20);
+  }
+  ans.fill(null); tries=QUESTIONS.map(()=>[]); strikes=QUESTIONS.map(()=>[]); cur=0; showResults=false; render(); persist();
+}
+/* Header button: first tap arms it, second tap within 4 seconds resets. No browser dialog. */
+(function(){
+  const b=document.getElementById("resetall"); let timer=null;
+  const disarm=()=>{ b.classList.remove("armed"); b.textContent="Reset all answers"; clearTimeout(timer); timer=null; };
+  b.onclick=()=>{
+    if(!b.classList.contains("armed")){ b.classList.add("armed"); b.textContent="Tap again to reset"; timer=setTimeout(disarm,4000); return; }
+    disarm(); resetAll(); setSave("All answers cleared. Your score is saved in Past attempts.","ok");
+  };
+})();
+
+function setSave(text, cls){ const el=$("#save"); if(el){ el.textContent=text; el.className="save "+(cls||""); } }
+function bodyOf(){
+  const a = {};
+  QUESTIONS.forEach((q,i)=>{
+    if(ans[i]===null && !tries[i].length && !strikes[i].length) return;
+    a["q"+(i+1)] = {pick:ans[i], ok:ans[i]!==null && ans[i]===q.a, l:q.l, tries:tries[i], strikes:strikes[i]};
+  });
+  return {answers:a, history, total:N, answered:answered(), score:score(), firstTry:firstTryScore(), updatedAt:new Date().toISOString()};
+}
+function validPick(i,p){ return Number.isInteger(p) && p>=0 && p<QUESTIONS[i].o.length; }
+function applySaved(d){
+  if(!d || typeof d!=="object") return;
+  ans.fill(null); tries=QUESTIONS.map(()=>[]); strikes=QUESTIONS.map(()=>[]);
+  const a = d.answers || {};
+  for(const k in a){
+    const i = parseInt(k.slice(1),10)-1, row = a[k];
+    if(!(i>=0 && i<N) || !row || typeof row!=="object") continue;
+    if(validPick(i,row.pick)) ans[i]=row.pick;
+    if(Array.isArray(row.tries)) tries[i]=row.tries.filter(t=>t&&validPick(i,t.pick)).map(t=>({pick:t.pick, ok:t.pick===QUESTIONS[i].a, at:String(t.at||"")})).slice(-10);
+    else if(ans[i]!==null) tries[i]=[{pick:ans[i], ok:ans[i]===QUESTIONS[i].a, at:""}];
+    if(Array.isArray(row.strikes)) strikes[i]=row.strikes.filter(x=>validPick(i,x));
+  }
+  history = Array.isArray(d.history) ? d.history.slice(-20) : [];
+  const first = ans.findIndex(x=>x===null); cur = first<0 ? N-1 : first;
+}
+function lsLoad(){ try{ return JSON.parse(localStorage.getItem(LS_KEY)||"null"); }catch(e){ return null; } }
+function lsSave(){ try{ localStorage.setItem(LS_KEY, JSON.stringify(bodyOf())); }catch(e){} }
+async function persist(){
+  lsSave();
+  if(!db || !uid) return;
+  dirty = true; if(writing) return; writing = true;
+  while(dirty){
+    dirty = false;
+    setSave("Saving…");
+    try{ await db.doc("attempts/"+uid).set(bodyOf()); setSave("Progress saved to your account.","ok"); }
+    catch(e){
+      if(e && e.code==="invalid_argument"){ db=null; setSave("Progress saves in this browser only.","bad"); break; }
+      setSave("Could not save to your account. Progress saves in this browser.","bad");
+    }
+  }
+  writing = false;
+}
+async function connect(){
+  try{
+    if(!window.claude || !window.claude.use) return;
+    const [u, d] = await Promise.all([window.claude.use("user"), window.claude.use("db")]);
+    if(!u || !d) return;
+    const id = await u.id(); if(!id) return;
+    db = d; uid = id;
+    const snap = await db.doc("attempts/"+uid).get();
+    if(snap.exists){ applySaved(snap.data()); render(); setSave("Progress saved to your account.","ok"); }
+    else if(answered() || tries.some(t=>t.length)){ persist(); }
+    else setSave("Progress saves to your account.","ok");
+  }catch(e){ /* keep local-only mode */ }
+}
+
+/* Flagged: flagged questions live in one shared list ("differential-anki", the key predates the rename)
+   that the Flagged tab reads. Each card keeps a copy of its question, so the tab works without loading every quiz. */
+const SET = {"slug": "week-5-bank", "title": "Week 5 Question Bank", "b": 2, "href": "fom/block-2/question-bank/week-5-bank"};
+const ANKI_KEY = "differential-anki";
+function ankiAll(){ try{ const d=JSON.parse(localStorage.getItem(ANKI_KEY)||"null"); return d && Array.isArray(d.cards) ? d.cards : []; }catch(e){ return []; } }
+function ankiPut(cards){ try{ localStorage.setItem(ANKI_KEY, JSON.stringify({v:1, cards})); return true; }catch(e){ setSave("Could not flag. Browser storage is full or blocked.","bad"); return false; } }
+function ankiId(i){ return SET.slug+"#"+(i+1); }
+function ankiCard(i){
+  const q=QUESTIONS[i];
+  return {id:ankiId(i), slug:SET.slug, set:SET.title, b:SET.b, href:SET.href, n:i+1, c:q.c, p:q.p, o:q.o, a:q.a, e:q.e, l:q.l, obj:q.l.map(x=>OBJECTIVES[x]||"")};
+}
+function ankiHas(i, cards){ return (cards||ankiAll()).some(c=>c.id===ankiId(i)); }
+function ankiButton(i){ const s=ankiHas(i); return `<button class="ankibtn" id="anki" aria-pressed="${s}" title="${s?"Remove the flag":"Flag this question for review"}">${s?"Flagged":"Flag"}</button>`; }
+function ankiToggle(i){
+  let cards=ankiAll();
+  if(ankiHas(i,cards)) cards=cards.filter(c=>c.id!==ankiId(i));
+  else cards.push(Object.assign(ankiCard(i), {at:new Date().toISOString()}));
+  ankiPut(cards); render(false);
+}
+function ankiAdd(list){
+  const cards=ankiAll(), have=new Set(cards.map(c=>c.id)), at=new Date().toISOString();
+  list.forEach(i=>{ if(!have.has(ankiId(i))) cards.push(Object.assign(ankiCard(i), {at})); });
+  ankiPut(cards);
+}
+function missedIdx(){ return QUESTIONS.map((q,i)=>((ans[i]!==null && ans[i]!==q.a) || (tries[i].length && !tries[i][0].ok)) ? i : -1).filter(i=>i>=0); }
+function ankiMissedRow(){
+  const m=missedIdx(); if(!m.length) return "";
+  const cards=ankiAll(), left=m.filter(i=>!ankiHas(i,cards)).length;
+  return `<div class="ankirow">${left ? `<button class="btn ghost" id="ankimissed">Flag ${left} missed question${left===1?"":"s"} for review</button>` : `<span class="hint">All ${m.length} missed questions are flagged.</span>`}</div>`;
+}
+/* Keep saved copies current when a question is corrected, without touching review progress. */
+function ankiRefresh(){
+  const cards=ankiAll(); let changed=false;
+  cards.forEach(c=>{
+    if(c.slug!==SET.slug) return;
+    const i=c.n-1; if(!(i>=0 && i<N)) return;
+    const fresh=ankiCard(i);
+    for(const k of ["set","b","href","c","p","o","a","e","l","obj"]) if(JSON.stringify(c[k])!==JSON.stringify(fresh[k])){ c[k]=fresh[k]; changed=true; }
+  });
+  if(changed) ankiPut(cards);
+}
+addEventListener("storage", e=>{ if(e.key===ANKI_KEY || e.key===OFF_KEY) render(false); });
+
+/* Not in course content: questions you report land in "differential-offcontent".
+   The Flagged tab lists them with a Copy list button, so they can be sent in for removal. */
+const OFF_KEY = "differential-offcontent";
+function offAll(){ try{ const d=JSON.parse(localStorage.getItem(OFF_KEY)||"null"); return d && Array.isArray(d.items) ? d.items : []; }catch(e){ return []; } }
+function offHas(i){ return offAll().some(x=>x.id===ankiId(i)); }
+function offButton(i){ const s=offHas(i); return `<button class="offbtn" id="off" aria-pressed="${s}">${s?"Reported as not in course content. Undo":"Not in course content?"}</button>`; }
+function offToggle(i){
+  let items=offAll();
+  if(offHas(i)) items=items.filter(x=>x.id!==ankiId(i));
+  else { const q=QUESTIONS[i]; items.push({id:ankiId(i), slug:SET.slug, set:SET.title, b:SET.b, href:SET.href, n:i+1, c:q.c, p:q.p, key:q.o[q.a], at:new Date().toISOString()}); }
+  try{ localStorage.setItem(OFF_KEY, JSON.stringify({v:1, items})); }catch(e){ setSave("Could not save the report. Browser storage is full or blocked.","bad"); }
+  render(false);
+}
+
+function render(top=true){ renderHeader(); showResults?renderResults():renderQ(); if(top) window.scrollTo({top:0}); }
+applySaved(lsLoad());
+ankiRefresh();
+render();
+connect();
+</script>
+
+</body></html>

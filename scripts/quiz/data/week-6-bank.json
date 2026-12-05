@@ -1,0 +1,489 @@
+{
+ "title": "Week 6 Question Bank",
+ "context": "Foundations of Medicine, Block 2, Week 6",
+ "questions": [
+  {
+   "c": "Breast mass",
+   "p": "Chloe, 24, a graduate student, found a lump in her left breast in the shower two weeks ago. It does not hurt. She has not noticed it change in size with her period. She has no nipple discharge and no skin changes.\n\nShe has no personal history of breast disease. Her aunt had breast cancer at 62. She takes an oral contraceptive. She bumped her chest on a cupboard door a month ago and wonders if that caused it. She does not smoke and drinks socially.\n\nHer roommate had a breast abscess while breastfeeding last year, and Chloe is worried she has an infection. She has had no fever.\n\nVitals: T 36.7°C, HR 72, BP 112/70.\nExam: A 2 cm firm, smooth, rubbery, well-circumscribed mass in the upper outer quadrant of the left breast. It moves freely under the fingers. No skin dimpling, redness or warmth. No nipple changes. No axillary or neck nodes. The right breast is normal.\n\nUltrasound: solid, oval, well-circumscribed mass with smooth margins\n\nWhat is the most likely diagnosis?",
+   "o": [
+    "Fat necrosis from trauma",
+    "Fibroadenoma",
+    "Breast abscess",
+    "Fibrocystic change",
+    "Simple cyst"
+   ],
+   "a": 1,
+   "e": "Correct: B. A single firm, mobile, well-demarcated, well-circumscribed solid nodule in a young woman fits a fibroadenoma, a benign neoplasm of the breast.\nA: Fat necrosis falls under trauma in VITAMIN C&D, but her mass is a smooth, mobile solid nodule and the bump was minor.\nC: An abscess is a collection of pus with acute inflammation. She has no fever, redness or warmth.\nD: Fibrocystic change gives lumpy, nodular breasts with pain that varies through the cycle.\nE: A cyst is a fluid-filled sac that collapses when fluid is removed. Her mass is solid on ultrasound.\nRed herring: The cupboard injury tempts fat necrosis, her roommate's abscess tempts infection, and her aunt tempts cancer. A single smooth, mobile, solid mass in a young woman fits a fibroadenoma.\nTakeaway: Ultrasound is the first modality for a palpable lump in women under 30.",
+   "l": [
+    "W6 2.4",
+    "W6 2.3"
+   ]
+  },
+  {
+   "c": "Breast imaging",
+   "p": "Mrs. Diane Morrison, 46, has a 1.5 cm lump in her right breast that she found last week. She has no pain or nipple discharge. She had a normal screening mammogram at 45 through a private clinic.\n\nHer mother had breast cancer at 70. Her sister had a benign cyst drained last year. She has had two children and breastfed both. She is premenopausal. She has no history of chest radiation and no known gene mutation in the family.\n\nShe asks for a full body CT scan to \"check everywhere at once.\" Her friend told her a blood test for tumour markers will tell her if it is cancer.\n\nVitals: BP 124/78, HR 70.\nExam: A firm, irregular, 1.5 cm mass in the upper outer quadrant of the right breast. It is slightly fixed. No skin changes. One small mobile node in the right axilla.\n\nWhich statement about her imaging and lab workup is correct?",
+   "o": [
+    "A tumour marker blood test first, since it identifies the type of breast mass before any imaging is done",
+    "No imaging until she turns 50 and becomes eligible for the provincial breast screening program",
+    "Full body CT now, since it is the best single test to find the cancer and check for spread in one step",
+    "Diagnostic imaging with ultrasound and mammography, then biopsy, with no role for blood tests in diagnosis",
+    "Breast MRI screening, since her mother had breast cancer at 70, which places her in the high-risk group"
+   ],
+   "a": 3,
+   "e": "Correct: D. Ultrasound is primarily diagnostic for a palpable lump, and mammography serves diagnostics too. Biopsy is ultrasound or mammography guided. No blood or urine test helps identify the type of breast mass.\nA: Lab tests have no role in diagnosing a breast mass.\nB: A palpable mass needs diagnostic imaging now, whatever her age.\nC: Full body CT is done after biopsy for staging, not for workup or screening.\nE: MRI screening is for high-risk groups, such as a first degree relative carrier of a gene mutation or 25% or more lifetime risk.\nRed herring: Her friend's tumour marker advice and her request for CT are traps. Her mother's cancer at 70 does not make her high risk for MRI screening.\nTakeaway: CT is used for staging after biopsy. MRI is used for high-risk screening and local staging.",
+   "l": [
+    "W6 3.2",
+    "W6 1.3"
+   ]
+  },
+  {
+   "c": "Hereditary cancer",
+   "p": "Rebecca, 32, sees you about her family history. Her mother had breast cancer at 41 and ovarian cancer at 55. Her maternal aunt had breast cancer in both breasts at 46. Her maternal grandfather had prostate cancer. The family is of Ashkenazi Jewish background.\n\nHer mother had genetic testing last year and was found to carry a pathogenic BRCA1 variant. Rebecca has not been tested. Her father's side has no cancer.\n\nShe is healthy, has two children and does not plan more. She asks whether she should simply start mammograms at 50 like her friends. Her partner thinks testing will only cause worry.\n\nRebecca works as a teacher and has good drug coverage. Her mother finished treatment and is well. Rebecca had a normal breast exam last year. She has heard that a positive result might affect her life insurance, and she wants to know her options before deciding.\n\nVitals: BP 110/70, BMI 22.\nExam: Normal breast exam. No nodes.\n\nWhich plan best fits her situation?",
+   "o": [
+    "Reassure her that cancer on her mother's side does not change her risk",
+    "Order a 37-gene hereditary panel today, without any genetic counselling",
+    "Start screening mammograms at age 50, the same as the general population",
+    "Test her two children now for the BRCA1 variant so they know early",
+    "Refer for genetic counselling and testing for her mother's known variant"
+   ],
+   "a": 4,
+   "e": "Correct: E. She has early-onset breast cancer, breast and ovarian cancer in one person, bilateral breast cancer and Ashkenazi background on one side. Her mother's mutation is confirmed, so testing Rebecca for the known variant after counselling fits. Results would change her management.\nA: Hereditary cancer genes pass through either parent in a Mendelian pattern.\nB: Patients having genetic testing should have genetic counselling to interpret the results, under non-maleficence.\nC: HBOC carriers start annual mammogram and MRI at 30, so she would need much earlier screening if positive.\nD: Avoid testing children for adult-onset conditions.\nRed herring: Her partner's worry and her friends' screening age tempt doing nothing special. Her family pattern and her mother's confirmed BRCA1 variant support counselling and testing.\nTakeaway: Confirm a mutation in an affected relative first before testing an unaffected relative.",
+   "l": [
+    "W6 6.3",
+    "W6 7.11"
+   ]
+  },
+  {
+   "c": "Staging and grading",
+   "p": "Mr. Frank Bauer, 66, had a colon resection for a cancer found after a positive FIT. He meets his surgeon to review the pathology report.\n\nThe report says the tumour invaded into the muscle layer of the colon wall. Three of 18 lymph nodes contain cancer. A CT of his chest, abdomen and pelvis shows no spread to other organs. Under the microscope the cancer cells look abnormal and are dividing quickly.\n\nHe asks whether \"stage\" and \"grade\" mean the same thing. His wife thinks his cancer has spread everywhere because the word \"nodes\" was mentioned. His brother had stage 0 colon cancer removed during colonoscopy and needed no more treatment.\n\nHe had a colonoscopy three years before at another hospital that was reported as normal, and he wonders how a cancer grew so fast. He feels well and is eating normally after surgery. He asks whether he will need more treatment and what his chances are.\n\nVitals: BP 130/80, HR 76.\nExam: Healing incision.\n\nTNM: tumour invades muscle layer, N1, M0\nGrade: poorly differentiated\n\nWhich statement about his cancer is correct?",
+   "o": [
+    "It is stage III because it spread to lymph nodes but not distant organs, and it is high grade",
+    "It is stage II and low grade because the cancer cells still resemble normal cells",
+    "Stage and grade describe the same thing, so his cancer is stage III and grade III",
+    "It is stage 0 because the CT showed no spread to other organs, and it is low grade",
+    "It is stage IV because cancer was found in the lymph nodes, and it is high grade"
+   ],
+   "a": 0,
+   "e": "Correct: A. Stage III cancer is larger and has possibly spread to surrounding tissues or lymph nodes. M0 means no distant metastasis, so it is not stage IV. Poorly differentiated, highly proliferative cells are high grade and aggressive.\nB: Low grade cells resemble normal cells. His are poorly differentiated.\nC: Stage describes size and spread. Grade describes how the cells look.\nD: Stage 0 is in situ. His tumour invades the muscle and nodes.\nE: Stage IV means spread to at least one other organ. M0 rules that out.\nRed herring: His wife's fear and the mention of nodes tempt stage IV, and his brother's history tempts stage 0. N1 with M0 is stage III.\nTakeaway: T is local growth, N is lymphatic spread, M is hematogenous spread.",
+   "l": [
+    "W6 4.2",
+    "W6 6.4"
+   ]
+  },
+  {
+   "c": "Neoplasia terms",
+   "p": "Ms. Amina Yusuf, 34, had a Pap test that was abnormal. She then had a colposcopy and a cervical biopsy. She meets her gynecologist to review the report.\n\nThe report says abnormal cells involve the full thickness of the cervical epithelium, pushing against the basement membrane. The basement membrane is intact, and no cells have crossed it.\n\nAmina is frightened and asks if she has cancer. Her sister had cervical cancer that had spread to her pelvis. Amina received the HPV vaccine at age 26. She smokes and has had several partners. She feels well and has no bleeding.\n\nShe has two young children and works as a dental hygienist. She asks whether she will need a hysterectomy like her sister. Her partner wonders if he caused it. She had her last Pap test four years ago and missed a reminder letter.\n\nVitals: BP 116/72, HR 74.\nExam: Normal pelvic exam.\n\nBiopsy: dysplastic cells involve the entire epithelial thickness, basement membrane intact\n\nWhich term best describes her biopsy result?",
+   "o": [
+    "Carcinoma in situ, also called high grade dysplasia",
+    "Malignant neoplasm that has invaded the cervix",
+    "Low grade dysplasia limited to the basal layer",
+    "Metastasis from a cancer elsewhere in the pelvis",
+    "Benign neoplasm with no risk of progression"
+   ],
+   "a": 0,
+   "e": "Correct: A. Carcinoma in situ, or high grade dysplasia, is pre-malignant. Dysplastic cells involve the entire epithelial thickness and push against an intact basement membrane.\nB: A malignant neoplasm has broken past the basement membrane.\nC: Her dysplasia involves the full thickness, not only part.\nD: Metastasis is spread to other tissues.\nE: Dysplasia is a pre-malignant change, not a benign neoplasm.\nRed herring: Her sister's spread cancer and her own fear tempt malignant or metastatic labels. The intact basement membrane keeps it pre-malignant.\nTakeaway: Pap tests screen for cervical pre-cancer, and HPV vaccination prevents HPV infection.",
+   "l": [
+    "W6 4.3",
+    "W6 4.1"
+   ]
+  },
+  {
+   "c": "Carcinogens",
+   "p": "Mr. Tran Van Minh, 52, moved from rural Vietnam to Canada eight years ago. He sees you for yellow skin, itch and weight loss over two months. His stools are pale and his urine is dark.\n\nAs a young man he often ate raw freshwater fish. He had hepatitis A as a child. His brother has chronic hepatitis B. Mr. Tran tested negative for hepatitis B and C last year. He drinks rarely and does not smoke. He had H. pylori treated five years ago.\n\nHis wife says his eyes have looked yellow for a month. He has no fever and no abdominal pain. He worked as a rice farmer near rivers before moving to Canada. He has never had a blood transfusion and has no tattoos.\n\nVitals: T 36.8°C, HR 80, BP 122/76, weight down 7 kg.\nExam: Jaundiced. Scratch marks. Palpable, non-tender gallbladder. Liver edge smooth.\n\nBilirubin: high\nImaging: mass obstructing the bile duct\nBiopsy: adenocarcinoma of the bile duct\n\nWhich exposure is most strongly linked to his cancer?",
+   "o": [
+    "Hepatitis C virus infection",
+    "Southeast Asian liver fluke",
+    "Helicobacter pylori infection",
+    "Schistosoma blood flukes",
+    "Hepatitis B virus from his brother"
+   ],
+   "a": 1,
+   "e": "Correct: B. The Southeast Asian liver fluke, Opisthorchis viverrini, causes cholangiocarcinoma, a bile duct cancer. Raw freshwater fish is the clue in his history.\nA: HCV causes hepatocellular carcinoma, and he tested negative.\nC: H. pylori causes gastric cancer.\nD: Schistosoma causes bladder cancer.\nE: HBV causes hepatocellular carcinoma, and he tested negative.\nRed herring: His brother's hepatitis B and his past H. pylori tempt the wrong carcinogen. The bile duct site and raw fish point to the liver fluke.\nTakeaway: EBV links to nasopharyngeal cancer, Burkitt and Hodgkin lymphoma.",
+   "l": [
+    "W6 7.7"
+   ]
+  },
+  {
+   "c": "Colorectal screening",
+   "p": "Mr. George Adeyemi, 58, comes for a periodic health encounter. He feels well. He has no change in bowel habit, no blood in his stool and no weight loss. He has never had colon cancer screening.\n\nHis father had a heart attack at 66. His mother had breast cancer at 72. His uncle had colon cancer at 80. He has no inflammatory bowel disease and has never had a polyp. He drinks moderately and walks daily.\n\nHis friend had a colonoscopy and told him everyone his age needs one every year. George is nervous about the bowel prep and asks if there is a simpler option.\n\nHe works as a bus driver and has a strong family history of heart disease. He reads his own lab results online. He prefers a test he does at home. His wife completed a FIT last year that was negative.\n\nVitals: BP 128/80, HR 70, BMI 27.\nExam: Normal abdomen.\n\nCBC: normal hemoglobin\n\nWhich screening plan fits him?",
+   "o": [
+    "Colonoscopy now because his uncle had colon cancer",
+    "PSA and FIT every year",
+    "Colonoscopy every year",
+    "No screening, since he has no symptoms",
+    "FIT every 2 years"
+   ],
+   "a": 4,
+   "e": "Correct: E. Asymptomatic adults 50 to 74 who are not high risk screen with FIT every 2 years, or flexible sigmoidoscopy or colonoscopy every 10 years. FIT is the simpler option he wants.\nA: High risk means a first degree relative with CRC. An uncle at 80 is not first degree.\nB: PSA is not part of colorectal screening and is controversial.\nC: Colonoscopy for screening is every 10 years, not yearly.\nD: Screening is for asymptomatic people.\nRed herring: His uncle's colon cancer tempts the high-risk path, and his friend's advice tempts yearly colonoscopy. An uncle is not a first degree relative.\nTakeaway: FIT detects human heme, with a sensitivity of 92.3%.",
+   "l": [
+    "W6 7.11",
+    "W6 3.3"
+   ]
+  },
+  {
+   "c": "Cervical screening",
+   "p": "Mrs. Rosa Delgado, 72, sees you for a check-up. She is widowed and not sexually active. She asks whether she still needs Pap tests, since her friend at church still gets them.\n\nHer records show normal Pap tests at ages 63, 66 and 69. She has never had an abnormal Pap. She had her last child at 35. She has high blood pressure and osteoarthritis. She asks about a shingles vaccine too, since her sister had shingles last year.\n\nShe has limited English and reads little. Her daughter, who interprets, says Rosa did not understand past screening letters.\n\nShe lives alone and walks to church daily. Her last Pap test was three years ago at 69. She has no vaginal bleeding or discharge. She had a hysterectomy discussed years ago for fibroids but never had surgery. She asks whether stopping means she is too old to matter.\n\nVitals: BP 136/80, HR 68.\nExam: Normal.\n\nWhich plan for cervical screening fits her?",
+   "o": [
+    "Restart yearly Pap tests because she is now widowed and might have a new partner in future",
+    "Continue Pap tests every year until age 80, since her risk rises with age after menopause",
+    "Order a pelvic ultrasound every 3 years in place of a Pap test, since it is more comfortable",
+    "Stop Pap tests, since she is over 70 with 3 or more successive negative tests in the last 10 years",
+    "Continue Pap tests every 3 years for the rest of her life, since cervical cancer risk never ends"
+   ],
+   "a": 3,
+   "e": "Correct: D. Cervical screening runs from 25 to 70 every 3 years. Women over 70 with 3 or more successive negative tests in the last 10 years are out.\nA: Being widowed does not restart screening.\nB: The interval is every 3 years, and she qualifies to stop.\nC: Ultrasound is not a cervical screening test.\nE: Screening stops at 70 for women with adequate negative results.\nRed herring: Her friend's ongoing Pap tests and the shingles question are distractors. Her health literacy matters for counselling but does not change the rule.\nTakeaway: Shingrix is publicly funded for ages 65 to 70.",
+   "l": [
+    "W6 7.11",
+    "W6 8.2"
+   ]
+  },
+  {
+   "c": "Breaking bad news",
+   "p": "Dr. Lee prepares to tell Mr. Harold Grant, 68, that his lung biopsy shows cancer. Mr. Grant's wife is with him in a private room. Dr. Lee sits down and turns off his pager.\n\nDr. Lee begins by asking Mr. Grant what he understands about why the biopsy was done. Mr. Grant says, \"I think it is only an infection that needs stronger antibiotics.\"\n\nDr. Lee next asks how much detail Mr. Grant would like about the results. Mr. Grant says he wants to know everything. Dr. Lee says, \"I am afraid I have some bad news.\" He then explains the result in plain words, in small pieces.\n\nMr. Grant falls silent, then starts to cry. His wife holds his hand.\n\nMr. Grant is a retired engineer who likes clear facts. He has smoked for 45 years. His wife is a nurse and suspected the result. Dr. Lee has 30 minutes before his next patient and has asked for no interruptions.\n\nWhich SPIKES step should Dr. Lee use now?",
+   "o": [
+    "Empathy, by identifying and acknowledging the emotion",
+    "Knowledge, by giving more detail about treatment options",
+    "Invitation, by asking permission to share more detail",
+    "Strategy and summary, by setting out a clear next plan",
+    "Perception, by asking again what he now understands"
+   ],
+   "a": 0,
+   "e": "Correct: A. Empathy means listening for and identifying emotions, finding their source and acknowledging them as they arise. Mr. Grant is crying, so Dr. Lee should respond to the emotion.\nB: More information now ignores his distress.\nC: Invitation was already done.\nD: Strategy comes after emotions are addressed.\nE: Perception was already done.\nRed herring: Mr. Grant's earlier denial tempts a return to perception. The emotion in front of Dr. Lee calls for empathy.\nTakeaway: If a patient is in denial, do not confront it at the first interview.",
+   "l": [
+    "W6 5.5"
+   ]
+  },
+  {
+   "c": "Pathology communication",
+   "p": "Dr. Patel, a family doctor, receives a breast core biopsy report for Ms. Jenna Walsh, 39. The narrative report reads \"atypia present, cannot exclude malignancy.\"\n\nJenna's mammogram and ultrasound were reported as highly suspicious for cancer, with an irregular 2.5 cm mass. The requisition Dr. Patel sent listed only \"breast lump\" under clinical information, without the imaging findings.\n\nJenna is anxious and calls daily for results. Her sister, a nurse, wants Dr. Patel to tell Jenna it is benign since the report does not say cancer. Dr. Patel's office assistant suggests simply booking a 6-month follow-up.\n\nThe biopsy was taken by a radiologist under ultrasound guidance. The pathologist noted that the cores were small. Jenna has a family history of breast cancer in her mother at 44. Dr. Patel has not spoken to the pathologist before. The pathology lab has a phone line for clinicians.\n\nWhich action fits best?",
+   "o": [
+    "Order a tumour marker blood test to clarify the result before any calls",
+    "Book a 6-month follow-up ultrasound and reassure Jenna in the meantime",
+    "Contact the pathologist directly, since the result does not match the imaging",
+    "Send the same requisition again for a repeat biopsy with no added details",
+    "Tell Jenna the result is benign, since the report does not use the word cancer"
+   ],
+   "a": 2,
+   "e": "Correct: C. Communication beyond the requisition is needed for clinical-pathological non-concordance, missing information and ambiguous results. Highly suspicious imaging with an indeterminate biopsy and a sparse requisition calls for a direct conversation.\nA: Blood tests have no role in breast mass diagnosis.\nB: Delay with a non-concordant result risks a missed cancer.\nD: The requisition was missing clinical information, which needs correcting.\nE: Atypia that cannot exclude malignancy is not benign.\nRed herring: The sister's reassurance and the assistant's follow-up idea tempt a benign reading. Non-concordance between imaging and pathology needs direct talk with the pathologist.\nTakeaway: Narrative categories: positive, suspicious, atypia cannot exclude malignancy, atypia favour reactive, negative.",
+   "l": [
+    "W6 3.6",
+    "W6 3.5"
+   ]
+  },
+  {
+   "c": "Cancer therapy",
+   "p": "Mrs. Nadia Hussein, 55, has a 5 cm breast cancer with one involved axillary node and no distant spread. Her care team meets to plan treatment.\n\nThe medical oncologist proposes chemotherapy first to shrink the tumour so that the surgeon is able to remove it with a smaller operation. After surgery, radiation and endocrine therapy will lower the risk of the cancer coming back.\n\nMrs. Hussein asks why she cannot have surgery right away like her neighbour did. Her neighbour had chemotherapy after surgery for a small cancer. Her daughter asks whether this means the cancer is incurable.\n\nShe has no other medical problems and works as a librarian. She is premenopausal. Her tumour is ER and PR positive and HER2 negative. Her surgeon prefers to save the breast if the tumour shrinks enough. She will meet the radiation oncologist next week.\n\nVitals: BP 122/76, HR 74.\nExam: 5 cm mass in the left breast. One firm left axillary node.\n\nWhich term describes chemotherapy given before her surgery?",
+   "o": [
+    "Palliative",
+    "Preventative",
+    "Neoadjuvant",
+    "Supportive",
+    "Adjuvant"
+   ],
+   "a": 2,
+   "e": "Correct: C. Neoadjuvant therapy is given before surgery to shrink tumours.\nA: Palliative care relieves suffering and improves quality of life.\nB: Preventative approaches include prophylactic surgery.\nD: Supportive care includes symptom relief, counselling and social work.\nE: Adjuvant therapy is after surgery for micro-metastatic disease, as her neighbour had.\nRed herring: The neighbour's treatment tempts adjuvant, and the daughter's fear tempts palliative. Chemotherapy before surgery to shrink the tumour is neoadjuvant.\nTakeaway: Medical oncologists give systemic therapy. Radiation oncologists reduce local recurrence.",
+   "l": [
+    "W6 6.2",
+    "W6 12.1"
+   ]
+  },
+  {
+   "c": "Targeted therapy",
+   "p": "Mr. Omar Saleh, 48, has had fatigue and early fullness after meals for three months. His spleen is enlarged on exam. His blood work shows a markedly high white cell count.\n\nGenetic testing of his blood shows a translocation between chromosomes 9 and 22. This joins two genes into a fusion gene and removes the region of a proto-oncogene that normally regulates it.\n\nHis brother had lymphoma treated with chemotherapy and radiation. Omar is worried he will need the same. His oncologist explains that his cancer has a specific target and starts a pill.\n\nHe has no fever, night sweats or bone pain. His platelet count is mildly high. He works as an engineer and has two young children. He asks whether the pill will make him lose his hair like his brother did.\n\nVitals: BP 126/80, HR 82.\nExam: Spleen palpable 6 cm below the left costal margin.\n\nCytogenetics: t(9;22), BCR-ABL1 fusion\n\nWhich drug and mechanism fit his treatment?",
+   "o": [
+    "Imatinib, a tyrosine kinase inhibitor",
+    "Cytotoxic chemotherapy alone",
+    "A PD-L1 inhibitor, an immune checkpoint inhibitor",
+    "External beam radiation",
+    "Endocrine therapy"
+   ],
+   "a": 0,
+   "e": "Correct: A. The Philadelphia chromosome t(9;22) creates a BCR-ABL1 fusion that turns ABL into an oncogene. Imatinib is a tyrosine kinase inhibitor used to treat CML.\nB: Targeted therapy acts on the specific gene product here.\nC: PD-L1 inhibitors block an immune checkpoint so T cells kill tumour cells.\nD: Radiation is local or regional therapy.\nE: Endocrine therapy targets hormone-driven cancers.\nRed herring: His brother's chemotherapy and radiation tempt the same plan. The specific fusion gene calls for targeted therapy.\nTakeaway: Proto-oncogene mutations are gain of function. Tumour suppressor mutations are loss of function.",
+   "l": [
+    "W6 7.9",
+    "W6 6.1"
+   ]
+  },
+  {
+   "c": "Genetic testing ethics",
+   "p": "Sarah, 40, has tested positive for a pathogenic BRCA2 variant after counselling. She has a younger sister and a brother. She also has a 12-year-old daughter.\n\nSarah tells you she does not want her siblings told about her result. She is still deciding how she feels about it. Her husband thinks her daughter should be tested now \"to be safe.\" Her brother's wife phones your office asking for Sarah's result.\n\nThe genetics counsellor reminds the team of the ethics principles that apply to genetic testing.\n\nSarah's mother died of ovarian cancer at 52. Sarah plans to meet a surgeon to discuss risk-reducing surgery at 40. Her sister lives abroad and has never asked about the family history. Sarah worries her brother will tell their elderly father, who has dementia.\n\nVitals: Normal.\nExam: Normal.\n\nWhich statement best applies the ethical principles?",
+   "o": [
+    "Tell her siblings directly, since beneficence outweighs her wishes about privacy",
+    "Test her 12-year-old daughter now so the family is able to plan early",
+    "Respect Sarah's choice about who knows her result, and do not test her daughter for an adult-onset condition now",
+    "Refuse to discuss testing of any family member with Sarah at all",
+    "Give the result to her sister-in-law, since family members have a right to know"
+   ],
+   "a": 2,
+   "e": "Correct: C. Under autonomy, each patient chooses whether to be tested and who knows the results. Testing children for adult-onset conditions is avoided because of stigma, anxiety and vulnerable child parenting.\nA: Autonomy gives Sarah the right to choose who knows her result.\nB: Testing children for adult-onset conditions is avoided.\nD: Beneficence supports offering testing to relatives when the patient agrees, so discussion is still useful.\nE: Family members do not have a right to her result without her consent.\nRed herring: The husband's wish and the sister-in-law's call tempt disclosure or child testing. Autonomy and the rule against testing children decide this.\nTakeaway: Justice: everyone eligible should be offered genetic counselling and testing.",
+   "l": [
+    "W6 9.1",
+    "W6 9.2"
+   ]
+  },
+  {
+   "c": "Cancer emergencies",
+   "p": "Mrs. Joan Fraser, 64, has breast cancer that has spread to her spine. She calls her oncology nurse because for three days her back pain has become severe and constant. This morning both her legs feel weak and numb, and she had trouble starting her urine.\n\nShe takes an opioid for pain and has been constipated. She fell last week but did not hit her back. Her daughter thinks the leg weakness is from the opioid making her drowsy. Mrs. Fraser has had no fever and is alert.\n\nShe finished chemotherapy two months ago and her counts are normal. She takes a stool softener. Her last CT, four months ago, showed spine lesions but no pressure on the cord. She lives with her daughter and walks with a cane.\n\nVitals: T 36.8°C, HR 88, BP 132/80.\nExam: Tender over the mid-thoracic spine. Weakness in both legs. Reduced sensation below the umbilicus. Full bladder.\n\nWhich cancer emergency is most likely?",
+   "o": [
+    "Spinal cord compression",
+    "Hypercalcemia",
+    "Superior vena cava obstruction",
+    "Febrile neutropenia",
+    "Brain metastasis with edema"
+   ],
+   "a": 0,
+   "e": "Correct: A. Back pain with new leg weakness, a sensory level and urinary retention in a patient with spinal metastases fits spinal cord compression, a cancer emergency.\nB: Hypercalcemia causes confusion and constipation but not a sensory level.\nC: SVC obstruction causes face and arm swelling.\nD: Febrile neutropenia needs fever.\nE: A brain lesion would not give a sensory level at the umbilicus.\nRed herring: Her opioid and constipation tempt hypercalcemia or drug effect, and the fall tempts trauma. The sensory level and retention point to cord compression.\nTakeaway: Life-threatening breast cancer spread includes metastases compressing the spinal cord or major vessels.",
+   "l": [
+    "W6 1.6"
+   ]
+  },
+  {
+   "c": "Hallmarks of cancer",
+   "p": "A pathology lecturer presents a family in which many members developed childhood eye tumours and later bone cancers. Affected people inherited one faulty copy of a gene from a parent. A tumour formed only when the second copy in a cell was also damaged.\n\nThe gene normally slows the cell cycle. A student says the gene must be an oncogene since it causes cancer. Another student points out that a single faulty copy of RET is enough to cause medullary thyroid cancer in other families.\n\nThe lecturer asks the class to classify the gene in the first family.\n\nThe lecturer also shows slides of tumours with mutant p53 that avoid apoptosis, and tumours that make their own growth factors. A third student asks whether the family's gene is more like the p53 example or the growth factor example. Affected family members who did not develop tumours had both copies intact in their eye cells.\n\nWhich classification fits the gene in the first family?",
+   "o": [
+    "Tumour suppressor gene with loss of function and two hits",
+    "Proto-oncogene with gain of function and one hit",
+    "Telomerase gene with gain of function and one hit",
+    "Oncogene with loss of function and only one hit",
+    "Angiogenesis gene with gain of function, two hits"
+   ],
+   "a": 0,
+   "e": "Correct: A. Tumour suppressor genes normally inhibit the cell cycle. They need two hits, both alleles, with loss of function, and carry a family predisposition. Rb is an example.\nB: Proto-oncogenes need a single hit with gain of function, as RET does.\nC: Telomerase lets cells exceed the Hayflick limit and is not the inherited two-hit gene here.\nD: Oncogenes come from gain of function, not loss.\nE: Angiogenesis is a hallmark but not this gene's role.\nRed herring: The RET example tempts the single-hit proto-oncogene answer. The need for a second hit and the cell cycle brake point to a tumour suppressor.\nTakeaway: Two-hit hypothesis: 1st hit hereditary or rare event, 2nd hit gives cancer.",
+   "l": [
+    "W6 7.8",
+    "W6 7.9"
+   ]
+  },
+  {
+   "c": "Prostate screening",
+   "p": "Mr. Kofi Mensah, 62, is Black and asks about prostate cancer screening. His father was diagnosed with prostate cancer at 68. He has no urinary symptoms.\n\nHe read that PSA testing finds cancer early. His friend had a high PSA after a long bike ride and needed a biopsy that showed no cancer. Kofi asks you to explain the benefit honestly.\n\nHe is healthy and expects to live many more years. He had sex the night before his last blood test.\n\nHe works as a bank manager and exercises daily. He asks whether a PSA test would save his life. His brother refused screening and is well at 70. His doctor plans to explain the benefits and harms before deciding together.\n\nHe wants a number he understands.\n\nVitals: BP 128/78.\nExam: Normal.\n\nWhich statement best reflects the notes on PSA screening?",
+   "o": [
+    "PSA is raised only by prostate cancer, so his friend's high result after cycling must have been a lab error",
+    "Men with a family history of prostate cancer should not be screened, since they will go to biopsy anyway",
+    "Of 1000 men tested, 102 will have prostate cancer, 10 might benefit from treatment and 1 will escape death",
+    "PSA screening clearly benefits all men over 50, so every man should be tested each year from that age onward",
+    "PSA screening is recommended every year for life, starting at 40 for Black men with a family history"
+   ],
+   "a": 2,
+   "e": "Correct: C. PSA screening is controversial. Men 55 to 69, with a family history or who are Black, are the groups considered. Of 1000 men tested, 102 will have prostate cancer, 10 might benefit and 1 will escape death.\nA: Infection, trauma, sexual activity and DRE also raise PSA, as with his friend and his own test.\nB: A family history places him in the group considered for screening.\nD: PSA screening is controversial in the notes.\nE: Screening is every 2 to 4 years, from 55 to 69.\nRed herring: His friend's false alarm and his own sex the night before point to other causes of high PSA. They do not change the overall numbers.\nTakeaway: Men 70 or older, or with under 15 years life expectancy, are out.",
+   "l": [
+    "W6 7.11",
+    "W6 8.2"
+   ]
+  },
+  {
+   "c": "Cancer types",
+   "p": "A 30-year-old carpenter has a slowly growing, painless mass deep in his thigh muscle. The biopsy shows a cancer arising from connective tissue and muscle, not epithelium. His mother had breast carcinoma.\n\nWhich category of cancer is this?",
+   "o": [
+    "Carcinoma",
+    "Melanoma",
+    "Sarcoma",
+    "Lymphoma"
+   ],
+   "a": 2,
+   "e": "Correct: C. Sarcoma arises from connective tissue, nerves and muscles.\nA: Carcinoma arises from epithelial cells, as in his mother's breast cancer.\nB: Melanoma arises from melanocytic cells.\nD: Lymphoma arises from immune and blood cells.\nRed herring: His mother's carcinoma tempts B.",
+   "l": [
+    "W6 4.2"
+   ]
+  },
+  {
+   "c": "Carcinogenesis",
+   "p": "In the two stage clonal expansion model, a cell picks up a first genetic change and becomes premalignant. Its descendants then multiply into a large pool. A student says this multiplying step is transformation.\n\nWhich step is the multiplication of premalignant cells?",
+   "o": [
+    "Initiation",
+    "Promotion",
+    "Progression",
+    "Transformation"
+   ],
+   "a": 1,
+   "e": "Correct: B. Promotion is when premalignant cells proliferate.\nA: Initiation is the first genetic alteration that makes a premalignant cell.\nC: Progression runs from the malignant cell to clinical cancer.\nD: Transformation is a second rapid alteration that makes a malignant cell.\nRed herring: The student's label tempts C.",
+   "l": [
+    "W6 7.4",
+    "W6 7.3"
+   ]
+  },
+  {
+   "c": "Hallmarks of cancer",
+   "p": "In a research lab, a tumour cell line keeps dividing far beyond the normal 60 to 70 divisions. The cells make an enzyme that lengthens the ends of their chromosomes. A student credits angiogenesis.\n\nWhich hallmark explains this?",
+   "o": [
+    "Evasion of apoptosis through a p53 mutation",
+    "Sustained angiogenesis through the angiogenic switch",
+    "Limitless replicative potential through telomerase",
+    "Self-sufficiency in growth signals and receptors"
+   ],
+   "a": 2,
+   "e": "Correct: C. Cancer cells produce telomerase, which lengthens telomeres to overcome the Hayflick limit of 60 to 70 divisions.\nA: p53 mutations help cells avoid apoptosis.\nB: Angiogenesis builds new vessels.\nD: Growth signal self-sufficiency means making their own growth factors.\nRed herring: The student's guess tempts B.",
+   "l": [
+    "W6 7.8"
+   ]
+  },
+  {
+   "c": "Metastasis",
+   "p": "A pathologist notes that a cancer always spreads to the same few organs. She says this is not chance but depends on how the cancer cells interact with each organ's environment. A student calls it random spread.\n\nWhich concept is she describing?",
+   "o": [
+    "Clonality of tumour cells",
+    "Anaplasia of tumour cells",
+    "Seed and soil hypothesis",
+    "Two-hit hypothesis"
+   ],
+   "a": 2,
+   "e": "Correct: C. The seed and soil hypothesis says metastatic sites are not chance but an interplay between the cancer cell and the host environment.\nA: Clonality means one cell gives rise to many malignant cells.\nB: Anaplasia means poorly coordinated differentiation.\nD: The two-hit hypothesis concerns tumour suppressor genes.\nRed herring: Random spread is the student's error.",
+   "l": [
+    "W6 7.10"
+   ]
+  },
+  {
+   "c": "Cancer epidemiology",
+   "p": "A public health student compares cancer mortality in Canada and worldwide. Lung cancer is first in both lists. She notes that liver cancer appears on the worldwide list but not the Canadian one.\n\nWhich cancer ranks second for mortality in Canada?",
+   "o": [
+    "Prostate",
+    "Colorectal",
+    "Breast",
+    "Pancreatic"
+   ],
+   "a": 1,
+   "e": "Correct: B. Canadian cancer mortality ranks lung, colorectum, pancreas, breast, then prostate.\nA: Prostate is fifth.\nC: Breast is fourth overall.\nD: Pancreas is third.\nRed herring: Breast cancer's high incidence tempts B.",
+   "l": [
+    "W6 7.1"
+   ]
+  },
+  {
+   "c": "Cancer genetics",
+   "p": "A patient asks how many cancers are inherited. Her friend said most cancers run in families. Her own cancer arose from a mutation in a single cell that will not pass to her children.\n\nWhich category is her cancer, and how common is it?",
+   "o": [
+    "Hereditary, 5-10% of cancers",
+    "Hereditary, 70-85% of cancers",
+    "Familial, 10-20% of cancers",
+    "Sporadic, 70-85% of cancers"
+   ],
+   "a": 3,
+   "e": "Correct: D. Sporadic cancer arises from mutations in a single somatic cell, is not transmitted, and makes up 70 to 85% of cancers.\nA: Hereditary cancer has a mutation in every cell.\nB: Hereditary cancer is 5 to 10%.\nC: Familial cancer reflects shared genes and environment.\nRed herring: Her friend's claim tempts familial or hereditary.",
+   "l": [
+    "W6 7.5"
+   ]
+  },
+  {
+   "c": "Breast MRI",
+   "p": "A 35-year-old teacher asks about breast cancer screening at her periodic health encounter. She had radiation to her chest at age 18 for lymphoma. Her mother and sisters have never had cancer.\n\nWhich screening fits her best?",
+   "o": [
+    "Breast ultrasound every 5 years",
+    "Annual MRI with mammogram as high risk",
+    "Mammogram every 2 years from age 50",
+    "No breast screening until age 50"
+   ],
+   "a": 1,
+   "e": "Correct: B. Radiation to the chest under 30, at least 8 years ago, puts her in the high-risk group for MRI screening. High-risk women get annual MRI plus mammogram from 30.\nA: Ultrasound is an alternative to MRI in high risk, but not every 5 years.\nC: Average-risk screening does not apply to her.\nD: She is high risk and needs earlier screening.\nRed herring: Her negative family history tempts average-risk screening.",
+   "l": [
+    "W6 7.11"
+   ]
+  },
+  {
+   "c": "Immunotherapy",
+   "p": "A 58-year-old man has a melanoma that has spread. The tumour uses PD-L1 on its surface to switch off T cells that would kill it. A new drug blocks this signal. A student calls it a tyrosine kinase inhibitor.\n\nWhat type of therapy is this drug?",
+   "o": [
+    "Cytotoxic chemotherapy",
+    "Endocrine therapy drug",
+    "Immune checkpoint inhibitor",
+    "Tyrosine kinase inhibitor"
+   ],
+   "a": 2,
+   "e": "Correct: C. PD-L1 binds PD-1 and inhibits T-cell killing. PD-L1 inhibitors are immune checkpoint inhibitors, a type of immunotherapy.\nA: Cytotoxic chemotherapy kills dividing cells broadly.\nB: Endocrine therapy targets hormone-driven cancers.\nD: Tyrosine kinase inhibitors such as imatinib target BCR-ABL1.\nRed herring: The student's label tempts B.",
+   "l": [
+    "W6 6.1"
+   ]
+  },
+  {
+   "c": "GGRAPES",
+   "p": "A 45-year-old woman with ulcerative colitis for 20 years asks about her colon cancer risk at a clinic visit. She does not smoke and keeps a healthy weight.\n\nWhich non-modifiable risk factor from GGRAPES applies to her?",
+   "o": [
+    "Precursor lesions or preneoplastic conditions",
+    "Sex and sex-specific cancer patterns",
+    "Reproductive history such as menarche",
+    "Geography and environmental factors"
+   ],
+   "a": 0,
+   "e": "Correct: A. The P in GGRAPES is precursor lesions or preneoplastic conditions, such as ulcerative colitis and colon cancer.\nB: Sex refers to slight male excess and sex-specific cancers.\nC: Reproductive history covers breastfeeding, menarche and menopause.\nD: Geography refers to environmental factors.\nRed herring: Her healthy habits point away from modifiable factors.",
+   "l": [
+    "W6 8.3"
+   ]
+  },
+  {
+   "c": "BRCA management",
+   "p": "A 33-year-old woman carries a BRCA1 variant and has finished having children. She asks when prophylactic surgery to lower ovarian cancer risk is advised. Her cousin with BRCA2 was told a later age.\n\nAt what age is prophylactic surgery advised for BRCA1?",
+   "o": [
+    "45",
+    "30",
+    "40",
+    "35"
+   ],
+   "a": 3,
+   "e": "Correct: D. Prophylactic surgery is advised at 35 for BRCA1 and 40 for BRCA2.\nA: 45 is when annual DRE and PSA begin for BRCA-positive men.\nB: 30 is when annual mammogram and MRI begin.\nC: 40 is the age for BRCA2, as her cousin was told.\nRed herring: Her cousin's advice tempts 40.",
+   "l": [
+    "W6 6.3"
+   ]
+  },
+  {
+   "c": "Biopsy",
+   "p": "A radiologist needs a sample from a deep breast lesion seen only on imaging. She plans a needle of 21 gauge or larger bore to get tissue. A student suggests a fine needle aspirate.\n\nWhich method fits the radiologist's plan?",
+   "o": [
+    "Fine needle aspiration",
+    "Excisional biopsy",
+    "Punch biopsy",
+    "Needle core biopsy"
+   ],
+   "a": 3,
+   "e": "Correct: D. Needle core biopsy (21 G or less) samples deeper lesions.\nA: FNAP (22 G or more) suits superficial palpable lesions, or deep ones with imaging, but takes cells.\nB: Excisional biopsy removes the lesion.\nC: Punch biopsy samples shallow skin lesions.\nRed herring: The student's suggestion tempts FNAP.",
+   "l": [
+    "W6 3.1"
+   ]
+  },
+  {
+   "c": "Pathology report",
+   "p": "A patient reads her breast cancer pathology report and asks which part gives the short checklist of the most important findings, including margins, lymph nodes and stage. Her surgeon points out a section separate from the gross and microscopic descriptions.\n\nWhich part of the report is this?",
+   "o": [
+    "Synoptic report",
+    "Clinical information",
+    "Gross description",
+    "Microscopic description"
+   ],
+   "a": 0,
+   "e": "Correct: A. The synoptic report is a concise cancer summary or checklist of the most important findings. It covers specimen, tumour, margins, lymph nodes, stage classification and additional findings.\nB: Clinical information comes from the requisition.\nC: The gross description covers the specimen, main findings, ink code and section code.\nD: The microscopic description gives the detailed findings under the microscope.\nRed herring: Margins sound like a gross finding, which tempts B.\nTakeaway: A pathologist prepares the synoptic report.",
+   "l": [
+    "W6 6.4"
+   ]
+  }
+ ],
+ "objectives": {
+  "W6 1.3": "Modify the approach to a breast mass based on age groups (20-55 years), symptoms, past & family history, prior risk factors and what risk factors and diseases are common",
+  "W6 1.6": "List common urgent presentations of cancer",
+  "W6 2.3": "Identify relevant information in history & physical examination to build a differential diagnosis of a mass in general and a breast mass specifically",
+  "W6 2.4": "Identify clues in history & physical examination to narrow differential diagnosis of a mass in general and a breast mass specifically",
+  "W6 3.1": "Build an approach to selecting investigation",
+  "W6 3.2": "Select appropriate investigations from a diagnostic toolkit using a Choosing Wisely approach",
+  "W6 3.3": "Apply Choosing Wisely principles to reduce inappropriate test utilization & unnecessary testing",
+  "W6 3.5": "Interpret common phrases pathologists use to communicate uncertainty in pathology reports",
+  "W6 3.6": "List examples of scenarios when clinicians and pathologists should communicate directly with one another (i.e. communication “above & beyond” the requisition, pathology report)",
+  "W6 4.1": "Explain common pathology terminology",
+  "W6 4.2": "Explain terminology related to neoplasia in order to interpret investigation outcomes",
+  "W6 4.3": "Explain basic terminology and pathology processes related to neoplasia in lay language to a patient",
+  "W6 5.5": "Use a framework for breaking bad news and disclosing a diagnosis of cancer",
+  "W6 6.1": "Describe the basic categories of cancer therapy (chemotherapy, radiation and hormonal therapy)",
+  "W6 6.2": "Demonstrate a basic understanding of treatment approaches for cancer patients and intent (curative, adjuvant, neoadjuvant and palliative)",
+  "W6 6.3": "Explain benefits of referral for cancer genetic counseling, including risk assessment, informed consent for genetic testing, and screening of additional family members",
+  "W6 6.4": "Explain how cancer staging and molecular pathology can be used to inform prognosis and treatment",
+  "W6 7.1": "Compare & contrast Canadian versus global cancer health burden statistics",
+  "W6 7.3": "Outline general principles of carcinogenesis",
+  "W6 7.4": "Describe the basic steps of carcinogenesis from premalignant cell to invasive cancer",
+  "W6 7.5": "Outline risk factors for development of cancer",
+  "W6 7.7": "Match important viral/microbial carcinogens with their corresponding cancers",
+  "W6 7.8": "List and discuss the molecular hallmarks of cancer",
+  "W6 7.9": "Define oncogene, proto-oncogene and tumour suppressor gene",
+  "W6 7.10": "Describe potential anatomical routes for cancer spread",
+  "W6 7.11": "Use knowledge of cancer screening programs in Canada to prepare cancer screening plans for adults with diverse risk profiles",
+  "W6 8.2": "Evaluate the impact of a patient’s health literacy on their outcomes for cancer screening, prevention and treatment",
+  "W6 8.3": "List several non-modifiable and lifestyle risk factors associated with cancer",
+  "W6 9.1": "Describe ethics principles related to cancer genetic screening of family member",
+  "W6 9.2": "Explain the ethics concepts regarding disclosure of cancer genetic results to family",
+  "W6 12.1": "Demonstrate an understanding of the roles of the interprofessional health care team in the treatment and follow-up of cancer patients including end of life care"
+ }
+}

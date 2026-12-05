@@ -1,0 +1,535 @@
+{
+ "title": "Week 8 Question Bank",
+ "context": "Foundations of Medicine, Block 2, Week 8",
+ "questions": [
+  {
+   "c": "Drug-food interaction",
+   "p": "Mr. Daniel Okafor, 58, comes in with aching thighs and calves for ten days. He finds it hard to climb stairs. He started simvastatin four months ago for high cholesterol and had no problems until now.\n\nThree weeks ago he started a new diet. Each morning he drinks a large glass of fresh grapefruit juice and eats half a grapefruit. He also began lifting weights at the gym with his son, and he blames the soreness on the new workouts. His only other medication is ramipril, unchanged for five years. He had the flu shot last month.\n\nHe has no rash, no fever and no new over-the-counter products. His brother had a \"statin allergy\" with hives years ago.\n\nHe works as a bus driver and walks his dog each evening without trouble.\n\nVitals: T 36.8°C, BP 128/80, HR 72.\nExam: Tender thigh and calf muscles. Mild weakness of hip flexors. No rash. Reflexes normal.\n\nWhat is the most likely explanation for his symptoms?",
+   "o": [
+    "Grapefruit juice inhibits CYP3A4, so simvastatin levels rise and cause myopathy",
+    "A pharmacodynamic interaction between ramipril and simvastatin at the muscle",
+    "An antibody-mediated allergy to simvastatin, like the reaction his brother had",
+    "An idiosyncratic reaction to simvastatin, since it began after months of stable use",
+    "Grapefruit juice induces CYP3A4, so simvastatin clearance rises and causes myopathy"
+   ],
+   "a": 0,
+   "e": "Correct: A. A constituent of grapefruit destroys CYP3A4 and inhibits the clearance of some statins. Higher statin levels lead to statin-induced myopathy. Enzyme inhibition gives higher drug levels.\nB: Ramipril has not changed in five years, and the notes give no interaction between the two.\nC: He has no rash or hives. His brother's history does not explain a raised drug level.\nD: Myopathy from a raised statin level is predictable, not idiosyncratic. The timing matches the new juice.\nE: Grapefruit inhibits, not induces, CYP3A4. Induction would lower statin levels.\nRed herring: The new workouts offer an innocent cause, and his brother's allergy tempts E. The timing with daily grapefruit settles it.\nTakeaway: Grapefruit effects last up to for 3 days after the last serving.",
+   "l": [
+    "W8 O45",
+    "W8 O46"
+   ]
+  },
+  {
+   "c": "ADR classification",
+   "p": "Mrs. Grace Lindqvist, 67, has taken theophylline for years for her lung disease. Her levels have been stable. Four days ago an urgent care doctor started ciprofloxacin for a urinary tract infection.\n\nToday her husband brings her to the emergency department after a seizure at home. Before it, she complained of nausea and a racing heart. She has never had a seizure. She had a CT head two years ago after a fall, which was normal. She drinks one glass of wine on weekends and has never smoked.\n\nHer husband thinks the seizure came from poor sleep, since she has been up at night with urinary frequency. Her sister has epilepsy.\n\nVitals: T 37.0°C, HR 118, BP 134/78, RR 18.\nExam: Drowsy but rousable, no focal neurological signs. Mild suprapubic tenderness.\nLabs: Theophylline level above the therapeutic range. Sodium, glucose and calcium normal.\n\nHow is this adverse drug reaction best classified?",
+   "o": [
+    "Unpredictable idiosyncratic ADR from a genetic enzyme defect",
+    "Unpredictable pseudoallergic ADR from mast cell activation",
+    "Unpredictable intolerance ADR after a small dose of drug",
+    "Immunologic ADR mediated by antibodies to ciprofloxacin",
+    "Predictable non-immunologic ADR from a drug-drug interaction"
+   ],
+   "a": 4,
+   "e": "Correct: E. Ciprofloxacin is a potent CYP1A2 inhibitor. Inhibiting metabolism decreases clearance of other drugs and makes them more potent and potentially more toxic. DDIs are predictable non-immunologic ADRs, as with seizure from theophylline while taking erythromycin.\nA: Idiosyncratic ADRs, like hemolysis in G6PD deficiency after primaquine, are unpredictable. Her raised level has a clear cause.\nB: Pseudoallergic reactions are anaphylactoid, as after radiocontrast media.\nC: Intolerance is a reaction to a single small dose, like tinnitus after aspirin. Her level is above range.\nD: She has no allergic features, and the toxicity follows a raised level.\nRed herring: Her sister's epilepsy and poor sleep tempt a primary seizure. The high theophylline level after starting ciprofloxacin decides it.\nTakeaway: Alteration in drug elimination is the most common cause of adverse drug interaction.",
+   "l": [
+    "W8 O43",
+    "W8 O45"
+   ]
+  },
+  {
+   "c": "PD interaction",
+   "p": "Mr. Harold Fitzgerald, 72, is seen for weakness and palpitations. He has heart failure and hypertension. Two weeks ago his cardiologist added spironolactone, a potassium-sparing diuretic, to his ramipril, an ACE inhibitor. He has taken ramipril for six years.\n\nHe eats a banana with breakfast each day, which he has done for decades. He takes acetaminophen for knee pain and no anti-inflammatory drugs. He wonders whether his new low-salt diet is the problem, since his wife now uses a salt substitute. His kidney function was normal at his last check.\n\nHe does not drink alcohol. He has no vomiting or diarrhea.\n\nHe lives with his wife, who manages his pill organizer. He walks to the mailbox daily but has felt too tired this week.\n\nVitals: BP 118/70, HR 54, irregular.\nExam: Mild ankle edema. Chest clear. Generalized weakness, no focal deficit.\nLabs: Potassium 6.4 mmol/L (3.5-5.0). Sodium 136 mmol/L. Creatinine stable from baseline. ECG shows peaked T waves.\n\nWhat best explains his hyperkalemia?",
+   "o": [
+    "A drug-disease interaction from heart failure inhibiting drug metabolism",
+    "A pharmacodynamic interaction between spironolactone and ramipril",
+    "A pharmacokinetic interaction that reduced the clearance of ramipril by the liver",
+    "An idiosyncratic reaction to spironolactone from a genetic enzyme variant",
+    "A drug-food interaction from the daily banana he has eaten for decades"
+   ],
+   "a": 1,
+   "e": "Correct: B. K+-sparing diuretics combined with ACE inhibitors carry a risk of hyperkalemia. PD interactions involve drugs with complementary or antagonistic effects.\nA: The notes give viral infection, not heart failure, as the drug-disease interaction that inhibits metabolism.\nC: Nothing points to altered drug disposition. The two drugs add their effects on potassium.\nD: Hyperkalemia here is predictable from the drug pair, not idiosyncratic.\nE: His banana habit is decades old and stable. The change was the new diuretic.\nRed herring: The salt substitute and the daily banana tempt a dietary cause. The timing with spironolactone points to the drug pair.\nTakeaway: PK interactions change drug disposition. PD interactions combine drug effects.",
+   "l": [
+    "W8 O46",
+    "W8 O45"
+   ]
+  },
+  {
+   "c": "ADR classification",
+   "p": "Ms. Priya Raman, 45, has a CT scan with intravenous contrast to look for a kidney stone. Within five minutes of the injection she develops flushing, hives across her chest, and wheezing. The team treats her and she recovers within the hour.\n\nShe has never had contrast before. She has no known drug allergies. She has seasonal hay fever and takes a nasal spray in spring. She ate shellfish at a restaurant the night before and wonders if that caused the reaction. Her mother had a penicillin allergy.\n\nShe takes no regular medications and was given the standard dose of contrast. The technologist confirms the correct agent, dose and route were used.\n\nVitals after recovery: BP 122/76, HR 84, SpO2 98%.\nExam: Fading hives. Chest clear.\n\nShe works as an accountant and runs three times a week. She has never had hives before. She drove herself to the appointment and plans to return to work afterward.\n\nHow is this reaction best classified?",
+   "o": [
+    "Medication error with an adverse event",
+    "Unpredictable idiosyncratic reaction",
+    "Predictable pharmacological side effect",
+    "Unpredictable intolerance reaction",
+    "Unpredictable pseudoallergic reaction"
+   ],
+   "a": 4,
+   "e": "Correct: E. An anaphylactoid reaction after radiocontrast media is the notes' example of an unpredictable pseudoallergic ADR. The right drug, dose and route were used, so it is an ADR, not an error.\nA: An error requires a mistake. The technologist confirmed correct agent, dose and route.\nB: Idiosyncratic means hemolysis in G6PD deficiency after primaquine.\nC: A predictable side effect is an expected drug effect, like dry mouth from antihistamines.\nD: Intolerance means a reaction to a single small dose, like tinnitus after aspirin.\nRed herring: The shellfish dinner and her mother's penicillin allergy tempt a food or inherited allergy. The reaction came minutes after contrast.\nTakeaway: An ADR happens even with the right drug, right dose and right route.",
+   "l": [
+    "W8 O43",
+    "W8 O41"
+   ]
+  },
+  {
+   "c": "Patient safety terms",
+   "p": "On a busy medical ward, Mr. Joseph Allard, 80, is prescribed enoxaparin. The order is entered at ten times the intended dose because of a misplaced decimal point. The pharmacist reviews the order and calls the resident, who corrects it before any dose leaves the pharmacy. Mr. Allard receives the correct dose that evening and has no bleeding.\n\nHe has atrial fibrillation and kidney disease. His daughter is a nurse and asks the team what happened. The resident is upset and asks whether this counts as an adverse drug reaction. A charge nurse says it should be reported as a preventable adverse event.\n\nMr. Allard had a minor bruise on his arm the next day, at the site where blood was drawn.\n\nThe pharmacy has a double-check system for anticoagulants. The resident has been on call for 20 hours. The hospital asks staff to report all incidents to the safety team.\n\nVitals: BP 130/78, HR 76 irregular.\nExam: Small bruise at the venipuncture site. No other bleeding.\n\nWhich term best describes the ordering incident?",
+   "o": [
+    "Idiosyncratic reaction",
+    "Near miss",
+    "Preventable adverse event",
+    "Pharmacological side effect",
+    "Adverse drug reaction"
+   ],
+   "a": 1,
+   "e": "Correct: B. A near miss is when something bad almost happened. The pharmacist caught the error before the drug reached the patient.\nA: Idiosyncratic reactions are unpredictable reactions, like hemolysis in G6PD deficiency.\nC: A preventable adverse event needs harm that happened and was avoidable. No wrong dose reached him.\nD: A side effect is an expected drug effect at normal doses.\nE: An ADR needs a noxious effect at normal doses with the right drug, dose and route.\nRed herring: The bruise tempts calling it harm, but it came from the blood draw. The wrong dose never reached him.\nTakeaway: An error is something bad that happens because someone or something made a mistake.",
+   "l": [
+    "W8 O41"
+   ]
+  },
+  {
+   "c": "Aging PK and PD",
+   "p": "Mrs. Ruth Abernathy, 84, was started on diazepam for anxiety three weeks ago by a walk-in clinic. Her daughter says she has become drowsy through the day, unsteady on her feet, and fell in the kitchen yesterday. She takes the same dose a 40-year-old would take.\n\nShe has osteoarthritis and mild hypertension. She takes amlodipine and acetaminophen. She drinks no alcohol. Her daughter wonders if the drowsiness comes from a \"bad batch\" of pills from a new pharmacy. Her neighbour, also 84, takes the same drug without problems.\n\nHer weight has fallen to 48 kg. Her last creatinine was mildly raised.\n\nShe lives with her daughter and used to walk to church each Sunday. She has no chest pain or palpitations. Her appetite has dropped since starting the pill.\n\nVitals: BP 126/70 lying, 118/68 standing. HR 70.\nExam: Drowsy, slow to answer, oriented. Unsteady gait. Bruise on the left forearm. No focal neurological signs.\n\nWhat best explains her response to diazepam?",
+   "o": [
+    "Decreased sensitivity to sedation, which needed a higher dose",
+    "Longer half-life with age plus increased sensitivity to sedation",
+    "A drug-drug interaction between amlodipine and diazepam",
+    "Faster liver metabolism with age, giving toxic active metabolites",
+    "A smaller volume of distribution with age, shortening the half-life"
+   ],
+   "a": 1,
+   "e": "Correct: B. Diazepam's half-life increases with age from lower clearance and a larger volume of distribution. Older adults also have increased sensitivity to benzodiazepine sedation and psychomotor impairment.\nA: Sensitivity to benzodiazepines increases with age.\nC: The notes give no interaction between amlodipine and diazepam.\nD: Liver function and metabolism decrease with age.\nE: A larger volume of distribution lengthens the half-life. Diazepam's volume rises with age.\nRed herring: The new pharmacy and her neighbour who tolerates the drug distract from age-related PK and PD change.\nTakeaway: Doses should be reduced in the elderly.",
+   "l": [
+    "W8 O37",
+    "W8 O38"
+   ]
+  },
+  {
+   "c": "Renal dosing",
+   "p": "Mr. Ahmed Siddiqui, 76, has cellulitis of his lower leg. You plan to treat him with penicillin. He has had type 2 diabetes for 20 years and hypertension for 15 years. His family doctor told him last year that his kidneys \"are not what they used to be.\"\n\nHe is allergic to sulfa drugs, which gave him a rash. He tolerated penicillin as a child. He takes metformin, ramipril and atorvastatin. His son asks whether he should get \"the full adult dose to knock it out fast.\"\n\nHis creatinine clearance today is 35 mL/min. His liver tests are normal.\n\nHe lives with his son and walks with a cane. He has no fever at home until today. He has no nausea or vomiting and is eating and drinking well. He weighs 82 kg.\n\nVitals: T 38.0°C, HR 92, BP 138/82.\nExam: Warm, red, tender area on the right shin with a clear border. No abscess.\n\nBased on the notes, which penicillin dose is appropriate?",
+   "o": [
+    "No penicillin, since CKD bars its use",
+    "20-50% of the usual dose",
+    "75% of the usual dose",
+    "Double the usual dose",
+    "The usual dose"
+   ],
+   "a": 2,
+   "e": "Correct: C. Creatinine clearance predicts renal clearance of penicillin. With clearance of 10-50 mL/min, give 75% of the dose.\nA: CKD calls for a dose change, not avoiding penicillin.\nB: 20-50% of the dose is for creatinine clearance below 10 mL/min.\nD: Doubling the dose raises the risk of accumulation.\nE: The usual dose is for creatinine clearance above 50 mL/min.\nRed herring: His son's wish for a strong dose and his sulfa allergy distract. His clearance of 35 sets the dose.\nTakeaway: CKD stage 3 is a GFR of 30-59 mL/min.",
+   "l": [
+    "W8 O34",
+    "W8 O39"
+   ]
+  },
+  {
+   "c": "Pediatric PK",
+   "p": "A term newborn, 3 days old, is in the neonatal unit with suspected sepsis. A visiting physician from abroad orders chloramphenicol, which he used often in his home country. Over the next two days the baby becomes floppy, feeds poorly, and turns an ashen grey colour.\n\nThe pregnancy was uncomplicated. The mother took prenatal vitamins only. The baby had mild jaundice on day 2 that is fading. The father had a reaction to penicillin as a child and asks if the baby inherited an allergy.\n\nThe unit also started gentamicin at the same time. The nurse notes the baby's urine output is adequate.\n\nThe visiting physician says the drug is cheap and works well against many organisms. The neonatal nurse is concerned and calls the attending neonatologist. The mother is breastfeeding when the baby is awake enough to latch.\n\nVitals: T 36.4°C, HR 170, RR 60, BP low for age.\nExam: Grey, mottled skin. Poor tone. Abdominal distension.\n\nWhat best explains this reaction?",
+   "o": [
+    "An inherited penicillin allergy passed on from the father",
+    "Increased percutaneous absorption through thin newborn skin",
+    "Faster CYP450 activity at birth, giving toxic metabolites",
+    "Gentamicin nephrotoxicity, which is higher in newborns",
+    "Low glucuronidation at birth, so chloramphenicol builds up"
+   ],
+   "a": 4,
+   "e": "Correct: E. Phase II glucuronidation is reduced at birth, and chloramphenicol is a UGT2B7 substrate. It builds up and causes grey baby syndrome.\nA: He has had no penicillin, and the picture fits a known chloramphenicol toxicity.\nB: Chloramphenicol was given systemically, not on the skin.\nC: CYP450 activity is low at birth, not high.\nD: Gentamicin has decreased nephrotoxicity in children, and his urine output is adequate.\nRed herring: The father's allergy and the gentamicin distract. The grey colour after chloramphenicol is the clue.\nTakeaway: Phase I CYP activity is low at birth and exceeds adult values at 3-6 years.",
+   "l": [
+    "W8 O37",
+    "W8 O38"
+   ]
+  },
+  {
+   "c": "Pediatric PK",
+   "p": "Lucas, 4 months old, has widespread eczema. His parents bought a high-potency corticosteroid cream online and applied it thickly over his trunk, arms and legs three times a day for a month. They used the same amount the father uses for his own psoriasis.\n\nHe now has puffy cheeks, poor weight gain and thin skin over the treated areas. His parents feed him breast milk and started rice cereal last week. They wonder if the cereal is the cause. His older sister used the same cream at age 10 without problems.\n\nHe was born at term and has had all his vaccines.\n\nHis parents read that eczema should be treated aggressively. They did not see a doctor before using the cream. The baby is not on any oral medications.\n\nVitals: T 36.9°C, HR 130, BP raised for age.\nExam: Round face. Thin, shiny skin over the trunk. Weight has dropped from the 50th to the 15th percentile.\n\nWhat best explains why Lucas had systemic effects when his sister did not?",
+   "o": [
+    "Faster CYP3A4 activity in infants turned the steroid into a toxin",
+    "A drug-food interaction between the steroid and the rice cereal",
+    "Higher glomerular filtration in infants concentrated the steroid",
+    "Higher skin absorption and a larger surface area for weight",
+    "Lower stomach acid production in infants increased cream absorption"
+   ],
+   "a": 3,
+   "e": "Correct: D. Infants have increased percutaneous absorption of corticosteroids. Their body surface area to weight is larger, so systemic exposure in mg/kg rises.\nA: CYP activity is low at birth, not high.\nB: The notes give no interaction between steroids and cereal.\nC: GFR is low in infancy and reaches adult values at 6-12 months.\nE: Stomach acid affects oral drugs, not a cream on the skin.\nRed herring: The new cereal and his sister's safe use distract. Infant skin and body surface area explain the difference.\nTakeaway: Children lack age-appropriate formulations, which complicates dosing.",
+   "l": [
+    "W8 O37",
+    "W8 O39"
+   ]
+  },
+  {
+   "c": "Steady state",
+   "p": "Mrs. Elena Petrov, 61, starts a new heart rhythm drug today. The drug has a half-life of 12 hours and is given at the same dose twice a day. She has a busy job and wants to know when the drug will have its full, stable effect.\n\nHer pharmacist mentioned that a larger first dose is sometimes used. Her husband read online that doubling the daily dose would make the drug reach a steady level twice as fast. She takes no other medications. Her kidney and liver function are normal.\n\nShe asks whether she should take the doses at exact 12-hour intervals or whether \"roughly morning and evening\" is fine for compliance.\n\nShe will start the drug at the pharmacy downstairs today. She has never taken a heart rhythm drug before. Her cardiologist plans a follow-up ECG in one week.\n\nVitals: BP 128/78, HR 88 irregular.\nExam: Irregular rhythm, otherwise normal.\n\nWithout a loading dose, about how long will it take to reach steady state?",
+   "o": [
+    "24 hours, and doubling the dose will halve that time",
+    "5 to 7 days, and only a loading dose will shorten it",
+    "36 to 60 hours, and doubling the dose will not shorten it",
+    "36 to 60 hours, and doubling the dose will halve that time",
+    "12 hours, and doubling the dose will halve that time"
+   ],
+   "a": 2,
+   "e": "Correct: C. Steady state takes 3-5 half-lives and is independent of dose. 3 to 5 times 12 hours is 36 to 60 hours.\nA: Two half-lives fall short, and dose does not change the time.\nB: 5 to 7 days is far more than 3-5 half-lives of 12 hours.\nD: The time is right, but steady state is independent of dose.\nE: One half-life is not steady state, and dose does not change the time.\nRed herring: Her husband's doubling idea tempts B, C and D. A loading dose reaches therapeutic levels faster, but dose size does not change the time to steady state.\nTakeaway: A loading dose is larger than the maintenance dose and reaches therapeutic concentrations more rapidly.",
+   "l": [
+    "W8 O29",
+    "W8 O32"
+   ]
+  },
+  {
+   "c": "Therapeutic window",
+   "p": "Two patients start new drugs in your clinic on the same day.\n\nMr. Tom Haines, 55, starts Drug W, which has a narrow therapeutic window. The dose needed varies widely between people, and toxic levels are close to effective ones. He lives alone and works night shifts.\n\nMs. Lin Zhao, 48, starts Drug Y, which has a wide therapeutic window. The ED50 is far below the toxic dose. She has young children and a busy schedule.\n\nA resident proposes the same plan for both: start at the standard ED50 dose and see them back in six months. A second resident suggests titrating both slowly from a low dose with weekly blood tests.\n\nBoth patients have normal kidney and liver function. Neither takes other medications.\n\nMr. Haines has missed appointments in the past because of his shifts. Ms. Zhao prefers a simple plan with few visits.\n\nVitals: Both normal.\nExam: Both normal.\n\nWhich dosing plan matches the notes?",
+   "o": [
+    "Start both drugs at the ED50 and review them in six months",
+    "Titrate Drug W with monitoring, and start Drug Y at the ED50",
+    "Titrate both drugs slowly with weekly blood tests",
+    "Avoid Drug W, since narrow window drugs are contraindicated",
+    "Start Drug W at the ED50, and titrate Drug Y with monitoring"
+   ],
+   "a": 1,
+   "e": "Correct: B. Use the ED50 as a starting dose when there is a wide therapeutic window. Titrate the dose when there is a narrow therapeutic window.\nA: A narrow window drug needs titration and monitoring, not a fixed start.\nC: A wide window drug starts at the ED50 without slow titration.\nD: A narrow window calls for care in dosing, not avoidance.\nE: This reverses the rule.\nRed herring: The second resident's cautious plan sounds safe but adds needless testing for Drug Y. The window sets the approach.\nTakeaway: Dosing intervals should be convenient to promote patient compliance.",
+   "l": [
+    "W8 O30",
+    "W8 O31"
+   ]
+  },
+  {
+   "c": "Antagonists",
+   "p": "A pharmacology lab tests an agonist on isolated muscle tissue, then repeats the test with Drug X added. A student plots both dose-response curves.\n\nWith the agonist alone, the maximal response (Emax) is 100 units and the EC50 is 10 nM. With Drug X present, the maximal response falls to 60 units even at high agonist doses. The EC50 stays at 10 nM.\n\nThe student thinks Drug X must be a competitive antagonist, since \"it blocks the receptor.\" Another student says Drug X is a partial agonist because the response is less than full. Drug X alone produces no response.\n\nThe lab supervisor notes that adding more agonist does not restore the maximal response.\n\nThe supervisor asks the students to classify Drug X from the shape of the curves alone. The tissue preparation is fresh and responds normally to other agonists. The experiment is repeated three times with the same result.\n\nWhich type of drug is Drug X?",
+   "o": [
+    "Competitive antagonist",
+    "Partial agonist",
+    "Positive allosteric modulator",
+    "Non-competitive antagonist",
+    "Inverse agonist"
+   ],
+   "a": 3,
+   "e": "Correct: D. Non-competitive antagonists decrease the efficacy (Emax) of agonists but do not change the potency (EC50).\nA: Competitive antagonists decrease potency but do not change efficacy. Emax would be restored with more agonist.\nB: A partial agonist has intrinsic activity. Drug X alone produces no response.\nC: A positive allosteric modulator enhances agonist binding and would not lower Emax.\nE: An inverse agonist decreases the number of activated receptors on its own.\nRed herring: The first student's 'blocks the receptor' tempts B. The unchanged EC50 with a lower Emax marks non-competitive.\nTakeaway: Lower EC50 means a more potent drug.",
+   "l": [
+    "W8 O4",
+    "W8 O6"
+   ]
+  },
+  {
+   "c": "Partial agonists",
+   "p": "Mr. Kevin Brandt, 50, takes Drug F, a full agonist at a pain receptor, for severe chronic back pain. His pain has been well controlled for months. A covering doctor adds Drug P, a partial agonist at the same receptor, thinking that two drugs at the same receptor would give better pain relief.\n\nWithin a day, Kevin's pain is worse than it has been in months. He thinks he pulled his back while shovelling snow on the weekend. His wife wonders whether Drug P was a \"bad batch.\" He has no fever and no new weakness.\n\nHe takes no other medications. His kidney and liver function are normal.\n\nHe works in a warehouse and has missed two days of work this week. He took his doses on time. He has no bowel or bladder problems and no numbness.\n\nVitals: BP 140/88, HR 96.\nExam: Diffuse lower back tenderness. Normal strength, reflexes and sensation in the legs.\n\nWhat best explains his worse pain?",
+   "o": [
+    "Drug P is a non-competitive antagonist that lowers Drug F's potency",
+    "Drug P is an inverse agonist that activates more receptors",
+    "Drug P acts as a full agonist and adds to the effect of Drug F",
+    "Drug P induces the metabolism of Drug F and lowers its levels",
+    "Drug P acts as an antagonist when the full agonist is present"
+   ],
+   "a": 4,
+   "e": "Correct: E. In the presence of a full agonist, a partial agonist acts as an antagonist. It produces less than the full effect and displaces the full agonist.\nA: Non-competitive antagonists change efficacy, not potency, and Drug P is an agonist.\nB: An inverse agonist decreases the number of activated receptors.\nC: A partial agonist produces less than the full effect.\nD: Nothing in the case points to enzyme induction. The effect came within a day at the receptor.\nRed herring: Shovelling snow and a bad batch offer innocent causes. The timing with Drug P points to the receptor effect.\nTakeaway: In the absence of a full agonist, a partial agonist acts as an agonist.",
+   "l": [
+    "W8 O4",
+    "W8 O33"
+   ]
+  },
+  {
+   "c": "Routes of administration",
+   "p": "Mrs. Olive Becker, 79, has advanced cancer and is receiving palliative care at home. For two days she has vomited several times a day and cannot keep down her oral pain medication. She is drowsy and has trouble swallowing even sips of water.\n\nHer daughter, who lives with her, is not a health professional. The home care nurse visits once a week. The family wants to keep her at home and avoid a hospital trip. Her daughter asks about an IV line, since a cousin had one in hospital.\n\nShe has no skin breakdown. She had a port removed years ago after an infection.\n\nShe has a supportive family and a clear advance care plan. She wants to stay comfortable at home until the end. The palliative team answers the phone at night.\n\nVitals: BP 104/62, HR 98, RR 18.\nExam: Thin, drowsy, dry mouth. Abdomen soft.\n\nWhich route best fits her pain medication now?",
+   "o": [
+    "Rectal",
+    "Pulmonary",
+    "Intramuscular",
+    "Intravenous",
+    "Oral"
+   ],
+   "a": 0,
+   "e": "Correct: A. The rectal route is useful when patients are unconscious or vomiting. A good fraction of the drug bypasses the portal circulation and liver.\nB: Pulmonary is best for local actions and decreasing systemic exposure.\nC: IM is painful, invasive and requires a specialized care skillset.\nD: IV needs a health professional to give it, carries infection risk, and she had a past line infection.\nE: She is vomiting and cannot swallow.\nRed herring: The cousin's hospital IV tempts B. A daughter without training at home and frequent vomiting point to rectal.\nTakeaway: Route matters for children, unconscious or vomiting patients, mobility issues and when compliance is life-threatening.",
+   "l": [
+    "W8 O9"
+   ]
+  },
+  {
+   "c": "WHO 6 steps",
+   "p": "Mr. Frank Delaney, 70, has newly diagnosed high blood pressure. You and he agreed on a goal of reducing his stroke risk. You looked up the guideline, which lists an ACE inhibitor as a standard first choice, and you plan to prescribe it.\n\nBefore writing the prescription, you review his chart. You check his kidney function, list every prescription, cream, inhaler and supplement he uses, ask about past drug reactions and allergies, and ask whether his insurance covers the drug. You also ask whether he agrees with the plan.\n\nHe takes an over-the-counter potassium supplement that a friend recommended. His last creatinine was mildly raised. He asks to start tonight.\n\nHe is a retired mechanic who lives with his wife. He has no history of drug allergies. His insurance is a retirement plan through his old employer.\n\nVitals: BP 156/94, HR 72.\nExam: Normal heart sounds. No edema.\n\nWhich WHO step of rational prescribing are you completing?",
+   "o": [
+    "Step 3b, verify the suitability of your treatment",
+    "Step 5, give information, instructions and warnings",
+    "Step 2, specify the therapeutic objective",
+    "Step 3a, choose your standard treatment",
+    "Step 6, monitor or stop treatment"
+   ],
+   "a": 0,
+   "e": "Correct: A. Step 3b covers other medications, medication history, PMHx, kidney and liver disease, cost, access and whether the patient agrees with the plan.\nB: Step 5 comes after starting treatment and covers initiation, side effects and warnings.\nC: Step 2 was the goal of reducing stroke risk.\nD: Step 3a was choosing the ACE inhibitor from the guideline.\nE: Step 6 is follow-up and stopping treatment.\nRed herring: His wish to start tonight tempts step 4 or 5. The checks on kidneys, other drugs and cost are step 3b.\nTakeaway: Step 1 is defining the patient's problem.",
+   "l": [
+    "W8 O10",
+    "W8 O14"
+   ]
+  },
+  {
+   "c": "Sex and drug response",
+   "p": "Ms. Sandra Kim, 46, started zolpidem for insomnia two weeks ago at the same dose her husband takes. She now feels groggy each morning. Yesterday she drifted into the next lane while driving to work at 8 a.m.\n\nShe is otherwise healthy and takes no other medications. She drinks coffee in the morning and no alcohol. She blames the grogginess on the stress of a new job. Her husband has taken the same dose for a year with no morning effects. She weighs 58 kg and he weighs 90 kg.\n\nShe asks whether she should switch to a \"stronger brand\" so she sleeps more deeply and wakes refreshed.\n\nShe sleeps about six hours a night. She has no snoring and no daytime naps. She works as a lawyer and drives 40 minutes to work. She keeps the pill bottle on her nightstand.\n\nVitals: BP 118/72, HR 68.\nExam: Normal.\n\nWhat best explains her morning impairment?",
+   "o": [
+    "Caffeine inducing zolpidem metabolism and causing rebound effects",
+    "A genetic CYP2D6 ultrarapid metabolizer phenotype in her family",
+    "Lower zolpidem metabolism in women, raising morning sedation",
+    "Increased CYP3A4 activity in women, producing toxic metabolites",
+    "Higher renal blood flow in women, clearing zolpidem too quickly"
+   ],
+   "a": 2,
+   "e": "Correct: C. Women have an increased risk of excessive daytime sedation and impaired driving with zolpidem, from lower rates of drug metabolism.\nA: The notes give no caffeine interaction with zolpidem.\nB: Nothing in the case points to CYP2D6 variation.\nD: Higher CYP3A4 activity in women does not explain zolpidem sedation in the notes.\nE: Men, not women, have higher renal blood flow and GFR.\nRed herring: Job stress and her wish for a stronger brand distract. Her sex and the same dose as her husband explain it.\nTakeaway: Women have increased sensitivity to opioid analgesic effects.",
+   "l": [
+    "W8 O39",
+    "W8 O35"
+   ]
+  },
+  {
+   "c": "Race and drug response",
+   "p": "Mr. Kenji Watanabe, 62, of Japanese descent, has high LDL cholesterol. His cardiologist plans to start rosuvastatin. He has hypertension controlled on amlodipine and no kidney disease.\n\nHis friend, of European descent, takes rosuvastatin 40 mg and told Kenji to ask for \"the same dose that worked for me.\" Kenji also read online that statins cause diabetes and is anxious about starting. He drinks grapefruit juice once a month. He walks daily.\n\nHe had muscle cramps last summer after a long hike, which went away with rest.\n\nHis father had a heart attack at 60. Kenji is worried about the same thing. He works as an engineer and travels often for work. He wants a plan that will not need many visits. His cardiologist wants to use the lowest safe starting dose.\n\nVitals: BP 132/80, HR 70.\nExam: Normal.\nLabs: LDL raised. Creatinine normal. CK normal.\n\nWhat is the best consideration for his starting dose?",
+   "o": [
+    "Asians need about 2x the dose of Caucasians, so start higher",
+    "Asians reach 2x the levels of Caucasians, so start lower",
+    "Grapefruit juice raises rosuvastatin levels, so avoid statins",
+    "His hike cramps show statin intolerance, so avoid statins",
+    "Race has no effect on statin levels, so use his friend's dose"
+   ],
+   "a": 1,
+   "e": "Correct: B. Asians have 2x higher rosuvastatin plasma concentrations than Caucasians with the same dose, with a risk of rhabdomyolysis.\nA: The notes give the reverse: higher levels, not a higher dose need.\nC: The grapefruit interaction applies to some statins through CYP3A4. Monthly juice does not rule out a statin.\nD: His cramps came after a hike, before any statin.\nE: Race is considered in prescribing for rosuvastatin.\nRed herring: His friend's dose, the monthly grapefruit and the hike cramps distract. Race sets the starting dose.\nTakeaway: Tacrolimus needs 2x the dose in African Americans from CYP3A5 variation.",
+   "l": [
+    "W8 O36",
+    "W8 O35"
+   ]
+  },
+  {
+   "c": "Polypharmacy",
+   "p": "Mrs. Beatrice Nolan, 81, comes for her annual review with a bag of 11 pill bottles. Six months ago she started amlodipine for blood pressure and developed ankle swelling. A walk-in doctor then prescribed furosemide for the swelling. She then had urinary frequency and was given a bladder pill.\n\nShe lives alone and uses a dosette her pharmacist fills. She has mild memory problems. She says, \"I take whatever they give me.\" Her son thinks she needs more pills because she still feels unwell. She is covered by the Ontario Drug Benefit.\n\nShe has no chest pain or shortness of breath.\n\nShe used to garden each summer but gave it up this year because she feels tired. She sees three different doctors and uses two pharmacies. Her son lives nearby and drives her to appointments.\n\nVitals: BP 122/70 sitting, 104/64 standing. HR 74.\nExam: Mild ankle edema. Mildly unsteady gait.\n\nWhich statement best describes her situation?",
+   "o": [
+    "A prescribing cascade, so her drugs need review for deprescribing",
+    "Poor adherence, so a blister pack alone will solve the problem",
+    "A drug-food interaction, so she should change her diet first",
+    "Undertreated disease, and another drug should be added for her symptoms",
+    "Normal aging, so no change to her medication list is needed"
+   ],
+   "a": 0,
+   "e": "Correct: A. Amlodipine caused swelling, treated with furosemide, which caused frequency, treated with a bladder pill. This is a prescribing cascade. Her 11 drugs meet the definition of polypharmacy, and review should eliminate unnecessary medications.\nB: She already uses a dosette. The problem is the drugs, not adherence.\nC: Nothing points to a food interaction.\nD: Adding drugs to treat drug effects worsens the cascade.\nE: Her symptoms follow each new drug, not aging.\nRed herring: Her son's push for more pills tempts B. Each new symptom followed a new drug.\nTakeaway: Review medications at least annually and ask: are you treating effects of another drug?",
+   "l": [
+    "W8 O40",
+    "W8 O50"
+   ]
+  },
+  {
+   "c": "Drug pricing",
+   "p": "A company wins Health Canada approval for a new patented drug for macular degeneration. A provincial drug plan official asks which federal body sets the maximum price the company is allowed to charge, before value for money is judged.\n\nWhich body sets price ceilings for patented drugs?",
+   "o": [
+    "Health Products and Food Branch",
+    "Pan-Canadian Pharmaceutical Alliance",
+    "Canadian Agency for Drugs and Technologies in Health",
+    "Patented Medicine Prices Review Board"
+   ],
+   "a": 3,
+   "e": "Correct: D. The Patented Medicine Prices Review Board, a federal body, sets price ceilings for patented drugs.\nA: The Health Products and Food Branch of Health Canada approves drugs for sale.\nB: The pCPA negotiates the drug price with the company.\nC: CADTH evaluates value for money.\nRed herring: Approval by Health Canada tempts D, but approval is about quality, safety and efficacy, not price.",
+   "l": [
+    "W8 O21"
+   ]
+  },
+  {
+   "c": "Drug development",
+   "p": "Two years after a new diabetes drug reaches pharmacies, doctors across Canada report a rare liver injury that no trial detected. Earlier trials compared it head to head with standard care in thousands of patients.\n\nAt which stage of drug development is this ADR being detected?",
+   "o": [
+    "Phase II",
+    "Phase IV",
+    "Phase I",
+    "Phase III"
+   ],
+   "a": 1,
+   "e": "Correct: B. Phase IV is post-market surveillance, after the drug is sold.\nA: Phase II is the first study in patients.\nC: Phase I is typically 20 male volunteers aged 21-30.\nD: Phase III is the head-to-head comparison with standard of care, before sale.\nRed herring: The mention of head-to-head trials tempts Phase III.\nTakeaway: Report new drugs or unusual adverse events to Health Canada.",
+   "l": [
+    "W8 O47",
+    "W8 O48"
+   ]
+  },
+  {
+   "c": "Prescription terms",
+   "p": "A pharmacist calls about an eye drop prescription that reads \"1 q.t.t. O.S. b.i.d.\" The patient told the pharmacist the drops are for her right eye, which had surgery last month. The prescriber is away until tomorrow.\n\nHow should the pharmacist read the order?",
+   "o": [
+    "One drop in the right eye twice a day",
+    "One drop in the left eye every other day",
+    "One drop in both eyes once a day",
+    "One drop in the left eye twice a day"
+   ],
+   "a": 3,
+   "e": "Correct: D. q.t.t. means drop, O.S. means in the left eye, and b.i.d. means twice a day. The mismatch with her right eye needs a call to the prescriber.\nA: The right eye is O.D.\nB: Every other day is q.o.d.\nC: Both eyes is O.U., and once a day is q.d.\nRed herring: The patient's report about her right eye tempts B.",
+   "l": [
+    "W8 O28"
+   ]
+  },
+  {
+   "c": "Pharmacological targets",
+   "p": "A medical student studies a new diabetes drug that blocks glucose reabsorption by the SGLT2 transporter in the kidney. A classmate insists the drug must act on a receptor, since \"all drugs bind receptors.\"\n\nWhich class of pharmacological target does SGLT2 belong to?",
+   "o": [
+    "Ligand-gated ion channel",
+    "Endogenous molecule",
+    "Transport protein",
+    "Enzyme-linked receptor"
+   ],
+   "a": 2,
+   "e": "Correct: C. Transport proteins are a class of target, with the SGLT2 transporter and Na+/K+ ATPase as examples.\nA: Ligand-gated ion channels include cholinergic nicotinic receptors.\nB: Endogenous molecules include HCl, RANKL and nucleic acids.\nD: Enzyme-linked receptors include insulin and tyrosine kinase receptors.\nRed herring: The classmate's claim and the insulin link tempt B.",
+   "l": [
+    "W8 O1",
+    "W8 O3"
+   ]
+  },
+  {
+   "c": "Receptors",
+   "p": "A patient on a thyroid hormone notices that the full effect of a dose change takes weeks, not minutes. A student guesses the hormone works through a fast ion channel, like the nicotinic receptor.\n\nWhich receptor type explains the slow response?",
+   "o": [
+    "Enzyme-linked receptor such as the insulin receptor",
+    "Ligand-gated ion channel that alters membrane potential",
+    "G protein-coupled receptor that phosphorylates proteins",
+    "Intracellular receptor that alters gene expression"
+   ],
+   "a": 3,
+   "e": "Correct: D. Intracellular receptors give a slow response through protein phosphorylation and altered gene expression. Thyroid hormones target them.\nA: Enzyme-linked receptors include insulin and tyrosine kinase receptors.\nB: Ligand-gated ion channels give a fast response.\nC: GPCRs include alpha and beta adrenoceptors targeted by antidepressants and antihistamines.\nRed herring: The student's nicotinic example tempts B.",
+   "l": [
+    "W8 O3"
+   ]
+  },
+  {
+   "c": "Bioavailability",
+   "p": "A drug given orally reaches the circulation at a much lower level than the same dose given intravenously. The patient's stomach and gut absorb the drug well, and he takes it as prescribed.\n\nWhat best explains the lower oral bioavailability?",
+   "o": [
+    "First-pass metabolism",
+    "Enterohepatic recycling",
+    "Poor patient compliance",
+    "A large volume of distribution"
+   ],
+   "a": 0,
+   "e": "Correct: A. Bioavailability is the proportion of parent drug reaching the circulation unaltered. Oral drugs face the first-pass metabolism effect. IV drugs have complete bioavailability.\nB: Enterohepatic recycling reabsorbs drug from bile and prolongs its stay.\nC: He takes the drug as prescribed.\nD: Volume of distribution affects half-life, not the fraction absorbed.\nRed herring: Good gut absorption rules out an absorption problem.",
+   "l": [
+    "W8 O7",
+    "W8 O9"
+   ]
+  },
+  {
+   "c": "Excretion",
+   "p": "A large, conjugated drug is excreted in bile into the duodenum. Gut bacteria deconjugate it, and it is reabsorbed through the hepatic portal vein. Its effect lasts longer than its kidney clearance predicts. A student suggests the liver conjugates it a second time.\n\nWhat is this process called?",
+   "o": [
+    "Enterohepatic recycling",
+    "First-pass metabolism",
+    "Active tubular secretion",
+    "Phase II conjugation"
+   ],
+   "a": 0,
+   "e": "Correct: A. Drug excreted in bile is deconjugated and reabsorbed through the hepatic portal vein. This is enterohepatic recycling.\nB: First-pass metabolism reduces oral drug before it reaches the circulation.\nC: Active tubular secretion is a step of renal excretion.\nD: Phase II conjugation adds hydrophilic groups. The process here reverses it.\nRed herring: The word conjugated tempts D.",
+   "l": [
+    "W8 O7",
+    "W8 O8"
+   ]
+  },
+  {
+   "c": "STEPS",
+   "p": "A retired teacher on a fixed income asks why her new inhaler costs so much. You check her insurance coverage and switch her to a generic with the same evidence. She takes it once a day.\n\nWhich STEPS factor does this address?",
+   "o": [
+    "Simplicity",
+    "Tolerability",
+    "Price",
+    "Effectiveness"
+   ],
+   "a": 2,
+   "e": "Correct: C. Price means clarifying medical insurance coverage and choosing affordable medications, such as generics over brand names.\nA: Simplicity is making the regimen simple, such as q.d. versus b.i.d.\nB: Tolerability is the patient's tolerance and quality of life.\nD: Effectiveness asks whether evidence shows the drug helps her live longer.\nRed herring: Once-daily dosing tempts B, but the problem she raised was cost.",
+   "l": [
+    "W8 O58",
+    "W8 O15"
+   ]
+  },
+  {
+   "c": "Aging PD",
+   "p": "An 82-year-old man starts an alpha1 blocker for urinary symptoms from his enlarged prostate. His son, who takes the same drug at 50, says it never bothered him. The father lives alone and gets up at night to pass urine.\n\nWhich pharmacodynamic change with age is the main concern?",
+   "o": [
+    "Decreased sensitivity to sedation",
+    "Increased cardiac sensitivity",
+    "Decreased heart rate response",
+    "Increased orthostatic hypotension"
+   ],
+   "a": 3,
+   "e": "Correct: D. Older adults have increased orthostatic hypotension with alpha1 blockers.\nA: Sensitivity to benzodiazepine sedation increases with age.\nB: Increased cardiac sensitivity is the change with digoxin.\nC: Decreased heart rate response is the aging change with beta-blockers.\nRed herring: The son's good experience at 50 tempts ignoring age.",
+   "l": [
+    "W8 O37"
+   ]
+  },
+  {
+   "c": "Deprescribing",
+   "p": "A family doctor wants to start a deprescribing program in her practice. Her nurse suggests starting with healthy young adults on one medication, since \"they are easiest to change.\" The practice has many older patients on long medication lists.\n\nWhich group is a target population for deprescribing?",
+   "o": [
+    "Children on vaccine schedules",
+    "Adults starting a new antibiotic",
+    "Patients in palliative care",
+    "Healthy adults on one drug"
+   ],
+   "a": 2,
+   "e": "Correct: C. Target populations for deprescribing are changes to clinical practice guidelines, new comorbidities, polypharmacy and palliative care.\nA: Vaccines are not in the target list.\nB: A new antibiotic course is not a deprescribing target.\nD: Healthy adults on one drug lack polypharmacy.\nRed herring: The nurse's ease argument tempts B.",
+   "l": [
+    "W8 O52"
+   ]
+  },
+  {
+   "c": "Drug utilization",
+   "p": "A policy student writes that Canadian governments pay for nearly all prescription drugs, like doctor visits. Her professor asks her to correct the split of who pays for drug costs in Canada, which spends about $40 billion a year on drugs.\n\nWhich split matches the notes?",
+   "o": [
+    "25% public, 50% private plans, 25% individuals",
+    "100% public through provincial drug plans",
+    "85% public, 10% private plans, 5% individuals",
+    "50% public, 25% private plans, 25% individuals"
+   ],
+   "a": 3,
+   "e": "Correct: D. 50% of drug costs are paid by public expenditure, 25% by private drug plans and 25% by individuals.\nA: This swaps the public and private shares.\nB: Drugs are paid by patients, private plans and governments.\nC: 85% is the share of drug spending on prescription drugs, not the public share.\nRed herring: Universal coverage for doctor visits tempts the student's view.",
+   "l": [
+    "W8 O18",
+    "W8 O16"
+   ]
+  },
+  {
+   "c": "Potency and efficacy",
+   "p": "Two drugs act on the same receptor. Drug A has an EC50 of 5 nM and an Emax of 60 units. Drug B has an EC50 of 50 nM and an Emax of 100 units. A resident says Drug B is better in every way because its EC50 number is bigger.\n\nWhich statement is correct?",
+   "o": [
+    "Drug B is more potent and also more efficacious",
+    "Drug A is more potent, and Drug B is more efficacious",
+    "Drug B is more potent, and Drug A is more efficacious",
+    "Drug A is more potent and also more efficacious"
+   ],
+   "a": 1,
+   "e": "Correct: B. Efficacy (Emax) is the maximal response, so Drug B is more efficacious. Potency is the dose needed for 50% of Emax, and a lower EC50 means a more potent drug, so Drug A is more potent.\nA: Drug B has the higher EC50, so it is less potent.\nC: A bigger EC50 means lower potency, not higher.\nD: Drug B has the higher Emax, so it is more efficacious.\nRed herring: The resident's bigger number argument tempts D.\nTakeaway: Doubling the dose does not double the effect.",
+   "l": [
+    "W8 O6",
+    "W8 O5"
+   ]
+  }
+ ],
+ "objectives": {
+  "W8 O1": "Provide examples of pharmacological targets",
+  "W8 O3": "List the main types of receptors",
+  "W8 O4": "Compare and contrast the actions of an agonist (full, partial and inverse) and antagonist (competitive and noncompetitive)",
+  "W8 O5": "Describe a dose-response curve",
+  "W8 O6": "Describe potency and efficacy of drugs",
+  "W8 O7": "Describe the four basic processes of pharmacokinetics: drug absorption, distribution, metabolism and excretion",
+  "W8 O8": "List factors that affect the rate and extent of drug absorption, distribution, metabolism and excretion",
+  "W8 O9": "Compare the different routes of administration with regards to their main advantages and disadvantages",
+  "W8 O10": "Outline the 6-steps of the World Health Organization’s framework to rational prescribing",
+  "W8 O14": "Outline the process of collecting a medication history, identifying risk factors for adverse effects",
+  "W8 O15": "Outline a basic approach to evidence-based prescribing",
+  "W8 O16": "Describe the governance and funding models the Canadian healthcare",
+  "W8 O18": "Explain the drug utilization in the Canadian Health Care system",
+  "W8 O21": "Summarize the process and regulatory control of drug development and funding",
+  "W8 O28": "Describe the terminology used in prescription",
+  "W8 O29": "Define half-life of a drug, therapeutic range, steady state concentration and loading/maintenance dose",
+  "W8 O30": "Describe the clinical relevance of the therapeutic window of a drug",
+  "W8 O31": "Describe how the therapeutic window of a drug can affect its dosing interval",
+  "W8 O32": "Explain the effects of pharmacokinetics on drug dose regimen",
+  "W8 O33": "Explain how the interplay between pharmacokinetics and pharmacodynamics affects drug response",
+  "W8 O34": "Apply basic principles of pharmacokinetics and pharmacodynamics to clinical scenarios",
+  "W8 O35": "Explain the human genetic variation in the context of variable drug response",
+  "W8 O36": "Provide examples of how human genetic variation(s) can affect the efficacy and safety of drugs",
+  "W8 O37": "Compare the pharmacokinetics and pharmacodynamics changes across the lifespan",
+  "W8 O38": "Identify factors that lead to adverse drug reactions across the lifespan",
+  "W8 O39": "Identify factors that affect therapeutics in different populations",
+  "W8 O40": "Define polypharmacy",
+  "W8 O41": "Define commonly used patient safety incident terms such as adverse drug event, adverse drug reaction, and side effect.",
+  "W8 O43": "Differentiate between Type A and Type B adverse drug reactions and provide clinical examples of each.",
+  "W8 O45": "Explain the pharmacological basis of adverse drug reactions, including pharmacokinetic and pharmacodynamic mechanisms.",
+  "W8 O46": "Describe potential outcomes of pharmacokinetic and pharmacodynamic drug interactions, including both harmful and beneficial effects.",
+  "W8 O47": "Summarize the phases of drug development and identify how adverse drug reactions are studied and detected at each stage.",
+  "W8 O48": "Describe how adverse drug reactions are monitored in Canada, with reference to systems such as the Canada Vigilance Program.",
+  "W8 O50": "Outline strategies to decrease the risk of adverse drug reactions across the lifespan, including risk of potentially harmful medication",
+  "W8 O52": "Define deprescribing and identify the types of patients that benefit most from this strategy",
+  "W8 O58": "Propose approaches to the therapeutic goal with consideration of the suitability to the individual patient with respect to access, efficacy and safety"
+ }
+}

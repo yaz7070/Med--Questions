@@ -1,0 +1,530 @@
+{
+ "title": "Week 3 Question Bank",
+ "context": "Foundations of Medicine, Block 1, Week 3",
+ "questions": [
+  {
+   "c": "Chromosome disorders",
+   "p": "Maya, 15, is referred because she has not started her periods. She is the shortest girl in her grade and has been below the 3rd percentile for height since age 4. She does well in school and is on the honours list, though she struggles with maps and geometry.\n\nHer mother remembers that Maya's hands and feet were puffy at birth. Maya had surgery at age 2 for a narrowing of the aorta. She has no headaches, no weight loss and no chronic bowel symptoms. Her older brother is 6'2\". Her mother had her first period at 13.\n\nHer cousin has Klinefelter syndrome. She plays soccer and has no trouble keeping up.\n\nVitals: BP 118/72 in the right arm, HR 74, height 142 cm (below 3rd percentile).\nExam: Webbed neck. Low posterior hairline. Broad chest. No breast development. Normal intelligence on conversation.\n\nKaryotype: 45,X in all 20 cells counted\n\nWhat is the most likely diagnosis?",
+   "o": [
+    "Turner syndrome",
+    "Edward syndrome (trisomy 18)",
+    "DiGeorge syndrome",
+    "Klinefelter syndrome",
+    "Noonan syndrome"
+   ],
+   "a": 0,
+   "e": "Correct: A. Short stature, primary amenorrhea, a webbed neck, past coarctation of the aorta, puffy hands and feet at birth, normal intelligence with visual-perceptual difficulty and a 45,X karyotype fit Turner syndrome.\nB: Trisomy 18 is 47,+18 with cardiac defects, rocker bottom feet and marked developmental delay.\nC: DiGeorge is a 22q11.2 microdeletion with cleft palate, heart defect, hypocalcemia and immunodeficiency.\nD: Klinefelter syndrome is 47,XXY in a tall male with small testes.\nE: Noonan syndrome is linked to an elevated NT in the notes, but her karyotype is 45,X.\nRed herring: Her cousin's Klinefelter tempts a sex chromosome answer of 47,XXY, and the aortic surgery tempts DiGeorge's heart defect. The 45,X karyotype and amenorrhea settle it.\nTakeaway: Turner karyotypes: 45,X, 45,X/46,XX mosaic, 46,X,iXq, 45,X/46,XY.",
+   "l": [
+    "W3 9.3",
+    "W3 8.2"
+   ]
+  },
+  {
+   "c": "Imprinting",
+   "p": "Noah, 3, is seen for slow development. He was a floppy newborn who fed poorly and needed tube feeding for two weeks. Since 18 months he has had an enormous appetite. His parents now lock the pantry because he takes food at night.\n\nHe walked at 24 months and says about 20 words. His testes are small and one is undescended. His older sister is healthy. His mother's brother has epilepsy.\n\nHe has never had a seizure. He is a calm, quiet child who rarely laughs. He walks with a normal gait and his arms by his sides. He sleeps well and has no breathing pauses at night.\n\nVitals: Weight above the 97th percentile, height on the 10th percentile.\nExam: Low muscle tone. Almond-shaped eyes. Small hands and feet. Small genitals.\n\nMethylation testing: abnormal at 15q11-q13\nFISH: deletion at 15q11-q13 on the chromosome inherited from his father\n\nWhat is the most likely diagnosis?",
+   "o": [
+    "Fragile X syndrome",
+    "Prader-Willi syndrome",
+    "Down syndrome (trisomy 21)",
+    "Angelman syndrome",
+    "Klinefelter syndrome"
+   ],
+   "a": 1,
+   "e": "Correct: B. Hypotonia, hypogonadism, low intellect and obesity with a 15q11-q13 paternal deletion fit Prader-Willi syndrome. Imprinting means the region's expression depends on the parent of origin.\nA: Fragile X is a CGG triplet repeat with transcriptional silencing, not a 15q deletion.\nC: Trisomy 21 is 47,+21 with a flat face, Brushfield spots and upslanting eyes.\nD: Angelman is a 15q11-q13 maternal deletion with seizures, a happy demeanour, stiff-legged gait with arms up and absent speech.\nE: Klinefelter is 47,XXY with tall stature.\nRed herring: His uncle's epilepsy tempts Angelman, which shares the same region. He has no seizures, is calm rather than happy, and the deletion is on the paternal chromosome.\nTakeaway: Genomic imprinting is maintained by methylation. Uniparental disomy, with two maternal copies, also causes Prader-Willi.",
+   "l": [
+    "W3 1.4",
+    "W3 9.3"
+   ]
+  },
+  {
+   "c": "Prenatal screening",
+   "p": "Priya, 41, is 10 weeks pregnant with her second child. Her first child is healthy. She had a miscarriage two years ago. She has well-controlled hypothyroidism.\n\nShe tells you she wants to know her baby's risk of a chromosome problem as early as possible. She is clear she does not want any test that carries a miscarriage risk at this stage. If a screen is positive, she would then consider a diagnostic test.\n\nHer sister had a baby with a neural tube defect. Priya takes 1 mg of folic acid daily and does not smoke. Her husband is 44 and healthy. She works as a pharmacist and has read about several tests online. She asks how long results take, since she is travelling for work in two weeks. She has no bleeding or cramping in this pregnancy.\n\nVitals: BP 116/70, HR 78.\nExam: Uterus consistent with 10 weeks.\n\nDating ultrasound: single live fetus, 10 weeks 1 day\n\nWhich test best fits her wishes today?",
+   "o": [
+    "Amniocentesis this week",
+    "Non-invasive prenatal testing (NIPT)",
+    "Karyotype of both parents first",
+    "Chorionic villi sampling (CVS) now",
+    "Fetal anatomy scan this week"
+   ],
+   "a": 1,
+   "e": "Correct: B. NIPT is done after 9 weeks, uses cell-free fetal DNA from the placenta in maternal serum and screens for T13, T18, T21, X and Y. Maternal age 40 or more is an indication.\nA: Amniocentesis is done at 15 to 20 weeks and carries a 1 in 200 miscarriage risk.\nC: Parental karyotype suits first degree relatives with translocations or 3 or more miscarriages. She had one.\nD: CVS is diagnostic but carries a 1 in 100 miscarriage risk, which she declines.\nE: The fetal anatomy scan at 18 to 20 weeks screens for malformations such as neural tube defects, not early aneuploidy.\nRed herring: Her sister's neural tube defect tempts the anatomy scan, and her past miscarriage tempts parental karyotype. Her age, her timing and her refusal of invasive tests point to NIPT.\nTakeaway: NIPT indications: previous trisomy, maternal age 40 or more, NT over 3.5 mm, positive eFTS.",
+   "l": [
+    "W3 2.6",
+    "W3 2.5"
+   ]
+  },
+  {
+   "c": "Prenatal screening",
+   "p": "Anna, 29, is 12 weeks 4 days into her first pregnancy. She had a nuchal translucency ultrasound with bloodwork as part of her enhanced first trimester screen.\n\nShe feels well. She had mild nausea that has settled. Her husband's brother has cystic fibrosis. She took a cold medication for two days at 6 weeks and is worried it harmed the baby.\n\nShe wants a definite answer about trisomy as soon as it is safe, and she accepts a small miscarriage risk to get it. The clinic offers diagnostic testing now or later in the pregnancy. She has no bleeding and no cramping. She is a teacher and wants to plan her leave. Her family doctor has also mentioned a blood test that looks at the baby's DNA.\n\nVitals: BP 112/68, HR 80.\nExam: Normal.\n\nNuchal translucency: 4.1 mm\neFTS risk for trisomy 21: 1 in 60 (cut-off 1 in 350)\n\nWhich diagnostic test is available soonest?",
+   "o": [
+    "Chorionic villi sampling",
+    "Fetal anatomy scan",
+    "Non-invasive prenatal testing",
+    "Repeat enhanced first trimester screen",
+    "Amniocentesis"
+   ],
+   "a": 0,
+   "e": "Correct: A. She wants a diagnostic answer and accepts a small risk. CVS samples the placenta at 11 to 13 weeks with a 1 in 100 miscarriage risk, so it is the earliest diagnostic option.\nB: The anatomy scan is at 18 to 20 weeks and screens for malformations.\nC: NIPT is a screen, not a diagnostic test.\nD: Repeating the screen gives another risk, not a diagnosis.\nE: Amniocentesis is diagnostic but is done at 15 to 20 weeks.\nRed herring: Her brother-in-law's cystic fibrosis and the cold medication are distractors. NT over 3.5 mm and a positive eFTS need diagnosis, and CVS is the earliest.\nTakeaway: NT over 3.5 mm is linked to aneuploidy, congenital heart defect, skeletal dysplasia and Noonan syndrome.",
+   "l": [
+    "W3 2.5",
+    "W3 2.6"
+   ]
+  },
+  {
+   "c": "Trisomy 21",
+   "p": "Baby Leo is born at term to a 24-year-old mother. On exam he has a flat face, upslanting eyelids, small ears, a single crease on each palm and poor muscle tone. An echocardiogram is booked.\n\nHis mother says her own mother had three miscarriages. His father is healthy. The family is worried because a cousin had a baby with Down syndrome last year, and the cousin was told it would not happen again.\n\nThe genetics team orders a karyotype on Leo. He breastfeeds well but tires quickly. His parents are both only children and have no other family history of chromosome problems. His mother had a normal dating ultrasound but declined first trimester screening because of her age.\n\nVitals: HR 140, RR 44, SpO2 97%.\nExam: Flat facial profile. Brushfield spots. Low tone.\n\nKaryotype: 46,XY,der(14;21)(q10;q10),+21\n\nThe genetics team asks for karyotypes on both parents.\n\nWhat is the cause of Leo's trisomy 21?",
+   "o": [
+    "Mosaicism",
+    "Nondisjunction in meiosis I",
+    "Uniparental disomy",
+    "Balanced reciprocal translocation",
+    "Robertsonian translocation"
+   ],
+   "a": 4,
+   "e": "Correct: E. An extra chromosome 21 attached to chromosome 14 is a Robertsonian translocation. The karyotype has 46 chromosomes with der(14;21).\nA: Mosaicism gives two cell lines, such as 46,XY/47,XY,+21.\nB: Nondisjunction gives 47,XY,+21 with a free extra chromosome.\nC: Uniparental disomy is two copies from one parent, not an extra chromosome.\nD: A balanced reciprocal translocation is between non-homologous chromosomes, such as t(4;20), with no gain.\nRed herring: His young mother argues against age-related nondisjunction, and the cousin's case tempts a family pattern. The grandmother's miscarriages and the der(14;21) point to a translocation that warrants parental karyotypes.\nTakeaway: Acrocentric chromosomes: 13 to 15, 21 and 22.",
+   "l": [
+    "W3 8.4",
+    "W3 9.3"
+   ]
+  },
+  {
+   "c": "Cytogenetic tests",
+   "p": "Amir, 4, is seen in genetics clinic. He has moderate developmental delay. He said his first words at 30 months and still does not put two words together. He also has a heart defect repaired at 6 months, a kidney malformation and an unusual facial appearance.\n\nHis parents are healthy and not related. His older sister is well. There is no family history of miscarriage or stillbirth. A karyotype done at birth was reported as normal.\n\nHis mother asks which test will give the best chance of finding a cause. She has read about a test that looks at many parts of the genome at once. He has had normal hearing and vision tests. He has no seizures. He attends a preschool with a speech therapist, and his growth has stayed on the same lines since birth.\n\nVitals: Weight 10th percentile, height 5th percentile.\nExam: Wide-set eyes, low-set ears. Healed sternotomy scar.\n\nPrior karyotype (G-banding): 46,XY, no rearrangement seen\n\nWhich test should be ordered next?",
+   "o": [
+    "Parental karyotypes",
+    "Repeat karyotype",
+    "FISH for one region",
+    "Quantitative fluorescence PCR",
+    "Chromosomal microarray"
+   ],
+   "a": 4,
+   "e": "Correct: E. Microarray shows the gene content of chromosome imbalance and is ordered for moderate to severe developmental delays and multiple congenital anomalies.\nA: Parental karyotypes suit first degree relatives with translocations or 3 or more miscarriages.\nB: A karyotype is ordered for suspected chromosome syndromes and shows structure. It was already normal.\nC: FISH uses probes for one region and needs a suspected syndrome.\nD: QF-PCR quantifies specific DNA regions and is not the broad test.\nRed herring: The normal karyotype tempts a repeat, and parental testing tempts after a heart defect. Delay plus multiple anomalies is the microarray indication.\nTakeaway: ACMG classes: 1 pathogenic, 2 likely pathogenic, 3 VUS, 4 likely benign, 5 benign.",
+   "l": [
+    "W3 8.2",
+    "W3 9.2"
+   ]
+  },
+  {
+   "c": "Pedigree",
+   "p": "You draw a three-generation pedigree for the Martin family, who have a muscle disease.\n\nThe grandfather was affected and died at 50. His two daughters are unaffected, but each had an affected son. His son is unaffected and has two healthy sons and a healthy daughter. One daughter has a mild weakness in her legs that a doctor called \"skewed.\"\n\nNo women are fully affected. No affected man has passed the disease to his own son. The family is not related by marriage.\n\nThe family asks you to name the most likely mode of inheritance. The grandmother came from a large family with no muscle disease. The affected grandsons are 9 and 12 and both use wheelchairs for long distances. The healthy son's wife is pregnant with a boy and asks whether her baby is at risk.\n\nThe neurologist adds that the affected boys have enlarged calves and a frameshift mutation was found in one of them.\n\nWhich mode of inheritance fits this pedigree?",
+   "o": [
+    "Autosomal dominant",
+    "Mitochondrial",
+    "X-linked",
+    "Digenic",
+    "Autosomal recessive"
+   ],
+   "a": 2,
+   "e": "Correct: C. Males affected almost exclusively, transmission from carrier daughters to sons, and no male-to-male transmission fit X-linked inheritance. Carrier females are mildly affected from skewed X inactivation.\nA: Autosomal dominant shows people with the condition in each generation and male-to-male transmission. The daughters were unaffected.\nB: Mitochondrial disease passes through the mother to all children, and the grandfather passed it on through daughters.\nD: Digenic effects need two nonallelic genes and do not explain a sex pattern.\nE: Autosomal recessive usually affects one sibship in one generation.\nRed herring: The mildly affected daughter tempts a dominant pattern. Skewed X inactivation explains a mildly affected carrier.\nTakeaway: Affected males cannot transmit an X-linked condition to their sons.",
+   "l": [
+    "W3 4.4",
+    "W3 1.5"
+   ]
+  },
+  {
+   "c": "Triplet repeats",
+   "p": "The Dubois family sees genetics. The grandfather developed a mild movement disorder at 62. His son developed jerky movements and mood change at 44. The grandson, 19, now has the same features, which are more severe.\n\nThe family says each generation seems worse and earlier. An uncle on the other side has myotonic dystrophy. A cousin has fragile X syndrome.\n\nThe geneticist says this disease is a gain of function caused by an expanded repeat. The grandson's mother is healthy and has no family history of movement problems. The grandson started using cannabis at 16, and his mother wonders if that caused the movements. He has no muscle stiffness on handshake and no learning disability.\n\nVitals: Normal.\nExam (grandson): Involuntary jerky movements. Irritability.\n\nGenetic test (grandson): expanded CAG repeat\n\nWhich term describes the worsening across generations, and what is the most likely disorder?",
+   "o": [
+    "Incomplete penetrance, Huntington disease",
+    "Anticipation, myotonic dystrophy I",
+    "Gonadal mosaicism, Friedreich ataxia",
+    "Imprinting, fragile X syndrome",
+    "Anticipation, Huntington disease"
+   ],
+   "a": 4,
+   "e": "Correct: E. Anticipation means symptoms become more apparent or severe with each generation, as in triple repeat disorders. A CAG repeat with gain of function fits Huntington disease.\nA: Penetrance is the fraction of carriers who show the phenotype. Every generation here is affected.\nB: Myotonic dystrophy I is a CTG repeat.\nC: Friedreich ataxia is a GAA repeat, and gonadal mosaicism explains recurrent new dominant mutations.\nD: Fragile X is a CGG repeat with transcriptional silencing.\nRed herring: The uncle's myotonic dystrophy and the cousin's fragile X tempt the wrong repeat. CAG settles Huntington disease.\nTakeaway: Fragile X CGG, Friedreich GAA, Huntington CAG, myotonic dystrophy I CTG.",
+   "l": [
+    "W3 1.4",
+    "W3 1.2"
+   ]
+  },
+  {
+   "c": "Developmental milestones",
+   "p": "Sam, 18 months, comes for a well-baby visit. His mother says he is a happy boy who loves books. He walks well and bends to pick up toys without falling. He stacks two blocks and scribbles.\n\nHe says \"mama\" and \"dada\" but no other words. He does not point to show her things he wants or finds interesting. He babbles a lot. He waves bye-bye.\n\nHe had ear infections at 9 and 14 months. His older cousin was a \"late talker\" who caught up by school age. His father worries that boys talk later. Sam plays alongside his sister but does not bring her toys to show her. He responds to his name most of the time. His hearing screen at birth was normal. He sleeps well and eats a wide range of foods.\n\nVitals: Weight and height on the 50th percentile, head circumference on the 50th percentile.\nExam: Normal tympanic membranes today. Normal tone.\n\nWhich finding is a red flag for abnormal development?",
+   "o": [
+    "Walking well and bending to pick up toys",
+    "Stacking a tower of only two blocks",
+    "Babbling a long series of different sounds",
+    "Spontaneous scribble without a straight line",
+    "Not pointing to objects of interest or desire"
+   ],
+   "a": 4,
+   "e": "Correct: E. Not pointing to objects of interest or desire by 15 months is a red flag. He is 18 months and not pointing. He also has fewer than 6 words, which is below the 18-month milestone.\nA: Walking well at 18 months is normal.\nB: A tower of two blocks is an 18-month fine motor milestone.\nC: Babbling is expected, though it does not replace words.\nD: Spontaneous scribble is an 18-month milestone.\nRed herring: His cousin and his father's view that boys talk later tempt reassurance, and the ear infections tempt a hearing cause alone. Not pointing at 18 months is a red flag regardless.\nTakeaway: Speech and language is the most predictive of cognition. Gross motor is the least predictive.",
+   "l": [
+    "W3 6.1.1",
+    "W3 7.1"
+   ]
+  },
+  {
+   "c": "Growth",
+   "p": "Lily, 12 days old, comes to clinic. She was born at 39 weeks weighing 3.4 kg. She is exclusively breastfed every 2 to 3 hours for about 15 minutes a side. She has six wet diapers and three yellow stools a day.\n\nAt day 3 she weighed 3.13 kg. Today she weighs 3.38 kg. Her mother is anxious because her neighbour's baby gained weight faster on formula. Her grandmother suggests adding rice cereal to the bottle.\n\nShe is alert and feeding well. Her mother hears her swallowing during feeds, and her breasts feel softer after each feed. Lily had mild jaundice on day 3 that has faded. Her mother takes a prenatal vitamin and has started giving Lily 400 IU of vitamin D daily.\n\nVitals: T 36.9°C, HR 140, RR 40.\nExam: Pink, well hydrated. Normal tone. Head circumference 35.5 cm.\n\nHow do you interpret her weight?",
+   "o": [
+    "Abnormal, because healthy newborns should not lose weight in the first week",
+    "Failure to thrive, because her weight has crossed two major percentile lines",
+    "Failure to thrive, because she has not yet returned to her birth weight",
+    "Normal, she lost about 8% and is regaining birth weight by 10-14 days",
+    "Abnormal, because she should have doubled her birth weight by this age"
+   ],
+   "a": 3,
+   "e": "Correct: D. Newborns lose 5 to 10% of weight in the first 1 to 3 days and regain birth weight by 10 to 14 days. She lost 270 g, about 8%, and is now 20 g short of birth weight on day 12.\nA: A 5 to 10% loss in the first days is normal.\nB: Her weight has not crossed two major percentile lines.\nC: Failure to thrive is weight below 3% and family norm or crossing 2 major percentile lines. She is within the expected pattern.\nE: Doubling birth weight happens at 4 to 5 months.\nRed herring: The neighbour's formula baby and the grandmother's cereal advice tempt intervention. Her weight loss and regain fit the normal newborn pattern.\nTakeaway: Double birth weight at 4 to 5 months, triple at 1 year.",
+   "l": [
+    "W3 6.1.5",
+    "W3 12.2"
+   ]
+  },
+  {
+   "c": "Attachment",
+   "p": "Researchers observe Zoe, 14 months, in a playroom with her mother. Zoe stays close to her mother's legs and does not explore the toys. When her mother leaves, Zoe screams and cannot be settled by the friendly research assistant.\n\nWhen her mother returns, Zoe reaches to be picked up, then pushes away angrily and arches her back. She keeps crying for several minutes but stays in her mother's lap.\n\nAt home, her mother is sometimes warm and quick to respond, and other times distracted by her phone and unresponsive. Zoe's older brother has an avoidant style. Her mother had postpartum depression that has improved. Zoe attends daycare three days a week, where staff describe her as clingy and fearful at drop-off. Her father works nights and is rarely home during the day.\n\nWhich attachment style does Zoe show?",
+   "o": [
+    "Insecure-avoidant",
+    "Insecure-ambivalent or resistant",
+    "Secure",
+    "Insecure-avoidant with secure features",
+    "Disorganized"
+   ],
+   "a": 1,
+   "e": "Correct: B. She cannot use her caregiver as a secure base, is highly distressed on separation, is angry on return but still wants proximity, and will not be calmed by a stranger. Inconsistent caregiving fits insecure-ambivalent or resistant attachment.\nA: Avoidant infants show little response to separation and ignore the caregiver on return.\nC: Secure infants protest but are comforted on return and go back to exploring.\nD: This mixes two styles and fits none.\nE: Disorganized infants show contradictory behaviour, such as approaching with the back turned or freezing.\nRed herring: Her brother's avoidant style and her mother's past depression tempt avoidant or disorganized labels. Zoe's anger plus wish for closeness is ambivalent.\nTakeaway: Secure 60-65%, avoidant 20%, ambivalent 10-15%, disorganized 5-10%.",
+   "l": [
+    "W3 6.5",
+    "W3 6.4"
+   ]
+  },
+  {
+   "c": "Newborn screening",
+   "p": "Baby Ava, 5 days old, has a positive Ontario newborn screen. Her parents are called back. They are shocked because she looks healthy, feeds well and has no symptoms.\n\nHer father asks why the province screens for a disease she does not show. Her mother says no one in either family has this disease. They are both healthy and not related. Her older sister had a normal screen.\n\nThe genetics nurse explains the principles behind population screening programs and says most disorders on the panel are inherited a certain way. The parents ask why the test was done on a heel prick and not on their own blood. They also ask whether the result means Ava has the disease for certain. Her mother had normal prenatal screening and no complications at delivery.\n\nVitals: T 36.8°C, HR 136.\nExam: Normal.\n\nWhich statement best fits the program?",
+   "o": [
+    "It screens only for disorders that already cause symptoms at birth in most babies",
+    "Most disorders on the panel are autosomal dominant, so one parent is usually affected",
+    "It screens for serious disorders even when no treatment is available for them",
+    "It screens for 30 metabolic disorders, most autosomal recessive, with an asymptomatic stage",
+    "A positive screen confirms the disease, so no further testing is needed afterward"
+   ],
+   "a": 3,
+   "e": "Correct: D. Ontario screens for 30 metabolic disorders, most autosomal recessive. Wilson and Junger criteria require an asymptomatic stage, which explains why Ava looks well. Two healthy carrier parents fit recessive inheritance.\nA: The criteria require an asymptomatic stage, so a healthy baby is expected.\nB: Most are autosomal recessive.\nC: The criteria require a treatable disease with available management.\nE: A screen identifies risk. The positive result led to a callback for further testing.\nRed herring: The parents' lack of family history tempts a dominant or new disorder. Healthy carrier parents fit recessive inheritance.\nTakeaway: Wilson and Junger: disease serious with known natural history, acceptable and reliable test, treatable.",
+   "l": [
+    "W3 3.1",
+    "W3 3.2"
+   ]
+  },
+  {
+   "c": "Infant nutrition",
+   "p": "Mrs. Chen brings her 7-month-old son for a check-up. He was born at 35 weeks weighing 2.6 kg. He is breastfed and started purées at 6 months. His mother is vegetarian and was diagnosed with iron deficiency in pregnancy.\n\nShe asks whether to give him honey on his cereal because her mother-in-law swears by it for colds. She also asks whether to hold off on eggs and peanut butter because her husband has hay fever. He drinks from an open cup with help.\n\nHe takes 400 IU of vitamin D daily. His mother offers smooth purées only, because she worries about choking. She plans to keep him on a bottle for water until age 2. He has two teeth and sleeps through the night.\n\nVitals: Weight 25th percentile, height 25th percentile.\nExam: Normal.\n\nWhich advice is correct?",
+   "o": [
+    "Switch him to a bottle instead of an open cup until he turns one year old",
+    "Replace breastmilk with homo milk now that he has started eating solids",
+    "Delay eggs and peanut products until age 2 because of his father's hay fever",
+    "Offer iron-containing foods and do not delay eggs or peanut products",
+    "Add a little honey to his cereal daily to help prevent colds this winter"
+   ],
+   "a": 3,
+   "e": "Correct: D. He is in an iron supplementation high-risk group: premature under 37 weeks, birth weight under 3 kg and an iron-deficient mother. Iron-containing foods start after 6 months, and allergenic foods are not delayed.\nA: Open cups support mature feeding skills from over 6 months.\nB: Homo milk does not replace breastmilk or formula.\nC: There is no delay in starting allergenic foods such as eggs and peanut products.\nE: No honey under 12 months because of infantile botulism.\nRed herring: His father's hay fever tempts delaying allergens, and the grandmother's honey advice is a trap. His prematurity and low birth weight make iron the priority.\nTakeaway: Iron high-risk groups: birth weight under 3 kg, under 37 weeks, prenatal alcohol, maternal diabetes, iron-deficient mothers.",
+   "l": [
+    "W3 11.1.2",
+    "W3 12.3"
+   ]
+  },
+  {
+   "c": "Vitamins",
+   "p": "A 2-year-old boy is brought in because he started walking late and now his legs bow outward. He was exclusively breastfed until 18 months and never received any supplements. He lives in northern Ontario, has dark skin and spends little time outdoors in winter.\n\nHis mother wonders if he is anemic because he is pale, and his aunt says he might have scurvy because he refuses fruit. He has no bleeding gums and no bruising. His diet is mostly breastmilk, bread and pasta. He has had no fractures. He sits and crawls well but tires when standing. His older sister, who drank formula as a baby, has straight legs. His mother has not been outside much since his birth and also avoids milk.\n\nVitals: T 36.6°C, HR 110.\nExam: Bowed legs. Widened wrists. Normal gums and skin.\n\nX-ray of the wrists: widened, cupped growth plates\n\nDeficiency of which vitamin best explains this picture?",
+   "o": [
+    "Vitamin B12, cobalamin",
+    "Vitamin A, β-carotene",
+    "Vitamin C, ascorbic acid",
+    "Vitamin K1, phylloquinone",
+    "Vitamin D, cholecalciferol"
+   ],
+   "a": 4,
+   "e": "Correct: E. Vitamin D increases Ca2+ absorption. Childhood deficiency causes rickets. Breastfed infants need 400 IU of vitamin D a day, which he never received.\nA: B12 deficiency causes pernicious anemia with large red cells.\nB: Vitamin A deficiency causes night blindness and hyperkeratosis.\nC: Vitamin C deficiency causes scurvy. He has normal gums and no bruising.\nD: Vitamin K deficiency causes hemorrhage.\nRed herring: His pallor tempts anemia, and his aunt's scurvy idea tempts vitamin C. The bowed legs and missed supplement point to vitamin D.\nTakeaway: Fat-soluble vitamins: A, D, E, K.",
+   "l": [
+    "W3 14.5",
+    "W3 12.2"
+   ]
+  },
+  {
+   "c": "Inheritance terms",
+   "p": "Two unrelated children are seen in a hearing loss clinic. Both have the same type of profound hearing loss from birth.\n\nTesting shows that the first child has a mutation in one gene on chromosome 13. The second child has a mutation in a completely different gene on chromosome 6. Neither family has the other's gene change.\n\nA resident suggests this is allelic heterogeneity because both children have different mutations. A medical student adds that one child's father carries the variant but hears normally. Neither child has other medical problems, and both passed a vision screen. Both families are of different ethnic backgrounds and live in different provinces. The audiologist confirms the hearing loss is the same type and degree in both children.\n\nWhich term best describes two different genes causing the same phenotype?",
+   "o": [
+    "Locus heterogeneity",
+    "Incomplete penetrance",
+    "Pleiotropy",
+    "Allelic heterogeneity",
+    "Anticipation"
+   ],
+   "a": 0,
+   "e": "Correct: A. Locus heterogeneity means mutations in different genes at different chromosomal loci cause the same phenotype.\nB: Incomplete penetrance explains the carrier father who hears normally, not the two genes.\nC: Pleiotropy is one gene causing effects in multiple organs.\nD: Allelic heterogeneity is different variants in the same gene with different phenotypes. That is the resident's error.\nE: Anticipation is worsening with each generation.\nRed herring: The father who carries a variant but hears normally points to incomplete penetrance. The question asks about two genes giving one phenotype.\nTakeaway: Penetrance is the fraction of carriers who show the phenotype.",
+   "l": [
+    "W3 1.3",
+    "W3 1.4"
+   ]
+  },
+  {
+   "c": "Preconception",
+   "p": "Jasmine, 31, and her partner plan to start trying for a baby in six months. She has no chronic illness. She drinks a glass of wine most evenings and uses a hot tub at her gym three times a week. She does not smoke.\n\nHer partner's sister has a child with spina bifida. Jasmine's family is French Canadian, and an aunt had a baby who died of Tay-Sachs disease. She takes a multivitamin with 0.4 mg of folic acid.\n\nShe asks what she should do now to reduce risk. She works as a nurse on night shifts and eats irregular meals. Her partner smokes on weekends. She has never been pregnant and has regular periods.\n\nVitals: BP 114/70, BMI 23.\nExam: Normal.\n\nWhich plan best reflects preconception counselling?",
+   "o": [
+    "Stop all vitamins and supplements until pregnancy to avoid any harm to the developing egg",
+    "Start folic acid at her first missed period, then continue it through the first trimester",
+    "Start 0.8-1 mg folic acid now, avoid alcohol and heat stress, and refer for genetic review",
+    "Book amniocentesis before conception to rule out Tay-Sachs disease and spina bifida early",
+    "Keep her current multivitamin and wait until she is pregnant to review her family history"
+   ],
+   "a": 2,
+   "e": "Correct: C. Preconception primary prevention reviews personal and family history and refers if genetic conditions are present. Folic acid 0.8 to 1 mg daily starts 3 months before pregnancy. Avoid alcohol and saunas or heat stress.\nA: Stopping vitamins removes folic acid.\nB: Folic acid should begin 3 months before pregnancy.\nD: Amniocentesis is done in pregnancy at 15 to 20 weeks.\nE: Family history review and referral belong before pregnancy, and her dose is below 0.8 to 1 mg.\nRed herring: Her multivitamin with folic acid tempts reassurance, but the dose is too low. The family history of Tay-Sachs and spina bifida supports referral.\nTakeaway: French Canadian and Ashkenazi Jewish backgrounds carry Tay-Sachs risk.",
+   "l": [
+    "W3 2.1",
+    "W3 2.2"
+   ]
+  },
+  {
+   "c": "Cognitive development",
+   "p": "In a research study, Ella, 8 months, watches a researcher hide a rattle under a cloth. She looks around but does not lift the cloth. Her twin brother Eli lifts the cloth right away and grabs the rattle.\n\nBoth twins sit without support. Eli babbles \"baba\" and \"duhduh\" and plays peek-a-boo. Ella makes vowel sounds and laughs but does not yet babble consonants. Both were born at 36 weeks.\n\nTheir mother asks whether Ella is behind. Ella was smaller at birth and spent five days in the special care nursery for feeding. She now feeds well and sleeps through the night. Both twins smile, laugh and reach for toys with either hand. Her pediatrician says milestones before 24 months should be read using corrected age for babies born early.\n\nVitals: Both twins growing on the 25th percentile.\nExam: Normal tone in both.\n\nWhich concept does Eli show that Ella has not yet shown?",
+   "o": [
+    "Abstract thought, from the formal operational stage",
+    "Symbolic play, from the preoperational stage",
+    "Conservation, from the concrete operational stage",
+    "Trust vs. mistrust, from Erikson's first stage",
+    "Object permanence, from Piaget's sensorimotor stage"
+   ],
+   "a": 4,
+   "e": "Correct: E. Looking for an object seen hidden is object permanence, achieved in Piaget's sensorimotor stage from birth to 2 years. It is a 9-month milestone.\nA: Abstract ideas develop at 12 years and older.\nB: Symbolic play develops at 2 to 7 years.\nC: Conservation develops at 7 to 11 years.\nD: Trust vs. mistrust is psychosocial, not cognitive.\nRed herring: Ella's prematurity and the twin comparison tempt a red flag answer. Object permanence is a 9-month milestone, so at 8 months, with correction, she is not yet behind.\nTakeaway: Correct age until 24 months if born before 37 weeks.",
+   "l": [
+    "W3 6.1.1",
+    "W3 7.1"
+   ]
+  },
+  {
+   "c": "Genetic referral",
+   "p": "Rachel, 33, is in her first trimester. She and her husband are both of Ashkenazi Jewish background. Her husband's cousin died of a neurodegenerative disease in infancy, but no one knows the name.\n\nRachel's mother had breast cancer at 45. Her father has high cholesterol. Rachel had one miscarriage last year. Her pregnancy so far is normal.\n\nShe asks whether anything in her history should prompt a referral for genetic counselling. She takes folic acid and a thyroid pill. Her husband's parents are first cousins, though his family dismisses it. She works as a lawyer and wants clear facts.\n\nShe had a normal Pap test and no infections in pregnancy. She does not drink or smoke.\n\nVitals: BP 110/70.\nExam: Normal.\n\nWhich feature most strongly supports referral for genetic counselling?",
+   "o": [
+    "Her first trimester going normally so far",
+    "Her father's high cholesterol at age 60",
+    "A single miscarriage in the past year",
+    "Her maternal age of 33 at delivery",
+    "Ashkenazi Jewish background of both partners"
+   ],
+   "a": 4,
+   "e": "Correct: E. Ethnic background prompts genetic consideration. Ashkenazi Jewish background carries Tay-Sachs, BRCA1, Canavan disease and familial dysautonomia, and the infant death in the family fits.\nA: A normal pregnancy is not a trigger.\nB: High cholesterol is not listed as a genetic trigger. Early onset heart disease or sudden death is.\nC: The trigger is 3 or more miscarriages or stillbirths.\nD: Maternal age 40 or more is an NIPT indication.\nRed herring: Her mother's breast cancer at 45 tempts a cancer referral, which is also valid since under 50 counts. The strongest prenatal trigger, with an infant death in the family, is the shared Ashkenazi background.\nTakeaway: Cancer triggers: multiple members, onset under 50, multiple primaries, less commonly affected sex.",
+   "l": [
+    "W3 2.4",
+    "W3 9.1"
+   ]
+  },
+  {
+   "c": "Brain development",
+   "p": "Twins Aiden and Ben, 4, were adopted from an orphanage at age 3. Aiden had an untreated cataract in one eye from birth that was removed at age 3. Ben had little speech exposure in the orphanage.\n\nAiden's vision in the affected eye stays poor despite glasses. Ben's speech is improving with therapy, but more slowly than his peers learned.\n\nTheir adoptive mother asks why one problem seems permanent and the other is improving. Both boys are healthy and growing well. Aiden's other eye sees normally. Ben hears normally on testing and now speaks in short sentences. Both boys attend a preschool with a speech therapist and an eye clinic nearby.\n\nTheir mother read that young brains change quickly and asks whether more therapy for Aiden's eye would fix it.\n\nThe developmental pediatrician also notes that early intervention works best when started as early as possible.\n\nWhich pair of terms explains the two outcomes?",
+   "o": [
+    "Critical period for vision, sensitive period for language",
+    "Critical periods for both",
+    "Sensitive periods for both",
+    "Sensitive period for vision, critical period for language",
+    "Pruning for vision, sculpting for language"
+   ],
+   "a": 0,
+   "e": "Correct: A. In a critical period a permanent deficit results if stimuli are missed, as in visual development. In a sensitive period, skills become harder but not impossible to acquire, as in language.\nB: Language improves, so it is not a critical period.\nC: Vision is permanent, so it is not a sensitive period.\nD: The notes pair vision with critical periods and language with sensitive periods.\nE: Pruning removes unused connections and sculpting strengthens used ones. They do not explain the contrast.\nRed herring: The early intervention comment tempts a general plasticity answer. The permanent versus improving outcome is the critical versus sensitive distinction.\nTakeaway: Early intervention relies on brain plasticity.",
+   "l": [
+    "W3 7.4"
+   ]
+  },
+  {
+   "c": "Mitochondrial inheritance",
+   "p": "A mother with a mild muscle disorder has four children with symptoms ranging from none to severe. Her husband's brother has a similar disorder. Biopsies show a mix of normal and mutant mtDNA in the cells.\n\nWhich term explains the variation in severity?",
+   "o": [
+    "Heteroplasmy",
+    "Haploinsufficiency",
+    "Uniparental disomy",
+    "Polyplasmy"
+   ],
+   "a": 0,
+   "e": "Correct: A. Heteroplasmy is a mixture of normal and mutant mtDNA in a cell, with a threshold effect and random segregation.\nB: Haploinsufficiency is one working allele that is not enough.\nC: Uniparental disomy is two chromosomes from one parent.\nD: Polyplasmy is multiple copies of mtDNA per cell, not a mixture.\nRed herring: The husband's brother tempts a paternal route, but mitochondria are maternally inherited.",
+   "l": [
+    "W3 1.1"
+   ]
+  },
+  {
+   "c": "Autosomal dominant",
+   "p": "A child has achondroplasia. The FGFR3 mutation makes the receptor more active than normal, which excessively inhibits cartilage growth. His parents are of average height. A student thinks the mutant protein must block the normal protein.\n\nWhich mechanism fits this mutation?",
+   "o": [
+    "Pleiotropy",
+    "Dominant negative",
+    "Haploinsufficiency",
+    "Gain of function"
+   ],
+   "a": 3,
+   "e": "Correct: D. A gain of function mutation increases the activity of the normal gene product. Achondroplasia is an FGFR3 gain of function mutation.\nA: Pleiotropy is one gene causing effects in several organs.\nB: Dominant negative means a mutant protein interferes with the normal one. That is the student's guess.\nC: Haploinsufficiency is one working allele that is not enough.\nRed herring: The idea of blocking the normal protein tempts dominant negative.",
+   "l": [
+    "W3 1.5"
+   ]
+  },
+  {
+   "c": "Autosomal recessive",
+   "p": "A child carries two different disease-causing variants in the same gene. Her healthy father carries both variants on one copy of the gene. Her mother carries one variant and is also healthy. The child has the disease.\n\nWhich statement is correct?",
+   "o": [
+    "The child is unaffected because her two variants differ",
+    "The child is affected because her variants are in trans",
+    "The mother is affected because she carries one variant",
+    "The father is affected because his variants are in cis"
+   ],
+   "a": 1,
+   "e": "Correct: B. Trans means two different mutations on different alleles of the same gene, so the individual is affected. Cis variants on one allele leave a person unaffected.\nA: Two different mutations in trans still cause disease.\nC: One variant makes a carrier in recessive disease.\nD: Cis variants on one allele leave the individual not affected.\nRed herring: The father carries two variants, which tempts calling him affected.",
+   "l": [
+    "W3 1.5"
+   ]
+  },
+  {
+   "c": "Mosaicism",
+   "p": "Healthy parents have two children with the same autosomal dominant condition. Neither parent shows any sign, and blood tests on both parents are negative for the variant. The children were conceived naturally three years apart.\n\nWhich explanation fits best?",
+   "o": [
+    "Incomplete penetrance in both children",
+    "Somatic mosaicism",
+    "Uniparental disomy",
+    "Gonadal mosaicism"
+   ],
+   "a": 3,
+   "e": "Correct: D. Gonadal mosaicism is a mutation only in the gonads, which explains recurrence of an apparently new dominant mutation with no parental phenotype.\nA: Both children are affected, so penetrance is not the issue.\nB: Somatic mosaicism causes a milder presentation in limited tissues of the person.\nC: Uniparental disomy does not explain a recurring dominant variant.\nRed herring: Negative parental blood tests tempt a new mutation in each child.",
+   "l": [
+    "W3 1.1",
+    "W3 9.5"
+   ]
+  },
+  {
+   "c": "Erikson",
+   "p": "A 2-year-old insists on choosing her own clothes and feeding herself, even when it is messy. Her father keeps doing it for her and scolds her when she spills. A friend says this is about trust.\n\nWhich Erikson stage is at play?",
+   "o": [
+    "Initiative vs. guilt",
+    "Industry vs. inferiority",
+    "Autonomy vs. shame and doubt",
+    "Trust vs. mistrust"
+   ],
+   "a": 2,
+   "e": "Correct: C. Autonomy vs. shame and doubt runs from 18 months to 3 years, with the virtue of will.\nA: Initiative vs. guilt runs from 3 to 5 years.\nB: Industry vs. inferiority runs from 5 to 13 years.\nD: Trust vs. mistrust runs from birth to 18 months.\nRed herring: The friend's trust comment tempts the first stage.",
+   "l": [
+    "W3 6.6"
+   ]
+  },
+  {
+   "c": "Operant conditioning",
+   "p": "A parent stops nagging her 9-year-old son about his homework once he sits down to do it. Over weeks he sits down sooner each night. A grandparent calls this punishment because the nagging is unpleasant.\n\nWhich principle explains his change?",
+   "o": [
+    "Negative reinforcement",
+    "Response cost",
+    "Punishment",
+    "Positive reinforcement"
+   ],
+   "a": 0,
+   "e": "Correct: A. Negative reinforcement is the ending of a negative event that increases the behaviour.\nB: Response cost removes a positive reinforcer to decrease behaviour.\nC: Punishment adds an event that decreases the behaviour.\nD: Positive reinforcement adds a positive event.\nRed herring: The unpleasant nagging tempts punishment, but the behaviour increases.",
+   "l": [
+    "W3 6.4"
+   ]
+  },
+  {
+   "c": "Dietary reference intakes",
+   "p": "A dietitian sets a nutrient target for a school menu. She wants a value that meets the needs of almost every child, not only half of them. She calculates it as the EAR plus two standard deviations.\n\nWhich value is she using?",
+   "o": [
+    "Adequate Intake",
+    "Estimated Average Requirement",
+    "Tolerable Upper Intake Level",
+    "Recommended Dietary Allowance"
+   ],
+   "a": 3,
+   "e": "Correct: D. RDA equals EAR plus 2 SD and meets the needs of 97.5% of the population.\nA: AI is used when an RDA cannot be calculated.\nB: EAR meets the needs of 50% of the population.\nC: UL is the highest intake unlikely to cause harm.\nRed herring: The phrase almost every child tempts the UL, which is a safety ceiling.",
+   "l": [
+    "W3 11.1"
+   ]
+  },
+  {
+   "c": "Infant formula",
+   "p": "A 3-month-old has a confirmed allergy to intact cow's milk protein. His parents are vegetarian and ask about a soy formula. The pediatrician picks a formula for babies who cannot digest or are allergic to intact protein.\n\nWhich formula did the pediatrician pick?",
+   "o": [
+    "Lactose free formula",
+    "Hydrolyzed whey formula",
+    "Protein hydrolysate",
+    "Soy-based formula"
+   ],
+   "a": 2,
+   "e": "Correct: C. Protein hydrolysate formula is for babies who cannot digest or are allergic to intact protein, or have fat malabsorption.\nA: Lactose free removes lactose, not intact protein.\nB: Hydrolyzed whey lowers osmolality and improves gastric emptying.\nD: Soy suits vegetarians, lactase deficiency and galactosemia.\nRed herring: The vegetarian parents tempt soy.",
+   "l": [
+    "W3 13.1"
+   ]
+  },
+  {
+   "c": "Breast milk",
+   "p": "A new mother asks about the thick yellow milk she produced in the first days after birth. Her friend told her to discard it because it looks unusual. Her baby is feeding well and gaining weight.\n\nWhat does this first milk contain?",
+   "o": [
+    "Antibodies including IgA, IgM and IgG",
+    "Mostly casein with little whey",
+    "Added iron absorbed better than formula iron",
+    "No fat or lactose"
+   ],
+   "a": 0,
+   "e": "Correct: A. Colostrum contains IgA, IgM and IgG, before transitional and mature milk.\nB: Breast milk protein is 60-80% whey and 20-40% casein.\nC: Formula has more minerals, though its iron is absorbed less.\nD: Breast milk is 50% fat and 40% lactose.\nRed herring: The friend's advice to discard it tempts a negative view of colostrum.",
+   "l": [
+    "W3 12.1"
+   ]
+  },
+  {
+   "c": "Normal growth",
+   "p": "At a 12-month visit, a baby born at 3.5 kg now weighs 10.5 kg. His mother worries he is too heavy because his cousin weighed less. His length is on the same percentile as before.\n\nHow should you read his weight?",
+   "o": [
+    "Obese, his BMI must be above the 95th percentile",
+    "Normal, he has tripled his birth weight by 1 year",
+    "Overweight, he should have doubled his birth weight",
+    "Failure to thrive"
+   ],
+   "a": 1,
+   "e": "Correct: B. Infants triple birth weight by 1 year, and a 1-year-old weighs about 10 kg.\nA: Nothing suggests a BMI above the 95th percentile.\nC: Doubling happens at 4 to 5 months.\nD: His weight is well above the failure to thrive range.\nRed herring: The cousin's lower weight tempts calling him overweight.",
+   "l": [
+    "W3 6.1.5"
+   ]
+  },
+  {
+   "c": "Protein synthesis",
+   "p": "A biochemistry tutor compares two nucleic acids for a student studying protein synthesis. One is double-stranded, relatively stable and contains thymine. The other is single-stranded, degrades quickly and is translated into proteins.\n\nWhich base marks the second molecule?",
+   "o": [
+    "Guanine",
+    "Uracil",
+    "Thymine",
+    "Adenine"
+   ],
+   "a": 1,
+   "e": "Correct: B. RNA is single-stranded, degrades quickly, contains uracil and is translated into proteins.\nA: Guanine is in both DNA and RNA.\nC: Thymine marks DNA.\nD: Adenine is in both DNA and RNA.\nRed herring: Adenine and guanine appear in both and tempt a guess.",
+   "l": [
+    "W3 14.1"
+   ]
+  }
+ ],
+ "objectives": {
+  "W3 1.1": "Differentiate between Mendelian and non-Mendelian patterns of inheritance",
+  "W3 1.2": "State the various patterns of inheritance for genetic conditions",
+  "W3 1.3": "Differentiate between chromosomal and single gene disorders and allelic vs locus heterogeneity",
+  "W3 1.4": "Define basic genetic principles such as penetrance, imprinting, anticipation and expressivity",
+  "W3 1.5": "Recognize the features and terminology associated with autosomal dominant, autosomal recessive and X-linked disorders",
+  "W3 2.1": "Cite the components of a comprehensive family history that are relevant in the context of prenatal care",
+  "W3 2.2": "Identify risk factors present in a pregnancy that could impact on mother or child health and well-being",
+  "W3 2.4": "Consider the increased risk factors which should prompt referral for prenatal genetic counseling",
+  "W3 2.5": "To review the indications, risks, and benefits of available noninvasive prenatal screening and invasive diagnostic modalities",
+  "W3 2.6": "Given a case scenario, choose the appropriate prenatal screening or diagnostic tests for further investigation of the pregnancy",
+  "W3 3.1": "Describe the components of the Ontario Newborn Screening Program",
+  "W3 3.2": "State the principles of population-based screening programs",
+  "W3 4.4": "Interpret the possible mode(s) of inheritance of a given trait in the family",
+  "W3 6.1.1": "Developmental trajectory including current milestones",
+  "W3 6.1.5": "Physical examination including plotting growth parameters and interpreting the results",
+  "W3 6.4": "Identify behaviours in a caregiver that can impact secure attachment and infant emotional well-being",
+  "W3 6.5": "List different attachment styles between an infant and their primary caregiver",
+  "W3 6.6": "Describe the role of attachment styles on the infant’s social development",
+  "W3 7.1": "Identify abnormal findings and create a problem list",
+  "W3 7.4": "Explain the rationale for early intervention in developmental disorders",
+  "W3 8.2": "Distinguish between chromosome karyotype, FISH, and chromosomal microarray, and the uses of each",
+  "W3 8.4": "Describe the difference between Robertsonian and reciprocal translocation",
+  "W3 9.1": "Have an approach to diagnosis of genetic disorders",
+  "W3 9.2": "Apply common cytogenetic diagnostic techniques",
+  "W3 9.3": "Be able to interpret the results of genetic testing",
+  "W3 9.5": "Give examples of situations in which incidental or uncertain findings may arise in genetic testing, screening or diagnostic tests based on a family’s history",
+  "W3 11.1": "Describe normal feeding recommendations in",
+  "W3 11.1.2": "An infant (1 - 12 months)",
+  "W3 12.1": "Benefits of breast milk",
+  "W3 12.2": "Monitoring intake and growth",
+  "W3 12.3": "Therapeutic interventions and policies",
+  "W3 13.1": "Recommended infant formulas",
+  "W3 14.1": "Explain the basic building blocks of cells from nucleic acids to protein structures and general cell structure",
+  "W3 14.5": "Give examples of how cellular proteins can lead to diseases when misfolded, alternatively expressed or mutated"
+ }
+}

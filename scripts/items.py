@@ -2,75 +2,75 @@
 ITEMS = [
  [
   1,
-  "week-1-question-bank",
+  "week-1-bank",
   "Week 1 Question Bank",
   None,
   None,
   "quiz",
-  "17 questions. Ethical frameworks, Physician-patient models, Bias and equity."
+  "27 questions: 12 discrete, 15 cases. Presentations, diagnostic pathway, prevention, prescribing, ethics, cultural safety."
  ],
  [
   1,
-  "week-2-question-bank",
+  "week-2-bank",
   "Week 2 Question Bank",
   None,
   None,
   "quiz",
-  "165 questions. Cells, tissues, physiology, NMJ, anatomy, imaging and study design."
+  "32 questions: 14 discrete, 18 cases. Tissues, bone, muscle, fluids, membrane potential, NMJ, imaging and EBM."
  ],
  [
   1,
-  "week-3-question-bank",
+  "week-3-bank",
   "Week 3 Question Bank",
   None,
   None,
   "quiz",
-  "98 questions. Genetics & Prenatal, Development & Milestones, Attachment & Theory."
+  "30 questions: 11 discrete, 19 cases. Milestones, attachment, inheritance, newborn and prenatal screening, nutrition."
  ],
  [
   1,
-  "week-4-question-bank",
+  "week-4-bank",
   "Week 4 Question Bank",
   None,
   None,
   "quiz",
-  "80 questions. Immunology & Vaccines, Childhood Behaviour & ADHD, Genetic & Medical Conditions."
+  "30 questions: 12 discrete, 18 cases. Immunity, vaccines, school-age behaviour, ADHD, HEADSS, giving news of disability."
  ],
  [
   2,
-  "week-5-question-bank",
+  "week-5-bank",
   "Week 5 Question Bank",
   None,
   None,
   "quiz",
-  "46 questions. Week 5, Autonomic pathways, Test performance."
+  "30 questions: 12 discrete, 18 cases. Periodic health exam, lab test performance, mental health screens, cell injury, ANS."
  ],
  [
   2,
-  "week-6-question-bank",
+  "week-6-bank",
   "Week 6 Question Bank",
   None,
   None,
   "quiz",
-  "32 questions. Week 6, Pathology reports, Cancer screening."
+  "28 questions: 12 discrete, 16 cases. Breast mass, neoplasia, staging, carcinogens, screening, cancer genetics, SPIKES."
  ],
  [
   2,
-  "week-7-question-bank",
+  "week-7-bank",
   "Week 7 Question Bank",
   None,
   None,
   "quiz",
-  "53 questions. Week 7, Localization, Lobes and grey matter."
+  "30 questions: 12 discrete, 18 cases. Aging, cognition, delirium, depression, frailty, falls, motor and sensory pathways."
  ],
  [
   2,
-  "week-8-question-bank",
+  "week-8-bank",
   "Week 8 Question Bank",
   None,
   None,
   "quiz",
-  "39 questions. Week 8, Enzyme induction and inhibition, Drug interactions."
+  "30 questions: 12 discrete, 18 cases. Receptors, PK and PD, ADRs, interactions, special populations, drug regulation."
  ],
  [
   3,
@@ -137,39 +137,39 @@ ITEMS = [
  ],
  [
   1,
-  "block-1-practice-test-1",
+  "block-1-test-1",
   "Block 1 Practice Test 1",
   None,
   None,
   "test",
-  "50 questions across Weeks 1 to 4. Exam-style mix."
+  "40 questions across Weeks 1 to 4: 16 discrete, 24 cases."
  ],
  [
   1,
-  "block-1-practice-test-2",
+  "block-1-test-2",
   "Block 1 Practice Test 2",
   None,
   None,
   "test",
-  "50 questions across Weeks 1 to 4. Exam-style mix."
- ],
- [
-  1,
-  "block-1-practice-test-3",
-  "Block 1 Practice Test 3",
-  None,
-  None,
-  "test",
-  "50 questions across Weeks 1 to 4. Exam-style mix."
+  "40 questions across Weeks 1 to 4: 16 discrete, 24 cases."
  ],
  [
   2,
-  "block-2-practice-exam",
-  "Block 2 Practice Exam",
+  "block-2-test-1",
+  "Block 2 Practice Test 1",
   None,
   None,
   "test",
-  "40 questions across Weeks 5 to 8. Exam-style mix."
+  "40 questions across Weeks 5 to 8: 16 discrete, 24 cases."
+ ],
+ [
+  2,
+  "block-2-test-2",
+  "Block 2 Practice Test 2",
+  None,
+  None,
+  "test",
+  "40 questions across Weeks 5 to 8: 16 discrete, 24 cases."
  ],
  [
   3,
