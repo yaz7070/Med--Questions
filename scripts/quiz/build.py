@@ -72,6 +72,8 @@ def build_bank():
                 row["w"] = qw
             if q.get("explainedBy"):
                 row["x"] = q["explainedBy"]
+            if q.get("format") == "converted-short-answer":
+                row["sa"] = 1
             for k in ("img", "eimg"):  # image paths, relative to static/pages
                 if q.get(k):
                     row[k] = q[k]

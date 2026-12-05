@@ -476,7 +476,7 @@ function renderSes(){
   if(done){
     const ok=right(q,a);
     const objs=(q.l||[]).map(id=>`<div class="obj"><b>Objective ${esc(id)}</b> ${esc(D.objectives[id]||"")}</div>`).join("");
-    const xby = q.src==="elentra" && q.x==="nexus" ? `<p class="xby">Explanation written by Nexus</p>` : "";
+    const xby = (q.src==="elentra" && q.x==="nexus" ? `<p class="xby">Explanation written by Nexus</p>` : "") + (q.sa ? `<p class="xby">Short answer in Elentra. Options built from Elentra's key.</p>` : "");
     fb = `<div class="fb" role="status"><div class="verdict ${ok?"ok":"bad"}">${ok?"Correct.":"Incorrect. The answer is "+keyOf(q).map(i=>L[i]).join(", ")+"."}</div>${q.e.split("\n").map(fmtLine).join("")}${imgs(q.eimg)}${objs}${xby}<div class="fbtools"><button class="btn ghost" id="redo">Reset and redo this question</button></div></div>`;
   }
   const srcTag = q.src==="elentra" ? `<span class="tag src el">${esc(q.set.label)}</span>` : `<span class="tag src">Nexus</span>`;
