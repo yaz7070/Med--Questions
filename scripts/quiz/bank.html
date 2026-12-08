@@ -45,7 +45,7 @@ h2.ph{font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:-
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:22px;align-items:start}
 .col{display:flex;flex-direction:column;gap:18px;min-width:0}
 .panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:18px 18px 20px;display:flex;flex-direction:column;gap:12px}
-.srcs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.srcs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .src{position:relative;display:flex;gap:12px;align-items:flex-start;text-align:left;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--paper);cursor:pointer}
 .src:hover:not(:disabled){border-color:var(--pri)}
 .src[aria-pressed="true"]{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 7%,var(--paper))}
@@ -263,10 +263,12 @@ async function boot(){
   }catch(e){ $("#app").innerHTML = `<p class="loading">Could not load the questions. Check your connection and reload.</p>`; return; }
   Q = D.questions.map(q=>{
     const s = D.sets[q.s], w = q.w || s.w;
-    const x = Object.assign({}, q, {set:s, w, b:WEEK_BLOCK(w), id:s.slug+"#"+q.n, src:s.src});
+    const x = Object.assign({}, q, {set:s, w, b:WEEK_BLOCK(w), id:s.slug+"#"+q.n, src:s.src, k:s.k||s.src});
     BYID[x.id] = x; return x;
   });
-  prefs = Object.assign({src:{nexus:true, elentra:true}, weeks:[], status:"all", count:20, order:"random"}, get(PREF_KEY)||{});
+  prefs = Object.assign({src:{nexus:true, ra:true, sa:true}, weeks:[], status:"all", count:20, order:"random"}, get(PREF_KEY)||{});
+  /* Older choices had one Elentra switch. Carry it over to both Elentra kinds. */
+  if("elentra" in prefs.src){ for(const k of ["ra","sa"]) if(!(k in prefs.src)) prefs.src[k]=prefs.src.elentra; delete prefs.src.elentra; }
   if(!prefs.weeks.length) prefs.weeks = Object.keys(D.weeks).map(Number);
   ses = get(SES_KEY);
   if(ses && (!Array.isArray(ses.ids) || !ses.ids.every(id=>BYID[id]))) ses = null;
@@ -310,7 +312,7 @@ function record(q, pick){
 
 /* ---------- builder ---------- */
 function pool(){
-  return Q.filter(q=>prefs.src[q.src] && prefs.weeks.includes(q.w));
+  return Q.filter(q=>prefs.src[q.k] && prefs.weeks.includes(q.w));
 }
 function filtered(){
   const fs = flagSet();
@@ -323,13 +325,12 @@ function savePrefs(){ put(PREF_KEY, prefs); }
 
 function renderBuild(){
   document.documentElement.removeAttribute("data-b");
-  const srcN = s => Q.filter(q=>q.src===s).length;
-  const inSrc = Q.filter(q=>prefs.src[q.src]);
+  const srcN = s => Q.filter(q=>q.k===s).length;
+  const inSrc = Q.filter(q=>prefs.src[q.k]);
   const wN = w => inSrc.filter(q=>q.w===w).length;
   const wDone = w => { const qs=inSrc.filter(q=>q.w===w); return qs.length ? qs.filter(q=>state(q)!=="new").length/qs.length : 0; };
   const blocks = Object.keys(D.blocks).map(Number);
   const weeksOf = b => Object.keys(D.weeks).map(Number).filter(w=>WEEK_BLOCK(w)===b);
-  const el = srcN("elentra");
   const srcBtn = (k, name, desc, n) => `<button class="src" data-src="${k}" aria-pressed="${!!prefs.src[k] && n>0}" ${n?"":"disabled"}><span class="bx" aria-hidden="true"></span><span><b>${name}</b><small>${desc}</small></span><span class="cnt">${n||"Soon"}</span></button>`;
   const blk = b => {
     const ws = weeksOf(b), on = ws.filter(w=>prefs.weeks.includes(w)).length;
@@ -353,8 +354,8 @@ function renderBuild(){
     ${resume}
     <div class="layout">
       <div class="col">
-        <section class="panel" aria-labelledby="h-src"><div class="ph-row"><h2 class="ph" id="h-src">Source</h2><span class="ph-note">Pick one or both</span></div>
-          <div class="srcs">${srcBtn("nexus","Nexus","Written from Nicole's Notes and the course objectives.",srcN("nexus"))}${srcBtn("elentra","Elentra","Weekly quizzes and readiness assessments from the course.",el)}</div>
+        <section class="panel" aria-labelledby="h-src"><div class="ph-row"><h2 class="ph" id="h-src">Source</h2><span class="ph-note">Pick any mix</span></div>
+          <div class="srcs">${srcBtn("nexus","Nexus","Written from Nicole's Notes.",srcN("nexus"))}${srcBtn("ra","Readiness assessments","Elentra. Taken before each week.",srcN("ra"))}${srcBtn("sa","Self-assessments","Elentra. The weekly quizzes.",srcN("sa"))}</div>
         </section>
         <section class="panel" aria-labelledby="h-wk"><div class="ph-row"><h2 class="ph" id="h-wk">Weeks</h2><span><button class="linkbtn" id="all">Select all</button> &nbsp; <button class="linkbtn" id="none">Clear</button></span></div>
           <div class="blocks">${blocks.map(blk).join("")}</div>
@@ -410,9 +411,9 @@ function sideUpdate(setInput){
   const lab = n ? `Start ${n} question${n===1?"":"s"}` : "Start";
   $("#go").textContent = lab; $("#go2").textContent = lab;
   $("#go").disabled = $("#go2").disabled = !n;
-  $("#why0").textContent = n ? "" : !prefs.weeks.length ? "Tick at least one week." : !(prefs.src.nexus||prefs.src.elentra) ? "Pick a source." : "No questions match. Try another filter under Show.";
+  $("#why0").textContent = n ? "" : !prefs.weeks.length ? "Tick at least one week." : !["nexus","ra","sa"].some(k=>prefs.src[k]) ? "Pick a source." : "No questions match. Try another filter under Show.";
 }
-function srcLabel(){ const s=[]; if(prefs.src.nexus) s.push("Nexus"); if(prefs.src.elentra && Q.some(q=>q.src==="elentra")) s.push("Elentra"); return s.join(" and ")+" questions"; }
+function srcLabel(){ const s=[]; if(prefs.src.nexus) s.push("Nexus"); if(prefs.src.ra && Q.some(q=>q.k==="ra")) s.push("Elentra readiness assessment"); if(prefs.src.sa && Q.some(q=>q.k==="sa")) s.push("Elentra self-assessment"); return (s.length>2 ? s.slice(0,-1).join(", ")+" and "+s[s.length-1] : s.join(" and "))+" questions"; }
 /* "Weeks 1 to 4 and 9" style label. */
 function weekLabel(ws){
   const runs=[]; ws.forEach(w=>{ const r=runs[runs.length-1]; if(r && r[1]===w-1) r[1]=w; else runs.push([w,w]); });

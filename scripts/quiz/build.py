@@ -58,10 +58,10 @@ def build_bank():
     ("differential-<slug>") and flags ("<slug>#<n>") are shared with the old weekly pages."""
     sets, qs, obj = [], [], {}
 
-    def add(slug, d, src, label, b, w, href):
+    def add(slug, d, src, label, b, w, href, kind="nexus"):
         check(d, slug)
         si = len(sets)
-        sets.append({"slug": slug, "title": d["title"], "src": src, "label": label, "b": b, "w": w,
+        sets.append({"slug": slug, "title": d["title"], "src": src, "k": kind, "label": label, "b": b, "w": w,
                      "n": len(d["questions"]), "href": href})
         for k, v in d.get("objectives", {}).items():
             obj.setdefault(k, v)
@@ -87,9 +87,12 @@ def build_bank():
     for f in sorted((QDIR / "data" / "elentra").glob("*.json")):
         d = json.loads(f.read_text())
         w = int(d["week"])
-        label = "Elentra " + (d.get("set") or "quiz").lower()
-        d = dict(d, title="Elentra " + d["title"])
-        add(f.stem, d, "elentra", label, int(d.get("block", WEEK_BLOCK[w])), w, f"question-bank/#w{w}")
+        # Elentra has two kinds of set: readiness assessments (ra) and weekly quizzes, shown as self-assessments (sa).
+        kind = "ra" if "readiness" in (d.get("set") or "").lower() else "sa"
+        label = "Elentra readiness assessment" if kind == "ra" else "Elentra self-assessment"
+        title = re.sub(r"\bQuiz$", "Self-assessment", d["title"])
+        d = dict(d, title="Elentra " + title)
+        add(f.stem, d, "elentra", label, int(d.get("block", WEEK_BLOCK[w])), w, f"question-bank/#w{w}", kind)
     data = {"blocks": {b: v[0] for b, v in BLOCKS.items()}, "weeks": WEEKS,
             "sets": sets, "questions": qs, "objectives": obj}
     (OUT / "bank-data.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
