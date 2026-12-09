@@ -150,6 +150,9 @@ h2.ph{font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:-
 .tag.src{color:var(--muted);background:var(--soft)}
 .tag.src.el{color:var(--pri);background:color-mix(in srgb,var(--pri) 10%,var(--paper))}
 .chead-r{display:flex;align-items:center;gap:12px}
+.revbtn{font-size:13px;font-weight:700;color:var(--muted);background:var(--soft);border:1.5px dashed var(--line);border-radius:5px;padding:2px 9px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.revbtn:hover{border-color:var(--pri);color:var(--pri)}
+.revbtn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .qn{font-family:var(--display);font-weight:700;font-size:15px;color:var(--faint)}
 .ankibtn{font-size:13.5px;font-weight:700;color:var(--muted);background:transparent;border:1.5px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
 .ankibtn::before{content:"";width:9px;height:11px;background:currentColor;clip-path:polygon(0 0,100% 30%,0 60%);border-left:2px solid currentColor;box-sizing:content-box}
@@ -279,7 +282,7 @@ async function boot(){
     const x = Object.assign({}, q, {set:s, w, b:WEEK_BLOCK(w), id:s.slug+"#"+q.n, src:s.src, k:s.k||s.src});
     BYID[x.id] = x; return x;
   });
-  prefs = Object.assign({src:{nexus:true, ra:true, sa:true}, weeks:[], status:"all", count:20, order:"random"}, get(PREF_KEY)||{});
+  prefs = Object.assign({src:{nexus:true, ra:true, sa:true}, weeks:[], status:"all", count:20, order:"random", reveal:false}, get(PREF_KEY)||{});
   /* Older choices had one Elentra switch. Carry it over to both Elentra kinds. */
   if("elentra" in prefs.src){ for(const k of ["ra","sa"]) if(!(k in prefs.src)) prefs.src[k]=prefs.src.elentra; delete prefs.src.elentra; }
   if(!prefs.weeks.length) prefs.weeks = Object.keys(D.weeks).map(Number);
@@ -383,6 +386,8 @@ function renderBuild(){
         <div><p class="lbl">How many</p><div class="howmany"><input id="count" type="number" min="1" inputmode="numeric" aria-label="Number of questions"><div class="seg" id="quick"></div></div></div>
         <div><p class="lbl">Order</p><div class="seg" id="order">
           <button data-o="random" aria-pressed="${prefs.order==="random"}">Shuffled</button><button data-o="seq" aria-pressed="${prefs.order==="seq"}">Week by week</button></div></div>
+        <div><p class="lbl">Week and topic</p><div class="seg" id="rvseg">
+          <button data-rv="0" aria-pressed="${!prefs.reveal}">Hide until answered</button><button data-rv="1" aria-pressed="${!!prefs.reveal}">Always show</button></div></div>
         <button class="start" id="go">Start</button>
         <p class="why0" id="why0" role="status"></p>
       </aside>
@@ -404,6 +409,7 @@ function renderBuild(){
   $("#all").onclick=()=>{ prefs.weeks=Object.keys(D.weeks).map(Number); savePrefs(); renderBuild(); };
   $("#none").onclick=()=>{ prefs.weeks=[]; savePrefs(); renderBuild(); };
   document.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{ prefs.order=b.dataset.o; savePrefs(); renderBuild(); });
+  document.querySelectorAll("[data-rv]").forEach(b=>b.onclick=()=>{ prefs.reveal=b.dataset.rv==="1"; savePrefs(); renderBuild(); });
   $("#count").oninput=()=>{ const v=parseInt($("#count").value,10); if(v>0){ prefs.count=v; savePrefs(); } sideUpdate(false); };
   $("#go").onclick=$("#go2").onclick=start;
   const rb=$("#resume"); if(rb) rb.onclick=()=>{ view="ses"; render(); };
@@ -484,7 +490,10 @@ function fmtLine(t){
 function renderSes(){
   if(ses.results) return renderResults();
   const q = sq(), a = picked(q.id), done = a!==null, st = ses.strikes[q.id]||[], N = ses.ids.length, last = ses.cur===N-1;
-  document.documentElement.dataset.b = q.b;
+  /* Week, topic and block colour stay hidden until you answer, so they do not narrow the differential.
+     "Show week" reveals them for this question. The builder can turn hiding off. */
+  const shown = prefs.reveal || done || !!(ses.shown && ses.shown[q.id]);
+  if(shown) document.documentElement.dataset.b = q.b; else document.documentElement.removeAttribute("data-b");
   const opts = q.o.map((o,i)=>{
     const pk = Array.isArray(a) ? a : [a], dr = (ses.draft&&ses.draft[q.id])||[];
     let c=""; if(done){ if(keyOf(q).includes(i)) c="right"; else if(pk.includes(i)) c="wrong"; } else if(dr.includes(i)) c="sel";
@@ -502,7 +511,7 @@ function renderSes(){
   const srcTag = q.src==="elentra" ? `<span class="tag src el">${esc(q.set.label)}</span>` : `<span class="tag src">Nexus</span>`;
   $("#app").className = "wrap narrow";
   $("#app").innerHTML = renderSesHead() + `<article class="card">
-    <div class="chead"><span class="tags"><span class="tag">Week ${q.w} &middot; ${esc(q.c)}</span>${srcTag}</span><span class="chead-r">${ankiButton(q)}<span class="qn">${ses.cur+1} of ${N}</span></span></div>
+    <div class="chead"><span class="tags">${shown ? `<span class="tag">Week ${q.w} &middot; ${esc(q.c)}</span>` : `<button class="revbtn" id="reveal" title="Show the week and topic for this question (W key)">Show week</button>`}${srcTag}</span><span class="chead-r">${ankiButton(q)}<span class="qn">${ses.cur+1} of ${N}</span></span></div>
     <p class="stem">${esc(q.p)}</p>${imgs(q.img)}
     ${done?"":multi(q)?`<div class="hint">Select all that apply, then check your answer.</div>`:`<div class="hint">Tap ✕ to strike out an option. Letter keys pick an answer.</div>`}
     <div class="opts">${opts}</div>${!done && multi(q) ? `<div><button class="btn" id="check" ${((ses.draft&&ses.draft[q.id])||[]).length?"":"disabled"}>Check answer</button></div>` : ""}
@@ -517,6 +526,7 @@ function renderSes(){
   });
   document.querySelectorAll(".strike").forEach(b=>b.onclick=()=>strike(+b.dataset.s));
   const ck=$("#check"); if(ck) ck.onclick=()=>submit(q, ses.draft[q.id].slice().sort((x,y)=>x-y));
+  const rv=$("#reveal"); if(rv) rv.onclick=()=>{ ses.shown=ses.shown||{}; ses.shown[q.id]=true; saveSes(); renderSes(); };
   $("#anki").onclick=()=>{ flagToggle(q); renderSes(); };
   $("#off").onclick=()=>{ offToggle(q); renderSes(); };
   const r=$("#redo"); if(r) r.onclick=()=>{ ses.picks[q.id]=null; saveSes(); record(q,null); renderSes(); };
@@ -605,6 +615,7 @@ addEventListener("keydown", e=>{
   else if(e.key==="Enter" && multi(q) && $("#check") && !$("#check").disabled){ $("#check").click(); e.preventDefault(); }
   else if(e.key==="ArrowRight" && picked(q.id)!==null){ $("#next").click(); }
   else if(e.key==="ArrowLeft" && ses.cur>0){ go(ses.cur-1); }
+  else if(k==="W" && $("#reveal")){ $("#reveal").click(); e.preventDefault(); }
 });
 addEventListener("storage", e=>{ if(!D) return; if(e.key && e.key.startsWith("differential-")){ for(const k in cache) delete cache[k]; if(e.key===SES_KEY) return; render(); } });
 
