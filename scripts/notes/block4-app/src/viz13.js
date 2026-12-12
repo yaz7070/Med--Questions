@@ -83,7 +83,7 @@ function ticker(el,ms,fn){ // auto-advance while visible; returns pause()
 const VIO=new IntersectionObserver(es=>es.forEach(e=>{const el=e.target;if(e.isIntersecting){el.classList.add('play');el._start&&el._start();}else{el._stop&&el._stop();}}),{threshold:.15});
 function stopAllViz(){VACTIVE.forEach(el=>{el._stop&&el._stop();VIO.unobserve(el);});VACTIVE.clear();}
 function mountViz(root){root.querySelectorAll('[data-v]').forEach(el=>{const f=V[el.dataset.v];if(!f)return;try{f(el);VACTIVE.add(el);VIO.observe(el);}catch(err){console.error(err);el.innerHTML='<p class="small">Visual failed to load.</p>';}});}
-const T=(x,y,s,o={})=>`<text x="${x}" y="${y}" ${o.a?`text-anchor="${o.a}"`:''} fill="${o.c||'var(--ink)'}" style="font-size:calc(${o.s||12}px + var(--fb,0px))" ${o.w?`font-weight="${o.w}"`:''} ${o.cl?`class="${o.cl}"`:''}>${s}</text>`;
+const T=(x,y,s,o={})=>`<text x="${x}" y="${y}" ${o.a?`text-anchor="${o.a}"`:''} fill="${o.c||'var(--ink)'}" style="font-size:calc(${o.s||12}px + var(--fb,0px))" ${o.w?`font-weight="${o.w}"`:''} ${o.cl?`class="${o.cl}"`:''} ${o.h?'stroke="var(--panel)" stroke-width="4" paint-order="stroke" stroke-linejoin="round"':''}>${s}</text>`;
 
 /* ================= WEEK 13 ================= */
 
@@ -104,7 +104,7 @@ V.gram=el=>{
  [[92,52],[116,46],[106,68],[132,64]].forEach(([x,y])=>g+=`<circle cx="${x}" cy="${y}" r="12" class="gp tr" stroke="#0002"/>`);
  [[320,48],[352,62],[388,46]].forEach(([x,y],k)=>g+=`<rect x="${x}" y="${y}" width="34" height="14" rx="7" class="gn tr" stroke="#0002" transform="rotate(${k*14-10} ${x+17} ${y+7})"/>`);
  g+=`<line x1="240" y1="30" x2="240" y2="240" stroke="var(--line)"/>`+T(22,104,'outside',{s:11,c:'var(--mute)'});
- g+=mesh(22,110,196,58,'gp')+`<text x="120" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="#fff" stroke="#2a1450" stroke-opacity=".45" stroke-width="3" paint-order="stroke">Thick peptidoglycan</text>`;
+ g+=mesh(22,110,196,58,'gp')+`<text x="120" y="144" text-anchor="middle" font-size="13" font-weight="700" fill="#2a1450" stroke="#f4effa" stroke-width="4" paint-order="stroke" stroke-linejoin="round">Thick peptidoglycan</text>`;
  g+=bilayer(24,216,178)+T(120,214,'Cytoplasmic membrane',{a:'middle',s:12})+T(120,236,'Teichoic acids · no outer membrane',{a:'middle',s:11,c:'var(--mute)'});
  g+=`<g class="om tr">`;for(let x=266;x<=456;x+=12)g+=`<path d="M${x},112 q3,-4 0,-7 q-3,-4 0,-7" stroke="#9a7b4f" fill="none" stroke-width="1.3"/>`;g+=bilayer(266,456,114)+'</g>';
  g+=`<text x="462" y="93" text-anchor="end" font-size="11" class="omt" fill="var(--mute)">LPS + outer membrane</text>`;
@@ -411,7 +411,7 @@ V.fungal=el=>{
   <ellipse cx="240" cy="114" rx="172" ry="86" fill="none" stroke="${d.e==='wall'?'var(--saf)':'#8a7a5a'}" stroke-width="14" ${d.e==='wall'?'stroke-dasharray="26 12"':''} class="tr"/>
   <ellipse cx="240" cy="110" rx="150" ry="68" fill="var(--soft)" stroke="var(--mute)" stroke-width="2"/>${erg}
   <ellipse cx="250" cy="112" rx="42" ry="28" fill="${d.e==='nuc'?'var(--saf-bg)':'var(--vio-bg)'}" stroke="${d.e==='nuc'?'var(--saf)':'var(--vio)'}" stroke-width="${d.e==='nuc'?3:1.5}" class="tr"/>${T(250,116,'nucleus',{a:'middle',s:11,c:'var(--mute)'})}
-  ${T(8,14,'Cell wall: β-glucan + chitin',{s:12,w:700,c:'#8a7a5a'})}<circle cx="420" cy="10" r="4" fill="var(--iod)"/>${T(428,14,'ergosterol',{s:11,c:'var(--mute)'})}${T(422,214,'Membrane: ergosterol',{a:'end',s:12,w:700,c:'var(--iod)'})}
+  ${T(8,14,'Cell wall: β-glucan + chitin',{s:12,w:700,c:'#8a7a5a'})}<circle cx="420" cy="10" r="4" fill="var(--iod)"/>${T(428,14,'ergosterol (in the membrane)',{s:11,c:'var(--mute)'})}
   </svg><div class="vinfo"><b>${d.n}</b> — ${d.x}</div>`;
   b.querySelectorAll('.pill').forEach(p=>p.onclick=()=>{i=+p.dataset.i;draw();});};
  draw();

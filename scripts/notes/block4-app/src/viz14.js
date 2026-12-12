@@ -43,7 +43,7 @@ V.extrav=el=>{
   g+=nuc(nx,ny,'var(--saf)');
   if(stp>=3)g+=nuc(150,bot-10,'var(--saf)');
   if(stp>=2)g+=T(60,top-14,'flow slows',{s:11,c:'var(--mute)'});
-  g+=T(10,top+16,'inside the vessel',{s:11,c:'#a14a4a'});g+=`<g transform="translate(10,14)"><ellipse cx="6" cy="0" rx="6" ry="4" fill="#d64545"/>${T(16,4,'red cell',{s:11})}<circle cx="84" cy="0" r="6" fill="#f3e9f7" stroke="var(--saf)"/>${T(94,4,'neutrophil',{s:11})}<rect x="166" y="-3" width="14" height="6" rx="3" fill="var(--vio)"/>${T(186,4,'bacteria',{s:11})}<circle cx="246" cy="0" r="3" fill="#7fb3d5"/>${T(254,4,'leaking fluid',{s:11})}</g>`;
+  g+=T(10,top-6,'inside the vessel',{s:11,c:'#a14a4a',h:1});g+=`<g transform="translate(10,14)"><ellipse cx="6" cy="0" rx="6" ry="4" fill="#d64545"/>${T(16,4,'red cell',{s:11})}<circle cx="84" cy="0" r="6" fill="#f3e9f7" stroke="var(--saf)"/>${T(94,4,'neutrophil',{s:11})}<rect x="166" y="-3" width="14" height="6" rx="3" fill="var(--vio)"/>${T(186,4,'bacteria',{s:11})}<circle cx="246" cy="0" r="3" fill="#7fb3d5"/>${T(254,4,'leaking fluid',{s:11})}</g>`;
   sv.innerHTML=g;
   const key=stp+'|'+hold;
   if(key!==last){last=key;btns.forEach((x,k)=>{x.classList.toggle('on',k===stp);x.classList.toggle('held',k===hold);});xi.innerHTML=`<b>${stp+1}. ${ST[stp].n}</b>${ST[stp].s?` <span class="badge bH">${ST[stp].s}</span>`:''} — ${ST[stp].x}`;}
@@ -206,7 +206,7 @@ V.igg=el=>{
   for(let m=0;m<=24;m+=6)g+=`<line x1="${X(m)}" x2="${X(m)}" y1="30" y2="150" stroke="var(--line)"/>`+T(X(m),166,m+' mo',{a:'middle',s:11,c:'var(--mute)'});
   let mat='',inf='',tot='';for(let m=0;m<=24;m+=.25){const mv=100*Math.exp(-m/2.2),iv=Math.min(90,95/(1+Math.exp(-(m-9)/2.4)));mat+=(m?'L':'M')+X(m)+','+Y(mv);inf+=(m?'L':'M')+X(m)+','+Y(iv);tot+=(m?'L':'M')+X(m)+','+Y(Math.min(100,mv+iv));}
   g+=`<path d="${tot}" fill="none" stroke="var(--mute)" stroke-width="1.5" stroke-dasharray="3 3" class="draw"/><path d="${mat}" fill="none" stroke="var(--saf)" stroke-width="3" class="draw"/><path d="${inf}" fill="none" stroke="var(--vio)" stroke-width="3" class="draw"/>`;
-  g+=T(X(1.6),Y(78),'maternal IgG',{s:12,w:700,c:'var(--saf)'})+T(X(14),Y(92),'infant\'s own IgG',{s:12,w:700,c:'var(--vio)'})+T(X(5.2),Y(62),'trough ~3–6 mo',{s:11,w:700,c:'var(--ink)'})+`<line x1="${X(5.6)}" y1="${Y(57)}" x2="${X(5)}" y2="${Y(29)}" stroke="var(--mute)"/>`;
+  g+=T(X(1.6),Y(78),'maternal IgG',{s:12,w:700,c:'var(--saf)'})+T(X(14),Y(92),'infant\'s own IgG',{s:12,w:700,c:'var(--vio)'})+T(X(6.6),Y(44),'trough ~3–6 mo',{s:11,w:700,c:'var(--ink)',h:1})+`<line x1="${X(6.5)}" y1="${Y(41)}" x2="${X(5.1)}" y2="${Y(28)}" stroke="var(--mute)"/>`;
   g+=`<rect x="${X(D[i].a[0])}" y="182" width="${X(D[i].a[1])-X(D[i].a[0])}" height="14" rx="7" fill="${D[i].c}" class="tr"/>`+T(X(0),212,D[i].n+' — typical onset',{s:11,c:'var(--ink)',w:700});
   g+='</svg>';
   b.innerHTML=g+`<div class="pills sm">${D.map((d,k)=>`<button class="pill ${k===i?'on':''}" data-i="${k}">${d.n}</button>`).join('')}</div><div class="vinfo">${D[i].x}</div>`;
