@@ -190,6 +190,24 @@ ITEMS = [
   "50 questions across Weeks 9 to 12: 35 discrete, 15 CBC cases."
  ],
  [
+  4,
+  "block-4-practice-test-1",
+  "Block 4 Practice Test 1",
+  None,
+  None,
+  "test",
+  "41 questions across Weeks 13 to 15: 20 discrete, 21 cases. Each answer has a core concept and what to know."
+ ],
+ [
+  4,
+  "summative-practice-exam-1",
+  "Summative Practice Exam",
+  None,
+  None,
+  "test",
+  "73 questions across all 15 weeks, weighted to hematology, in summative style with All and None of the above items."
+ ],
+ [
   3,
   "block-3-isgl-summary",
   "ISGL Summary",

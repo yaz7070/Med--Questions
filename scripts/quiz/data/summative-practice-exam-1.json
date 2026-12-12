@@ -1,0 +1,1311 @@
+{
+ "title": "Summative Practice Exam",
+ "context": "Foundations of Medicine, all blocks",
+ "questions": [
+  {
+   "c": "Week 2",
+   "p": "A pathology resident looks at an H&E slide of muscle. The cytoplasm is bright pink and the nuclei are dark blue. A classmate says eosin stains the nuclei.\n\nWhich statement about H&E is correct?",
+   "o": [
+    "Eosin is basic and makes ribosomes look pink",
+    "Hematoxylin is an acid stain that binds basic proteins",
+    "Both stains bind lipids, which is why fat looks dark",
+    "Hematoxylin stains DNA blue, and eosin stains cytoplasmic proteins pink",
+    "Eosin stains DNA pink, and hematoxylin stains cytoplasmic proteins blue"
+   ],
+   "a": 3,
+   "e": "Correct: D. Hematoxylin is a basic stain that binds acids (DNA, RNA, ribosomes), so they look blue (basophilic). Eosin is an acid stain that binds basic cytoplasmic proteins, so they look pink (acidophilic).\nA: Eosin is the acid stain, and ribosomes stain blue.\nB: Hematoxylin is the basic stain, not the acid stain.\nC: Lipids wash out in processing and look empty on H&E.\nE: This reverses the two stains.\nRed herring: The classmate's claim swaps the stains. Pink cytoplasm and blue nuclei show which stain binds which.\nCore concept: Basophilic means blue with hematoxylin (nucleic acids). Acidophilic or eosinophilic means pink with eosin (cytoplasmic proteins, muscle).\nWhat to know: H&E shows tissue structure. Special stains (Ziehl-Neelsen, PAS) pick out organisms or molecules.",
+   "l": [
+    "W2 6.1"
+   ]
+  },
+  {
+   "c": "Week 2",
+   "p": "A student sorts organs into body systems for an anatomy quiz. She puts the gallbladder in the urinary system because it stores fluid like the bladder.\n\nWhich system does the gallbladder belong to?",
+   "o": [
+    "Lymphatic system",
+    "Digestive system",
+    "Endocrine system",
+    "Reproductive system",
+    "Urinary system"
+   ],
+   "a": 1,
+   "e": "Correct: B. The notes list the gallbladder with the teeth, tongue, salivary glands, liver and pancreas as accessory organs of the digestive system.\nA: The lymphatic system includes nodes, spleen and thymus.\nC: The pancreas has endocrine roles, but the gallbladder does not.\nD: The gallbladder has no reproductive role.\nE: The urinary bladder stores urine. The gallbladder stores bile.\nRed herring: The word 'bladder' points to the urinary system. Storage of bile places it in digestion.\nCore concept: Digestive system: oral cavity, pharynx, esophagus, stomach, intestines, plus accessory organs (teeth, tongue, gallbladder, salivary glands, liver, pancreas).\nWhat to know: The gallbladder is lined by simple columnar epithelium, like the rest of the digestive tract.",
+   "l": [
+    "W2 8.4"
+   ]
+  },
+  {
+   "c": "Week 2",
+   "p": "A marathon runner drinks large amounts of plain water and develops a low plasma sodium. A resident draws a Darrow-Yannet diagram.\n\nWhat does the diagram show?",
+   "o": [
+    "No change, since water is distributed only in plasma",
+    "ECF osmolality falls, so water moves into cells and both volumes rise",
+    "Only the ICF changes, since water always enters the cells first",
+    "ICF volume falls as water leaves cells",
+    "ECF osmolality rises and cells shrink"
+   ],
+   "a": 1,
+   "e": "Correct: B. Changes always occur to the ECF first. Pure water lowers ECF osmolality, so water moves into the cells by osmosis. Both compartments grow and both become hypo-osmolar.\nA: Water spreads across the ECF and ICF.\nC: The ECF always changes first.\nD: Cells gain water in this case. They lose water when the ECF becomes hyperosmolar.\nE: Osmolality falls with pure water, so cells swell.\nRed herring: Runners usually lose water by sweating, which tempts a dehydration answer. Here the problem is too much plain water.\nCore concept: Darrow-Yannet: the ECF changes first. Water then follows osmolality. If ECF osmolality falls, cells swell. If it rises, cells shrink.\nWhat to know: Isotonic fluid gain expands the ECF only. Hypotonic gain expands both. Hypertonic gain expands the ECF and shrinks the ICF.",
+   "l": [
+    "W2 2.7",
+    "W2 3.1"
+   ]
+  },
+  {
+   "c": "Week 2",
+   "p": "Researchers use hospital records from 2010 to find workers who were exposed to a solvent and workers who were not. They then look in the same records for who developed kidney disease by 2020. No new data are collected.\n\nWhat study design is this?",
+   "o": [
+    "Cross-sectional study",
+    "Prospective cohort study",
+    "Retrospective cohort study",
+    "Randomized controlled trial",
+    "Case-control study"
+   ],
+   "a": 2,
+   "e": "Correct: C. They start from exposure and follow forward to outcome, but they confirm exposure from past records. That is a retrospective cohort study.\nA: A cross-sectional study measures exposure and outcome at one time point.\nB: A prospective cohort confirms exposure as it happens during the study.\nD: No one is assigned an exposure, so it is not a trial.\nE: A case-control study starts with cases and controls, then looks back at exposure.\nRed herring: The use of past records tempts case-control. The direction is exposure first, then outcome, which makes it a cohort.\nCore concept: Cohort studies go from exposure to outcome. Case-control studies go from outcome back to exposure. Retrospective means the data already exist.\nWhat to know: Case-control studies suit rare diseases. Cohort studies suit rare exposures and give incidence.",
+   "l": [
+    "W2 10.5"
+   ]
+  },
+  {
+   "c": "Week 3",
+   "p": "At a well-baby visit, Noor, 9 months, sits without support and transfers toys between hands. She babbles \"baba\" and \"duhduh\" and plays peek-a-boo. She is not yet standing with support. Her mother worries because her nephew walked at 9 months. Noor was born at term and is growing well.\n\nWhich statement about Noor's development is correct?",
+   "o": [
+    "Not standing yet is a red flag at 9 months",
+    "She has global developmental delay",
+    "She needs a hearing test for absent babbling",
+    "Her milestones are on track for 9 months",
+    "She should already say single words"
+   ],
+   "a": 3,
+   "e": "Correct: D. At 9 months the notes list standing with support when helped, babbling a series of sounds and playing peek-a-boo. Sitting and transferring are 6-month skills. She is on track, and walking at 18 months is the red flag cut-off.\nA: Not standing by 15 months is the red flag.\nB: Global delay means failure to meet milestones in 2 or more areas. She meets them.\nC: She babbles, so there is no hearing concern.\nE: Single words come at 12 months. No single words by 18 months is a red flag.\nRed herring: Her nephew's early walking makes her look slow. Milestones are judged against ranges, not cousins.\nCore concept: Know a few anchor milestones: sits at 6 months, stands with help and babbles at 9, walks and first words at 12, 2-word phrases at 24.\nWhat to know: Red flags: not standing by 15 months, not walking by 18 months, no single words by 18 months, no 2-word phrases by 2 years.",
+   "l": [
+    "W3 6.1.1",
+    "W4 8.2"
+   ]
+  },
+  {
+   "c": "Week 3",
+   "p": "A 2-year-old says about 15 single words and points to body parts. He runs well and climbs stairs. His sister talked in sentences at his age. His parents ask if he is behind.\n\nWhich finding is a red flag?",
+   "o": [
+    "He runs well and climbs the stairs at home",
+    "He says 15 single words",
+    "He points to body parts",
+    "He has temper tantrums",
+    "He is not putting 2 words together"
+   ],
+   "a": 4,
+   "e": "Correct: E. By 2 years a child should put 2 words together. Not doing so is listed as a red flag.\nA: Running and climbing stairs are on track for 24 months.\nB: Single words are expected, and 50 or more is the 24-month marker. Having words is not the red flag.\nC: Pointing to body parts is an 18-month skill.\nD: Tantrums are normal from 18 to 36 months.\nRed herring: Comparing him with his sister distracts from the milestone itself.\nCore concept: Language red flags: no single words by 18 months, no 2-word phrases by 2 years.\nWhat to know: Speech and language is the most predictive domain of cognition. Social and adaptive is the least predictive.",
+   "l": [
+    "W4 8.2"
+   ]
+  },
+  {
+   "c": "Week 3",
+   "p": "A newborn girl has puffy hands and feet, a webbed neck and a heart murmur. Her family history includes an uncle with Down syndrome.\n\nWhat is the most likely karyotype?",
+   "o": [
+    "47,XX,+21",
+    "47,XX,+13",
+    "45,X",
+    "47,XX,+18",
+    "47,XXY"
+   ],
+   "a": 2,
+   "e": "Correct: C. Puffy hands and feet at birth, a webbed neck and coarctation of the aorta are features of Turner syndrome, 45,X.\nA: Trisomy 21 has other features, and the family history is a distractor.\nB: Trisomy 13 shows midline defects, cleft palate and polydactyly.\nD: Trisomy 18 shows cardiac defects and delicate facial features.\nE: 47,XXY is Klinefelter, a male karyotype.\nRed herring: The uncle with Down syndrome tempts trisomy 21. Puffy hands and feet with a webbed neck point to Turner.\nCore concept: Turner: puffy hands and feet at birth, webbed neck, coarctation, short stature, primary amenorrhea, normal intelligence.\nWhat to know: Patau (T13): midline defects, cleft palate, polydactyly, severe developmental delay. Edwards (T18): cardiac defects, delicate facial features.",
+   "l": [
+    "W3 5.4",
+    "W3 8.3"
+   ]
+  },
+  {
+   "c": "Week 3",
+   "p": "A newborn has a cleft lip and palate, an extra finger on each hand and a defect in the scalp at the midline. Her mother had a normal first trimester scan.\n\nWhich condition is most likely?",
+   "o": [
+    "Trisomy 21 (Down syndrome)",
+    "Trisomy 13 (Patau syndrome)",
+    "Trisomy 18 (Edwards syndrome)",
+    "Ehlers-Danlos syndrome",
+    "Turner syndrome"
+   ],
+   "a": 1,
+   "e": "Correct: B. Midline defects, cleft palate and polydactyly are the features of Patau syndrome (trisomy 13).\nA: Down syndrome does not classically give polydactyly and midline clefts.\nC: Edwards shows cardiac defects and delicate features.\nD: Ehlers-Danlos is a collagen disorder, not a chromosomal one.\nE: Turner shows puffy hands and a webbed neck.\nRed herring: The normal scan tempts you to rule out a trisomy. Screening tests do not exclude one.\nCore concept: Patau: midline defects, cleft palate, polydactyly, severe developmental delay (47,+13).\nWhat to know: Screens give risk, not a diagnosis. Diagnosis needs CVS or amniocentesis with a karyotype.",
+   "l": [
+    "W3 5.4"
+   ]
+  },
+  {
+   "c": "Week 3",
+   "p": "A child with trisomy 21 is followed in a well-child clinic. His parents ask what to expect.\ni) Developmental delay\nii) Polydactyly\niii) Puffy hands and feet at birth\n\nWhich feature is a recognized part of trisomy 21?",
+   "o": [
+    "i) only",
+    "ii) and iii) only",
+    "iii) only",
+    "i) and ii) only",
+    "All of the above"
+   ],
+   "a": 0,
+   "e": "Correct: A. Developmental delay is a feature of Down syndrome. Polydactyly points to trisomy 13, and puffy hands and feet point to Turner.\nB: Neither ii) nor iii) belongs to trisomy 21.\nC: Puffy hands and feet are Turner.\nD: Polydactyly belongs to Patau.\nE: Only one statement is correct.\nRed herring: Each wrong statement is a real feature of a different chromosome disorder.\nCore concept: Link each trisomy to its signature: T21 developmental delay, T13 midline defects and polydactyly, T18 cardiac defects, Turner puffy hands.\nWhat to know: T21 causes: nondisjunction (47,+21), Robertsonian translocation to chromosome 14, mosaicism.",
+   "l": [
+    "W3 5.4",
+    "W3 9.1"
+   ]
+  },
+  {
+   "c": "Week 3",
+   "p": "A 41-year-old at 12 weeks of pregnancy wants to know whether her baby has trisomy 21. She wants a test with no miscarriage risk. Her friend had a CVS and was fine.\n\nWhich test best fits her wish?",
+   "o": [
+    "Amniocentesis",
+    "Non-invasive prenatal testing (NIPT)",
+    "Newborn screening with a heel prick at birth",
+    "Chorionic villus sampling",
+    "Karyotype of the mother"
+   ],
+   "a": 1,
+   "e": "Correct: B. NIPT is a non-invasive screen for T13, T18, T21, X and Y, indicated with maternal age 40 or more. It has no miscarriage risk. A positive result still needs a diagnostic test.\nA: Amniocentesis carries a 1 in 200 miscarriage risk and is done at 15 to 20 weeks.\nC: Newborn screening comes after birth and does not test for trisomies.\nD: CVS carries a 1 in 100 miscarriage risk.\nE: A maternal karyotype does not test the fetus.\nRed herring: Her friend's good outcome with CVS does not change its 1 in 100 risk.\nCore concept: Screening (NIPT, eFTS) gives risk with no miscarriage risk. Diagnosis (CVS at 11-13 weeks, amniocentesis at 15-20 weeks) is invasive.\nWhat to know: NIPT is indicated with a previous trisomy, maternal age 40 or more, NT over 3.5 or a positive eFTS.",
+   "l": [
+    "W3 2.5",
+    "W3 2.6"
+   ]
+  },
+  {
+   "c": "Week 3",
+   "p": "Jonah, 22 months, drinks homo milk from a bottle all day, about 5 cups. He eats little food and his parents say he \"fills up on milk.\" He is pale. His older brother had the same habit and was fine. He had a viral illness last week.\n\nLabs:\nHb 88 (low for age)\nMCV 63 fL (low)\nFerritin 5 (low)\n\nWhich advice best addresses the cause?",
+   "o": [
+    "Add more homo milk at night",
+    "Open cup, less milk, and iron-containing foods",
+    "Switch from homo milk to goat's milk",
+    "Wait 4 weeks for the viral illness to settle",
+    "Start a vitamin B12 supplement"
+   ],
+   "a": 1,
+   "e": "Correct: B. Large amounts of milk from a bottle displace iron-rich foods. Bottles are discouraged over 12 months, and homo milk cannot replace iron-rich foods such as meat, tofu, legumes and iron-fortified cereals.\nA: More milk worsens the iron deficiency.\nC: Goat's milk is linked to folate deficiency anemia.\nD: A low ferritin is not explained by a viral illness.\nE: His MCV is low, which points to iron, not B12.\nRed herring: His brother's similar habit and the recent viral illness both suggest a harmless cause. A ferritin of 5 shows real iron deficiency.\nCore concept: Toddler iron deficiency often comes from too much milk. Limit milk, stop the bottle, and add iron-containing foods.\nWhat to know: Bottles and sippy cups are discouraged after 12 months. Open cups from 6 months build feeding skills.",
+   "l": [
+    "W3 11.1.3",
+    "W9 1.2"
+   ]
+  },
+  {
+   "c": "Week 4",
+   "p": "A mother on chemotherapy asks which of her child's vaccines are live. She was told live vaccines are a problem when someone is immunocompromised.\n\nWhich vaccine is NOT a live vaccine?",
+   "o": [
+    "Varicella",
+    "Rotavirus",
+    "BCG",
+    "HPV",
+    "MMR (measles)"
+   ],
+   "a": 3,
+   "e": "Correct: D. HPV is a protein-based, non-live vaccine. Measles, varicella, rotavirus and BCG are live attenuated vaccines.\nA: Varicella is live.\nB: Rotavirus is live.\nC: BCG is a live bacterial vaccine.\nE: Measles vaccine is live.\nRed herring: HPV is given to adolescents with other routine vaccines, which makes it easy to lump in with MMR and varicella.\nCore concept: Live vaccines give strong, lasting immunity but are contraindicated in the immunocompromised, in pregnancy and in neonates. Non-live vaccines are safe but often need adjuvants and boosters.\nWhat to know: Live: measles, oral polio, rotavirus, varicella, yellow fever, BCG, oral typhoid. Non-live: IPV, hepatitis A, pertussis, tetanus, hepatitis B, HPV, Shingrix.",
+   "l": [
+    "W4 11.3"
+   ]
+  },
+  {
+   "c": "Week 1",
+   "p": "A committee must decide how to use one ICU bed. One member says the choice should save the most life-years for the most people. Another says each patient has a duty-based right to fair process, whatever the outcome.\n\nWhich theory does the first member use?",
+   "o": [
+    "Casuistry",
+    "Deontology",
+    "Virtue ethics",
+    "Narrative ethics",
+    "Utilitarianism"
+   ],
+   "a": 4,
+   "e": "Correct: E. Utilitarianism aims to maximize good outcomes and minimize bad ones. Saving the most life-years is an outcome-based argument.\nA: Casuistry reasons bottom-up from similar past cases.\nB: Deontology is duty-based, which is the second member's view.\nC: Virtue ethics focuses on the character of the person acting.\nD: Narrative ethics draws lessons from personal stories.\nRed herring: The second member's duty language tempts deontology. The question asks about the first member.\nCore concept: Utilitarianism: outcomes. Deontology: duty and never using people merely as a means. Principlism: autonomy, beneficence, non-maleficence, justice.\nWhat to know: Anti-theoretical approaches include virtue, narrative and communitarian ethics.",
+   "l": [
+    "W1 14.6"
+   ]
+  },
+  {
+   "c": "Week 1",
+   "p": "A resident argues: \"Most patients in this clinic decline the flu shot, so doctors ought to stop offering it.\" A preceptor says the argument moves from a fact to a value claim with no reason in between.\n\nWhat flaw does the preceptor point out? (This term comes from outside Nicole's Notes.)",
+   "o": [
+    "Confounding",
+    "Paternalism",
+    "Casuistry",
+    "The is-ought fallacy",
+    "Publication bias"
+   ],
+   "a": 3,
+   "e": "Correct: D. Deriving what ought to be done only from what is the case is the is-ought fallacy. A fact about patient choices does not, by itself, settle what doctors ought to do. The objective asks you to describe the relation between facts and values.\nA: Confounding is a third factor in a study, not a reasoning flaw about values.\nB: Paternalism is a model of the physician-patient relationship.\nC: Casuistry is case-based reasoning, not an error.\nE: Publication bias concerns unpublished studies.\nRed herring: The flu shot detail tempts a study-design answer. The flaw is in moving from fact to value.\nCore concept: Facts describe what is. Values say what ought to be. Ethical reasoning needs a value premise to link them. (Outside source: the is-ought fallacy is from philosophy, not Nicole's Notes.)\nWhat to know: Practical ethical decision-making starts with recognition: gather data considering the relevant values.",
+   "l": [
+    "W1 14.2"
+   ]
+  },
+  {
+   "c": "Week 5",
+   "p": "A 60-year-old has lost a lot of fluid from vomiting. Her BP has fallen. A student is asked to trace the hormone response.\n\nWhich sequence best describes RAAS activation?",
+   "o": [
+    "Angiotensin II lowers ADH and thirst to protect osmolality",
+    "High BP triggers renin, then angiotensin II lowers aldosterone",
+    "ANP triggers renin to restore volume",
+    "Low K+ triggers renin, and angiotensin II lowers aldosterone, ADH and thirst",
+    "Low BP triggers renin, and angiotensin II raises aldosterone, ADH and thirst"
+   ],
+   "a": 4,
+   "e": "Correct: E. RAAS is activated by decreased BP and increased extracellular K+. Angiotensin II raises aldosterone, Na+ reabsorption, vasoconstriction, ADH and thirst. ECF volume and BP rise.\nA: Angiotensin II raises ADH and thirst.\nB: High BP does not activate RAAS.\nC: ANP and BNP inhibit RAAS.\nD: Raised K+ activates RAAS, and aldosterone increases Na+ reabsorption.\nRed herring: Vomiting also lowers K+, which tempts the low K+ option. It is high K+ and low BP that activate RAAS.\nCore concept: RAAS restores volume and pressure. Triggers: low BP, high K+. Inhibitors: ANP and BNP.\nWhat to know: Plasma osmolality takes priority over ECF volume regulation.",
+   "l": [
+    "W5 9.3",
+    "W5 9.2"
+   ]
+  },
+  {
+   "c": "Week 5",
+   "p": "A student draws the autonomic nervous system. She writes that parasympathetic fibres travel in every spinal nerve to reach sweat glands.\n\nWhich statement is correct?",
+   "o": [
+    "The PNS activates sweat secretion",
+    "Pre-synaptic sympathetic neurons are long and post-synaptic neurons are short",
+    "The SNS is craniosacral, and the PNS is thoracolumbar",
+    "Both systems send fibres in every spinal nerve to the skin",
+    "The SNS is thoracolumbar, and the PNS is craniosacral with no input to skin"
+   ],
+   "a": 4,
+   "e": "Correct: E. Sympathetic outflow is thoracolumbar (T1 to L2/3). Parasympathetic outflow is craniosacral and has no component in spinal nerves to skin or limbs. Sweat secretion is sympathetic.\nA: Sweat secretion is a sympathetic action.\nB: Sympathetic pre-synaptic neurons are short and post-synaptic neurons are long.\nC: This reverses the two systems.\nD: Only sympathetic fibres reach skin through spinal nerves.\nRed herring: Sweating feels like a calm, 'rest' function to some students. It is a fight or flight action.\nCore concept: SNS: thoracolumbar, fight or flight, short pre and long post neurons. PNS: craniosacral, rest and digest.\nWhat to know: Only T1 to L2/3 send white rami to the sympathetic chain. All spinal nerves get grey rami.",
+   "l": [
+    "W5 9.7"
+   ]
+  },
+  {
+   "c": "Week 6",
+   "p": "A pathology report reads: \"Poorly differentiated carcinoma, 4 cm, spread to 3 regional lymph nodes, no distant metastasis.\" The patient asks which part tells her how far it has spread.\n\nWhich statement is correct?",
+   "o": [
+    "Grade describes size and spread, and stage describes how the cells look under the microscope",
+    "Lymph node spread is part of the grade",
+    "Poorly differentiated means the cancer is low grade",
+    "Stage describes spread, and grade describes how the cells look",
+    "Stage and grade are two names for the same thing"
+   ],
+   "a": 3,
+   "e": "Correct: D. Staging (such as TNM) describes size and how far the cancer has spread. Grading describes what the cells look like. Poorly differentiated is high grade.\nA: This reverses stage and grade.\nB: Nodes are the N in TNM staging.\nC: Poorly differentiated cells are high grade and more aggressive.\nE: They describe different things and both guide treatment.\nRed herring: The size in the report tempts you to mix it into the grade. Size and nodes belong to the stage.\nCore concept: Stage: how big and how far (TNM). Grade: how abnormal the cells look. Well-differentiated is low grade, poorly differentiated is high grade.\nWhat to know: Reasons to stage: common language, guides treatment, estimates prognosis, compares results, standardizes trials.",
+   "l": [
+    "W6 6.4",
+    "W12 4.3"
+   ]
+  },
+  {
+   "c": "Week 6",
+   "p": "A 52-year-old with a large breast cancer gets chemotherapy to shrink the tumour so that surgery is possible. After surgery she gets more treatment to target micro-metastatic disease.\n\nWhat are the two treatments called, in order?",
+   "o": [
+    "Adjuvant, then neoadjuvant",
+    "Neoadjuvant, then palliative",
+    "Adjuvant, then palliative",
+    "Palliative, then curative",
+    "Neoadjuvant, then adjuvant"
+   ],
+   "a": 4,
+   "e": "Correct: E. Neoadjuvant treatment is given before surgery to shrink tumours. Adjuvant treatment is given after surgery for micro-metastatic disease.\nA: This reverses the order.\nB: The second treatment aims at micro-metastases, not comfort.\nC: The first treatment is before surgery, so it is not adjuvant.\nD: Both treatments here aim to cure, not to relieve symptoms.\nRed herring: 'Adjuvant' sounds like the first add-on, which tempts the reversed order. 'Neo' means before.\nCore concept: Neoadjuvant: before surgery, to shrink. Adjuvant: after surgery, to clear micro-metastases.\nWhat to know: Treatment intent: curative, adjuvant, neoadjuvant, palliative.",
+   "l": [
+    "W6 6.2"
+   ]
+  },
+  {
+   "c": "Week 7",
+   "p": "Agnes, 83, lives alone. She does her own personal care and dressing. She now needs her daughter to do her shopping, meal preparation and housework because she is slower and tires walking alone. She is not dependent for bathing. She has well-controlled diabetes and mild arthritis. Her neighbour, who uses a walker, says Agnes is \"doing better than most.\"\n\nWhat is her Clinical Frailty Scale score?",
+   "o": [
+    "4, vulnerable",
+    "5, mildly frail",
+    "6, moderately frail",
+    "7, severely frail",
+    "3, managing well"
+   ],
+   "a": 1,
+   "e": "Correct: B. Needing help with high-order IADLs (shopping, walking alone, meal preparation, housework) while independent for personal care is CFS 5, mildly frail.\nA: Vulnerable (4) means not dependent on others for daily help. She now depends on her daughter for IADLs.\nC: Moderately frail (6) needs help with all outside activities and bathing.\nD: Severely frail (7) is completely dependent for personal care.\nE: Managing well (3) has no need for help with IADLs.\nRed herring: Her neighbour's comparison and her well-controlled diabetes suggest she is fitter. Frailty is scored by function, not by disease control.\nCore concept: CFS jumps at the help needed: 4 no help but slowed, 5 help with IADLs, 6 help with all outside activities and bathing, 7 fully dependent for personal care.\nWhat to know: Frailty is not the same as comorbidity, disability or aging.",
+   "l": [
+    "W7 9.2",
+    "W7 9.3"
+   ]
+  },
+  {
+   "c": "Week 7",
+   "p": "An 88-year-old woman with dementia is brought in with new delirium, nausea and abdominal pain. She denies chest pain. Her daughter thinks she ate something bad at a family dinner.\n\nWhich diagnosis must you consider because of atypical presentation in older adults?",
+   "o": [
+    "Hyperthyroidism",
+    "Progression of her dementia",
+    "Acute myocardial infarction",
+    "Rapid atrial fibrillation",
+    "Food poisoning only"
+   ],
+   "a": 2,
+   "e": "Correct: C. In older adults, MI often presents with abdominal pain, nausea, acute functional decline or delirium instead of chest pain.\nA: Atypical hyperthyroidism presents with new atrial fibrillation, weakness, apathy and fatigue.\nB: Dementia does not cause sudden abdominal pain and delirium.\nD: Atypical rapid AF presents with anorexia, fatigue and falls.\nE: The dinner story is a distractor, and food poisoning does not explain the delirium.\nRed herring: The family dinner offers an easy story for her nausea. The lack of chest pain does not rule out MI in an older adult.\nCore concept: Older adults present atypically. MI: abdominal pain, nausea, delirium. Appendicitis: diffuse pain, dysuria, delirium. Depression: lack of sadness.\nWhat to know: Geriatric syndromes: weakness, falls, delirium, incontinence, functional decline, weight loss.",
+   "l": [
+    "W7 9.6"
+   ]
+  },
+  {
+   "c": "Week 8",
+   "p": "Three patients start new drugs.\ni) A Black Canadian with hypertension starts an ACE inhibitor alone\nii) An Asian patient starts rosuvastatin at the usual dose\niii) An African American transplant patient starts tacrolimus\n\nWhich statement about these patients is correct?",
+   "o": [
+    "i) ACE inhibitor contraindicated, ii) rosuvastatin dose doubled, iii) tacrolimus dose unchanged",
+    "Only tacrolimus dosing differs by race",
+    "i) ACE inhibitor less effective alone, ii) rosuvastatin levels 2x higher, iii) tacrolimus dose 2x",
+    "i) ACE inhibitor more effective alone, ii) rosuvastatin levels lower, iii) tacrolimus dose halved",
+    "Race has no effect on any of these drugs"
+   ],
+   "a": 2,
+   "e": "Correct: C. The notes say to use ACE inhibitors with caution as monotherapy in Black Canadians (less effective). Asians have 2x higher rosuvastatin levels, with rhabdomyolysis risk. African Americans need 2x the tacrolimus dose because of CYP3A5.\nA: ACE inhibitors are used with caution, not banned, and the statin dose should be lower, not higher.\nB: All three drugs differ.\nD: Each effect is reversed.\nE: All three show differences in the notes.\nRed herring: Race is influenced by environment and is not purely genetic. It still appears in prescribing guidance for these drugs.\nCore concept: Race-linked drug response in the notes: warfarin dose African American > Caucasian > Asian, tacrolimus 2x in African Americans, rosuvastatin 2x levels in Asians, ACE inhibitor less effective alone in Black Canadians.\nWhat to know: CYP3A5 variation explains the tacrolimus difference. VKORC1 and CYP2C9 explain warfarin variation.",
+   "l": [
+    "W8 O36",
+    "W8 O39"
+   ]
+  },
+  {
+   "c": "Week 8",
+   "p": "A term newborn needs an antibiotic cleared by the kidneys. The resident plans an adult mg/kg dose. The pharmacist says newborn kidneys are not mature yet.\n\nWhich statement about newborn pharmacokinetics is correct?",
+   "o": [
+    "GFR is low at birth and reaches adult values by 1 year",
+    "Skin absorption is lower than in adults",
+    "CYP450 activity is high at birth and falls by age 1",
+    "GFR is higher than adult values at birth",
+    "Stomach acid is higher than in adults"
+   ],
+   "a": 0,
+   "e": "Correct: A. GFR is low at birth (10 to 15 mL/min/m2 in a term newborn), doubles by 1 week, doubles again by 1 month, and reaches adult values at 6 to 12 months.\nB: Newborns have increased percutaneous absorption.\nC: CYP450 activity is low at birth and exceeds adult values at 3 to 6 years.\nD: GFR is low at birth.\nE: Newborns produce less stomach acid.\nRed herring: The adult mg/kg plan assumes adult clearance. Newborn clearance is lower.\nCore concept: Newborns clear drugs more slowly: low GFR, low CYP activity, low phase II conjugation. Doses and intervals must account for this.\nWhat to know: Chloramphenicol causes grey baby syndrome in neonates. Higher penicillin absorption comes from less acid degradation.",
+   "l": [
+    "W8 O37"
+   ]
+  },
+  {
+   "c": "Week 8",
+   "p": "Drug A reaches 50% of its maximum effect at 2 mg. Drug B reaches 50% of its maximum at 20 mg, but its maximum effect is twice as high as drug A.\n\nWhich statement is correct?",
+   "o": [
+    "Drug B is more potent, and drug A is more efficacious",
+    "They have equal potency because both reach 50% of their maximum",
+    "Efficacy is the dose that gives 50% of the maximum effect",
+    "Drug A is more potent, and drug B is more efficacious",
+    "Drug A is more potent and more efficacious"
+   ],
+   "a": 3,
+   "e": "Correct: D. Potency is the dose needed for 50% of Emax (EC50). A lower EC50 means more potent, so drug A is more potent. Efficacy is the maximum response (Emax), which is higher for drug B.\nA: This reverses potency and efficacy.\nB: Their EC50 values differ 10-fold.\nC: That is the definition of potency, not efficacy.\nE: Drug B has the higher Emax.\nRed herring: A smaller dose sounds 'stronger,' which mixes up potency with efficacy.\nCore concept: Potency: EC50 (how much drug you need). Efficacy: Emax (how big the effect gets).\nWhat to know: Competitive antagonists lower potency but not efficacy. Non-competitive antagonists lower efficacy but not potency.",
+   "l": [
+    "W8 O6",
+    "W8 O4"
+   ]
+  },
+  {
+   "c": "Week 8",
+   "p": "A patient on an opioid agonist gets a drug that binds the same receptor site and competes with it. The opioid still reaches the same maximum effect at much higher doses.\n\nWhat type of antagonist is this?",
+   "o": [
+    "Inverse agonist",
+    "Full agonist",
+    "Non-competitive antagonist",
+    "Partial agonist",
+    "Competitive antagonist"
+   ],
+   "a": 4,
+   "e": "Correct: E. The agonist still reaches full effect at higher doses, so efficacy is kept but potency falls. That is competitive antagonism.\nA: An inverse agonist produces the opposite effect of an agonist.\nB: A full agonist does not oppose the opioid.\nC: A non-competitive antagonist lowers the maximum effect.\nD: A partial agonist produces a submaximal response on its own.\nRed herring: 'Binds the same receptor' tempts a partial agonist. The key clue is that the maximum is unchanged.\nCore concept: Competitive: right shift, same maximum. Non-competitive: lower maximum.\nWhat to know: Potency and efficacy are read off the dose-response curve.",
+   "l": [
+    "W8 O4"
+   ]
+  },
+  {
+   "c": "Week 8",
+   "p": "A child given codeine after a tonsillectomy becomes drowsy with slow breathing. Genetic testing later shows extra working copies of a drug-metabolizing gene.\n\nWhich phenotype explains this?",
+   "o": [
+    "VKORC1 variant",
+    "CYP2D6 poor metabolizer phenotype",
+    "CYP2D6 ultrarapid metabolizer",
+    "CYP2C9 poor metabolizer",
+    "CYP3A5 variant"
+   ],
+   "a": 2,
+   "e": "Correct: C. Codeine is a CYP2D6 substrate. Extra working copies make an ultrarapid metabolizer, who turns codeine into its active form too fast and gets toxic.\nA: VKORC1 affects warfarin sensitivity.\nB: A poor metabolizer gets little effect from codeine, not toxicity.\nD: CYP2C9 affects warfarin metabolism.\nE: CYP3A5 affects tacrolimus.\nRed herring: The recent surgery and anesthesia offer another cause of drowsiness. The genetic finding points to the drug.\nCore concept: CYP2D6 shows poor, intermediate, normal and ultrarapid metabolizers. Codeine is a prodrug, so ultrarapid metabolizers risk toxicity.\nWhat to know: CYP2D6 substrates: fluoxetine, dextromethorphan, codeine.",
+   "l": [
+    "W8 O36",
+    "W8 O35"
+   ]
+  },
+  {
+   "c": "Week 6",
+   "p": "A surgeon explains to a student why every cancer is staged before treatment.\ni) It gives a common language of communication\nii) It guides treatment and estimates prognosis\niii) It standardizes clinical trials\n\nWhich are reasons for staging?",
+   "o": [
+    "ii) only",
+    "i) and iii) only",
+    "ii) and iii) only",
+    "i) and ii) only",
+    "All of the above"
+   ],
+   "a": 4,
+   "e": "Correct: E. The notes list all three: a common language, guiding treatment, estimating prognosis, comparing results and standardizing clinical trials.\nA: i) and iii) are also reasons.\nB: ii) is also a reason.\nC: i) is also a reason.\nD: iii) is also a reason.\nRed herring: Standardizing trials sounds like a research goal, not a clinical one. The notes list it as a reason for staging.\nCore concept: Staging gives a shared language that guides treatment, prognosis and research.\nWhat to know: TNM: T for the primary tumour, N for nodes, M for metastasis.",
+   "l": [
+    "W6 6.4"
+   ]
+  },
+  {
+   "c": "Week 10",
+   "p": "Margaret, 71, comes in with a large bruise over her left thigh and a swollen, painful right knee. She has never bled abnormally before. She had both hips replaced without problems. There is no family history of bleeding. Her granddaughter has von Willebrand disease. She started ibuprofen for her knee two weeks ago.\n\nLabs:\nPlatelets 248 (150-450)\nINR 1.0\naPTT 68 s (prolonged)\nFibrinogen normal\n50:50 mixing study: aPTT does not correct\n\nWhat is the most likely diagnosis?",
+   "o": [
+    "Von Willebrand disease",
+    "Platelet dysfunction from ibuprofen",
+    "Factor XII deficiency",
+    "Acquired inhibitor to factor VIII",
+    "Hemophilia A"
+   ],
+   "a": 3,
+   "e": "Correct: D. A new bleeding pattern in an older adult with an isolated long aPTT that does not correct on mixing points to an inhibitor. The notes list an acquired inhibitor of clotting factors (FVIII) as an acquired cause of secondary hemostasis bleeding.\nA: VWD is a primary hemostasis disorder with mucosal bleeding. A deficiency would correct on mixing.\nB: NSAID platelet dysfunction does not prolong the aPTT. The deep muscle and joint bleeding also fit secondary hemostasis.\nC: Factor XII deficiency raises the aPTT without bleeding, and it corrects on mixing.\nE: Hemophilia A is inherited and presents early. A factor deficiency corrects on mixing.\nRed herring: Her granddaughter's VWD and the new ibuprofen both pull you toward primary hemostasis. Normal platelets, deep tissue bleeding and no correction on mixing settle it.\nCore concept: Mixing study logic: correction means a factor deficiency. No correction means an inhibitor. Partial correction means multiple factor deficiencies or an inhibitor.\nWhat to know: Primary hemostasis (platelets, vWF) gives mucosal and skin bleeding. Secondary hemostasis (factors) gives deep muscle and joint bleeds. Late-onset bleeding with no family history suggests an acquired cause.",
+   "l": [
+    "W10 4.2.3",
+    "W10 4.2"
+   ]
+  },
+  {
+   "c": "Week 10",
+   "p": "A healthy 30-year-old has a long aPTT on routine pre-operative bloodwork. She had two caesarean sections and a tonsillectomy with no excess bleeding. Her mother has hemophilia A carrier status. The aPTT corrects fully on a 50:50 mix.\n\nWhich factor deficiency best explains this result?",
+   "o": [
+    "Factor VIII",
+    "Factor IX",
+    "Factor XII",
+    "Factor VII",
+    "Factor XIII"
+   ],
+   "a": 2,
+   "e": "Correct: C. She has a long aPTT that corrects on mixing, so a factor is missing, yet she has never bled with major surgery. Contact factors such as factor XII prolong the aPTT without a bleeding tendency.\nA: Factor VIII deficiency prolongs the aPTT and causes bleeding with surgery.\nB: Factor IX deficiency (hemophilia B) also bleeds with surgery.\nD: Factor VII deficiency prolongs the PT/INR, not the aPTT.\nE: Factor XIII deficiency leaves the INR and aPTT normal.\nRed herring: Her mother's carrier status points to factor VIII. Three surgeries with no bleeding rule it out.\nCore concept: Contact factors (factor XII, prekallikrein, high molecular weight kininogen) prolong the aPTT but do not cause bleeding.\nWhat to know: Long INR alone: factor VII. Long aPTT alone: VIII, IX, XI (bleed) or XII and contact factors (no bleed). Both long: X, V, II or fibrinogen. Both normal with bleeding: think platelets, vWF or factor XIII.",
+   "l": [
+    "W10 4.2.2"
+   ]
+  },
+  {
+   "c": "Week 10",
+   "p": "A 24-year-old with Ehlers-Danlos syndrome bruises easily. She is now on rivaroxaban for a leg DVT and asks which part of clotting her new drug acts on.\n\nWhich step of hemostasis does rivaroxaban target?",
+   "o": [
+    "Vascular integrity, by stabilizing collagen",
+    "Secondary hemostasis, by inhibiting vitamin K recycling",
+    "Tertiary hemostasis, by activating plasminogen",
+    "Secondary hemostasis, by inhibiting factor Xa",
+    "Primary hemostasis, by blocking platelet adhesion"
+   ],
+   "a": 3,
+   "e": "Correct: D. Rivaroxaban is a direct Xa inhibitor. Factor Xa sits in secondary hemostasis, the coagulation cascade that makes the fibrin clot.\nA: Ehlers-Danlos is a vessel wall (collagen) disorder. No anticoagulant acts on collagen.\nB: Blocking vitamin K recycling is how warfarin works, not rivaroxaban.\nC: Activating plasminogen breaks down clot (fibrinolysis). Rivaroxaban does not do this.\nE: Platelet adhesion is primary hemostasis, the target of antiplatelet drugs.\nRed herring: Ehlers-Danlos syndrome is a vascular cause of bleeding, which tempts the vessel wall answer. Rivaroxaban acts on the cascade, not the vessel.\nCore concept: Primary hemostasis forms the platelet plug. Secondary hemostasis forms fibrin through the cascade. Tertiary hemostasis is fibrinolysis.\nWhat to know: Direct Xa inhibitors: rivaroxaban, apixaban, edoxaban. Direct thrombin inhibitor: dabigatran. Ehlers-Danlos sits under vascular disorders in the bleeding DDx.",
+   "l": [
+    "W10 2.1",
+    "W10 7.1"
+   ]
+  },
+  {
+   "c": "Week 10",
+   "p": "Four patients on anticoagulants present with major bleeding.\ni) Dabigatran\nii) Unfractionated heparin given 1 hour ago\niii) Warfarin with INR 6.2\niv) Apixaban\n\nWhich set of reversal agents matches the patients, in order?",
+   "o": [
+    "Idarucizumab, protamine, vitamin K plus PCC, andexanet alfa",
+    "Andexanet alfa, protamine, vitamin K plus PCC, then idarucizumab",
+    "Protamine, idarucizumab, andexanet alfa, vitamin K plus PCC",
+    "Idarucizumab, vitamin K, protamine, andexanet alfa",
+    "Idarucizumab, andexanet alfa, vitamin K plus PCC, protamine"
+   ],
+   "a": 0,
+   "e": "Correct: A. Idarucizumab is a monoclonal antibody that reverses dabigatran. Protamine reverses recent UFH. Warfarin bleeding needs vitamin K plus PCC. Andexanet alfa reverses the Xa inhibitors.\nB: This swaps the dabigatran and apixaban antidotes.\nC: Protamine does not reverse dabigatran.\nD: Vitamin K does nothing for heparin, and protamine does nothing for warfarin.\nE: Andexanet reverses Xa inhibitors, not heparin, and protamine does not reverse apixaban.\nRed herring: Protamine has partial effect on LMWH, which tempts you to use it widely. It does not touch DOACs or warfarin.\nCore concept: Match the antidote to the target. Thrombin inhibitor: idarucizumab. Xa inhibitor: andexanet alfa. Heparin: protamine. Vitamin K antagonist: vitamin K plus PCC.\nWhat to know: PCCs are also the emergency option for DOAC bleeding when a specific antidote is not available. Fondaparinux has no protamine effect.",
+   "l": [
+    "W10 7.3"
+   ]
+  },
+  {
+   "c": "Week 10",
+   "p": "Joseph, 79, takes warfarin for atrial fibrillation. He fell at home and now has a severe headache and new left arm weakness. CT shows an intracranial hemorrhage. He also started a course of an antibiotic last week for a chest infection.\n\nVitals: BP 172/94, HR 88 irregular.\nLabs:\nINR 4.8\nHb 132 (135-170)\nPlatelets 210 (150-450)\n\nWhat is the best immediate management of his anticoagulation?",
+   "o": [
+    "Hold warfarin and recheck the INR tomorrow",
+    "Oral vitamin K alone",
+    "Protamine sulphate",
+    "Platelet transfusion",
+    "IV vitamin K plus PCC"
+   ],
+   "a": 4,
+   "e": "Correct: E. Life-threatening bleeding on warfarin needs fast and lasting reversal. PCC replaces the vitamin K-dependent factors at once, and vitamin K keeps them up after the PCC wears off.\nA: Holding warfarin alone is for a high INR without bleeding. This is an intracranial bleed.\nB: Vitamin K alone takes hours to work. It is not enough for a brain bleed.\nC: Protamine reverses heparin, not warfarin.\nD: His platelet count is normal. Platelets do not reverse warfarin.\nRed herring: The new antibiotic explains why his INR rose, but it does not change the reversal plan. The mildly low Hb is not the issue.\nCore concept: Warfarin reversal in major bleeding is vitamin K plus PCC. PCC works now, and vitamin K prevents rebound once PCC wears off.\nWhat to know: Vitamin K antagonists block factors II, VII, IX, X, protein C and protein S. Antibiotics and other drugs alter the INR, so recheck it when drugs change.",
+   "l": [
+    "W10 7.3",
+    "W10 9.4"
+   ]
+  },
+  {
+   "c": "Week 10",
+   "p": "Three patients need anticoagulation.\ni) Ravi, 58, on dialysis for end-stage kidney disease\nii) Ana, 32, who is 20 weeks pregnant\niii) Leo, 64, with active pancreatic cancer\n\nWhich pairing is best for each patient, in order?",
+   "o": [
+    "Warfarin, LMWH, LMWH",
+    "Rivaroxaban, LMWH, warfarin",
+    "Apixaban, warfarin, warfarin",
+    "LMWH, rivaroxaban, LMWH",
+    "LMWH, warfarin, rivaroxaban"
+   ],
+   "a": 0,
+   "e": "Correct: A. The notes match warfarin to renal failure, and LMWH to cancer patients and pregnant women.\nB: DOACs depend on the kidney, and warfarin is not the choice for cancer in the notes.\nC: DOACs in dialysis and warfarin in pregnancy are both wrong.\nD: Rivaroxaban in pregnancy and LMWH in dialysis both break the rule.\nE: LMWH clears through the kidney, so it is not the choice on dialysis. Warfarin is not used in pregnancy here.\nRed herring: Rivaroxaban is easy to use and tempts you for everyone. Kidney failure and pregnancy each rule it out here.\nCore concept: Pick the anticoagulant by patient: renal failure, warfarin. Cancer and pregnancy, LMWH. Most others, a DOAC.\nWhat to know: UFH and LMWH are given IV or SC. Warfarin and DOACs are oral. UFH is monitored with aPTT and warfarin with INR.",
+   "l": [
+    "W10 7.1",
+    "W10 8.3"
+   ]
+  },
+  {
+   "c": "Week 10",
+   "p": "A hospital pharmacist reviews anticoagulant routes for a teaching session. One resident says every heparin product is IV only. Another says all DOACs are injectable.\n\nWhich statement is correct?",
+   "o": [
+    "DOACs are given SC, and warfarin is IV",
+    "Heparins are IV or SC, and warfarin and DOACs are oral",
+    "All anticoagulants are given IV while the patient is in hospital",
+    "UFH is oral, and LMWH is IV only",
+    "LMWH is oral, and DOACs are SC"
+   ],
+   "a": 1,
+   "e": "Correct: B. The heparins are injections (IV or SC). Warfarin and the DOACs are oral drugs.\nA: DOACs are oral, and warfarin is oral.\nC: Most anticoagulants are not IV. Only the heparins and parenteral DTIs are injected.\nD: UFH is not oral.\nE: LMWH is an injection and DOACs are pills.\nRed herring: The resident's claim that heparin is IV only is half right. SC dosing is how LMWH is given at home.\nCore concept: Route decides setting: SC LMWH works at home, IV UFH suits hospital use where you need quick on and off.\nWhat to know: UFH has a short half-life and full protamine reversal, so it fits patients who need urgent surgery or have renal failure.",
+   "l": [
+    "W10 7.1"
+   ]
+  },
+  {
+   "c": "Week 10",
+   "p": "Helen, 66, had a knee replacement 7 days ago. She has been on unfractionated heparin since surgery. Today her right calf is swollen and tender. Before surgery her platelets were 260. She received one unit of red cells after surgery. Her sister has ITP.\n\nLabs:\nPlatelets 92 (150-450)\nHb 104 (115-160)\nINR 1.1\nUltrasound: right popliteal DVT\n\nThe resident suggests a platelet transfusion before she goes for an IVC filter assessment. What is the most likely diagnosis?",
+   "o": [
+    "Disseminated intravascular coagulation",
+    "Heparin-induced thrombocytopenia",
+    "Post-transfusion dilution",
+    "Thrombotic thrombocytopenic purpura",
+    "Immune thrombocytopenic purpura"
+   ],
+   "a": 1,
+   "e": "Correct: B. Her platelets fell by more than half 5 to 10 days after starting heparin, and she has a new clot. That is HIT. Platelet transfusion is contraindicated because it fuels further thrombosis.\nA: DIC would show a high INR and low fibrinogen. Her INR is normal.\nC: One unit of red cells does not cause a 65% fall in platelets and a clot.\nD: TTP shows hemolysis with schistocytes and organ signs. It is not linked to heparin.\nE: ITP causes bleeding, not a new DVT, and the timing after heparin fits HIT.\nRed herring: Her sister's ITP and the red cell transfusion both offer another cause. The timing on heparin plus a clot point to HIT.\nCore concept: HIT: platelets fall 5 to 10 days after heparin, with thrombosis. Stop heparin, use a non-heparin anticoagulant, and avoid platelet transfusion.\nWhat to know: Platelet transfusion is contraindicated in TTP, HUS and HIT because it causes further thrombosis.",
+   "l": [
+    "W10 3.4",
+    "W10 9.4"
+   ]
+  },
+  {
+   "c": "Week 10",
+   "p": "A 42-year-old with fever, confusion, a platelet count of 14 and schistocytes on the film is admitted. Her ADAMTS13 activity is pending. A nurse asks which order to hold.\n\nWhich order is contraindicated?",
+   "o": [
+    "Platelet transfusion",
+    "Folic acid",
+    "Plasma exchange",
+    "Red cell transfusion for Hb 64",
+    "Corticosteroids"
+   ],
+   "a": 0,
+   "e": "Correct: A. This is TTP until proven otherwise. Platelet transfusion is contraindicated in TTP because it adds fuel to thrombosis.\nB: Folic acid supports red cell production in hemolysis and does no harm.\nC: Plasma exchange is the treatment for TTP.\nD: Symptomatic anemia with Hb 64 is a valid indication for red cells.\nE: Steroids are part of TTP management.\nRed herring: A platelet count of 14 looks like it needs platelets. In TTP the low count is a sign of clotting, not a reason to transfuse.\nCore concept: Low platelets do not always mean give platelets. In TTP, HUS and HIT, platelets cause more clots.\nWhat to know: Plasma exchange is listed as a plasma indication for TTP.",
+   "l": [
+    "W10 9.4",
+    "W10 3.5"
+   ]
+  },
+  {
+   "c": "Week 10",
+   "p": "Farah, 55, is getting her second unit of red cells for a slow GI bleed. Thirty minutes in, she develops itchy hives on her chest and arms. She has no shortness of breath, no wheeze and no lip swelling. She has heart failure and takes furosemide. She had a fever with a transfusion years ago.\n\nVitals: T 37.0°C, HR 84, BP 128/76, RR 16, SpO2 97% on room air.\nExam: Clear lungs, no crackles, no raised JVP. Scattered urticaria.\n\nWhich transfusion reaction is this?",
+   "o": [
+    "Transfusion-associated circulatory overload (TACO)",
+    "Transfusion-related acute lung injury (TRALI)",
+    "Febrile non-hemolytic transfusion reaction",
+    "Acute hemolytic transfusion reaction",
+    "None of the above"
+   ],
+   "a": 4,
+   "e": "Correct: E. Hives without breathing or blood pressure changes is a minor allergic (urticarial) reaction. None of the listed reactions fits.\nA: TACO causes dyspnea with fluid overload. She has no crackles and no raised JVP, despite her heart failure.\nB: TRALI causes dyspnea and hypoxia. She has normal oxygen and clear lungs.\nC: She is afebrile, so it is not FNHTR, even with her past history.\nD: Acute hemolysis causes fever, hypotension and hemolysis. She has none.\nRed herring: Her heart failure tempts TACO, and her old fever tempts FNHTR. Normal vitals, clear lungs and hives only point to a minor allergic reaction.\nCore concept: Sort transfusion reactions by the main sign: dyspnea (TRALI, TACO), fever (FNHTR, bacteria, hemolysis), urticaria (minor allergic), hypotension (anaphylaxis, bradykinin, hemolysis).\nWhat to know: Read every option before you pick. Summative items use 'None of the above' when the picture fits a reaction that is not listed.",
+   "l": [
+    "W10 9.5"
+   ]
+  },
+  {
+   "c": "Week 10",
+   "p": "A patient with DIC is bleeding from line sites. His fibrinogen is 0.8 g/L. His INR is 2.1 and platelets 48.\n\nWhich blood product best replaces his fibrinogen?",
+   "o": [
+    "Cryoprecipitate",
+    "Platelets",
+    "Red cells",
+    "Fresh frozen plasma",
+    "Prothrombin complex concentrate"
+   ],
+   "a": 0,
+   "e": "Correct: A. Cryoprecipitate is concentrated fibrinogen. It is the product for a low fibrinogen with bleeding.\nB: Platelets fix the low count, not the fibrinogen.\nC: Red cells treat anemia, not fibrinogen loss.\nD: Plasma contains fibrinogen but at a lower concentration. It suits the raised INR.\nE: PCC holds factors II, VII, IX and X, not fibrinogen.\nRed herring: The INR of 2.1 points to plasma. The question asks only about fibrinogen.\nCore concept: Each product has one main job: red cells for oxygen, platelets for count, plasma for multiple factors, cryo or fibrinogen concentrate for fibrinogen, PCC for warfarin reversal.\nWhat to know: Cryoprecipitate also contains vWF, factor VIII and factor XIII.",
+   "l": [
+    "W10 9.4"
+   ]
+  },
+  {
+   "c": "Week 9",
+   "p": "Mateo, 20 months, is brought in because he seems tired and pale. He drinks about 1.2 L of milk a day from a bottle and is a picky eater. He was born at term. His older cousin has thalassemia trait. He had a cold two weeks ago.\n\nLabs:\nHb 82 (low for age)\nMCV 61 fL (low)\nFerritin 4 (low)\nRDW high\nFilm: hypochromic microcytic cells, pencil cells\n\nWhat is the most likely diagnosis?",
+   "o": [
+    "Sideroblastic anemia",
+    "Iron deficiency anemia",
+    "Beta-thalassemia minor",
+    "Anemia of chronic inflammation",
+    "Lead poisoning"
+   ],
+   "a": 1,
+   "e": "Correct: B. A toddler drinking large amounts of milk, with a low ferritin, high RDW and pencil cells, has iron deficiency. Low ferritin is the key finding.\nA: Sideroblastic anemia has iron loading, not a ferritin of 4.\nC: Thalassemia trait gives a normal or high ferritin and a high HbA2. His ferritin is 4.\nD: Chronic inflammation gives a normal or high ferritin.\nE: Lead poisoning shows basophilic stippling. His film shows pencil cells.\nRed herring: The cousin with thalassemia trait and the recent cold point to thalassemia and inflammation. A ferritin of 4 means iron deficiency.\nCore concept: In microcytic anemia, check ferritin first. Low ferritin means iron deficiency. Normal or high ferritin sends you to thalassemia, inflammation, lead or sideroblastic anemia (TAILS).\nWhat to know: Too much milk in toddlers displaces iron-rich food. Pencil cells go with iron deficiency.",
+   "l": [
+    "W9 1.2",
+    "W9 1.4"
+   ]
+  },
+  {
+   "c": "Week 9",
+   "p": "A 6-year-old boy of Mediterranean origin has a large spleen, a prominent forehead and cheekbones, and an X-ray that shows a widened marrow space in the skull. He needs regular transfusions. His parents both have mild microcytosis.\n\nWhich mechanism explains his facial and skull changes?",
+   "o": [
+    "Vitamin D deficiency from poor diet",
+    "Marrow expansion from red cell overproduction",
+    "Lymphoma infiltrating the marrow",
+    "Iron deposition in bone from his many transfusions",
+    "Osteoclast activation from myeloma"
+   ],
+   "a": 1,
+   "e": "Correct: B. In severe beta-thalassemia the marrow overproduces red cells to make up for ineffective erythropoiesis. The expanding marrow deforms bone. The notes call this bone deformities from an over-productive marrow.\nA: Vitamin D deficiency causes rickets, not marrow expansion with a big spleen.\nC: Lymphoma does not fit lifelong transfusion need from birth with carrier parents.\nD: Iron overload harms the heart and liver, not bone shape.\nE: Myeloma is a disease of older adults.\nRed herring: His regular transfusions tempt iron overload. The bone change comes from the marrow working too hard.\nCore concept: Expect bone change in severe hemolytic or ineffective red cell disease. The marrow expands to keep up.\nWhat to know: Beta-thalassemia is common in Mediterranean groups. Minor (heterozygous) shows a high HbA2. Intermediate shows bone disease and splenomegaly.",
+   "l": [
+    "W9 2.1"
+   ]
+  },
+  {
+   "c": "Week 11",
+   "p": "A 61-year-old has a platelet count of 980 and burning pain in her hands. She has no iron deficiency and no inflammation. Her JAK2 test comes back negative.\n\nWhich test result would best support essential thrombocythemia?",
+   "o": [
+    "Low serum EPO",
+    "A PML-RARA fusion gene",
+    "A BCR-ABL fusion gene",
+    "A CALR mutation",
+    "A JAK2 exon 12 mutation"
+   ],
+   "a": 3,
+   "e": "Correct: D. ET is driven by JAK2 in 50 to 60%. The rest have CALR or MPL mutations. A JAK2-negative ET is best supported by CALR or MPL.\nA: Low EPO is the PV minor criterion.\nB: PML-RARA defines APL.\nC: BCR-ABL defines CML. Finding it rules out ET.\nE: JAK2 exon 12 is the second JAK2 lesion in PV, not ET.\nRed herring: Her burning hand pain (erythromelalgia) occurs in PV and ET, so it does not separate them. The mutation does.\nCore concept: Driver mutations: CML BCR-ABL. PV JAK2 (90-95%) or JAK2 exon 12. ET and PMF JAK2 (50-60%), then CALR or MPL.\nWhat to know: Rule out BCR-ABL in any suspected MPN, since CML treatment differs.",
+   "l": [
+    "W11 6.5",
+    "W11 6.4"
+   ]
+  },
+  {
+   "c": "Week 11",
+   "p": "Peter, 67, has had 3 weeks of fatigue, gum bleeding and two chest infections. He takes amlodipine. He smoked for 30 years. His brother had CLL.\n\nLabs:\nWBC 28 (4-10)\nHb 78 (135-170)\nPlatelets 22 (150-450)\nDifferential: 80 of the first 200 cells counted are myeloblasts. Auer rods seen. No smudge cells.\n\nWhat is the most likely diagnosis?",
+   "o": [
+    "Chronic lymphocytic leukemia",
+    "Reactive neutrophilia from infection",
+    "Acute myeloid leukemia",
+    "Chronic myeloid leukemia",
+    "Acute lymphoblastic leukemia"
+   ],
+   "a": 2,
+   "e": "Correct: C. Myeloblasts make up 40% of cells (80 of 200), with Auer rods and failure of all other lines. That is an acute myeloid leukemia, an immature myeloid process.\nA: CLL shows mature lymphocytes and smudge cells. His film has blasts.\nB: A reactive neutrophilia has no blasts and keeps normal Hb and platelets.\nD: CML is a mature myeloid process, with blasts plus promyelocytes under 10%.\nE: ALL blasts are lymphoid. Auer rods mark myeloid blasts.\nRed herring: His brother's CLL tempts a lymphoid answer, and the chest infections tempt infection. Auer rods and 40% blasts point to AML.\nCore concept: Convert counts to a percentage: 80 of 200 is 40% blasts. Mature leukemia has blasts plus promyelocytes under 10%. Many blasts means acute leukemia.\nWhat to know: Auer rods mean myeloid blasts. Smudge cells mean CLL.",
+   "l": [
+    "W11 1.2",
+    "W11 3.2"
+   ]
+  },
+  {
+   "c": "Week 11",
+   "p": "A 34-year-old has bruising, a low fibrinogen and a raised INR. Her blasts show many Auer rods. Genetic testing shows t(15;17).\n\nWhich treatment is the targeted therapy for her disease?",
+   "o": [
+    "ATRA",
+    "Imatinib",
+    "Rituximab",
+    "Lenalidomide",
+    "Hydroxyurea"
+   ],
+   "a": 0,
+   "e": "Correct: A. t(15;17) with PML-RARA and DIC means acute promyelocytic leukemia. ATRA is the differentiating drug for APL, with arsenic.\nB: Imatinib targets BCR-ABL in CML.\nC: Rituximab targets CD20 on B cells.\nD: Lenalidomide is an immunomodulatory agent for myeloma.\nE: Hydroxyurea lowers counts in MPNs and leukostasis. It is not targeted therapy for APL.\nRed herring: Her bruising points to a platelet problem. The low fibrinogen and high INR show DIC, the classic APL emergency.\nCore concept: APL is a medical emergency because of DIC. Start ATRA as soon as you suspect it.\nWhat to know: APL: PML-RARA, myeloblasts with 2 or more Auer rods, HLA-DR negative. Treatment is ATRA, arsenic and chemotherapy if high risk.",
+   "l": [
+    "W11 9.5",
+    "W11 8.5"
+   ]
+  },
+  {
+   "c": "Week 11",
+   "p": "Liam, 16, with a new diagnosis of ALL and a WBC of 180, starts induction chemotherapy. Twelve hours later his urine output falls and he has muscle cramps. He had a gastroenteritis bug last week and has been drinking poorly.\n\nLabs:\nPotassium 6.4 (high)\nPhosphate high\nUric acid high\nCalcium low\nCreatinine rising\n\nWhat is the most likely diagnosis?",
+   "o": [
+    "Prerenal kidney injury from dehydration",
+    "Hypercalcemia of malignancy",
+    "Disseminated intravascular coagulation",
+    "Leukostasis",
+    "Tumour lysis syndrome"
+   ],
+   "a": 4,
+   "e": "Correct: E. High potassium, phosphate and uric acid with low calcium and failing kidneys right after chemotherapy is tumour lysis syndrome. Dying tumour cells release their contents.\nA: Dehydration explains a rising creatinine but not the high phosphate and uric acid with low calcium.\nB: His calcium is low, not high.\nC: DIC shows bleeding and abnormal clotting tests.\nD: Leukostasis causes breathing and neurologic symptoms from sludging, not this electrolyte pattern.\nRed herring: His recent gastroenteritis offers dehydration as a cause. The electrolyte pattern after chemotherapy points to TLS.\nCore concept: TLS: hyperphosphatemia, hyperuricemia, hyperkalemia, hypocalcemia and acidosis, leading to acute renal failure. Highest risk with high WBC and fast-growing tumours.\nWhat to know: TLS happens spontaneously or as a result of treatment. Leukostasis is the other high WBC emergency.",
+   "l": [
+    "W11 3.4"
+   ]
+  },
+  {
+   "c": "Week 12",
+   "p": "A 28-year-old has enlarged nodes in the neck, the mediastinum and the groin. He has lost 12% of his weight over 4 months and has drenching night sweats. He also has an itchy rash he blames on a new soap.\n\nWhat is his Ann Arbor stage?",
+   "o": [
+    "IIB",
+    "IIIA",
+    "IIIB",
+    "IVB",
+    "IIA"
+   ],
+   "a": 2,
+   "e": "Correct: C. Nodes above and below the diaphragm make stage III. Weight loss over 10% in 6 months and night sweats are B symptoms. That gives IIIB.\nA: Stage II is limited to one side of the diaphragm. The groin nodes are below it.\nB: A means no B symptoms. He has two.\nD: Stage IV needs diffuse extralymphatic organ involvement, such as liver or bone marrow.\nE: Stage II and no B symptoms are both wrong.\nRed herring: Itch is common in Hodgkin lymphoma but is not a B symptom. The soap story is a distractor.\nCore concept: Ann Arbor: I one region, II two or more on the same side of the diaphragm, III both sides, IV diffuse extralymphatic spread. Add B for fever, night sweats or weight loss over 10%.\nWhat to know: The diaphragm is the dividing line between stage II and stage III.",
+   "l": [
+    "W12 5.3"
+   ]
+  },
+  {
+   "c": "Week 12",
+   "p": "A 23-year-old has a slowly growing neck node that spread in an orderly way to the next node group. The biopsy shows large cells with two nuclei. A classmate with a similar node had a B-cell lymphoma that skipped node groups.\n\nWhich feature fits this patient's lymphoma best?",
+   "o": [
+    "Starry-sky pattern from t(8;14)",
+    "Non-contiguous spread with frequent marrow involvement",
+    "Reed-Sternberg cells and contiguous nodal spread",
+    "T-cell origin in most cases",
+    "Mostly extranodal disease at diagnosis"
+   ],
+   "a": 2,
+   "e": "Correct: C. Two-nucleus Reed-Sternberg cells and orderly spread to the next node group are features of Hodgkin lymphoma.\nA: The starry-sky pattern and t(8;14) describe Burkitt lymphoma.\nB: Non-contiguous spread and marrow involvement describe NHL.\nD: Most NHL is B-cell (85-90%). HL is thought to arise from germinal centre B cells.\nE: Extranodal disease is more common in NHL.\nRed herring: The classmate's skip-spread B-cell lymphoma is a non-Hodgkin picture. It is the contrast, not the answer.\nCore concept: Hodgkin: young adults, Reed-Sternberg cells, contiguous spread, often mediastinal. Non-Hodgkin: older, skips nodes, more extranodal and marrow disease.\nWhat to know: NHL cell phenotype: B-cells 85-90%, T-cells 10-15%.",
+   "l": [
+    "W12 4.8",
+    "W12 5.1"
+   ]
+  },
+  {
+   "c": "Week 12",
+   "p": "Dorothy, 68, has painless rubbery nodes in both groins and both armpits found on a routine exam. She feels well and has no fever, sweats or weight loss. Her blood counts are normal. A biopsy shows follicular lymphoma with t(14;18). Her neighbour had diffuse large B-cell lymphoma and was cured with R-CHOP. Dorothy asks for the same treatment now.\n\nWhat is the most appropriate approach?",
+   "o": [
+    "Surgery to remove all enlarged nodes",
+    "Stem cell transplant in first remission",
+    "R-CHOP now, since early treatment cures it",
+    "Watch and wait until symptoms develop",
+    "Radiation to all node groups to cure it"
+   ],
+   "a": 3,
+   "e": "Correct: D. Follicular lymphoma is indolent and incurable with a relapsing and remitting course. Low-risk, asymptomatic patients are not treated. You watch and wait until symptoms develop.\nA: Surgery does not treat widespread lymphoma.\nB: Transplant has no place in asymptomatic indolent disease.\nC: Aggressive lymphoma like DLBCL is treated to cure. Follicular lymphoma is not cured by early chemotherapy.\nE: Radiation is potentially curative only for stage I disease. She has nodes on both sides of the body.\nRed herring: Her neighbour's cure with R-CHOP pulls you toward aggressive treatment. Indolent and aggressive lymphomas behave in opposite ways.\nCore concept: Indolent lymphoma is treatable but not curable, so treat symptoms. Aggressive lymphoma is curable, so treat at once.\nWhat to know: t(14;18) with Bcl-2 activation means follicular lymphoma. Stage I disease is potentially curable with radiation.",
+   "l": [
+    "W12 5.5",
+    "W12 4.2"
+   ]
+  },
+  {
+   "c": "Week 12",
+   "p": "Arthur, 70, had an M-protein found on serum protein electrophoresis during a workup for back pain after gardening. The pain settled in a week. He has type 2 diabetes with stable kidney function.\n\nLabs:\nM-protein 14 g/L\nBone marrow: 6% clonal plasma cells\nCalcium 2.31 mmol/L\nCreatinine 98 µmol/L\nHb 138 (135-170)\nSkeletal survey: no lytic lesions\n\nWhat is the most likely diagnosis?",
+   "o": [
+    "Multiple myeloma",
+    "Reactive gammopathy",
+    "Plasma cell leukemia",
+    "Smoldering multiple myeloma",
+    "MGUS"
+   ],
+   "a": 4,
+   "e": "Correct: E. He has an M-protein with fewer than 10% marrow plasma cells and no CRAB features. That is MGUS.\nA: Myeloma needs organ damage (CRAB). He has none.\nB: An M-protein is monoclonal, not polyclonal.\nC: Plasma cell leukemia shows plasma cells in the blood. He has a normal count.\nD: Smoldering myeloma needs 10% or more marrow plasma cells.\nRed herring: Back pain and diabetes point to bone and kidney damage. The pain settled, the skeletal survey is clean and creatinine is normal.\nCore concept: MGUS: under 10% plasma cells and no CRAB. Smoldering: 10% or more and no CRAB. Myeloma: 10% or more with CRAB.\nWhat to know: CRAB: hypercalcemia over 2.52 mmol/L, renal insufficiency (creatinine over 175 µmol/L or CrCl under 40 mL/min), anemia (Hb under 100 or a 20 g drop), bone lesions.",
+   "l": [
+    "W12 7.2"
+   ]
+  },
+  {
+   "c": "Week 12",
+   "p": "A 74-year-old has back pain and fatigue. His results show a calcium of 2.9 mmol/L, creatinine of 210 µmol/L, Hb of 92 and rouleaux on the blood film. An X-ray shows punched-out lesions in the skull.\n\nWhich feature is NOT part of CRAB?",
+   "o": [
+    "Calcium of 2.9 mmol/L",
+    "Rouleaux on the film",
+    "Lytic skull lesions",
+    "Creatinine of 210 µmol/L",
+    "Hb of 92"
+   ],
+   "a": 1,
+   "e": "Correct: B. Rouleaux are a film finding from raised paraproteins in myeloma, but they are not one of the CRAB criteria.\nA: Calcium over 2.52 mmol/L meets the C.\nC: Lytic lesions meet the B.\nD: Creatinine over 175 µmol/L meets the R.\nE: Hb under 100 meets the A.\nRed herring: Rouleaux are classic for myeloma, so they feel like they belong. CRAB lists organ damage only.\nCore concept: CRAB means organ damage: calcium, renal, anemia, bone. It is what separates myeloma from MGUS and smoldering myeloma.\nWhat to know: Rouleaux form when paraproteins neutralize red cell surface charges, giving a stack of coins appearance.",
+   "l": [
+    "W12 8.2"
+   ]
+  },
+  {
+   "c": "Week 12",
+   "p": "A clinic stocks rituximab, an anti-CD20 monoclonal antibody. A student lists diseases where it might be used.\n\nIn which disease is rituximab least useful?",
+   "o": [
+    "Multiple myeloma",
+    "Diffuse large B-cell lymphoma",
+    "Follicular lymphoma",
+    "Immune thrombocytopenia",
+    "Chronic lymphocytic leukemia"
+   ],
+   "a": 0,
+   "e": "Correct: A. Rituximab targets CD20 on B cells. Plasma cells in myeloma have lost CD20, so myeloma uses other agents such as anti-CD38 antibodies and lenalidomide.\nB: DLBCL is a CD20-positive B-cell lymphoma treated with R-CHOP.\nC: Follicular lymphoma is a B-cell lymphoma where rituximab is standard.\nD: Rituximab is listed as a treatment for ITP.\nE: CLL is a B-cell disease treated with anti-CD20 antibodies.\nRed herring: Myeloma is a B-lineage disease, which tempts you to pick anything but it. By the plasma cell stage, CD20 is gone.\nCore concept: Rituximab works where there are CD20-positive B cells: B-cell lymphomas, CLL and autoimmune disease such as ITP.\nWhat to know: Targeted therapies: imatinib for CML, ATRA for APL, rituximab for B-cell malignancy, lenalidomide and anti-CD38 for myeloma.",
+   "l": [
+    "W11 8.5",
+    "W12 5.5"
+   ]
+  },
+  {
+   "c": "Week 12",
+   "p": "A radiation oncologist splits a course into 25 small daily doses. A student asks why splitting helps kill the tumour more than the normal tissue.\n\nWhich pair of the four Rs favours killing the tumour?",
+   "o": [
+    "Repopulation and redistribution of cells",
+    "Resistance and repair",
+    "Repair and repopulation",
+    "Repair and reoxygenation",
+    "Redistribution and reoxygenation"
+   ],
+   "a": 4,
+   "e": "Correct: E. Between fractions, tumour cells shift into radiosensitive phases of the cell cycle (redistribution) and hypoxic tumour cells regain oxygen (reoxygenation). Both make cancer cells more sensitive.\nA: Repopulation favours normal tissue regrowth.\nB: Resistance is not one of the four Rs.\nC: Repair and repopulation help normal tissue recover between fractions.\nD: Repair favours normal tissue.\nRed herring: Repair sounds like it helps you, but it helps the normal tissue more than the tumour.\nCore concept: Four Rs: repair, repopulation (normal tissue wins), redistribution, reoxygenation (tumour becomes more sensitive).\nWhat to know: Brachytherapy places decaying radioactive isotopes close to the tumour, mostly gynecological and GU tumours.",
+   "l": [
+    "W12 12.1"
+   ]
+  },
+  {
+   "c": "Week 12",
+   "p": "A 66-year-old with prostate cancer chooses treatment in which tiny radioactive seeds are placed in the gland and left there. His friend had external beam radiation over 7 weeks.\n\nWhat is this treatment called?",
+   "o": [
+    "Low dose rate brachytherapy",
+    "Total body irradiation",
+    "Stereotactic radiosurgery",
+    "Intensity modulated external beam radiation",
+    "High dose rate brachytherapy"
+   ],
+   "a": 0,
+   "e": "Correct: A. Permanent implants that deliver radiation over days to months are low dose rate brachytherapy.\nB: Total body irradiation is used before stem cell transplant.\nC: Stereotactic radiosurgery is a focused external technique.\nD: IMRT is external beam, like his friend's.\nE: HDR uses temporary implants that deliver dose over minutes.\nRed herring: His friend's external beam course is the contrast. Seeds placed inside the gland are brachytherapy.\nCore concept: Brachytherapy puts the source next to the tumour. LDR seeds are permanent. HDR sources are temporary.\nWhat to know: Common uses: prostate and gynecologic tumours.",
+   "l": [
+    "W12 12.2"
+   ]
+  },
+  {
+   "c": "Week 12",
+   "p": "A ward has had three falls in a month. The team has a clear aim and wants to jump straight to buying bed alarms. The QI lead says they skipped a step.\n\nWhich step did they skip, and which tool fits it?",
+   "o": [
+    "Testing a change, with a PDSA cycle",
+    "Understanding the problem, with a fishbone diagram",
+    "Sustaining the gains, with a run chart",
+    "Creating a measurement plan, with a family of measures",
+    "Setting an aim, with a SMART statement"
+   ],
+   "a": 1,
+   "e": "Correct: B. After setting an aim, the next step is to understand the problem through root cause analysis. The notes call it the most forgotten step. A fishbone diagram captures all possible root causes.\nA: PDSA testing comes after you understand the problem.\nC: Sustaining gains comes at the end.\nD: A measurement plan comes after you choose solutions.\nE: They already have a clear aim.\nRed herring: Bed alarms sound like a ready solution. Without root cause analysis, you do not know whether alarms fix the real cause.\nCore concept: QI steps: define the problem, set a SMART aim, understand the problem (root cause analysis), generate solutions, measure, test with PDSA, sustain.\nWhat to know: Root cause tools: fishbone diagram and process map.",
+   "l": [
+    "W9 13.2",
+    "W9 13.3"
+   ]
+  },
+  {
+   "c": "Week 12",
+   "p": "A small trial of a new drug finds no difference in stroke rates. Later, a much larger trial shows the drug does lower stroke. The first trial was underpowered.\n\nWhat error did the first trial make?",
+   "o": [
+    "Selection bias",
+    "Publication bias",
+    "Type II error (beta), a false negative",
+    "Confounding",
+    "Type I error (alpha), a false positive result"
+   ],
+   "a": 2,
+   "e": "Correct: C. The first trial showed no difference when a real difference existed. That is a type II error, a false negative. Low power raises the risk.\nA: Selection bias is about how patients were chosen. Nothing here suggests it.\nB: Publication bias is when negative studies go unpublished.\nD: Confounding is a third factor linked to both exposure and outcome.\nE: Type I error finds a difference that does not exist.\nRed herring: The word 'underpowered' tempts a bias answer. Power is linked to beta: power = 1 minus beta.\nCore concept: Type I (alpha) is a false positive. Type II (beta) is a false negative. Power is 1 minus beta.\nWhat to know: Small samples raise the type II error risk. Sample size calculation sets the power before the trial starts.",
+   "l": [
+    "W11 11.2",
+    "W2 10.4"
+   ]
+  },
+  {
+   "c": "Week 11",
+   "p": "Ethan, 5, has had 3 weeks of bone pain, pallor and bruising. He has been tired at kindergarten. He had chickenpox a month ago. His grandfather has CML.\n\nExam: Pale. Bruises on the shins. Liver and spleen palpable.\nLabs:\nWBC 32 (4-10)\nHb 72 (low for age)\nPlatelets 18 (150-450)\nFilm: many lymphoblasts, no Auer rods\n\nWhat is the most likely diagnosis?",
+   "o": [
+    "Acute myeloid leukemia",
+    "Acute lymphoblastic leukemia",
+    "Chronic lymphocytic leukemia",
+    "Immune thrombocytopenic purpura after chickenpox",
+    "Chronic myeloid leukemia"
+   ],
+   "a": 1,
+   "e": "Correct: B. A young child with bone pain, cytopenias, organ enlargement and lymphoblasts on the film has ALL. ALL makes up 80% of childhood leukemias, so it is the most common.\nA: AML is 15% of childhood leukemias and shows myeloblasts, often with Auer rods.\nC: CLL is a disease of mature B cells in older adults.\nD: ITP lowers platelets only. It does not cause anemia, a high WBC and blasts.\nE: CML is a mature myeloid process with a median age of 65.\nRed herring: The recent chickenpox tempts post-viral ITP, and his grandfather's CML tempts a family link. Lymphoblasts and three cell lines affected point to ALL.\nCore concept: Knowing what is most common decides close calls: ALL in children (80% of childhood leukemias), AML in adults (80% of acute adult leukemias), CLL most common overall (30%).\nWhat to know: Leukemia is the most common cancer in younger patients. Down syndrome is a hereditary risk factor.",
+   "l": [
+    "W11 4.1",
+    "W11 3.1"
+   ]
+  },
+  {
+   "c": "Week 12",
+   "p": "A study group lists \"most common\" facts for the exam.\ni) Diffuse large B-cell lymphoma is the most common NHL\nii) CLL is the most common leukemia overall\niii) Classical HL makes up about 95% of Hodgkin lymphoma\n\nWhich statements are correct?",
+   "o": [
+    "i) and ii) only",
+    "i) and iii) only",
+    "ii) and iii) only",
+    "i) only",
+    "All of the above"
+   ],
+   "a": 4,
+   "e": "Correct: E. DLBCL is the most common NHL (50%). CLL is 30% of all leukemias, the most common. Classical HL is 95% of HL. All three are correct.\nA: iii) is also correct.\nB: ii) is also correct.\nC: i) is also correct.\nD: ii) and iii) are also correct.\nRed herring: Follicular lymphoma is the second most common NHL, which makes i) feel uncertain. DLBCL is first at 50%.\nCore concept: Summative items test 'most common' facts in combination format. Learn the top entry in each table.\nWhat to know: Follicular lymphoma is second (30-40%). AML is 80% of acute adult leukemias. ALL is 80% of childhood leukemias.",
+   "l": [
+    "W12 4.6",
+    "W11 3.1"
+   ]
+  },
+  {
+   "c": "Week 11",
+   "p": "Grace, 58, newly diagnosed with AML, becomes short of breath and confused overnight. She also complains of a headache and blurry vision. She had a long flight last week and has a history of migraines.\n\nVitals: T 37.9°C, HR 118, RR 28, SpO2 86%.\nLabs:\nWBC 186 (4-10), mostly blasts\nPotassium normal\nPhosphate normal\nCalcium normal\n\nWhat is the most likely diagnosis?",
+   "o": [
+    "Leukostasis",
+    "Tumour lysis syndrome",
+    "Migraine with aura",
+    "Pulmonary embolism",
+    "Febrile neutropenia"
+   ],
+   "a": 0,
+   "e": "Correct: A. A high blast count with hypoxia, dyspnea, confusion, headache and visual changes is leukostasis. Big sticky blasts block small vessels and reduce tissue perfusion.\nB: TLS causes high potassium and phosphate with low calcium. Her electrolytes are normal.\nC: Migraine does not cause hypoxia.\nD: The flight is a PE risk, but PE does not explain confusion, visual change and a WBC of 186.\nE: Her WBC is high, not neutropenic.\nRed herring: The long flight points to PE, and her migraines explain the headache. The WBC of 186 with hypoxia and neurologic signs points to leukostasis.\nCore concept: Leukostasis: high blast count plus signs of poor perfusion (dyspnea, hypoxia, confusion, visual changes, headache). Treat with IV fluids, leukapheresis and cytoreduction.\nWhat to know: Leukostasis is associated with AML. TLS is associated with ALL and occurs spontaneously or with treatment.",
+   "l": [
+    "W11 3.5",
+    "W11 1.3"
+   ]
+  },
+  {
+   "c": "Week 10",
+   "p": "A patient asks about the infectious risks before consenting to a transfusion.\ni) HIV\nii) Hepatitis B\niii) Hepatitis C\niv) HTLV\n\nWhich are listed as infectious risks of blood transfusion?",
+   "o": [
+    "i) and iii) only",
+    "i) only",
+    "ii) and iii) only",
+    "i), ii) and iii) only",
+    "All of the above"
+   ],
+   "a": 4,
+   "e": "Correct: E. The notes list HIV 1 and 2, hepatitis B, hepatitis C and HTLV I and II as viral infectious risks, along with bacterial contamination.\nA: Hepatitis B and HTLV are also listed.\nB: All four are listed.\nC: HIV and HTLV are also listed.\nD: HTLV is also listed.\nRed herring: HTLV is less familiar than the others, which tempts you to leave it out.\nCore concept: Transfusion risks split into infectious (viruses, bacterial contamination) and non-infectious (fever, dyspnea, urticaria, hypotension, hemolysis).\nWhat to know: Bacterial sepsis or contamination presents with fever. Consent for transfusion covers risks, benefits and alternatives.",
+   "l": [
+    "W10 9.5"
+   ]
+  },
+  {
+   "c": "Week 13",
+   "p": "Rose, 84, lives in long-term care. Over 2 days she has become confused and drowsy and stopped eating. Today she is newly incontinent and winces when the nurse presses above her pubic bone. Her urine has looked dark for a month. She had a fall last week with a bruised hip. Her son asks if this is only her dementia getting worse.\n\nVitals: T 37.6°C, HR 104, BP 118/64, RR 20.\nExam: Suprapubic tenderness. No focal neurologic signs. Hip bruise healing.\n\nUrine culture: more than 10^8 CFU/L E. coli.\n\nWhat is the most likely explanation?",
+   "o": [
+    "Symptomatic UTI presenting atypically with delirium",
+    "Asymptomatic bacteriuria, with delirium from her fall",
+    "Progression of her dementia",
+    "Asymptomatic bacteriuria, since she has no dysuria",
+    "Contaminated urine sample"
+   ],
+   "a": 0,
+   "e": "Correct: A. Older adults often present with delirium rather than classic urinary symptoms. New confusion, new incontinence and suprapubic tenderness with a positive culture make this a symptomatic UTI.\nB: The fall caused only a bruise, and she has suprapubic tenderness, which is a urinary sign.\nC: Dementia does not cause a sudden change over 2 days with fever and a high heart rate.\nD: Dysuria is often absent in older adults. Delirium, incontinence and suprapubic pain count.\nE: A pure growth of E. coli with new symptoms is not a contaminant.\nRed herring: The month of dark urine and the recent fall both offer another story. The sudden change with suprapubic tenderness ties this to the urine.\nCore concept: Diseases present atypically in older adults. A UTI shows up as delirium, falls or functional decline. Treat a positive culture only when it comes with symptoms or a clinical change.\nWhat to know: Asymptomatic bacteriuria is common in long-term care. Cloudy or smelly urine alone is not a UTI.",
+   "l": [
+    "W14 O4",
+    "W13 O34"
+   ]
+  },
+  {
+   "c": "Week 13",
+   "p": "A resident lists which beta-lactam combinations include a beta-lactamase inhibitor.\ni) Amoxicillin-clavulanate\nii) Piperacillin-tazobactam\niii) Ceftriaxone\niv) Meropenem\n\nWhich ones contain a beta-lactamase inhibitor?",
+   "o": [
+    "ii) and iv) only",
+    "i), ii) and iv) only",
+    "i) and ii) only",
+    "i) only",
+    "All of the above"
+   ],
+   "a": 2,
+   "e": "Correct: C. Clavulanic acid and tazobactam are beta-lactamase inhibitors that protect the partner drug. Ceftriaxone is a cephalosporin and meropenem is a carbapenem, each used alone.\nA: Amoxicillin-clavulanate contains clavulanic acid.\nB: Meropenem is a carbapenem with no partner inhibitor.\nD: Tazobactam is also an inhibitor, so ii) belongs.\nE: Ceftriaxone and meropenem are not combinations.\nRed herring: Meropenem resists most beta-lactamases, which tempts you to include it. Resisting the enzyme is not the same as containing an inhibitor.\nCore concept: Beta-lactamase inhibitors (clavulanate, tazobactam) protect a partner beta-lactam from bacterial enzymes.\nWhat to know: ESBL organisms break down pip-tazo in serious infection. Carbapenems are the drug of choice.",
+   "l": [
+    "W13 O40"
+   ]
+  },
+  {
+   "c": "Week 13",
+   "p": "Samir, 63, has fever, flank pain and rigors 4 days after a prostate biopsy. He was started on IV piperacillin-tazobactam. His wife says he took ciprofloxacin twice this year.\n\nVitals: T 39.2°C, HR 118, BP 92/58.\nBlood cultures: Klebsiella pneumoniae, ESBL-producing.\n\nWhat is the best antibiotic change?",
+   "o": [
+    "Add vancomycin",
+    "Switch to ceftriaxone",
+    "Continue piperacillin-tazobactam",
+    "Switch to meropenem",
+    "Switch to oral amoxicillin-clavulanate"
+   ],
+   "a": 3,
+   "e": "Correct: D. ESBL Klebsiella in a bloodstream infection needs a carbapenem. ESBL enzymes break down third-generation cephalosporins, and pip-tazo is not reliable in serious ESBL infection.\nA: Vancomycin covers Gram-positives such as MRSA, not Klebsiella.\nB: ESBL enzymes break down ceftriaxone.\nC: Pip-tazo is not reliable for serious ESBL infection.\nE: Oral therapy is wrong for a septic patient with an ESBL organism.\nRed herring: His ciprofloxacin history points to fluoroquinolone resistance, but cipro is not an option here. The ESBL result decides the drug.\nCore concept: ESBL producer in serious infection: use a carbapenem.\nWhat to know: Carbapenems do not cover MRSA. Ertapenem does not cover Pseudomonas.",
+   "l": [
+    "W13 O42",
+    "W13 O41"
+   ]
+  },
+  {
+   "c": "Week 13",
+   "p": "A lung biopsy from a man with weight loss and cough shows granulomas with central necrosis. The pathologist orders a special stain to look for the cause.\n\nWhich stain is used to find acid-fast bacilli?",
+   "o": [
+    "Periodic acid-Schiff",
+    "Gram stain",
+    "Calcofluor white",
+    "H&E",
+    "Ziehl-Neelsen"
+   ],
+   "a": 4,
+   "e": "Correct: E. Acid-fast bacilli such as Mycobacterium tuberculosis hold the carbol fuchsin stain through an acid-alcohol wash. The Ziehl-Neelsen stain shows them as red rods.\nA: PAS highlights fungi and glycogen.\nB: Mycobacteria stain poorly on Gram stain because of their mycolic acid wall.\nC: Calcofluor white stains fungal walls.\nD: H&E shows the granuloma but does not pick out the bacilli.\nRed herring: H&E shows the caseating granuloma, which is why it tempts you. It shows the tissue reaction, not the organism.\nCore concept: Caseating granuloma plus acid-fast bacilli on Ziehl-Neelsen means tuberculosis until proven otherwise.\nWhat to know: H&E: hematoxylin stains acids (DNA, RNA) blue. Eosin stains cytoplasmic proteins pink.",
+   "l": [
+    "W13 O28"
+   ]
+  },
+  {
+   "c": "Week 14",
+   "p": "Ingrid, 72, has 2 days of cough and fever. Today she is confused. She has COPD and takes a daily inhaler. Her granddaughter had influenza last week.\n\nVitals: T 38.7°C, HR 112, BP 94/60, RR 26, SpO2 89% on room air.\nExam: Crackles at the right base.\n\nWhich statement about her sepsis screen is correct?",
+   "o": [
+    "qSOFA is 3 and she meets SIRS, so she is high risk",
+    "She needs a positive blood culture before you call it sepsis",
+    "SIRS needs a WBC result, so she cannot be screened yet",
+    "Her qSOFA is 1, since confusion is from hypoxia",
+    "Her qSOFA is 2, so sepsis is unlikely"
+   ],
+   "a": 0,
+   "e": "Correct: A. She has altered mentation, RR 22 or more, and BP 100/60 or less, so qSOFA is 3. Temperature over 38 and HR over 90 already meet SIRS without a WBC.\nB: Sepsis is a clinical diagnosis. You do not wait for cultures.\nC: Two SIRS criteria are enough, and she has three from vitals alone.\nD: Confusion counts in qSOFA whatever its cause.\nE: Her qSOFA is 3. A qSOFA of 2 or more already flags high risk.\nRed herring: Her granddaughter's influenza and her COPD offer a viral or chronic explanation. The vitals still score high risk.\nCore concept: qSOFA: RR 22 or more, altered mentation, BP 100/60 or less. A score of 2 or more flags high risk of poor outcome.\nWhat to know: SIRS: T over 38 or under 36, HR over 90, RR over 20, WBC over 12 or under 4. Two or more criteria meet SIRS.",
+   "l": [
+    "W14 1.2",
+    "W14 1.3"
+   ]
+  },
+  {
+   "c": "Week 14",
+   "p": "A 70-year-old has a painful band of vesicles on the right side of his chest. His wife worries it is spreading. On exam, the rash stops sharply at the midline of his back and front.\n\nWhich feature best supports shingles?",
+   "o": [
+    "A rash that starts on the palms and soles",
+    "Vesicles that spread over the whole trunk",
+    "Target lesions with a dusky centre",
+    "A one-sided rash that stops at the midline",
+    "Honey-coloured crusts around the nose"
+   ],
+   "a": 3,
+   "e": "Correct: D. Shingles is reactivation of varicella zoster in one sensory ganglion. The rash follows one dermatome on one side and does not cross the midline.\nA: Palm and sole rash points elsewhere, such as hand, foot and mouth or syphilis.\nB: Widespread vesicles describe primary varicella (chickenpox).\nC: Target lesions describe erythema multiforme.\nE: Honey crusts describe impetigo.\nRed herring: His wife's worry about spread tempts a disseminated picture. A sharp stop at the midline is the deciding feature.\nCore concept: Dermatomal and unilateral with a sharp midline stop means zoster. A rash that crosses the midline or spreads widely is disseminated or a different disease.\nWhat to know: Varicella spreads by airborne and contact routes. Zoster comes from latent virus in a dorsal root ganglion.",
+   "l": [
+    "W14 O12",
+    "W14 O11"
+   ]
+  },
+  {
+   "c": "Week 14",
+   "p": "A 50-year-old with septic shock from an infected gallbladder has had cultures drawn and broad IV antibiotics started. Her blood pressure has improved with fluids. The surgeon is busy and suggests waiting a day to see if antibiotics work.\n\nWhich part of sepsis management is still missing?",
+   "o": [
+    "A second antibiotic for MRSA cover",
+    "A repeat lactate in 24 hours",
+    "Source control of the infected gallbladder",
+    "Antipyretics to bring the fever down",
+    "Stopping fluids now that BP has improved"
+   ],
+   "a": 2,
+   "e": "Correct: C. Treatment has two parts: antibiotics that target the bacteria and source control that removes or drains the focus. Antibiotics alone fail when the source stays.\nA: Nothing suggests MRSA risk.\nB: A lactate check helps monitor, but it does not treat the source.\nD: Antipyretics treat comfort, not the infection.\nE: Improved BP is a response to treatment, not a reason to stop managing her.\nRed herring: The improving BP suggests the antibiotics are enough. The infected gallbladder is still in place.\nCore concept: Sepsis care: recognize early, cultures, early antibiotics, fluids and support, and source control.\nWhat to know: Examples of source control: drain an abscess, remove an infected line, take out an infected gallbladder.",
+   "l": [
+    "W14 1.3",
+    "W14 O18"
+   ]
+  },
+  {
+   "c": "Week 14",
+   "p": "A health care worker asks what makes some vaccines need an adjuvant. She notes that live vaccines do not.\n\nWhat does an adjuvant do?",
+   "o": [
+    "Replaces the need for a booster dose",
+    "Enhances the response to a non-live antigen",
+    "Makes the antigen able to replicate",
+    "Prevents injection site reactions",
+    "Keeps the vaccine sterile in the multi-dose vial"
+   ],
+   "a": 1,
+   "e": "Correct: B. Non-live vaccines (inactivated, subunit) are less immunogenic than live vaccines. Adjuvants enhance the immune response to them.\nA: Many adjuvanted vaccines still need boosters.\nC: Live attenuated vaccines replicate. Adjuvants do not make antigens replicate.\nD: Adjuvants tend to cause local reactions, not prevent them.\nE: Keeping the vial sterile is the job of a preservative.\nRed herring: Parents often think adjuvants are preservatives. They have different jobs.\nCore concept: Live vaccines do not need adjuvants because they replicate. Non-live vaccines often need adjuvants to enhance the response.\nWhat to know: Live vaccines (MMR, varicella) are avoided in pregnancy and in severe immune compromise.",
+   "l": [
+    "W13 5.7",
+    "W14 O20"
+   ]
+  },
+  {
+   "c": "Week 14",
+   "p": "A 33-year-old has a tender, red, fluctuant 3 cm lump on his thigh with a small central pustule. He has no fever. His roommate had the same thing.\n\nWhat is the most important first treatment?",
+   "o": [
+    "Oral penicillin V alone",
+    "IV ceftriaxone",
+    "Topical antifungal cream",
+    "Incision and drainage",
+    "Warm compresses only, then review in a week"
+   ],
+   "a": 3,
+   "e": "Correct: D. A fluctuant abscess is a purulent SSTI. Source control by incision and drainage is the main treatment.\nA: Antibiotics without drainage fail to clear an abscess.\nB: IV antibiotics are for severe infection. He is well.\nC: This is a bacterial abscess, not a fungal rash.\nE: Waiting a week delays source control.\nRed herring: His roommate's similar lesion points to spread, which tempts antibiotics first. Drainage comes first for a fluctuant abscess.\nCore concept: Purulent SSTI (abscess) means S. aureus and drainage. Non-purulent SSTI (cellulitis) means GAS and antibiotics.\nWhat to know: Red flags for necrotizing infection: pain out of proportion, rapid spread, systemic toxicity.",
+   "l": [
+    "W14 O14"
+   ]
+  },
+  {
+   "c": "Week 15",
+   "p": "Kai, 4, has had three pneumonias, a liver abscess and recurrent skin abscesses. All cultures grew catalase-positive organisms, including Staphylococcus aureus. His antibody levels are normal. His cousin has asthma. He was born at term and is growing well.\n\nLabs:\nWBC 9.1 (4-10), neutrophils normal in number\nIgG, IgA, IgM normal\nDihydrorhodamine (DHR) test: abnormal\n\nWhat is the most likely diagnosis?",
+   "o": [
+    "HIV infection",
+    "Cyclic neutropenia",
+    "Common variable immunodeficiency",
+    "Severe combined immunodeficiency",
+    "Chronic granulomatous disease"
+   ],
+   "a": 4,
+   "e": "Correct: E. Recurrent catalase-positive infections and abscesses with a normal neutrophil count and an abnormal DHR test point to a defect in neutrophil killing. That is CGD, a defect in NADPH oxidase.\nA: HIV causes T-cell loss, not a neutrophil killing defect.\nB: Cyclic neutropenia shows low counts. His neutrophils are normal.\nC: CVID gives low antibodies and sinopulmonary infections. His immunoglobulins are normal.\nD: SCID presents in infancy with failure to thrive. He grows well.\nRed herring: His cousin's asthma points to atopy, and his normal growth tempts a mild cause. The abscess pattern and abnormal DHR point to CGD.\nCore concept: Recurrent abscesses with catalase-positive organisms mean a phagocyte defect. Recurrent sinopulmonary infections mean an antibody defect.\nWhat to know: Innate defects: CGD, complement. B-cell defects: CVID. T-cell defects: HIV, DiGeorge, SCID.",
+   "l": [
+    "W15 1.3",
+    "W15 1.1"
+   ]
+  },
+  {
+   "c": "Week 15",
+   "p": "A student lists immune cells by system for a group study session.\n\nWhich cell is NOT part of the adaptive immune system?",
+   "o": [
+    "CD8 cytotoxic T cell",
+    "Macrophage",
+    "CD4 helper T cell",
+    "Plasma cell",
+    "Memory B cell"
+   ],
+   "a": 1,
+   "e": "Correct: B. Macrophages are innate cells. They recognize targets through pattern recognition receptors and act within hours. They also present antigen, but that does not make them adaptive cells.\nA: CD8 T cells are adaptive.\nC: CD4 T cells are adaptive.\nD: Plasma cells are differentiated B cells that secrete antibody.\nE: Memory B cells are adaptive and give lasting immunity.\nRed herring: Macrophages present antigen to T cells, which tempts you to call them adaptive. Antigen presentation links the systems but the macrophage stays innate.\nCore concept: Innate: skin and mucosa, neutrophils, macrophages, NK cells, complement. Adaptive: T cells and B cells with memory.\nWhat to know: Innate acts in hours with no memory. Adaptive develops over time and remembers.",
+   "l": [
+    "W13 O21",
+    "W4 11.5"
+   ]
+  },
+  {
+   "c": "Week 15",
+   "p": "A 26-year-old has itchy eyes, sneezing and a runny nose all year round. It is worst in her bedroom in the morning. She has no pets and no symptoms outdoors.\n\nWhich allergen is the most likely trigger?",
+   "o": [
+    "Cat dander",
+    "Tree and grass pollen",
+    "Peanut",
+    "Dust mites",
+    "Bee venom"
+   ],
+   "a": 3,
+   "e": "Correct: D. Year-round symptoms worst in the bedroom fit house dust mites, a common indoor perennial allergen.\nA: She has no pets.\nB: Tree pollen is seasonal and worse outdoors.\nC: Peanut is a food allergen and gives reactions after eating.\nE: Bee venom gives reactions after stings.\nRed herring: Cat dander is a classic indoor allergen, but she has no pets.\nCore concept: Perennial and indoor: dust mites, pets, molds. Seasonal and outdoor: pollens.\nWhat to know: Allergic rhinitis is a type I (IgE-mediated) reaction.",
+   "l": [
+    "W15 3.2"
+   ]
+  },
+  {
+   "c": "Week 15",
+   "p": "A 12-year-old gets her HPV vaccine at school. Five minutes later she has hives, lip swelling, wheeze and a BP of 78/40. The nurse has an antihistamine ready and says it worked for her own hay fever.\n\nWhat is the first treatment?",
+   "o": [
+    "IM epinephrine",
+    "Oral cetirizine",
+    "Observe for 30 minutes",
+    "IV corticosteroids",
+    "Inhaled salbutamol alone"
+   ],
+   "a": 0,
+   "e": "Correct: A. Hives, airway swelling, wheeze and low BP after a vaccine is anaphylaxis. Remove the trigger and give IM epinephrine at once. Other drugs come after epinephrine.\nB: Antihistamines do not treat airway swelling or shock.\nC: Waiting risks cardiorespiratory arrest.\nD: Steroids are given after epinephrine, not instead of it.\nE: Salbutamol helps wheeze but does not treat shock.\nRed herring: The nurse's antihistamine fits mild allergy. Low BP and wheeze make this anaphylaxis.\nCore concept: Anaphylaxis: IM epinephrine first, repeat every 5 to 15 minutes as needed. O2, fluids, antihistamine, salbutamol and steroids follow.\nWhat to know: Anaphylaxis after vaccines is rare (about 1 per million doses for many vaccines) and is reported as an AEFI.",
+   "l": [
+    "W15 O4"
+   ]
+  },
+  {
+   "c": "Week 15",
+   "p": "Marcus, 44, has 3 weeks of dry cough and breathlessness on exertion. He has lost weight. He has not seen a doctor in 10 years. He smokes and worked in construction.\n\nVitals: T 38.0°C, RR 24, SpO2 88% on exertion.\nExam: Oral thrush. Clear lungs.\nLabs:\nHIV test: positive\nCD4 count 110 cells/µL\nChest X-ray: bilateral interstitial infiltrates\n\nWhat is the most likely cause of his pneumonia?",
+   "o": [
+    "Tuberculosis with cavitation",
+    "Pneumococcal lobar pneumonia",
+    "Pneumocystis pneumonia",
+    "Asbestosis",
+    "Influenza"
+   ],
+   "a": 2,
+   "e": "Correct: C. Subacute dry cough, hypoxia on exertion and bilateral interstitial infiltrates in HIV with a CD4 under 200 fit PJP. The oral thrush also marks low CD4 counts.\nA: TB tends to cavitate. His X-ray shows interstitial infiltrates.\nB: Pneumococcus causes acute lobar pneumonia with crackles.\nD: Asbestosis is chronic and does not cause fever and thrush.\nE: Influenza is acute, not a 3-week illness with weight loss.\nRed herring: His smoking and construction work point to occupational lung disease. The CD4 of 110 and thrush point to PJP.\nCore concept: Match the CD4 count to the infection. Under 200: PJP. Lower counts add other opportunistic infections.\nWhat to know: PJP prophylaxis starts when the CD4 count falls below 200.",
+   "l": [
+    "W15 O9",
+    "W15 1.2"
+   ]
+  },
+  {
+   "c": "Week 15",
+   "p": "A 58-year-old had rituximab for lymphoma a year ago. She now has repeated sinus infections and pneumonia. Her neutrophils are normal.\n\nWhat type of immune defect is most likely?",
+   "o": [
+    "Neutrophil killing defect",
+    "Complement deficiency",
+    "Primary T-cell immunodeficiency",
+    "Secondary B-cell immunodeficiency",
+    "Primary common variable immunodeficiency"
+   ],
+   "a": 3,
+   "e": "Correct: D. Rituximab depletes CD20-positive B cells, which lowers antibody production. Recurrent sinopulmonary infections fit an antibody (humoral) defect. A drug cause makes it secondary.\nA: Her neutrophils are normal, and the infection pattern is sinopulmonary, not abscesses.\nB: Complement defects cause recurrent Neisseria infections.\nC: Rituximab targets B cells, not T cells, and the cause is acquired.\nE: CVID is primary. Her cause is the drug.\nRed herring: Her lymphoma tempts you to blame the cancer. The timing after rituximab points to the drug.\nCore concept: Secondary immunodeficiency is far more common than primary. Drugs, HIV, cancer and malnutrition are the main causes.\nWhat to know: Antibody defects: recurrent sinopulmonary infections with encapsulated bacteria.",
+   "l": [
+    "W15 1.2",
+    "W15 1.3"
+   ]
+  },
+  {
+   "c": "Week 13",
+   "p": "A 76-year-old developed watery diarrhea 6 days into clindamycin for a dental infection. His stool C. difficile test is positive. He is in a shared room.\n\nWhat is the best management?",
+   "o": [
+    "Stop clindamycin, oral vancomycin, contact precautions",
+    "Start IV vancomycin with droplet precautions",
+    "Repeat the stool test to confirm before treating",
+    "Continue clindamycin and add loperamide",
+    "Start oral metronidazole with no precautions"
+   ],
+   "a": 0,
+   "e": "Correct: A. Stop the inciting antibiotic where possible and treat C. difficile with oral vancomycin. IV vancomycin does not reach the gut lumen. Use contact precautions.\nB: IV vancomycin does not reach the colon, and droplet precautions are the wrong type.\nC: The test is already positive. Repeating it delays care.\nD: Continuing the cause keeps the infection going.\nE: Every C. difficile case needs contact precautions.\nRed herring: IV vancomycin is the usual vancomycin form, which tempts you to use it. Only oral vancomycin reaches the colon.\nCore concept: C. difficile: stop the culprit antibiotic, give oral vancomycin, use contact precautions with soap and water.\nWhat to know: Clindamycin, fluoroquinolones and cephalosporins carry high C. difficile risk.",
+   "l": [
+    "W13 O39",
+    "W13 O43"
+   ]
+  }
+ ],
+ "objectives": {
+  "W1 14.2": "Describe the relation between facts and values in ethical inquiry",
+  "W1 14.6": "Describe theoretical approaches to ethics (e.g. utilitarianism, deontology, principlism)",
+  "W2 10.4": "Describe the different sources of bias in clinical trials",
+  "W2 10.5": "Outline the designs of cohort and case-control studies",
+  "W2 2.7": "Predict the movement of fluids across the cell membrane in given scenarios",
+  "W2 3.1": "List factors that affect the chemical composition and distribution of different body fluids relate it with diseases processes",
+  "W2 6.1": "Identify the common types of epithelium and their specific histologic features",
+  "W2 8.4": "For each body system, describe the overall function of the system and the general function of each organ and associated structure that functions within the system",
+  "W3 11.1.3": "A toddler (12 - 24 months)",
+  "W3 2.5": "To review the indications, risks, and benefits of available noninvasive prenatal screening and invasive diagnostic modalities",
+  "W3 2.6": "Given a case scenario, choose the appropriate prenatal screening or diagnostic tests for further investigation of the pregnancy",
+  "W3 5.4": "Identify physical features which are suggestive of congenital anomalies",
+  "W3 6.1.1": "Developmental trajectory including current milestones",
+  "W3 8.3": "Compare and contrast numerical and structural chromosomal anomalies",
+  "W3 9.1": "Have an approach to diagnosis of genetic disorders",
+  "W4 11.3": "Describe the different types of vaccines (live, subunit, mRNA)",
+  "W4 11.5": "Differentiate between innate and adaptive immune mechanism",
+  "W4 8.2": "Review developmental milestones and red flags",
+  "W5 9.2": "Explain the basic mechanisms of neuronal and endocrine regulation of cardiovascular and renal systems",
+  "W5 9.3": "Explain the basic mechanisms of body fluid & blood pressure regulation",
+  "W5 9.7": "Describe the general organization and pathways of the somatic and autonomic nervous system",
+  "W6 6.2": "Demonstrate a basic understanding of treatment approaches for cancer patients and intent (curative, adjuvant, neoadjuvant and palliative)",
+  "W6 6.4": "Explain how cancer staging and molecular pathology can be used to inform prognosis and treatment",
+  "W7 9.2": "Identify frailty using a frailty screening tool",
+  "W7 9.3": "Determine the severity of frailty, and conduct an assessment of function",
+  "W7 9.6": "Discuss how diseases can present in an atypical way in frail older adults",
+  "W8 O35": "Explain the human genetic variation in the context of variable drug response",
+  "W8 O36": "Provide examples of how human genetic variation(s) can affect the efficacy and safety of drugs",
+  "W8 O37": "Compare the pharmacokinetics and pharmacodynamics changes across the lifespan",
+  "W8 O39": "Identify factors that affect therapeutics in different populations",
+  "W8 O4": "Compare and contrast the actions of an agonist (full, partial and inverse) and antagonist (competitive and noncompetitive)",
+  "W8 O6": "Describe potency and efficacy of drugs",
+  "W9 1.2": "List the high-risk groups for developing iron deficiency.",
+  "W9 1.4": "Using laboratory investigations differentiate iron deficiency anemia and other diseases associated with microcytic anemia.",
+  "W9 13.2": "Describe the foundational methods of quality improvement.",
+  "W9 13.3": "List practical tools available to improve patient care, processes and outcomes.",
+  "W9 2.1": "List and interpret critical clinical findings of a patient with hemoglobinopathy.",
+  "W10 2.1": "List the physiologic steps and key regulators of secondary hemostasis.",
+  "W10 3.4": "Compare and contrast: Immune Thrombocytopenic Purpura (ITP), Thrombotic Thrombocytopenia Purpura/Hemolytic Uremic Syndrome (TTP/HUS), Disseminated Intravascular Coagulopathy (DIC), Heparin Induced Thrombocytopenia (HIT).",
+  "W10 3.5": "Develop a management plan to treat thrombocytopenia.",
+  "W10 4.2": "List and interpret investigations relevant to diagnose coagulopathy.",
+  "W10 4.2.2": "List coagulation factors analyzed by the laboratory investigation of INR and aPTT.",
+  "W10 4.2.3": "Discuss the differential diagnoses in adults with isolated or combined abnormalities of INR, aPTT and Fibrinogen.",
+  "W10 7.1": "List and describe the mechanism of actions for the different anticoagulants available.",
+  "W10 7.3": "Describe approach to managing bleeding complications including possible antidotes to various anticoagulant medications.",
+  "W10 8.3": "Recognize the special consideration including patient with renal impairment, pregnancy, post operative setting, in under- and over-weight populations",
+  "W10 9.4": "List the indications for red cell, platelet and plasma transfusions.",
+  "W10 9.5": "List the infectious and non-infectious risks of blood transfusions.",
+  "W11 1.2": "Identify acute leukemias based on investigation.",
+  "W11 1.3": "Identify possible complication of leukocytosis.",
+  "W11 11.2": "Discuss factors influencing the sample size calculation.",
+  "W11 3.1": "Compare and contrast the four different leukemias according to cell lineage and natural history.",
+  "W11 3.2": "List and interpret the clinical symptoms and laboratory findings in each of: chronic lymphocytic leukemia, chronic myeloid leukemia, acute lymphocytic leukemia and acute myeloid leukemia.",
+  "W11 3.4": "Identify and manage tumour lysis syndrome.",
+  "W11 3.5": "Identify and manage leukostasis.",
+  "W11 4.1": "Identify the common presentations of leukemia in childhood.",
+  "W11 6.4": "Describe how to reach the diagnosis of each myeloproliferative neoplasm.",
+  "W11 6.5": "List the gene mutations characteristic of CML, PV and ET.",
+  "W11 8.5": "Give examples of targeted therapies for B cell malignancies, chronic myeloid leukemia, acute promyelocytic leukemia, and multiple myeloma.",
+  "W11 9.5": "Describe laboratory abnormalities of acute promyelocytic leukemia.",
+  "W12 12.1": "Describe principles of radiation in treatment of hematological malignancies.",
+  "W12 12.2": "Explain the advantages and disadvantages of radiation.",
+  "W12 4.2": "Correlate the histology and clinical behaviour of different types of non‐ Hodgkin lymphoma.",
+  "W12 4.3": "Differentiate between grade and stage of disease.",
+  "W12 4.6": "Distinguish between the major subtypes of non-Hodgkin's lymphomas.",
+  "W12 4.8": "Summarize the major differences between Hodgkin and non-Hodgkin lymphomas.",
+  "W12 5.1": "Distinguish the clinical presentations of Hodgkin and non-Hodgkin lymphoma.",
+  "W12 5.3": "Describe the Ann Arbor staging system",
+  "W12 5.5": "Outline the basic principles of treatment of various lymphomas",
+  "W12 7.2": "Review the criteria and differences between monoclonal gammopathy of unknown significance, smoldering myeloma and multiple myeloma.",
+  "W12 8.2": "Describe the clinical features of multiple myeloma.",
+  "W13 5.7": "Describe and provide examples of pre- and post- exposure prophylaxis",
+  "W13 O21": "Outline the features and function of the Adaptive Immune System, including T-Cell function: CD4/CD8/etc and B-Cell Function - Antibodies.",
+  "W13 O28": "Explain the role of microscopy in the diagnosis of infections.",
+  "W13 O34": "Outline the guidelines used to determine if agents isolated from blood cultures are true pathogens or probable contaminants.",
+  "W13 O39": "Describe the basic principles of appropriate antibiotic selection and use.",
+  "W13 O40": "Recognize the major antibiotic classes and describe their general mechanisms of action, spectrum, and important adverse effects.",
+  "W13 O41": "Explain common mechanisms of antimicrobial resistance.",
+  "W13 O42": "Apply basic antibiotic principles to common clinical scenarios.",
+  "W13 O43": "Explain how appropriate antibiotic use and antimicrobial stewardship help protect both individual patients and the broader community.",
+  "W14 1.2": "Explain the criteria used to recognize and grade the severity of sepsis.",
+  "W14 1.3": "Explain the basic principles of management for patients with suspected sepsis.",
+  "W14 O11": "Distinguish broad categories of rash",
+  "W14 O12": "Recognize rash red flag features that require urgent evaluation",
+  "W14 O14": "Recognize common SSTIs, including cellulitis, erysipelas, abscess, and necrotizing soft tissue infection, and identify their common causative pathogens.",
+  "W14 O18": "Describe the principles of initial management, including antimicrobial therapy and source control.",
+  "W14 O20": "Outline the different antipyretic pharmacological treatments.",
+  "W14 O4": "Apply a systematic clinical approach to a patient with fever, including relevant history and exposures, focused physical examination, sepsis screening, targeted investigations, and initial management.",
+  "W15 1.1": "Identify presenting symptoms which alert a clinician to immunodeficiency.",
+  "W15 1.2": "Review common causes of primary and secondary immunodeficiency.",
+  "W15 1.3": "Differentiate (broadly speaking) between common causes of innate, T-cell and B-cell mediated immune dysfunction) - Help to reenforce basic immunology.",
+  "W15 3.2": "Describe the clinical aspects of a patient with Atopy / Allergy.",
+  "W15 O4": "Recognize and initiate appropriate management of urgent vaccine- related adverse events, particularly anaphylaxis.",
+  "W15 O9": "Relate common types of immune compromise to the infections and pathogens they predispose to."
+ }
+}
