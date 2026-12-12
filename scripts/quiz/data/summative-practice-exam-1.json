@@ -1210,62 +1210,1194 @@
     "W13 O39",
     "W13 O43"
    ]
+  },
+  {
+   "c": "Week 1",
+   "p": "Martin, 58, had a heart attack 3 months ago. He now attends a supervised cardiac rehabilitation program to rebuild his exercise tolerance and lower his chance of a second event. His brother, who has high blood pressure but no heart disease, joins him at the gym and takes a daily blood pressure pill.\n\nWhich level of prevention best describes Martin's rehabilitation program?",
+   "o": [
+    "Primordial prevention",
+    "Tertiary prevention",
+    "Secondary prevention",
+    "Primary prevention"
+   ],
+   "a": 1,
+   "e": "Correct: B. Martin already has symptomatic disease. Rehabilitation after a heart attack aims to reduce complications and disability, which is tertiary prevention.\nA: Primordial prevention targets the whole population to stop risk factors from forming.\nC: Secondary prevention finds limited disease early, such as a screening test. Martin's disease is already established and symptomatic.\nD: Primary prevention manages risk factors before disease appears. That describes his brother's blood pressure pill.\nRed herring: The brother's blood pressure pill is primary prevention. It is a distractor that sits beside the real question about Martin.\nCore concept: Match the level to the disease stage: no risk factors (primordial), risk factors (primary), early disease (secondary), symptomatic disease (tertiary).\nWhat to know: Tertiary prevention reduces complications and disability once disease is symptomatic or advanced.",
+   "l": [
+    "W1 12.3"
+   ]
+  },
+  {
+   "c": "Week 1",
+   "p": "A provincial health ministry passes a rule that lowers the salt content of all packaged bread and soups. Officials expect a small drop in blood pressure for each person but a large fall in strokes across the province. A family doctor in the same region starts a clinic that screens her own patients for high blood pressure.\n\nWhich approach does the salt rule represent?",
+   "o": [
+    "Clinical approach that targets the causes of cases",
+    "Secondary prevention through early detection",
+    "Population strategy that shifts the whole risk distribution",
+    "High-risk strategy aimed at the most susceptible individuals"
+   ],
+   "a": 2,
+   "e": "Correct: C. The rule changes a determinant of incidence for everyone and lowers the mean level of a risk factor. That is the population strategy. The small personal gain with a large community gain is the prevention paradox.\nA: The clinical approach looks at causes of cases in individual patients, like the doctor's clinic.\nB: Secondary prevention detects limited disease early. Lowering salt acts before disease exists.\nD: The high-risk strategy picks out susceptible people first. The salt rule applies to everyone.\nRed herring: The doctor's screening clinic is the high-risk and clinical approach. It is placed in the stem to pull you toward those options.\nCore concept: The population strategy lowers the mean level of a risk factor across everyone. Prevention paradox: a large community benefit offers little to each person.\nWhat to know: High-risk strategy finds susceptible individuals. Population strategy shifts the distribution.",
+   "l": [
+    "W1 12.3"
+   ]
+  },
+  {
+   "c": "Week 1",
+   "p": "Priya, 41, must choose between two treatments for early breast cancer. She says she values both staying alive for her children and keeping her body intact, and she cannot decide which matters more. Her physician does not push either option. Instead, she helps Priya work out and rank her own values, then carries out the choice Priya makes.\n\nWhich model of the physician-patient relationship is this?",
+   "o": [
+    "Paternalistic",
+    "Interpretive",
+    "Informative",
+    "Deliberative"
+   ],
+   "a": 1,
+   "e": "Correct: B. Priya's values are inchoate and conflicting. The physician elucidates and interprets them, then implements Priya's chosen intervention. That is the interpretive model, with the physician as counselor or advisor.\nA: The paternalistic model promotes well-being regardless of the patient's current preferences.\nC: The informative model assumes fixed, known values and only supplies facts. Priya's values are unclear.\nD: In the deliberative model the physician argues for the most admirable values, as a friend or teacher. This physician pushes no option.\nRed herring: The physician 'does not push either option'. That rules out the deliberative and paternalistic models, which both steer the patient.\nCore concept: Four models differ by how patient values are seen: fixed (informative), conflicting and needing clarification (interpretive), open to moral development (deliberative), objective and shared (paternalistic).\nWhat to know: Interpretive physician = counselor or advisor. Deliberative = friend or teacher. Informative = technical expert. Paternalistic = guardian.",
+   "l": [
+    "W1 14.1"
+   ]
+  },
+  {
+   "c": "Week 1",
+   "p": "During a visit for headaches, a student asks Ms. Liu, \"What do you think is causing these headaches?\" Ms. Liu says she worries it is a brain tumour, like her aunt had. Earlier the student had asked how the headaches make her feel and whether she has missed work.\n\nWhich part of FIFE does the student's question explore?",
+   "o": [
+    "Ideas",
+    "Function",
+    "Expectations",
+    "Feelings"
+   ],
+   "a": 0,
+   "e": "Correct: A. FIFE asks about Feelings, Ideas, Function and Expectations. 'What do you think is wrong?' is the Ideas question.\nB: Function asks how symptoms affect daily activities, like missing work.\nC: Expectations asks what the patient hopes to get from the visit.\nD: Feelings asks how the illness makes the patient feel. The student asked that earlier.\nRed herring: The tumour fear sounds like a feeling, and missed work sounds like function. The question itself asks for her own explanation, which is Ideas.\nCore concept: FIFE explores the illness experience inside the Patient Centered Clinical Method: Feelings, Ideas, Function, Expectations.\nWhat to know: FIFE belongs to component 1 of the method: exploring both disease and illness experiences.",
+   "l": [
+    "W1 5.1"
+   ]
+  },
+  {
+   "c": "Week 2",
+   "p": "A pathologist examines skin from a man with tense blisters. The epidermis is lifted cleanly off the basement membrane, while the epidermal cells still hold tightly to each other. An earlier biopsy from his wife, who has a different blistering disease, showed epidermal cells pulling apart from one another.\n\nWhich junction is most likely defective in the man?",
+   "o": [
+    "Adherens junctions",
+    "Hemidesmosomes",
+    "Desmosomes",
+    "Gap junctions"
+   ],
+   "a": 1,
+   "e": "Correct: B. Hemidesmosomes give cell-matrix adhesion. They attach intermediate filaments to protein complexes linking to the basement membrane. Losing them lifts the whole epidermis off the basement membrane.\nA: Adherens junctions join cell to cell with cadherins. His cells still hold together.\nC: Desmosomes hold cell to cell. Their loss makes cells pull apart, as in the wife's biopsy.\nD: Gap junctions allow communication through connexin channels, not adhesion to the matrix.\nRed herring: The wife's biopsy describes a desmosome problem. It tempts you toward desmosomes, but the man's cells stay attached to each other.\nCore concept: Cell-cell adhesion uses desmosomes and adherens junctions. Cell-matrix adhesion to the basement membrane uses hemidesmosomes.\nWhat to know: Gap junctions = communication (connexins). Desmosomes = snap-like structures on intermediate filaments.",
+   "l": [
+    "W2 5.4",
+    "W2 7.2"
+   ]
+  },
+  {
+   "c": "Week 2",
+   "p": "A bone biopsy shows large multinucleated cells sitting in shallow pits on the bone surface, resorbing matrix. A trainee notes that bone-forming cells line the next trabecula and that other cells sit trapped in lacunae, linked by canaliculi.\n\nWhere do the multinucleated resorbing cells come from?",
+   "o": [
+    "Osteocytes released from their lacunae",
+    "Osteoprogenitor cells that mature into bone-lining osteoblasts",
+    "Chondroblasts of the perichondrium",
+    "Fusion of peripheral blood monocytes or macrophages"
+   ],
+   "a": 3,
+   "e": "Correct: D. Osteoclasts form from the fusion of peripheral blood monocytes or macrophages. They are multinucleated, sit in Howship's lacunae and resorb bone.\nA: Osteocytes stay in lacunae and talk through canaliculi. They regulate osteoblasts and osteoclasts but do not become them.\nB: The osteoblast line forms bone, not the multinucleated resorbing cell.\nC: Chondroblasts secrete cartilage matrix. They have no role in bone resorption.\nRed herring: The trainee's note about lacunae and canaliculi describes osteocytes. Those cells regulate resorption but do not carry it out.\nCore concept: Osteoclasts are blood-derived (monocyte or macrophage fusion), multinucleated, sit in Howship's lacunae and resorb bone for remodelling and calcium balance.\nWhat to know: Bone remodelling starts with osteoclast recruitment and activation.",
+   "l": [
+    "W2 5.7"
+   ]
+  },
+  {
+   "c": "Week 3",
+   "p": "A genetic counsellor reviews a family with an X-linked recessive muscle disease. The father is affected. The mother has no family history of the disease. They ask about their children.\ni) None of their sons will inherit the condition from the father\nii) All of their daughters will be carriers\niii) A carrier daughter is sometimes mildly or fully affected\niv) An affected son of a future carrier daughter is possible\n\nWhich statements are correct?",
+   "o": [
+    "i) and ii) only",
+    "ii) and iv) only",
+    "i), ii) and iii) only",
+    "All of the above",
+    "None of the above"
+   ],
+   "a": 3,
+   "e": "Correct: D. Affected males cannot pass an X-linked condition to sons. Every daughter receives his X, so all are carriers. Skewed X inactivation lets some carriers show signs, and a carrier daughter passes the gene to her sons.\nA: Statements iii) and iv) are also true.\nB: Statements i) and iii) are also true.\nC: Statement iv) is true: carrier females transmit the alteration to sons.\nE: Each statement follows the X-linked pattern.\nRed herring: The mother has no family history, which tempts you to think the risk ends with this generation. Her daughters still carry their father's X.\nCore concept: X-linked: males are affected almost exclusively, females carry and pass it to sons, affected males never pass it to sons, and skewed X inactivation sometimes affects carriers.\nWhat to know: Duchenne (frameshift, genetic lethal) and Becker (in-frame, not genetic lethal) are both X-linked.",
+   "l": [
+    "W3 1.5",
+    "W3 4.4"
+   ]
+  },
+  {
+   "c": "Week 3",
+   "p": "Amira, 29, brings her 2-week-old son for review. He has upslanting eyes, a single palmar crease, low muscle tone and a heart murmur. The pediatrician sends a karyotype.\n\nAmira had one miscarriage last year. Her own mother had three miscarriages. Amira is healthy and was 28 at conception. Her partner's cousin has a child with an autism diagnosis.\n\nExam: Weight 3.2 kg. Flat facial profile. Soft systolic murmur.\n\nKaryotype result: 46,XY,der(14;21)(q10;q10),+21\n\nWhat best explains this result?",
+   "o": [
+    "Robertsonian translocation of chromosome 21 onto 14",
+    "Balanced reciprocal translocation with no extra material",
+    "Mosaic trisomy 21 with two cell lines",
+    "A normal karyotype with features unrelated to chromosome 21",
+    "Nondisjunction in meiosis I giving 47 chromosomes"
+   ],
+   "a": 0,
+   "e": "Correct: A. The count is 46 but chromosome 21 material is extra because it is fused to chromosome 14. That is Robertsonian translocation trisomy 21. The miscarriages in his mother and grandmother hint that a parent carries a balanced form.\nB: A balanced reciprocal translocation has no extra material and would not cause these features.\nC: Mosaicism shows two cell lines written with brackets, such as 46,XY[20]/47,XY,+21[10].\nD: The der(14;21) with +21 is an abnormal result that explains his features.\nE: Nondisjunction gives 47 chromosomes (47,XY,+21). This count is 46.\nRed herring: Amira's young age argues against age-related nondisjunction. The cousin's autism diagnosis is unrelated. The family miscarriages point to an inherited translocation.\nCore concept: Trisomy 21 has three main causes: nondisjunction (47 chromosomes), Robertsonian translocation (46 chromosomes with 21 fused to 14) and mosaicism (two cell lines).\nWhat to know: Recurrent miscarriages in a family raise suspicion of a balanced translocation carrier. Karyotype first-degree relatives with translocations.",
+   "l": [
+    "W3 8.4",
+    "W3 9.3"
+   ]
+  },
+  {
+   "c": "Week 4",
+   "p": "Kai, 3, is seen for poor muscle tone since birth and constant hunger. His parents lock the fridge because he eats until he vomits. He weighs above the 97th percentile. He walked at 22 months. His parents say he is a cheerful child.\n\nA cousin has seizures and a stiff gait with arms held up, and was diagnosed with a disorder on the same chromosome region. Kai's uncle has cystic fibrosis.\n\nExam: Hypotonia. Small genitals. Obesity. No dysmorphic heart signs.\n\nGenetic testing: 15q11-q13 deletion.\n\nWhich pattern best explains Kai's condition?",
+   "o": [
+    "Frameshift mutation on the X chromosome",
+    "Autosomal recessive CFTR mutation",
+    "Triplet repeat expansion with anticipation",
+    "Deletion on the maternal chromosome 15, Angelman syndrome",
+    "Paternal chromosome 15 deletion, Prader-Willi syndrome"
+   ],
+   "a": 4,
+   "e": "Correct: E. Hypotonia, hypogonadism, low cognition and obesity fit Prader-Willi syndrome. It comes from a paternal 15q11-q13 deletion, an imprinting disorder.\nA: An X-linked frameshift describes Duchenne dystrophy, which causes progressive muscle degeneration.\nB: CFTR mutations cause cystic fibrosis, like the uncle. They do not explain hypotonia and obesity.\nC: Triplet repeat disorders worsen across generations. Kai has a deletion.\nD: Angelman also maps to 15q11-q13 but from the maternal copy. It gives seizures, a happy demeanour and a stiff gait, like the cousin.\nRed herring: The cousin's Angelman picture and Kai's cheerful mood point to the maternal deletion. The uncle's cystic fibrosis points to CFTR. Kai's hyperphagia, obesity and small genitals settle it as Prader-Willi.\nCore concept: Same region, different parent: a paternal 15q11-q13 deletion gives Prader-Willi, a maternal deletion gives Angelman. This is imprinting.\nWhat to know: Prader-Willi: hypotonia, hypogonadism, hypomentia, obesity. Angelman: small head, seizures, happy demeanour, stiff gait with arms up, absent speech.",
+   "l": [
+    "W3 1.4",
+    "W3 9.1"
+   ]
+  },
+  {
+   "c": "Week 2",
+   "p": "Harold, 66, a retired miner and heavy smoker, has 4 months of leg weakness. He struggles to climb stairs and stand from a chair. His legs feel slightly stronger after a few seconds of effort. He has a dry mouth. He lost 6 kg without trying.\n\nHe has no double vision and no drooping eyelids. His sister has myasthenia gravis. He takes amlodipine for blood pressure.\n\nVitals: T 36.8°C, HR 78, BP 138/84.\nExam: Proximal leg weakness. Reduced reflexes. Normal eye movements.\n\nAntibody panel: positive for antibodies against voltage-gated calcium channels.\n\nWhat is the most likely diagnosis?",
+   "o": [
+    "Charcot Marie Tooth disease (connexin 32)",
+    "Duchenne muscular dystrophy",
+    "Becker muscular dystrophy",
+    "Myasthenia gravis",
+    "Lambert-Eaton myasthenic syndrome"
+   ],
+   "a": 4,
+   "e": "Correct: E. Autoimmune attack on voltage-gated calcium channels at the NMJ is Lambert-Eaton. Less calcium enters the terminal, so less acetylcholine is released. Weakness eases with repeated effort.\nA: Charcot Marie Tooth comes from a connexin 32 mutation, not calcium channel antibodies.\nB: Duchenne is an X-linked childhood dystrophy.\nC: Becker is an X-linked in-frame dystrophy that starts much earlier in life.\nD: Myasthenia gravis gives ocular signs (ptosis, diplopia), which he lacks. His sister's diagnosis is a distractor.\nRed herring: His sister's myasthenia gravis and his calcium channel blocker for blood pressure both distract. The antibody result and the absent eye signs point to Lambert-Eaton.\nCore concept: At the NMJ, calcium entry through voltage-gated channels triggers acetylcholine release. More calcium means more acetylcholine. Antibodies to those channels cause Lambert-Eaton.\nWhat to know: Myasthenia gravis: ocular myasthenia, ptosis, diplopia, transmission fails at low acetylcholine release.",
+   "l": [
+    "W2 4.6",
+    "W2 4.4"
+   ]
+  },
+  {
+   "c": "Week 3",
+   "p": "Noah, 14 months, is in a lab play session. When his mother leaves the room he keeps playing and does not look up. When she returns he turns away and ignores her. He treats the stranger in the room the same way he treats his mother.\n\nAt home his mother says she does not like to \"spoil\" him. She lets him cry and praises him for being independent. His father works night shifts. Noah was born at term and his milestones are on track. An older sister was described as clingy and fearful at school.\n\nExam: Normal growth and development for age.\n\nWhich attachment style best describes Noah?",
+   "o": [
+    "Secure",
+    "Insecure-avoidant",
+    "Insecure-ambivalent",
+    "Disorganized"
+   ],
+   "a": 1,
+   "e": "Correct: B. Little response on separation and return, ignoring the caregiver and treating her like a stranger fit insecure-avoidant attachment. The caregiver discourages crying and encourages independence.\nA: A secure child protests separation, is comforted on return and prefers the caregiver to a stranger.\nC: An insecure-ambivalent child is highly distressed on separation and stays close to the caregiver. That matches the sister.\nD: Disorganized attachment shows contradictory behaviour, such as approaching with the back turned or freezing. Noah's avoidance is consistent.\nRed herring: The sister's clingy, fearful style points to ambivalent attachment. His normal milestones tempt you to call this healthy. His ignoring the mother settles it.\nCore concept: Attachment style follows caregiver behaviour: consistent response gives secure, little response with discouraged crying gives avoidant, inconsistent response gives ambivalent.\nWhat to know: Avoidant children tend to be more hostile with peers and teachers at school age. Secure attachment is about 60-65%.",
+   "l": [
+    "W3 6.5",
+    "W3 6.6"
+   ]
+  },
+  {
+   "c": "Week 4",
+   "p": "Liam, 9, is referred because his teacher says he cannot sit still, blurts out answers and loses his worksheets. The teacher's rating scale shows 7 hyperactive-impulsive and 6 inattentive symptoms over the past 8 months.\n\nHis parents say he is calm and focused at home, finishes chores and plays chess with his grandfather for an hour. At soccer the coach has no concerns. His cousin takes a stimulant for ADHD. Liam started at a new, larger school this year after a family move.\n\nExam: Normal growth. Normal hearing and vision screens.\n\nWhich ADHD criterion does Liam fail to meet?",
+   "o": [
+    "Six or more symptoms in one symptom domain",
+    "Symptoms present in two or more settings",
+    "Several symptoms present before age 12",
+    "Impact on academic functioning",
+    "Symptoms lasting at least 6 months"
+   ],
+   "a": 1,
+   "e": "Correct: B. DSM criteria need several symptoms in two or more settings. Liam's symptoms appear only at school, so he does not meet criterion C.\nA: He has 7 hyperactive-impulsive and 6 inattentive symptoms, meeting the count.\nC: He is 9, so onset is before 12.\nD: His school work suffers, so there is functional impact.\nE: Eight months meets the 6 month duration.\nRed herring: His cousin's ADHD diagnosis suggests heritability. The school move offers a situational cause. His calm focus at home and soccer shows the single-setting pattern.\nCore concept: ADHD needs persistent symptoms that impair function in two or more settings, starting before 12. One setting points elsewhere, such as a school stressor.\nWhat to know: Assess with a thorough history from parent and child across settings, plus rating scales such as SNAP-IV.",
+   "l": [
+    "W4 7.2",
+    "W4 5.1"
+   ]
+  },
+  {
+   "c": "Week 4",
+   "p": "Sofia, 31, is 20 weeks pregnant. Four days ago she sat next to a child at a clinic who was later diagnosed with measles. She never received the measles vaccine as a child because her family lived in a remote area. She has no rash or fever.\n\nShe has a 4-year-old son who is fully vaccinated. Her blood test shows no measles antibody. She asks for \"the measles shot\" to protect her baby.\n\nVitals: T 36.9°C, HR 88, BP 112/70.\nExam: No rash. No lymph node swelling. Fundal height matches dates.\n\nWhat is the best post-exposure step?",
+   "o": [
+    "No action, since her son's immunity protects her",
+    "Wait for a rash before treating",
+    "Measles vaccine plus immunoglobulin today",
+    "Immunoglobulin, since she is within 4 to 6 days",
+    "Measles vaccine, since she is within 72 hours"
+   ],
+   "a": 3,
+   "e": "Correct: D. Measles post-exposure immunoglobulin is given within 4 to 6 days to pregnant women, immunocompromised hosts and infants under 6 months. She is pregnant and at day 4.\nA: Her son's vaccination does not make her immune.\nB: Post-exposure prophylaxis works only before disease starts.\nC: Live vaccine is contraindicated in pregnancy whatever else you give.\nE: Live vaccine is contraindicated in pregnancy. The 72 hour window is for immunocompetent non-pregnant hosts.\nRed herring: Her request for 'the measles shot' and her vaccinated son both pull toward the vaccine. Pregnancy rules out any live vaccine.\nCore concept: Post-exposure prophylaxis for measles: vaccine within 72 hours for immunocompetent people over 6 months, immunoglobulin within 4 to 6 days for pregnant, immunocompromised or young infants.\nWhat to know: Live vaccines are contraindicated in immunocompromised people, pregnant women and neonates.",
+   "l": [
+    "W4 11.1",
+    "W13 5.7"
+   ]
+  },
+  {
+   "c": "Week 1",
+   "p": "A clinic for First Nations families rewrites its intake process after elders say staff made them feel judged. Staff are told to accept that their own view of health is not the only one, and patients now decide whether an encounter felt safe. The clinic also hires an interpreter and posts signs in two languages.\n\nWhich term describes a patient-judged environment that is spiritually, socially and emotionally safe?",
+   "o": [
+    "Cultural safety",
+    "Cultural blindness",
+    "Cultural humility",
+    "Cultural competence"
+   ],
+   "a": 0,
+   "e": "Correct: A. Cultural safety means fostering an environment that is spiritually, socially and emotionally safe. The patient, not the provider, judges it.\nB: Cultural blindness ignores differences and treats everyone the same.\nC: Cultural humility is recognizing that our own perspective is not the only or the 'correct' one. That is the staff instruction, not the environment.\nD: Cultural competence is recognizing differences, seeking advice and interacting effectively.\nRed herring: The instruction that staff accept their view is not the only one describes cultural humility. It sits beside the safety goal to test whether you separate the two.\nCore concept: Cultural competence is about provider skills. Cultural humility is about provider self-awareness. Cultural safety is the environment the patient experiences.\nWhat to know: The continuum runs from cultural destructiveness to incapacity, blindness, pre-competence, competence and proficiency.",
+   "l": [
+    "W1 16.1"
+   ]
+  },
+  {
+   "c": "Week 2",
+   "p": "In a trial of a new blood pressure drug, 15% of the drug group stop taking it because of dizziness and 10% of the placebo group start the drug on their own. The authors analyse everyone in the group they were randomized to, whatever they took. A reviewer says the authors should have dropped the people who did not finish treatment.\n\nWhich analysis did the authors use?",
+   "o": [
+    "Per-protocol",
+    "Block randomization",
+    "Stratified randomization",
+    "Intention-to-treat"
+   ],
+   "a": 3,
+   "e": "Correct: D. Intention-to-treat analyses groups according to the treatment they were assigned, not what they received.\nA: Per-protocol includes only patients who completed their allocated treatment. That is the reviewer's suggestion.\nB: Block randomization is a way of allocating patients, not an analysis method.\nC: Stratified randomization is a way of allocating patients, not an analysis method.\nRed herring: The reviewer's comment describes per-protocol analysis. The dropouts and crossovers make that option tempting.\nCore concept: Intention-to-treat keeps randomization intact by analysing people as assigned. Per-protocol analyses only those who completed the allocated treatment.\nWhat to know: Patients excluded from a per-protocol analysis are often those unable to tolerate the drug or were doing poorly.",
+   "l": [
+    "W2 10.2"
+   ]
+  },
+  {
+   "c": "Week 5",
+   "p": "A lab lowers the cut-off for a screening blood test so that fewer cases of early disease are missed. The director notes the test's precision and accuracy are unchanged, and the cost per test stays the same.\n\nWhat happens to the test's performance?",
+   "o": [
+    "Both sensitivity and specificity rise together",
+    "Specificity rises and sensitivity falls",
+    "Positive predictive value rises",
+    "Sensitivity rises and specificity falls"
+   ],
+   "a": 3,
+   "e": "Correct: D. Lowering a screening cut-point increases sensitivity but lowers specificity. More true positives are caught, and more healthy people test positive.\nA: Moving the cut-point trades one against the other. Both do not rise.\nB: Raising the cut-point gives that trade.\nC: More false positives lower the positive predictive value.\nRed herring: The unchanged precision, accuracy and cost are true but irrelevant. Cut-off position drives the sensitivity and specificity trade.\nCore concept: A cut-off trades sensitivity for specificity. Lower it to catch more disease (sensitivity up), raise it to cut false positives (specificity up).\nWhat to know: SPIN and SNOUT: a specific positive rules in, a sensitive negative rules out.",
+   "l": [
+    "W5 7.1"
+   ]
+  },
+  {
+   "c": "Week 5",
+   "p": "A new screening test is tried in 1000 people. Of those with disease, 90 test positive and 10 test negative. Of those without disease, 810 test negative and 90 test positive. The manufacturer advertises a sensitivity of 90%.\n\nWhat is the positive predictive value?",
+   "o": [
+    "47%",
+    "10%",
+    "90%",
+    "98.8%",
+    "50%"
+   ],
+   "a": 4,
+   "e": "Correct: E. PPV = TP / (TP + FP) = 90 / (90 + 90) = 50%. Half of the positive results are true.\nA: 47% does not match any of the four standard measures here.\nB: 10% is the false negative share of diseased people.\nC: 90% is the sensitivity, TP / (TP + FN).\nD: 98.8% is the negative predictive value, 810 / 820.\nRed herring: The advertised 90% sensitivity is a correct number for the wrong measure.\nCore concept: PPV is the chance a positive result truly means disease: TP / (TP + FP). It falls when false positives are common.\nWhat to know: NPV = TN / (TN + FN). Sensitivity = TP / (TP + FN). Specificity = TN / (TN + FP).",
+   "l": [
+    "W5 7.1"
+   ]
+  },
+  {
+   "c": "Week 5",
+   "p": "A hospital lab buys a new analyser. The manufacturer supplies a reference interval built from a large healthy population. The lab director wants to confirm it suits the local patients before reporting results. A resident suggests testing 500 local people to build a new interval from scratch.\n\nWhat is the minimum the lab needs to verify the supplied interval?",
+   "o": [
+    "More than 500 local patients",
+    "More than 20 local patients per partition",
+    "More than 120 local patients per partition",
+    "More than 2.5% of the local population"
+   ],
+   "a": 1,
+   "e": "Correct: B. Verifying an existing reference interval needs more than 20 patients per partition. Building a new one needs more than 120.\nA: 500 is the resident's plan to build from scratch, more than verification needs.\nC: More than 120 per partition is the number to establish a new interval.\nD: 2.5% is the share of healthy people excluded at each tail.\nRed herring: The resident's plan to build a new interval tempts you toward the larger number for establishing.\nCore concept: A reference interval is the central 95% of values in a healthy population. Establish with more than 120 per partition, verify with more than 20.\nWhat to know: Hard populations for reference intervals: pediatric, geriatric, transgender, pregnant.",
+   "l": [
+    "W5 7.2.1",
+    "W5 7.2.5"
+   ]
+  },
+  {
+   "c": "Week 5",
+   "p": "A 24-year-old marathon runner has a thicker left ventricle on echocardiogram. His coach worries the heart has \"made new muscle cells\". His father has Barrett's esophagus from years of reflux.\n\nWhich adaptation explains the runner's heart?",
+   "o": [
+    "Hypertrophy, since cardiac muscle cells are permanent",
+    "Metaplasia, with one cell type replaced by another",
+    "Hyperplasia, since endurance training adds new muscle cells",
+    "Atrophy, with loss of cell number"
+   ],
+   "a": 0,
+   "e": "Correct: A. Hypertrophy increases cell size with no new cells. Cardiac myocytes are permanent cells, which cannot use hyperplasia.\nB: Metaplasia is a change of cell type, as in the father's Barrett's esophagus.\nC: Hyperplasia cannot be used by permanent cells such as cardiac myocytes.\nD: Atrophy shrinks cells or tissue. His wall is thicker.\nRed herring: The coach's 'new muscle cells' points to hyperplasia. The father's Barrett's esophagus points to metaplasia. Both are adaptations, but neither fits the runner.\nCore concept: Adaptations are reversible: hypertrophy (bigger cells), hyperplasia (more cells, not in permanent cells), metaplasia (cell type swap), atrophy (smaller or fewer).\nWhat to know: Hyperplasia is common in breast, colon and endometrium.",
+   "l": [
+    "W5 9.9"
+   ]
+  },
+  {
+   "c": "Week 5",
+   "p": "Four patients recover from injuries.\ni) A large heart attack heals over 6 weeks\nii) A shallow skin graze heals in a week\niii) A stroke leaves a damaged area of brain\niv) A gastric erosion heals after stopping an anti-inflammatory drug\n\nIn which patients does the tissue heal mainly by regeneration?",
+   "o": [
+    "i), ii) and iv) only",
+    "ii) only",
+    "ii) and iv) only",
+    "i) and iii) only",
+    "All of the above"
+   ],
+   "a": 2,
+   "e": "Correct: C. Labile cells of the skin and GI epithelium regenerate after mild injury. Cardiac myocytes and neurons are permanent cells, which always heal by scarring.\nA: Cardiac myocytes do not regenerate.\nB: The gastric erosion also regenerates, since GI epithelium is labile.\nD: Heart and brain are permanent cells. They heal by scar.\nE: Heart and brain injury heal by repair, not regeneration.\nRed herring: The 6 week healing time for the heart attack sounds like recovery. The tissue still never functions normally again, since it is scar.\nCore concept: Regeneration restores normal function in labile and stable tissues after mild injury. Repair lays down scar when injury is severe or the cells are permanent.\nWhat to know: Permanent cells: cardiac myocytes, neurons, skeletal muscle cells, RBCs.",
+   "l": [
+    "W5 9.12"
+   ]
+  },
+  {
+   "c": "Week 6",
+   "p": "A genetics student sorts cancer genes.\ni) Ras needs only one mutated allele to drive growth\nii) BRCA1 needs both alleles hit to lose its effect\niii) p53 normally slows the cell cycle or promotes apoptosis\niv) A proto-oncogene is a normal gene involved in cell growth\n\nWhich statements are correct?",
+   "o": [
+    "i) and iv) only",
+    "i), ii) and iii) only",
+    "ii) and iii) only",
+    "All of the above",
+    "None of the above"
+   ],
+   "a": 3,
+   "e": "Correct: D. Oncogenes act with a single hit (gain of function). Tumour suppressor genes such as BRCA1 and p53 need two hits (loss of function) and normally inhibit the cell cycle. Proto-oncogenes are normal growth genes.\nA: Statements ii) and iii) about tumour suppressors are also true.\nB: Statement iv) is the textbook definition of a proto-oncogene.\nC: Statements i) and iv) about oncogenes are also true.\nE: Every statement matches the notes.\nRed herring: It is tempting to treat p53 as an oncogene because its mutation is so common in cancer. It is a tumour suppressor.\nCore concept: Proto-oncogene mutation gives an oncogene (gain of function, one hit). Tumour suppressor loss needs two hits (loss of function) and fits a strong family history.\nWhat to know: Oncogenes: VEGF, EGFR, Ras, c-myc, Her2-neu, RET. Tumour suppressors: p53, Rb, PTEN, BRCA1/2.",
+   "l": [
+    "W6 7.9"
+   ]
+  },
+  {
+   "c": "Week 6",
+   "p": "In a model of skin cancer, a chemical damages DNA in a few cells. Weeks later, a second agent makes those altered cells multiply into a pool of premalignant cells. A rapid new mutation then turns one of them malignant.\n\nWhat is the name of the stage in which the premalignant cells multiply?",
+   "o": [
+    "Promotion",
+    "Progression",
+    "Transformation",
+    "Initiation"
+   ],
+   "a": 0,
+   "e": "Correct: A. In the two stage clonal expansion model, promotion is when premalignant cells proliferate.\nB: Progression runs from the malignant cell to clinical cancer.\nC: Transformation is the second rapid change that makes a malignant cell.\nD: Initiation is the first genetic change that makes a premalignant cell.\nRed herring: The first chemical that 'damages DNA' is initiation. It comes first in the stem to tempt you to name the stage it caused.\nCore concept: Carcinogenesis stages: initiation, promotion, transformation, progression.\nWhat to know: Two-hit hypothesis: one hit is hereditary or rare, the second hit gives cancer.",
+   "l": [
+    "W6 7.4"
+   ]
+  },
+  {
+   "c": "Week 6",
+   "p": "A resident reviews viral causes of cancer for a teaching session. A transplant patient on her ward has a post-transplant lymphoma, and another patient has liver cancer after years of hepatitis C.\n\nWhich pairing of microbe and cancer is NOT correct?",
+   "o": [
+    "Hepatitis C virus and hepatocellular carcinoma",
+    "Hepatitis B virus and Burkitt lymphoma",
+    "Epstein-Barr virus and nasopharyngeal cancer",
+    "Human papillomavirus and oropharyngeal cancer"
+   ],
+   "a": 1,
+   "e": "Correct: B. Hepatitis B causes hepatocellular carcinoma. Burkitt lymphoma is linked to Epstein-Barr virus.\nA: HCV causes hepatocellular carcinoma, like the ward patient.\nC: EBV causes nasopharyngeal cancer, Burkitt lymphoma, Hodgkin lymphoma and post-transplant lymphoma.\nD: HPV causes cervical, anal and oropharyngeal cancers.\nRed herring: The ward patients prime you with true pairings, EBV with post-transplant lymphoma and HCV with liver cancer.\nCore concept: Know the viral carcinogen table: HPV (cervical, anal, oropharyngeal), HBV and HCV (hepatocellular), EBV (nasopharyngeal, Burkitt, Hodgkin, post-transplant).\nWhat to know: Carcinogens come in three types: chemical, radiation and virus or microbe.",
+   "l": [
+    "W6 7.7"
+   ]
+  },
+  {
+   "c": "Week 6",
+   "p": "A physician sits down with Mr. Osei in a private room after his biopsy. She has already asked what he understands about why the biopsy was done. Before giving any result, she now asks, \"How much detail would you like me to go into about the results today?\"\n\nWhich SPIKES step is she on?",
+   "o": [
+    "Strategy and summary",
+    "Perception",
+    "Invitation",
+    "Knowledge"
+   ],
+   "a": 2,
+   "e": "Correct: C. Invitation obtains overt permission and respects the patient's right to know or not to know. Asking how much detail he wants does that.\nA: Strategy and summary comes last, with a clear plan of next steps.\nB: Perception asks what he already understands. She did that first.\nD: Knowledge gives the information after a warning. She has not given the result yet.\nRed herring: The earlier question about his understanding is Perception. It sits in the stem to test whether you know which step comes next.\nCore concept: SPIKES runs Setting, Perception, Invitation, Knowledge, Empathy, Strategy and summary.\nWhat to know: If a patient is in denial, do not confront the denial at the first interview.",
+   "l": [
+    "W6 5.5"
+   ]
+  },
+  {
+   "c": "Week 6",
+   "p": "Denise, 52, comes for a periodic health visit. She feels well. Her last Pap test at 49 was normal. She has never had a mammogram because her mother's breast cancer was found at 78 and she thought screening starts when you are older. She has no known gene mutation and no history of chest radiation.\n\nShe does not smoke. Her father had a benign colon polyp removed at 70. She asks whether she needs a colonoscopy every year.\n\nVitals: BP 124/78, BMI 26.\nExam: Normal breast exam.\n\nWhich screening plan fits her?",
+   "o": [
+    "Pap test every year, FIT every 10 years",
+    "Mammogram and FIT every 2 years, Pap test now",
+    "No mammogram until age 65",
+    "Annual mammogram plus breast MRI",
+    "Colonoscopy every year, mammogram every 2 years"
+   ],
+   "a": 1,
+   "e": "Correct: B. Average-risk women 50 to 74 have a mammogram every 2 years. Men and women 50 to 74 have FIT every 2 years. Cervical screening runs 25 to 70 every 3 years, so her Pap is due.\nA: Pap tests are every 3 years, and FIT is every 2 years.\nC: Breast screening starts at 50 for average risk.\nD: Annual MRI plus mammogram is for high-risk or HBOC women. She has no mutation or radiation history.\nE: Colonoscopy screening is every 10 years, not yearly.\nRed herring: Her mother's breast cancer at 78 and her father's benign polyp at 70 tempt you to call her high risk. Neither meets high-risk criteria here.\nCore concept: Average-risk Ontario screening: cervical Pap 25 to 70 every 3 years, breast mammogram 50 to 74 every 2 years, colorectal FIT 50 to 74 every 2 years.\nWhat to know: High risk for breast (known mutation, chest radiation) means annual MRI plus mammogram from 30.",
+   "l": [
+    "W6 7.11",
+    "W5 8.1"
+   ]
+  },
+  {
+   "c": "Week 7",
+   "p": "Eleanor, 76, comes with her daughter because she forgets appointments and repeats stories. Over a year she has started writing more notes to herself. She still drives, pays her bills, shops and cooks on her own, and her daughter confirms no missed payments.\n\nShe takes amlodipine and has hearing loss. Her sister was diagnosed with Alzheimer disease at 80. She sleeps well, and her mood is good.\n\nVitals: BP 136/80, HR 70.\nExam: Normal neurologic exam.\n\nMoCA: 23/30, with lost points on delayed recall.\nB12, TSH, calcium: normal.\n\nWhat is the most likely diagnosis?",
+   "o": [
+    "Mild cognitive impairment",
+    "Dementia",
+    "Normal age-related cognitive change",
+    "Late-life depression",
+    "Delirium"
+   ],
+   "a": 0,
+   "e": "Correct: A. She has a subjective change, an objective change on testing, and preserved independence in daily function. That is mild cognitive impairment.\nB: Dementia needs deficits that interfere with independence in ADLs or IADLs. She manages all of hers.\nC: Normal aging gives only a subjective change without an objective deficit on testing.\nD: Her mood and sleep are good.\nE: Delirium is acute and fluctuating with a trigger. Hers is gradual over a year.\nRed herring: Her sister's Alzheimer disease and her hearing loss are dementia risk factors. They raise risk but do not change her preserved function.\nCore concept: Three questions sort cognitive change: subjective change, objective change, change in daily function. MCI has the first two, dementia has all three.\nWhat to know: MCI carries about 10%/year risk of dementia, compared with 1-3%/year in the general population.",
+   "l": [
+    "W7 7.3",
+    "W7 7.1"
+   ]
+  },
+  {
+   "c": "Week 7",
+   "p": "Frank, 83, is admitted with pneumonia. On day 2 the night nurse finds him pulling at his IV and talking to people who are not there. By morning he is calm and chatting, but in the afternoon he cannot keep track of a conversation.\n\nHe has mild dementia and wears hearing aids, which were left at home. He was started on a sleeping pill on admission. His daughter wants the team to \"do the memory test he had last year\" to see if his dementia is worse.\n\nVitals: T 38.1°C, HR 98, RR 22, O2 sat 92%.\nExam: Inattentive. Crackles at the right base.\n\nWhich screening tool should the team use now?",
+   "o": [
+    "PHQ-9",
+    "MoCA",
+    "GDS-15",
+    "Mini-Cog",
+    "4-AT"
+   ],
+   "a": 4,
+   "e": "Correct: E. An acute, fluctuating change in attention with triggers points to delirium. The 4-AT is the delirium screening tool.\nA: The PHQ-9 screens for depression.\nB: The MoCA screens for dementia. It should not be used during delirium, since the patient lacks capacity to engage.\nC: The GDS-15 screens for depression.\nD: The Mini-Cog screens for dementia, not delirium.\nRed herring: His daughter's request for 'the memory test' and his known dementia point to the MoCA. The acute, fluctuating course with fever makes this delirium.\nCore concept: Delirium is an acute, fluctuating change in cognition and attention with triggers, and it is often reversible. Screen with the 4-AT, not a dementia tool.\nWhat to know: Delirium risk factors include dementia, hearing impairment, severity of illness and medications.",
+   "l": [
+    "W7 8.3",
+    "W7 8.1"
+   ]
+  },
+  {
+   "c": "Week 7",
+   "p": "Raymond, 61, a carpenter, has 5 months of weakness in his right hand. He drops nails and his grip is weaker. He has also noticed twitching under the skin of his forearm. He has no numbness.\n\nHe had a neck injury 20 years ago and still has stiff neck mornings. His father had a stroke. He takes no medications.\n\nVitals: BP 132/82, HR 72.\nExam: Wasting of the right hand muscles. Visible fasciculations in the right forearm. Reduced reflexes in the right arm. Plantar responses flexor. Normal tone.\n\nWhich pattern do these findings show?",
+   "o": [
+    "Normal aging changes",
+    "Sensory pathway lesion",
+    "Upper motor neuron signs",
+    "Mixed signs pointing to the brain",
+    "Lower motor neuron signs"
+   ],
+   "a": 4,
+   "e": "Correct: E. Atrophy, fasciculations, reduced reflexes and flexor plantars are lower motor neuron signs.\nA: Wasting and fasciculations in one hand are not normal aging.\nB: He has no sensory loss.\nC: UMN signs are hyperactive reflexes, Babinski, spasticity and no atrophy.\nD: Brain lesions give UMN signs over a hemibody or face.\nRed herring: His father's stroke points to a brain lesion with UMN signs. His old neck injury hints at the cord. The exam findings are all LMN.\nCore concept: UMN: hyperreflexia, Babinski, spasticity, no atrophy. LMN: reduced reflexes, flexor or absent plantars, normal tone, atrophy and fasciculations.\nWhat to know: LMN localizations: anterior horn cell, spinal root, nerve, NMJ, muscle.",
+   "l": [
+    "W7 6.3",
+    "W7 6.4"
+   ]
+  },
+  {
+   "c": "Week 8",
+   "p": "A man with G6PD deficiency develops hemolytic anemia after a course of primaquine. His wife developed oral thrush after a week of antibiotics, and his brother had a seizure after an overdose of lidocaine.\n\nHow is the man's reaction classified?",
+   "o": [
+    "Unpredictable, pseudoallergic",
+    "Predictable, drug overdose",
+    "Unpredictable, idiosyncratic",
+    "Predictable, secondary pharmacologic side effect"
+   ],
+   "a": 2,
+   "e": "Correct: C. Hemolysis after primaquine in G6PD deficiency is the notes' example of an unpredictable idiosyncratic reaction.\nA: Pseudoallergic reactions are anaphylactoid, such as after radiocontrast.\nB: Seizure from excess lidocaine is drug overdose, as in the brother.\nD: Thrush on antibiotics is the secondary pharmacologic side effect, as in the wife.\nRed herring: The wife and brother give real examples of predictable reactions, so each option looks familiar.\nCore concept: Predictable (Type A) reactions follow the drug's known pharmacology. Unpredictable (Type B) reactions are pseudoallergic, idiosyncratic or intolerance.\nWhat to know: An ADR happens at normal doses with the right drug, dose and route. An error is a separate category.",
+   "l": [
+    "W8 O43"
+   ]
+  },
+  {
+   "c": "Week 8",
+   "p": "A patient starts a drug with a half-life of 12 hours, given twice daily. A colleague suggests doubling the dose to reach steady state faster.\n\nAbout how long until steady state, and does doubling the dose change it?",
+   "o": [
+    "About 36 to 60 hours, and doubling the dose halves it",
+    "About 12 hours, and doubling the dose halves it",
+    "About 6 days, and doubling the dose doubles it",
+    "About 36 to 60 hours, unchanged by dose"
+   ],
+   "a": 3,
+   "e": "Correct: D. Steady state takes 3 to 5 half-lives and is independent of dose. With a 12 hour half-life that is 36 to 60 hours.\nA: The time is right, but dose does not change it.\nB: One half-life is not enough, and dose does not shorten the time.\nC: Six days is too long, and dose has no effect on the timing.\nRed herring: The colleague's plan to double the dose sounds logical. Dose changes the level reached, not the time to get there.\nCore concept: Steady state comes after 3 to 5 half-lives and is independent of dose. A loading dose, not a larger maintenance dose, reaches target faster.\nWhat to know: A larger volume of distribution gives a longer half-life. Higher clearance gives a shorter one.",
+   "l": [
+    "W8 O29",
+    "W8 O32"
+   ]
+  },
+  {
+   "c": "Week 5",
+   "p": "Jordan, 34, comes for a periodic health visit. Over the last 2 weeks he has felt down on most days, sleeps poorly, struggles to concentrate at work and has less interest in cycling. He denies thoughts of self-harm. He drinks 2 beers on weekends.\n\nHe lost his job 3 months ago and recently found new work. His mother had depression. He wonders if he is \"only stressed\".\n\nVitals: BP 122/76, HR 74.\nExam: Normal.\n\nPHQ-9: 12.\n\nWhich management fits this PHQ-9 score?",
+   "o": [
+    "Watchful waiting, repeat at follow-up",
+    "No action, since this is minimal depression",
+    "Pharmacotherapy, CBT and psychiatry referral",
+    "Pharmacotherapy and CBT for moderately severe depression",
+    "Consider pharmacotherapy or CBT"
+   ],
+   "a": 4,
+   "e": "Correct: E. A PHQ-9 of 10 to 14 is moderate depression. The notes advise considering pharmacotherapy or CBT.\nA: Watchful waiting fits mild depression, 5 to 9.\nB: Minimal depression is 0 to 4.\nC: Psychiatry referral fits severe depression, 20 to 27.\nD: Moderately severe depression is 15 to 19.\nRed herring: His job loss suggests situational stress, and he calls it stress himself. The score over 2 weeks still places him in moderate depression.\nCore concept: PHQ-9 bands: 0-4 minimal, 5-9 mild, 10-14 moderate, 15-19 moderately severe, 20-27 severe.\nWhat to know: GAD-7 bands: 0-5 minimal, 6-10 mild, 11-15 moderate, 16-21 severe.",
+   "l": [
+    "W5 3.2"
+   ]
+  },
+  {
+   "c": "Week 11",
+   "p": "In a trial, 20% of patients on standard care have a stroke within 2 years, compared with 15% on a new drug. The new drug costs 4 times as much and causes nausea in 8% of users. The authors report a relative risk reduction of 25%.\n\nHow many patients need the new drug for 2 years to prevent one stroke?",
+   "o": [
+    "5",
+    "25",
+    "4",
+    "20",
+    "12.5"
+   ],
+   "a": 3,
+   "e": "Correct: D. ARR = 20% minus 15% = 5%. NNT = 1 / ARR = 1 / 0.05 = 20.\nA: 5 is the ARR in percent, not the NNT.\nB: 25 is the relative risk reduction as a whole number.\nC: 4 is the cost ratio, not part of the calculation.\nE: 12.5 has no basis in these numbers. The 8% nausea rate does not enter the NNT.\nRed herring: The cost, the nausea rate and the RRR are all extra numbers. Only the two event rates give the NNT.\nCore concept: ARR = control risk minus treatment risk. NNT = 1 / ARR. RRR = ARR / control risk, which here is 5/20 = 25%.\nWhat to know: RRR stays large when baseline risk is small, so always look at the ARR and NNT.",
+   "l": [
+    "W11 11.3"
+   ]
+  },
+  {
+   "c": "Week 11",
+   "p": "A new oral anticoagulant is compared with warfarin. The authors set in advance that the new drug is acceptable if its stroke rate is no more than 1.5 percentage points worse. The trial meets that goal. A news story reports that the new drug \"beats warfarin\".\n\nWhat does this positive trial show?",
+   "o": [
+    "The new drug is better than warfarin",
+    "The new drug is worse than warfarin by 1.5 points",
+    "The new drug and warfarin are identical",
+    "No worse than warfarin by more than the margin"
+   ],
+   "a": 3,
+   "e": "Correct: D. A positive non-inferiority trial implies the new therapy is better than or no worse than the control by at least the margin set in advance.\nA: Showing the new drug is better needs a superiority trial.\nB: The margin is the most it is allowed to be worse, not the result.\nC: Non-inferiority does not prove the drugs are the same.\nRed herring: The news story says 'beats warfarin', which is a superiority claim. This trial was not designed to show that.\nCore concept: Non-inferiority asks whether a new drug is not clinically worse than an existing one, within a margin that must be set in advance.\nWhat to know: The non-inferiority margin is the maximum clinically acceptable loss of efficacy.",
+   "l": [
+    "W11 11.4"
+   ]
+  },
+  {
+   "c": "Week 12",
+   "p": "A CT shows a mass in the anterior mediastinum behind the sternum. The radiology resident lists a differential. She also notes enlarged hilar lymph nodes, though the mass is clearly separate from them.\n\nWhich of the following is NOT part of the 5Ts for an anterior mediastinal mass?",
+   "o": [
+    "Terrible lymphoma",
+    "Thyroid",
+    "Tuberculous lymphadenitis",
+    "Teratoma or germ cell tumour",
+    "Thymus or thymoma"
+   ],
+   "a": 2,
+   "e": "Correct: C. The 5Ts are thymus, terrible lymphoma, teratoma or germ cell tumour, thyroid and thoracic aorta. Tuberculous lymphadenitis is not one of them.\nA: Terrible lymphoma is on the list for women, men and children.\nB: Thyroid is on the list.\nD: Teratoma and germ cell tumours are on the list for children and men.\nE: Thymus in children and thymoma over 40 are on the list.\nRed herring: The hilar lymph nodes tempt you toward lymphadenopathy, which sits in the middle mediastinum DDx.\nCore concept: Anterior mediastinum 5Ts: thymus, terrible lymphoma, teratoma, thyroid, thoracic aorta. Middle mediastinum: lymphadenopathy (lymphoma, sarcoid, lung cancer), cysts, esophageal tumours.\nWhat to know: A large mediastinal mass is a medical emergency risk, so lymphoma must be considered early.",
+   "l": [
+    "W12 6.1"
+   ]
+  },
+  {
+   "c": "Week 9",
+   "p": "Walter, 74, has 4 months of fatigue and two chest infections that needed antibiotics. He received chemotherapy for colon cancer 6 years ago and is in remission. He drinks one beer a week and eats a balanced diet with meat and greens.\n\nHis wife had pernicious anemia. He takes no regular drugs.\n\nVitals: T 36.9°C, HR 92, BP 128/74.\nExam: Pale. No lymph nodes, no enlarged spleen.\n\nHb: 92 g/L (135-170)\nMCV: 106 fL (80-100)\nWBC: 2.8 x 10^9/L (4-10), ANC 0.9\nPlatelets: 96 x 10^9/L (150-450)\nReticulocytes: low\nB12, folate, TSH, liver tests: normal\nFilm: dysplastic neutrophils, no blasts in excess\n\nWhat is the most likely diagnosis?",
+   "o": [
+    "Acute myeloid leukemia",
+    "Vitamin B12 deficiency",
+    "Folate deficiency",
+    "Myelodysplastic syndrome",
+    "Alcohol-related macrocytosis"
+   ],
+   "a": 3,
+   "e": "Correct: D. An older man with macrocytic anemia, neutropenia and thrombocytopenia, past chemotherapy, normal vitamins and dysplasia on film fits MDS.\nA: No excess of blasts is seen. MDS carries a risk of transforming to AML.\nB: His B12 is normal. His wife's pernicious anemia is not his own.\nC: His folate is normal and his diet is balanced.\nE: One beer a week does not explain three low cell lines.\nRed herring: His wife's pernicious anemia points to B12. His beer points to alcohol. Normal vitamins, dysplasia and prior chemotherapy point to MDS.\nCore concept: MDS is a clonal stem cell malignancy with ineffective hematopoiesis, cytopenias and AML risk. It is much more common in older people and follows chemotherapy or radiation.\nWhat to know: MDS anemia is usually normocytic or macrocytic. Confirm with bone marrow aspirate and biopsy, flow cytometry and cytogenetics.",
+   "l": [
+    "W9 10.2",
+    "W9 10.3"
+   ]
+  },
+  {
+   "c": "Week 9",
+   "p": "Ava, 27, a yoga teacher, has 6 months of tingling in her feet and trouble feeling the floor in the dark. She is more irritable and forgetful. She has followed a strict vegan diet for 5 years and takes no supplements.\n\nShe also drinks two glasses of wine most evenings. Her mother has hypothyroidism. She had a normal pregnancy test.\n\nVitals: HR 88, BP 108/68.\nExam: Pale. Glossitis. Reduced vibration and position sense in the feet.\n\nHb: 98 g/L (115-160)\nMCV: 112 fL (80-100)\nReticulocytes: low\nMethylmalonic acid: high\nHomocysteine: high\nTSH: normal\n\nWhat is the most likely diagnosis?",
+   "o": [
+    "Alcohol-related liver disease",
+    "Folate deficiency",
+    "Vitamin B12 deficiency",
+    "Hemolytic anemia",
+    "Hypothyroidism"
+   ],
+   "a": 2,
+   "e": "Correct: C. High methylmalonic acid with high homocysteine points to B12 deficiency. Loss of proprioception and a vegan diet for years fit, since body stores last 3 to 4 years.\nA: Wine use is a cause of macrocytosis but does not raise methylmalonic acid or cause loss of proprioception.\nB: Folate deficiency raises homocysteine only, with normal methylmalonic acid, and causes no proprioceptive loss.\nD: Hemolysis gives a high reticulocyte count. Hers is low.\nE: Her TSH is normal. Her mother's thyroid disease is a distractor.\nRed herring: Her wine use points to alcohol and liver disease. Her mother's hypothyroidism points to thyroid. The MMA result and the neuropathy point to B12.\nCore concept: Megaloblastic anemia: B12 deficiency raises both MMA and homocysteine, folate deficiency raises homocysteine only. Only B12 deficiency causes neurologic damage.\nWhat to know: B12 stores last 3 to 4 years, folate 3 to 6 months. Vegans and pernicious anemia are classic B12 causes.",
+   "l": [
+    "W9 4.4",
+    "W9 7.5"
+   ]
+  },
+  {
+   "c": "Week 9",
+   "p": "Tariq, 22, a student of Mediterranean descent, has 2 days of dark urine and yellow eyes. Three days ago he started a sulfonamide antibiotic for a urinary infection. He felt well before. He ate falafel made from chickpeas at a festival.\n\nHis sister has hereditary spherocytosis and had her spleen removed. He has no prior episodes.\n\nVitals: T 37.2°C, HR 104, BP 118/72.\nExam: Jaundice. No enlarged spleen.\n\nHb: 98 g/L (135-170)\nReticulocytes: high\nIndirect bilirubin: high\nLDH: high\nHaptoglobin: low\nDAT: negative\nFilm: bite cells, blister cells, Heinz bodies\n\nWhat is the most likely diagnosis?",
+   "o": [
+    "G6PD deficiency",
+    "Cold autoimmune hemolytic anemia",
+    "Hereditary spherocytosis",
+    "Warm autoimmune hemolytic anemia",
+    "Thrombotic thrombocytopenic purpura"
+   ],
+   "a": 0,
+   "e": "Correct: A. Acute hemolysis after an oxidant drug (a sulfonamide), with bite cells, blister cells and Heinz bodies and a negative DAT, fits G6PD deficiency. It is X-linked recessive and common in Mediterraneans.\nB: Cold AIHA has a positive DAT and agglutination, and follows Mycoplasma or mono.\nC: Spherocytosis shows spherocytes and splenomegaly, like his sister. His film shows bite cells.\nD: Warm AIHA has a positive DAT and spherocytes.\nE: TTP shows schistocytes and low platelets.\nRed herring: His sister's spherocytosis points to the wrong inherited cause. The chickpea falafel is a fake trigger, since fava beans, not chickpeas, are the listed food.\nCore concept: Hemolysis labs: high indirect bilirubin, LDH and reticulocytes, low haptoglobin. Then use the film and DAT to find the cause.\nWhat to know: G6PD triggers: infections, drugs (antimalarials, sulfonamides, ASA), fava beans.",
+   "l": [
+    "W9 6.3",
+    "W9 6.4"
+   ]
+  },
+  {
+   "c": "Week 9",
+   "p": "Two patients have new DAT-positive hemolytic anemia.\nPatient 1, 70, has chronic lymphocytic leukemia. His antibodies bind at 37°C.\nPatient 2, 19, had Mycoplasma pneumonia 2 weeks ago. Her fingers turn white in the cold.\n\nWhich antibody type is most likely in each patient, in order?",
+   "o": [
+    "IgG, then IgM",
+    "IgG in both patients",
+    "IgM in both",
+    "IgM, then IgG"
+   ],
+   "a": 0,
+   "e": "Correct: A. Warm AIHA binds at 37°C with IgG and is linked to CLL. Cold AIHA binds at 4 to 30°C with IgM, fixes complement and follows Mycoplasma.\nB: Cold AIHA after Mycoplasma is IgM.\nC: Warm AIHA in CLL is IgG.\nD: This reverses the pairs.\nRed herring: Both have a positive DAT, which tempts you to give them the same antibody.\nCore concept: Warm AIHA (70%): IgG, 37°C, no complement, LPD, SLE, drugs. Cold AIHA (30%): IgM, 4-30°C, complement, Mycoplasma, mono.\nWhat to know: About 15% of CLL patients have autoantibodies against RBCs.",
+   "l": [
+    "W9 6.1",
+    "W9 6.3"
+   ]
+  },
+  {
+   "c": "Week 10",
+   "p": "Chloe, 16, has had heavy periods since menarche, lasting 8 days and soaking pads every hour. She bruises easily and had bleeding for a day after a tooth extraction. Her father has frequent nosebleeds.\n\nShe takes ibuprofen for cramps. Her brother is healthy. She plays soccer and blames bruises on that.\n\nVitals: HR 96, BP 104/64.\nExam: Pale. Scattered bruises. No joint swelling.\n\nHb: 102 g/L (115-160)\nPlatelets: 238 x 10^9/L (150-450)\nINR: 1.0\naPTT: mildly prolonged\nvWF antigen: low\nvWF activity: low, in proportion to antigen\nFactor VIII: mildly low\n\nWhat is the most likely diagnosis?",
+   "o": [
+    "Von Willebrand disease type 2",
+    "Glanzmann thrombasthenia",
+    "Immune thrombocytopenic purpura (ITP)",
+    "Hemophilia A",
+    "Von Willebrand disease type 1"
+   ],
+   "a": 4,
+   "e": "Correct: E. Mucosal bleeding in a female, a father with nosebleeds (autosomal), and a proportional fall in vWF antigen and activity fit type 1 vWD, the most common form.\nA: Type 2 is a qualitative defect, with activity under 70% of antigen. Hers fall in proportion.\nB: Glanzmann thrombasthenia is a platelet aggregation disorder with normal vWF.\nC: Her platelet count is normal.\nD: Hemophilia A is X-linked, mainly affects males and causes joint and muscle bleeds.\nRed herring: Ibuprofen and soccer both offer an innocent reason for bleeding. The proportional vWF result settles it.\nCore concept: vWF sticks platelets to collagen and carries FVIII. Type 1 = partial quantitative loss with antigen and activity falling together. Type 2 = qualitative, activity under 70% of antigen. Type 3 = absent.\nWhat to know: vWD and platelet disorders cause mucosal bleeding. Hemophilia causes joint and muscle bleeds.",
+   "l": [
+    "W10 11.1",
+    "W10 4.1"
+   ]
+  },
+  {
+   "c": "Week 10",
+   "p": "Gerald, 58, has a routine blood test before knee surgery. He feels well and has no bleeding, bruising or nosebleeds. He had his wisdom teeth out at 20 without trouble.\n\nHe takes ASA 81 mg daily and drinks 2 beers a night. His brother has ITP.\n\nVitals: normal.\nExam: No petechiae, no bruises, no enlarged spleen.\n\nCBC (lavender top tube):\nHb: 148 g/L (135-170)\nWBC: 6.4 x 10^9/L (4-10)\nPlatelets: 42 x 10^9/L (150-450)\nFilm: large platelet clumps\nRepeat count in a citrate tube: 236 x 10^9/L\n\nWhat is the most likely diagnosis?",
+   "o": [
+    "Heparin-induced thrombocytopenia",
+    "Alcohol-related bone marrow suppression",
+    "Immune thrombocytopenia",
+    "Splenic sequestration",
+    "EDTA-dependent pseudothrombocytopenia"
+   ],
+   "a": 4,
+   "e": "Correct: E. Antibodies bind platelets in EDTA (lavender top) and clump them, so the counter misses them. The clumps on film and a normal count in citrate confirm it.\nA: He has had no heparin.\nB: Alcohol suppression would stay low in any tube.\nC: ITP would stay low in citrate and would not show clumps. His brother's ITP is a distractor.\nD: He has no enlarged spleen.\nRed herring: His brother's ITP, his ASA and his alcohol all point to real thrombocytopenia. No bleeding and a normal citrate count make it an artifact.\nCore concept: Before working up low platelets, check the film. Platelet clumps in an EDTA tube with no bleeding point to pseudothrombocytopenia.\nWhat to know: Thrombocytopenia DDx: decreased production, increased destruction, sequestration, and dilution or artifact.",
+   "l": [
+    "W10 3.1",
+    "W10 3.3"
+   ]
+  },
+  {
+   "c": "Week 10",
+   "p": "Mia, 5, has 1 day of tiny red spots on her legs and a nosebleed. Two weeks ago she had a cold with a runny nose. She is playful and eating well.\n\nShe has no diarrhea. She takes no drugs. Her grandmother had leukemia. Her parents worry because she has bruises on her shins.\n\nVitals: T 36.8°C, HR 96, BP 98/60.\nExam: Petechiae on legs, bruises on shins. No lymph nodes, no enlarged liver or spleen.\n\nHb: 124 g/L\nWBC: 7.2 x 10^9/L (4-10), normal differential\nPlatelets: 8 x 10^9/L (150-450)\nINR and aPTT: normal\nFilm: few large platelets, no blasts, no schistocytes\nCreatinine: normal\n\nWhat is the most likely diagnosis?",
+   "o": [
+    "Thrombotic thrombocytopenic purpura",
+    "Immune thrombocytopenia",
+    "Disseminated intravascular coagulation",
+    "Acute lymphoblastic leukemia",
+    "Hemolytic uremic syndrome"
+   ],
+   "a": 1,
+   "e": "Correct: B. A well child with isolated severe thrombocytopenia after a viral illness, normal other cell lines and no schistocytes fits ITP. Half of ITP is in children and resolves within 6 months.\nA: TTP shows schistocytes, hemolysis and a severely ill patient.\nC: DIC would prolong the INR and aPTT.\nD: Leukemia would show blasts or other low counts, like bone marrow failure. Her grandmother's leukemia is a distractor.\nE: HUS follows diarrhea with kidney injury and schistocytes.\nRed herring: Her grandmother's leukemia and the shin bruises tempt you toward ALL. Normal WBC, Hb and film without blasts rule it out.\nCore concept: ITP is a diagnosis of exclusion: platelets under 100 with other cell lines normal. In children it often follows a viral infection and resolves within 6 months.\nWhat to know: Treat ITP with steroids or IVIg when needed. ITP with emergency bleeding is an indication for platelets.",
+   "l": [
+    "W10 3.4"
+   ]
+  },
+  {
+   "c": "Week 10",
+   "p": "Arthur, 69, is in the ICU with septic shock from a perforated bowel. On day 2 he oozes blood from his IV sites and his urinary catheter. His fingers are cool and mottled.\n\nHe was on a heparin flush for his central line. He takes warfarin at home for atrial fibrillation, held since admission. His last INR before admission was 2.3.\n\nVitals: T 39.0°C, HR 122, BP 84/50 on vasopressors.\nExam: Oozing from line sites. Petechiae on the trunk.\n\nPlatelets: 48 x 10^9/L (150-450)\nINR: 2.6\naPTT: prolonged\nFibrinogen: 0.8 g/L\nD-dimer: markedly high\nFilm: schistocytes\n\nWhat is the most likely diagnosis?",
+   "o": [
+    "Thrombotic thrombocytopenic purpura",
+    "Disseminated intravascular coagulation",
+    "Heparin-induced thrombocytopenia from flushes",
+    "Immune thrombocytopenia",
+    "Warfarin effect alone"
+   ],
+   "a": 1,
+   "e": "Correct: B. Sepsis triggers overactivation of coagulation that consumes clotting factors and platelets. Low platelets, fibrinogen under 1 g/L, high INR and D-dimer, and bleeding fit DIC.\nA: TTP comes from low ADAMTS-13 and ultra-large vWF multimers, not consumption of clotting factors.\nC: HIT causes thrombosis without bleeding and starts 5 to 10 days after heparin. He is bleeding on day 2.\nD: ITP leaves coagulation tests normal.\nE: Warfarin raises the INR only. It does not lower platelets or fibrinogen.\nRed herring: The heparin flush points to HIT, and home warfarin explains a high INR. Low fibrinogen, high D-dimer and bleeding from every site point to DIC.\nCore concept: DIC = uncontrolled clotting that uses up factors and platelets. Labs: platelets under 100, high D-dimer, fibrinogen under 1 g/L, high INR. Treat the underlying cause.\nWhat to know: DIC causes: sepsis, solid tumours, acute leukemia (especially APL), trauma, obstetric complications.",
+   "l": [
+    "W10 3.4",
+    "W10 4.2.3"
+   ]
+  },
+  {
+   "c": "Week 10",
+   "p": "Jun, 45, has calf pain 5 days after a long flight. His leg looks normal and his Wells score is low. A friend had a DVT last year. The ED sends a D-dimer, which comes back negative.\n\nWhat does the negative D-dimer mean here?",
+   "o": [
+    "It helps rule out VTE",
+    "It is not useful, since D-dimer is nonspecific",
+    "It requires an ultrasound to confirm a DVT",
+    "It confirms a DVT is present"
+   ],
+   "a": 0,
+   "e": "Correct: A. A negative D-dimer is used to rule out VTE, especially when pretest probability is low.\nB: An elevated D-dimer is nonspecific. A negative one is useful for ruling out.\nC: With low probability and a negative D-dimer, VTE is ruled out without imaging.\nD: A negative test does not confirm disease.\nRed herring: His friend's DVT and the long flight raise worry. A low Wells score with a negative D-dimer still rules it out.\nCore concept: D-dimer comes from plasmin breaking down cross-linked fibrin. Negative rules out VTE. Elevated is nonspecific (surgery, inflammation, pregnancy, cancer).\nWhat to know: Virchow's triad: stasis, injury, hypercoagulability.",
+   "l": [
+    "W10 6.3"
+   ]
+  },
+  {
+   "c": "Week 10",
+   "p": "Rosa, 66, has a hip replacement. She has active breast cancer and had a DVT 3 years ago. She walks with a walker on day 2. Her neighbour stopped her blood thinner after a week following the same surgery.\n\nHow long should her VTE prophylaxis continue?",
+   "o": [
+    "Until she walks with a walker",
+    "Only while she is in hospital",
+    "4 to 6 weeks",
+    "7 to 10 days"
+   ],
+   "a": 2,
+   "e": "Correct: C. Prophylaxis lasts at least 7 to 10 days after surgery, or 4 to 6 weeks with cancer or a past VTE. She has both.\nA: Walking with a walker is not full ambulation, and her risk factors extend the course.\nB: Prophylaxis continues after discharge as long as risk remains.\nD: 7 to 10 days is the minimum for patients without cancer or past VTE, like her neighbour.\nRed herring: Her neighbour's 1 week course is the standard minimum. It does not apply to someone with cancer and a past VTE.\nCore concept: VTE prophylaxis continues while the patient is not ambulatory: minimum 7-10 days after surgery, or 4-6 weeks with cancer or past VTE. Hip fracture and joint replacement carry the highest risk.\nWhat to know: 30% of VTE occurs in cancer patients.",
+   "l": [
+    "W10 6.2",
+    "W10 8.2"
+   ]
+  },
+  {
+   "c": "Week 11",
+   "p": "Daniel, 52, has 3 months of fatigue, night sweats and a heavy feeling under his left ribs. He gets full after a few bites. He lost 5 kg.\n\nHe had a bad flu 2 months ago. He smokes. His mother had polycythemia vera. He takes no medications.\n\nVitals: T 37.3°C, HR 88, BP 130/80.\nExam: Spleen palpable 10 cm below the ribs. No lymph nodes.\n\nWBC: 142 x 10^9/L (4-10)\nDifferential: neutrophils and myelocytes in two peaks, basophilia, eosinophilia\nBlasts: 2%\nHb: 118 g/L (135-170)\nPlatelets: 520 x 10^9/L (150-450)\nFISH: t(9;22) BCR-ABL positive\n\nWhat is the best first treatment?",
+   "o": [
+    "Imatinib, a tyrosine kinase inhibitor",
+    "Hydroxyurea with phlebotomy",
+    "Ibrutinib, a Bruton kinase inhibitor",
+    "ATRA with arsenic trioxide",
+    "Rituximab, an anti-CD20 monoclonal antibody"
+   ],
+   "a": 0,
+   "e": "Correct: A. A markedly high WBC with myelocytes and neutrophils in two peaks, basophilia, splenomegaly and t(9;22) BCR-ABL is chronic phase CML. Imatinib targets BCR-ABL.\nB: Hydroxyurea with phlebotomy treats high-risk PV. His mother's PV is a distractor.\nC: Ibrutinib treats CLL.\nD: ATRA and arsenic treat APL, which has t(15;17).\nE: Rituximab targets CD20 on B cell lymphomas and CLL.\nRed herring: His mother's PV and the recent flu both offer other reasons for a high count. The Philadelphia chromosome settles it.\nCore concept: CML: Philadelphia chromosome t(9;22) makes the BCR-ABL fusion, an always-on tyrosine kinase. Tyrosine kinase inhibitors such as imatinib are targeted therapy.\nWhat to know: CML phases: chronic (often asymptomatic), accelerated, blast crisis (acts like acute leukemia).",
+   "l": [
+    "W11 3.2",
+    "W11 8.5"
+   ]
+  },
+  {
+   "c": "Week 11",
+   "p": "Helen, 67, has itching after hot showers and headaches for 6 months. Her face looks red. She had a DVT in her leg 2 years ago. She has never smoked and does not live at altitude.\n\nShe takes a water pill for blood pressure. Her doctor first thought her high blood count came from dehydration.\n\nVitals: BP 148/86, HR 80.\nExam: Ruddy complexion. Spleen tip palpable.\n\nHb: 182 g/L (115-160)\nHct: 0.55\nWBC: 11.8 x 10^9/L (4-10)\nPlatelets: 480 x 10^9/L (150-450)\nEPO: low\nJAK2 V617F: positive\n\nWhat is the best management?",
+   "o": [
+    "Stop the water pill and recheck in 3 months",
+    "Hydroxyurea with or without phlebotomy",
+    "Phlebotomy alone",
+    "Watchful waiting",
+    "Imatinib"
+   ],
+   "a": 1,
+   "e": "Correct: B. Aquagenic itching, ruddy face, high Hb, low EPO and JAK2 fit polycythemia vera. Age 60 or more or prior thrombosis makes her high risk, so she needs cytoreduction with hydroxyurea.\nA: Her Hb is far above the PV cutoff with low EPO and JAK2, not dehydration.\nC: Phlebotomy alone is for low-risk PV. She is 67 and had a DVT.\nD: High-risk PV needs active treatment to prevent clots.\nE: Imatinib treats CML.\nRed herring: Her water pill suggests a relative rise from dehydration. Low EPO and JAK2 show a true clonal disorder.\nCore concept: PV risk: high risk (60 or more, or prior thrombosis) gets hydroxyurea with or without phlebotomy. Low risk gets phlebotomy.\nWhat to know: PV is JAK2 positive in 90-95%. Major criterion in women: Hb > 160 g/L, hct > 48%.",
+   "l": [
+    "W11 6.4",
+    "W11 3.3"
+   ]
+  },
+  {
+   "c": "Week 12",
+   "p": "A 40-year-old woman has a 3 cm rubbery neck node for 2 months. An earlier fine needle aspirate was non-diagnostic. The surgeon warns the next procedure needs an operating room and a bed. The patient asks for another needle test because it is quicker.\n\nWhy does the team prefer an excisional biopsy?",
+   "o": [
+    "It needs no surgeon and no operating room",
+    "It is always representative and shows architecture",
+    "It is the cheapest option",
+    "It works on any patient, whatever their clinical condition"
+   ],
+   "a": 1,
+   "e": "Correct: B. Excisional biopsy is always representative with no false negatives. It shows the architecture and gives tissue for every study.\nA: It needs a surgeon and an OR, as the surgeon warned.\nC: It is the expensive option.\nD: It is not possible in severely sick or compromised patients.\nRed herring: The patient's wish for a quicker needle test is tempting. A non-diagnostic aspirate already shows its limits.\nCore concept: Lymphoma diagnosis needs architecture. Excisional biopsy gives it with no false negatives, at the cost of surgery, an OR and expense.\nWhat to know: Excisional biopsy detects transformation and focal disease, and gives tissue for immunohistochemistry and flow cytometry.",
+   "l": [
+    "W12 4.4"
+   ]
+  },
+  {
+   "c": "Week 13",
+   "p": "The microbiology lab reviews four specimens that arrived overnight.\ni) A urine cup with no patient label\nii) A sputum container leaking into the bag\niii) A wound swab sent in the wrong transport medium\niv) A blood culture drawn 1 hour after the first antibiotic dose\n\nWhich specimens meet the lab's rejection criteria?",
+   "o": [
+    "ii) and iv) only",
+    "i) and ii) only",
+    "i), ii) and iii) only",
+    "All of the above",
+    "None of the above"
+   ],
+   "a": 2,
+   "e": "Correct: C. Unlabeled specimens, leakage from the container and an improper transport medium are rejection criteria. A culture drawn after antibiotics breaks a collection principle but is not a rejection criterion.\nA: Unlabeled and wrong-medium specimens are rejected. Specimen iv) is not.\nB: The wrong transport medium is also a rejection criterion.\nD: Specimen iv) is processed, although its yield falls.\nE: Three of the four meet the criteria.\nRed herring: Collecting before antibiotics is a key rule, so specimen iv) feels like it should be rejected. Poor timing lowers yield but is not on the rejection list.\nCore concept: Labs reject unlabeled or mislabeled specimens, too little volume, the wrong transport medium or swab, poor handling, the wrong site, and leaking containers.\nWhat to know: Collect from the site of infection, before antibiotics, in enough quantity, and deliver to the lab as soon as possible.",
+   "l": [
+    "W13 O26",
+    "W13 O27"
+   ]
+  },
+  {
+   "c": "Week 13",
+   "p": "A nurse draws blood cultures from a febrile patient. She disinfects the skin carefully, labels both bottles at the bedside and sends them within 30 minutes. A colleague suggests drawing from the central line instead, since it is easier.\n\nWhich factor matters most for a useful blood culture?",
+   "o": [
+    "The volume of blood collected",
+    "The time from draw to the lab",
+    "Drawing through the central line",
+    "Sending the catheter tip alone"
+   ],
+   "a": 0,
+   "e": "Correct: A. The volume of blood collected is the most critical factor in blood culture yield.\nB: Fast delivery helps, but volume matters most.\nC: Catheter-drawn cultures carry a higher risk of contamination.\nD: Catheter tips should not be sent without a venipuncture blood culture.\nRed herring: The careful skin prep and fast delivery are good practice. They are true but not the most critical factor.\nCore concept: Blood cultures: volume is most critical, disinfect the site, prefer venipuncture, and always send 2 sets.\nWhat to know: Do not submit catheter tips without a blood culture obtained by venipuncture.",
+   "l": [
+    "W13 O27",
+    "W13 O34"
+   ]
+  },
+  {
+   "c": "Week 13",
+   "p": "Grace, 34, has 2 days of burning on urination and frequency. She has no fever or flank pain. She is not pregnant. She took nitrofurantoin for a bladder infection last year and it worked well.\n\nHer urine culture grows E. coli. The report lists her antibiotic as \"I\" (intermediate). Her partner's sister, a pharmacist, tells her an intermediate result means the drug will fail.\n\nVitals: T 36.9°C, HR 80, BP 116/72.\nExam: Mild suprapubic tenderness.\n\nWhat does the intermediate category mean for her?",
+   "o": [
+    "The drug will fail at any dose or site",
+    "The lab must repeat the test before reporting",
+    "The drug still works where it concentrates, such as urine",
+    "The organism is a contaminant",
+    "The isolate is inhibited at usual doses at every body site"
+   ],
+   "a": 2,
+   "e": "Correct: C. Intermediate implies clinical efficacy in body sites where the drug is physiologically concentrated, or when a higher dose is used. Urine concentrates many drugs.\nA: That describes resistant, not intermediate.\nB: Intermediate is a final reported category.\nD: A pure E. coli growth with symptoms is not a contaminant.\nE: That describes susceptible.\nRed herring: The pharmacist's warning that intermediate means failure is wrong. Her last good response to nitrofurantoin is also a distractor, since the result is about this isolate.\nCore concept: S: inhibited at usual concentrations. I: MICs near attainable levels, works where the drug concentrates or at higher doses. R: not inhibited at usual concentrations.\nWhat to know: Breakpoints are MIC or zone diameter values that set S, I and R.",
+   "l": [
+    "W13 O36",
+    "W13 O35"
+   ]
+  },
+  {
+   "c": "Week 13",
+   "p": "Lily, 6 weeks old, is admitted with spells of coughing that end in a gasp and vomiting. Her older brother has had a cough for 3 weeks. Neither child is fully vaccinated. She has no rash.\n\nThe ward has a negative pressure room open. The resident suggests a fit-tested N95 to be safe. Lab PCR confirms Bordetella pertussis.\n\nVitals: T 37.4°C, HR 168, RR 48, O2 sat 94%.\nExam: Well between spells. Clear chest.\n\nWhich additional precautions are needed?",
+   "o": [
+    "Droplet: face mask and eye protection within 2 m",
+    "Contact: gloves and gown only",
+    "Droplet and contact with enhanced PPE",
+    "Routine practices only",
+    "Airborne: fit-tested N95 and a negative pressure room"
+   ],
+   "a": 0,
+   "e": "Correct: A. Pertussis spreads by large droplets propelled less than 2 m. Droplet precautions use a face mask and eye protection within 2 m of the patient.\nB: Contact precautions are for C. difficile, MRSA and gastroenteritis viruses.\nC: Enhanced PPE with an N95 is for COVID-19 with an aerosol-generating procedure.\nD: Pertussis needs additional precautions.\nE: Airborne precautions are for measles, varicella and TB.\nRed herring: The open negative pressure room and the resident's N95 suggestion pull toward airborne. Pertussis is droplet.\nCore concept: Droplet: meningitis, pertussis, rubella. Airborne: measles, varicella, TB. Contact: C. difficile, MRSA, CPE, gastroenteritis viruses.\nWhat to know: A droplet patient wears a procedure mask for transport.",
+   "l": [
+    "W13 5.1"
+   ]
+  },
+  {
+   "c": "Week 13",
+   "p": "A public health team tracks a new respiratory virus. Early in the outbreak each case infected about 3 people. After a vaccine campaign, each case now infects about 1 other person on average, and case counts stay flat for months.\n\nWhat does the current effective reproductive number show?",
+   "o": [
+    "Cases will rise exponentially",
+    "The disease is endemic",
+    "Everyone in the population is susceptible",
+    "The outbreak is about to end"
+   ],
+   "a": 1,
+   "e": "Correct: B. An effective reproductive number of 1 means the disease is endemic. Each case replaces itself.\nA: Cases rise when R is over 1, as early on.\nC: R0 assumes everyone is susceptible. The effective number counts immune people too.\nD: The outbreak ends when R is under 1.\nRed herring: The early figure of 3 is R0 when everyone was susceptible. It tempts you to predict growth.\nCore concept: R0 is secondary cases when all are susceptible. Effective R includes immune hosts: over 1 rises, 1 is endemic, under 1 declines.\nWhat to know: R0 above 1 means an outbreak continues, below 1 means it ends.",
+   "l": [
+    "W13 5.5"
+   ]
+  },
+  {
+   "c": "Week 13",
+   "p": "A child is exposed to chickenpox on day 0, feels unwell on day 14 and develops a rash on day 15. She was able to infect others from day 13. Her sister, infected by her, became infectious on day 27.\n\nWhich term describes the 14 days from exposure to first symptoms?",
+   "o": [
+    "Latent period of infectiousness",
+    "Period of communicability",
+    "Incubation period",
+    "Generation time"
+   ],
+   "a": 2,
+   "e": "Correct: C. Incubation period is the time from exposure to the first symptoms.\nA: This is not the term the notes use for exposure to symptoms.\nB: The period of communicability is when she is able to spread it, which started before symptoms.\nD: Generation time runs from the onset of infectiousness in the first case (day 13) to that in the second (day 27).\nRed herring: The day 13 and day 27 dates set up generation time. Infectiousness before symptoms sets up the period of communicability.\nCore concept: Incubation period: exposure to symptoms. Infectious period: when spread is possible, and it sometimes starts before symptoms. Generation time: infectiousness in case 1 to infectiousness in case 2.\nWhat to know: Each disease has its own incubation period.",
+   "l": [
+    "W13 O19"
+   ]
+  },
+  {
+   "c": "Week 13",
+   "p": "An influenza strain appears that combines gene segments from a bird virus and a human virus in a pig. Most people have no immunity to it, and it spreads across many countries within months. A virologist notes that slow point mutations also change seasonal strains each year.\n\nWhat process created the new strain?",
+   "o": [
+    "Antigenic drift, which risks a pandemic",
+    "Antigenic drift, which risks an epidemic",
+    "Antigenic shift, which risks a pandemic",
+    "Antigenic shift, which risks only local epidemics"
+   ],
+   "a": 2,
+   "e": "Correct: C. Antigenic shift is reassortment of genetic elements from two viruses into a new strain. It risks a pandemic.\nA: Drift is slow point mutation in one virus, not reassortment.\nB: Drift does risk epidemics, but it is the yearly process the virologist mentions, not this new strain.\nD: Shift is the process, but it risks a pandemic, not only local spread.\nRed herring: The virologist's comment about slow point mutations describes drift. It is true but explains seasonal change, not this strain.\nCore concept: Drift: slow point mutations in one virus, causes epidemics. Shift: two viruses reassort into a new strain, causes pandemics.\nWhat to know: Influenza A has 8 gene segments, which lets segments reassort.",
+   "l": [
+    "W13 O17"
+   ]
+  },
+  {
+   "c": "Week 14",
+   "p": "A physician diagnoses a reportable disease. She asks why she must notify public health when the patient is already treated and doing well.\ni) Reporting supports surveillance and gives risk factor information\nii) Reporting allows actions such as contact tracing\niii) Reporting triggers the legislative authority of medical officers of health\niv) Reporting fulfills Canada's duties under the International Health Regulations\n\nWhich statements are reasons for reporting?",
+   "o": [
+    "i), ii) and iii) only",
+    "i) and ii) only",
+    "ii) and iv) only",
+    "All of the above",
+    "None of the above"
+   ],
+   "a": 3,
+   "e": "Correct: D. Reporting is critical for surveillance, empowers public health action such as contact tracing, triggers the authority of medical officers of health and fulfills Canada's IHR duties.\nA: Statement iv), the International Health Regulations, is also a reason.\nB: Statements iii) and iv) are also reasons.\nC: Statements i) and iii) are also reasons.\nE: All four are listed reasons.\nRed herring: The patient is treated and well, which makes reporting look pointless. Reporting serves the population, not only the patient.\nCore concept: Reportable diseases are set by law. Clinicians, labs and institutions must report them to public health for surveillance and action.\nWhat to know: Outbreak steps start with verifying the outbreak and confirming the diagnosis.",
+   "l": [
+    "W13 5.3"
+   ]
+  },
+  {
+   "c": "Week 14",
+   "p": "A healthy 30-year-old with confirmed influenza asks about oseltamivir. He has normal kidney function. His roommate took it last year and says it \"kills the virus inside the cells\".\n\nWhich statement about oseltamivir is correct?",
+   "o": [
+    "It needs no dose change in kidney disease",
+    "It inhibits viral DNA polymerase",
+    "It blocks neuraminidase, so virus is not released",
+    "It shortens symptoms by about a week in healthy adults"
+   ],
+   "a": 2,
+   "e": "Correct: C. Neuraminidase inhibitors block the enzyme needed to release virus from infected cells and prevent viral aggregation.\nA: Oseltamivir needs a renal dose adjustment.\nB: DNA polymerase inhibition is how acyclovir and its relatives work.\nD: In otherwise healthy people it shortens symptoms by only about 1 day.\nRed herring: The roommate's claim that it kills virus inside cells is wrong. It stops release from the cell.\nCore concept: Oseltamivir (oral) and zanamivir (inhaled) inhibit neuraminidase. They reduce symptom duration by about 1 day in healthy people.\nWhat to know: Oseltamivir treatment: 75 mg po q12h for 5 days. Prophylaxis: 75 mg daily.",
+   "l": [
+    "W13 O46"
+   ]
+  },
+  {
+   "c": "Week 15",
+   "p": "Peter, 48, had a kidney transplant 3 months ago. He has 1 week of fever, fatigue and diarrhea. He takes tacrolimus and mycophenolate. He had cold sores as a teenager, treated with acyclovir.\n\nHis wife has shingles on her back. He has no rash.\n\nVitals: T 38.4°C, HR 102, BP 128/80.\nExam: Mild abdominal tenderness. No vesicles.\n\nWBC: 3.1 x 10^9/L (4-10)\nCreatinine: stable\nCMV PCR (blood): high viral load\nHSV and VZV PCR: negative\n\nWhich drug best treats his infection?",
+   "o": [
+    "Ganciclovir",
+    "Fluconazole",
+    "Acyclovir",
+    "Valacyclovir",
+    "Oseltamivir"
+   ],
+   "a": 0,
+   "e": "Correct: A. CMV in a transplant patient needs ganciclovir (IV) or valganciclovir (oral). Acyclovir and valacyclovir cover HSV and VZV but not CMV.\nB: Fluconazole is an antifungal.\nC: Acyclovir covers HSV-1, HSV-2 and VZV, not CMV.\nD: Valacyclovir has the same spectrum as acyclovir.\nE: Oseltamivir treats influenza.\nRed herring: His past cold sores and his wife's shingles point to HSV and VZV drugs. His PCR shows CMV.\nCore concept: Guanosine analogues inhibit viral DNA polymerase. Acyclovir and valacyclovir cover HSV and VZV. Ganciclovir and valganciclovir add CMV. Foscarnet is for drug-resistant viruses and CMV.\nWhat to know: All of these need renal dose adjustment. Ganciclovir lowers blood counts.",
+   "l": [
+    "W13 O48",
+    "W15 O9"
+   ]
+  },
+  {
+   "c": "Week 15",
+   "p": "A pharmacology lecturer explains why fungi are hard to treat. Fungi are eukaryotes, like human cells. She shows a drug that blocks a CYP450 enzyme so the fungus cannot make its version of cholesterol. A student guesses it targets the cell wall glucan.\n\nWhich class is she describing?",
+   "o": [
+    "Echinocandins, which inhibit 1-3 beta-D-glucan synthesis",
+    "Guanosine analogues such as acyclovir",
+    "Azoles, which inhibit lanosterol 14-alpha-demethylase",
+    "Polyenes such as amphotericin B"
+   ],
+   "a": 2,
+   "e": "Correct: C. Azoles inhibit the CYP450 enzyme lanosterol 14-alpha-demethylase, which blocks ergosterol, the fungal version of cholesterol.\nA: Echinocandins block glucan synthesis in the cell wall, the student's guess.\nB: Guanosine analogues are antivirals.\nD: Amphotericin B is a polyene, a different class from the CYP450 inhibitors.\nRed herring: The student's glucan guess describes echinocandins. The CYP450 enzyme and the cholesterol clue point to azoles.\nCore concept: Antifungals target what differs from humans: ergosterol synthesis (azoles), the glucan cell wall (echinocandins), and the membrane (polyenes).\nWhat to know: Echinocandins are IV only and reliably cover Candida.",
+   "l": [
+    "W13 O47"
+   ]
+  },
+  {
+   "c": "Week 15",
+   "p": "Three patients react to drugs.\nPatient 1 develops skin peeling and mouth sores 10 days after starting a new drug.\nPatient 2 develops fever, rash and joint pain a week after an injected drug.\nPatient 3 develops a low platelet count from drug-induced antibodies.\n\nWhich Gell and Coombs types fit each patient, in order?",
+   "o": [
+    "Type IV, Type III, Type II",
+    "Type IV, Type II, Type III",
+    "Type I (IgE), Type III, Type II",
+    "Type III, Type IV, Type II"
+   ],
+   "a": 0,
+   "e": "Correct: A. SJS-type skin and mucosal loss is Type IV (T cell). Serum sickness (fever, rash, joint pain) is Type III (immune complex). Drug-induced cytopenia is Type II (antibody against cells).\nB: This swaps Types II and III.\nC: Type I is immediate IgE, with urticaria and anaphylaxis within minutes. Patient 1 reacted after 10 days.\nD: This swaps Types III and IV.\nRed herring: Every patient has a drug trigger and a rash or blood change, so they look alike. The timing and mechanism separate them.\nCore concept: Type I: IgE, mast cells, immediate. Type II: antibody against cells (cytopenias). Type III: immune complexes (serum sickness). Type IV: T cells, delayed (SJS, TEN).\nWhat to know: Never rechallenge a patient after a severe Type II, III or IV reaction.",
+   "l": [
+    "W15 3.1"
+   ]
+  },
+  {
+   "c": "Week 14",
+   "p": "Samuel, 55, needs surgery for a broken ankle. His chart lists \"amoxicillin allergy\". Ten years ago, 9 days after starting amoxicillin, his skin blistered and peeled and he had mouth sores. He spent a week in a burn unit.\n\nThe surgeon wants to give cefazolin before surgery and suggests an oral amoxicillin challenge to \"clear the label\". A student notes that more than 90% of reported penicillin allergies are not true allergies.\n\nVitals: normal.\nExam: Swollen ankle. Healed skin.\n\nWhat is the best approach?",
+   "o": [
+    "Remove the label, since most labels are wrong",
+    "Give a graded oral amoxicillin challenge, 10% then 90%",
+    "Do a skin prick test to rule out allergy",
+    "Do not challenge, since this was a severe Type IV",
+    "Give a single full-dose amoxicillin challenge"
+   ],
+   "a": 3,
+   "e": "Correct: D. His reaction was SJS or TEN, a severe Type IV reaction. Never challenge a patient with a severe Type II, III or IV reaction.\nA: The 90% figure is for typical labels. His history shows a true severe reaction.\nB: Graded challenge is for low-risk histories, not SJS.\nC: Skin prick testing evaluates IgE-mediated (Type I) allergy. It does not assess Type IV.\nE: A full-dose challenge is even more dangerous.\nRed herring: The 90% statistic and the push to clear the label are true in general. They do not apply to a severe delayed reaction.\nCore concept: Most penicillin allergy labels are wrong, and skin testing has over 95% NPV for IgE allergy. Severe Type II-IV reactions are never challenged.\nWhat to know: Wrong allergy labels lead to broader antibiotics, C. difficile, MRSA and more surgical site infections.",
+   "l": [
+    "W14 O18",
+    "W13 O42"
+   ]
+  },
+  {
+   "c": "Week 15",
+   "p": "Three events follow vaccination at a school clinic.\nEvent 1: A boy faints 2 minutes after his shot.\nEvent 2: A girl breaks her wrist falling off a bike 3 weeks later.\nEvent 3: A boy gets an injection-site abscess from a contaminated vial.\n\nHow are the events classified, in order?",
+   "o": [
+    "Vaccine process, defective component, independent",
+    "Component allergy, independent, defective component",
+    "Vaccine process, independent, vaccine process",
+    "Independent, independent, defective component"
+   ],
+   "a": 2,
+   "e": "Correct: C. Syncope from anxiety is a vaccine process reaction. A fracture is a reaction independent of the vaccine. A contaminated vial is a vaccine process error.\nA: The fracture has nothing to do with the vaccine, and the abscess is a process error.\nB: Fainting is anxiety, not allergy. A contaminated vial is a process error, not a defective component.\nD: Fainting comes from the vaccine process.\nRed herring: All three fall within 6 weeks, so all count as AEFIs. Being an AEFI does not mean the vaccine caused it.\nCore concept: An AEFI is any unwanted health effect within 6 weeks of immunization, caused by the vaccine or not. Causes: component allergy, defective component, vaccine process (error or anxiety), or independent.\nWhat to know: Anaphylaxis after the Pfizer vaccine in a PEG-allergic patient is a component allergy.",
+   "l": [
+    "W15 O2",
+    "W15 O5"
+   ]
+  },
+  {
+   "c": "Week 15",
+   "p": "A pediatrician reviews her practice data. Some parents delay their child's vaccines by several months, and a few refuse them outright, though vaccines are offered free at every visit.\n\nWhich statement fits the notes on vaccine hesitancy?",
+   "o": [
+    "It occurs only when vaccine services are hard to reach",
+    "It means outright refusal of all vaccines",
+    "Most hesitant parents refuse every vaccine",
+    "It covers delay or refusal despite available services"
+   ],
+   "a": 3,
+   "e": "Correct: D. Vaccine hesitancy refers to delay in acceptance or refusal of vaccines despite available services. Most hesitant parents under-immunize, and about 3% refuse.\nA: Hesitancy happens despite available services.\nB: Delay also counts as hesitancy.\nC: Most hesitant parents under-immunize. Only about 3% are refusers.\nRed herring: The few refusing parents tempt you to equate hesitancy with refusal. Delay counts too.\nCore concept: Vaccine hesitancy is delay or refusal despite available services. Counsel with preparation: immunization history, barriers, trust issues, language, interpreter and handouts.\nWhat to know: COVID-19 hesitancy factors: distrust, fear of harm, feeling of no risk.",
+   "l": [
+    "W15 O6"
+   ]
+  },
+  {
+   "c": "Week 15",
+   "p": "Marcus, 38, is diagnosed with HIV after a routine blood test for a new job. He feels well. About 6 years ago he had a fever, sore throat and rash for a week that passed on its own.\n\nHe has no weight loss or infections. His brother says he cannot have HIV because he \"looks healthy\". He takes no medications.\n\nVitals: T 36.7°C, HR 72, BP 122/78.\nExam: Normal.\n\nCD4 count: 410 cells/uL\nHIV viral load: detectable\n\nWhich phase of HIV is he most likely in?",
+   "o": [
+    "Dormant virus with no replication",
+    "Clinical latency, with ongoing viral replication",
+    "AIDS",
+    "Cured infection after his first flu-like illness passed",
+    "Acute initial infection"
+   ],
+   "a": 1,
+   "e": "Correct: B. After the initial mild illness, HIV enters clinical latency, lasting about 8 years. Patients are asymptomatic, but the virus still replicates and destroys CD4 cells.\nA: The virus still replicates during latency.\nC: AIDS brings systemic symptoms, weight loss and opportunistic infections. He has none.\nD: HIV is not cured by the immune response.\nE: Acute infection causes mild symptoms about 1 month after exposure. His illness was 6 years ago.\nRed herring: His brother's 'looks healthy' comment suggests no disease. His past flu-like illness hints at acute infection. Both fit a latent phase with ongoing replication.\nCore concept: HIV course: mild acute illness about 1 month after exposure, then clinical latency of about 8 years with ongoing CD4 loss, then AIDS.\nWhat to know: HIV spreads by sexual secretions, blood and transplacental transfer.",
+   "l": [
+    "W15 1.2",
+    "W15 O9"
+   ]
+  },
+  {
+   "c": "Week 15",
+   "p": "Ethan, 19, a university student, is admitted with meningococcal meningitis. This is his second episode. He had Neisseria meningitidis bacteremia at 15. He has no history of pneumonia, skin abscesses or fungal infections.\n\nHe is fully vaccinated. His dorm has had no other cases. His mother has lupus.\n\nVitals: T 39.4°C, HR 118, BP 100/62.\nExam: Neck stiffness. Petechial rash.\n\nWBC: 18 x 10^9/L\nCD4 count: normal\nImmunoglobulins: normal\nDHR assay: normal\n\nWhich immune defect is most likely?",
+   "o": [
+    "HIV infection",
+    "Antibody deficiency",
+    "Chronic granulomatous disease",
+    "Terminal complement (MAC) deficiency",
+    "Early complement deficiency with autoimmunity"
+   ],
+   "a": 3,
+   "e": "Correct: D. Recurrent systemic Neisseria infections point to terminal complement (MAC) deficiency. C9 deficiency is the most common.\nA: His CD4 count is normal.\nB: His immunoglobulins are normal.\nC: CGD shows an abnormal DHR assay and infections with S. aureus, fungi and abscesses.\nE: Early complement deficiency gives milder encapsulated infections and autoimmunity. His mother's lupus is a distractor.\nRed herring: The dorm setting makes this look like bad luck. His mother's lupus points to early complement deficiency. Recurrent Neisseria with normal tests points to MAC.\nCore concept: Complement disorders: early deficiencies give mild encapsulated infections and autoimmunity. Terminal (MAC) deficiencies give recurrent systemic Neisseria.\nWhat to know: Phagocytic disorders are the most common innate immunodeficiency. CGD is tested with the DHR assay.",
+   "l": [
+    "W15 1.3",
+    "W15 1.1"
+   ]
+  },
+  {
+   "c": "Week 13",
+   "p": "Olivia, 24, has fever, sore throat and joint pain. Paired blood samples are tested for antibody to a virus. The first sample was drawn at symptom onset and the second 3 weeks later.\n\nShe had a vaccine against this virus as a child. Her roommate had the same illness last month.\n\nVitals: T 38.2°C, HR 96.\nExam: Mild joint swelling.\n\nAcute IgG titre: 1:16\nConvalescent IgG titre: 1:256\n\nWhat does this result show?",
+   "o": [
+    "Past immunity only, since IgG is present",
+    "No infection, since IgM was not tested",
+    "Acute or recent infection, shown by the rise",
+    "A non-specific reaction",
+    "A vaccine response with no current infection present"
+   ],
+   "a": 2,
+   "e": "Correct: C. IgG needs paired acute and convalescent sera. A fourfold or greater rise in titre (here 16-fold) shows acute or recent infection.\nA: A stable IgG means immunity. A large rise means new infection.\nB: Paired IgG is enough to diagnose acute infection.\nD: A fourfold rise is the interpretive standard, not a non-specific result.\nE: A childhood vaccine gives stable IgG, not a 16-fold rise now.\nRed herring: Her childhood vaccine tempts you to read the IgG as immunity. The rise between samples is what matters.\nCore concept: Serology measures the host antibody response. IgM: one acute sample. IgG: acute and convalescent samples 2-6 weeks apart, looking for a fourfold rise.\nWhat to know: Cross-reacting antibodies confuse serology.",
+   "l": [
+    "W13 O37",
+    "W13 O30"
+   ]
+  },
+  {
+   "c": "Week 13",
+   "p": "A lab runs a multiplex PCR on a patient's CSF. The panel detects common viral and bacterial causes of meningitis. The result is negative, but the patient's illness is from an unusual organism not on the panel. The clinician asks for the antibiotic susceptibility of the organism.\n\nWhich PCR limitation does this show?",
+   "o": [
+    "It finds only targeted organisms and yields no isolate",
+    "It cannot detect organisms that are nonviable",
+    "It cannot quantify the organism burden",
+    "It works only for organisms that grow well in routine culture"
+   ],
+   "a": 0,
+   "e": "Correct: A. PCR detects only organisms its primers target. No cultured organism is available for further study such as susceptibility testing.\nB: Detecting nonviable organisms is an advantage of PCR.\nC: Quantifying the infectious burden is an advantage.\nD: PCR is useful for organisms that cannot be grown.\nRed herring: The panel's broad coverage of common causes makes a negative result look reassuring. It cannot find what it does not target.\nCore concept: PCR advantages: detects nonviable, unculturable, slow-growing or unknown organisms and gives a load. Disadvantages: only primer-targeted organisms, no isolate for susceptibility, false negatives.\nWhat to know: For suspected meningitis, also collect blood cultures and 3-4 tubes of CSF for culture and molecular testing.",
+   "l": [
+    "W13 O38",
+    "W13 O31"
+   ]
+  },
+  {
+   "c": "Week 14",
+   "p": "Nadia, 32, has Crohn disease that is not controlled on her current medicine. Her gastroenterologist plans to start a strong immunosuppressive drug. A recent bowel biopsy showed granulomas.\n\nShe moved to Canada from a country with high TB rates 4 years ago. She has no cough or night sweats. Her sister has sarcoidosis.\n\nVitals: T 36.8°C, HR 76.\nExam: Mild abdominal tenderness.\n\nWhat should happen before she starts the immunosuppressive drug?",
+   "o": [
+    "Start the drug, since Crohn disease explains the granulomas",
+    "Make sure she does not have TB",
+    "No further steps, since she has no cough",
+    "Start steroids first to test her response",
+    "Biopsy her lymph nodes for sarcoidosis"
+   ],
+   "a": 1,
+   "e": "Correct: B. Granulomas have many causes, including TB. Before starting immunosuppression for a non-infectious condition, make sure the patient does not have TB.\nA: Crohn disease is a cause of granulomas, but TB must be excluded first.\nC: TB does not always cause symptoms.\nD: Steroids are also immunosuppressive.\nE: Her sister's sarcoidosis does not change the need to exclude TB.\nRed herring: Crohn disease and her sister's sarcoidosis both explain granulomas. Her TB exposure risk and the planned immunosuppression make TB the step to check.\nCore concept: Granuloma causes: mycobacterial (TB), fungal, bacterial (cat scratch), sarcoidosis, vasculitis, Crohn disease, foreign body, malignancy. Rule out TB before immunosuppression.\nWhat to know: A granuloma is a cluster of macrophages surrounded by T lymphocytes, often trying to contain something hard to clear.",
+   "l": [
+    "W14 6.3"
+   ]
   }
  ],
  "objectives": {
+  "W1 12.3": "Outline the differences between clinical and population preventive approaches",
+  "W1 14.1": "Describe models of ethical reasoning",
   "W1 14.2": "Describe the relation between facts and values in ethical inquiry",
   "W1 14.6": "Describe theoretical approaches to ethics (e.g. utilitarianism, deontology, principlism)",
+  "W1 16.1": "Define culture, cultural competence, cultural safety and cultural humility",
+  "W1 5.1": "Describe the concepts of the Patient Centered Clinical Method and how they apply to clinical reasoning",
+  "W2 10.2": "Formulate the advantages and disadvantages of an intention-to-treat analysis",
   "W2 10.4": "Describe the different sources of bias in clinical trials",
   "W2 10.5": "Outline the designs of cohort and case-control studies",
   "W2 2.7": "Predict the movement of fluids across the cell membrane in given scenarios",
   "W2 3.1": "List factors that affect the chemical composition and distribution of different body fluids relate it with diseases processes",
+  "W2 4.4": "Describe the sequence of events from the nerves to the neuromuscular junction during transmission of an action potential",
+  "W2 4.6": "Given clinical scenarios, relate clinical findings with the basic physiology of the NMJ, motor neurons and muscle fibers",
+  "W2 5.4": "Describe cell junctions and explain the importance of cell junctions in cell function",
+  "W2 5.7": "Describe the structure and functions of osteoblast, osteocytes, and osteoclasts",
   "W2 6.1": "Identify the common types of epithelium and their specific histologic features",
+  "W2 7.2": "Comprehend how disease can occur if cell junctions are defective",
   "W2 8.4": "For each body system, describe the overall function of the system and the general function of each organ and associated structure that functions within the system",
+  "W3 1.4": "Define basic genetic principles such as penetrance, imprinting, anticipation and expressivity",
+  "W3 1.5": "Recognize the features and terminology associated with autosomal dominant, autosomal recessive and X-linked disorders",
   "W3 11.1.3": "A toddler (12 - 24 months)",
   "W3 2.5": "To review the indications, risks, and benefits of available noninvasive prenatal screening and invasive diagnostic modalities",
   "W3 2.6": "Given a case scenario, choose the appropriate prenatal screening or diagnostic tests for further investigation of the pregnancy",
+  "W3 4.4": "Interpret the possible mode(s) of inheritance of a given trait in the family",
   "W3 5.4": "Identify physical features which are suggestive of congenital anomalies",
   "W3 6.1.1": "Developmental trajectory including current milestones",
+  "W3 6.5": "List different attachment styles between an infant and their primary caregiver",
+  "W3 6.6": "Describe the role of attachment styles on the infant’s social development",
   "W3 8.3": "Compare and contrast numerical and structural chromosomal anomalies",
+  "W3 8.4": "Describe the difference between Robertsonian and reciprocal translocation",
   "W3 9.1": "Have an approach to diagnosis of genetic disorders",
+  "W3 9.3": "Be able to interpret the results of genetic testing",
+  "W4 11.1": "Summarize the basics of vaccination and vaccine immunology",
   "W4 11.3": "Describe the different types of vaccines (live, subunit, mRNA)",
   "W4 11.5": "Differentiate between innate and adaptive immune mechanism",
+  "W4 5.1": "Assess behaviour by eliciting and interpreting clinical findings related to: a. Behavioural trajectory including current developmental milestones and skills b. Risk factors for developmental delay or mental health problems c. Family history d. Medical history e. Social history f. Physical examination",
+  "W4 7.2": "Describe the role of functional impairment in the diagnosis of psychiatric conditions such as ADHD",
   "W4 8.2": "Review developmental milestones and red flags",
+  "W5 3.2": "Build an approach to evaluating patients for depression, anxiety and alcohol and substance use using published mental health screening templates",
+  "W5 7.1": "Define screening lab test performance parameters (e.g. accuracy, precision, predictive value, sensitivity, specificity)",
+  "W5 7.2.1": "Describe how reference intervals are determined taking into account age, gender and population-based parameters",
+  "W5 7.2.5": "Determine if reference intervals are appropriate",
+  "W5 8.1": "Build a screening plan for an adult in the age groups (20-55 years)",
+  "W5 9.12": "Contrast regeneration and repair",
   "W5 9.2": "Explain the basic mechanisms of neuronal and endocrine regulation of cardiovascular and renal systems",
   "W5 9.3": "Explain the basic mechanisms of body fluid & blood pressure regulation",
   "W5 9.7": "Describe the general organization and pathways of the somatic and autonomic nervous system",
+  "W5 9.9": "Identify the appropriate adaptive response to cellular stress / injury",
+  "W6 5.5": "Use a framework for breaking bad news and disclosing a diagnosis of cancer",
   "W6 6.2": "Demonstrate a basic understanding of treatment approaches for cancer patients and intent (curative, adjuvant, neoadjuvant and palliative)",
   "W6 6.4": "Explain how cancer staging and molecular pathology can be used to inform prognosis and treatment",
+  "W6 7.11": "Use knowledge of cancer screening programs in Canada to prepare cancer screening plans for adults with diverse risk profiles",
+  "W6 7.4": "Describe the basic steps of carcinogenesis from premalignant cell to invasive cancer",
+  "W6 7.7": "Match important viral/microbial carcinogens with their corresponding cancers",
+  "W6 7.9": "Define oncogene, proto-oncogene and tumour suppressor gene",
+  "W7 6.3": "Distinguish between upper motor neuron vs lower motor neuron signs",
+  "W7 6.4": "Develop an approach to localization of lesions in the nervous system",
+  "W7 7.1": "Differentiate normal changes in memory due to aging from those due to disease",
+  "W7 7.3": "Differentiate the diagnosis of mild cognitive impairment (minor neurocognitive disorder) from dementia (major neurocognitive disorder) using the DSMV criteria",
+  "W7 8.1": "Differentiate between delirium, mild cognitive impairment and dementia",
+  "W7 8.3": "Apply the 4-AT to screen for delirium",
   "W7 9.2": "Identify frailty using a frailty screening tool",
   "W7 9.3": "Determine the severity of frailty, and conduct an assessment of function",
   "W7 9.6": "Discuss how diseases can present in an atypical way in frail older adults",
+  "W8 O29": "Define half-life of a drug, therapeutic range, steady state concentration and loading/maintenance dose",
+  "W8 O32": "Explain the effects of pharmacokinetics on drug dose regimen",
   "W8 O35": "Explain the human genetic variation in the context of variable drug response",
   "W8 O36": "Provide examples of how human genetic variation(s) can affect the efficacy and safety of drugs",
   "W8 O37": "Compare the pharmacokinetics and pharmacodynamics changes across the lifespan",
   "W8 O39": "Identify factors that affect therapeutics in different populations",
   "W8 O4": "Compare and contrast the actions of an agonist (full, partial and inverse) and antagonist (competitive and noncompetitive)",
+  "W8 O43": "Differentiate between Type A and Type B adverse drug reactions and provide clinical examples of each.",
   "W8 O6": "Describe potency and efficacy of drugs",
   "W9 1.2": "List the high-risk groups for developing iron deficiency.",
   "W9 1.4": "Using laboratory investigations differentiate iron deficiency anemia and other diseases associated with microcytic anemia.",
+  "W9 10.2": "List the signs and symptoms associated with myelodysplastic syndromes (MDS).",
+  "W9 10.3": "List the other diseases that may mimic MDS [differential diagnoses] clinically.",
   "W9 13.2": "Describe the foundational methods of quality improvement.",
   "W9 13.3": "List practical tools available to improve patient care, processes and outcomes.",
   "W9 2.1": "List and interpret critical clinical findings of a patient with hemoglobinopathy.",
+  "W9 4.4": "Differentiate diseases associated with macrocytic anemia by selecting appropriate tests and interpreting results of investigations.",
+  "W9 6.1": "Explain the pathophysiology of the major causes of hemolytic anemia.",
+  "W9 6.3": "Differentiate diseases associated with hemolytic anemia by selecting appropriate tests and interpreting results of investigations.",
+  "W9 6.4": "Compare and contrast peripheral blood smear findings in different subtypes of hemolytic anemias.",
+  "W9 7.5": "Describe laboratory changes related to vitamin B12 and folate deficiencies.",
+  "W10 11.1": "List possible genetic disorders of primary hemostasis.",
   "W10 2.1": "List the physiologic steps and key regulators of secondary hemostasis.",
+  "W10 3.1": "Define thrombocytopenia and list the most common causes of thrombocytopenia.",
+  "W10 3.3": "Formulate an initial laboratory workup of a patient presenting with thrombocytopenia",
   "W10 3.4": "Compare and contrast: Immune Thrombocytopenic Purpura (ITP), Thrombotic Thrombocytopenia Purpura/Hemolytic Uremic Syndrome (TTP/HUS), Disseminated Intravascular Coagulopathy (DIC), Heparin Induced Thrombocytopenia (HIT).",
   "W10 3.5": "Develop a management plan to treat thrombocytopenia.",
+  "W10 4.1": "List and interpret critical clinical findings, including results of an appropriate history and physical examination performed with a particular attention to differentiate between various disorders of hemostasis.",
   "W10 4.2": "List and interpret investigations relevant to diagnose coagulopathy.",
   "W10 4.2.2": "List coagulation factors analyzed by the laboratory investigation of INR and aPTT.",
   "W10 4.2.3": "Discuss the differential diagnoses in adults with isolated or combined abnormalities of INR, aPTT and Fibrinogen.",
+  "W10 6.2": "Describe ways to prevent venous thrombosis.",
+  "W10 6.3": "List and interpret the appropriate investigations indicated for diagnosis of deep vein thrombosis and pulmonary embolism.",
   "W10 7.1": "List and describe the mechanism of actions for the different anticoagulants available.",
   "W10 7.3": "Describe approach to managing bleeding complications including possible antidotes to various anticoagulant medications.",
+  "W10 8.2": "Choose appropriate thromboprophylaxis option.",
   "W10 8.3": "Recognize the special consideration including patient with renal impairment, pregnancy, post operative setting, in under- and over-weight populations",
   "W10 9.4": "List the indications for red cell, platelet and plasma transfusions.",
   "W10 9.5": "List the infectious and non-infectious risks of blood transfusions.",
   "W11 1.2": "Identify acute leukemias based on investigation.",
   "W11 1.3": "Identify possible complication of leukocytosis.",
   "W11 11.2": "Discuss factors influencing the sample size calculation.",
+  "W11 11.3": "Calculate relative risk reduction, absolute risk reduction and number- needed-to-treat.",
+  "W11 11.4": "List differences between trial designed to show “non-inferiority” versus “superiority”.",
   "W11 3.1": "Compare and contrast the four different leukemias according to cell lineage and natural history.",
   "W11 3.2": "List and interpret the clinical symptoms and laboratory findings in each of: chronic lymphocytic leukemia, chronic myeloid leukemia, acute lymphocytic leukemia and acute myeloid leukemia.",
+  "W11 3.3": "Explain principle of treatment options and patient management.",
   "W11 3.4": "Identify and manage tumour lysis syndrome.",
   "W11 3.5": "Identify and manage leukostasis.",
   "W11 4.1": "Identify the common presentations of leukemia in childhood.",
@@ -1277,24 +2409,43 @@
   "W12 12.2": "Explain the advantages and disadvantages of radiation.",
   "W12 4.2": "Correlate the histology and clinical behaviour of different types of non‐ Hodgkin lymphoma.",
   "W12 4.3": "Differentiate between grade and stage of disease.",
+  "W12 4.4": "Compare and contrast the three procedures used to get a sample of a lymph node for pathology diagnosis.",
   "W12 4.6": "Distinguish between the major subtypes of non-Hodgkin's lymphomas.",
   "W12 4.8": "Summarize the major differences between Hodgkin and non-Hodgkin lymphomas.",
   "W12 5.1": "Distinguish the clinical presentations of Hodgkin and non-Hodgkin lymphoma.",
   "W12 5.3": "Describe the Ann Arbor staging system",
   "W12 5.5": "Outline the basic principles of treatment of various lymphomas",
+  "W12 6.1": "List the differential diagnoses for mediastinal mass.",
   "W12 7.2": "Review the criteria and differences between monoclonal gammopathy of unknown significance, smoldering myeloma and multiple myeloma.",
   "W12 8.2": "Describe the clinical features of multiple myeloma.",
+  "W13 5.1": "Describe the mechanisms of transmission of infectious diseases (eg airborne, droplet/contact, vector, etc).",
+  "W13 5.3": "Define a reportable disease and provide examples.",
+  "W13 5.5": "Define important outbreak epidemiology terms: Incubation period, reproductive number, etc.",
   "W13 5.7": "Describe and provide examples of pre- and post- exposure prophylaxis",
+  "W13 O17": "Describe the importance Antigenic Shift and Drift",
+  "W13 O19": "Familiarize yourself with epidemiologic/natural history terminology: a. Incubation Period b. Period of Infectiousness c. Generation time",
   "W13 O21": "Outline the features and function of the Adaptive Immune System, including T-Cell function: CD4/CD8/etc and B-Cell Function - Antibodies.",
+  "W13 O26": "Understand the role of the microbiology lab within the healthcare system.",
+  "W13 O27": "Identify appropriate specimens to be collected for common suspected infections.",
   "W13 O28": "Explain the role of microscopy in the diagnosis of infections.",
+  "W13 O30": "Explain the principle of serologic testing and how it is utilized to diagnose infectious diseases.",
+  "W13 O31": "Explain the importance of molecular testing in the microbiology laboratory and understand their advantages and disadvantages.",
   "W13 O34": "Outline the guidelines used to determine if agents isolated from blood cultures are true pathogens or probable contaminants.",
+  "W13 O35": "Interpret a culture and susceptibility result, using the example of sputum culture and urine culture.",
+  "W13 O36": "Define the susceptible, intermediate, and resistant interpretive categories of antimicrobial susceptibility testing.",
+  "W13 O37": "Interpret a serology result, using the example of acute and convalescent serology.",
+  "W13 O38": "Interpret polymerase-chain reaction test and understand it’s diagnostic limitation.",
   "W13 O39": "Describe the basic principles of appropriate antibiotic selection and use.",
   "W13 O40": "Recognize the major antibiotic classes and describe their general mechanisms of action, spectrum, and important adverse effects.",
   "W13 O41": "Explain common mechanisms of antimicrobial resistance.",
   "W13 O42": "Apply basic antibiotic principles to common clinical scenarios.",
   "W13 O43": "Explain how appropriate antibiotic use and antimicrobial stewardship help protect both individual patients and the broader community.",
+  "W13 O46": "Explain the general mechanisms of action and important adverse effects of commonly used antifungal and antiviral agents.",
+  "W13 O47": "Relate basic fungal and viral biology to the mechanisms and targets of antifungal and antiviral therapy.",
+  "W13 O48": "Apply basic principles of antifungal and antiviral therapy to common clinical cases.",
   "W14 1.2": "Explain the criteria used to recognize and grade the severity of sepsis.",
   "W14 1.3": "Explain the basic principles of management for patients with suspected sepsis.",
+  "W14 6.3": "Create a differential diagnosis for a patient whose pathology report shows granulomas.",
   "W14 O11": "Distinguish broad categories of rash",
   "W14 O12": "Recognize rash red flag features that require urgent evaluation",
   "W14 O14": "Recognize common SSTIs, including cellulitis, erysipelas, abscess, and necrotizing soft tissue infection, and identify their common causative pathogens.",
@@ -1304,8 +2455,12 @@
   "W15 1.1": "Identify presenting symptoms which alert a clinician to immunodeficiency.",
   "W15 1.2": "Review common causes of primary and secondary immunodeficiency.",
   "W15 1.3": "Differentiate (broadly speaking) between common causes of innate, T-cell and B-cell mediated immune dysfunction) - Help to reenforce basic immunology.",
+  "W15 3.1": "Describe the immunological aspects of a patient with Allergy.",
   "W15 3.2": "Describe the clinical aspects of a patient with Atopy / Allergy.",
+  "W15 O2": "Differentiate expected post-vaccination reactions from potentially serious AEFIs and other clinical conditions.",
   "W15 O4": "Recognize and initiate appropriate management of urgent vaccine- related adverse events, particularly anaphylaxis.",
+  "W15 O5": "Identify when an AEFI requires further investigation, documentation, and public-health reporting.",
+  "W15 O6": "Describe factors contributing to Vaccine hesitancy",
   "W15 O9": "Relate common types of immune compromise to the infections and pathogens they predispose to."
  }
 }

@@ -205,7 +205,7 @@ ITEMS = [
   None,
   None,
   "test",
-  "73 questions across all 15 weeks, weighted to hematology, in summative style with All and None of the above items."
+  "140 questions across all 15 weeks, weighted to hematology and Block 4, in summative style with All and None of the above items."
  ],
  [
   3,
