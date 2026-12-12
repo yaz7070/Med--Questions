@@ -32,6 +32,17 @@ h1,h2,h3,p{margin:0}
 button{font:inherit;color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:26px max(16px,env(safe-area-inset-right)) 64px max(16px,env(safe-area-inset-left));display:flex;flex-direction:column;gap:20px}
 .wrap.narrow{max-width:820px}
+.qgrid{display:flex;flex-direction:column;gap:18px}
+.qstem,.qside{display:flex;flex-direction:column;gap:18px;min-width:0}
+.keys{display:none;font-size:12.5px;color:var(--faint);line-height:1.9}
+.keys kbd{font:inherit;font-weight:700;font-size:12px;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 5px;background:var(--paper);color:var(--muted)}
+@media (hover:hover) and (pointer:fine){.keys{display:block}}
+@media (min-width:1100px){
+  .wrap.ses{max-width:1440px}
+  .qgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+  .qstem{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}
+  .qstem .stem{max-width:none}
+}
 .context{color:var(--faint);font-size:14px;font-weight:600}
 h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,4.6vw,40px);line-height:1.05;letter-spacing:-.025em}
 .lede{color:var(--muted);max-width:62ch;margin-top:6px}
@@ -195,6 +206,8 @@ h2.ph{font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:-
 .fb .alt{color:var(--muted)}
 .fb .take{border-left:3px solid var(--accent);padding:2px 0 2px 12px}
 .fb .take b{color:var(--accent)}
+.fb .core{background:var(--soft);border-radius:8px;padding:10px 14px;color:var(--ink);font-weight:600}
+.fb .core b{color:var(--accent)}
 .obj{font-size:13.5px;color:var(--faint);line-height:1.5}
 .obj b{color:var(--muted)}
 .xby{font-size:13px;color:var(--faint)}
@@ -484,9 +497,12 @@ function fmtLine(t){
   if((m=t.match(/^Correct:\s*([A-K](?:(?:, | and )[A-K])*)\.?\s*(.*)$/)) || (m=t.match(/^([A-K]) is correct\.?\s*(.*)$/)))
     return `<p class="why"><span class="lk ok ${m[1].length>1?"multi":""}">${m[1]}</span><span>${esc(m[2])}</span></p>`;
   if((m=t.match(/^([A-K]):\s*(.*)$/))) return `<p class="alt"><span class="lk">${m[1]}</span><span>${esc(m[2])}</span></p>`;
-  if((m=t.match(/^(Takeaway|High yield|High-yield|Key point|Clues|Red herring):\s*(.*)$/i))) return `<p class="take"><b>${esc(m[1])}.</b> ${esc(m[2])}</p>`;
+  if((m=t.match(/^Core concept:\s*(.*)$/i))) return `<p class="core"><b>Core concept.</b> ${esc(m[1])}</p>`;
+  if((m=t.match(/^(What to know|Takeaway|High yield|High-yield|Key point):\s*(.*)$/i))) return `<p class="take"><b>What to know.</b> ${esc(m[2])}</p>`;
+  if((m=t.match(/^(Clues|Red herring):\s*(.*)$/i))) return `<p class="take"><b>${esc(m[1])}.</b> ${esc(m[2])}</p>`;
   return `<p>${esc(t)}</p>`;
 }
+function coreFirst(e){ const ls=String(e||"").split("\n"), c=x=>/^Core concept:/i.test(x); return ls.filter(c).concat(ls.filter(x=>!c(x))); }
 function renderSes(){
   if(ses.results) return renderResults();
   const q = sq(), a = picked(q.id), done = a!==null, st = ses.strikes[q.id]||[], N = ses.ids.length, last = ses.cur===N-1;
@@ -506,18 +522,21 @@ function renderSes(){
     const ok=right(q,a);
     const objs=(q.l||[]).map(id=>`<div class="obj"><b>Objective ${esc(id)}</b> ${esc(D.objectives[id]||"")}</div>`).join("");
     const xby = (q.src==="elentra" && q.x==="nexus" ? `<p class="xby">Explanation written by Nexus</p>` : "") + (q.sa ? `<p class="xby">Short answer in Elentra. Options built from Elentra's key.</p>` : "");
-    fb = `<div class="fb" role="status"><div class="verdict ${ok?"ok":"bad"}">${ok?"Correct.":"Incorrect. The answer is "+keyOf(q).map(i=>L[i]).join(", ")+"."}</div>${q.e.split("\n").map(fmtLine).join("")}${imgs(q.eimg)}${objs}${xby}<div class="fbtools"><button class="btn ghost" id="redo">Reset and redo this question</button></div></div>`;
+    fb = `<div class="fb" role="status"><div class="verdict ${ok?"ok":"bad"}">${ok?"Correct.":"Incorrect. The answer is "+keyOf(q).map(i=>L[i]).join(", ")+"."}</div>${coreFirst(q.e).map(fmtLine).join("")}${imgs(q.eimg)}${objs}${xby}<div class="fbtools"><button class="btn ghost" id="redo">Reset and redo this question</button></div></div>`;
   }
   const srcTag = q.src==="elentra" ? `<span class="tag src el">${esc(q.set.label)}</span>` : `<span class="tag src">Nexus</span>`;
-  $("#app").className = "wrap narrow";
+  $("#app").className = "wrap narrow ses";
+  const nk = Math.min(q.o.length, 9), flagKey = q.o.length < 6;
+  const keys = `<div class="keys"><kbd>A</kbd>-<kbd>${L[nk-1]}</kbd> or <kbd>1</kbd>-<kbd>${nk}</kbd> answer &nbsp; <kbd>Enter</kbd> or <kbd>→</kbd> next &nbsp; <kbd>←</kbd> back${flagKey?` &nbsp; <kbd>F</kbd> flag`:""} &nbsp; <kbd>W</kbd> show week</div>`;
   $("#app").innerHTML = renderSesHead() + `<article class="card">
     <div class="chead"><span class="tags">${shown ? `<span class="tag">Week ${q.w} &middot; ${esc(q.c)}</span>` : `<button class="revbtn" id="reveal" title="Show the week and topic for this question (W key)">Show week</button>`}${srcTag}</span><span class="chead-r">${ankiButton(q)}<span class="qn">${ses.cur+1} of ${N}</span></span></div>
-    <p class="stem">${esc(q.p)}</p>${imgs(q.img)}
-    ${done?"":multi(q)?`<div class="hint">Select all that apply, then check your answer.</div>`:`<div class="hint">Tap ✕ to strike out an option. Letter keys pick an answer.</div>`}
+    <div class="qgrid"><div class="qstem"><p class="stem">${esc(q.p)}</p>${imgs(q.img)}</div>
+    <div class="qside">${done?"":multi(q)?`<div class="hint">Select all that apply, then check your answer.</div>`:`<div class="hint">Click an option to answer. Tap ✕ to strike one out.</div>`}
     <div class="opts">${opts}</div>${!done && multi(q) ? `<div><button class="btn" id="check" ${((ses.draft&&ses.draft[q.id])||[]).length?"":"disabled"}>Check answer</button></div>` : ""}
     <div class="offrow">${offButton(q)}</div>${fb}
     <div class="nav"><button class="btn ghost" id="prev" ${ses.cur===0?"disabled":""}>Previous</button>
     <button class="btn" id="next" ${done?"":"disabled"}>${last?"See results":"Next"}</button></div>
+    ${keys}</div></div>
   </article>`;
   wireHead();
   document.querySelectorAll(".opt").forEach(b=>{
@@ -548,6 +567,7 @@ function submit(q, pick){
   if(picked(q.id)!==null) return;
   ses.picks[q.id]=pick; if(!(q.id in ses.firstTry)) ses.firstTry[q.id]=right(q,pick); delete ses.strikes[q.id]; if(ses.draft) delete ses.draft[q.id];
   saveSes(); record(q,pick); renderSes();
+  const f=$(".fb"); if(f && matchMedia("(min-width:1100px)").matches) f.scrollIntoView({block:"nearest",behavior:"smooth"});
 }
 function strike(i){ const q=sq(), s=ses.strikes[q.id]=ses.strikes[q.id]||[], k=s.indexOf(i); if(k<0) s.push(i); else s.splice(k,1); saveSes(); renderSes(); }
 
@@ -609,11 +629,13 @@ function offToggle(q){
 /* ---------- keys ---------- */
 addEventListener("keydown", e=>{
   if(view!=="ses" || !ses || ses.results || e.metaKey || e.ctrlKey || e.altKey || /INPUT|TEXTAREA/.test(e.target.tagName)) return;
+  if(e.key==="Enter" && e.target.tagName==="BUTTON") return;
   const q=sq(), k=e.key.toUpperCase(), i=k.length===1 ? L.indexOf(k) : -1;
-  if(i>=0 && i<q.o.length){ choose(i); e.preventDefault(); }
+  if(k==="F" && q.o.length<6 && !e.shiftKey){ $("#anki").click(); e.preventDefault(); }
+  else if(i>=0 && i<q.o.length){ if(e.shiftKey && picked(q.id)===null) strike(i); else choose(i); e.preventDefault(); }
   else if(/^[1-9]$/.test(e.key) && +e.key<=q.o.length){ choose(+e.key-1); e.preventDefault(); }
   else if(e.key==="Enter" && multi(q) && $("#check") && !$("#check").disabled){ $("#check").click(); e.preventDefault(); }
-  else if(e.key==="ArrowRight" && picked(q.id)!==null){ $("#next").click(); }
+  else if((e.key==="ArrowRight" || (e.key==="Enter" && !multi(q))) && picked(q.id)!==null){ $("#next").click(); e.preventDefault(); }
   else if(e.key==="ArrowLeft" && ses.cur>0){ go(ses.cur-1); }
   else if(k==="W" && $("#reveal")){ $("#reveal").click(); e.preventDefault(); }
 });
