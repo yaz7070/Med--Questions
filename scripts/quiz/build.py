@@ -20,7 +20,7 @@ from items import ITEMS  # noqa: E402
 from catalog import BLOCKS, WEEKS, WEEK_BLOCK  # noqa: E402
 import re  # noqa: E402
 sys.path.insert(0, str(QDIR))
-from modules import module  # noqa: E402
+from modules import module, module_at  # noqa: E402
 BLOCK = {it[1]: it[0] for it in ITEMS}  # slug -> block number, sets the quiz colour
 FOLDER = {"quiz": "question-bank", "test": "practice-tests"}
 HREF = {it[1]: f"fom/block-{it[0]}/{FOLDER[it[5]]}/{it[1]}" for it in ITEMS if it[5] in FOLDER}  # wrapper page, root-relative
@@ -36,9 +36,9 @@ def mods(q):
     """Modules to study for one question, as [week, module] pairs from its objectives, without repeats."""
     out = []
     for oid in q.get("l") or []:
-        m, w = module(oid), re.match(r"W(\d+) ", oid)
-        if m and w and [int(w.group(1)), m] not in out:
-            out.append([int(w.group(1)), m])
+        v = module_at(oid)
+        if v and list(v) not in out:
+            out.append(list(v))
     return out
 
 
