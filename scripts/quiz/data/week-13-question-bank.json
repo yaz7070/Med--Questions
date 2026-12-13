@@ -21,7 +21,7 @@
   },
   {
    "c": "Soft tissue infection",
-   "p": "Daniel, 24, a wrestler, comes to clinic with a painful lump on his right thigh for 4 days. It started as a small red bump he thought was an ingrown hair.\n\nHis teammate had strep throat last week. He shaved his legs before a meet. He takes no medications. He has no diabetes. He does not use IV drugs.\n\nReview of systems: no sore throat, no rash elsewhere, no joint pain. He has had two similar boils in the past year that drained by themselves. He shares towels in the team locker room. He has no fever at home and is eating well.\n\nVitals: T 37.6°C, HR 88, BP 124/72, RR 14.\nExam: 3 cm tender, fluctuant nodule on the anterior thigh with a central pustule and a 1 cm rim of redness. No streaking. No crepitus.\n\nPus Gram stain: many neutrophils, Gram-positive cocci in clusters\nCatalase positive\nCoagulase positive\nWBC 10.6 × 10⁹/L (ref 4-10)\n\nWhat is the most likely diagnosis?",
+   "p": "Daniel, 24, a wrestler, comes to clinic with a painful lump on his right thigh for 4 days. It started as a small red bump he thought was an ingrown hair.\n\nHis teammate had strep throat last week. He shaved his legs before a meet. He takes no medications. He has no diabetes. He does not use IV drugs.\n\nReview of systems: no sore throat, no rash elsewhere, no joint pain. He has had two similar boils in the past year that drained by themselves. He shares towels in the team locker room. He has no fever at home and is eating well.\n\nVitals: T 37.6°C, HR 88, BP 124/72, RR 14.\nExam: 3 cm tender, fluctuant nodule on the anterior thigh with a central pustule and a 1 cm rim of redness. No streaking. No crepitus.\n\nPus Gram stain: many neutrophils, and the organisms shown below\nCatalase positive\nCoagulase positive\nWBC 10.6 × 10⁹/L (ref 4-10)\n\nWhat is the most likely diagnosis?",
    "o": [
     "Skin abscess caused by Staphylococcus aureus",
     "Erysipelas caused by Streptococcus pyogenes",
@@ -30,11 +30,14 @@
     "Folliculitis caused by coagulase-negative staphylococci"
    ],
    "a": 0,
-   "e": "Correct: A. A fluctuant, pus-filled nodule with Gram-positive cocci in clusters that are catalase and coagulase positive is a S. aureus abscess. S. aureus colonizes the nares, axilla and groin and spreads by contact.\nB: Erysipelas has a raised, sharply demarcated edge and no fluctuant collection. GAS forms chains, not clusters.\nC: Necrotizing infection has pain out of proportion, rapid spread and systemic toxicity. He is well with a localized collection.\nD: Cellulitis has diffuse redness with indistinct edges and no pus. GAS is catalase negative and forms chains.\nE: Coagulase-negative staphylococci are coagulase negative. This isolate is coagulase positive.\nRed herring: The teammate's strep throat points to GAS, and the shaved legs point to folliculitis. Clusters, a positive catalase and a positive coagulase settle it as S. aureus.\nTakeaway: First step for a drainable abscess is incision and drainage, which is source control.",
+   "e": "Correct: A. A fluctuant, pus-filled nodule with Gram-positive cocci in clusters that are catalase and coagulase positive is a S. aureus abscess. S. aureus colonizes the nares, axilla and groin and spreads by contact.\nB: Erysipelas has a raised, sharply demarcated edge and no fluctuant collection. GAS forms chains, not clusters.\nC: Necrotizing infection has pain out of proportion, rapid spread and systemic toxicity. He is well with a localized collection.\nD: Cellulitis has diffuse redness with indistinct edges and no pus. GAS is catalase negative and forms chains.\nE: Coagulase-negative staphylococci are coagulase negative. This isolate is coagulase positive.\nOn the Gram stain: Gram-positive (purple) cocci in clusters. Image: Elentra.\nRed herring: The teammate's strep throat points to GAS, and the shaved legs point to folliculitis. Clusters, a positive catalase and a positive coagulase settle it as S. aureus.\nTakeaway: First step for a drainable abscess is incision and drainage, which is source control.",
    "l": [
     "W13 O4",
     "W13 O5",
     "W13 O9"
+   ],
+   "img": [
+    "../figs/micro-01.jpg"
    ]
   },
   {
@@ -278,7 +281,7 @@
   },
   {
    "c": "Tuberculosis",
-   "p": "Mohammed, 52, has 2 months of cough, night sweats and a 7 kg weight loss. He moved to Canada from a high-TB country 3 years ago and works in a shelter.\n\nHe smokes 20 cigarettes a day. He had a positive skin test on arrival but did not take treatment. He received BCG as a child. His roommate has a chronic cough from asthma. He sleeps in a shared dormitory room with 6 other men.\n\nReview of systems: some blood-streaked sputum, no chest pain.\n\nVitals: T 38.0°C, HR 96, BP 120/76, RR 20, SpO2 95%.\nExam: Thin. Crackles at the right apex.\n\nChest radiograph: right upper lobe cavity\nWBC 8.4 × 10⁹/L (ref 4-10)\nHIV test: negative\nSputum Gram stain: no organisms seen\nSputum stain with carbol fuchsin and acid-alcohol: red, thin bacilli\n\nWhich statement about this organism is correct?",
+   "p": "Mohammed, 52, has 2 months of cough, night sweats and a 7 kg weight loss. He moved to Canada from a high-TB country 3 years ago and works in a shelter.\n\nHe smokes 20 cigarettes a day. He had a positive skin test on arrival but did not take treatment. He received BCG as a child. His roommate has a chronic cough from asthma. He sleeps in a shared dormitory room with 6 other men.\n\nReview of systems: some blood-streaked sputum, no chest pain.\n\nVitals: T 38.0°C, HR 96, BP 120/76, RR 20, SpO2 95%.\nExam: Thin. Crackles at the right apex.\n\nChest radiograph: right upper lobe cavity\nWBC 8.4 × 10⁹/L (ref 4-10)\nHIV test: negative\nSputum Gram stain: no organisms seen\nSputum stain with carbol fuchsin and acid-alcohol: shown below\n\nWhich statement about this organism is correct?",
    "o": [
     "It is a thermally dimorphic fungus",
     "It spreads by large droplets, so a surgical mask and eye protection are enough",
@@ -287,11 +290,14 @@
     "It is a rapid grower that appears on culture in 5-7 days"
    ],
    "a": 2,
-   "e": "Correct: C. Red bacilli on a Ziehl-Neelsen stain are acid-fast. Mycobacteria have high mycolic acid content, so acid-alcohol fails to wash out the stain. M. tuberculosis spreads by the airborne route.\nA: Thermally dimorphic fungi include Histoplasma and Blastomyces, not mycobacteria.\nB: TB is airborne and needs an N95 respirator and a negative pressure room.\nD: Mycobacteria are technically Gram-positive and do not show well on Gram stain.\nE: M. tuberculosis is not a rapid grower. Rapid growers include M. abscessus and M. fortuitum.\nRed herring: Smoking tempts lung cancer, BCG tempts you to rule out TB, and the roommate's cough is a distractor. A cavity, night sweats, weight loss and acid-fast bacilli point to TB.\nTakeaway: Start airborne precautions as soon as pulmonary TB is suspected.",
+   "e": "Correct: C. Red bacilli on a Ziehl-Neelsen stain are acid-fast. Mycobacteria have high mycolic acid content, so acid-alcohol fails to wash out the stain. M. tuberculosis spreads by the airborne route.\nA: Thermally dimorphic fungi include Histoplasma and Blastomyces, not mycobacteria.\nB: TB is airborne and needs an N95 respirator and a negative pressure room.\nD: Mycobacteria are technically Gram-positive and do not show well on Gram stain.\nE: M. tuberculosis is not a rapid grower. Rapid growers include M. abscessus and M. fortuitum.\nOn the stain: Ziehl-Neelsen, with thin red acid-fast bacilli on a blue background. Image: Nicole's Notes.\nRed herring: Smoking tempts lung cancer, BCG tempts you to rule out TB, and the roommate's cough is a distractor. A cavity, night sweats, weight loss and acid-fast bacilli point to TB.\nTakeaway: Start airborne precautions as soon as pulmonary TB is suspected.",
    "l": [
     "W13 O3",
     "W13 O28",
     "W13 5.1"
+   ],
+   "img": [
+    "../figs/micro-02.jpg"
    ]
   },
   {

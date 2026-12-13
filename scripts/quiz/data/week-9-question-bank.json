@@ -67,7 +67,7 @@
   },
   {
    "c": "Hemolytic",
-   "p": "Lily, 12, has had yellow eyes on and off for years, worse when she has a cold. She had right upper quadrant pain last month, and ultrasound showed pigment gallstones. Her mother had her spleen removed as a teenager. Lily's family is of Mediterranean descent. She recently took a sulfonamide for a urinary infection. Her periods started 6 months ago and are heavy.\n\nShe has had no dark urine, fevers or abdominal pain since the gallstone episode. She plays soccer and is doing well at school. She takes no medications now. Her father and younger brother are well.\n\nVitals: HR 92, BP 104/64, T 36.7°C.\nExam: Mild jaundice. Spleen palpable 3 cm below the costal margin. No bruising.\n\nHb 102 g/L (ref 115-155)\nMCV 85 fL (ref 80-100)\nReticulocytes high\nWBC 6.8 × 10⁹/L (ref 4-10)\nPlatelets 240 × 10⁹/L (ref 150-450)\nIndirect bilirubin high\nHaptoglobin low\nDAT negative\nFilm: small round red cells without central pallor. No bite cells.\n\nWhat is the most likely diagnosis?",
+   "p": "Lily, 12, has had yellow eyes on and off for years, worse when she has a cold. She had right upper quadrant pain last month, and ultrasound showed pigment gallstones. Her mother had her spleen removed as a teenager. Lily's family is of Mediterranean descent. She recently took a sulfonamide for a urinary infection. Her periods started 6 months ago and are heavy.\n\nShe has had no dark urine, fevers or abdominal pain since the gallstone episode. She plays soccer and is doing well at school. She takes no medications now. Her father and younger brother are well.\n\nVitals: HR 92, BP 104/64, T 36.7°C.\nExam: Mild jaundice. Spleen palpable 3 cm below the costal margin. No bruising.\n\nHb 102 g/L (ref 115-155)\nMCV 85 fL (ref 80-100)\nReticulocytes high\nWBC 6.8 × 10⁹/L (ref 4-10)\nPlatelets 240 × 10⁹/L (ref 150-450)\nIndirect bilirubin high\nHaptoglobin low\nDAT negative\nFilm: shown below. No bite cells.\n\nWhat is the most likely diagnosis?",
    "o": [
     "β-thalassemia minor",
     "Sickle cell disease",
@@ -76,15 +76,18 @@
     "Hereditary spherocytosis"
    ],
    "a": 4,
-   "e": "Correct: E. Lifelong hemolysis, pigment stones, splenomegaly, an affected parent, spherocytes and a negative DAT fit hereditary spherocytosis, from red cell membrane protein defects.\nA: β-thalassemia minor is microcytic.\nB: Sickle cell disease shows sickle cells.\nC: Warm AIHA has a positive DAT.\nD: G6PD deficiency shows bite cells and is X-linked.\nRed herring: The sulfonamide and Mediterranean background tempt G6PD deficiency, but there are no bite cells and the jaundice is lifelong. Heavy periods tempt iron deficiency, but her MCV is normal. Spherocytes, a negative DAT and an affected mother mean hereditary spherocytosis.\nTakeaway: Confirm with flow cytometry for band 3 protein.",
+   "e": "Correct: E. Lifelong hemolysis, pigment stones, splenomegaly, an affected parent, spherocytes and a negative DAT fit hereditary spherocytosis, from red cell membrane protein defects.\nA: β-thalassemia minor is microcytic.\nB: Sickle cell disease shows sickle cells.\nC: Warm AIHA has a positive DAT.\nD: G6PD deficiency shows bite cells and is X-linked.\nOn the film: spherocytes, small round red cells without central pallor. Image: Nicole's Notes.\nRed herring: The sulfonamide and Mediterranean background tempt G6PD deficiency, but there are no bite cells and the jaundice is lifelong. Heavy periods tempt iron deficiency, but her MCV is normal. Spherocytes, a negative DAT and an affected mother mean hereditary spherocytosis.\nTakeaway: Confirm with flow cytometry for band 3 protein.",
    "l": [
     "W9 6.3",
     "W9 3.5"
+   ],
+   "img": [
+    "../figs/film-01.jpg"
    ]
   },
   {
    "c": "Hemolytic",
-   "p": "Yusuf, 8, of Middle Eastern descent, develops dark urine and pallor 2 days after eating fava beans. His film shows bite cells and Heinz bodies. His DAT is negative. His father had his spleen removed after a car crash. His cousin has hereditary spherocytosis.\n\nIn G6PD deficiency, which mechanism explains hemolysis with bite cells and Heinz bodies after eating fava beans?",
+   "p": "Yusuf, 8, of Middle Eastern descent, develops dark urine and pallor 2 days after eating fava beans. His film is shown below, and a special stain shows Heinz bodies. His DAT is negative. His father had his spleen removed after a car crash. His cousin has hereditary spherocytosis.\n\nIn G6PD deficiency, which mechanism explains his hemolysis and the cells marked on his film?",
    "o": [
     "Oxidants are not inactivated by glutathione",
     "IgG antibodies bind his red cells at 37°C",
@@ -92,10 +95,13 @@
     "A somatic PIGA mutation leaves cells exposed"
    ],
    "a": 0,
-   "e": "Correct: A. Bite cells and Heinz bodies after fava beans fit G6PD deficiency. Oxidants that glutathione would normally inactivate denature hemoglobin.\nB: IgG at 37°C is warm autoimmune hemolytic anemia.\nC: Membrane protein defects cause hereditary spherocytosis with spherocytes.\nD: PIGA mutation causes PNH, which is not triggered by food.\nRed herring: The cousin with spherocytosis tempts a membrane defect, but bite cells and Heinz bodies come from oxidant damage to hemoglobin.\nTakeaway: G6PD triggers: infections, antimalarials, sulfonamides, ASA, fava beans.",
+   "e": "Correct: A. Bite cells and Heinz bodies after fava beans fit G6PD deficiency. Oxidants that glutathione would normally inactivate denature hemoglobin.\nB: IgG at 37°C is warm autoimmune hemolytic anemia.\nC: Membrane protein defects cause hereditary spherocytosis with spherocytes.\nD: PIGA mutation causes PNH, which is not triggered by food.\nOn the film: bite cells, with a bite taken out of the outer membrane. Image: Nicole's Notes.\nRed herring: The cousin with spherocytosis tempts a membrane defect, but bite cells and Heinz bodies come from oxidant damage to hemoglobin.\nTakeaway: G6PD triggers: infections, antimalarials, sulfonamides, ASA, fava beans.",
    "l": [
     "W9 6.1",
     "W9 6.4"
+   ],
+   "img": [
+    "../figs/film-02.jpg"
    ]
   },
   {
@@ -130,7 +136,7 @@
   },
   {
    "c": "Blood film",
-   "p": "Frank, 70, has back pain, a high total protein and a high ESR. His film shows red cells stacked like a pile of coins. He also had Mycoplasma pneumonia last year, and his notes mention a DAT that was positive for C3 at that time.\n\nWhat causes red cells to stack like a pile of coins on the film in multiple myeloma?",
+   "p": "Frank, 70, has back pain, a high total protein and a high ESR. His film is shown below. He also had Mycoplasma pneumonia last year, and his notes mention a DAT that was positive for C3 at that time.\n\nWhat causes the red cell pattern on his film in multiple myeloma?",
    "o": [
     "IgM tetramers bridge several red cells together into large clusters",
     "Excess proteins neutralize the charges that keep red cells apart",
@@ -138,9 +144,12 @@
     "Excess membrane bulges into the centre of each cell"
    ],
    "a": 1,
-   "e": "Correct: B. This is rouleaux. Red cells normally repel each other by negative charges. Paraproteins in myeloma neutralize these charges so cells stack.\nA: IgM tetramers cause agglutination, seen in cold AIHA.\nC: Microthrombi form schistocytes.\nD: Excess central membrane forms target cells.\nRed herring: The old Mycoplasma and C3 DAT tempt cold agglutinins, which cause clumping, not stacking. Stacks of coins are rouleaux from excess protein.\nTakeaway: Rouleaux means excess protein. Agglutination means IgM.",
+   "e": "Correct: B. This is rouleaux. Red cells normally repel each other by negative charges. Paraproteins in myeloma neutralize these charges so cells stack.\nA: IgM tetramers cause agglutination, seen in cold AIHA.\nC: Microthrombi form schistocytes.\nD: Excess central membrane forms target cells.\nOn the film: rouleaux, red cells stacked like a pile of coins. Image: Nicole's Notes.\nRed herring: The old Mycoplasma and C3 DAT tempt cold agglutinins, which cause clumping, not stacking. Stacks of coins are rouleaux from excess protein.\nTakeaway: Rouleaux means excess protein. Agglutination means IgM.",
    "l": [
     "W9 9.2"
+   ],
+   "img": [
+    "../figs/film-03.jpg"
    ]
   },
   {
@@ -257,7 +266,7 @@
   },
   {
    "c": "Hemolytic",
-   "p": "Two patients have hemolysis.\n\nPatient A, 71, has CLL and a hemolytic anemia with spherocytes. His DAT is positive for IgG. His fingers go white in the cold.\n\nPatient B, 22, has Mycoplasma pneumonia, and her film shows red cell agglutination with a DAT positive for C3. She has a warm, flushed face from fever.\n\nWhich antibody binding pattern fits each patient, in order?",
+   "p": "Two patients have hemolysis.\n\nPatient A, 71, has CLL and a hemolytic anemia with spherocytes. His DAT is positive for IgG. His fingers go white in the cold.\n\nPatient B, 22, has Mycoplasma pneumonia, and her film is shown below, with a DAT positive for C3. She has a warm, flushed face from fever.\n\nWhich antibody binding pattern fits each patient, in order?",
    "o": [
     "A: IgM binding at 4-30°C. B: IgG binding at 37°C",
     "A: IgG binding at 37°C. B: IgM binding at 4-30°C",
@@ -265,10 +274,13 @@
     "A: IgM binding at 37°C. B: IgG binding at 4-30°C"
    ],
    "a": 1,
-   "e": "Correct: B. Patient A has warm AIHA, linked to lymphoproliferative disease, with IgG binding at 37°C. Patient B has cold AIHA after Mycoplasma, with complement-fixing IgM binding at 4 to 30°C.\nA: This reverses warm and cold AIHA.\nC: IgG binds at 37°C, and IgM binds in the cold.\nD: This keeps the temperatures but swaps the antibody types.\nRed herring: Patient A's cold fingers and Patient B's fever tempt you to swap the temperatures. The DAT decides: IgG with spherocytes is warm AIHA, and C3 with agglutination is cold AIHA.\nTakeaway: Warm is IgG at body heat. Cold is IgM with C3.",
+   "e": "Correct: B. Patient A has warm AIHA, linked to lymphoproliferative disease, with IgG binding at 37°C. Patient B has cold AIHA after Mycoplasma, with complement-fixing IgM binding at 4 to 30°C.\nA: This reverses warm and cold AIHA.\nC: IgG binds at 37°C, and IgM binds in the cold.\nD: This keeps the temperatures but swaps the antibody types.\nOn Patient B's film: agglutination, red cells clustered in large groups. Image: Nicole's Notes.\nRed herring: Patient A's cold fingers and Patient B's fever tempt you to swap the temperatures. The DAT decides: IgG with spherocytes is warm AIHA, and C3 with agglutination is cold AIHA.\nTakeaway: Warm is IgG at body heat. Cold is IgM with C3.",
    "l": [
     "W9 6.3",
     "W9 6.1"
+   ],
+   "img": [
+    "../figs/film-13.jpg"
    ]
   },
   {
@@ -432,7 +444,7 @@
   },
   {
    "c": "Blood film",
-   "p": "Lena, 45, has target cells reported on her blood film. Her doctor checks the usual causes. She drinks heavily, had her spleen removed after a skiing accident, and her brother has thalassemia trait. Her mother has hereditary spherocytosis.\n\nTarget cells on a blood film are associated with each of these conditions EXCEPT:",
+   "p": "Lena, 45, has the cells shown below reported on her blood film. Her doctor checks the usual causes. She drinks heavily, had her spleen removed after a skiing accident, and her brother has thalassemia trait. Her mother has hereditary spherocytosis.\n\nThe cells on her film are associated with each of these conditions EXCEPT:",
    "o": [
     "Hyposplenism",
     "Hereditary spherocytosis",
@@ -440,9 +452,15 @@
     "Liver disease from alcohol"
    ],
    "a": 1,
-   "e": "Correct: B. Target cells come from extra membrane relative to cell volume. Hereditary spherocytosis does the opposite. The membrane is lost and cells become spheres.\nA: Hyposplenism is a listed cause of target cells.\nC: Thalassemia is a listed cause of target cells.\nD: Liver disease and alcohol are listed causes of target cells.\nRed herring: Her mother's hereditary spherocytosis is in the family, which makes it tempting to count. Hereditary spherocytosis loses membrane and forms spheres, the opposite of target cells.\nTakeaway: Target cells: liver disease, hyposplenism, thalassemia, rarely severe iron deficiency.",
+   "e": "Correct: B. Target cells come from extra membrane relative to cell volume. Hereditary spherocytosis does the opposite. The membrane is lost and cells become spheres.\nA: Hyposplenism is a listed cause of target cells.\nC: Thalassemia is a listed cause of target cells.\nD: Liver disease and alcohol are listed causes of target cells.\nOn the film: target cells, with a dense centre inside a ring of pallor. Image: Nicole's Notes.\nRed herring: Her mother's hereditary spherocytosis is in the family, which makes it tempting to count. Hereditary spherocytosis loses membrane and forms spheres, the opposite of target cells.\nTakeaway: Target cells: liver disease, hyposplenism, thalassemia, rarely severe iron deficiency.",
    "l": [
     "W9 9.3"
+   ],
+   "img": [
+    "../figs/film-05.jpg"
+   ],
+   "eimg": [
+    "../figs/chart-01.jpg"
    ]
   },
   {
@@ -511,7 +529,7 @@
   },
   {
    "c": "Hemoglobinopathy",
-   "p": "Kofi, 3, of Ghanaian descent, has had 2 days of painful, swollen hands and feet. He cries when anyone touches his fingers. He has a low-grade fever and a runny nose. His parents say his newborn screen \"showed something\" but they never followed up. His father has sickle cell trait and is well. Kofi had a dog bite on his hand 10 days ago that healed.\n\nHis vaccines are up to date. He has had no recent travel. He has had similar but milder pain once before, which settled in a day. He has an older sister who is well. He goes to daycare.\n\nVitals: HR 136, RR 28, T 38.1°C.\nExam: Pale. Swollen, tender fingers and toes on both hands and feet. No wound infection. Spleen tip palpable.\n\nHb 74 g/L (ref 110-140)\nMCV 84 fL (ref 80-100)\nReticulocytes high\nWBC 13.2 × 10⁹/L (ref 4-10)\nPlatelets 410 × 10⁹/L (ref 150-450)\nIndirect bilirubin high\nLDH high\nFilm: elongated red cells with no central pallor, and target cells.\n\nWhat is the most likely diagnosis?",
+   "p": "Kofi, 3, of Ghanaian descent, has had 2 days of painful, swollen hands and feet. He cries when anyone touches his fingers. He has a low-grade fever and a runny nose. His parents say his newborn screen \"showed something\" but they never followed up. His father has sickle cell trait and is well. Kofi had a dog bite on his hand 10 days ago that healed.\n\nHis vaccines are up to date. He has had no recent travel. He has had similar but milder pain once before, which settled in a day. He has an older sister who is well. He goes to daycare.\n\nVitals: HR 136, RR 28, T 38.1°C.\nExam: Pale. Swollen, tender fingers and toes on both hands and feet. No wound infection. Spleen tip palpable.\n\nHb 74 g/L (ref 110-140)\nMCV 84 fL (ref 80-100)\nReticulocytes high\nWBC 13.2 × 10⁹/L (ref 4-10)\nPlatelets 410 × 10⁹/L (ref 150-450)\nIndirect bilirubin high\nLDH high\nFilm: shown below.\n\nWhat is the most likely diagnosis?",
    "o": [
     "Hereditary spherocytosis",
     "G6PD deficiency",
@@ -520,10 +538,13 @@
     "β-thalassemia major"
    ],
    "a": 2,
-   "e": "Correct: C. Dactylitis, a hemolytic anemia and sickle cells on the film in a child of African descent fit sickle cell disease. Valine replaces glutamate on β globin, and HbS polymerizes.\nA: Hereditary spherocytosis shows spherocytes.\nB: G6PD deficiency shows bite cells and Heinz bodies.\nD: Sickle trait is usually silent, without crises or anemia.\nE: β-thalassemia major is microcytic, with no sickle cells.\nRed herring: The dog bite tempts a hand infection, but both hands and both feet are swollen. His father's trait tempts sickle trait, which is usually silent. Dactylitis with hemolysis and sickle cells means sickle cell disease.\nTakeaway: Crisis care: oxygen, IV fluids, opiates or NSAIDs, and treat the cause.",
+   "e": "Correct: C. Dactylitis, a hemolytic anemia and sickle cells on the film in a child of African descent fit sickle cell disease. Valine replaces glutamate on β globin, and HbS polymerizes.\nA: Hereditary spherocytosis shows spherocytes.\nB: G6PD deficiency shows bite cells and Heinz bodies.\nD: Sickle trait is usually silent, without crises or anemia.\nE: β-thalassemia major is microcytic, with no sickle cells.\nOn the film: sickle cells, elongated with pointed ends and no central pallor. Image: Nicole's Notes.\nRed herring: The dog bite tempts a hand infection, but both hands and both feet are swollen. His father's trait tempts sickle trait, which is usually silent. Dactylitis with hemolysis and sickle cells means sickle cell disease.\nTakeaway: Crisis care: oxygen, IV fluids, opiates or NSAIDs, and treat the cause.",
    "l": [
     "W9 2.1",
     "W9 2.3"
+   ],
+   "img": [
+    "../figs/film-06.jpg"
    ]
   },
   {
@@ -566,9 +587,12 @@
     "Pappenheimer bodies: granules of iron"
    ],
    "a": 3,
-   "e": "Correct: D. Pappenheimer bodies are siderotic granules of iron.\nA: Basophilic stippling is made of RNA precipitates.\nB: Howell-Jolly bodies are DNA remnants at the cell edge.\nC: Heinz bodies are denatured and precipitated hemoglobin.\nRed herring: Each inclusion has a matching patient here, which makes the swapped pairs look right. Pappenheimer bodies are iron, Heinz bodies are hemoglobin, Howell-Jolly bodies are DNA and stippling is RNA.\nTakeaway: Howell-Jolly DNA, Heinz hemoglobin, Pappenheimer iron, stippling RNA.",
+   "e": "Correct: D. Pappenheimer bodies are siderotic granules of iron.\nA: Basophilic stippling is made of RNA precipitates.\nB: Howell-Jolly bodies are DNA remnants at the cell edge.\nC: Heinz bodies are denatured and precipitated hemoglobin.\nThe red cell morphology chart is shown below. Image: Nicole's Notes.\nRed herring: Each inclusion has a matching patient here, which makes the swapped pairs look right. Pappenheimer bodies are iron, Heinz bodies are hemoglobin, Howell-Jolly bodies are DNA and stippling is RNA.\nTakeaway: Howell-Jolly DNA, Heinz hemoglobin, Pappenheimer iron, stippling RNA.",
    "l": [
     "W9 9.2"
+   ],
+   "eimg": [
+    "../figs/chart-01.jpg"
    ]
   },
   {

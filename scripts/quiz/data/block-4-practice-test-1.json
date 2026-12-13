@@ -4,7 +4,7 @@
  "questions": [
   {
    "c": "Week 13",
-   "p": "Darnell, 46, comes to the emergency department with a red, hot, painful left shin that has spread over 18 hours. He scraped the shin on a garden fence 3 days ago. He works as a landscaper and had a sore throat last month that settled without treatment. His wife had a skin abscess drained in the spring.\n\nHe takes no medications and does not use drugs. He has no cough and no urinary symptoms.\n\nVitals: T 39.1°C, HR 112, BP 104/66, RR 20, SpO2 98%.\nExam: Spreading erythema with an indistinct border from ankle to knee. No fluctuance and no pus. Tender inguinal nodes.\n\nTwo blood culture sets drawn from separate arms both grow Gram-positive cocci in chains. The isolate is catalase negative and shows complete (beta) hemolysis.\n\nWhat is the most likely organism?",
+   "p": "Darnell, 46, comes to the emergency department with a red, hot, painful left shin that has spread over 18 hours. He scraped the shin on a garden fence 3 days ago. He works as a landscaper and had a sore throat last month that settled without treatment. His wife had a skin abscess drained in the spring.\n\nHe takes no medications and does not use drugs. He has no cough and no urinary symptoms.\n\nVitals: T 39.1°C, HR 112, BP 104/66, RR 20, SpO2 98%.\nExam: Spreading erythema with an indistinct border from ankle to knee. No fluctuance and no pus. Tender inguinal nodes.\n\nTwo blood culture sets drawn from separate arms both grow the organism shown below on Gram stain. The isolate is catalase negative and shows complete (beta) hemolysis.\n\nWhat is the most likely organism?",
    "o": [
     "Streptococcus pneumoniae",
     "Staphylococcus epidermidis",
@@ -13,10 +13,13 @@
     "Staphylococcus aureus"
    ],
    "a": 3,
-   "e": "Correct: D. Gram-positive cocci in chains that are catalase negative and beta-hemolytic fit Group A Streptococcus. Both sets grew, so this is a true bacteremia from non-purulent cellulitis.\nA: S. pneumoniae shows partial (alpha) hemolysis and causes pneumonia, not spreading shin cellulitis.\nB: S. epidermidis is a catalase-positive cluster former. Growth in both sets also argues against a contaminant.\nC: Enterococci grow in pairs or short chains but are not the beta-hemolytic catalase-negative streptococcus of cellulitis.\nE: S. aureus grows in clusters and is catalase positive. It tends to cause purulent infection, and he has no pus.\nRed herring: His wife's abscess points to S. aureus, and the old sore throat tempts a throat source. Chains, catalase negative and beta hemolysis settle it as GAS.\nCore concept: Read a Gram stain in steps: shape, arrangement, then catalase. Clusters and catalase positive mean Staphylococcus. Chains and catalase negative mean Streptococcus.\nWhat to know: S. aureus: catalase +, coagulase +, abscess and pus. S. pyogenes: catalase −, beta-hemolytic, spreading non-purulent cellulitis.",
+   "e": "Correct: D. Gram-positive cocci in chains that are catalase negative and beta-hemolytic fit Group A Streptococcus. Both sets grew, so this is a true bacteremia from non-purulent cellulitis.\nA: S. pneumoniae shows partial (alpha) hemolysis and causes pneumonia, not spreading shin cellulitis.\nB: S. epidermidis is a catalase-positive cluster former. Growth in both sets also argues against a contaminant.\nC: Enterococci grow in pairs or short chains but are not the beta-hemolytic catalase-negative streptococcus of cellulitis.\nE: S. aureus grows in clusters and is catalase positive. It tends to cause purulent infection, and he has no pus.\nOn the Gram stain: Gram-positive cocci in chains. Image: Interpreting Micro Tests lecture, slide 17.\nRed herring: His wife's abscess points to S. aureus, and the old sore throat tempts a throat source. Chains, catalase negative and beta hemolysis settle it as GAS.\nCore concept: Read a Gram stain in steps: shape, arrangement, then catalase. Clusters and catalase positive mean Staphylococcus. Chains and catalase negative mean Streptococcus.\nWhat to know: S. aureus: catalase +, coagulase +, abscess and pus. S. pyogenes: catalase −, beta-hemolytic, spreading non-purulent cellulitis.",
    "l": [
     "W13 O33",
     "W13 O5"
+   ],
+   "img": [
+    "../figs/micro-03.jpg"
    ]
   },
   {

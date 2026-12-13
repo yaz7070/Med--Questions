@@ -564,7 +564,7 @@
   },
   {
    "c": "Myeloproliferative neoplasms",
-   "p": "George, 70, has 6 months of fatigue, early satiety, night sweats and weight loss. He had prostate cancer treated 10 years ago, with normal PSA tests since. He had TB as a child. He drinks 3 beers a day.\n\nHe has had no bone pain or bleeding. He takes tamsulosin.\n\nReview of systems: no fevers, bleeding, bone pain or cough. He lives with his wife and still drives. He does not smoke. His last CBC 3 years ago showed only a mild anemia.\n\nVitals: HR 92, BP 124/76, T 37.2°C.\nExam: Pale. Spleen reaches his pelvis. No lymph nodes.\n\nHb 88 g/L (ref 135-170)\nWBC 3.1 × 10⁹/L (ref 4-10)\nPlatelets 84 × 10⁹/L (ref 150-450)\nLDH high\nJAK2 V617F positive\nFilm: teardrop cells, nucleated red cells and immature myeloid cells.\nMarrow core biopsy: marrow fibrosis.\n\nWhat is the most likely diagnosis?",
+   "p": "George, 70, has 6 months of fatigue, early satiety, night sweats and weight loss. He had prostate cancer treated 10 years ago, with normal PSA tests since. He had TB as a child. He drinks 3 beers a day.\n\nHe has had no bone pain or bleeding. He takes tamsulosin.\n\nReview of systems: no fevers, bleeding, bone pain or cough. He lives with his wife and still drives. He does not smoke. His last CBC 3 years ago showed only a mild anemia.\n\nVitals: HR 92, BP 124/76, T 37.2°C.\nExam: Pale. Spleen reaches his pelvis. No lymph nodes.\n\nHb 88 g/L (ref 135-170)\nWBC 3.1 × 10⁹/L (ref 4-10)\nPlatelets 84 × 10⁹/L (ref 150-450)\nLDH high\nJAK2 V617F positive\nFilm: the red cells shown below, plus nucleated red cells and immature myeloid cells.\nMarrow core biopsy: marrow fibrosis.\n\nWhat is the most likely diagnosis?",
    "o": [
     "Chronic myeloid leukemia",
     "Myelophthisis from metastatic cancer",
@@ -573,10 +573,13 @@
     "Primary myelofibrosis"
    ],
    "a": 4,
-   "e": "Correct: E. Pancytopenia from marrow fibrosis, a massive spleen, teardrop cells with a leukoerythroblastic picture and a JAK2 mutation fit primary myelofibrosis.\nA: CML gives a high WBC with basophilia.\nB: Myelophthisis also shows teardrop cells, but he has no cancer history, and the JAK2 mutation points to an MPN.\nC: MDS shows dysplasia, not marrow fibrosis with a massive spleen.\nD: Aplastic anemia shows a fatty, empty marrow and no large spleen.\nRed herring: His old prostate cancer and TB tempt myelophthisis from infiltration. His PSA is normal, and a JAK2 mutation with marrow fibrosis and a massive spleen means primary myelofibrosis.\nTakeaway: Allogeneic stem cell transplant is the only cure.",
+   "e": "Correct: E. Pancytopenia from marrow fibrosis, a massive spleen, teardrop cells with a leukoerythroblastic picture and a JAK2 mutation fit primary myelofibrosis.\nA: CML gives a high WBC with basophilia.\nB: Myelophthisis also shows teardrop cells, but he has no cancer history, and the JAK2 mutation points to an MPN.\nC: MDS shows dysplasia, not marrow fibrosis with a massive spleen.\nD: Aplastic anemia shows a fatty, empty marrow and no large spleen.\nOn the film: teardrop cells, red cells squeezed into a teardrop shape. Image: Nicole's Notes.\nRed herring: His old prostate cancer and TB tempt myelophthisis from infiltration. His PSA is normal, and a JAK2 mutation with marrow fibrosis and a massive spleen means primary myelofibrosis.\nTakeaway: Allogeneic stem cell transplant is the only cure.",
    "l": [
     "W11 6.3",
     "W11 9.1"
+   ],
+   "img": [
+    "../figs/film-10.jpg"
    ]
   },
   {

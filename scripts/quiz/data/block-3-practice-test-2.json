@@ -530,20 +530,24 @@
   },
   {
    "c": "Week 10",
-   "p": "Jacob, 35, had routine bloodwork for a life insurance application. He feels well and has never had easy bruising, nosebleeds or bleeding after dental work or a wisdom tooth extraction. He takes ibuprofen once or twice a month for headaches. He drinks 2 beers on weekends. His mother has ITP.\n\nHe has had no recent illness, travel or new medications. He has never had surgery apart from the wisdom teeth. He runs 3 times a week and has no fatigue. His previous CBC, done 5 years ago in a different lab, was normal.\n\nVitals: HR 68, BP 122/76.\nExam: Normal. No petechiae, bruises or splenomegaly.\n\nHb 152 g/L (ref 135-170)\nWBC 7.2 × 10⁹/L (ref 4-10)\nPlatelets 38 × 10⁹/L (ref 150-450)\nPT/INR normal\naPTT normal\nSample: lavender top tube\nFilm: large platelet clumps.\n\nWhat is the most likely diagnosis?",
+   "p": "Jacob, 35, has pre-op bloodwork before a knee repair. He has had heavy nosebleeds since childhood and bled for a day after a wisdom tooth extraction. He takes no drugs, eats a normal diet and does not drink. His liver tests are normal. His sister has the same lab result.\n\nPlatelets 240 × 10⁹/L (ref 150-450)\nPT/INR long (INR 2.0)\naPTT normal\nFibrinogen normal\nMixing study: the PT corrects\n\nThe diagram shows the coagulation pathways as the lab tests them. Five factors are replaced by letters.\n\nWhich lettered factor is most likely low?",
    "o": [
-    "Immune thrombocytopenia",
-    "Splenic sequestration",
-    "Thrombotic thrombocytopenic purpura",
-    "EDTA-dependent pseudothrombocytopenia",
-    "Bernard Soulier syndrome"
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
    ],
-   "a": 3,
-   "e": "Correct: D. A low count with no bleeding history, a normal exam, a lavender top EDTA tube and platelet clumps on the film fit pseudothrombocytopenia. Antibodies bind platelets in EDTA, and the clumps are miscounted.\nA: ITP is a diagnosis of exclusion and does not show clumps.\nB: Sequestration needs an enlarged spleen.\nC: TTP brings hemolysis, schistocytes and a sick patient.\nE: Bernard Soulier is a platelet adhesion disorder with bleeding.\nRed herring: His mother's ITP and the ibuprofen tempt ITP or a drug effect. A low count with no bleeding, an EDTA lavender top tube and platelet clumps on the film mean pseudothrombocytopenia. Repeat in a citrate tube.\nTakeaway: Always look at the film before treating a low platelet count.",
+   "a": 2,
+   "e": "Correct: C. Box C is Factor VII, the only factor that the PT/INR tests and the aPTT does not. A long PT/INR with a normal aPTT points to the extrinsic pathway. The notes list Factor VII as the cause, usually a single factor deficiency. The PT corrects on mixing, so it is a deficiency, not an inhibitor.\nA: Box A is Factor XII, a contact factor. A low XII prolongs the aPTT only and causes no bleeding.\nB: Box B is Factor IX. A low IX (hemophilia B) prolongs the aPTT only.\nD: Box D is Factor X, in the common pathway. A low X prolongs both the PT/INR and the aPTT.\nE: Box E is prothrombin (Factor II), also in the common pathway. A low II prolongs both.\nRed herring: An INR of 2.0 looks like warfarin or vitamin K deficiency. He takes no drugs, eats normally and has normal liver tests, and his sister has the same result.\nDiagram drawn for Nexus from Nicole's Notes.\nTakeaway: Isolated long PT/INR: extrinsic pathway, Factor VII. Isolated long aPTT: intrinsic pathway, VIII, IX, XI or contact factors. Both long: common pathway, X, V, II or fibrinogen.",
    "l": [
-    "W10 3.3",
-    "W10 3.1"
-   ]
+    "W10 4.2.2",
+    "W10 4.2"
+   ],
+   "img": [
+    "../figs/coag-01.svg"
+   ],
+   "rv": 1
   },
   {
    "c": "Week 9",
@@ -625,7 +629,7 @@
   },
   {
    "c": "Week 11",
-   "p": "Rupert, 68, has fatigue, early satiety and a spleen palpable to his umbilicus. His CBC shows a low Hb, low WBC and low platelets. The film shows immature white cells, nucleated red cells and a red cell shape that gives the diagnosis away. A marrow aspirate is a dry tap. He had tuberculosis 40 years ago.\n\nTeardrop cells with a leukoerythroblastic picture are most associated with which disorder?",
+   "p": "Rupert, 68, has fatigue, early satiety and a spleen palpable to his umbilicus. His CBC shows a low Hb, low WBC and low platelets. The film shows immature white cells, nucleated red cells and the red cell shape shown below. A marrow aspirate is a dry tap. He had tuberculosis 40 years ago.\n\nThese cells with a leukoerythroblastic picture are most associated with which disorder?",
    "o": [
     "Chronic lymphocytic leukemia",
     "Polycythemia vera",
@@ -633,10 +637,13 @@
     "Primary myelofibrosis"
    ],
    "a": 3,
-   "e": "Correct: D. Primary myelofibrosis gives pancytopenia from marrow fibrosis, with teardrop cells and immature cells in a leukoerythroblastic picture.\nA: CLL shows smudge cells.\nB: PV mainly causes erythrocytosis.\nC: ET mainly causes thrombocytosis.\nRed herring: His old TB is a listed cause of marrow infiltration, but the leading primary marrow disorder with teardrop cells and a huge spleen is primary myelofibrosis.\nTakeaway: Teardrop cells: myelofibrosis or marrow infiltration.",
+   "e": "Correct: D. Primary myelofibrosis gives pancytopenia from marrow fibrosis, with teardrop cells and immature cells in a leukoerythroblastic picture.\nA: CLL shows smudge cells.\nB: PV mainly causes erythrocytosis.\nC: ET mainly causes thrombocytosis.\nOn the film: teardrop cells. Image: Elentra.\nRed herring: His old TB is a listed cause of marrow infiltration, but the leading primary marrow disorder with teardrop cells and a huge spleen is primary myelofibrosis.\nTakeaway: Teardrop cells: myelofibrosis or marrow infiltration.",
    "l": [
     "W11 6.3",
     "W11 9.1"
+   ],
+   "img": [
+    "../figs/film-09.jpg"
    ]
   },
   {
@@ -703,20 +710,27 @@
   },
   {
    "c": "Week 9",
-   "p": "Theo, 22, has had mild jaundice on and off since childhood, worse when he has a cold. He had his gallbladder removed for pigment stones last year. His father has the same problem and had his spleen removed. Theo recently started a sulfonamide antibiotic for acne. He is of Mediterranean descent. He drinks 10 beers on weekends.\n\nHe has no abdominal pain since his surgery. He has had no fevers, weight loss or night sweats. He works as a carpenter and plays rugby on weekends. He has no allergies. His younger sister also gets yellow eyes when she is sick.\n\nVitals: HR 84, BP 124/76, T 36.7°C.\nExam: Scleral icterus. Spleen palpable 4 cm below the costal margin. Laparoscopy scars.\n\nHb 104 g/L (ref 135-170)\nMCV 86 fL (ref 80-100)\nReticulocytes high\nWBC 6.4 × 10⁹/L (ref 4-10)\nPlatelets 250 × 10⁹/L (ref 150-450)\nIndirect bilirubin high\nHaptoglobin low\nDAT negative\nFilm: many small, round red cells without central pallor, and polychromasia. No bite cells.\n\nWhat is the most likely diagnosis?",
+   "p": "Victor, 61, has cirrhosis from 30 years of heavy drinking. He is jaundiced and has ascites. He had a hip replacement last year and takes spironolactone. His brother has G6PD deficiency.\n\nHb 98 g/L (ref 135-170)\nMCV 104 fL (ref 80-100)\nPlatelets 88 × 10⁹/L (ref 150-450)\nBilirubin high\nAlbumin low\n\nHis film is shown below. The arrows mark the cells the lab flagged.\n\nWhat explains the shape of the marked cells?",
    "o": [
-    "G6PD deficiency",
-    "Warm autoimmune hemolytic anemia",
-    "Hereditary elliptocytosis",
-    "β-thalassemia minor",
-    "Hereditary spherocytosis"
+    "Extra lipid in the membrane makes it project out in spikes",
+    "Denatured hemoglobin is pulled out with part of the membrane in the spleen",
+    "Microthrombi cut the red cells as they pass",
+    "Red cells are squeezed out of a fibrotic marrow",
+    "Membrane is lost, so the cell becomes a small sphere"
    ],
-   "a": 4,
-   "e": "Correct: E. Lifelong hemolysis, pigment stones, splenomegaly, an affected parent, spherocytes and a negative DAT fit hereditary spherocytosis. It is autosomal dominant, from red cell membrane protein defects.\nA: G6PD deficiency shows bite cells and is X-linked.\nB: Warm AIHA also shows spherocytes, but the DAT is positive.\nC: Hereditary elliptocytosis shows elongated cells.\nD: β-thalassemia minor is microcytic.\nRed herring: The sulfonamide and his Mediterranean background tempt G6PD deficiency, but the film shows spherocytes, not bite cells, and his jaundice is lifelong. The alcohol tempts liver disease. Lifelong hemolysis, an affected father, spherocytes and a negative DAT fit hereditary spherocytosis.\nTakeaway: Diagnose with flow cytometry for band 3 protein.",
+   "a": 0,
+   "e": "Correct: A. The marked cells are acanthocytes: no central pallor and irregular spiky projections. Liver disease raises the lipid content of the membrane, and the excess membrane projects out. Causes: liver disease and hyposplenism.\nB: This is how bite cells form, in G6PD deficiency or oxidant drugs.\nC: This is how schistocytes form, in DIC, TTP and HUS.\nD: This is how teardrop cells form, in myelofibrosis or marrow infiltration.\nE: This is how spherocytes form, in hereditary spherocytosis and warm AIHA.\nRed herring: His brother's G6PD deficiency tempts the bite cell answer. Victor's cells have spikes all around, not a single bite, and he has severe liver disease.\nImage: Nicole's Notes.\nTakeaway: Acanthocytes: liver disease and hyposplenism, from extra membrane lipid.",
    "l": [
-    "W9 6.3",
-    "W9 3.5"
-   ]
+    "W9 9.3",
+    "W9 6.4"
+   ],
+   "img": [
+    "../figs/film-12.jpg"
+   ],
+   "eimg": [
+    "../figs/chart-01.jpg"
+   ],
+   "rv": 1
   },
   {
    "c": "Week 12",
@@ -736,7 +750,7 @@
   },
   {
    "c": "Week 9",
-   "p": "Omar, 30, of Mediterranean descent, started a sulfonamide antibiotic for a urinary infection 3 days ago. He now has dark urine, yellow eyes and fatigue. He had a similar episode as a child after eating fava beans. His brother had his spleen removed after a car crash. Omar drinks socially and has no other medical problems.\n\nHe has had no abdominal pain, fever or recent travel. He takes no other medications or supplements. He has never had a blood transfusion. He works as a chef and does not smoke. His mother's brother had \"anemia attacks\" after infections.\n\nVitals: HR 104, BP 118/72, T 37.3°C.\nExam: Jaundiced. Spleen not enlarged.\n\nHb 92 g/L (ref 135-170)\nMCV 96 fL (ref 80-100)\nReticulocytes high\nWBC 9.1 × 10⁹/L (ref 4-10)\nPlatelets 290 × 10⁹/L (ref 150-450)\nLDH high\nIndirect bilirubin high\nHaptoglobin low\nDAT negative\nUrinalysis: hemoglobin positive\nFilm: bite cells, blister cells and Heinz bodies.\n\nWhat is the most likely diagnosis?",
+   "p": "Omar, 30, of Mediterranean descent, started a sulfonamide antibiotic for a urinary infection 3 days ago. He now has dark urine, yellow eyes and fatigue. He had a similar episode as a child after eating fava beans. His brother had his spleen removed after a car crash. Omar drinks socially and has no other medical problems.\n\nHe has had no abdominal pain, fever or recent travel. He takes no other medications or supplements. He has never had a blood transfusion. He works as a chef and does not smoke. His mother's brother had \"anemia attacks\" after infections.\n\nVitals: HR 104, BP 118/72, T 37.3°C.\nExam: Jaundiced. Spleen not enlarged.\n\nHb 92 g/L (ref 135-170)\nMCV 96 fL (ref 80-100)\nReticulocytes high\nWBC 9.1 × 10⁹/L (ref 4-10)\nPlatelets 290 × 10⁹/L (ref 150-450)\nLDH high\nIndirect bilirubin high\nHaptoglobin low\nDAT negative\nUrinalysis: hemoglobin positive\nFilm: shown below. A special stain shows Heinz bodies.\n\nWhat is the most likely diagnosis?",
    "o": [
     "Hereditary spherocytosis",
     "Warm autoimmune hemolytic anemia",
@@ -745,10 +759,13 @@
     "G6PD deficiency"
    ],
    "a": 4,
-   "e": "Correct: E. Hemolysis after a sulfonamide, a past episode with fava beans, a negative DAT, and bite cells with Heinz bodies fit G6PD deficiency. It is X-linked recessive and common in Mediterraneans.\nA: Hereditary spherocytosis shows spherocytes and splenomegaly.\nB: Warm AIHA has a positive DAT.\nC: Sickle cell disease shows sickle cells.\nD: PNH is a clonal PIGA disorder with no link to oxidant drugs.\nRed herring: His brother's splenectomy tempts hereditary spherocytosis, but it was for trauma. Dark urine tempts PNH. A drug trigger, a fava bean history, a negative DAT and bite cells with Heinz bodies mean G6PD deficiency.\nTakeaway: G6PD: avoid precipitants and give folate.",
+   "e": "Correct: E. Hemolysis after a sulfonamide, a past episode with fava beans, a negative DAT, and bite cells with Heinz bodies fit G6PD deficiency. It is X-linked recessive and common in Mediterraneans.\nA: Hereditary spherocytosis shows spherocytes and splenomegaly.\nB: Warm AIHA has a positive DAT.\nC: Sickle cell disease shows sickle cells.\nD: PNH is a clonal PIGA disorder with no link to oxidant drugs.\nOn the film: bite cells, with a bite taken out of the outer membrane. Image: Nicole's Notes.\nRed herring: His brother's splenectomy tempts hereditary spherocytosis, but it was for trauma. Dark urine tempts PNH. A drug trigger, a fava bean history, a negative DAT and bite cells with Heinz bodies mean G6PD deficiency.\nTakeaway: G6PD: avoid precipitants and give folate.",
    "l": [
     "W9 6.3",
     "W9 6.1"
+   ],
+   "img": [
+    "../figs/film-02.jpg"
    ]
   },
   {
@@ -870,6 +887,9 @@
   "W12 8.6": "Identify and provide initial management of complications",
   "W12 12.1": "Describe principles of radiation in treatment of hematological malignancies.",
   "W12 12.2": "Explain the advantages and disadvantages of radiation.",
-  "W12 12.3": "Explain the short-term and long-term side effects of radiation"
+  "W12 12.3": "Explain the short-term and long-term side effects of radiation",
+  "W9 9.3": "List the most common conditions associated with each red cell morphology.",
+  "W10 4.2.2": "List coagulation factors analyzed by the laboratory investigation of INR and aPTT.",
+  "W10 4.2": "List and interpret investigations relevant to diagnose coagulopathy."
  }
 }
