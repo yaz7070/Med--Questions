@@ -6,16 +6,16 @@
 <style>
 /* Nexus quiz page. Matches the site: neutral greys, one typeface, and the block's colour as --accent. */
 :root{
-  --bg:#faf9f6;--paper:#ffffff;--ink:#1b1e25;--muted:#5a606e;--faint:#8d929d;--line:#e5e1d6;
+  --bg:#faf9f6;--paper:#ffffff;--ink:#201e19;--muted:#615d54;--faint:#6f6b62;--line:#e5e1d6;
   --accent:#0b8f6a;--soft:#f3f1eb;
-  --ok:#1d7a46;--okw:#e7f4ec;--bad:#b42318;--badw:#fcecea;--tick:#dfe2e7;
+  --ok:#1d7a46;--okw:#e7f4ec;--bad:#b42318;--badw:#fcecea;--tick:#e4e2dc;
   --display:"Inter Tight","Atkinson Hyperlegible Next","Segoe UI",system-ui,-apple-system,sans-serif;
   --body:"Atkinson Hyperlegible Next","Segoe UI",system-ui,-apple-system,sans-serif;
   --r:12px;
 }
 :root[data-b="2"]{--accent:#4f46c8}:root[data-b="3"]{--accent:#b02a72}:root[data-b="4"]{--accent:#c2560c}
 :root[data-theme="dark"]{
-  --bg:#0f1217;--paper:#171b23;--ink:#eceef3;--muted:#a4acbc;--faint:#6f7787;--line:#2c3241;
+  --bg:#0f1217;--paper:#171b23;--ink:#eceef3;--muted:#a4acbc;--faint:#848c9c;--line:#2c3241;
   --accent:#3ed6a6;--soft:#1f2430;
   --ok:#5ccf8f;--okw:#13301f;--bad:#f2877c;--badw:#3a1c1a;--tick:#30353e;color-scheme:dark}
 :root[data-theme="dark"][data-b="2"]{--accent:#a49df6}:root[data-theme="dark"][data-b="3"]{--accent:#f08fc4}:root[data-theme="dark"][data-b="4"]{--accent:#ff9a5c}
@@ -53,7 +53,7 @@ h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,5vw,40px);lin
 .save.ok{color:var(--ok)}.save.bad{color:var(--bad)}
 
 /* Question card */
-.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 1px 2px rgba(27,30,37,.04),0 4px 14px rgba(27,30,37,.05);padding:26px;display:flex;flex-direction:column;gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 1px 2px rgba(32,30,25,.04),0 4px 14px rgba(32,30,25,.05);padding:26px;display:flex;flex-direction:column;gap:18px}
 .chead{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .tag{font-size:13px;font-weight:700;color:var(--accent);background:var(--soft);padding:3px 9px;border-radius:4px}
 .chead-r{display:flex;align-items:center;gap:12px}
@@ -116,7 +116,7 @@ h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,5vw,40px);lin
 @media (min-width:1100px){
   .wrap{max-width:1440px}
   .qgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
-  .qstem{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}
+  .qstem{position:sticky;top:16px;max-height:calc(100vh - 32px);max-height:calc(100svh - 32px);overflow:auto}
   .stem{max-width:none}
 }
 .obj{font-size:13.5px;color:var(--faint);line-height:1.5}
@@ -152,6 +152,22 @@ h3{font-size:14px;font-weight:700;color:var(--faint);margin:6px 0 0}
 @media (max-width:560px){.card{padding:18px}.stem{font-size:17.5px}.opt{padding:11px 12px;gap:10px}.strike{width:40px}}
 @media (prefers-reduced-motion:no-preference){.fb{animation:in .2s ease-out}@keyframes in{from{opacity:.3;transform:translateY(4px)}to{opacity:1;transform:none}}}
 @media (prefers-reduced-motion:reduce){.bar span,.opt,.map summary::before{transition:none}}
+/* ---------- Polish ---------- */
+/* Quote marks hang outside the text edge where the browser supports it. */
+body{hanging-punctuation:first last}
+/* Slashed zero in code and keys. */
+code,kbd,pre,samp{font-feature-settings:"zero" 1}
+/* Highlights reach a little past the letters. */
+mark{background:color-mix(in srgb,#ffd84d 55%,transparent);color:inherit;padding:.05em .22em;margin:0 -.22em;border-radius:.3em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+:root[data-theme="dark"] mark{background:color-mix(in srgb,#b39400 55%,transparent)}
+/* Every control you can tab to shows a ring, unless it already draws its own. */
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* Buttons keep their label on one line. */
+.btn,.linkbtn,.resetbtn,.ankibtn{white-space:nowrap}
+/* Nothing scrolls sideways. */
+html,body{overflow-x:clip}
+.btn{box-shadow:0 1px 2px color-mix(in srgb,var(--accent) 25%,transparent),0 4px 12px -4px color-mix(in srgb,var(--accent) 40%,transparent)}
+.btn.ghost,.btn:disabled{box-shadow:none}
 </style>
 
 <script>
@@ -201,7 +217,7 @@ function renderHeader(){
   $("#ticks").innerHTML = QUESTIONS.map((q,i)=>{
     const st = ans[i]===null?"":(ans[i]===q.a?"ok":"bad");
     const redo = tries[i].length>1 || (ans[i]===null && tries[i].length>0);
-    return `<button class="tick ${st} ${redo?"redo":""} ${(!showResults&&i===cur)?"cur":""}" data-i="${i}" aria-label="Question ${i+1}"></button>`;
+    return `<button class="tick ${st} ${redo?"redo":""} ${(!showResults&&i===cur)?"cur":""}" data-i="${i}" aria-label="Question ${i+1}, ${st==="ok"?"right":st==="bad"?"wrong":"not answered"}" title="Question ${i+1}: ${st==="ok"?"right":st==="bad"?"wrong":"not answered"}"></button>`;
   }).join("");
   document.querySelectorAll(".tick").forEach(b=>b.onclick=()=>{cur=+b.dataset.i;showResults=false;render();});
 }
