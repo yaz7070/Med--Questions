@@ -106,7 +106,7 @@
   },
   {
    "c": "Pedigree",
-   "p": "You draw a three-generation pedigree for the Martin family, who have a muscle disease.\n\nThe grandfather was affected and died at 50. His two daughters are unaffected, but each had an affected son. His son is unaffected and has two healthy sons and a healthy daughter. One daughter has a mild weakness in her legs that a doctor called \"skewed.\"\n\nNo women are fully affected. No affected man has passed the disease to his own son. The family is not related by marriage.\n\nThe family asks you to name the most likely mode of inheritance. The grandmother came from a large family with no muscle disease. The affected grandsons are 9 and 12 and both use wheelchairs for long distances. The healthy son's wife is pregnant with a boy and asks whether her baby is at risk.\n\nThe neurologist adds that the affected boys have enlarged calves and a frameshift mutation was found in one of them.\n\nWhich mode of inheritance fits this pedigree?",
+   "p": "You draw a three-generation pedigree for the Martin family, who have a muscle disease. It is shown below.\n\nOne of the grandfather's daughters has mild weakness in her legs that a doctor called \"skewed.\" The family is not related by marriage, and the grandmother came from a large family with no muscle disease.\n\nThe affected grandsons are 9 and 12 and both use wheelchairs for long distances. They have enlarged calves, and a frameshift mutation was found in one of them. The healthy son's wife is pregnant with a boy and asks whether her baby is at risk.\n\nWhich mode of inheritance fits this pedigree?",
    "o": [
     "Autosomal dominant",
     "Mitochondrial",
@@ -115,10 +115,13 @@
     "Autosomal recessive"
    ],
    "a": 2,
-   "e": "Correct: C. Males affected almost exclusively, transmission from carrier daughters to sons, and no male-to-male transmission fit X-linked inheritance. Carrier females are mildly affected from skewed X inactivation.\nA: Autosomal dominant shows people with the condition in each generation and male-to-male transmission. The daughters were unaffected.\nB: Mitochondrial disease passes through the mother to all children, and the grandfather passed it on through daughters.\nD: Digenic effects need two nonallelic genes and do not explain a sex pattern.\nE: Autosomal recessive usually affects one sibship in one generation.\nRed herring: The mildly affected daughter tempts a dominant pattern. Skewed X inactivation explains a mildly affected carrier.\nTakeaway: Affected males cannot transmit an X-linked condition to their sons.",
+   "e": "Correct: C. Males affected almost exclusively, transmission from carrier daughters to sons, and no male-to-male transmission fit X-linked inheritance. Carrier females are mildly affected from skewed X inactivation.\nA: Autosomal dominant shows people with the condition in each generation and male-to-male transmission. The daughters were unaffected.\nB: Mitochondrial disease passes through the mother to all children, and the grandfather passed it on through daughters.\nD: Digenic effects need two nonallelic genes and do not explain a sex pattern.\nE: Autosomal recessive usually affects one sibship in one generation.\nPedigree: an affected grandfather, two unaffected daughters who each have an affected son, and an unaffected son whose children are all well. No male-to-male spread. Drawn for Nexus.\nRed herring: The mildly affected daughter tempts a dominant pattern. Skewed X inactivation explains a mildly affected carrier.\nTakeaway: Affected males cannot transmit an X-linked condition to their sons.",
    "l": [
     "W3 4.4",
     "W3 1.5"
+   ],
+   "img": [
+    "../figs/pedigree-01.svg"
    ]
   },
   {

@@ -526,7 +526,7 @@
   },
   {
    "c": "Thrombocytopenia",
-   "p": "Diane, 38, is brought in confused with a headache and slurred speech that comes and goes. She has had fevers and new bruising for 3 days. She started an oral contraceptive pill 2 months ago. She has migraines. Her roommate had a stomach bug last week, but Diane has had no diarrhea. She is not pregnant.\n\nShe takes no other drugs. She has no history of seizures or bleeding problems.\n\nReview of systems: no chest pain, cough, urinary symptoms or rash. She works as a teacher and has had no recent travel. She does not smoke and drinks socially. Her family has no history of clotting or bleeding disorders.\n\nVitals: HR 114, BP 150/92, T 38.5°C.\nExam: Drowsy. Mild right arm weakness that improves during the exam. Petechiae on her legs. No neck stiffness.\n\nHb 82 g/L (ref 115-160)\nReticulocytes high\nWBC 9.2 × 10⁹/L (ref 4-10)\nPlatelets 9 × 10⁹/L (ref 150-450)\nPT/INR normal\nFibrinogen normal\nLDH high\nCreatinine mildly high\nADAMTS-13 low\nFilm: many schistocytes.\n\nWhat is the most likely diagnosis?",
+   "p": "Diane, 38, is brought in confused with a headache and slurred speech that comes and goes. She has had fevers and new bruising for 3 days. She started an oral contraceptive pill 2 months ago. She has migraines. Her roommate had a stomach bug last week, but Diane has had no diarrhea. She is not pregnant.\n\nShe takes no other drugs. She has no history of seizures or bleeding problems.\n\nReview of systems: no chest pain, cough, urinary symptoms or rash. She works as a teacher and has had no recent travel. She does not smoke and drinks socially. Her family has no history of clotting or bleeding disorders.\n\nVitals: HR 114, BP 150/92, T 38.5°C.\nExam: Drowsy. Mild right arm weakness that improves during the exam. Petechiae on her legs. No neck stiffness.\n\nHb 82 g/L (ref 115-160)\nReticulocytes high\nWBC 9.2 × 10⁹/L (ref 4-10)\nPlatelets 9 × 10⁹/L (ref 150-450)\nPT/INR normal\nFibrinogen normal\nLDH high\nCreatinine mildly high\nADAMTS-13 low\nFilm: shown below.\n\nWhat is the most likely diagnosis?",
    "o": [
     "Disseminated intravascular coagulation",
     "Heparin-induced thrombocytopenia",
@@ -535,10 +535,13 @@
     "Thrombotic thrombocytopenic purpura"
    ],
    "a": 4,
-   "e": "Correct: E. Neurological signs, fever, severe thrombocytopenia, hemolysis with schistocytes, normal clotting tests and a low ADAMTS-13 fit TTP. Ultra-large vWF multimers go uncut and cause clotting.\nA: DIC raises the INR and lowers fibrinogen.\nB: HIT needs heparin exposure and causes thrombosis.\nC: HUS follows a diarrheal illness and has a normal ADAMTS-13.\nD: ITP has no hemolysis or schistocytes.\nRed herring: Her migraines and the pill tempt a stroke, and the roommate's stomach bug tempts HUS. A low ADAMTS-13 with schistocytes, severe thrombocytopenia, fever and changing neurological signs means TTP.\nTakeaway: TTP: plasma exchange and steroids. Avoid platelet transfusions.",
+   "e": "Correct: E. Neurological signs, fever, severe thrombocytopenia, hemolysis with schistocytes, normal clotting tests and a low ADAMTS-13 fit TTP. Ultra-large vWF multimers go uncut and cause clotting.\nA: DIC raises the INR and lowers fibrinogen.\nB: HIT needs heparin exposure and causes thrombosis.\nC: HUS follows a diarrheal illness and has a normal ADAMTS-13.\nD: ITP has no hemolysis or schistocytes.\nOn the film: schistocytes, red cell fragments of varied shapes and sizes. Image: Nicole's Notes.\nRed herring: Her migraines and the pill tempt a stroke, and the roommate's stomach bug tempts HUS. A low ADAMTS-13 with schistocytes, severe thrombocytopenia, fever and changing neurological signs means TTP.\nTakeaway: TTP: plasma exchange and steroids. Avoid platelet transfusions.",
    "l": [
     "W10 3.4",
     "W10 3.5"
+   ],
+   "img": [
+    "../figs/film-08.jpg"
    ]
   },
   {

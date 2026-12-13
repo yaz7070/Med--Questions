@@ -262,7 +262,7 @@
   },
   {
    "c": "Granulomas",
-   "p": "Adaeze, 38, has had a dry cough and fatigue for 3 months. A chest CT shows enlarged hilar lymph nodes on both sides and a small nodule in the right lower lobe.\n\nShe moved to Canada from Nigeria 6 years ago. She works as a nurse on a respiratory ward. She has red, tender bumps on her shins that come and go. Her sister has Crohn's disease. She takes no medications.\n\nShe has had night sweats twice this month. She has no weight loss and no hemoptysis.\n\nVitals: T 37.4°C, HR 84, BP 118/72, RR 16, SpO2 97%.\nExam: Tender red nodules on both shins. Chest clear. No lymph nodes felt in the neck.\n\nBronchoscopy biopsy: granulomas made of epithelioid histiocytes with multinucleate giant cells and a rim of lymphocytes. A small central area of necrosis in one granuloma.\nZiehl-Neelsen stain: pending\n\nHer respirologist suspects sarcoidosis and plans prednisone. What must be done first?",
+   "p": "Adaeze, 38, has had a dry cough and fatigue for 3 months. A chest CT shows enlarged hilar lymph nodes on both sides and a small nodule in the right lower lobe.\n\nShe moved to Canada from Nigeria 6 years ago. She works as a nurse on a respiratory ward. She has red, tender bumps on her shins that come and go. Her sister has Crohn's disease. She takes no medications.\n\nShe has had night sweats twice this month. She has no weight loss and no hemoptysis.\n\nVitals: T 37.4°C, HR 84, BP 118/72, RR 16, SpO2 97%.\nExam: Tender red nodules on both shins. Chest clear. No lymph nodes felt in the neck.\n\nBronchoscopy biopsy: shown below. The pathologist notes a small central area of necrosis in one of these structures.\nZiehl-Neelsen stain: pending\n\nHer respirologist suspects sarcoidosis and plans prednisone. What must be done first?",
    "o": [
     "Treat empirically for histoplasmosis with an antifungal",
     "Start prednisone now, since the biopsy confirms sarcoidosis",
@@ -271,10 +271,13 @@
     "Exclude TB before starting immunosuppression"
    ],
    "a": 4,
-   "e": "Correct: E. Granulomas have a defined differential: mycobacteria, fungi, bacteria, sarcoidosis, vasculitis, Crohn's disease, foreign body and malignancy. Central necrosis is classically associated with TB. Make sure the patient does not have TB before starting immunosuppressive treatment for a non-infectious cause.\nA: Fungal causes are on the list, but treating one cause blindly skips the key step of excluding TB.\nB: Granulomas are not specific for sarcoidosis. TB is still on the list, and the ZN stain is pending.\nC: Her sister's Crohn's disease does not explain lung granulomas in Adaeze. She has no bowel symptoms.\nD: A foreign body granuloma fits talc in IV drug use or sutures. Nothing here suggests either.\nRed herring: The bilateral hilar nodes and shin nodules tempt sarcoidosis, and her sister's Crohn's tempts IBD. Her origin, occupation, night sweats and the necrosis keep TB on the list.\nTakeaway: Granuloma: activated macrophages (epithelioid or giant cells) rimmed by T lymphocytes.",
+   "e": "Correct: E. Granulomas have a defined differential: mycobacteria, fungi, bacteria, sarcoidosis, vasculitis, Crohn's disease, foreign body and malignancy. Central necrosis is classically associated with TB. Make sure the patient does not have TB before starting immunosuppressive treatment for a non-infectious cause.\nA: Fungal causes are on the list, but treating one cause blindly skips the key step of excluding TB.\nB: Granulomas are not specific for sarcoidosis. TB is still on the list, and the ZN stain is pending.\nC: Her sister's Crohn's disease does not explain lung granulomas in Adaeze. She has no bowel symptoms.\nD: A foreign body granuloma fits talc in IV drug use or sutures. Nothing here suggests either.\nOn the biopsy: a granuloma, made of epithelioid histiocytes with multinucleate giant cells and a rim of lymphocytes. Image: Pathology of Chronic Inflammation lecture, slide 12.\nRed herring: The bilateral hilar nodes and shin nodules tempt sarcoidosis, and her sister's Crohn's tempts IBD. Her origin, occupation, night sweats and the necrosis keep TB on the list.\nTakeaway: Granuloma: activated macrophages (epithelioid or giant cells) rimmed by T lymphocytes.",
    "l": [
     "W14 6.3",
     "W14 6.2"
+   ],
+   "img": [
+    "../figs/path-01.jpg"
    ]
   },
   {
@@ -392,7 +395,7 @@
   },
   {
    "c": "Chronic inflammation",
-   "p": "A 28-year-old with long-standing hay fever has nasal polyps removed. The report describes stromal edema, abundant plasma cells and abundant cells with bright red granules and bilobed nuclei. What do these granulated cells release that also damages host epithelium?",
+   "p": "A 28-year-old with long-standing hay fever has nasal polyps removed. A section is shown below. The report notes stromal edema and abundant plasma cells, and many cells with bright red granules. What do these granulated cells release that also damages host epithelium?",
    "o": [
     "Perforin from NK lymphocytes",
     "Eosinophil major basic protein",
@@ -400,10 +403,13 @@
     "Histamine from neutrophils"
    ],
    "a": 1,
-   "e": "Correct: B. Eosinophils have bright red cytoplasmic granules and bilobed nuclei. Their granules contain major basic protein, toxic to parasites and to host epithelial cells. They are common in IgE-mediated reactions such as allergic rhinitis.\nA: NK cells are lymphocytes with minimal cytoplasm, not red granules.\nC: Plasma cells make antibodies and have clock-face nuclei, not red granules.\nD: Neutrophils are not usually a feature of chronic inflammation, and histamine comes from mast cells.\nRed herring: The plasma cells in the report tempt an antibody answer. The red granules and bilobed nuclei identify eosinophils.\nTakeaway: Major chronic inflammatory cells: macrophages, eosinophils, lymphocytes, plasma cells.",
+   "e": "Correct: B. Eosinophils have bright red cytoplasmic granules and bilobed nuclei. Their granules contain major basic protein, toxic to parasites and to host epithelial cells. They are common in IgE-mediated reactions such as allergic rhinitis.\nA: NK cells are lymphocytes with minimal cytoplasm, not red granules.\nC: Plasma cells make antibodies and have clock-face nuclei, not red granules.\nD: Neutrophils are not usually a feature of chronic inflammation, and histamine comes from mast cells.\nOn the section: eosinophils, with bright red granules and bilobed nuclei. Image: Pathology of Chronic Inflammation lecture, slide 17.\nRed herring: The plasma cells in the report tempt an antibody answer. The red granules and bilobed nuclei identify eosinophils.\nTakeaway: Major chronic inflammatory cells: macrophages, eosinophils, lymphocytes, plasma cells.",
    "l": [
     "W14 6.4",
     "W14 6.1"
+   ],
+   "img": [
+    "../figs/path-02.jpg"
    ]
   },
   {

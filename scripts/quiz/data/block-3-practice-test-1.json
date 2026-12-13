@@ -4,19 +4,27 @@
  "questions": [
   {
    "c": "Week 9",
-   "p": "Marcus, 58, has alcohol-related cirrhosis and is seen for fatigue. His chart lists a splenectomy after a car crash at age 20, a cousin with hereditary spherocytosis, and an old report of microcytosis that was never worked up. His film today is reported as showing many target cells.\n\nWhich of the following can produce target cells on a blood film?\ni) Liver disease\nii) Hyposplenism\niii) Thalassemia\niv) Hereditary spherocytosis",
+   "p": "Marcus, 58, has alcohol-related cirrhosis and is seen for fatigue. He had his spleen removed after a car crash at age 20. His cousin has hereditary spherocytosis. His film shows many cells of one shape, which both his liver disease and his missing spleen can cause.\n\nThe panel below shows five films, A to E.\n\nWhich film shows the cell his film is most likely to show?",
    "o": [
-    "ii), iii) and iv) only",
-    "i) and iii) only",
-    "i), ii) and iii) only",
-    "All of the above"
+    "Film A",
+    "Film B",
+    "Film C",
+    "Film D",
+    "Film E"
    ],
-   "a": 2,
-   "e": "Correct: C. Target cells come from excess membrane relative to cell volume. Causes include liver disease and alcohol, hyposplenism, thalassemia, and rarely severe iron deficiency.\nA: Hereditary spherocytosis gives spherocytes, not target cells.\nB: This leaves out hyposplenism.\nD: Statement iv) gives spherocytes.\nRed herring: The cousin with hereditary spherocytosis tempts you to include iv). That condition gives spherocytes, not target cells. Marcus has three real causes: liver disease, a splenectomy and a possible thalassemia behind the microcytosis.\nTakeaway: Spherocytes: hereditary spherocytosis and autoimmune hemolytic anemia.",
+   "a": 1,
+   "e": "Correct: B. Film B shows target cells: a dense centre inside a ring of pallor. Extra membrane relative to cell volume bulges into the centre. Causes: liver disease and alcohol, hyposplenism, thalassemia, and rarely severe iron deficiency.\nA: Film A shows spherocytes, small round cells without central pallor. Think hereditary spherocytosis or warm autoimmune hemolytic anemia.\nC: Film C shows schistocytes, fragments from microangiopathic hemolysis (DIC, TTP, HUS).\nD: Film D shows teardrop cells, from myelofibrosis or marrow infiltration.\nE: Film E shows sickle cells, from sickle cell syndromes.\nRed herring: His cousin's hereditary spherocytosis tempts Film A. Marcus has two causes of target cells of his own: liver disease and no spleen.\nImages: Nicole's Notes. The red cell morphology chart is shown below.\nTakeaway: Target cells: liver disease, hyposplenism, thalassemia.",
    "l": [
-    "W9 9.1",
-    "W9 1.1"
-   ]
+    "W9 9.3",
+    "W9 9.1"
+   ],
+   "img": [
+    "../figs/panel-01.jpg"
+   ],
+   "eimg": [
+    "../figs/chart-01.jpg"
+   ],
+   "rv": 1
   },
   {
    "c": "Week 12",
@@ -431,7 +439,7 @@
   },
   {
    "c": "Week 9",
-   "p": "Sofia, 24, of Greek descent, sees her doctor for fatigue before a planned pregnancy. She ran a marathon 2 months ago and trains 5 days a week. Her periods are regular and normal. She eats a varied diet including red meat and has never had a GI bleed. She gave blood once last year. Her mother was told years ago that she had \"small blood cells\" and was given iron that never helped.\n\nShe has no shortness of breath, chest pain or dizziness. Her bowel habits are normal, and she has no blood in her stool. She takes no medications apart from a multivitamin. She does not smoke and drinks socially. Her partner has no known blood disorder.\n\nVitals: HR 82, BP 110/68.\nExam: Mild pallor. No jaundice. No splenomegaly.\n\nHb 108 g/L (ref 115-160)\nMCV 62 fL (ref 80-100)\nRBC count high\nRDW normal\nWBC 6.2 × 10⁹/L (ref 4-10)\nPlatelets 260 × 10⁹/L (ref 150-450)\nFerritin normal\nHbA2 elevated\nFilm: hypochromic microcytes with target cells.\n\nWhat is the most likely diagnosis?",
+   "p": "Sofia, 24, of Greek descent, sees her doctor for fatigue before a planned pregnancy. She ran a marathon 2 months ago and trains 5 days a week. Her periods are regular and normal. She eats a varied diet including red meat and has never had a GI bleed. She gave blood once last year. Her mother was told years ago that she had \"small blood cells\" and was given iron that never helped.\n\nShe has no shortness of breath, chest pain or dizziness. Her bowel habits are normal, and she has no blood in her stool. She takes no medications apart from a multivitamin. She does not smoke and drinks socially. Her partner has no known blood disorder.\n\nVitals: HR 82, BP 110/68.\nExam: Mild pallor. No jaundice. No splenomegaly.\n\nHb 108 g/L (ref 115-160)\nMCV 62 fL (ref 80-100)\nRBC count high\nRDW normal\nWBC 6.2 × 10⁹/L (ref 4-10)\nPlatelets 260 × 10⁹/L (ref 150-450)\nFerritin normal\nHbA2 elevated\nFilm: hypochromic microcytes, with the cells shown below.\n\nWhat is the most likely diagnosis?",
    "o": [
     "Anemia of chronic inflammation",
     "Iron deficiency anemia",
@@ -440,10 +448,13 @@
     "α-thalassemia trait"
    ],
    "a": 3,
-   "e": "Correct: D. A Mediterranean woman with a very low MCV, a high RBC count, a normal ferritin, a family history and a raised HbA2 has β-thalassemia minor, the heterozygous form.\nA: Anemia of chronic inflammation needs a significant other medical problem, and she has none.\nB: Iron deficiency gives a low ferritin and a high RDW.\nC: Sideroblastic anemia needs a toxin, drug, B6 deficiency or MDS, and shows basophilic stippling.\nE: α-thalassemia is more common in Southeast Asia and Africa and has a normal HbA2.\nRed herring: Marathon running and blood donation are listed causes of iron loss and tempt iron deficiency. A normal ferritin, a high RBC count, a normal RDW and a raised HbA2 point to β-thalassemia minor. Her mother's iron that never helped is another clue.\nTakeaway: Thalassemia: high RBC count. Iron deficiency: low RBC count, high RDW.",
+   "e": "Correct: D. A Mediterranean woman with a very low MCV, a high RBC count, a normal ferritin, a family history and a raised HbA2 has β-thalassemia minor, the heterozygous form.\nA: Anemia of chronic inflammation needs a significant other medical problem, and she has none.\nB: Iron deficiency gives a low ferritin and a high RDW.\nC: Sideroblastic anemia needs a toxin, drug, B6 deficiency or MDS, and shows basophilic stippling.\nE: α-thalassemia is more common in Southeast Asia and Africa and has a normal HbA2.\nOn the film: target cells, with a dense centre inside a ring of pallor. Image: Nicole's Notes.\nRed herring: Marathon running and blood donation are listed causes of iron loss and tempt iron deficiency. A normal ferritin, a high RBC count, a normal RDW and a raised HbA2 point to β-thalassemia minor. Her mother's iron that never helped is another clue.\nTakeaway: Thalassemia: high RBC count. Iron deficiency: low RBC count, high RDW.",
    "l": [
     "W9 2.2",
     "W9 1.4"
+   ],
+   "img": [
+    "../figs/film-05.jpg"
    ]
   },
   {
@@ -546,7 +557,7 @@
   },
   {
    "c": "Week 9",
-   "p": "Elsie, 71, recovered from a Mycoplasma pneumonia 3 weeks ago, treated with azithromycin. Since then she has felt tired, and her fingers turn painful and pale when she goes outside in the cold. Her sister has lupus. She has noticed dark urine some mornings. She takes amlodipine for blood pressure.\n\nShe has no fever now, and her cough has resolved. She has had no new rashes, joint pain or weight loss. She does not smoke. She lives alone and walks her dog twice daily, which is when her fingers hurt most.\n\nVitals: HR 96, BP 128/74, T 36.7°C.\nExam: Pale with mild jaundice. Spleen not enlarged.\n\nHb 92 g/L (ref 115-160)\nMCV 112 fL (ref 80-100)\nReticulocytes high\nWBC 7.4 × 10⁹/L (ref 4-10)\nPlatelets 245 × 10⁹/L (ref 150-450)\nLDH high\nHaptoglobin low\nDAT positive for C3\nFilm: red cells clustered together in large groups.\n\nWhat is the most likely diagnosis?",
+   "p": "Elsie, 71, recovered from a Mycoplasma pneumonia 3 weeks ago, treated with azithromycin. Since then she has felt tired, and her fingers turn painful and pale when she goes outside in the cold. Her sister has lupus. She has noticed dark urine some mornings. She takes amlodipine for blood pressure.\n\nShe has no fever now, and her cough has resolved. She has had no new rashes, joint pain or weight loss. She does not smoke. She lives alone and walks her dog twice daily, which is when her fingers hurt most.\n\nVitals: HR 96, BP 128/74, T 36.7°C.\nExam: Pale with mild jaundice. Spleen not enlarged.\n\nHb 92 g/L (ref 115-160)\nMCV 112 fL (ref 80-100)\nReticulocytes high\nWBC 7.4 × 10⁹/L (ref 4-10)\nPlatelets 245 × 10⁹/L (ref 150-450)\nLDH high\nHaptoglobin low\nDAT positive for C3\nFilm: shown below.\n\nWhat is the most likely diagnosis?",
    "o": [
     "Warm autoimmune hemolytic anemia",
     "Vitamin B12 deficiency",
@@ -555,10 +566,13 @@
     "Paroxysmal nocturnal hemoglobinuria"
    ],
    "a": 2,
-   "e": "Correct: C. Agglutination, a DAT positive for C3, and symptoms in the cold after Mycoplasma infection fit cold AIHA. IgM antibodies bind at 4 to 30°C and form tetramers that link red cells.\nA: Warm AIHA is IgG on the DAT and shows spherocytes without agglutination.\nB: B12 deficiency is megaloblastic with a low reticulocyte count and no hemolysis on the DAT.\nD: Myeloma causes rouleaux, a stack of coins, not clumps.\nE: PNH is a clonal PIGA disorder and is not immune mediated.\nRed herring: Dark morning urine suggests paroxysmal nocturnal hemoglobinuria, and her sister's lupus suggests warm AIHA. PNH is not immune mediated, and warm AIHA is IgG with spherocytes. Agglutination and a DAT positive for C3 after Mycoplasma mean cold AIHA. The high MCV is partly false, as clumps are counted as large cells.\nTakeaway: Cold agglutinin disease can raise the MCV falsely, as clumps are counted as large cells.",
+   "e": "Correct: C. Agglutination, a DAT positive for C3, and symptoms in the cold after Mycoplasma infection fit cold AIHA. IgM antibodies bind at 4 to 30°C and form tetramers that link red cells.\nA: Warm AIHA is IgG on the DAT and shows spherocytes without agglutination.\nB: B12 deficiency is megaloblastic with a low reticulocyte count and no hemolysis on the DAT.\nD: Myeloma causes rouleaux, a stack of coins, not clumps.\nE: PNH is a clonal PIGA disorder and is not immune mediated.\nOn the film: agglutination, red cells clustered in large groups. Image: Nicole's Notes.\nRed herring: Dark morning urine suggests paroxysmal nocturnal hemoglobinuria, and her sister's lupus suggests warm AIHA. PNH is not immune mediated, and warm AIHA is IgG with spherocytes. Agglutination and a DAT positive for C3 after Mycoplasma mean cold AIHA. The high MCV is partly false, as clumps are counted as large cells.\nTakeaway: Cold agglutinin disease can raise the MCV falsely, as clumps are counted as large cells.",
    "l": [
     "W9 6.3",
     "W9 9.3"
+   ],
+   "img": [
+    "../figs/film-13.jpg"
    ]
   },
   {

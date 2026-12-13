@@ -565,7 +565,7 @@
   },
   {
    "c": "Week 10",
-   "p": "A 42-year-old with fever, confusion, a platelet count of 14 and schistocytes on the film is admitted. Her ADAMTS13 activity is pending. A nurse asks which order to hold.\n\nWhich order is contraindicated?",
+   "p": "A 42-year-old with fever, confusion, a platelet count of 14 and the film shown below is admitted. Her ADAMTS13 activity is pending. A nurse asks which order to hold.\n\nWhich order is contraindicated?",
    "o": [
     "Platelet transfusion",
     "Folic acid",
@@ -574,10 +574,13 @@
     "Corticosteroids"
    ],
    "a": 0,
-   "e": "Correct: A. This is TTP until proven otherwise. Platelet transfusion is contraindicated in TTP because it adds fuel to thrombosis.\nB: Folic acid supports red cell production in hemolysis and does no harm.\nC: Plasma exchange is the treatment for TTP.\nD: Symptomatic anemia with Hb 64 is a valid indication for red cells.\nE: Steroids are part of TTP management.\nRed herring: A platelet count of 14 looks like it needs platelets. In TTP the low count is a sign of clotting, not a reason to transfuse.\nCore concept: Low platelets do not always mean give platelets. In TTP, HUS and HIT, platelets cause more clots.\nWhat to know: Plasma exchange is listed as a plasma indication for TTP.",
+   "e": "Correct: A. This is TTP until proven otherwise. Platelet transfusion is contraindicated in TTP because it adds fuel to thrombosis.\nB: Folic acid supports red cell production in hemolysis and does no harm.\nC: Plasma exchange is the treatment for TTP.\nD: Symptomatic anemia with Hb 64 is a valid indication for red cells.\nE: Steroids are part of TTP management.\nOn the film: schistocytes (red cell fragments) and few platelets. Image: Elentra.\nRed herring: A platelet count of 14 looks like it needs platelets. In TTP the low count is a sign of clotting, not a reason to transfuse.\nCore concept: Low platelets do not always mean give platelets. In TTP, HUS and HIT, platelets cause more clots.\nWhat to know: Plasma exchange is listed as a plasma indication for TTP.",
    "l": [
     "W10 9.4",
     "W10 3.5"
+   ],
+   "img": [
+    "../figs/film-07.jpg"
    ]
   },
   {
@@ -780,7 +783,7 @@
   },
   {
    "c": "Week 12",
-   "p": "A 74-year-old has back pain and fatigue. His results show a calcium of 2.9 mmol/L, creatinine of 210 µmol/L, Hb of 92 and rouleaux on the blood film. An X-ray shows punched-out lesions in the skull.\n\nWhich feature is NOT part of CRAB?",
+   "p": "A 74-year-old has back pain and fatigue. His results show a calcium of 2.9 mmol/L, creatinine of 210 µmol/L, Hb of 92 and the blood film shown below. An X-ray shows punched-out lesions in the skull.\n\nWhich feature is NOT part of CRAB?",
    "o": [
     "Calcium of 2.9 mmol/L",
     "Rouleaux on the film",
@@ -789,9 +792,12 @@
     "Hb of 92"
    ],
    "a": 1,
-   "e": "Correct: B. Rouleaux are a film finding from raised paraproteins in myeloma, but they are not one of the CRAB criteria.\nA: Calcium over 2.52 mmol/L meets the C.\nC: Lytic lesions meet the B.\nD: Creatinine over 175 µmol/L meets the R.\nE: Hb under 100 meets the A.\nRed herring: Rouleaux are classic for myeloma, so they feel like they belong. CRAB lists organ damage only.\nCore concept: CRAB means organ damage: calcium, renal, anemia, bone. It is what separates myeloma from MGUS and smoldering myeloma.\nWhat to know: Rouleaux form when paraproteins neutralize red cell surface charges, giving a stack of coins appearance.",
+   "e": "Correct: B. Rouleaux are a film finding from raised paraproteins in myeloma, but they are not one of the CRAB criteria.\nA: Calcium over 2.52 mmol/L meets the C.\nC: Lytic lesions meet the B.\nD: Creatinine over 175 µmol/L meets the R.\nE: Hb under 100 meets the A.\nOn the film: rouleaux, red cells stacked like a pile of coins. Image: Nicole's Notes.\nRed herring: Rouleaux are classic for myeloma, so they feel like they belong. CRAB lists organ damage only.\nCore concept: CRAB means organ damage: calcium, renal, anemia, bone. It is what separates myeloma from MGUS and smoldering myeloma.\nWhat to know: Rouleaux form when paraproteins neutralize red cell surface charges, giving a stack of coins appearance.",
    "l": [
     "W12 8.2"
+   ],
+   "img": [
+    "../figs/film-03.jpg"
    ]
   },
   {
@@ -1836,21 +1842,25 @@
    ]
   },
   {
-   "c": "Week 10",
-   "p": "Gerald, 58, has a routine blood test before knee surgery. He feels well and has no bleeding, bruising or nosebleeds. He had his wisdom teeth out at 20 without trouble.\n\nHe takes ASA 81 mg daily and drinks 2 beers a night. His brother has ITP.\n\nVitals: normal.\nExam: No petechiae, no bruises, no enlarged spleen.\n\nCBC (lavender top tube):\nHb: 148 g/L (135-170)\nWBC: 6.4 x 10^9/L (4-10)\nPlatelets: 42 x 10^9/L (150-450)\nFilm: large platelet clumps\nRepeat count in a citrate tube: 236 x 10^9/L\n\nWhat is the most likely diagnosis?",
+   "c": "Week 11",
+   "p": "Gerald, 70, has a bone marrow aspirate and core biopsy from the posterior superior iliac spine to work up a low Hb and low platelets. A section of the core is shown below. The pathologist estimates that cells fill about 70% of the marrow space between the bone trabeculae.\n\nHow should this cellularity be read?",
    "o": [
-    "Heparin-induced thrombocytopenia",
-    "Alcohol-related bone marrow suppression",
-    "Immune thrombocytopenia",
-    "Splenic sequestration",
-    "EDTA-dependent pseudothrombocytopenia"
+    "Normal for his age",
+    "Hypercellular for his age",
+    "Hypocellular for his age",
+    "It cannot be judged from a core biopsy",
+    "Normal, since the subcortical zone is always fully cellular"
    ],
-   "a": 4,
-   "e": "Correct: E. Antibodies bind platelets in EDTA (lavender top) and clump them, so the counter misses them. The clumps on film and a normal count in citrate confirm it.\nA: He has had no heparin.\nB: Alcohol suppression would stay low in any tube.\nC: ITP would stay low in citrate and would not show clumps. His brother's ITP is a distractor.\nD: He has no enlarged spleen.\nRed herring: His brother's ITP, his ASA and his alcohol all point to real thrombocytopenia. No bleeding and a normal citrate count make it an artifact.\nCore concept: Before working up low platelets, check the film. Platelet clumps in an EDTA tube with no bleeding point to pseudothrombocytopenia.\nWhat to know: Thrombocytopenia DDx: decreased production, increased destruction, sequestration, and dilution or artifact.",
+   "a": 1,
+   "e": "Correct: B. Normal marrow cellularity is about 100 minus age, so about 30% at 70. A cellularity of 70% is hypercellular for his age.\nA: 70% would be normal for a 30-year-old, not a 70-year-old.\nC: Hypocellular would be well under 30%.\nD: The core biopsy is the sample that shows cellularity and architecture.\nE: A subcortical acellular zone is often present in the core, so it is not read as fully cellular.\nRed herring: 70% sounds like a healthy, busy marrow. Cellularity falls with age, so the same number means different things at 30 and at 70.\nImage: Nicole's Notes, marrow core biopsy (pink bone trabeculae with marrow between them).\nCore concept: Marrow cellularity = 100 minus age. Aspirate shows the cells, the core shows cellularity and architecture.",
    "l": [
-    "W10 3.1",
-    "W10 3.3"
-   ]
+    "W11 9.3",
+    "W11 9.2"
+   ],
+   "img": [
+    "../figs/marrow-01.jpg"
+   ],
+   "rv": 1
   },
   {
    "c": "Week 10",
@@ -2461,6 +2471,8 @@
   "W15 O4": "Recognize and initiate appropriate management of urgent vaccine- related adverse events, particularly anaphylaxis.",
   "W15 O5": "Identify when an AEFI requires further investigation, documentation, and public-health reporting.",
   "W15 O6": "Describe factors contributing to Vaccine hesitancy",
-  "W15 O9": "Relate common types of immune compromise to the infections and pathogens they predispose to."
+  "W15 O9": "Relate common types of immune compromise to the infections and pathogens they predispose to.",
+  "W11 9.3": "List and describe appropriate testing for suspected bone marrow disorder.",
+  "W11 9.2": "Describe the procedure of a bone marrow aspiration and core biopsy with its risks."
  }
 }
