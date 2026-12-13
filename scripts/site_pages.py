@@ -43,6 +43,8 @@ def href(b, kind, slug=""):
         return f"/static/downloads/{slug}"
     if kind == "quiz":  # weekly banks live in the central question bank now
         return f"/question-bank/#w{week_key(slug)}"
+    if kind == "test":  # practice tests and the exam run in the question bank too
+        return f"/question-bank/#t-{slug}"
     return f"/fom/block-{b}/{FOLDER[kind]}/{slug}"
 
 
@@ -205,7 +207,7 @@ KICKER = {"quiz": "Question bank", "test": "Practice test", "flow": "Flowchart",
 GO = {"flow": "Open map", "notes": "Read notes", "summary": "Read summary", "download": "Download"}
 LEDE = {
     "quiz": "Each week opens the question bank with that week ticked. Add more weeks or sources there.",
-    "test": "Mixed questions from every week of the block, set out like the exam. Each test keeps its own score, apart from the question bank.",
+    "test": "Mixed questions from every week of the block, set out like the exam. Each one opens in the question bank. Pick Tutor mode to see answers as you go, or Test mode for results at the end.",
     "flow": "One-page workup maps. Start at the top and follow the findings down to the answer.",
     "notes": "Notes on the block's lectures. Read them before or after you try the questions.",
     "summary": "Key points from the block's ISGL sessions on one page.",
@@ -238,6 +240,10 @@ for b, slug, title, aid, _unused, kind, blurb in ITEMS:
     if kind == "quiz":
         # The weekly bank page is now a week in the central bank. Old links and flags forward there.
         (folder / f"{slug}.md").write_text(moved(f"Week {week_key(slug)} in the question bank", href(b, kind, slug)))
+        continue
+    if kind == "test":
+        # Practice tests open in the question bank, where Tutor and Test mode live. Old links forward there.
+        (folder / f"{slug}.md").write_text(moved(f"{title} in the question bank", href(b, kind, slug)))
         continue
     tag = {"quiz": "quiz", "test": "practice-test", "flow": "flowchart", "summary": "summary", "notes": "lecture-note"}[kind]
     # What this is, and its neighbours in the same section of the block page.

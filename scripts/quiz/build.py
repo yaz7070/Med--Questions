@@ -6,7 +6,8 @@ Output: quartz/static/pages/<slug>.html, plus flagged.html copied from scripts/q
 
 The central question bank (quartz/static/pages/bank.html, source scripts/quiz/bank.html) loads
 bank-data.json, written here from every weekly bank in items.py (source "nexus") and every file in
-scripts/quiz/data/elentra/ (source "elentra"). Practice tests stay out of the bank.
+scripts/quiz/data/elentra/ (source "elentra"). Practice tests and the exam are listed as their own sets
+(source "test", kind "test" or "exam"), run whole from the bank's Practice test and Final exam tabs.
 """
 import html, json, pathlib, sys
 
@@ -18,9 +19,12 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from items import ITEMS  # noqa: E402
 from catalog import BLOCKS, WEEKS, WEEK_BLOCK  # noqa: E402
 import re  # noqa: E402
+sys.path.insert(0, str(QDIR))
+from modules import module  # noqa: E402
 BLOCK = {it[1]: it[0] for it in ITEMS}  # slug -> block number, sets the quiz colour
 FOLDER = {"quiz": "question-bank", "test": "practice-tests"}
 HREF = {it[1]: f"fom/block-{it[0]}/{FOLDER[it[5]]}/{it[1]}" for it in ITEMS if it[5] in FOLDER}  # wrapper page, root-relative
+HREF.update({it[1]: f"question-bank/#t-{it[1]}" for it in ITEMS if it[5] == "test"})  # tests open in the bank
 
 
 def js(v):
@@ -28,9 +32,25 @@ def js(v):
     return json.dumps(v, ensure_ascii=False).replace("</", "<\\/")
 
 
+def mods(q):
+    """Modules to study for one question, as [week, module] pairs from its objectives, without repeats."""
+    out = []
+    for oid in q.get("l") or []:
+        m, w = module(oid), re.match(r"W(\d+) ", oid)
+        if m and w and [int(w.group(1)), m] not in out:
+            out.append([int(w.group(1)), m])
+    return out
+
+
+def qweek(q, w=None):
+    """Week of a question: its own "week" field, the week in its category ("Week 13"), or the set's week."""
+    m = re.match(r"Week (\d+)$", str(q.get("c", "")))
+    return int(q.get("week") or (m.group(1) if m else 0) or w or 0)
+
+
 def build(path):
     d = json.loads(path.read_text())
-    qs = d["questions"]
+    qs = [dict(q, m=mods(q), w=qweek(q)) for q in d["questions"]]
     for n, q in enumerate(qs, 1):
         assert {"c", "p", "o", "a", "e", "l"} <= q.keys(), f"{path.name} q{n} missing fields"
         assert 0 <= q["a"] < len(q["o"]), f"{path.name} q{n} bad answer index"
@@ -66,8 +86,10 @@ def build_bank():
         for k, v in d.get("objectives", {}).items():
             obj.setdefault(k, v)
         for n, q in enumerate(d["questions"], 1):
-            qw = int(q.get("week", w))
+            qw = qweek(q, w)
             row = {"s": si, "n": n, "c": q["c"], "p": q["p"], "o": q["o"], "a": q["a"], "e": q["e"], "l": q["l"]}
+            if mods(q):
+                row["m"] = mods(q)
             if qw != w:
                 row["w"] = qw
             if q.get("explainedBy"):
@@ -93,6 +115,15 @@ def build_bank():
         title = re.sub(r"\bQuiz$", "Self-assessment", d["title"])
         d = dict(d, title="Elentra " + title)
         add(f.stem, d, "elentra", label, int(d.get("block", WEEK_BLOCK[w])), w, f"question-bank/#w{w}", kind)
+    # Practice tests and the summative exam ride along as their own sets (src "test"). They never join the
+    # weekly pool. The bank runs them whole, in their published order, and saves to the same keys as their pages.
+    for b, slug, title, _a, _u, kind, _blurb in ITEMS:
+        if kind != "test":
+            continue
+        d = json.loads((QDIR / "data" / f"{slug}.json").read_text())
+        k = "exam" if "exam" in slug else "test"
+        add(slug, dict(d, title=title), "test", "Final exam" if k == "exam" else "Practice test", b, 0,
+            HREF.get(slug, ""), k)
     data = {"blocks": {b: v[0] for b, v in BLOCKS.items()}, "weeks": WEEKS,
             "sets": sets, "questions": qs, "objectives": obj}
     (OUT / "bank-data.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
