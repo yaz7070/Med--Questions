@@ -128,12 +128,27 @@ h2.ph{font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:-
 .start:disabled{opacity:.4;cursor:default}
 .start:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .why0{font-size:13.5px;color:var(--bad);min-height:1em}
-.resume{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:color-mix(in srgb,var(--pri) 8%,var(--paper));border:1.5px solid color-mix(in srgb,var(--pri) 35%,var(--line));border-radius:14px;padding:14px 16px}
-.resume .t{flex:1;min-width:200px}
-.resume b{font-family:var(--display);font-size:16px}
-.resume p{color:var(--muted);font-size:14.5px}
-.resume .start{width:auto;padding:10px 18px;font-size:15px}
 .mbar{display:none}
+.sess{gap:10px}
+.golist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.srow2{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:12px;padding:10px 10px 10px 14px}
+.srow2 .t{flex:1;min-width:0;line-height:1.35}
+.srow2 b,.past b{font-family:var(--display);font-size:15.5px;margin-right:6px}
+.srow2 small,.past small{display:block;color:var(--muted);font-size:13px}
+.btn.sm{padding:7px 14px;font-size:14px}
+.xbtn{border:0;background:none;color:var(--faint);font-size:20px;line-height:1;padding:6px 8px;border-radius:8px;cursor:pointer;white-space:nowrap}
+.xbtn:hover{color:var(--bad);background:var(--badw)}
+.xbtn.armed{font-size:13px;font-weight:700;color:var(--bad);background:var(--badw)}
+.pastd summary{display:flex;justify-content:space-between;align-items:baseline;cursor:pointer;list-style:none}
+.pastd summary::-webkit-details-marker{display:none}
+.pastd summary .ph::before{content:"▸";display:inline-block;margin-right:8px;color:var(--faint);transition:transform .15s ease}
+.pastd[open] summary .ph::before{transform:rotate(90deg)}
+.past{margin-top:6px}
+.past td{vertical-align:middle}
+.past td:nth-child(2){text-align:right;white-space:nowrap;padding:9px 14px}
+.past td:last-child{width:1%}
+.pc{font-family:var(--display);font-weight:800;font-size:17px}
+.pc.hi{color:var(--ok)}.pc.mid{color:var(--b4)}.pc.lo{color:var(--bad)}
 /* What to do: build your own, a practice test or the final exam */
 .kind{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--soft);border-radius:11px;padding:4px}
 .kind button{border:0;background:none;border-radius:8px;padding:8px 6px;font-family:var(--display);font-weight:700;font-size:14px;color:var(--muted);cursor:pointer;line-height:1.2}
@@ -319,6 +334,9 @@ function right(q, pick){ if(pick===null||pick===undefined) return false; const k
 const imgs = list => (list&&list.length) ? `<div class="imgs">${list.map(src=>`<img src="${esc(src)}" alt="Image for this question" loading="lazy">`).join("")}</div>` : "";
 const ANKI_KEY = "differential-anki", OFF_KEY = "differential-offcontent";
 const PREF_KEY = "differential-bank-prefs", SES_KEY = "differential-bank-session";
+/* Every session you start is kept in "differential-bank-sessions" ({v:1, list:[...]}), newest first, so you can
+   resume any one or look back at past scores. SES_KEY still holds the one you have open. */
+const ALL_KEY = "differential-bank-sessions", KEEP = 40;
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 const get = k => { try{ return JSON.parse(localStorage.getItem(k)||"null"); }catch(e){ return null; } };
@@ -346,6 +364,7 @@ async function boot(){
   if(!prefs.weeks.length) prefs.weeks = Object.keys(D.weeks).map(Number);
   ses = get(SES_KEY);
   if(ses && (!Array.isArray(ses.ids) || !ses.ids.every(id=>BYID[id]))) ses = null;
+  if(ses && !ses.id){ ses.id = newId(); if(!ses.done) storeSes(ses); }  // a session saved before the list existed
   refreshFlags();
   applyHash();
   addEventListener("hashchange", applyHash);
@@ -358,7 +377,7 @@ function applyHash(){
   if(m && m[1]==="w" && D.weeks[m[2]]){ prefs.weeks = [+m[2]]; prefs.kind="custom"; view="build"; }
   else if(m && m[1]==="b"){ prefs.weeks = Object.keys(D.weeks).map(Number).filter(w=>WEEK_BLOCK(w)===+m[2]); prefs.kind="custom"; view="build"; }
   else if(ts){ prefs.kind=ts.k; prefs.pick[ts.k]=ts.slug; view="build"; }
-  else if(h==="resume" && ses && !ses.done) view="ses";
+  else if(h==="resume"){ const x=allSes().find(y=>!y.fin && !y.done); if(x){ ses=x; view="ses"; } }
   render();
 }
 
@@ -424,11 +443,18 @@ function renderBuild(){
       <div class="wks">${ws.map(w=>`<button class="wkb" data-wk="${w}" role="checkbox" aria-checked="${prefs.weeks.includes(w)}"><span class="bx" aria-hidden="true"></span><span class="wn">W${w}</span><span class="wt">${esc(D.weeks[w])}</span><span class="pg" title="${Math.round(100*wDone(w))}% answered"><i style="width:${100*wDone(w)}%"></i></span><span class="cnt">${wN(w)}</span></button>`).join("")}</div>
     </div>`;
   };
-  let resume = "";
-  if(ses && !ses.done){
-    const a = ses.ids.filter(id=>ses.picks[id]!==undefined && ses.picks[id]!==null).length;
-    resume = `<div class="resume"><div class="t"><b>Pick up where you left off</b><p>${esc(ses.label)}${ses.mode==="test"?" (test mode)":""}. ${a} of ${ses.ids.length} answered.</p></div><button class="start" id="resume">Resume</button><button class="linkbtn" id="discard">End it</button></div>`;
-  }
+  /* Your sessions: the ones still going, with Resume, and the finished ones with their scores. */
+  const list = allSes(), going = list.filter(x=>!x.fin && !x.done), past = list.filter(x=>x.fin);
+  const modeTag = x => `<span class="mtag">${x.mode==="test"?"Test":"Tutor"}</span>`;
+  const goRow = x => { const st=sesStats(x);
+    return `<li class="srow2"><span class="t"><b>${esc(x.label)}</b>${modeTag(x)}<small>${st.a} of ${st.n} answered${st.scored&&st.a?`, ${st.r} right`:""} &middot; ${when(x.u||x.at)}</small></span>
+      <button class="btn pri sm" data-open="${x.id}">Resume</button><button class="xbtn" data-drop="${x.id}" title="Remove this session" aria-label="Remove ${esc(x.label)}">&times;</button></li>`; };
+  const pastRow = x => { const st=sesStats(x), pc=st.n?Math.round(100*st.r/st.n):0;
+    return `<tr><td><b>${esc(x.label)}</b> ${modeTag(x)}<small>${when(x.fin)}</small></td><td><span class="pc ${pc>=70?"hi":pc>=50?"mid":"lo"}">${pc}%</span><small>${st.r} / ${st.n}</small></td><td><button class="linkbtn" data-open="${x.id}">Review</button></td></tr>`; };
+  const resume = (going.length || past.length) ? `<section class="panel sess" aria-labelledby="h-ses">
+      ${going.length?`<div class="ph-row"><h2 class="ph" id="h-ses">In progress</h2><span class="ph-note">Pick any to carry on</span></div><ul class="golist">${going.map(goRow).join("")}</ul>`:""}
+      ${past.length?`<details class="pastd" ${going.length?"":"open"}><summary><span class="ph">Past sessions</span><span class="ph-note">${past.length} finished</span></summary><table class="past"><tbody>${past.map(pastRow).join("")}</tbody></table></details>`:""}
+    </section>` : "";
   const custom = prefs.kind==="custom";
   /* One row per practice test (or exam), with how much of it you have answered. */
   const trow = s => { const d=setData(s.slug), a=d&&d.answers?Object.values(d.answers).filter(r=>r&&r.pick!==null&&r.pick!==undefined).length:0, on=pickedTest()===s;
@@ -496,8 +522,12 @@ function renderBuild(){
   document.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{ prefs.order=b.dataset.o; savePrefs(); renderBuild(); });
 
   $("#go").onclick=$("#go2").onclick=start;
-  const rb=$("#resume"); if(rb) rb.onclick=()=>{ view="ses"; render(); };
-  const db=$("#discard"); if(db) db.onclick=()=>{ ses.done=true; put(SES_KEY, ses); renderBuild(); };
+  document.querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>openSes(b.dataset.open));
+  /* Remove takes two taps, so a stray tap does not lose a session. Answers stay saved in their sets either way. */
+  document.querySelectorAll("[data-drop]").forEach(b=>b.onclick=()=>{
+    if(b.dataset.armed){ dropSes(b.dataset.drop); return renderBuild(); }
+    b.dataset.armed="1"; b.textContent="Remove?"; b.classList.add("armed"); setTimeout(()=>{ if(b.isConnected){ delete b.dataset.armed; b.innerHTML="&times;"; b.classList.remove("armed"); } },4000);
+  });
   sideUpdate(true);
 }
 function focusSel(sel){ const el=document.querySelector(sel); if(el) el.focus(); }
@@ -548,7 +578,7 @@ function start(){
   newSession(list.map(q=>q.id), weekLabel(weeks));
 }
 function newSession(ids, label){
-  ses = {v:1, ids, picks:{}, strikes:{}, firstTry:{}, cur:0, done:false, label, mode:prefs.mode==="test"?"test":"tutor", at:new Date().toISOString()};
+  ses = {v:1, id:newId(), ids, picks:{}, strikes:{}, firstTry:{}, cur:0, done:false, label, mode:prefs.mode==="test"?"test":"tutor", at:new Date().toISOString()};
   saveSes(); view="ses"; render();
 }
 
@@ -561,7 +591,24 @@ let mapOpen = null;   // keeps the question map open or closed across redraws
 function picked(id){ const p=ses.picks[id]; return p===undefined ? null : p; }
 function answeredN(){ return ses.ids.filter(id=>picked(id)!==null).length; }
 function scoreN(){ return testing() ? 0 : ses.ids.filter(id=>right(BYID[id], picked(id))).length; }
-function saveSes(){ ses.u=new Date().toISOString(); put(SES_KEY, ses); }
+function saveSes(){ ses.u=new Date().toISOString(); put(SES_KEY, ses); storeSes(ses); }
+function newId(){ return Date.now().toString(36)+Math.random().toString(36).slice(2,6); }
+function allSes(){ const d=get(ALL_KEY); return (d && Array.isArray(d.list) ? d.list : []).filter(x=>x && x.id && Array.isArray(x.ids) && x.ids.every(id=>BYID[id])); }
+function storeSes(x){
+  let list = allSes().filter(y=>y.id!==x.id); list.unshift(x);
+  list.sort((a,b)=>String(b.u||b.at).localeCompare(String(a.u||a.at)));
+  if(list.length>KEEP) list = list.slice(0,KEEP);
+  put(ALL_KEY, {v:1, list});
+}
+function dropSes(id){ put(ALL_KEY, {v:1, list:allSes().filter(y=>y.id!==id)}); if(ses && ses.id===id){ ses=null; put(SES_KEY,null); } }
+function openSes(id){ const x=allSes().find(y=>y.id===id); if(!x) return; ses=x; ses.results=!!ses.fin; put(SES_KEY,ses); mapOpen=null; view="ses"; render(); }
+/* Score for a saved session, worked out from its picks. Test-mode sessions not yet submitted have no score. */
+function sesStats(x){
+  let a=0, r=0; x.ids.forEach(id=>{ const p=x.picks[id]; if(p===null||p===undefined) return; a++; if(right(BYID[id],p)) r++; });
+  return {a, r, n:x.ids.length, scored: x.mode!=="test" || !!x.submitted};
+}
+function when(t){ const d=new Date(t); if(isNaN(d)) return ""; const days=Math.floor((Date.now()-d)/864e5);
+  return days<1 ? "Today" : days<2 ? "Yesterday" : days<7 ? d.toLocaleDateString(undefined,{weekday:"long"}) : d.toLocaleDateString(undefined,{month:"short",day:"numeric"}); }
 
 function renderSesHead(){
   const N=ses.ids.length, a=answeredN(), tm=testing();
@@ -678,6 +725,7 @@ function strike(i){ if(isDone(sq().id)) return; const q=sq(), s=ses.strikes[q.id
 
 function renderResults(){
   document.documentElement.removeAttribute("data-b");
+  if(!ses.fin){ ses.fin=new Date().toISOString(); saveSes(); }
   const ids=ses.ids, N=ids.length, s=scoreN(), a=answeredN();
   const group = key => { const g={}; ids.forEach(id=>{ const q=BYID[id], k=key(q); g[k]=g[k]||{r:0,t:0,b:q.b}; g[k].t++; if(right(q,picked(id))) g[k].r++; }); return g; };
   const byW = group(q=>q.w), byS = group(q=>q.src==="elentra"?q.set.label:"Nexus");
@@ -704,8 +752,8 @@ function renderResults(){
   </article>`;
   wireHead();
   $("#review").onclick=()=>{ ses.results=false; saveSes(); go(0); };
-  $("#new").onclick=()=>{ ses.done=true; saveSes(); view="build"; render(); };
-  const ag=$("#again"); if(ag) ag.onclick=()=>{ ses.done=true; saveSes(); newSession(shuffle(missed.slice()), "Redo: "+ses.label.replace(/^Redo: /,"")); };
+  $("#new").onclick=()=>{ view="build"; render(); };
+  const ag=$("#again"); if(ag) ag.onclick=()=>{ newSession(shuffle(missed.slice()), "Redo: "+ses.label.replace(/^Redo: /,"")); };
   const fa=$("#flagall"); if(fa) fa.onclick=()=>{ const cs=flags(), have=new Set(cs.map(c=>c.id)), at=new Date().toISOString(); missed.forEach(id=>{ if(!have.has(id)) cs.push(Object.assign(card(BYID[id]),{at})); }); put(ANKI_KEY,{v:1,cards:cs}); renderResults(); };
   scrollTo({top:0});
 }
