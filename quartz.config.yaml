@@ -23,17 +23,17 @@ configuration:
       lightMode:
         light: "#faf9f6"
         lightgray: "#e5e1d6"
-        gray: "#8d929d"
-        darkgray: "#5a606e"
-        dark: "#1b1e25"
+        gray: "#6f6b62"
+        darkgray: "#615d54"
+        dark: "#201e19"
         secondary: "#2f62d6"
         tertiary: "#2449a8"
-        highlight: rgba(27, 30, 37, 0.05)
+        highlight: rgba(32, 30, 25, 0.05)
         textHighlight: "#ffe08a99"
       darkMode:
         light: "#0f1217"
         lightgray: "#2c3241"
-        gray: "#6f7787"
+        gray: "#848c9c"
         darkgray: "#a4acbc"
         dark: "#eceef3"
         secondary: "#7aa2ff"
@@ -146,7 +146,7 @@ plugins:
   - source: "@quartz-community/favicon"
     enabled: true
   - source: "@quartz-community/og-image"
-    enabled: true
+    enabled: false
   - source: "@quartz-community/cname"
     enabled: false
   - source: "@quartz-community/canvas-page"

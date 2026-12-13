@@ -1,10 +1,25 @@
 @use "./variables.scss" as *;
+@use "sass:math";
+@use "sass:list";
 
 // Nexus: site styles.
 // A calm study handbook: warm off-white paper, white rounded cards, Inter Tight
 // titles and Atkinson Hyperlegible body text. Colour belongs to the blocks: each
 // block has one colour (--b1 to --b4) for its dot, card edge, progress and quiz.
 // Blue (--pri) is only for the main action on a page.
+
+// Eased gradient: the block colour fades out along an ease curve, not a straight line,
+// so the wash has no visible edge. $alpha is the strength at the centre, $end where it reaches 0.
+@function eased-stops($alpha, $end) {
+  $curve: (1 0, 0.738 19%, 0.541 34%, 0.382 47%, 0.278 56.5%, 0.194 65%, 0.126 73%, 0.075 80.2%, 0.042 86.1%, 0.021 91%, 0.008 95.2%, 0.002 98.2%, 0 100%);
+  $stops: ();
+  @each $a, $at in $curve {
+    $pct: math.div(math.round(math.div($alpha, 1%) * $a * 100), 100) * 1%;
+    $pos: math.div(math.round(math.div($end, 1%) * math.div($at, 100%) * 100), 100) * 1%;
+    $stops: list.append($stops, color-mix(in srgb, var(--bc) $pct, transparent) $pos, $separator: comma);
+  }
+  @return $stops;
+}
 
 :root {
   --b1: #0b8f6a; // Block 1 green-teal
@@ -15,7 +30,9 @@
   --soft: #f3f1eb;
   --pri: #2f62d6;
   --pri-ink: #ffffff;
-  --shadow: 0 1px 2px rgba(27, 30, 37, 0.04), 0 4px 14px rgba(27, 30, 37, 0.05);
+  --shadow: 0 1px 2px rgba(32, 30, 25, 0.05), 0 4px 14px rgba(32, 30, 25, 0.06);
+  // Shadows under a coloured surface take that colour, not grey.
+  --shadow-pri: 0 1px 2px color-mix(in srgb, var(--pri) 28%, transparent), 0 6px 16px -4px color-mix(in srgb, var(--pri) 45%, transparent);
   --r: 14px;
   --bc: var(--dark); // current block colour, set by data-b or the page address
   --title: "Inter Tight", "Atkinson Hyperlegible Next", system-ui, sans-serif;
@@ -30,6 +47,7 @@
   --pri: #5b8bff;
   --pri-ink: #0f1217;
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 6px 18px rgba(0, 0, 0, 0.25);
+  --shadow-pri: 0 1px 2px rgba(0, 0, 0, 0.3), 0 6px 18px -4px color-mix(in srgb, var(--pri) 35%, transparent);
 }
 
 [data-b="1"], body[data-slug^="fom/block-1"] { --bc: var(--b1); }
@@ -155,7 +173,7 @@ body[data-slug^="flagged/"] {
       &::after {
         content: "Beta";
         font-family: var(--bodyFont);
-        font-size: 0.66rem;
+        font-size: 0.75rem;
         font-weight: 700;
         letter-spacing: 0.02em;
         line-height: 1;
@@ -290,7 +308,7 @@ header .site-nav {
       flex-direction: column;
       gap: 0.22rem;
       padding: 0.4rem 0.1rem 0.3rem;
-      font-size: 0.7rem;
+      font-size: 0.75rem;
       font-weight: 700;
       letter-spacing: 0.01em;
       border-radius: 12px;
@@ -324,8 +342,8 @@ header .site-nav {
       top: 0.1rem;
       left: calc(50% + 4px);
       min-width: 1.1rem;
-      height: 1.1rem;
-      font-size: 0.65rem;
+      height: 1.15rem;
+      font-size: 0.75rem;
     }
   }
 }
@@ -466,6 +484,7 @@ a.btn {
   font-family: var(--title);
   font-weight: 700;
   font-size: 1rem;
+  white-space: nowrap;
   text-decoration: none !important;
   box-shadow: var(--shadow);
   &:hover {
@@ -475,6 +494,7 @@ a.btn {
     background: var(--pri) !important;
     border-color: var(--pri);
     color: var(--pri-ink) !important;
+    box-shadow: var(--shadow-pri);
     &:hover {
       filter: brightness(1.06);
     }
@@ -540,17 +560,17 @@ a.btn {
   top: 3.6rem;
   z-index: 5;
   display: flex;
+  flex-wrap: wrap;
   gap: 0.4rem;
-  overflow-x: auto;
-  scrollbar-width: none;
   margin: 0.6rem -2rem 0;
   padding: 0.55rem 2rem;
   background: color-mix(in srgb, var(--light) 90%, transparent);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--lightgray);
+  // Phones: the chips wrap onto two or three rows, so the bar stays put instead of sticking.
   @media #{$mobile} {
-    top: 3.4rem;
+    position: static;
     margin: 0.4rem -1rem 0;
     padding: 0.5rem 1rem;
   }
@@ -723,6 +743,7 @@ div.card {
   border-radius: 9px;
   color: var(--bc);
   background: color-mix(in srgb, var(--bc) 11%, var(--paper));
+  white-space: nowrap;
 }
 a.card.done .set-go {
   color: var(--darkgray);
@@ -901,6 +922,7 @@ body[data-slug*="/lecture-notes/"] {
   width: calc(100% + 4rem);
   margin: 0 -2rem;
   height: calc(100vh - 7rem);
+  height: calc(100svh - 7rem);
   min-height: 560px;
   border: 0;
   border-top: 1px solid var(--lightgray);
@@ -910,7 +932,7 @@ body[data-slug*="/lecture-notes/"] {
     margin: 0 -1rem;
     min-height: 420px;
     height: calc(100vh - 11.5rem);
-    height: calc(100dvh - 7rem - 4rem - env(safe-area-inset-bottom));
+    height: calc(100svh - 7rem - 4rem - env(safe-area-inset-bottom));
   }
 }
 
@@ -1099,11 +1121,11 @@ a.wk {
     position: absolute;
     z-index: -1;
     inset: 0 -2rem;
-    background: radial-gradient(42rem 22rem at 88% 40%, color-mix(in srgb, var(--bc) 9%, transparent), transparent 70%);
+    background: radial-gradient(42rem 22rem at 88% 40%, eased-stops(9%, 70%));
     pointer-events: none;
     @media #{$mobile} {
       inset: 0 -1rem;
-      background: radial-gradient(28rem 16rem at 100% 0%, color-mix(in srgb, var(--bc) 10%, transparent), transparent 70%);
+      background: radial-gradient(28rem 16rem at 100% 0%, eased-stops(10%, 70%));
     }
   }
 }
@@ -1187,9 +1209,10 @@ a.wk {
 
 .embed-page.bank {
   height: calc(100vh - 3.6rem);
+  height: calc(100svh - 3.6rem);
   border-top: 0;
   @media #{$mobile} {
-    height: calc(100dvh - 3.4rem - 4rem - env(safe-area-inset-bottom));
+    height: calc(100svh - 3.4rem - 4rem - env(safe-area-inset-bottom));
   }
 }
 
@@ -1224,4 +1247,54 @@ a.wk {
 }
 .chip .dot {
   margin-right: 0.1rem;
+}
+
+// ---------- Polish ----------
+
+// Text: quote marks hang outside the text edge where the browser supports it.
+body {
+  hanging-punctuation: first last;
+}
+blockquote > p:first-child {
+  hanging-punctuation: first;
+}
+
+// Code, keys and ids: a slashed zero so 0 never reads as O.
+code,
+kbd,
+pre,
+samp {
+  font-feature-settings: "zero" 1;
+}
+
+// Highlights reach a little past the letters, without moving the text.
+.text-highlight,
+mark {
+  background-color: var(--textHighlight);
+  color: inherit;
+  padding: 0.05em 0.22em;
+  margin: 0 -0.22em;
+  border-radius: 0.3em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+// Focus ring: anything you can tab to shows where you are, unless it already styles its own ring.
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--pri);
+  outline-offset: 2px;
+}
+.search > .search-container > .search-space > input:focus-visible {
+  outline: 2px solid var(--pri);
+  outline-offset: -2px;
+}
+.search .result-card:focus-visible {
+  outline: 2px solid var(--pri);
+  outline-offset: -2px;
+}
+
+// Nothing on a page scrolls sideways.
+html,
+body {
+  overflow-x: clip;
 }
