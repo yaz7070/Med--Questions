@@ -311,6 +311,42 @@ td:last-child,th:last-child{text-align:right;white-space:nowrap;padding-left:12p
   .wrap{padding-top:18px}
 }
 @media (prefers-reduced-motion:no-preference){.fb{animation:in .15s ease-out}@keyframes in{from{opacity:.4}to{opacity:1}}}
+/* Your progress: answered, accuracy, days in a row, and one-tap starts. */
+.you{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 18px;align-items:center}
+.ring{--p:0;--c:var(--pri);position:relative;width:78px;height:78px;border-radius:50%;background:conic-gradient(var(--c) calc(var(--p)*1%),var(--tick) 0);display:grid;place-items:center}
+.ring::before{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--paper)}
+.ring>*{position:relative;text-align:center;line-height:1.05}
+.ring b{display:block;font-family:var(--display);font-weight:800;font-size:19px;letter-spacing:-.02em}
+.ring small{display:block;font-size:11px;color:var(--faint);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.ring.lg{width:132px;height:132px}
+.ring.lg::before{inset:12px}
+.ring.lg .big{font-size:40px;color:var(--ink)}
+.yh b{font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:-.01em}
+.ystats{display:flex;flex-wrap:wrap;gap:2px 16px;color:var(--muted);font-size:14px;margin-top:4px}
+.ystats b{color:var(--ink);font-family:var(--display)}
+.quick{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.qs{display:flex;flex-direction:column;gap:2px;text-align:left;border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;background:var(--paper);cursor:pointer;transition:border-color .15s,transform .15s,box-shadow .15s}
+.qs:hover:not(:disabled){border-color:var(--accent);transform:translateY(-1px);box-shadow:var(--shadow)}
+.qs:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.qs b{font-family:var(--display);font-size:15.5px;display:flex;align-items:center;gap:8px}
+.qs b::after{content:"→";margin-left:auto;color:var(--accent);font-weight:800}
+.qs small{color:var(--muted);font-size:13px;line-height:1.35}
+.qs:disabled{opacity:.5;cursor:default}
+.qs:disabled b::after{content:""}
+@media (max-width:620px){.ring{width:64px;height:64px}.ring b{font-size:16px}.quick{grid-template-columns:1fr;gap:8px}.qs{padding:9px 12px}.qs:disabled{display:none}}
+/* Session extras: clock, run of right answers, and a short cue when you answer. */
+.clock{font-variant-numeric:tabular-nums;cursor:pointer;border:0;background:none;padding:0;color:var(--muted);font-size:14px}
+.clock[aria-pressed="false"]{opacity:.55}
+.run{display:inline-flex;align-items:center;gap:5px;font-family:var(--display);font-weight:700;font-size:13px;color:var(--ok);background:var(--okw);border-radius:999px;padding:1px 9px}
+.fb{animation:rise .22s ease-out}
+.opt.right.now{animation:pop .32s ease-out}
+.opt.wrong.now{animation:shake .34s ease-out}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{transform:scale(1)}45%{transform:scale(1.025)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:none}20%{transform:translateX(-5px)}40%{transform:translateX(5px)}60%{transform:translateX(-3px)}80%{transform:translateX(3px)}}
+@media (prefers-reduced-motion:reduce){.fb,.opt.now{animation:none}.qs,.qs:hover{transition:none;transform:none}}
+.rhead{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.rhead .stats{flex-direction:column;gap:4px}
 </style>
 <script>
 /* Same light or dark choice as the site's toggle. */
@@ -456,12 +492,13 @@ function renderBuild(){
       ${past.length?`<details class="pastd" ${going.length?"":"open"}><summary><span class="ph">Past sessions</span><span class="ph-note">${past.length} finished</span></summary><table class="past"><tbody>${past.map(pastRow).join("")}</tbody></table></details>`:""}
     </section>` : "";
   const custom = prefs.kind==="custom";
+  const you = custom ? youPanel() : "";
   /* One row per practice test (or exam), with how much of it you have answered. */
   const trow = s => { const d=setData(s.slug), a=d&&d.answers?Object.values(d.answers).filter(r=>r&&r.pick!==null&&r.pick!==undefined).length:0, on=pickedTest()===s;
     return `<button class="trow" data-t="${esc(s.slug)}" data-b="${s.b}" role="radio" aria-checked="${on}"><span class="rd" aria-hidden="true"></span><span class="t"><b>${esc(s.title)}</b><small>${s.k==="exam"?"Weeks 1 to 15":`Block ${s.b}<span class="bn"> &middot; ${esc(D.blocks[s.b]||"")}</span>`} &middot; ${s.n} questions</small></span><span class="tp"><span class="pg" aria-hidden="true"><i style="width:${100*a/s.n}%"></i></span>${a?`${a} of ${s.n} done`:"Not started"}</span></button>`; };
   const tlist = k => { const ts=testsOf(k); if(k==="exam") return ts.map(trow).join("");
     return blocks.map(b=>{ const r=ts.filter(s=>s.b===b); return r.length?`<p class="tgrp">Block ${b}</p>${r.map(trow).join("")}`:""; }).join(""); };
-  const left = custom ? `
+  const left = custom ? `${you}
         <section class="panel" aria-labelledby="h-src"><div class="ph-row"><h2 class="ph" id="h-src">Source</h2><span class="ph-note">Pick one or both</span></div>
           <div class="srcs">${srcBtn("nexus","Nexus","Written from Nicole's Notes and the course objectives.",srcN("nexus"))}${elBox}</div>
         </section>
@@ -522,6 +559,7 @@ function renderBuild(){
   document.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{ prefs.order=b.dataset.o; savePrefs(); renderBuild(); });
 
   $("#go").onclick=$("#go2").onclick=start;
+  document.querySelectorAll("[data-qs]").forEach(b=>b.onclick=()=>quickStart(b.dataset.qs));
   document.querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>openSes(b.dataset.open));
   /* Remove takes two taps, so a stray tap does not lose a session. Answers stay saved in their sets either way. */
   document.querySelectorAll("[data-drop]").forEach(b=>b.onclick=()=>{
@@ -529,6 +567,51 @@ function renderBuild(){
     b.dataset.armed="1"; b.textContent="Remove?"; b.classList.add("armed"); setTimeout(()=>{ if(b.isConnected){ delete b.dataset.armed; b.innerHTML="&times;"; b.classList.remove("armed"); } },4000);
   });
   sideUpdate(true);
+}
+/* ---------- your progress ---------- */
+/* Days you answered at least one question, from the saved tries in every set. */
+function studyDays(){
+  const days=new Set(), key=d=>{ const x=new Date(d); return isNaN(x)?"":x.getFullYear()+"-"+(x.getMonth()+1)+"-"+x.getDate(); };
+  let today=0; const tk=key(new Date());
+  D.sets.forEach(s=>{ const d=setData(s.slug); if(!d||!d.answers) return; Object.values(d.answers).forEach(r=>{ (r&&Array.isArray(r.tries)?r.tries:[]).forEach(t=>{ const k=key(t.at); if(!k) return; days.add(k); if(k===tk) today++; }); }); });
+  let run=0; const d=new Date(); if(!days.has(key(d))) d.setDate(d.getDate()-1);
+  while(days.has(key(d))){ run++; d.setDate(d.getDate()-1); }
+  return {run, today};
+}
+/* Weekly questions only (practice tests and the exam stay out), with each one's saved state. */
+function poolStats(){
+  const weekly=Q.filter(q=>q.src!=="test"), by={};
+  let a=0, r=0;
+  weekly.forEach(q=>{ const s=state(q); by[q.w]=by[q.w]||{a:0,r:0,t:0}; by[q.w].t++; if(s!=="new"){ a++; by[q.w].a++; if(s==="ok"){ r++; by[q.w].r++; } } });
+  let weak=null;
+  Object.keys(by).forEach(w=>{ const v=by[w]; if(v.a>=5){ const pc=v.r/v.a; if(!weak||pc<weak.pc) weak={w:+w, pc}; } });
+  return {weekly, n:weekly.length, a, r, weak, bad:weekly.filter(q=>state(q)==="bad")};
+}
+function youPanel(){
+  const st=poolStats(), dd=studyDays(), pc=st.a?Math.round(100*st.r/st.a):0;
+  const fresh=pool().filter(q=>state(q)==="new").length;
+  const qs=(k,title,sub,on,b)=>`<button class="qs" data-qs="${k}" ${b?`data-b="${b}"`:""} ${on?"":"disabled"}><b>${title}</b><small>${sub}</small></button>`;
+  const head = st.a
+    ? `<div class="yh"><b>Your progress</b><div class="ystats"><span><b>${st.a}</b> of ${st.n} answered</span><span><b>${pc}%</b> right</span>${dd.run>=2?`<span><b>${dd.run}</b> days in a row</span>`:""}${dd.today?`<span><b>${dd.today}</b> today</span>`:""}</div></div>`
+    : `<div class="yh"><b>Start anywhere</b><div class="ystats"><span>Tap a quick start, or pick weeks below. Answers save on this device.</span></div></div>`;
+  const wk=st.weak;
+  return `<section class="panel you" aria-label="Your progress">
+    <div class="ring" style="--p:${st.n?100*st.a/st.n:0}"><span><b>${Math.round(st.n?100*st.a/st.n:0)}%</b><small>done</small></span></div>${head}
+    <div class="quick">
+      ${qs("new", `${Math.min(10,fresh)||10} new questions`, fresh?`Unanswered, from ${prefs.weeks.length===Object.keys(D.weeks).length?"all weeks":weekLabel(prefs.weeks.slice().sort((x,y)=>x-y))}`:"None left in the weeks you picked", fresh>0)}
+      ${qs("bad", `Redo mistakes${st.bad.length?` (${st.bad.length})`:""}`, st.bad.length?`Up to 20 you got wrong, any week`:"Nothing to redo yet", st.bad.length>0)}
+      ${qs("weak", wk?`Weakest: Week ${wk.w}`:"Weakest week", wk?`${esc(D.weeks[wk.w]||"")}, ${Math.round(100*wk.pc)}% right so far`:"Shows up after 5 answers in a week", !!wk, wk?WEEK_BLOCK(wk.w):0)}
+    </div>
+  </section>`;
+}
+/* One tap starts a session in the chosen mode. It leaves your builder choices as they are. */
+function quickStart(k){
+  const st=poolStats();
+  if(k==="new"){ const l=shuffle(pool().filter(q=>state(q)==="new")).slice(0,10); if(l.length) newSession(l.map(q=>q.id), "New questions: "+weekLabel([...new Set(l.map(q=>q.w))].sort((a,b)=>a-b))); }
+  else if(k==="bad"){ const l=shuffle(st.bad.slice()).slice(0,20); if(l.length) newSession(l.map(q=>q.id), "Mistakes: "+weekLabel([...new Set(l.map(q=>q.w))].sort((a,b)=>a-b))); }
+  else if(k==="weak" && st.weak){ const w=st.weak.w, all=st.weekly.filter(q=>q.w===w);
+    const l=shuffle(all.filter(q=>state(q)!=="ok")).concat(shuffle(all.filter(q=>state(q)==="ok"))).slice(0,20);
+    newSession(shuffle(l).map(q=>q.id), "Weak spot: Week "+w); }
 }
 function focusSel(sel){ const el=document.querySelector(sel); if(el) el.focus(); }
 
@@ -616,12 +699,21 @@ function renderSesHead(){
   const fin = ses.results ? "" : tm ? `<button class="back" id="finish">${a===N?"Submit test":"Submit test now"}</button>` : `<button class="back" id="finish">${a===N?"See results":"End and see results"}</button>`;
   return `<div class="shead">
     <div class="srow"><button class="back" id="setup">&lsaquo; Question bank</button><span class="stitle"><b>${esc(ses.label)}</b><span class="mtag">${ses.mode==="test"?(tm?"Test mode":"Submitted"):"Tutor mode"}</span></span>${fin}</div>
-    <div class="prow"><div class="bar" aria-hidden="true"><span style="width:${100*a/N}%"></span></div><span class="stats"><span><b>${ses.results?"Done":(ses.cur+1)+" / "+N}</b></span>${tm?`<span>${a} answered</span>`:(a?`<span>${scoreN()} of ${a} right</span>`:"")}</span></div>
+    <div class="prow"><div class="bar" aria-hidden="true"><span style="width:${100*a/N}%"></span></div><span class="stats">${!tm&&(ses.run||0)>=3&&!ses.results?`<span class="run" title="Right answers in a row">${ses.run} in a row</span>`:""}<span><b>${ses.results?"Done":(ses.cur+1)+" / "+N}</b></span>${tm?`<span>${a} answered</span>`:(a?`<span>${scoreN()} of ${a} right</span>`:"")}${ses.results?"":`<button class="clock" id="clock" aria-pressed="${prefs.clock!==false}" title="${prefs.clock!==false?"Hide":"Show"} the clock">${prefs.clock!==false?mmss(ses.t||0):"Clock"}</button>`}</span></div>
     <details class="map" id="qmap" ${mapOpen?"open":""}><summary>Jump to a question</summary><div class="ticks">${ses.ids.map((id,i)=>{
       const p=picked(id), st=p===null?"":tm?"ans":right(BYID[id],p)?"ok":"bad";
       return `<button class="tick ${st} ${!ses.results&&i===ses.cur?"cur":""}" data-i="${i}" aria-label="Question ${i+1}"></button>`; }).join("")}</div></details>
   </div>`;
 }
+/* Session clock: counts while the question screen is open and the tab is visible. Tap it to hide or show. */
+function mmss(t){ t=Math.floor(t||0); const h=Math.floor(t/3600), m=Math.floor(t/60)%60, s=t%60; return (h?h+":"+String(m).padStart(2,"0"):m)+":"+String(s).padStart(2,"0"); }
+setInterval(()=>{
+  if(view!=="ses" || !ses || ses.results || document.visibilityState!=="visible") return;
+  ses.t=(ses.t||0)+1;
+  const c=$("#clock"); if(c && prefs.clock!==false) c.textContent=mmss(ses.t);
+  if(ses.t%10===0) saveSes();
+}, 1000);
+let justAns=null;   // the question you just answered, so its options animate once
 function fmtLine(t){
   let m;
   if((m=t.match(/^Correct:\s*([A-K](?:(?:, | and )[A-K])*)\.?\s*(.*)$/)) || (m=t.match(/^([A-K]) is correct\.?\s*(.*)$/)))
@@ -641,7 +733,7 @@ function renderSes(){
   if(shown) document.documentElement.dataset.b = q.b; else document.documentElement.removeAttribute("data-b");
   const opts = q.o.map((o,i)=>{
     const pk = Array.isArray(a) ? a : [a], dr = tm ? (a===null?[]:pk) : (ses.draft&&ses.draft[q.id])||[];
-    let c=""; if(done){ if(keyOf(q).includes(i)) c="right"; else if(pk.includes(i)) c="wrong"; } else if(dr.includes(i)) c="sel";
+    let c=""; if(done){ if(keyOf(q).includes(i)) c="right"; else if(pk.includes(i)) c="wrong"; if(c&&justAns===q.id) c+=" now"; } else if(dr.includes(i)) c="sel";
     const struck = !done && st.includes(i);
     /* The strike button keeps its space after you answer, so the options do not reflow. */
     const sb = done ? `<span class="strike gone" aria-hidden="true"></span>` : `<button class="strike" data-s="${i}" aria-pressed="${struck}" aria-label="${struck?"Restore":"Strike out"} option ${L[i]}" title="${struck?"Restore":"Strike out"} option">${struck?"↺":"✕"}</button>`;
@@ -673,6 +765,7 @@ function renderSes(){
     ${fb}<div class="offrow">${offButton(q)}</div>
     ${keys}</div></div>
   </article>`;
+  justAns=null;
   wireHead();
   document.querySelectorAll(".opt").forEach(b=>{
     b.onclick=()=>choose(+b.dataset.i);
@@ -700,6 +793,7 @@ function wireHead(){
   $("#setup").onclick=()=>{ view="build"; ses.results=false; saveSes(); render(); };
   const fin=$("#finish"); if(fin) fin.onclick=()=>{ if(testing()) return submitTest(); ses.results=true; saveSes(); render(); };
   const mp=$("#qmap"); if(mp) mp.ontoggle=()=>{ mapOpen=mp.open; };
+  const ck=$("#clock"); if(ck) ck.onclick=()=>{ prefs.clock=prefs.clock===false; savePrefs(); ck.setAttribute("aria-pressed", prefs.clock!==false); ck.title=(prefs.clock!==false?"Hide":"Show")+" the clock"; ck.textContent=prefs.clock!==false?mmss(ses.t):"Clock"; };
   document.querySelectorAll(".tick").forEach(b=>b.onclick=()=>{ ses.results=false; go(+b.dataset.i); });
 }
 function go(i){ ses.cur=Math.max(0,Math.min(ses.ids.length-1,i)); saveSes(); renderSes(); toCard(); }
@@ -719,14 +813,15 @@ function choose(i){
 function submit(q, pick){
   if(picked(q.id)!==null) return;
   ses.picks[q.id]=pick; if(!(q.id in ses.firstTry)) ses.firstTry[q.id]=right(q,pick); delete ses.strikes[q.id]; if(ses.draft) delete ses.draft[q.id];
-  saveSes(); record(q,pick); renderSes();
+  ses.run = right(q,pick) ? (ses.run||0)+1 : 0; ses.best=Math.max(ses.best||0, ses.run);
+  justAns=q.id; saveSes(); record(q,pick); renderSes();
 }
 function strike(i){ if(isDone(sq().id)) return; const q=sq(), s=ses.strikes[q.id]=ses.strikes[q.id]||[], k=s.indexOf(i); if(k<0) s.push(i); else s.splice(k,1); saveSes(); renderSes(); }
 
 function renderResults(){
   document.documentElement.removeAttribute("data-b");
   if(!ses.fin){ ses.fin=new Date().toISOString(); saveSes(); }
-  const ids=ses.ids, N=ids.length, s=scoreN(), a=answeredN();
+  const ids=ses.ids, N=ids.length, s=scoreN(), a=answeredN(), pc=N?Math.round(100*s/N):0;
   const group = key => { const g={}; ids.forEach(id=>{ const q=BYID[id], k=key(q); g[k]=g[k]||{r:0,t:0,b:q.b}; g[k].t++; if(right(q,picked(id))) g[k].r++; }); return g; };
   const byW = group(q=>q.w), byS = group(q=>q.src==="elentra"?q.set.label:"Nexus");
   const rows = (g, lab) => Object.entries(g).sort((x,y)=>isNaN(x[0])?x[0].localeCompare(y[0]):x[0]-y[0]).map(([k,v])=>`<tr data-b="${v.b}"><td>${esc(lab(k))}<span class="meter"><i style="width:${Math.round(100*v.r/v.t)}%"></i></span></td><td>${v.r} / ${v.t}</td></tr>`).join("");
@@ -743,7 +838,8 @@ function renderResults(){
   $("#app").className = "wrap narrow";
   $("#app").innerHTML = renderSesHead() + `<article class="card" style="--accent:var(--pri)">
     <div class="chead"><span class="tag">Results</span><span>${N-a?(N-a)+" unanswered":"Complete"}</span></div>
-    <div><div class="big">${s} / ${N}</div><div class="stats"><span><b>${N?Math.round(100*s/N):0}%</b> correct</span><span>First try <b>${ids.filter(id=>ses.firstTry[id]===true).length} / ${Object.keys(ses.firstTry).length}</b></span></div></div>
+    <div class="rhead"><div class="ring lg" style="--p:${pc};--c:${pc>=70?"var(--ok)":pc>=50?"var(--b4)":"var(--bad)"}"><span><b class="big">${pc}%</b><small>${s} of ${N} right</small></span></div>
+      <div class="stats"><span>First try <b>${ids.filter(id=>ses.firstTry[id]===true).length} / ${Object.keys(ses.firstTry).length}</b></span>${ses.t?`<span>Time <b>${mmss(ses.t)}</b>${a?` &middot; <b>${Math.round(ses.t/a)} s</b> a question`:""}</span>`:""}${ses.best>=3?`<span>Best run <b>${ses.best} in a row</b></span>`:""}</div></div>
     <div class="acts">${missed.length?`<button class="btn pri" id="again">Redo the ${missed.length} you missed</button>`:""}<button class="btn ghost" id="new" style="--accent:var(--pri)">New session</button>${missed.length?(left?`<button class="btn ghost" id="flagall" style="--accent:var(--pri)">Flag ${left} missed for review</button>`:`<span class="hint">All missed questions are flagged.</span>`):""}</div>
     <table><thead><tr><th>Week</th><th>Score</th></tr></thead><tbody>${rows(byW,w=>"Week "+w+": "+(D.weeks[w]||""))}</tbody></table>
     ${Object.keys(byS).length>1?`<table><thead><tr><th>Source</th><th>Score</th></tr></thead><tbody>${rows(byS,k=>k)}</tbody></table>`:""}
