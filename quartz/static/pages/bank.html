@@ -42,6 +42,7 @@ button{font:inherit;color:inherit}
   .qgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
   .qstem{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}
   .qstem .stem{max-width:none}
+  .qstem .imgs img{max-height:min(460px,52vh)}
 }
 .context{color:var(--faint);font-size:14px;font-weight:600}
 h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,4.6vw,40px);line-height:1.05;letter-spacing:-.025em}
@@ -240,6 +241,7 @@ h2.ph{font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:-
 .opt.sel .k{background:var(--accent);color:var(--paper)}
 .imgs{display:flex;flex-wrap:wrap;gap:10px}
 .imgs img{max-width:100%;max-height:460px;border-radius:10px;border:1px solid var(--line);background:#fff}
+.imgs a{display:block;max-width:100%;cursor:zoom-in}
 .lk.multi{width:auto;padding:0 8px;border-radius:11px}
 .opt.right{border-color:var(--ok);background:var(--okw)}
 .opt.right .k{background:var(--ok);color:var(--paper)}
@@ -331,7 +333,7 @@ const L = "ABCDEFGHIJK";
 const multi = q => Array.isArray(q.a);
 const keyOf = q => multi(q) ? q.a : [q.a];
 function right(q, pick){ if(pick===null||pick===undefined) return false; const k=keyOf(q), p=Array.isArray(pick)?pick:[pick]; return p.length===k.length && k.every(x=>p.includes(x)); }
-const imgs = list => (list&&list.length) ? `<div class="imgs">${list.map(src=>`<img src="${esc(src)}" alt="Image for this question" loading="lazy">`).join("")}</div>` : "";
+const imgs = list => (list&&list.length) ? `<div class="imgs">${list.map(src=>`<a href="${esc(src)}" target="_blank" rel="noopener" title="Open full size"><img src="${esc(src)}" alt="Image for this question" loading="lazy"></a>`).join("")}</div>` : "";
 const ANKI_KEY = "differential-anki", OFF_KEY = "differential-offcontent";
 const PREF_KEY = "differential-bank-prefs", SES_KEY = "differential-bank-session";
 /* Every session you start is kept in "differential-bank-sessions" ({v:1, list:[...]}), newest first, so you can
@@ -386,7 +388,7 @@ const cache = {};
 function setData(slug){ if(!(slug in cache)) cache[slug] = get("differential-"+slug); return cache[slug]; }
 function state(q){
   const d = setData(q.set.slug), r = d && d.answers && d.answers["q"+q.n];
-  if(!r || r.pick===null || r.pick===undefined) return "new";
+  if(!r || r.pick===null || r.pick===undefined || (r.rv||0)!==(q.rv||0)) return "new";
   return right(q, r.pick) ? "ok" : "bad";
 }
 function flags(){ const d=get(ANKI_KEY); return d && Array.isArray(d.cards) ? d.cards : []; }
@@ -400,7 +402,8 @@ function record(q, pick){
   const old = d.answers["q"+q.n] || {};
   const tries = Array.isArray(old.tries) ? old.tries : [];
   if(pick!==null) tries.push({pick, ok:right(q,pick), at:new Date().toISOString()});
-  d.answers["q"+q.n] = {pick, ok:right(q,pick), l:q.l, tries:tries.slice(-10), strikes:[]};
+  d.answers["q"+q.n] = {pick, ok:right(q,pick), l:q.l, tries:(old.rv||0)===(q.rv||0)?tries.slice(-10):tries.slice(-1), strikes:[]};
+  if(q.rv) d.answers["q"+q.n].rv = q.rv;  // revision of a swapped question, so an answer to the old one reads as unanswered
   let a=0, c=0; for(const k in d.answers){ const r=d.answers[k]; if(r && r.pick!==null && r.pick!==undefined){ a++; if(r.ok) c++; } }
   Object.assign(d, {total:q.set.n, answered:a, score:c, updatedAt:new Date().toISOString()});
   put(key, d); cache[q.set.slug] = d;

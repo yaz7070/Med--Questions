@@ -96,6 +96,8 @@ def build_bank():
                 row["x"] = q["explainedBy"]
             if q.get("format") == "converted-short-answer":
                 row["sa"] = 1
+            if q.get("rv"):  # question swapped in a published set: answers saved for the old one no longer count
+                row["rv"] = q["rv"]
             for k in ("img", "eimg"):  # image paths, relative to static/pages
                 if q.get(k):
                     row[k] = q[k]
