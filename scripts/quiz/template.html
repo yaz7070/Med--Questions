@@ -251,7 +251,7 @@ function renderQ(){
   const keys = `<div class="keys"><kbd>A</kbd>-<kbd>${L[q.o.length-1]}</kbd> or <kbd>1</kbd>-<kbd>${q.o.length}</kbd> answer &nbsp; <kbd>Enter</kbd> or <kbd>→</kbd> next &nbsp; <kbd>←</kbd> back &nbsp; <kbd>Shift</kbd>+letter strike out &nbsp; <kbd>F</kbd> flag</div>`;
   const last = cur===N-1;
   $("#main").innerHTML = `<article class="card">
-    <div class="chead"><span class="tag">${esc(q.c)}</span><span class="chead-r">${ankiButton(cur)}<span class="qn">${cur+1} of ${N}</span></span></div>
+    <div class="chead"><span>${done?`<span class="tag">${esc(q.c)}</span>`:""}</span><span class="chead-r">${ankiButton(cur)}<span class="qn">${cur+1} of ${N}</span></span></div>
     <div class="qgrid"><div class="qstem"><p class="stem">${esc(q.p)}</p></div>
     <div class="qside">${pre}
     <div class="opts">${opts}</div>
