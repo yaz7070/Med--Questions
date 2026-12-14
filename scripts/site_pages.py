@@ -70,8 +70,17 @@ def topics(kind, blurb):
     return t[:1].upper() + t[1:]
 
 
+def is_exam(slug):
+    """The summative practice exam covers all 15 weeks. It sits apart from every block's tests and totals."""
+    return "exam" in slug
+
+
 by = {}
+EXAMS = []
 for b, slug, title, aid, _unused, kind, blurb in ITEMS:
+    if kind == "test" and is_exam(slug):
+        EXAMS.append((slug, title, blurb))
+        continue
     by.setdefault((b, kind), []).append((slug, title, blurb))
 def item_week(x):
     """Week number from the slug (quizzes) or from the blurb (flowcharts: "Week 12: ...")."""
@@ -94,6 +103,9 @@ for b in BLOCKS:
         QUIZZES.append({"s": slug, "n": qcount(slug), "b": b, "w": week_key(slug), "k": "bank", "src": "nexus", "t": title})
     for slug, title, blurb in by.get((b, "test"), []):
         QUIZZES.append({"s": slug, "n": qcount(slug), "b": b, "k": "test", "t": title, "h": href(b, "test", slug).lstrip("/")})
+# The exam counts toward overall progress only (block 0), never a block's.
+for slug, title, blurb in EXAMS:
+    QUIZZES.append({"s": slug, "n": qcount(slug), "b": 0, "k": "test", "t": title, "h": href(4, "test", slug).lstrip("/")})
 # Elentra quizzes and readiness assessments (scripts/quiz/data/elentra/) join the bank by week.
 for f in sorted((QDATA / "elentra").glob("*.json")):
     d = json.loads(f.read_text())
@@ -101,12 +113,24 @@ for f in sorted((QDATA / "elentra").glob("*.json")):
     QUIZZES.append({"s": f.stem, "n": len(d["questions"]), "b": int(d.get("block", WEEK_BLOCK[w])), "w": w, "k": "bank", "src": "elentra", "t": d["title"]})
 
 
+def week_stems(w):
+    """Question stems of one week, Nexus and Elentra, for the search index."""
+    out = []
+    for f in [QDATA / f"{s}.json" for b_, s, *_r in ITEMS if _r[3] == "quiz" and week_key(s) == w] + sorted((QDATA / "elentra").glob("*.json")):
+        d = json.loads(f.read_text())
+        if f.parent.name == "elentra" and int(d["week"]) != w:
+            continue
+        out += [re.sub(r"\s+", " ", q["p"]).strip() for q in d["questions"]]
+    return out
+
+
 def week_n(w, src=None):
     return sum(x["n"] for x in QUIZZES if x["k"] == "bank" and x.get("w") == w and (src is None or x["src"] == src))
 
 
 BANK_N = sum(x["n"] for x in QUIZZES if x["k"] == "bank")
-TEST_N = sum(x["n"] for x in QUIZZES if x["k"] == "test")
+TEST_N = sum(x["n"] for x in QUIZZES if x["k"] == "test" and x["b"])
+EXAM_N = sum(x["n"] for x in QUIZZES if x["k"] == "test" and not x["b"])
 
 # Progress script. Reads what each quiz saved in this browser ("differential-<slug>")
 # and fills rows, block totals and the Continue link. Keep it free of blank lines.
@@ -162,11 +186,12 @@ PROG_JS = """<script>
     }
     for (const k in sums) {
       const v = sums[k];
-      each('[data-sum="' + k + '"]', el => { el.textContent = v.a ? v.a + " of " + v.n + " questions answered" : v.n + " questions, none answered yet"; });
+      each('[data-sum="' + k + '"]', el => { el.textContent = v.a ? v.a.toLocaleString() + " of " + v.n.toLocaleString() + " questions answered" : v.n.toLocaleString() + " questions, none answered yet"; });
       each('[data-sum-bar="' + k + '"]', el => { el.style.width = (v.n ? 100 * v.a / v.n : 0) + "%"; });
     }
-    each("[data-ring]", el => { const v = sums[el.dataset.ring] || {a: 0, n: 0}, f = v.n ? v.a / v.n : 0; el.setAttribute("stroke-dasharray", (f * el.dataset.len) + " 999"); el.style.opacity = f ? 1 : 0; });
-    each("[data-pct]", el => { const v = sums[el.dataset.pct] || {a: 0, n: 0}; el.textContent = (v.n ? Math.round(100 * v.a / v.n) : 0) + "%"; });
+    each("[data-ring]", el => { const v = sums[el.dataset.ring] || {a: 0, n: 0}, f = v.n ? Math.max(v.a / v.n, v.a ? 0.01 : 0) : 0; el.setAttribute("stroke-dasharray", (f * el.dataset.len) + " 999"); el.style.opacity = f ? 1 : 0; });
+    // A start never rounds down to 0%: 3 of 1,285 shows "<1%".
+    each("[data-pct]", el => { const v = sums[el.dataset.pct] || {a: 0, n: 0}, p = v.n ? 100 * v.a / v.n : 0; el.textContent = !v.a ? "0%" : p < 1 ? "<1%" : p > 99 && v.a < v.n ? ">99%" : Math.round(p) + "%"; });
     const el = document.getElementById("resume");
     if (el && last) { el.hidden = false; el.textContent = "Continue " + last.q.t; el.setAttribute("href", (last.q.href || (ROOT + last.q.h))); if (last.q.b) el.dataset.b = last.q.b; const st = document.getElementById("start"); if (st) st.hidden = true; }
   }
@@ -184,9 +209,9 @@ def prog_js(block=None, root="./", kind=None):
     return PROG_JS.replace("__Q__", json.dumps(q)).replace("__ROOT__", json.dumps(root))
 
 
-def moved(label, target):
+def moved(label, target, title="Moved", extra=""):
     """A stub for an address that used to be a page. It forwards to where the content now lives."""
-    return (fm("Moved")
+    return (fm(title, extra)
             + f'<p class="moved">This page moved. <a href="{target}">Go to {label}</a>.</p>\n\n'
             + '<script>(function(){var a=document.querySelector(".moved a");if(a)location.replace(a.href);})();</script>\n')
 
@@ -207,7 +232,7 @@ KICKER = {"quiz": "Question bank", "test": "Practice test", "flow": "Flowchart",
 GO = {"flow": "Open map", "notes": "Read notes", "summary": "Read summary", "download": "Download"}
 LEDE = {
     "quiz": "Each week opens the question bank with that week ticked. Add more weeks or sources there.",
-    "test": "Mixed questions from every week of the block, set out like the exam. Each one opens in the question bank. Pick Tutor mode to see answers as you go, or Test mode for results at the end.",
+    "test": "Mixed questions from every week of the block, set out like the exam. Each one opens in the question bank in Test mode, timed at 90 seconds a question. Switch to Tutor mode to see answers as you go.",
     "flow": "One-page workup maps. Start at the top and follow the findings down to the answer.",
     "notes": "Notes on the block's lectures. Read them before or after you try the questions.",
     "summary": "Key points from the block's ISGL sessions on one page.",
@@ -230,6 +255,26 @@ def icon(kind):
 
 
 
+def page_text(path):
+    """Visible words of an HTML page, for the search index."""
+    s = path.read_text()
+    s = re.sub(r"(?is)<(script|style|head)\b.*?</\1>", " ", s)
+    s = re.sub(r"(?s)<!-- nexus-map-tools -->.*?<!-- /nexus-map-tools -->", " ", s)
+    s = re.sub(r"(?s)<!--.*?-->", " ", s)
+    s = re.sub(r"<[^>]+>", " ", s)
+    return re.sub(r"\s+", " ", html.unescape(s)).strip()
+
+
+# Full screen and Print for the flowchart bar. Full screen falls back to a new tab where a phone
+# cannot put a frame full screen.
+TOOLS_JS = ('<script>(function(){var f=document.querySelector("iframe.embed-page");if(!f)return;'
+            'document.querySelectorAll(".embed-bar [data-fs]").forEach(function(b){b.onclick=function(){'
+            'var r=f.requestFullscreen||f.webkitRequestFullscreen;if(r){try{var p=r.call(f);if(p&&p.catch)p.catch(function(){open(f.src,"_blank");});return;}catch(e){}}open(f.src,"_blank");};});'
+            'document.querySelectorAll(".embed-bar [data-print]").forEach(function(b){b.onclick=function(){'
+            'try{f.contentWindow.focus();f.contentWindow.print();}catch(e){f.contentWindow.postMessage("nexus-print",location.origin);}};});'
+            '})();</script>\n')
+
+
 # ---------- wrapper pages: one slim line, then the quiz or flowchart ----------
 SECTION = dict(SECTIONS)
 for b, slug, title, aid, _unused, kind, blurb in ITEMS:
@@ -239,7 +284,13 @@ for b, slug, title, aid, _unused, kind, blurb in ITEMS:
     folder.mkdir(parents=True, exist_ok=True)
     if kind == "quiz":
         # The weekly bank page is now a week in the central bank. Old links and flags forward there.
-        (folder / f"{slug}.md").write_text(moved(f"Week {week_key(slug)} in the question bank", href(b, kind, slug)))
+        # Its hidden text holds every question stem of the week, so the site search finds a topic
+        # ("hypertension") and opens the bank with that week ticked.
+        w = week_key(slug)
+        (folder / f"{slug}.md").write_text(
+            moved(f"Week {w} in the question bank", href(b, kind, slug), f"Week {w} questions: {WEEKS.get(w, '')}",
+                  f'description: "Every Week {w} question in the bank: {WEEKS.get(w, "")}."\n')
+            + f'\n<div class="search-text" hidden>{e(" ".join(week_stems(w)))}</div>\n')
         continue
     if kind == "test":
         # Practice tests open in the question bank, where Tutor and Test mode live. Old links forward there.
@@ -265,13 +316,22 @@ for b, slug, title, aid, _unused, kind, blurb in ITEMS:
     back = (f'<a class="back" href="/practice-tests/#block-{b}" title="Back to all practice tests">&lsaquo; Practice tests</a>' if kind == "test" else
             f'<a class="back" href="/fom/block-{b}/#{kind}" title="Back to Block {b}: {e(SECTION[kind])}">'
             f'&lsaquo; Block {b}<span class="back-sec"> / {e(SECTION[kind])}</span></a>')
+    tools = search = ""
+    if kind == "flow":
+        # Full screen, print and a one-page PDF (scripts/maps/make_pdfs.cjs). The map itself has zoom.
+        tools = (f'<span class="tools"><button type="button" class="tool" data-fs title="Fill the screen with the map">Full screen</button>'
+                 f'<button type="button" class="tool" data-print title="Print the map, or save it as a PDF">Print</button>'
+                 f'<a class="tool" href="/static/downloads/maps/{slug}.pdf" download title="The whole map on one page">PDF</a></span>')
+        # The map's own words, hidden, so the site search finds a topic inside the map.
+        search = f'<div class="search-text" hidden>{e(page_text(ROOT / "quartz" / "static" / "pages" / f"{slug}.html"))}</div>\n'
     (folder / f"{slug}.md").write_text(
         fm(title, f"tags:\n  - block-{b}\n  - {tag}\ndescription: \"{blurb}\"\n")
         + f'<div class="embed-bar" data-b="{b}">{back}'
         + f'<span class="here-wrap"><span class="kind">{icon(kind)}{what}</span><span class="here">{e(title)}</span></span>'
-        + nav
+        + nav + tools
         + f'<a class="full" href="/static/pages/{slug}.html" target="_blank" rel="noopener" title="Open in a new tab without the site bar">Open in new tab</a></div>\n\n'
-        + f'<iframe class="embed-page" src="/static/pages/{slug}.html" title="{e(KICKER[kind])}: {e(title)}"></iframe>\n'
+        + f'<iframe class="embed-page" src="/static/pages/{slug}.html" title="{e(KICKER[kind])}: {e(title)}" allowfullscreen></iframe>\n'
+        + (TOOLS_JS if tools else "") + search
     )
 
 
@@ -283,10 +343,25 @@ for b, slug, title, aid, _unused, kind, blurb in ITEMS:
     + '<a class="full" href="/static/pages/flagged.html" target="_blank" rel="noopener" title="Open in a new tab without the site bar">Open in new tab</a></div>\n\n'
     + '<iframe class="embed-page" src="/static/pages/flagged.html" title="Flagged"></iframe>\n'
 )
+# Wrong answers: the same page, listing every question whose saved answer is wrong (flagged.html#wrong).
+(C / "wrong-answers").mkdir(exist_ok=True)
+(C / "wrong-answers" / "index.md").write_text(
+    fm("Wrong answers", 'description: "Every question you got wrong the last time you answered it. Redo them until they are right."\n')
+    + '<div class="embed-bar"><span class="here-wrap"><span class="kind">Your review list</span><span class="here">Wrong answers</span></span>'
+    + '<a class="full" href="/static/pages/flagged.html#wrong" target="_blank" rel="noopener" title="Open in a new tab without the site bar">Open in new tab</a></div>\n\n'
+    + '<iframe class="embed-page" src="/static/pages/flagged.html#wrong" title="Wrong answers"></iframe>\n'
+)
 (C / "anki").mkdir(exist_ok=True)
 (C / "anki" / "index.md").write_text(moved("Flagged", "/flagged/"))
 
 # ---------- block pages ----------
+def timed(n):
+    """Time at exam pace, 90 seconds a question: "1 h", "3 h 30 min"."""
+    m = round(n * 1.5)
+    h, m = divmod(m, 60)
+    return (f"{h} h" + (f" {m} min" if m else "")) if h else f"{m} min"
+
+
 def plural(n, one, many):
     return f"{n} {one if n == 1 else many}"
 
@@ -312,8 +387,10 @@ def ring(keys, label):
 def card(b, kind, slug, title, blurb):
     name, desc = short_name(b, kind, slug, title), topics(kind, blurb)
     kick = icon(kind) + KICKER[kind]
-    if kind in ("quiz", "test"):
+    if kind == "quiz":
         kick += f" &middot; {qcount(slug)} questions"
+    if kind == "test":  # the count shows once, in the card's progress line
+        kick = icon(kind) + ("Final exam &middot; Weeks 1 to 15" if is_exam(slug) else f"Practice test &middot; Block {b}") + f" &middot; {timed(qcount(slug))}"
     if kind in ("flow", "summary", "notes"):
         return (f'<li><a class="card" data-b="{b}" href="{href(b, kind, slug)}"><span class="card-kicker">{kick}</span>'
                 f'<span class="card-title">{e(name)}</span><span class="card-desc">{e(desc)}</span>'
@@ -419,16 +496,21 @@ for b, (name, wk, about) in BLOCKS.items():
               + (f'<ul class="cards">\n' + "\n".join(card(b, "test", s_, t_, bl) for s_, t_, bl in t) + "\n</ul>" if t else
                  f'<p><a class="btn" data-b="{b}" href="{bank_href(b=b)}">Practise Block {b} in the bank</a></p>')
               + '</section>\n')
+if EXAMS:
+    pt.append(f'<section class="group" id="final-exam"><h2 class="section-title"><span class="dot" aria-hidden="true"></span>Final exam<span class="n">{len(EXAMS)}</span></h2>\n'
+              '<p class="section-lede">Weeks 1 to 15, set out like the summative. It counts toward your overall progress, not any one block.</p>\n'
+              '<ul class="cards">\n' + "\n".join(card(4, "test", s_, t_, bl) for s_, t_, bl in EXAMS) + "\n</ul></section>\n")
 (C / "practice-tests").mkdir(exist_ok=True)
 (C / "practice-tests" / "index.md").write_text(
     fm("Practice tests", 'description: "Exam-style practice tests for each block. Each test stands on its own."\n')
     + '<section class="hero slim" style="--bc:var(--pri)"><div>'
     + '<p class="crumb"><a class="crumb-link" href="/">Nexus</a><span class="sep">/</span>Practice tests</p>'
     + '<h1 class="hero-title">Practice tests</h1>'
-    + f'<p class="hero-lede">{sum(len(by.get((b, "test"), [])) for b in BLOCKS)} exam-style tests with {TEST_N} questions. Each test mixes every week of its block and keeps its own score, apart from the question bank.</p>'
+    + f'<p class="hero-lede">{sum(len(by.get((b, "test"), [])) for b in BLOCKS)} block tests with {TEST_N} questions, plus a {EXAM_N}-question final exam. Tests open in Test mode with a 90-second-a-question timer. You can switch either off.</p>'
     + '<p class="hero-actions"><a id="resume" class="btn pri" hidden></a></p></div></section>\n\n'
     + '<nav class="jump" aria-label="Blocks on this page">' + "".join(
-        f'<a class="chip" data-b="{b}" href="#block-{b}"><span class="dot" aria-hidden="true"></span>Block {b}<span class="n">{len(by.get((b, "test"), []))}</span></a>' for b in BLOCKS) + '</nav>\n\n'
+        f'<a class="chip" data-b="{b}" href="#block-{b}"><span class="dot" aria-hidden="true"></span>Block {b}<span class="n">{len(by.get((b, "test"), []))}</span></a>' for b in BLOCKS)
+    + (f'<a class="chip" href="#final-exam"><span class="dot" aria-hidden="true"></span>Final exam<span class="n">{len(EXAMS)}</span></a>' if EXAMS else "") + '</nav>\n\n'
     + "\n".join(pt) + "\n" + prog_js(None, "../", "test"))
 
 
@@ -488,26 +570,30 @@ bank_chips = "".join(f'<a class="wk" data-b="{b}" href="{bank_href(b=b)}" title=
                      for b in BLOCKS if by.get((b, "quiz")))
 test_chips = "".join(f'<a class="wk test" data-b="{b}" href="/practice-tests/#block-{b}" title="Block {b} practice tests"><span>Block {b}</span></a>'
                      for b in BLOCKS if by.get((b, "test")))
+if EXAMS:
+    test_chips += '<a class="wk test" href="/practice-tests/#final-exam" title="Final exam, Weeks 1 to 15"><span>Final exam</span></a>'
+exam_bit = f" and a {EXAM_N}-question final exam" if EXAMS else ""
 src_line = f"{BANK_N - n_el} Nexus" + (f" and {n_el} Elentra" if n_el else "") + " questions"
 duo = f"""<section class="group" id="start-here"><ul class="cards duo">
 <li><div class="card bcard fcard" style="--bc:var(--pri)"><span class="card-kicker">{icon("quiz")}Question bank &middot; {BANK_N} questions</span>
 <a class="card-title stretch" href="/question-bank/">Build a practice session</a>
 <span class="card-desc">All {src_line} in one bank. Tick whole blocks or single weeks, pick a source, then go.</span>
 <span class="wk-row" aria-label="Open the bank with one block ticked">{bank_chips}</span>
-<span class="card-foot"><span class="set-pg">Answers save in this browser</span><span class="set-go">Open bank</span></span></div></li>
-<li><div class="card bcard fcard" style="--bc:var(--dark)"><span class="card-kicker">{icon("test")}Practice tests &middot; {n_tests} tests</span>
+<span class="card-foot"><span class="set-pg">Answers save in this browser only</span><span class="set-go">Open bank</span></span></div></li>
+<li><div class="card bcard fcard" style="--bc:var(--dark)"><span class="card-kicker">{icon("test")}Practice tests &middot; {n_tests} tests{" + final exam" if EXAMS else ""}</span>
 <a class="card-title stretch" href="/practice-tests/">Sit a practice test</a>
-<span class="card-desc">Mixed questions from every week of a block, set out like the exam. Each test stands on its own.</span>
+<span class="card-desc">Mixed questions from every week of a block, set out like the exam, plus a final exam across all 15 weeks. Timed, in Test mode.</span>
 <span class="wk-row" aria-label="Practice tests by block">{test_chips}</span>
-<span class="card-foot"><span class="set-pg">{TEST_N} questions</span><span class="set-go">See tests</span></span></div></li>
+<span class="card-foot"><span class="set-pg">{TEST_N + EXAM_N} questions</span><span class="set-go">See tests</span></span></div></li>
 </ul></section>
 """
 home = fm("Nexus", 'description: "Practice questions, flowcharts and notes for Schulich Foundations of Medicine."\n') + f'''<section class="hero" style="--bc:var(--pri)"><div>
 <p class="crumb">Schulich MD 2030 &middot; Foundations of Medicine</p>
 <h1 class="hero-title">Nexus</h1>
-<p class="hero-lede">Practice questions, flowcharts and notes for Schulich Foundations of Medicine, made with Claude for the class of 2030. {BANK_N} questions in one bank, plus {n_tests} practice tests.</p>
+<p class="hero-lede">Practice questions, flowcharts and notes for Schulich Foundations of Medicine, made with Claude for the class of 2030. {BANK_N} questions in one bank, plus {n_tests} practice tests{exam_bit}.</p>
 <p class="hero-actions"><a id="resume" class="btn pri" hidden></a><a id="start" class="btn pri" href="/question-bank/">Open the question bank</a><a class="btn" href="/practice-tests/">Practice tests</a></p>
 <p class="progress-line"><span class="pg-bar wide" aria-hidden="true"><i data-sum-bar="all"></i></span><span data-sum="all"></span></p>
+<p class="backup-line">Progress saves only in this browser. <a href="/question-bank/#backup">Back it up</a> so a cleared browser does not wipe it.</p>
 </div>{ring([(str(b), f"var(--b{b})") for b in BLOCKS], "Progress by block")}</section>
 
 {duo}

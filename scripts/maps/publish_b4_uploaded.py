@@ -26,3 +26,10 @@ for src in sorted((HERE / "b4-uploaded").glob("*.html")):
     s = s.replace("<!doctype html>", f"<!doctype html>\n<!-- Published by scripts/maps/publish_b4_uploaded.py from scripts/maps/b4-uploaded/{src.name}. -->", 1)
     (OUT / src.name).write_text(s)
     print("wrote", src.name)
+
+# Print styles and the zoom and print bar (scripts/maps/map_tools.py).
+import sys  # noqa: E402
+sys.path.insert(0, str(HERE))
+import map_tools  # noqa: E402
+for src in sorted((HERE / "b4-uploaded").glob("*.html")):
+    map_tools.apply(OUT / src.name)

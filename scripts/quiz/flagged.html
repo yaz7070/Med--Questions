@@ -144,6 +144,12 @@ mark{background:color-mix(in srgb,#ffd84d 55%,transparent);color:inherit;padding
 :where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 /* Buttons keep their label on one line. */
 .btn,.linkbtn,.resetbtn,.ankibtn{white-space:nowrap}
+/* Flagged and Wrong answers switch */
+.views{display:inline-flex;gap:4px;background:var(--soft);border-radius:11px;padding:4px;margin-bottom:12px}
+.views a{padding:7px 14px;border-radius:8px;font-weight:700;font-size:14px;color:var(--muted);text-decoration:none}
+.views a:hover{color:var(--ink)}
+.views a[aria-current="page"]{background:var(--paper);color:var(--ink);box-shadow:0 1px 3px rgba(32,30,25,.12)}
+.rm.fl[aria-pressed="true"]{color:var(--accent);border-color:var(--accent)}
 /* Nothing scrolls sideways. */
 html,body{overflow-x:clip}
 .btn{box-shadow:0 1px 2px color-mix(in srgb,var(--accent) 25%,transparent),0 4px 12px -4px color-mix(in srgb,var(--accent) 40%,transparent)}
@@ -161,7 +167,8 @@ html,body{overflow-x:clip}
 </script>
 <div class="wrap">
   <header id="top">
-    <h1>Flagged</h1>
+    <nav class="views" aria-label="Review lists"><a href="../../flagged/" target="_top" id="v-flag">Flagged</a><a href="../../wrong-answers/" target="_top" id="v-wrong">Wrong answers</a></nav>
+    <h1 id="h1">Flagged</h1>
     <p class="sub" id="sub"></p>
     <div class="tools" id="tools"></div>
     <p class="help" id="help"></p>
@@ -174,6 +181,11 @@ html,body{overflow-x:clip}
 
 <script>
 const KEY = "differential-anki";
+/* The same page lists wrong answers when opened as flagged.html#wrong (the Wrong answers tab).
+   That list comes from every set's saved answers ("differential-<slug>"): each question whose latest answer
+   is wrong. Redoing one saves the new answer to its set, so a right redo takes it off the list. */
+const WRONG = location.hash==="#wrong";
+let BANK = null;
 const ROOT = "../../";            // this page is served at static/pages/flagged.html
 const L = "ABCDEFGHIJK";
 /* Select-all questions (Elentra) store the key as a list of indexes. */
@@ -187,8 +199,8 @@ const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>
 
 let cards = [], filter = "all", review = null, removed = null;  // review: the current redo session
 
-function load(){ try{ const d=JSON.parse(localStorage.getItem(KEY)||"null"); cards = d && Array.isArray(d.cards) ? d.cards.filter(c=>c && c.id && Array.isArray(c.o)) : []; }catch(e){ cards=[]; } }
-function save(){ try{ localStorage.setItem(KEY, JSON.stringify({v:1, cards})); return true; }catch(e){ status("Could not save. Browser storage is full or blocked."); return false; } }
+function load(){ if(WRONG){ cards = wrongCards(); return; } try{ const d=JSON.parse(localStorage.getItem(KEY)||"null"); cards = d && Array.isArray(d.cards) ? d.cards.filter(c=>c && c.id && Array.isArray(c.o)) : []; }catch(e){ cards=[]; } }
+function save(){ if(WRONG) return true; try{ localStorage.setItem(KEY, JSON.stringify({v:1, cards})); return true; }catch(e){ status("Could not save. Browser storage is full or blocked."); return false; } }
 function status(html){ $("#status").innerHTML = html || ""; }
 
 function week(c){ if(c.w) return +c.w; const m=String(c.slug).match(/week-(\d+)/); return m ? +m[1] : 99; }
@@ -196,6 +208,7 @@ function order(a,b){ return (a.b-b.b) || (week(a)-week(b)) || String(a.set).loca
 function shown(){ return cards.filter(c=>filter==="all" || String(c.b)===filter).sort(order); }
 /* The list shows how you did the last time you redid each question. */
 function lastLabel(c){
+  if(WRONG) return c.last && c.last.ok ? ["Right on redo","ok"] : ["Wrong last time","bad"];
   if(!c.last) return ["Not redone yet",""];
   return c.last.ok ? ["Right last time","ok"] : ["Missed last time","bad"];
 }
@@ -219,15 +232,15 @@ function backHtml(c){
 function renderTop(){
   const list=shown(), missed=list.filter(c=>c.last && !c.last.ok).length;
   const scope = filter==="all" ? "" : " in Block "+filter;
-  $("#sub").textContent = !cards.length ? "Questions you flag from any quiz land here."
+  $("#sub").textContent = WRONG && !BANK ? "Loading your answers…" : !cards.length ? (WRONG ? "Questions you get wrong land here." : "Questions you flag from any quiz land here.")
     : review ? `Redoing ${review.ids.length} question${review.ids.length===1?"":"s"}${scope}.`
-    : `${list.length} flagged question${list.length===1?"":"s"}${scope}.`;
+    : `${list.length} ${WRONG?"question":"flagged question"}${list.length===1?"":"s"}${WRONG?" you got wrong the last time you answered":""}${scope}.`;
   $("#tools").innerHTML = cards.length && !review ? `
     <button class="btn" id="go">Redo ${list.length} question${list.length===1?"":"s"}</button>
-    ${missed ? `<button class="btn ghost" id="missed">Redo the ${missed} missed</button>` : ""}
+    ${missed && !WRONG ? `<button class="btn ghost" id="missed">Redo the ${missed} missed</button>` : ""}
     <button class="btn ghost" id="dl">Download for Anki</button>` : "";
   $("#help").textContent = cards.length && !review
-    ? "Redo works like a quiz: pick an answer, then read the explanation. Download for Anki makes a file the Anki app imports into a deck called Nexus."
+    ? (WRONG ? "Redo works like a quiz and saves your new answer, so the ones you get right leave this list. Flag any you want to keep. " : "Redo works like a quiz: pick an answer, then read the explanation. ")+"Download for Anki makes a file the Anki app imports into a deck called Nexus."
     : "";
   const blocks=[...new Set(cards.map(c=>String(c.b)))].sort();
   if(filter!=="all" && !blocks.includes(filter)) filter="all";
@@ -243,6 +256,13 @@ function renderTop(){
 /* ---------- list ---------- */
 function renderList(){
   const list=shown();
+  if(WRONG && !BANK){ $("#main").innerHTML=""; return; }
+  if(WRONG && !cards.length){
+    $("#main").innerHTML = `<div class="empty"><b>No wrong answers right now.</b>
+      <span>Every question you answer wrong in the question bank or a practice test shows up here until you get it right.</span>
+      <a href="${ROOT}question-bank/" target="_top">Open the question bank</a></div>`;
+    return;
+  }
   if(!cards.length){
     $("#main").innerHTML = `<div class="empty"><b>No flagged questions yet.</b>
       <span>Open any quiz and press Flag on a question. After you finish a quiz, the results screen flags every question you missed in one click.</span>
@@ -252,13 +272,14 @@ function renderList(){
   const groups=[];
   list.forEach(c=>{ const g=groups[groups.length-1]; if(g && g.slug===c.slug) g.items.push(c); else groups.push({slug:c.slug, set:c.set, b:c.b, href:c.href, items:[c]}); });
   $("#main").innerHTML = groups.map(g=>`<section class="group" data-b="${esc(g.b)}">
-    <h2>${esc(g.set)} <span>Block ${esc(g.b)}, ${g.items.length} flagged</span></h2>
+    <h2>${esc(g.set)} <span>Block ${esc(g.b)}, ${g.items.length} ${WRONG?"wrong":"flagged"}</span></h2>
     <ul class="cards">${g.items.map(c=>{ const [dl,cls]=lastLabel(c); return `<li>
       <details><summary><span class="qn">Q${c.n}</span><span class="s">${esc(c.p)}</span><span class="due ${cls}">${dl}</span></summary>
         <div class="back">${optsHtml(c,true)}${backHtml(c)}${c.href?`<a class="open" href="${ROOT+esc(c.href)}" target="_top">Open ${esc(c.set)}</a>`:""}</div></details>
-      <button class="rm" data-id="${esc(c.id)}" aria-label="Remove question ${c.n} of ${esc(c.set)}">Remove</button></li>`; }).join("")}</ul>
+      ${WRONG ? `<button class="rm fl" data-flag="${esc(c.id)}" aria-pressed="${flagIds().has(c.id)}">${flagIds().has(c.id)?"Flagged":"Flag"}</button>` : `<button class="rm" data-id="${esc(c.id)}" aria-label="Remove question ${c.n} of ${esc(c.set)}">Remove</button>`}</li>`; }).join("")}</ul>
   </section>`).join("");
-  document.querySelectorAll(".rm").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll("[data-flag]").forEach(b=>b.onclick=()=>{ flagToggle(b.dataset.flag); const on=flagIds().has(b.dataset.flag); b.setAttribute("aria-pressed",on); b.textContent=on?"Flagged":"Flag"; });
+  document.querySelectorAll(".rm[data-id]").forEach(b=>b.onclick=()=>{
     const i=cards.findIndex(c=>c.id===b.dataset.id); if(i<0) return;
     removed={card:cards[i], at:i}; cards.splice(i,1); save(); render();
     status(`Removed Q${removed.card.n} of ${esc(removed.card.set)}. <button class="linkbtn" id="undo">Undo</button>`);
@@ -272,7 +293,7 @@ function startReview(list){
   review={ids:list.map(c=>c.id), i:0, pick:{}, draft:{}, right:0};
   status(""); render(); scrollTo({top:0});
 }
-function endReview(){ review=null; document.documentElement.removeAttribute("data-b"); render(); scrollTo({top:0}); }
+function endReview(){ if(WRONG) load(); review=null; document.documentElement.removeAttribute("data-b"); render(); scrollTo({top:0}); }
 function renderReview(){
   if(review.i>=review.ids.length) return renderDone();
   const c=cards.find(x=>x.id===review.ids[review.i]);
@@ -292,7 +313,7 @@ function renderReview(){
     ${done ? `<p class="verdict ${isRight(c,pick)?"ok":"bad"}">${isRight(c,pick) ? "Correct." : "Not quite. The answer is "+keyOf(c).map(i=>L[i]).join(", ")+"."}</p>${backHtml(c)}` : ""}
     <div class="rowbtns">
       <button class="btn ghost" id="end">End</button>
-      <span class="rowbtns">${done ? `<button class="linkbtn" id="rmc">Remove flag</button>` : ""}
+      <span class="rowbtns">${done && !WRONG ? `<button class="linkbtn" id="rmc">Remove flag</button>` : ""}
       <button class="btn" id="nx" ${done?"":"disabled"}>${last ? "See results" : "Next"}</button></span>
     </div>
   </article>`;
@@ -316,6 +337,7 @@ function submit(c, pick){
   if(review.pick[c.id]!==undefined) return;
   review.pick[c.id]=pick; const ok=isRight(c,pick); if(ok) review.right++;
   c.last={ok, at:new Date().toISOString()}; save();
+  if(WRONG) record(c, pick);
   renderReview();
 }
 function renderDone(){
@@ -324,7 +346,7 @@ function renderDone(){
   $("#main").innerHTML = `<article class="card"><h2>${right.length} of ${n} right</h2>
     <p>${right.length===n ? "You got every one. Remove the flags if you no longer need them." : "The ones you missed stay marked, so Redo the missed brings them back."}</p>
     <div class="rowbtns"><button class="btn" id="end">Back to list</button>
-    ${right.length ? `<button class="btn ghost" id="rmright">Remove the ${right.length} you got right</button>` : ""}</div></article>`;
+    ${right.length && !WRONG ? `<button class="btn ghost" id="rmright">Remove the ${right.length} you got right</button>` : ""}</div></article>`;
   $("#end").onclick=endReview; $("#end").focus();
   const r=$("#rmright"); if(r) r.onclick=()=>{
     const gone=new Set(right); cards=cards.filter(c=>!gone.has(c.id)); save();
@@ -369,6 +391,7 @@ function offAll(){ try{ const d=JSON.parse(localStorage.getItem(OFF_KEY)||"null"
 function offPut(items){ try{ localStorage.setItem(OFF_KEY, JSON.stringify({v:1, items})); }catch(e){ status("Could not save. Browser storage is full or blocked."); } }
 function offText(items){ return "Not in course content:\n" + items.map(x=>`- ${x.set}, Q${x.n} (${x.c}): ${x.p.replace(/\s+/g," ").slice(0,140)} [answer: ${x.key}]`).join("\n"); }
 function renderOff(){
+  if(WRONG){ $("#offsec").innerHTML=""; return; }
   const el=$("#offsec"), items=offAll().sort(order);
   if(review || !items.length){ el.innerHTML=""; return; }
   el.innerHTML = `<h2 id="offh">Not in course content <span>${items.length} reported</span></h2>
@@ -384,8 +407,46 @@ function renderOff(){
   $("#offclear").onclick=()=>{ const keep=offAll(); offPut([]); renderOff(); status(`Cleared ${keep.length} report${keep.length===1?"":"s"}. <button class="linkbtn" id="offundo">Undo</button>`); $("#offundo").onclick=()=>{ offPut(keep); status(""); renderOff(); }; };
   document.querySelectorAll("[data-off]").forEach(b=>b.onclick=()=>{ offPut(offAll().filter(x=>x.id!==b.dataset.off)); renderOff(); });
 }
+/* ---------- wrong answers ---------- */
+const flagIds = () => { try{ const d=JSON.parse(localStorage.getItem(KEY)||"null"); return new Set(d&&Array.isArray(d.cards)?d.cards.map(c=>c.id):[]); }catch(e){ return new Set(); } };
+const WB = w => w<=4?1:w<=8?2:w<=12?3:4;
+function setSaved(slug){ try{ return JSON.parse(localStorage.getItem("differential-"+slug)||"null"); }catch(e){ return null; } }
+/* Each question whose saved answer is wrong, as a card in the same shape the Flagged list keeps. */
+function wrongCards(){
+  if(!BANK) return [];
+  const out=[], seen={};
+  BANK.questions.forEach(q=>{
+    const s=BANK.sets[q.s], d=seen[s.slug]!==undefined?seen[s.slug]:(seen[s.slug]=setSaved(s.slug)), r=d&&d.answers&&d.answers["q"+q.n];
+    if(!r || r.pick===null || r.pick===undefined || (r.rv||0)!==(q.rv||0) || isRight(q, r.pick)) return;
+    const w=q.w||s.w||0;
+    out.push({id:s.slug+"#"+q.n, slug:s.slug, set:s.title, b:w?WB(w):s.b, w, src:s.src, href:s.href, n:q.n, c:q.c, p:q.p, o:q.o, a:q.a, e:q.e, l:q.l, img:q.img, eimg:q.eimg, obj:(q.l||[]).map(x=>BANK.objectives[x]||"")});
+  });
+  return out;
+}
+/* Save a redo to the question's set, in the shape the bank uses. */
+function record(c, pick){
+  const key="differential-"+c.slug, q=BANK.questions.find(x=>BANK.sets[x.s].slug===c.slug && x.n===c.n); if(!q) return;
+  let d=setSaved(c.slug)||{answers:{}, history:[]}; d.answers=d.answers||{};
+  const old=d.answers["q"+c.n]||{}, tries=Array.isArray(old.tries)?old.tries:[], ok=isRight(c,pick);
+  tries.push({pick, ok, at:new Date().toISOString()});
+  d.answers["q"+c.n]={pick, ok, l:c.l, tries:tries.slice(-10), strikes:[]}; if(q.rv) d.answers["q"+c.n].rv=q.rv;
+  let a=0, n=0; for(const k in d.answers){ const x=d.answers[k]; if(x&&x.pick!==null&&x.pick!==undefined){ a++; if(x.ok) n++; } }
+  Object.assign(d,{total:BANK.sets[q.s].n, answered:a, score:n, updatedAt:new Date().toISOString()});
+  try{ localStorage.setItem(key, JSON.stringify(d)); }catch(e){ status("Could not save. Browser storage is full or blocked."); }
+}
+function flagToggle(id){
+  let d=null; try{ d=JSON.parse(localStorage.getItem(KEY)||"null"); }catch(e){}
+  let cs=d&&Array.isArray(d.cards)?d.cards:[];
+  if(cs.some(x=>x.id===id)) cs=cs.filter(x=>x.id!==id); else { const c=cards.find(x=>x.id===id); if(c) cs.push(Object.assign({}, c, {last:undefined, at:new Date().toISOString()})); }
+  try{ localStorage.setItem(KEY, JSON.stringify({v:1, cards:cs})); }catch(e){}
+}
 function render(){ renderTop(); review ? renderReview() : renderList(); renderOff(); }
-addEventListener("storage", e=>{ if(e.key===KEY){ load(); if(!review) render(); else renderTop(); } if(e.key===OFF_KEY) renderOff(); });
+addEventListener("storage", e=>{
+  if(WRONG){ if(e.key && e.key.startsWith("differential-") && !review){ load(); render(); } return; }
+  if(e.key===KEY){ load(); if(!review) render(); else renderTop(); } if(e.key===OFF_KEY) renderOff(); });
+document.getElementById(WRONG?"v-wrong":"v-flag").setAttribute("aria-current","page");
+if(WRONG){ document.getElementById("h1").textContent="Wrong answers"; document.title="Wrong answers";
+  fetch("bank-data.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{ BANK=d; load(); render(); }).catch(()=>status("Could not load the questions. Check your connection and reload.")); }
 load(); render();
 </script>
 </body></html>
