@@ -20,7 +20,7 @@ from items import ITEMS  # noqa: E402
 from catalog import BLOCKS, WEEKS, WEEK_BLOCK  # noqa: E402
 import re  # noqa: E402
 sys.path.insert(0, str(QDIR))
-from modules import module, module_at  # noqa: E402
+from modules import module, module_at, STUDY  # noqa: E402
 BLOCK = {it[1]: it[0] for it in ITEMS}  # slug -> block number, sets the quiz colour
 FOLDER = {"quiz": "question-bank", "test": "practice-tests"}
 HREF = {it[1]: f"fom/block-{it[0]}/{FOLDER[it[5]]}/{it[1]}" for it in ITEMS if it[5] in FOLDER}  # wrapper page, root-relative
@@ -46,6 +46,16 @@ def qweek(q, w=None):
     """Week of a question: its own "week" field, the week in its category ("Week 13"), or the set's week."""
     m = re.match(r"Week (\d+)$", str(q.get("c", "")))
     return int(q.get("week") or (m.group(1) if m else 0) or w or 0)
+
+
+# A case opens with a patient: an age, or a name and age, in its first lines. Anything else is discrete.
+CASE = re.compile(r"\b\d{1,3}[- ](year|month|week|day)s?[- ]old\b|^[A-Z][a-z]+(?: [A-Z][a-z'\-]+)?, (\d{1,3}\b|a \d|aged)"
+                  r"|\b(Mr|Mrs|Ms|Dr|Miss)\.? [A-Z][a-z]+|\b[A-Z][a-z]+, (\d{1,3})(,| is| has| comes| presents)"
+                  r"|\b(a|an) (\d{1,2}|newborn|infant|toddler|child|boy|girl|man|woman|teen)", re.I)
+
+
+def is_case(stem):
+    return bool(CASE.search(stem.strip()[:220])) and len(stem) > 140
 
 
 def build(path):
@@ -88,8 +98,12 @@ def build_bank():
         for n, q in enumerate(d["questions"], 1):
             qw = qweek(q, w)
             row = {"s": si, "n": n, "c": q["c"], "p": q["p"], "o": q["o"], "a": q["a"], "e": q["e"], "l": q["l"]}
-            if mods(q):
-                row["m"] = mods(q)
+            # One module to study: a fix from STUDY, or the module of the main objective.
+            mm = [list(STUDY[f"{slug}#{n}"])] if f"{slug}#{n}" in STUDY else mods(q)[:1]
+            if mm:
+                row["m"] = mm
+            if is_case(q["p"]):
+                row["cs"] = 1
             if qw != w:
                 row["w"] = qw
             if q.get("explainedBy"):

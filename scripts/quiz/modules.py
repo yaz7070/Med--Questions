@@ -184,3 +184,25 @@ def module(oid):
     """Module name for one objective id, or "" when it is not known."""
     v = module_at(oid)
     return v[1] if v else ""
+
+
+# The "Study this" box names one module: the one for the question's first (main) objective. A second
+# objective often pointed at a loosely related module, so it is no longer shown (audit, 2026-12-14).
+# Questions whose main objective still points at the wrong module are fixed here, by "<slug>#<n>".
+STUDY = {
+    "block-1-test-2#8": (1, "Tasks of a Physician 2: Approach to Diagnostics"),
+    "summative-practice-exam-1#8": (3, "Introduction to Medical Genetics"),
+    "block-1-test-2#39": (4, "Common Childhood Behaviours"),
+    "week-4-bank#25": (4, "Common Childhood Behaviours"),
+    "week-4-bank#17": (4, "Social Pediatrics"),
+    "week-7-bank#30": (7, "Frailty and Falls"),
+    "summative-practice-exam-1#65": (4, "Introduction to Vaccines"),
+    "summative-practice-exam-1#119": (11, "Myeloproliferative Neoplasm"),
+    "week-9-question-bank#5": (9, "Approach to Hemolytic Anemia"),
+    "week-15-question-bank#19": (13, "Antiviral and Antifungal Treatments"),
+    "block-4-practice-test-1#1": (13, "Staph aureus, Group A strep and E. coli" + CLASS),
+    "block-2-test-2#10": (5, "Cellular Stress, Inflammation and Repair"),
+    "week-5-bank#26": (5, "Cellular Stress, Inflammation and Repair"),
+    "block-2-test-2#6": (5, "Body Systems Integration"),
+    "block-1-test-2#13": (2, "Introduction to Evidence Based Medicine"),
+}
