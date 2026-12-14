@@ -112,6 +112,7 @@ article {
 }
 body[data-slug="index"],
 body[data-slug^="practice-tests/"],
+body[data-slug^="flowcharts/"],
 body[data-slug^="fom/block-"],
 body[data-slug^="flagged/"] {
   & .article-title {
@@ -397,7 +398,7 @@ header .site-nav {
 
 // ---------- Links and tables in ordinary pages ----------
 
-a.internal:not(.card):not(.btn):not(.chip):not(.crumb-link):not(.back):not(.sib):not(.bp):not(.wk):not(.stretch) {
+a.internal:not(.card):not(.btn):not(.chip):not(.crumb-link):not(.back):not(.sib):not(.bp):not(.wk):not(.stretch):not(.trow):not(.fr-main):not(.fr-pdf) {
   background: transparent;
   color: var(--secondary);
   font-weight: 700;
@@ -1372,4 +1373,223 @@ body {
   height: 100%;
   margin: 0;
   background: var(--light);
+}
+
+// ---------- Practice tests and Flowcharts: one screen, one column per block ----------
+
+.hero.slim.tight {
+  padding: 1.6rem 0 0.4rem;
+  & .hero-title {
+    font-size: clamp(2rem, 4vw, 2.6rem) !important;
+    margin-bottom: 0.35rem;
+  }
+  & .hero-lede {
+    font-size: 1rem;
+    max-width: 70ch;
+    margin: 0;
+  }
+  & .hero-actions:has(#resume[hidden]) {
+    display: none;
+  }
+  @media #{$mobile} {
+    padding: 1rem 0 0.2rem;
+  }
+}
+.tgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 0.9rem;
+  margin: 0.9rem 0 1.5rem;
+  align-items: start;
+  &.flows {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  }
+  @media #{$mobile} {
+    gap: 0.7rem;
+  }
+}
+.tcol {
+  --bc: var(--dark);
+  background: var(--paper);
+  border: 1px solid var(--lightgray);
+  border-top: 4px solid var(--bc);
+  border-radius: var(--r);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  scroll-margin-top: 5rem;
+  &[data-b="1"] { --bc: var(--b1); }
+  &[data-b="2"] { --bc: var(--b2); }
+  &[data-b="3"] { --bc: var(--b3); }
+  &[data-b="4"] { --bc: var(--b4); }
+  &.exam {
+    margin-top: 0.9rem;
+  }
+}
+.tcol-h {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin: 0 !important;
+  padding: 0.7rem 0.9rem 0.55rem;
+  border-bottom: 1px solid var(--lightgray);
+  font-family: var(--title);
+  font-size: 1.05rem !important;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--dark);
+  & .dot {
+    flex: none;
+    width: 0.55rem;
+    height: 0.55rem;
+    border-radius: 50%;
+    background: var(--bc);
+    transform: translateY(-0.05em);
+  }
+  & > span:last-child {
+    min-width: 0;
+  }
+  & small {
+    display: block;
+    font-family: var(--bodyFont);
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: var(--darkgray);
+    letter-spacing: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+.trows {
+  list-style: none;
+  margin: 0;
+  padding: 0.3rem;
+  & li {
+    margin: 0;
+    padding: 0;
+  }
+}
+.tcol.exam .trows {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr));
+}
+.tcol-empty {
+  margin: 0;
+  padding: 0.7rem 0.9rem;
+  font-size: 0.9rem;
+  color: var(--darkgray);
+}
+a.trow,
+.frow {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.55rem 0.6rem;
+  border-radius: 9px;
+  color: var(--dark) !important;
+  background: transparent !important;
+  text-decoration: none !important;
+  font-weight: 400;
+  &:hover {
+    background: color-mix(in srgb, var(--bc) 7%, var(--paper)) !important;
+  }
+  &:focus-visible {
+    outline: 2px solid var(--bc);
+    outline-offset: -2px;
+  }
+}
+.tr-t {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.25;
+  & b {
+    display: block;
+    font-family: var(--title);
+    font-weight: 700;
+    font-size: 0.98rem;
+    letter-spacing: -0.01em;
+  }
+  & small {
+    display: block;
+    color: var(--darkgray);
+    font-size: 0.8rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+.tr-p {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.3rem;
+  font-size: 0.75rem;
+  color: var(--darkgray);
+  line-height: 1.2;
+  white-space: nowrap;
+  & .pg-bar {
+    flex: 1;
+    max-width: 7rem;
+    height: 4px;
+  }
+}
+a.trow .set-go {
+  font-size: 0.85rem;
+  padding: 0.3rem 0.7rem;
+}
+a.trow.done .set-go {
+  color: var(--darkgray);
+  background: var(--soft);
+}
+.tcol.exam a.trow .set-go {
+  color: var(--paper);
+  background: var(--dark);
+}
+// Two blocks a row would squeeze the rows, so the columns stack until there is room for four.
+@media (min-width: 801px) and (max-width: 1180px) {
+  .tgrid:not(.flows) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.frow {
+  padding: 0;
+  gap: 0.2rem;
+  & .fr-main {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.55rem 0.6rem;
+    color: var(--dark) !important;
+    background: none !important;
+    text-decoration: none !important;
+    font-weight: 400;
+    border-radius: 9px;
+    & .ico {
+      flex: none;
+      color: var(--bc);
+    }
+    &:focus-visible {
+      outline: 2px solid var(--bc);
+      outline-offset: -2px;
+    }
+  }
+  & .fr-pdf {
+    flex: none;
+    margin-right: 0.45rem;
+    font-family: var(--title);
+    font-weight: 700;
+    font-size: 0.8rem;
+    padding: 0.25rem 0.55rem;
+    border-radius: 7px;
+    border: 1px solid var(--lightgray);
+    color: var(--darkgray) !important;
+    background: var(--paper) !important;
+    text-decoration: none !important;
+    &:hover {
+      color: var(--bc) !important;
+      border-color: var(--bc);
+    }
+  }
 }
