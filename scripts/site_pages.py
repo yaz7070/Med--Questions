@@ -576,95 +576,45 @@ n_flow = sum(len(by.get((b, "flow"), [])) for b in BLOCKS)
 
 
 # ---------- home ----------
-rows = []
+# Kept short at the student's request: one hero, one row of blocks, one row of quick links.
+tiles = []
 for b, (name, wk, about) in BLOCKS.items():
-    q, t, fl = by.get((b, "quiz"), []), by.get((b, "test"), []), by.get((b, "flow"), [])
-    bn = sum(week_n(week_key(s_)) for s_, _t, _b in q)
-    has = [f"{bn} bank questions"] if q else []
-    if t:
-        has.append(plural(len(t), "practice test", "practice tests"))
-    if fl:
-        has.append(plural(len(fl), "flowchart", "flowcharts"))
-    nt = by.get((b, "notes"), [])
-    if nt:
-        has.append(plural(len(nt), "lecture note", "lecture notes"))
-    sm = by.get((b, "summary"), [])
-    if sm:
-        has.append(plural(len(sm), "summary", "summaries"))
-    dl = by.get((b, "download"), [])
-    if dl:
-        has.append(plural(len(dl), "download", "downloads"))
-    pills = "".join(
-        f'<a class="wk" href="{href(b, "quiz", s_)}" data-wkn="{week_key(s_)}" title="Week {week_key(s_)}: {e(WEEKS.get(week_key(s_), ""))}">'
-        f'<span>W{week_key(s_)}</span><i aria-hidden="true"></i></a>' for s_, _t, _b in q)
-    pills += "".join(
-        f'<a class="wk test" href="{href(b, "test", s_)}" data-wk="{s_}" title="{e(t_)}">'
-        f'<span>T{i + 1}</span><i aria-hidden="true"></i></a>' for i, (s_, t_, _b) in enumerate(t))
-    if q or t:
-        foot = (f'<span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i data-sum-bar="{b}"></i></span>'
-                f'<span data-sum="{b}"></span></span><span class="set-go">Open block</span></span>')
-    else:
-        foot = '<span class="card-foot"><span class="set-pg">' + ('No question banks yet' if has else 'Coming soon') + '</span><span class="set-go">Open block</span></span>'
-    rows.append(
-        f'<li><div class="card bcard" data-b="{b}"><span class="card-kicker">Block {b} &middot; {wk}</span>'
-        f'<a class="card-title stretch" href="/fom/block-{b}/">{e(name)}</a><span class="card-desc">{", ".join(has) + "." if has else e(about)}</span>'
-        + (f'<span class="wk-cap">Practise a week (W) or take a practice test (T)</span>'
-           f'<span class="wk-row" aria-label="Go straight to a week or practice test">{pills}</span>' if pills else "")
-        + f'{foot}</div></li>')
+    q, t = by.get((b, "quiz"), []), by.get((b, "test"), [])
+    prog = (f'<span class="set-pg"><span class="pg-bar" aria-hidden="true"><i data-sum-bar="{b}"></i></span>'
+            f'<span data-sum="{b}"></span></span>') if (q or t) else '<span class="set-pg">Coming soon</span>'
+    go = (f'<a class="tile-go" href="{bank_href(b=b)}" title="Open the question bank with Block {b} ticked">Practise</a>'
+          if q else "")
+    tiles.append(
+        f'<li><div class="card bcard btile" data-b="{b}"><span class="card-kicker">Block {b} &middot; {wk}</span>'
+        f'<a class="card-title stretch" href="/fom/block-{b}/" title="{e(about)}">{e(name)}</a>'
+        f'{prog}<span class="tile-foot">{go}<span class="set-go">Open block</span></span></div></li>')
 
-
-flow_tiles = []
-for b in BLOCKS:
-    for slug, title, blurb in by.get((b, "flow"), []):
-        flow_tiles.append(
-            f'<li><a class="card" data-b="{b}" href="{href(b, "flow", slug)}" title="{e(topics("flow", blurb))}"><span class="card-kicker">{icon("flow")}Block {b}</span>'
-            f'<span class="card-title">{e(title)}</span>'
-            f'<span class="set-go">Open map</span></a></li>')
-flow_html = ""
-if flow_tiles:
-    flow_html = ('<section class="group" id="flowcharts"><h2 class="section-title">Flowcharts<span class="n">' + str(len(flow_tiles)) + '</span></h2>\n'
-                 '<p class="section-lede">One-page workup maps. Start at the top and follow the findings down to the answer.</p>\n'
-                 '<ul class="cards compact">\n' + "\n".join(flow_tiles) + "\n</ul></section>\n")
 n_tests = sum(len(by.get((b, "test"), [])) for b in BLOCKS)
-n_el = sum(x["n"] for x in QUIZZES if x.get("src") == "elentra")
-bank_chips = "".join(f'<a class="wk" data-b="{b}" href="{bank_href(b=b)}" title="Practise Block {b}: {e(BLOCKS[b][0])}"><span>Block {b}</span></a>'
-                     for b in BLOCKS if by.get((b, "quiz")))
-test_chips = "".join(f'<a class="wk test" data-b="{b}" href="/practice-tests/#block-{b}" title="Block {b} practice tests"><span>Block {b}</span></a>'
-                     for b in BLOCKS if by.get((b, "test")))
+n_flow = sum(len(by.get((b, "flow"), [])) for b in BLOCKS)
+exam_bit = " and a final exam" if EXAMS else ""
+links = [("/wrong-answers/", icon("quiz"), "Wrong answers"),
+         ("/flagged/", icon("quiz"), "Flagged")]
 if EXAMS:
-    test_chips += '<a class="wk test" href="/practice-tests/#final-exam" title="Final exam, Weeks 1 to 15"><span>Final exam</span></a>'
-exam_bit = f" and a {EXAM_N}-question final exam" if EXAMS else ""
-src_line = f"{BANK_N - n_el} Nexus" + (f" and {n_el} Elentra" if n_el else "") + " questions"
-duo = f"""<section class="group" id="start-here"><ul class="cards duo">
-<li><div class="card bcard fcard" style="--bc:var(--pri)"><span class="card-kicker">{icon("quiz")}Question bank &middot; {BANK_N} questions</span>
-<a class="card-title stretch" href="/question-bank/">Build a practice session</a>
-<span class="card-desc">All {src_line} in one bank. Tick whole blocks or single weeks, pick a source, then go.</span>
-<span class="wk-row" aria-label="Open the bank with one block ticked">{bank_chips}</span>
-<span class="card-foot"><span class="set-pg">Answers save in this browser only</span><span class="set-go">Open bank</span></span></div></li>
-<li><div class="card bcard fcard" style="--bc:var(--dark)"><span class="card-kicker">{icon("test")}Practice tests &middot; {n_tests} tests{" + final exam" if EXAMS else ""}</span>
-<a class="card-title stretch" href="/practice-tests/">Sit a practice test</a>
-<span class="card-desc">Mixed questions from every week of a block, set out like the exam, plus a final exam across all 15 weeks. Timed, in Test mode.</span>
-<span class="wk-row" aria-label="Practice tests by block">{test_chips}</span>
-<span class="card-foot"><span class="set-pg">{TEST_N + EXAM_N} questions</span><span class="set-go">See tests</span></span></div></li>
-</ul></section>
-"""
-home = fm("Nexus", 'description: "Practice questions, flowcharts and notes for Schulich Foundations of Medicine."\n') + f'''<section class="hero" style="--bc:var(--pri)"><div>
+    links.append(("/practice-tests/#final-exam", icon("test"), "Final exam"))
+links.append(("/flowcharts/", icon("flow"), f"Flowcharts ({n_flow})"))
+quick = "".join(f'<a class="qlink" href="{h}">{i}{e(t)}</a>' for h, i, t in links)
+
+home = fm("Nexus", 'description: "Practice questions, flowcharts and notes for Schulich Foundations of Medicine."\n') + f'''<section class="hero home" style="--bc:var(--pri)"><div>
 <p class="crumb">Schulich MD 2030 &middot; Foundations of Medicine</p>
 <h1 class="hero-title">Nexus</h1>
-<p class="hero-lede">Practice questions, flowcharts and notes for Schulich Foundations of Medicine, made with Claude for the class of 2030. {BANK_N} questions in one bank, plus {n_tests} practice tests{exam_bit}.</p>
-<p class="hero-actions"><a id="resume" class="btn pri" hidden></a><a id="start" class="btn pri" href="/question-bank/">Open the question bank</a><a class="btn" href="/practice-tests/">Practice tests</a></p>
+<p class="hero-lede">{BANK_N} practice questions in one bank, {n_tests} practice tests{exam_bit}. Made with Claude for the class of 2030.</p>
+<p class="hero-actions"><a id="resume" class="btn pri" hidden></a><a id="start" class="btn pri" href="/question-bank/">Start practising</a><a class="btn" href="/practice-tests/">Practice tests</a></p>
 <p class="progress-line"><span class="pg-bar wide" aria-hidden="true"><i data-sum-bar="all"></i></span><span data-sum="all"></span></p>
 <p class="backup-line">Progress saves only in this browser. <a href="/question-bank/#backup">Back it up</a> so a cleared browser does not wipe it.</p>
 </div>{ring([(str(b), f"var(--b{b})") for b in BLOCKS], "Progress by block")}</section>
 
-{duo}
 <section class="group" id="blocks"><h2 class="section-title">Blocks</h2>
-<p class="section-lede">Each block holds its weeks, practice tests, flowcharts and notes. The bar shows how much you have answered.</p>
-<ul class="cards big">
-{chr(10).join(rows)}
+<ul class="cards tiles">
+{chr(10).join(tiles)}
 </ul></section>
 
-{flow_html}
+<nav class="qlinks" aria-label="Quick links">{quick}</nav>
+
 {prog_js()}'''
 (C / "index.md").write_text(home)
 
