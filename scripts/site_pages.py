@@ -50,7 +50,18 @@ def href(b, kind, slug=""):
 
 def qcount(slug):
     f = QDATA / f"{slug}.json"
-    return len(json.loads(f.read_text())["questions"]) if f.exists() else 0
+    return live(json.loads(f.read_text()))[0] if f.exists() else 0
+
+
+def live(d):
+    """Count of questions still in use, and the numbers of those marked "gone" (they keep their slot)."""
+    gone = [n for n, q in enumerate(d["questions"], 1) if q.get("gone")]
+    return len(d["questions"]) - len(gone), gone
+
+
+def gone(slug):
+    f = QDATA / f"{slug}.json"
+    return live(json.loads(f.read_text()))[1] if f.exists() else []
 
 
 def short_name(b, kind, slug, title):
@@ -100,17 +111,20 @@ def bank_href(w=None, b=None):
 QUIZZES = []
 for b in BLOCKS:
     for slug, title, blurb in by.get((b, "quiz"), []):
-        QUIZZES.append({"s": slug, "n": qcount(slug), "b": b, "w": week_key(slug), "k": "bank", "src": "nexus", "t": title})
+        QUIZZES.append({"s": slug, "n": qcount(slug), "x": gone(slug), "b": b, "w": week_key(slug), "k": "bank", "src": "nexus", "t": title})
     for slug, title, blurb in by.get((b, "test"), []):
-        QUIZZES.append({"s": slug, "n": qcount(slug), "b": b, "k": "test", "t": title, "h": href(b, "test", slug).lstrip("/")})
+        QUIZZES.append({"s": slug, "n": qcount(slug), "x": gone(slug), "b": b, "k": "test", "t": title, "h": href(b, "test", slug).lstrip("/")})
 # The exam counts toward overall progress only (block 0), never a block's.
 for slug, title, blurb in EXAMS:
-    QUIZZES.append({"s": slug, "n": qcount(slug), "b": 0, "k": "test", "t": title, "h": href(4, "test", slug).lstrip("/")})
+    QUIZZES.append({"s": slug, "n": qcount(slug), "x": gone(slug), "b": 0, "k": "test", "t": title, "h": href(4, "test", slug).lstrip("/")})
 # Elentra quizzes and readiness assessments (scripts/quiz/data/elentra/) join the bank by week.
 for f in sorted((QDATA / "elentra").glob("*.json")):
     d = json.loads(f.read_text())
     w = int(d["week"])
-    QUIZZES.append({"s": f.stem, "n": len(d["questions"]), "b": int(d.get("block", WEEK_BLOCK[w])), "w": w, "k": "bank", "src": "elentra", "t": d["title"]})
+    QUIZZES.append({"s": f.stem, "n": live(d)[0], "x": live(d)[1], "b": int(d.get("block", WEEK_BLOCK[w])), "w": w, "k": "bank", "src": "elentra", "t": d["title"]})
+for q in QUIZZES:  # "x" lists the numbers of questions marked gone, so their old answers stop counting
+    if not q["x"]:
+        del q["x"]
 
 
 def week_stems(w):
@@ -120,7 +134,7 @@ def week_stems(w):
         d = json.loads(f.read_text())
         if f.parent.name == "elentra" and int(d["week"]) != w:
             continue
-        out += [re.sub(r"\s+", " ", q["p"]).strip() for q in d["questions"]]
+        out += [re.sub(r"\s+", " ", q["p"]).strip() for q in d["questions"] if not q.get("gone")]
     return out
 
 
@@ -143,6 +157,7 @@ PROG_JS = """<script>
     let a = 0, c = 0;
     if (d && d.answers) for (const k in d.answers) {
       const r = d.answers[k];
+      if (q.x && q.x.indexOf(+k.slice(1)) >= 0) continue;
       if (r && r.pick !== null && r.pick !== undefined) { a++; if (r.ok) c++; }
     }
     return {a: Math.min(a, q.n), c: c, u: (d && d.updatedAt) || ""};
