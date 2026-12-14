@@ -64,7 +64,8 @@
    "l": [
     "W10 4.2.3",
     "W10 11.2"
-   ]
+   ],
+   "gone": "Duplicate of elentra-w10-quiz#7 (Factor XIII deficiency)"
   },
   {
    "c": "Coagulation tests",
@@ -128,7 +129,8 @@
    "l": [
     "W10 3.4",
     "W10 3.2"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-2#24 (Immune thrombocytopenia)"
   },
   {
    "c": "Thrombocytopenia",
@@ -145,7 +147,8 @@
    "l": [
     "W10 3.5",
     "W10 4.2.3"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-1#39 (DIC in septic shock)"
   },
   {
    "c": "Transfusion",
@@ -382,7 +385,8 @@
    "l": [
     "W10 1.2",
     "W10 1.3"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-1#25 (Glanzmann thrombasthenia)"
   },
   {
    "c": "Bleeding disorders",
@@ -522,7 +526,8 @@
    "l": [
     "W10 3.4",
     "W10 3.5"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-1#18 (Heparin-induced thrombocytopenia)"
   },
   {
    "c": "Thrombocytopenia",
@@ -542,7 +547,8 @@
    ],
    "img": [
     "../figs/film-08.jpg"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-2#7 (TTP (its blood film moves to the test copy))"
   },
   {
    "c": "Pediatric bleeding",
@@ -606,7 +612,8 @@
    "e": "Correct: C. Correction on mixing means a factor deficiency. A long aPTT with a bleed-free surgical history points to a contact factor. Contact factors profoundly elevate the aPTT but do not cause bleeding.\nA: FVII deficiency prolongs the PT, not the aPTT.\nB: An inhibitor such as a lupus anticoagulant does not correct on mixing.\nD: FVIII deficiency also corrects on mixing, but tonsillectomy and extractions without bleeding argue against it.\nRed herring: His brother's mild hemophilia A tempts the same diagnosis, but Hamid never bled with surgery. A very long aPTT that corrects, with no bleeding, means a contact factor like factor XII.\nTakeaway: Mixing: corrects = deficiency, no correction = inhibitor.",
    "l": [
     "W10 4.2.3"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-1#46 (Factor XII deficiency)"
   },
   {
    "c": "Hemostasis and platelets",

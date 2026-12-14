@@ -149,7 +149,8 @@
    "e": "Correct: D. Cooking, managing finances and transportation are IADLs, and he struggles with all three. Feeding, dressing, bathing and walking are ADLs, and he does these on his own.\nA: He feeds, dresses, bathes and walks himself, so his ADLs are preserved.\nB: His ADLs are intact, so this overstates his impairment.\nC: Unpaid bills and no cooking show impaired IADLs.\nE: Walking is an ADL, not an IADL, and he walks daily with a cane.\nRed herring: His arthritis and old stroke tempt impaired ADLs such as dressing. He still dresses and walks on his own, so his ADLs are preserved.\nTakeaway: ADL deficits suggest home healthcare or a nursing facility. IADLs relate to quality of life.",
    "l": [
     "W1 8.3"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-2#2 (IADLs impaired, ADLs preserved)"
   },
   {
    "c": "WHO 6 steps",
@@ -182,7 +183,8 @@
    "l": [
     "W1 12.3",
     "W1 11.1"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-2#7 (Primary prevention)"
   },
   {
    "c": "Ethics",
@@ -198,7 +200,8 @@
    "e": "Correct: E. Maximizing utility and minimizing bad across the community is utilitarianism.\nA: Virtue ethics focuses on the character of the person acting.\nB: Deontology is based on duty and never treating others merely as a means. That is the second member's view.\nC: Pragmatism looks for a third outside-the-box solution. That is the third member's step-down idea.\nD: Principlism balances autonomy, beneficence, non-maleficence and justice, not total benefit alone.\nRed herring: The second and third members voice deontology and pragmatism, which tempt a quick pick. Only the first member's argument is the question.\nTakeaway: Casuistry reasons from similar past cases. Narrative ethics uses storytelling and context.",
    "l": [
     "W1 14.6"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-2#5 (Utilitarianism, ethics committee)"
   },
   {
    "c": "Physician-patient relationship",
@@ -214,7 +217,8 @@
    "e": "Correct: E. Her values are inchoate and conflicting. He elucidates and interprets them, informs her, and carries out her choice. That is the interpretive model, with the physician as counsellor or advisor.\nA: The informative model assumes values are defined, fixed and known to the patient. Hers were not.\nB: The deliberative model persuades the patient of the most admirable values. He never says what she ought to value.\nC: The paternalistic model promotes well-being independent of the patient's current preferences.\nD: Casuistry is an ethical theory, not a relationship model.\nRed herring: The two visits and the values discussion tempt deliberative. The oncologist never argues for which value is better, so this is interpretive.\nTakeaway: Informative: technical expert. Interpretive: counsellor. Deliberative: friend or teacher. Paternalistic: guardian.",
    "l": [
     "W1 14.1"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-1#7 (Interpretive physician-patient model)"
   },
   {
    "c": "Practical ethics",
@@ -276,7 +280,8 @@
    "e": "Correct: B. The prevention paradox says prevention that brings large benefits to the community offers little to each participating individual.\nA: The high-risk strategy targets susceptible individuals, not the whole city.\nC: Secondary prevention is early diagnosis and prompt treatment of limited disease.\nD: The clinical approach studies causes of cases, not population incidence.\nRed herring: The drop in diabetes tempts a disease-focused answer such as secondary prevention. The tax acts on everyone before disease, which is a population strategy that creates the paradox.\nTakeaway: Population strategy shifts the whole distribution of risk factors.",
    "l": [
     "W1 12.3"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-1#6 (Prevention paradox)"
   },
   {
    "c": "Chronic disease continuum",
@@ -322,7 +327,8 @@
    "l": [
     "W1 13.2",
     "W1 10.2"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-2#4 (Epidemiological transition, degenerative stage)"
   },
   {
    "c": "Ethics",
@@ -368,7 +374,8 @@
    "e": "Correct: C. Cultural blindness ignores differences, treats everyone the same and only meets the needs of dominant groups.\nA: Cultural pre-competence exposes cultural issues and assesses needs.\nB: Cultural incapacity involves racism, stereotypes and unfair hiring practices.\nD: Cultural destructiveness involves forced assimilation and subjugation.\nRed herring: English-only forms tempt incapacity or destructiveness. There is no racism or forced assimilation here, only ignoring differences.\nTakeaway: Cultural humility: our own perspective is not the only one, and not necessarily correct.",
    "l": [
     "W1 16.1"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-1#9 (Cultural blindness)"
   },
   {
    "c": "Cultural competence",
@@ -383,7 +390,8 @@
    "e": "Correct: D. Cultural humility is the recognition that our own perspective is not the only and not necessarily the correct one.\nA: Cultural competence means recognizing differences, seeking advice and interacting effectively.\nB: Cultural safety means fostering a spiritually, socially and emotionally safe environment. That is the clinic's work.\nC: Cultural proficiency means implementing changes to improve services.\nRed herring: The clinic's work on a spiritually safe space points to cultural safety. The question asks about the resident's own shift.\nTakeaway: Safety is about the environment. Humility is about the clinician's stance.",
    "l": [
     "W1 16.1"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-2#10 (Cultural humility)"
   },
   {
    "c": "History of medicine",

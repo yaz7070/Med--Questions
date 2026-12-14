@@ -50,7 +50,8 @@
    "l": [
     "W2 4.6",
     "W2 4.4"
-   ]
+   ],
+   "gone": "Duplicate of summative-practice-exam-1#83 (Lambert-Eaton syndrome)"
   },
   {
    "c": "Neuromuscular junction",
@@ -134,7 +135,8 @@
    "l": [
     "W2 9.1",
     "W2 9.2"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-1#15 (MRI barred by pacemaker)"
   },
   {
    "c": "Imaging",
@@ -184,7 +186,8 @@
    "l": [
     "W2 10.2",
     "W2 10.4"
-   ]
+   ],
+   "gone": "Duplicate of summative-practice-exam-1#88 (Intention-to-treat)"
   },
   {
    "c": "Test performance",
@@ -252,7 +255,8 @@
    "l": [
     "W2 5.7",
     "W2 5.9"
-   ]
+   ],
+   "gone": "Duplicate of summative-practice-exam-1#79 (Osteoclast origin)"
   },
   {
    "c": "Cartilage",
@@ -317,7 +321,8 @@
    "e": "Correct: B. Hemidesmosomes give cell-matrix adhesion, attaching intermediate filaments to protein complexes linking to the basement membrane.\nA: Tight junctions form a barrier and set polarity.\nC: Adherens junctions give cell-cell adhesion with cadherins.\nD: Desmosomes give cell-cell adhesion. The cells still stick to each other.\nRed herring: Desmosomes share a name and filament link, but they join cells to cells. The defect is between cells and basement membrane.",
    "l": [
     "W2 5.4"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-1#17 (Hemidesmosomes)"
   },
   {
    "c": "Epithelia",
@@ -379,7 +384,8 @@
    "l": [
     "W2 4.8",
     "W2 5.13"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-2#19 (I bands and H zones shorten)"
   },
   {
    "c": "Myelination",
@@ -441,7 +447,8 @@
    "e": "Correct: D. Paracrine signalling releases messengers over relatively short distances.\nA: Endocrine hormones enter the bloodstream.\nB: Synaptic signalling uses neurotransmitters from nerve cells.\nC: Autocrine signals act on the same cell.\nRed herring: Any chemical release tempts endocrine. No bloodstream and a short distance mean paracrine.",
    "l": [
     "W2 4.1"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-2#20 (Paracrine signalling)"
   },
   {
    "c": "Adipose tissue",
@@ -516,7 +523,8 @@
    "e": "Correct: D. A type II error shows no difference between groups when a difference exists. Power is 1 minus beta.\nA: Medical reversal is a better trial contradicting current practice.\nB: A type I error shows a difference when none exists.\nC: Confounding distorts a relationship through an extra variable.\nRed herring: The alpha value tempts type I error. The trial missed a true effect.",
    "l": [
     "W2 10.4"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-2#14 (Type II error)"
   }
  ],
  "objectives": {

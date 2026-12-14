@@ -46,7 +46,8 @@
    "e": "Correct: B. A one-sided test is used when investigators suspect a difference in one direction only, and it needs a smaller sample size.\nA: Power is 1 minus β, the chance of detecting a true difference. Cutting it defeats the trial's purpose.\nC: A two-sided test is used when the direction is unknown.\nD: Components of a composite endpoint are equally weighted.\nRed herring: Lowering power does shrink the sample, but power below 50% makes the trial nearly useless. A one-direction expectation justifies a one-sided test, which needs fewer patients.\nTakeaway: One direction, smaller sample. Power = 1 minus β.",
    "l": [
     "W11 11.2"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-2#12 (One-sided test)"
   },
   {
    "c": "Cancer therapy",
@@ -91,7 +92,8 @@
    "e": "Correct: C. A non-inferiority trial shows a new therapy is not clinically worse than the comparator. It suits a drug that offers other advantages such as safety, tolerability or convenience. The margin must be pre-specified.\nA: A superiority trial aims to show the new therapy is better.\nB: Phase 1 trials study safety and tolerated dose in 10 to 30 patients.\nD: Equivalence trials still use lower and upper margins, and they test that two treatments differ by an unimportant amount.\nRed herring: The big size and high profile tempt a superiority design. The aim is to show it is not clinically worse, so it is non-inferiority with a pre-set margin.\nTakeaway: Non-inferiority: give up a little efficacy (the delta) for safety or convenience.",
    "l": [
     "W11 11.4"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-1#33 (Non-inferiority trial)"
   },
   {
    "c": "Erythrocytosis",
@@ -167,7 +169,8 @@
    "l": [
     "W11 3.5",
     "W11 1.3"
-   ]
+   ],
+   "gone": "Duplicate of summative-practice-exam-1#56 (Leukostasis)"
   },
   {
    "c": "Cancer therapy",
@@ -279,7 +282,8 @@
    "l": [
     "W11 1.5",
     "W11 1.1"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-2#3 (EBV mononucleosis)"
   },
   {
    "c": "Emergencies",
@@ -294,7 +298,8 @@
    "e": "Correct: C. Starting treatment for a leukemia, then high potassium, phosphate and urate, low calcium, a rising creatinine and arrhythmia risk fit tumour lysis syndrome. Dying tumour cells release their contents into the blood.\nA: Febrile neutropenia needs a fever.\nB: Leukostasis brings dyspnea, hypoxia and confusion with a very high blast count.\nD: DIC presents with bleeding.\nRed herring: The contrast and vomiting tempt a simple kidney injury from contrast or dehydration. Neither explains high phosphate, high uric acid and low calcium right after chemotherapy. That pattern means tumour lysis syndrome.\nTakeaway: Prevent and treat with hydration and allopurinol or rasburicase.",
    "l": [
     "W11 3.4"
-   ]
+   ],
+   "gone": "Duplicate of summative-practice-exam-1#43 (Tumour lysis syndrome)"
   },
   {
    "c": "Emergencies",
@@ -326,7 +331,8 @@
    "l": [
     "W11 4.1",
     "W11 4.2"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-1#23 (Acute lymphoblastic leukemia)"
   },
   {
    "c": "Cancer therapy",
@@ -341,7 +347,8 @@
    "e": "Correct: B. Pembrolizumab is an immune checkpoint inhibitor. It takes the brakes off the immune system, which causes immune toxicities such as colitis, pneumonitis, rash and hepatitis. These are treated with glucocorticoids.\nA: Vancomycin is added in febrile neutropenia with skin or line infection.\nC: Rasburicase treats tumour lysis syndrome.\nD: Leukapheresis treats leukostasis.\nRed herring: Recent antibiotics tempt C. difficile and vancomycin, but stool tests are negative and colonoscopy shows immune-mediated colitis from the checkpoint inhibitor.\nTakeaway: Checkpoint inhibitor toxicity is immune-mediated, so treat with steroids.",
    "l": [
     "W11 8.6"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-2#19 (Immune colitis on pembrolizumab, steroids)"
   },
   {
    "c": "Neutropenia",
@@ -403,7 +410,8 @@
    "l": [
     "W11 7.6",
     "W11 7.3"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-1#32 (Vincristine mechanism)"
   },
   {
    "c": "Neutropenia",
@@ -496,7 +504,8 @@
    "l": [
     "W11 3.2",
     "W11 1.2"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-2#10 (Acute myeloid leukemia)"
   },
   {
    "c": "Thrombocytosis",
@@ -513,7 +522,8 @@
    "l": [
     "W11 6.4",
     "W11 6.2"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-2#5 (Essential thrombocythemia)"
   },
   {
    "c": "Marrow testing",
@@ -528,7 +538,8 @@
    "e": "Correct: D. Expected cellularity is 100 minus age, so 30% for a 70-year-old. 70% is hypercellular. A ratio of 2:1 sits within the normal 1:1 to 3:1 range.\nA: 70% is far above the expected 30%.\nB: 70% is not low for a 70-year-old, and 2:1 is normal.\nC: The marrow is more cellular than expected, and 2:1 is normal.\nRed herring: The young-adult figure tempts \"normal\". Expected cellularity is 100 minus age, about 30% at 70, so 70% is hypercellular.\nTakeaway: Marrow cellularity = 100 minus age. Normal M:E ratio is 1:1 to 3:1.",
    "l": [
     "W11 9.3"
-   ]
+   ],
+   "gone": "Duplicate of summative-practice-exam-1#113 (Marrow cellularity for age)"
   },
   {
    "c": "Pancytopenia",
@@ -560,7 +571,8 @@
    "l": [
     "W11 9.5",
     "W11 9.6"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-1#37 (Acute promyelocytic leukemia)"
   },
   {
    "c": "Myeloproliferative neoplasms",
@@ -580,7 +592,8 @@
    ],
    "img": [
     "../figs/film-10.jpg"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-2#40 (Primary myelofibrosis)"
   },
   {
    "c": "Leukemias",
@@ -597,7 +610,8 @@
    "l": [
     "W11 3.2",
     "W11 3.1"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-2#22 (Chronic lymphocytic leukemia)"
   },
   {
    "c": "Leukocytosis",
@@ -614,7 +628,8 @@
    "l": [
     "W11 1.4",
     "W11 1.1"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-1#42 (Reactive neutrophilia)"
   },
   {
    "c": "Leukemias",
@@ -631,7 +646,8 @@
    "l": [
     "W11 3.2",
     "W11 1.1"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-1#38 (Chronic myeloid leukemia)"
   }
  ],
  "objectives": {

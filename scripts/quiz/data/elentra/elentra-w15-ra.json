@@ -95,7 +95,8 @@
    "e": "Correct: B. Elentra's short-answer key: Candida, Cryptococcus\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
    "explainedBy": "elentra",
    "format": "converted-short-answer",
-   "l": []
+   "l": [],
+   "gone": "Duplicate of elentra-w15-quiz#12 (Candida and Cryptococcus)"
   },
   {
    "c": "Allergy",
@@ -109,7 +110,8 @@
    "a": 0,
    "e": "Correct: A. The patient has persistent symptoms throughout the entire year. Dust mite is the only persistent allergen trigger listed. Other persistent allergen triggers can be cat or dog if they are in the home.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "gone": "Duplicate of elentra-w15-quiz#13 (Dust mite allergy (word for word))"
   }
  ],
  "objectives": {}

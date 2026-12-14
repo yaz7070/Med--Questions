@@ -34,7 +34,8 @@
    "l": [
     "W3 1.4",
     "W3 9.3"
-   ]
+   ],
+   "gone": "Duplicate of summative-practice-exam-1#82 (Prader-Willi syndrome)"
   },
   {
    "c": "Prenatal screening",
@@ -51,7 +52,8 @@
    "l": [
     "W3 2.6",
     "W3 2.5"
-   ]
+   ],
+   "gone": "Duplicate of summative-practice-exam-1#10 (NIPT)"
   },
   {
    "c": "Prenatal screening",
@@ -85,7 +87,8 @@
    "l": [
     "W3 8.4",
     "W3 9.3"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-1#27 (Robertsonian translocation)"
   },
   {
    "c": "Cytogenetic tests",
@@ -190,7 +193,8 @@
    "l": [
     "W3 6.5",
     "W3 6.4"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-1#22 (Insecure-ambivalent attachment)"
   },
   {
    "c": "Newborn screening",
@@ -292,7 +296,8 @@
    "l": [
     "W3 6.1.1",
     "W3 7.1"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-2#23 (Object permanence)"
   },
   {
    "c": "Genetic referral",
@@ -386,7 +391,8 @@
    "l": [
     "W3 1.1",
     "W3 9.5"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-2#25 (Gonadal mosaicism)"
   },
   {
    "c": "Erikson",
@@ -431,7 +437,8 @@
    "e": "Correct: D. RDA equals EAR plus 2 SD and meets the needs of 97.5% of the population.\nA: AI is used when an RDA cannot be calculated.\nB: EAR meets the needs of 50% of the population.\nC: UL is the highest intake unlikely to cause harm.\nRed herring: The phrase almost every child tempts the UL, which is a safety ceiling.",
    "l": [
     "W3 11.1"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-2#28 (Recommended Dietary Allowance)"
   },
   {
    "c": "Infant formula",

@@ -614,8 +614,7 @@ async function boot(){
   /* Older choices had one Elentra switch. Carry it over to both Elentra kinds. */
   if("elentra" in prefs.src){ for(const k of ["ra","sa"]) if(!(k in prefs.src)) prefs.src[k]=prefs.src.elentra; delete prefs.src.elentra; }
   if(!prefs.weeks.length) prefs.weeks = Object.keys(D.weeks).map(Number);
-  ses = get(SES_KEY);
-  if(ses && (!Array.isArray(ses.ids) || !ses.ids.every(id=>BYID[id]))) ses = null;
+  ses = live(get(SES_KEY));
   if(ses && !ses.id){ ses.id = newId(); if(!ses.done) storeSes(ses); }  // a session saved before the list existed
   refreshFlags();
   applyHash();
@@ -1003,7 +1002,7 @@ function wireData(){
     if(!b || b.app!=="nexus" || !b.data || typeof b.data!=="object"){ msg("That file is not a Nexus backup."); return; }
     const n=mergeBackup(b.data);
     for(const k in cache) delete cache[k];
-    ses=get(SES_KEY); if(ses && (!Array.isArray(ses.ids) || !ses.ids.every(id=>BYID[id]))) ses=null;
+    ses=live(get(SES_KEY));
     renderBuild(); $("#data").open=true;
     $("#datamsg").textContent=`Imported a backup from ${new Date(b.at).toLocaleDateString()}. ${n.ans} answers, ${n.flags} flags and ${n.ses} sessions added or updated. Newer answers already here were kept.`;
   };
@@ -1113,7 +1112,16 @@ function answeredN(){ return ses.ids.filter(id=>picked(id)!==null).length; }
 function scoreN(){ return testing() ? 0 : ses.ids.filter(id=>right(BYID[id], picked(id))).length; }
 function saveSes(){ ses.u=new Date().toISOString(); put(SES_KEY, ses); storeSes(ses); }
 function newId(){ return Date.now().toString(36)+Math.random().toString(36).slice(2,6); }
-function allSes(){ const d=get(ALL_KEY); return (d && Array.isArray(d.list) ? d.list : []).filter(x=>x && x.id && Array.isArray(x.ids) && x.ids.every(id=>BYID[id])); }
+function allSes(){ const d=get(ALL_KEY); return (d && Array.isArray(d.list) ? d.list : []).map(live).filter(x=>x && x.id); }
+/* A saved session that holds a question since removed from the bank (a duplicate) keeps the rest of its questions. */
+function live(x){
+  if(!x || !Array.isArray(x.ids)) return null;
+  if(x.ids.every(id=>BYID[id])) return x;
+  const at=x.ids[x.cur||0]; x.ids=x.ids.filter(id=>BYID[id]);
+  if(!x.ids.length) return null;
+  const i=x.ids.indexOf(at); x.cur=i>=0?i:Math.min(x.cur||0, x.ids.length-1);
+  return x;
+}
 function storeSes(x){
   let list = allSes().filter(y=>y.id!==x.id); list.unshift(x);
   list.sort((a,b)=>String(b.u||b.at).localeCompare(String(a.u||a.at)));

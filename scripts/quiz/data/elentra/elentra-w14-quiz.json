@@ -65,7 +65,8 @@
    "a": 2,
    "e": "Correct: C. Routine immunization with the Haemophilus influenzae type b conjugate vaccine has markedly reduced invasive disease, including meningitis, epiglottitis, and bacteremia. The conjugate vaccine produces an effective immune response in infants and young children.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "gone": "Duplicate of elentra-w4-quiz#8 (Hib vaccination)"
   },
   {
    "c": "Vaccine types",

@@ -31,7 +31,8 @@
    "a": 1,
    "e": "Correct: B. Apoptosis (programmed cell death) is a tightly regulated process, designed to avoid damage to the surrounding tissues. Necrosis involves loss of cell membrane integrity and spillage of cellular contents into the surrounding tissues, and results in an inflammatory response to clear up the damage.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "gone": "Duplicate of elentra-w5-quiz#9 (Apoptosis vs necrosis and inflammation)"
   },
   {
    "c": "Inflammation",

@@ -22,6 +22,7 @@ description: "Exam-style practice tests for each block, plus a final exam."
     let a = 0, c = 0;
     if (d && d.answers) for (const k in d.answers) {
       const r = d.answers[k];
+      if (q.x && q.x.indexOf(+k.slice(1)) >= 0) continue;
       if (r && r.pick !== null && r.pick !== undefined) { a++; if (r.ok) c++; }
     }
     return {a: Math.min(a, q.n), c: c, u: (d && d.updatedAt) || ""};
