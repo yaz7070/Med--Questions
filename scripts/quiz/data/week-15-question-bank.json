@@ -369,7 +369,8 @@
    "e": "Correct: C. The hygiene hypothesis (1989) proposes that a lower rate of early childhood infection explains the rise in allergy. Infection switches the body to an allergy-protecting Th1 state. A clean environment favours an allergy-promoting Th2 state.\nA: Infection pushes toward Th1, which protects against allergy.\nB: Oral exposure builds tolerance. Sensitization occurs through the skin in the dual antigen hypothesis.\nD: Th1 is allergy-protecting, but a clean environment promotes allergy.\nRed herring: The farm detail tempts a rural-risk answer. The hypothesis says the dirty environment protects.\nTakeaway: Th2 drives antibody production by B cells, including IgE.",
    "l": [
     "W15 3.1"
-   ]
+   ],
+   "gone": "Duplicate of block-4-practice-test-1#41 (Hygiene hypothesis)"
   },
   {
    "c": "Food allergy",

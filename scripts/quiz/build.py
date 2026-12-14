@@ -91,11 +91,14 @@ def build_bank():
     def add(slug, d, src, label, b, w, href, kind="nexus"):
         check(d, slug)
         si = len(sets)
+        # A question marked "gone" (a duplicate, or off course content) keeps its slot, so later numbers never shift.
         sets.append({"slug": slug, "title": d["title"], "src": src, "k": kind, "label": label, "b": b, "w": w,
-                     "n": len(d["questions"]), "href": href})
+                     "n": sum(not q.get("gone") for q in d["questions"]), "href": href})
         for k, v in d.get("objectives", {}).items():
             obj.setdefault(k, v)
         for n, q in enumerate(d["questions"], 1):
+            if q.get("gone"):
+                continue
             qw = qweek(q, w)
             row = {"s": si, "n": n, "c": q["c"], "p": q["p"], "o": q["o"], "a": q["a"], "e": q["e"], "l": q["l"]}
             # One module to study: a fix from STUDY, or the module of the main objective.

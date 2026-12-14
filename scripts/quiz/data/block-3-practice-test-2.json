@@ -115,6 +115,9 @@
    "l": [
     "W10 3.4",
     "W10 3.5"
+   ],
+   "img": [
+    "../figs/film-08.jpg"
    ]
   },
   {
@@ -478,7 +481,8 @@
    "l": [
     "W9 1.5",
     "W9 1.1"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-1#50 (Lead poisoning)"
   },
   {
    "c": "Week 11",
