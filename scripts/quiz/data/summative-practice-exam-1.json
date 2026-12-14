@@ -65,7 +65,8 @@
    "e": "Correct: C. They start from exposure and follow forward to outcome, but they confirm exposure from past records. That is a retrospective cohort study.\nA: A cross-sectional study measures exposure and outcome at one time point.\nB: A prospective cohort confirms exposure as it happens during the study.\nD: No one is assigned an exposure, so it is not a trial.\nE: A case-control study starts with cases and controls, then looks back at exposure.\nRed herring: The use of past records tempts case-control. The direction is exposure first, then outcome, which makes it a cohort.\nCore concept: Cohort studies go from exposure to outcome. Case-control studies go from outcome back to exposure. Retrospective means the data already exist.\nWhat to know: Case-control studies suit rare diseases. Cohort studies suit rare exposures and give incidence.",
    "l": [
     "W2 10.5"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-1#14 (Retrospective cohort study)"
   },
   {
    "c": "Week 3",
@@ -214,7 +215,8 @@
    "e": "Correct: E. Utilitarianism aims to maximize good outcomes and minimize bad ones. Saving the most life-years is an outcome-based argument.\nA: Casuistry reasons bottom-up from similar past cases.\nB: Deontology is duty-based, which is the second member's view.\nC: Virtue ethics focuses on the character of the person acting.\nD: Narrative ethics draws lessons from personal stories.\nRed herring: The second member's duty language tempts deontology. The question asks about the first member.\nCore concept: Utilitarianism: outcomes. Deontology: duty and never using people merely as a means. Principlism: autonomy, beneficence, non-maleficence, justice.\nWhat to know: Anti-theoretical approaches include virtue, narrative and communitarian ethics.",
    "l": [
     "W1 14.6"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-2#5 (Utilitarianism, ethics committee)"
   },
   {
    "c": "Week 1",
@@ -461,7 +463,8 @@
    "e": "Correct: C. She has a long aPTT that corrects on mixing, so a factor is missing, yet she has never bled with major surgery. Contact factors such as factor XII prolong the aPTT without a bleeding tendency.\nA: Factor VIII deficiency prolongs the aPTT and causes bleeding with surgery.\nB: Factor IX deficiency (hemophilia B) also bleeds with surgery.\nD: Factor VII deficiency prolongs the PT/INR, not the aPTT.\nE: Factor XIII deficiency leaves the INR and aPTT normal.\nRed herring: Her mother's carrier status points to factor VIII. Three surgeries with no bleeding rule it out.\nCore concept: Contact factors (factor XII, prekallikrein, high molecular weight kininogen) prolong the aPTT but do not cause bleeding.\nWhat to know: Long INR alone: factor VII. Long aPTT alone: VIII, IX, XI (bleed) or XII and contact factors (no bleed). Both long: X, V, II or fibrinogen. Both normal with bleeding: think platelets, vWF or factor XIII.",
    "l": [
     "W10 4.2.2"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-1#46 (Factor XII deficiency)"
   },
   {
    "c": "Week 10",
@@ -561,7 +564,8 @@
    "l": [
     "W10 3.4",
     "W10 9.4"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-1#18 (Heparin-induced thrombocytopenia)"
   },
   {
    "c": "Week 10",
@@ -613,7 +617,8 @@
    "e": "Correct: A. Cryoprecipitate is concentrated fibrinogen. It is the product for a low fibrinogen with bleeding.\nB: Platelets fix the low count, not the fibrinogen.\nC: Red cells treat anemia, not fibrinogen loss.\nD: Plasma contains fibrinogen but at a lower concentration. It suits the raised INR.\nE: PCC holds factors II, VII, IX and X, not fibrinogen.\nRed herring: The INR of 2.1 points to plasma. The question asks only about fibrinogen.\nCore concept: Each product has one main job: red cells for oxygen, platelets for count, plasma for multiple factors, cryo or fibrinogen concentrate for fibrinogen, PCC for warfarin reversal.\nWhat to know: Cryoprecipitate also contains vWF, factor VIII and factor XIII.",
    "l": [
     "W10 9.4"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-2#15 (Cryoprecipitate for low fibrinogen)"
   },
   {
    "c": "Week 9",
@@ -680,7 +685,8 @@
    "l": [
     "W11 1.2",
     "W11 3.2"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-2#10 (Acute myeloid leukemia)"
   },
   {
    "c": "Week 11",
@@ -881,7 +887,8 @@
    "l": [
     "W11 11.2",
     "W2 10.4"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-2#14 (Type II error)"
   },
   {
    "c": "Week 11",
@@ -898,7 +905,8 @@
    "l": [
     "W11 4.1",
     "W11 3.1"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-1#23 (Acute lymphoblastic leukemia)"
   },
   {
    "c": "Week 12",
@@ -1098,7 +1106,8 @@
    "e": "Correct: D. A fluctuant abscess is a purulent SSTI. Source control by incision and drainage is the main treatment.\nA: Antibiotics without drainage fail to clear an abscess.\nB: IV antibiotics are for severe infection. He is well.\nC: This is a bacterial abscess, not a fungal rash.\nE: Waiting a week delays source control.\nRed herring: His roommate's similar lesion points to spread, which tempts antibiotics first. Drainage comes first for a fluctuant abscess.\nCore concept: Purulent SSTI (abscess) means S. aureus and drainage. Non-purulent SSTI (cellulitis) means GAS and antibiotics.\nWhat to know: Red flags for necrotizing infection: pain out of proportion, rapid spread, systemic toxicity.",
    "l": [
     "W14 O14"
-   ]
+   ],
+   "gone": "Duplicate of block-4-practice-test-1#29 (Incision and drainage of an abscess)"
   },
   {
    "c": "Week 15",
@@ -1181,7 +1190,8 @@
    "l": [
     "W15 O9",
     "W15 1.2"
-   ]
+   ],
+   "gone": "Duplicate of block-4-practice-test-1#38 (Pneumocystis pneumonia)"
   },
   {
    "c": "Week 15",
@@ -1215,7 +1225,8 @@
    "l": [
     "W13 O39",
     "W13 O43"
-   ]
+   ],
+   "gone": "Duplicate of block-4-practice-test-1#11 (C. difficile, oral vancomycin and contact precautions)"
   },
   {
    "c": "Week 1",
@@ -1260,7 +1271,8 @@
    "e": "Correct: B. Priya's values are inchoate and conflicting. The physician elucidates and interprets them, then implements Priya's chosen intervention. That is the interpretive model, with the physician as counselor or advisor.\nA: The paternalistic model promotes well-being regardless of the patient's current preferences.\nC: The informative model assumes fixed, known values and only supplies facts. Priya's values are unclear.\nD: In the deliberative model the physician argues for the most admirable values, as a friend or teacher. This physician pushes no option.\nRed herring: The physician 'does not push either option'. That rules out the deliberative and paternalistic models, which both steer the patient.\nCore concept: Four models differ by how patient values are seen: fixed (informative), conflicting and needing clarification (interpretive), open to moral development (deliberative), objective and shared (paternalistic).\nWhat to know: Interpretive physician = counselor or advisor. Deliberative = friend or teacher. Informative = technical expert. Paternalistic = guardian.",
    "l": [
     "W1 14.1"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-1#7 (Interpretive physician-patient model)"
   },
   {
    "c": "Week 1",
@@ -1291,7 +1303,8 @@
    "l": [
     "W2 5.4",
     "W2 7.2"
-   ]
+   ],
+   "gone": "Duplicate of block-1-test-1#17 (Hemidesmosomes)"
   },
   {
    "c": "Week 2",
@@ -1789,7 +1802,8 @@
    "l": [
     "W9 4.4",
     "W9 7.5"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-1#34 (Vitamin B12 deficiency in a vegan)"
   },
   {
    "c": "Week 9",
@@ -1806,7 +1820,8 @@
    "l": [
     "W9 6.3",
     "W9 6.4"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-2#47 (G6PD deficiency)"
   },
   {
    "c": "Week 9",
@@ -1839,7 +1854,8 @@
    "l": [
     "W10 11.1",
     "W10 4.1"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-1#12 (Type 1 von Willebrand disease)"
   },
   {
    "c": "Week 11",
@@ -1876,7 +1892,8 @@
    "e": "Correct: B. A well child with isolated severe thrombocytopenia after a viral illness, normal other cell lines and no schistocytes fits ITP. Half of ITP is in children and resolves within 6 months.\nA: TTP shows schistocytes, hemolysis and a severely ill patient.\nC: DIC would prolong the INR and aPTT.\nD: Leukemia would show blasts or other low counts, like bone marrow failure. Her grandmother's leukemia is a distractor.\nE: HUS follows diarrhea with kidney injury and schistocytes.\nRed herring: Her grandmother's leukemia and the shin bruises tempt you toward ALL. Normal WBC, Hb and film without blasts rule it out.\nCore concept: ITP is a diagnosis of exclusion: platelets under 100 with other cell lines normal. In children it often follows a viral infection and resolves within 6 months.\nWhat to know: Treat ITP with steroids or IVIg when needed. ITP with emergency bleeding is an indication for platelets.",
    "l": [
     "W10 3.4"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-2#24 (Immune thrombocytopenia)"
   },
   {
    "c": "Week 10",
@@ -1893,7 +1910,8 @@
    "l": [
     "W10 3.4",
     "W10 4.2.3"
-   ]
+   ],
+   "gone": "Duplicate of block-3-practice-test-1#39 (DIC in septic shock)"
   },
   {
    "c": "Week 10",
