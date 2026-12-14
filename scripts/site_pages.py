@@ -314,6 +314,7 @@ for b, slug, title, aid, _unused, kind, blurb in ITEMS:
         nav = (f'<span class="sibs">{sib(i - 1, "prev", "&lsaquo;")}'
                f'<span class="pos">{i + 1} of {len(sibs)}</span>{sib(i + 1, "next", "&rsaquo;")}</span>')
     back = (f'<a class="back" href="/practice-tests/#block-{b}" title="Back to all practice tests">&lsaquo; Practice tests</a>' if kind == "test" else
+            f'<a class="back" href="/flowcharts/#block-{b}" title="Back to all flowcharts">&lsaquo; Flowcharts</a>' if kind == "flow" else
             f'<a class="back" href="/fom/block-{b}/#{kind}" title="Back to Block {b}: {e(SECTION[kind])}">'
             f'&lsaquo; Block {b}<span class="back-sec"> / {e(SECTION[kind])}</span></a>')
     tools = search = ""
@@ -474,9 +475,8 @@ for b, (name, wk, about) in BLOCKS.items():
         if (d / folder).exists():
             (d / folder / "index.md").write_text(moved(f"Block {b}", f"/fom/block-{b}/"))
 (FOM / "index.md").write_text(moved("the home page", "/"))
-for old in ("flowcharts", "progress"):
-    (C / old).mkdir(exist_ok=True)
-    (C / old / "index.md").write_text(moved("the home page", "/"))
+(C / "progress").mkdir(exist_ok=True)
+(C / "progress" / "index.md").write_text(moved("the home page", "/"))
 
 # ---------- Question bank page: the bank fills the page ----------
 (C / "question-bank").mkdir(exist_ok=True)
@@ -487,31 +487,77 @@ for old in ("flowcharts", "progress"):
     + '<script>(function(){var f=document.querySelector("iframe.embed-page");function go(){if(f&&location.hash)f.src=f.getAttribute("src").split("#")[0]+location.hash;}go();addEventListener("hashchange",go);})();</script>\n'
 )
 
-# ---------- Practice tests page: every test, by block ----------
-pt = []
+# ---------- Practice tests page: every test on one screen ----------
+# One column per block, one slim row per test, so the whole list fits without scrolling.
+def short_desc(slug, blurb):
+    """"16 discrete, 24 cases" from a test blurb. The block and time show elsewhere in the row."""
+    if is_exam(slug):
+        return "All 15 weeks, summative style"
+    t = re.sub(r"^\d+ questions[.:]?\s*", "", blurb)
+    t = re.sub(r"^[Aa]cross Weeks \d+ to \d+[:.]?\s*", "", t)
+    t = t.split(". ")[0].rstrip(".")
+    return t[:1].upper() + t[1:]
+
+
+def trow(b, slug, title, blurb):
+    n = qcount(slug)
+    return (f'<li><a class="trow" data-b="{b}" href="{href(b, "test", slug)}" data-quiz="{slug}">'
+            f'<span class="tr-t"><b>{e(short_name(b, "test", slug, title))}</b><small>{e(short_desc(slug, blurb))} &middot; {timed(n)}</small>'
+            f'<span class="tr-p"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">{n} questions</span></span></span>'
+            f'<span class="set-go">Start</span></a></li>')
+
+
+def tcol(b, cid, head, sub, rows, empty=""):
+    return (f'<section class="tcol" id="{cid}"' + (f' data-b="{b}"' if b else "") + '>'
+            f'<h2 class="tcol-h"><span class="dot" aria-hidden="true"></span><span>{head}<small>{sub}</small></span></h2>'
+            + (f'<ul class="trows">{"".join(rows)}</ul>' if rows else empty) + '</section>\n')
+
+
+cols = []
 for b, (name, wk, about) in BLOCKS.items():
     t = by.get((b, "test"), [])
-    pt.append(f'<section class="group" id="block-{b}" data-b="{b}"><h2 class="section-title"><span class="dot" aria-hidden="true"></span>Block {b}: {e(name)}<span class="n">{len(t)}</span></h2>\n'
-              f'<p class="section-lede">{wk}. ' + (f'Mixed questions from every week of the block.' if t else 'No practice test yet. Use the question bank for this block.') + '</p>\n'
-              + (f'<ul class="cards">\n' + "\n".join(card(b, "test", s_, t_, bl) for s_, t_, bl in t) + "\n</ul>" if t else
-                 f'<p><a class="btn" data-b="{b}" href="{bank_href(b=b)}">Practise Block {b} in the bank</a></p>')
-              + '</section>\n')
+    cols.append(tcol(b, f"block-{b}", f"Block {b}", e(name), [trow(b, s_, t_, bl) for s_, t_, bl in t],
+                     f'<p class="tcol-empty">No test yet. <a href="{bank_href(b=b)}">Practise Block {b} in the bank</a>.</p>'))
+exam_col = ""
 if EXAMS:
-    pt.append(f'<section class="group" id="final-exam"><h2 class="section-title"><span class="dot" aria-hidden="true"></span>Final exam<span class="n">{len(EXAMS)}</span></h2>\n'
-              '<p class="section-lede">Weeks 1 to 15, set out like the summative. It counts toward your overall progress, not any one block.</p>\n'
-              '<ul class="cards">\n' + "\n".join(card(4, "test", s_, t_, bl) for s_, t_, bl in EXAMS) + "\n</ul></section>\n")
+    exam_col = tcol(0, "final-exam", "Final exam", "Weeks 1 to 15. Counts toward overall progress only.",
+                    [trow(4, s_, t_, bl).replace(' data-b="4"', "") for s_, t_, bl in EXAMS]).replace('class="tcol"', 'class="tcol exam"', 1)
 (C / "practice-tests").mkdir(exist_ok=True)
 (C / "practice-tests" / "index.md").write_text(
-    fm("Practice tests", 'description: "Exam-style practice tests for each block. Each test stands on its own."\n')
-    + '<section class="hero slim" style="--bc:var(--pri)"><div>'
-    + '<p class="crumb"><a class="crumb-link" href="/">Nexus</a><span class="sep">/</span>Practice tests</p>'
+    fm("Practice tests", 'description: "Exam-style practice tests for each block, plus a final exam."\n')
+    + '<section class="hero slim tight" style="--bc:var(--pri)"><div>'
     + '<h1 class="hero-title">Practice tests</h1>'
-    + f'<p class="hero-lede">{sum(len(by.get((b, "test"), [])) for b in BLOCKS)} block tests with {TEST_N} questions, plus a {EXAM_N}-question final exam. Tests open in Test mode with a 90-second-a-question timer. You can switch either off.</p>'
+    + f'<p class="hero-lede">{sum(len(by.get((b, "test"), [])) for b in BLOCKS)} block tests and a {EXAM_N}-question final exam. Each opens in Test mode with a 90 s a question timer. Switch either off in the bank.</p>'
     + '<p class="hero-actions"><a id="resume" class="btn pri" hidden></a></p></div></section>\n\n'
-    + '<nav class="jump" aria-label="Blocks on this page">' + "".join(
-        f'<a class="chip" data-b="{b}" href="#block-{b}"><span class="dot" aria-hidden="true"></span>Block {b}<span class="n">{len(by.get((b, "test"), []))}</span></a>' for b in BLOCKS)
-    + (f'<a class="chip" href="#final-exam"><span class="dot" aria-hidden="true"></span>Final exam<span class="n">{len(EXAMS)}</span></a>' if EXAMS else "") + '</nav>\n\n'
-    + "\n".join(pt) + "\n" + prog_js(None, "../", "test"))
+    + exam_col + '<div class="tgrid">\n' + "".join(cols) + '</div>\n\n'
+    + prog_js(None, "../", "test"))
+
+
+# ---------- Flowcharts page: every map on one screen ----------
+def frow(b, slug, title, blurb):
+    m = re.match(r"(?:Full )?Week (\d+)[:,]?\s*", blurb)
+    wk_ = f"Week {m.group(1)}" if m else f"Block {b}"
+    topic = re.sub(r"^(?:Full )?Week \d+[:,]?\s*", "", blurb).rstrip(".")
+    topic = topic[:1].upper() + topic[1:]
+    return (f'<li class="frow" data-b="{b}"><a class="fr-main" href="{href(b, "flow", slug)}" title="{e(blurb)}">{icon("flow")}'
+            f'<span class="tr-t"><b>{e(title)}</b><small>{e(topic)}</small></span></a>'
+            f'<a class="fr-pdf" href="/static/downloads/maps/{slug}.pdf" download title="Download {e(title)} as a one-page PDF">PDF</a></li>')
+
+
+fcols = []
+for b, (name, wk, about) in BLOCKS.items():
+    fl = by.get((b, "flow"), [])
+    if fl:
+        fcols.append(tcol(b, f"block-{b}", f"Block {b}", e(name), [frow(b, s_, t_, bl) for s_, t_, bl in fl]))
+n_flow = sum(len(by.get((b, "flow"), [])) for b in BLOCKS)
+(C / "flowcharts").mkdir(exist_ok=True)
+(C / "flowcharts" / "index.md").write_text(
+    fm("Flowcharts", 'description: "One-page workup maps for each block. Open one, zoom in, print it or save the PDF."\n')
+    + '<section class="hero slim tight" style="--bc:var(--pri)"><div>'
+    + '<h1 class="hero-title">Flowcharts</h1>'
+    + f'<p class="hero-lede">{n_flow} one-page workup maps. Start at the top and follow the findings down. Each opens with zoom and print, or grab the PDF.</p>'
+    + '</div></section>\n\n'
+    + '<div class="tgrid flows">\n' + "".join(fcols) + '</div>\n')
 
 
 # ---------- home ----------

@@ -387,12 +387,12 @@ html,body{overflow-x:clip}
 .find{display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:10px;padding:0 12px;background:var(--paper);color:var(--faint)}
 .find:focus-within{border-color:var(--pri)}
 .find input{flex:1;min-width:0;border:0;background:none;font:inherit;font-size:16px;color:var(--ink);padding:10px 0;outline:none}
-.pick{border:1.5px solid var(--line);border-radius:12px;background:var(--paper)}
-.pick summary{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:11px 14px;cursor:pointer;list-style:none;font-family:var(--display);font-weight:700;font-size:15.5px}
-.pick summary::-webkit-details-marker{display:none}
-.pick summary span::before{content:"▸";display:inline-block;margin-right:8px;color:var(--faint);transition:transform .15s ease}
-.pick[open] summary span::before{transform:rotate(90deg)}
-.pick summary small{font-family:var(--body);font-weight:400;font-size:13.5px;color:var(--muted)}
+details.pick{border:1.5px solid var(--line);border-radius:12px;background:var(--paper)}
+details.pick summary{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:11px 14px;cursor:pointer;list-style:none;font-family:var(--display);font-weight:700;font-size:15.5px}
+details.pick summary::-webkit-details-marker{display:none}
+details.pick summary span::before{content:"▸";display:inline-block;margin-right:8px;color:var(--faint);transition:transform .15s ease}
+details.pick[open] summary span::before{transform:rotate(90deg)}
+details.pick summary small{font-family:var(--body);font-weight:400;font-size:13.5px;color:var(--muted)}
 .plist{max-height:340px;overflow:auto;padding:0 6px 8px;border-top:1px solid var(--line)}
 .plist .sub{padding:8px}
 .plist .sub .t{font-size:14.5px;line-height:1.35}
@@ -432,6 +432,105 @@ html,body{overflow-x:clip}
 .clock.late,.late{color:var(--bad);opacity:1;font-weight:700}
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:20;background:var(--ink);color:var(--bg);font-weight:700;font-size:15px;padding:10px 18px;border-radius:999px;box-shadow:var(--shadow);transition:opacity .2s,transform .2s;max-width:calc(100vw - 32px);text-align:center}
 .toast.on{opacity:1;transform:translate(-50%,0)}
+/* ---------- Compact builder (Dec 2026): less to scroll ---------- */
+.wrap{gap:14px;padding-top:20px}
+.bh{display:flex;align-items:baseline;gap:6px 16px;flex-wrap:wrap}
+.bh h1{font-size:clamp(26px,3.4vw,32px)}
+.bh .lede{margin:0}
+.panel{padding:14px 16px 16px;gap:10px}
+.col{gap:14px}
+.layout{gap:18px}
+/* Progress strip */
+.you{gap:10px 14px}
+.ring{width:58px;height:58px}
+.ring::before{inset:6px}
+.ring b{font-size:15px}
+.ring small{font-size:12px;letter-spacing:.02em}
+.quick{grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
+.qs{padding:8px 12px}
+.qs b{font-size:15px}
+.wrongl{color:var(--pri);font-weight:700}
+.accd{padding-top:8px}
+/* Sources: one row of checkboxes, Elentra's two kinds nested in one box */
+.srow3{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.srow3 .lbl{margin-right:2px}
+.sch{display:inline-flex;align-items:center;gap:7px;border:1.5px solid var(--line);border-radius:9px;background:var(--paper);padding:5px 10px;font-size:14px;cursor:pointer;white-space:nowrap;color:var(--ink)}
+.sch b{font-family:var(--display);font-size:14.5px}
+.sch .cnt{font-size:12.5px;margin-left:2px}
+.sch .bx{--accent:var(--pri);width:18px;height:18px}
+.sch:hover:not(:disabled){border-color:var(--pri)}
+.sch[aria-pressed="true"]{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 7%,var(--paper))}
+.sch:disabled{opacity:.6;cursor:default}
+.sgrp{display:inline-flex;flex-wrap:wrap;align-items:center;gap:2px;border:1.5px solid var(--line);border-radius:11px;padding:2px}
+.sgrp.on{border-color:color-mix(in srgb,var(--pri) 55%,var(--line));background:color-mix(in srgb,var(--pri) 5%,var(--paper))}
+.sgrp .sch{border:0;background:none;padding:4px 8px}
+.sgrp .sch:hover{background:var(--soft)}
+.sgrp .sub2{font-size:13.5px}
+.sgrp .sub2[aria-checked="false"]{color:var(--muted)}
+/* Weeks: tighter rows, one line each */
+.blocks{gap:10px}
+.blk-h{padding:9px 12px 8px}
+.blk-h b{font-size:15px}
+.blk-h small{font-size:12.5px}
+.wks{padding:3px}
+.wkb{padding:5px 8px;gap:8px}
+.wkb .wt{font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* Narrow down folds away */
+.nar>summary,.sets>summary{display:flex;justify-content:space-between;align-items:baseline;gap:10px;cursor:pointer;list-style:none}
+.nar>summary::-webkit-details-marker,.sets>summary::-webkit-details-marker{display:none}
+.nar>summary .ph::before,.sets>summary .ph::before{content:"▸";display:inline-block;margin-right:8px;color:var(--faint);transition:transform .15s ease}
+.nar[open]>summary .ph::before,.sets[open]>summary .ph::before{transform:rotate(90deg)}
+.nar>summary .ph-note,.sets>summary .ph-note{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13.5px}
+.nar[open]>summary{margin-bottom:4px}
+.nar>*+*:not(summary){margin-top:10px}
+/* Side panel */
+.side{gap:10px;top:10px}
+.match b{font-size:36px}
+.mix{font-size:13px}
+
+.sets>*+*{margin-top:10px}
+.sets>summary{display:none}
+.two{display:grid;grid-template-columns:auto 1fr;gap:12px}
+.lbl{font-size:12px;margin-bottom:4px}
+.modehelp{margin-top:0}
+.seg.sm button{padding:5px 9px;font-size:13.5px}
+.howmany input{width:72px;padding:5px 10px;font-size:15px}
+.start{padding:12px 18px}
+.why0:empty{display:none}
+.data{padding:12px 16px}
+.trow{padding:9px 12px;gap:10px}
+.trow b{font-size:15px}
+.tlist{gap:6px}
+.golist{gap:6px}
+.srow2{padding:7px 8px 7px 12px}
+.more summary{justify-content:flex-start}
+@media (min-width:1000px){.tlist{display:grid;grid-template-columns:1fr 1fr;gap:6px 8px}.tlist .tgrp{grid-column:1/-1}}
+@media (min-width:861px){
+  .you{grid-template-columns:auto minmax(0,.9fr) minmax(0,1.6fr)}
+  .you .quick{grid-column:auto;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+  .you .qs small{display:none}
+}
+.ph{white-space:nowrap}
+@media (max-width:860px){
+  .sets>summary{display:flex}
+  .sets:not([open]){gap:0}
+  .side{gap:8px}
+  .side .match b{font-size:28px}
+}
+@media (max-width:620px){
+  .bh .lede{display:none}
+  .wkb .pg{display:none}
+  .wkb{padding:6px 8px}
+  .srow3 .lbl{width:100%}
+  .you{grid-template-columns:auto minmax(0,1fr)}
+  .ring{width:52px;height:52px}
+  /* Quick starts scroll sideways in one row instead of stacking. */
+  .you .quick{display:flex;overflow-x:auto;gap:8px;margin:0 -16px;padding:0 16px 2px;scrollbar-width:none}
+  .you .quick::-webkit-scrollbar{display:none}
+  .you .qs{flex:none;min-width:0}
+  .you .qs small{display:none}
+  .nar{padding-bottom:14px}
+}
 </style>
 <script>
 /* Same light or dark choice as the site's toggle. */
@@ -471,7 +570,11 @@ const put = (k,v) => { try{ localStorage.setItem(k, JSON.stringify(v)); return t
 const WEEK_BLOCK = w => w<=4?1:w<=8?2:w<=12?3:4;
 
 let D = null, Q = [], BYID = {}, prefs = null, ses = null, view = "build";
-let cue = false;   // true while the builder shows choices restored from the last visit
+let cue = false;
+/* Narrow down and (on phones) the session settings fold away. They stay as you left them while the page is open. */
+let narOpen = false, setsOpenPhone = false;
+const wide = () => matchMedia("(min-width: 861px)").matches;
+const setsOpen = () => wide() || setsOpenPhone;   // true while the builder shows choices restored from the last visit
 /* Mode and timer, kept for each tab: Build your own, Practice test, Final exam. */
 const MODE0 = {custom:"tutor", test:"test", exam:"test"}, TIMER0 = {custom:false, test:true, exam:true};
 const PER_Q = 90;   // seconds a question when the timer is on, about exam pace
@@ -598,16 +701,17 @@ function renderBuild(){
   const wDone = w => { const qs=inSrc.filter(q=>q.w===w); return qs.length ? qs.filter(q=>state(q)!=="new").length/qs.length : 0; };
   const blocks = Object.keys(D.blocks).map(Number);
   const weeksOf = b => Object.keys(D.weeks).map(Number).filter(w=>WEEK_BLOCK(w)===b);
-  const srcBtn = (k, name, desc, n) => `<button class="src" data-src="${k}" aria-pressed="${!!prefs.src[k] && n>0}" ${n?"":"disabled"}><span class="bx" aria-hidden="true"></span><span><b>${name}</b><small>${desc}</small></span><span class="cnt">${n||"Soon"}</span></button>`;
+  /* Sources sit in one row above the weeks: Nexus, then Elentra with its two kinds nested in one group. */
+  const srcBtn = (k, name, desc, n) => `<button class="sch" data-src="${k}" aria-pressed="${!!prefs.src[k] && n>0}" ${n?"":"disabled"} title="${desc}"><span class="bx" aria-hidden="true"></span><b>${name}</b><span class="cnt">${n||"Soon"}</span></button>`;
   const elOn = ["ra","sa"].filter(k=>prefs.src[k]).length, elN = srcN("ra")+srcN("sa");
-  const sub = (k, name) => `<button class="sub" data-sub="${k}" role="checkbox" aria-checked="${!!prefs.src[k]}"><span class="bx" aria-hidden="true"></span><span class="t">${name}</span><span class="cnt">${srcN(k)}</span></button>`;
-  const elBox = `<div class="srcgrp ${elOn?"on":""}"><button class="src" data-el role="checkbox" aria-checked="${elOn===2?"true":elOn?"mixed":"false"}"><span class="bx" aria-hidden="true"></span><span><b>Elentra</b><small>Readiness assessments and weekly self-assessments from the course.</small></span><span class="cnt">${elN}</span></button><div class="subs" role="group" aria-label="Elentra sets">${sub("ra","Readiness assessments")}${sub("sa","Self-assessments")}</div></div>`;
+  const sub = (k, name, desc) => `<button class="sch sub2" data-sub="${k}" role="checkbox" aria-checked="${!!prefs.src[k]}" title="${desc}"><span class="bx" aria-hidden="true"></span>${name}<span class="cnt">${srcN(k)}</span></button>`;
+  const elBox = `<span class="sgrp ${elOn?"on":""}" role="group" aria-label="Elentra"><button class="sch" data-el role="checkbox" aria-checked="${elOn===2?"true":elOn?"mixed":"false"}" title="Readiness assessments and weekly self-assessments from the course"><span class="bx" aria-hidden="true"></span><b>Elentra</b><span class="cnt">${elN}</span></button>${sub("ra","Readiness","Readiness assessments")}${sub("sa","Self-assessments","Weekly self-assessments")}</span>`;
   const blk = b => {
     const ws = weeksOf(b), on = ws.filter(w=>prefs.weeks.includes(w)).length;
     const st = on===ws.length ? "true" : on ? "mixed" : "false";
     return `<div class="blk" data-b="${b}">
       <button class="blk-h" data-blk="${b}" role="checkbox" aria-checked="${st}"><span class="bx" aria-hidden="true"></span><span class="t"><b>Block ${b}</b><small>${esc(D.blocks[b])}</small></span><span class="cnt">${ws.reduce((n,w)=>n+wN(w),0)}</span></button>
-      <div class="wks">${ws.map(w=>`<button class="wkb" data-wk="${w}" role="checkbox" aria-checked="${prefs.weeks.includes(w)}"><span class="bx" aria-hidden="true"></span><span class="wn">W${w}</span><span class="wt">${esc(D.weeks[w])}</span><span class="pg" title="${Math.round(100*wDone(w))}% answered"><i style="width:${100*wDone(w)}%"></i></span><span class="cnt">${wN(w)}</span></button>`).join("")}</div>
+      <div class="wks">${ws.map(w=>`<button class="wkb" data-wk="${w}" role="checkbox" aria-checked="${prefs.weeks.includes(w)}"><span class="bx" aria-hidden="true"></span><span class="wn">W${w}</span><span class="wt" title="Week ${w}: ${esc(D.weeks[w])}">${esc(D.weeks[w])}</span><span class="pg" title="${Math.round(100*wDone(w))}% answered"><i style="width:${100*wDone(w)}%"></i></span><span class="cnt">${wN(w)}</span></button>`).join("")}</div>
     </div>`;
   };
   /* Your sessions: the ones still going, with Resume, and the finished ones with their scores. */
@@ -619,21 +723,20 @@ function renderBuild(){
   const pastRow = x => { const st=sesStats(x), pc=st.n?Math.round(100*st.r/st.n):0;
     return `<tr><td><b>${esc(x.label)}</b> ${modeTag(x)}<small>${when(x.fin)}</small></td><td><span class="pc ${pc>=70?"hi":pc>=50?"mid":"lo"}">${pc}%</span><small>${st.r} / ${st.n}</small></td><td><button class="linkbtn" data-open="${x.id}">Review</button></td></tr>`; };
   const resume = (going.length || past.length) ? `<section class="panel sess" aria-labelledby="h-ses">
-      ${going.length?`<div class="ph-row"><h2 class="ph" id="h-ses">In progress</h2><span class="ph-note">Pick any to carry on</span></div><ul class="golist">${going.map(goRow).join("")}</ul>`:""}
+      ${going.length?`<div class="ph-row"><h2 class="ph" id="h-ses">In progress</h2><span class="ph-note">${going.length} open</span></div><ul class="golist">${going.slice(0,2).map(goRow).join("")}</ul>${going.length>2?`<details class="pastd more"><summary><span class="ph-note">Show ${going.length-2} more</span></summary><ul class="golist">${going.slice(2).map(goRow).join("")}</ul></details>`:""}`:""}
       ${past.length?`<details class="pastd" ${going.length?"":"open"}><summary><span class="ph">Past sessions</span><span class="ph-note">${past.length} finished</span></summary><table class="past"><tbody>${past.map(pastRow).join("")}</tbody></table></details>`:""}
     </section>` : "";
   const custom = prefs.kind==="custom";
   const you = custom ? youPanel() : "";
   /* One row per practice test (or exam), with how much of it you have answered. */
   const trow = s => { const d=setData(s.slug), a=d&&d.answers?Object.values(d.answers).filter(r=>r&&r.pick!==null&&r.pick!==undefined).length:0, on=pickedTest()===s;
-    return `<button class="trow" data-t="${esc(s.slug)}" data-b="${s.b}" role="radio" aria-checked="${on}"><span class="rd" aria-hidden="true"></span><span class="t"><b>${esc(s.title)}</b><small>${s.k==="exam"?"Weeks 1 to 15":`Block ${s.b}<span class="bn"> &middot; ${esc(D.blocks[s.b]||"")}</span>`} &middot; ${s.n} questions &middot; ${dur(s.n*PER_Q)}</small></span><span class="tp"><span class="pg" aria-hidden="true"><i style="width:${100*a/s.n}%"></i></span>${a?`${a} of ${s.n} done`:"Not started"}</span></button>`; };
+    return `<button class="trow" data-t="${esc(s.slug)}" data-b="${s.b}" role="radio" aria-checked="${on}"><span class="rd" aria-hidden="true"></span><span class="t"><b>${esc(s.title)}</b><small>${s.k==="exam"?"Weeks 1 to 15 &middot; ":""}${s.n} questions &middot; ${dur(s.n*PER_Q)}</small></span><span class="tp"><span class="pg" aria-hidden="true"><i style="width:${100*a/s.n}%"></i></span>${a?`${a} of ${s.n} done`:"Not started"}</span></button>`; };
   const tlist = k => { const ts=testsOf(k); if(k==="exam") return ts.map(trow).join("");
-    return blocks.map(b=>{ const r=ts.filter(s=>s.b===b); return r.length?`<p class="tgrp">Block ${b}</p>${r.map(trow).join("")}`:""; }).join(""); };
+    return blocks.map(b=>{ const r=ts.filter(s=>s.b===b); return r.length?`<p class="tgrp">Block ${b} &middot; ${esc(D.blocks[b]||"")}</p>${r.map(trow).join("")}`:""; }).join(""); };
   const left = custom ? `${you}
-        <section class="panel" aria-labelledby="h-src"><div class="ph-row"><h2 class="ph" id="h-src">Source</h2><span class="ph-note">Pick one or both</span></div>
-          <div class="srcs">${srcBtn("nexus","Nexus","Written from Nicole's Notes and the course objectives.",srcN("nexus"))}${elBox}</div>
-        </section>
-        <section class="panel" aria-labelledby="h-wk"><div class="ph-row"><h2 class="ph" id="h-wk">Weeks</h2><span><button class="linkbtn" id="all">Select all</button> &nbsp; <button class="linkbtn" id="none">Clear</button></span></div>
+        <section class="panel pick-p" aria-labelledby="h-wk">
+          <div class="srow3" role="group" aria-label="Source"><span class="lbl">Source</span>${srcBtn("nexus","Nexus","Written from Nicole's Notes and the course objectives",srcN("nexus"))}${elBox}</div>
+          <div class="ph-row"><h2 class="ph" id="h-wk">Weeks</h2><span><button class="linkbtn" id="all">Select all</button> &nbsp; <button class="linkbtn" id="none">Clear</button></span></div>
           <div class="blocks">${blocks.map(blk).join("")}</div>
         </section>
         ${narrowPanel()}` : `
@@ -641,12 +744,11 @@ function renderBuild(){
           <div class="tlist" role="radiogroup" aria-labelledby="h-t">${tlist(prefs.kind)}</div>
         </section>`;
   const kindBtn = (k,t) => `<button data-kind="${k}" aria-pressed="${prefs.kind===k}">${t}</button>`;
-  const modeHelp = curMode()==="test" ? "No answers until you submit. Then you get your score and can review each question." : "See if you are right, with the explanation, after each question.";
+  const modeHelp = curMode()==="test" ? "Answers show after you submit." : "Answers show as you go.";
   $("#app").className = "wrap";
-  $("#app").innerHTML = `<header>
-      <p class="context">Foundations of Medicine &middot; Weeks 1 to 15</p>
+  $("#app").innerHTML = `<header class="bh">
       <h1>Question bank</h1>
-      <p class="lede">${custom?"Every question in one place. Pick a source, then tick whole blocks or single weeks.":prefs.kind==="exam"?"The summative practice exam, run as one session.":"Each practice test runs whole, in its own order."}</p>
+      <p class="lede">${custom?"Tick weeks and sources, then start.":prefs.kind==="exam"?"The summative practice exam, run as one session.":"Each practice test runs whole, in its own order."}</p>
     </header>
     ${cueBanner()}
     ${resume}
@@ -657,14 +759,18 @@ function renderBuild(){
       <aside class="side panel" aria-label="Session settings">
         <div class="kind" role="group" aria-label="What to do">${kindBtn("custom","Build your own")}${kindBtn("test","Practice test")}${kindBtn("exam","Final exam")}</div>
         <div><div class="match"><b id="nmatch">0</b><span>questions${custom?" match":""}</span></div><p class="mix" id="mix"></p></div>
-        <div><p class="lbl">Mode</p><div class="seg" id="modeseg">
-          <button data-md="tutor" aria-pressed="${curMode()!=="test"}">Tutor</button><button data-md="test" aria-pressed="${curMode()==="test"}">Test</button></div><p class="modehelp">${modeHelp}</p></div>
+        <details class="sets" id="sets" ${setsOpen()?"open":""}><summary><span class="ph">Settings</span><span class="ph-note">${esc(setsLine())}</span></summary>
+        <div class="two"><div><p class="lbl">Mode</p><div class="seg" id="modeseg">
+          <button data-md="tutor" aria-pressed="${curMode()!=="test"}" title="See if you are right, with the explanation, after each question">Tutor</button><button data-md="test" aria-pressed="${curMode()==="test"}" title="No answers until you submit">Test</button></div></div>
         <div><p class="lbl">Timer</p><div class="seg" id="timerseg">
-          <button data-tm="0" aria-pressed="${!timed()}">Off</button><button data-tm="1" aria-pressed="${timed()}">90 s a question</button></div><p class="modehelp" id="dur"></p></div>
-        <div><p class="lbl">Show</p><div class="seg" id="status"></div></div>
-        ${custom?`<div><p class="lbl">How many</p><div class="howmany"><input id="count" type="number" min="1" inputmode="numeric" aria-label="Number of questions"><div class="seg" id="quick"></div></div></div>
-        <div><p class="lbl">Order</p><div class="seg" id="order">
-          <button data-o="random" aria-pressed="${prefs.order==="random"}">Shuffled</button><button data-o="seq" aria-pressed="${prefs.order==="seq"}">Week by week</button></div></div>`:""}
+          <button data-tm="0" aria-pressed="${!timed()}">Off</button><button data-tm="1" aria-pressed="${timed()}" title="90 seconds a question, about exam pace">90 s/q</button></div></div></div>
+        <p class="modehelp">${modeHelp} <span id="dur"></span></p>
+        <div><p class="lbl">Show</p><div class="seg sm" id="status"></div></div>
+        ${custom?`<div class="two"><div><p class="lbl">How many</p><div class="howmany"><input id="count" type="number" min="1" inputmode="numeric" aria-label="Number of questions"></div></div>
+        <div><p class="lbl">Order</p><div class="seg sm" id="order">
+          <button data-o="random" aria-pressed="${prefs.order==="random"}">Shuffled</button><button data-o="seq" aria-pressed="${prefs.order==="seq"}" title="Week by week">By week</button></div></div></div>
+        <div class="seg sm" id="quick" aria-label="Quick counts"></div>`:""}
+        </details>
         <button class="start" id="go">Start</button>
         <p class="why0" id="why0" role="status"></p>
       </aside>
@@ -694,6 +800,8 @@ function renderBuild(){
   document.querySelectorAll("[data-md]").forEach(b=>b.onclick=()=>{ prefs.modes[prefs.kind]=b.dataset.md; savePrefs(); renderBuild(); focusSel(`[data-md="${b.dataset.md}"]`); });
   document.querySelectorAll("[data-tm]").forEach(b=>b.onclick=()=>{ prefs.timer[prefs.kind]=b.dataset.tm==="1"; savePrefs(); renderBuild(); focusSel(`[data-tm="${b.dataset.tm}"]`); });
   wireNarrow(); wireData(); wireYou();
+  const se=$("#sets"); if(se) se.ontoggle=()=>{ if(!wide()) setsOpenPhone=se.open; };
+  const nr=$("#nar"); if(nr) nr.ontoggle=()=>{ narOpen=nr.open; };
   const cr=$("#cuereset"); if(cr) cr.onclick=()=>{ prefs=Object.assign(defaultPrefs(), {clock:prefs.clock}); savePrefs(); renderBuild(); focusSel("[data-kind]"); };
   const cx=$("#cueok"); if(cx) cx.onclick=()=>{ cue=false; renderBuild(); };
   document.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{ prefs.order=b.dataset.o; savePrefs(); renderBuild(); });
@@ -736,10 +844,10 @@ function poolStats(){
 function youPanel(){
   const st=poolStats(), dd=studyDays(), pc=st.a?Math.round(100*st.r/st.a):0;
   const fresh=pool().filter(q=>state(q)==="new").length;
-  const qs=(k,title,sub,on,b)=>`<button class="qs" data-qs="${k}" ${b?`data-b="${b}"`:""} ${on?"":"disabled"}><b>${title}</b><small>${sub}</small></button>`;
+  const qs=(k,title,sub,on,b)=>on?`<button class="qs" data-qs="${k}" ${b?`data-b="${b}"`:""}><b>${title}</b><small>${sub}</small></button>`:"";
   const head = st.a
-    ? `<div class="yh"><b>Your progress</b><div class="ystats"><span><b>${st.a}</b> of ${st.n} answered</span><span><b>${pc}%</b> right</span>${dd.run>=2?`<span><b>${dd.run}</b> days in a row</span>`:""}${dd.today?`<span><b>${dd.today}</b> today</span>`:""}</div></div>`
-    : `<div class="yh"><b>Start anywhere</b><div class="ystats"><span>Tap a quick start, or pick weeks below. Answers save on this device.</span></div></div>`;
+    ? `<div class="yh"><b>Your progress</b><div class="ystats"><span><b>${st.a}</b> of ${st.n} answered</span><span><b>${pc}%</b> right</span>${dd.run>=2?`<span><b>${dd.run}</b> days in a row</span>`:""}${dd.today?`<span><b>${dd.today}</b> today</span>`:""}${st.bad.length?`<a class="wrongl" href="${ROOT}wrong-answers/" target="_top">See wrong answers</a>`:""}</div></div>`
+    : `<div class="yh"><b>Start anywhere</b><div class="ystats"><span>Answers save in this browser.</span></div></div>`;
   const wk=st.weak;
   return `<section class="panel you" aria-label="Your progress">
     <div class="ring" style="--p:${st.n?100*st.a/st.n:0}"><span><b>${pct(st.a,st.n)}</b><small>done</small></span></div>${head}
@@ -748,8 +856,7 @@ function youPanel(){
       ${qs("bad", `Redo mistakes${st.bad.length?` (${st.bad.length})`:""}`, st.bad.length?`Up to 20 you got wrong, any week`:"Nothing to redo yet", st.bad.length>0)}
       ${qs("weak", wk?`Weakest: Week ${wk.w}`:"Weakest week", wk?`${esc(D.weeks[wk.w]||"")}, ${Math.round(100*wk.pc)}% right so far`:"Shows up after 5 answers in a week", !!wk, wk?WEEK_BLOCK(wk.w):0)}
     </div>
-    ${st.a?`<details class="accd" id="acc" ${accOpen?"open":""}><summary>Accuracy by source, topic and objective</summary><div id="accbody"></div></details>
-    <p class="hint wrongl"><a href="${ROOT}wrong-answers/" target="_top">See every question you got wrong</a></p>`:""}
+    ${st.a?`<details class="accd" id="acc" ${accOpen?"open":""}><summary>Accuracy by source, topic and objective</summary><div id="accbody"></div></details>`:""}
   </section>`;
 }
 /* One tap starts a session in the chosen mode. It leaves your builder choices as they are. */
@@ -760,6 +867,13 @@ function quickStart(k){
   else if(k==="weak" && st.weak){ const w=st.weak.w, all=st.weekly.filter(q=>q.w===w);
     const l=shuffle(all.filter(q=>state(q)!=="ok")).concat(shuffle(all.filter(q=>state(q)==="ok"))).slice(0,20);
     newSession(shuffle(l).map(q=>q.id), "Weak spot: Week "+w); }
+}
+/* One line that sums up the folded settings on phones: "Tutor, timer off, 20, shuffled". */
+function setsLine(){
+  const b=[curMode()==="test"?"Test":"Tutor", timed()?"90 s/q":"timer off"];
+  if(prefs.status!=="all") b.push({new:"unanswered",bad:"wrong",flag:"flagged"}[prefs.status]);
+  if(prefs.kind==="custom"){ b.push(prefs.count+" q"); b.push(prefs.order==="seq"?"by week":"shuffled"); }
+  return b.join(", ");
 }
 function focusSel(sel){ const el=document.querySelector(sel); if(el) el.focus(); }
 /* ---------- restored choices ---------- */
@@ -802,12 +916,14 @@ function narrowPanel(){
     : Object.keys(og).sort((a,b)=>a-b).map(w=>`<p class="tw">Week ${w}</p>`+og[w].sort((a,b)=>a.localeCompare(b,undefined,{numeric:true})).map(o=>{ const on=prefs.objs.includes(o);
       return `<button class="sub tp" data-obj="${esc(o)}" role="checkbox" aria-checked="${on}"><span class="bx" aria-hidden="true"></span><span class="t"><b class="oid">${esc(o.replace(/^W\d+ /,""))}</b> ${esc(D.objectives[o]||"")}</span><span class="cnt">${oc[o]}</span></button>`; }).join("")).join("");
   const tbtn=(t,lab)=>`<button data-ty="${t}" aria-pressed="${prefs.type===t}">${lab}<small>${nType(t)}</small></button>`;
-  return `<section class="panel" aria-labelledby="h-nar"><div class="ph-row"><h2 class="ph" id="h-nar">Narrow down</h2>${narrowed()?`<button class="linkbtn" id="clearnar">Clear filters</button>`:`<span class="ph-note">Optional</span>`}</div>
+  const nOn = [prefs.find.trim()?`"${prefs.find.trim()}"`:"", prefs.type!=="all"?(prefs.type==="case"?"cases":"discrete"):"", prefs.topics.length?prefs.topics.length+" topic"+(prefs.topics.length>1?"s":""):"", prefs.objs.length?prefs.objs.length+" objective"+(prefs.objs.length>1?"s":""):""].filter(Boolean);
+  return `<details class="panel nar" id="nar" ${narOpen||narrowed()?"open":""}><summary><span class="ph" id="h-nar">Narrow down</span><span class="ph-note">${nOn.length?esc(nOn.join(", ")):"Word, case or discrete, topic, objective"}</span></summary>
+    ${narrowed()?`<p><button class="linkbtn" id="clearnar">Clear filters</button></p>`:""}
     <label class="find"><span class="sr">Find questions that mention a word</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="find" type="search" autocomplete="off" placeholder="Find a word, like hypertension" value="${esc(prefs.find)}"></label>
-    <div><p class="lbl">Question type</p><div class="seg" id="typeseg">${tbtn("all","All")}${tbtn("case","Cases")}${tbtn("disc","Discrete")}</div><p class="modehelp">Cases open with a patient. Discrete questions test one fact or idea.</p></div>
+    <div><p class="lbl">Question type</p><div class="seg sm" id="typeseg">${tbtn("all","All")}${tbtn("case","Cases")}${tbtn("disc","Discrete")}</div><p class="modehelp">Cases open with a patient. Discrete questions test one fact or idea.</p></div>
     <details class="pick" ${prefs.topics.length?"open":""}><summary><span>Topics</span><small>${prefs.topics.length?prefs.topics.length+" picked":"Any topic"}</small></summary><div class="plist" role="group" aria-label="Topics">${tlist||`<p class="hint">Pick a week first.</p>`}</div></details>
     <details class="pick" ${prefs.objs.length?"open":""}><summary><span>Objectives</span><small>${prefs.objs.length?prefs.objs.length+" picked":"Any objective"}</small></summary><div class="plist" role="group" aria-label="Objectives">${olist||`<p class="hint">No objectives listed for these questions.</p>`}</div></details>
-  </section>`;
+  </details>`;
 }
 function wireNarrow(){
   const f=$("#find"); if(!f) return;
@@ -951,8 +1067,8 @@ function sideUpdate(setInput){
     document.querySelectorAll("[data-n]").forEach(b=>b.onclick=()=>{ prefs.count=+b.dataset.n; savePrefs(); sideUpdate(true); });
   }
   const dl=$("#dur"); if(dl) dl.textContent = !n ? "" : timed()
-    ? `${dur(n*PER_Q)} for ${n} question${n===1?"":"s"}, with warnings at 10, 5 and 1 minute left.${curMode()==="test"?" The test submits itself when time runs out.":""}`
-    : `At exam pace (90 s a question) this takes about ${dur(n*PER_Q)}.`;
+    ? `${dur(n*PER_Q)} on the clock${curMode()==="test"?", then it submits itself":""}.`
+    : `About ${dur(n*PER_Q)} at exam pace.`;
   const lab = !n ? "Start" : custom ? `Start ${n} question${n===1?"":"s"}` : `Start ${prefs.kind==="exam"?"the exam":"this test"} (${n})`;
   $("#go").textContent = lab; $("#go2").textContent = lab;
   $("#go").disabled = $("#go2").disabled = !n;
