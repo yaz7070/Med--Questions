@@ -19,10 +19,10 @@ description: "Weeks 5 to 8. Adult screening, cancer, aging, therapeutics and pre
 </ul></section>
 
 <section class="group" id="test"><h2 class="section-title">Practice tests<span class="n">2</span></h2>
-<p class="section-lede">Mixed questions from every week of the block, set out like the exam. Each one opens in the question bank. Pick Tutor mode to see answers as you go, or Test mode for results at the end.</p>
+<p class="section-lede">Mixed questions from every week of the block, set out like the exam. Each one opens in the question bank in Test mode, timed at 90 seconds a question. Switch to Tutor mode to see answers as you go.</p>
 <ul class="cards">
-<li><a class="card" data-b="2" href="/question-bank/#t-block-2-test-1" data-quiz="block-2-test-1"><span class="card-kicker"><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg>Practice test &middot; 40 questions</span><span class="card-title">Practice Test 1</span><span class="card-desc">Across Weeks 5 to 8: 16 discrete, 24 cases.</span><span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">40 questions</span></span><span class="set-go">Start</span></span></a></li>
-<li><a class="card" data-b="2" href="/question-bank/#t-block-2-test-2" data-quiz="block-2-test-2"><span class="card-kicker"><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg>Practice test &middot; 40 questions</span><span class="card-title">Practice Test 2</span><span class="card-desc">Across Weeks 5 to 8: 16 discrete, 24 cases.</span><span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">40 questions</span></span><span class="set-go">Start</span></span></a></li>
+<li><a class="card" data-b="2" href="/question-bank/#t-block-2-test-1" data-quiz="block-2-test-1"><span class="card-kicker"><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg>Practice test &middot; Block 2 &middot; 1 h</span><span class="card-title">Practice Test 1</span><span class="card-desc">Across Weeks 5 to 8: 16 discrete, 24 cases.</span><span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">40 questions</span></span><span class="set-go">Start</span></span></a></li>
+<li><a class="card" data-b="2" href="/question-bank/#t-block-2-test-2" data-quiz="block-2-test-2"><span class="card-kicker"><svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg>Practice test &middot; Block 2 &middot; 1 h</span><span class="card-title">Practice Test 2</span><span class="card-desc">Across Weeks 5 to 8: 16 discrete, 24 cases.</span><span class="card-foot"><span class="set-pg"><span class="pg-bar" aria-hidden="true"><i></i></span><span class="pg-txt">40 questions</span></span><span class="set-go">Start</span></span></a></li>
 </ul></section>
 
 <section class="group" id="flow"><h2 class="section-title">Flowcharts<span class="n">1</span></h2>
@@ -91,11 +91,12 @@ description: "Weeks 5 to 8. Adult screening, cancer, aging, therapeutics and pre
     }
     for (const k in sums) {
       const v = sums[k];
-      each('[data-sum="' + k + '"]', el => { el.textContent = v.a ? v.a + " of " + v.n + " questions answered" : v.n + " questions, none answered yet"; });
+      each('[data-sum="' + k + '"]', el => { el.textContent = v.a ? v.a.toLocaleString() + " of " + v.n.toLocaleString() + " questions answered" : v.n.toLocaleString() + " questions, none answered yet"; });
       each('[data-sum-bar="' + k + '"]', el => { el.style.width = (v.n ? 100 * v.a / v.n : 0) + "%"; });
     }
-    each("[data-ring]", el => { const v = sums[el.dataset.ring] || {a: 0, n: 0}, f = v.n ? v.a / v.n : 0; el.setAttribute("stroke-dasharray", (f * el.dataset.len) + " 999"); el.style.opacity = f ? 1 : 0; });
-    each("[data-pct]", el => { const v = sums[el.dataset.pct] || {a: 0, n: 0}; el.textContent = (v.n ? Math.round(100 * v.a / v.n) : 0) + "%"; });
+    each("[data-ring]", el => { const v = sums[el.dataset.ring] || {a: 0, n: 0}, f = v.n ? Math.max(v.a / v.n, v.a ? 0.01 : 0) : 0; el.setAttribute("stroke-dasharray", (f * el.dataset.len) + " 999"); el.style.opacity = f ? 1 : 0; });
+    // A start never rounds down to 0%: 3 of 1,285 shows "<1%".
+    each("[data-pct]", el => { const v = sums[el.dataset.pct] || {a: 0, n: 0}, p = v.n ? 100 * v.a / v.n : 0; el.textContent = !v.a ? "0%" : p < 1 ? "<1%" : p > 99 && v.a < v.n ? ">99%" : Math.round(p) + "%"; });
     const el = document.getElementById("resume");
     if (el && last) { el.hidden = false; el.textContent = "Continue " + last.q.t; el.setAttribute("href", (last.q.href || (ROOT + last.q.h))); if (last.q.b) el.dataset.b = last.q.b; const st = document.getElementById("start"); if (st) st.hidden = true; }
   }
