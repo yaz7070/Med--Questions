@@ -398,7 +398,7 @@ header .site-nav {
 
 // ---------- Links and tables in ordinary pages ----------
 
-a.internal:not(.card):not(.btn):not(.chip):not(.crumb-link):not(.back):not(.sib):not(.bp):not(.wk):not(.stretch):not(.trow):not(.fr-main):not(.fr-pdf) {
+a.internal:not(.card):not(.btn):not(.chip):not(.crumb-link):not(.back):not(.sib):not(.bp):not(.wk):not(.stretch):not(.trow):not(.fr-main):not(.fr-pdf):not(.tile-go):not(.qlink) {
   background: transparent;
   color: var(--secondary);
   font-weight: 700;
@@ -1591,5 +1591,156 @@ a.trow.done .set-go {
       color: var(--bc) !important;
       border-color: var(--bc);
     }
+  }
+}
+
+// ---------- Home, kept short: hero, one row of block tiles, quick links ----------
+
+.hero.home {
+  padding: 1.8rem 0 0.6rem;
+  & .hero-title {
+    margin-bottom: 0.5rem !important;
+  }
+  & .hero-lede {
+    margin-bottom: 1.1rem;
+  }
+  & .progress-line {
+    margin-top: 1rem;
+  }
+  & .ring {
+    width: 160px;
+    height: 160px;
+  }
+  @media #{$mobile} {
+    padding: 1.1rem 0 0.2rem;
+    & .crumb {
+      font-size: 0.85rem;
+      margin-bottom: 0.3rem;
+    }
+    & .hero-lede {
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+  }
+}
+#blocks .section-title {
+  margin-top: 1.6rem !important;
+  @media #{$mobile} {
+    margin-top: 1.4rem !important;
+  }
+}
+.cards.tiles {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-top: 0.7rem;
+  @media (max-width: 1000px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  @media (max-width: 520px) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.55rem;
+  }
+}
+div.card.btile {
+  padding: 0.95rem 1.05rem 0.9rem;
+  gap: 0.25rem;
+  & .card-title {
+    font-size: 1.2rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.18;
+    margin-bottom: 0.55rem;
+    text-wrap: balance;
+  }
+  & .set-pg {
+    flex: none;
+    margin-top: auto;
+    font-size: 0.82rem;
+  }
+  @media (max-width: 520px) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 0.8rem;
+    padding: 0.75rem 0.9rem 0.8rem;
+    border-top-width: 4px;
+    & .card-kicker,
+    & .card-title,
+    & .set-pg {
+      grid-column: 1;
+    }
+    & .card-title {
+      font-size: 1.05rem;
+      margin-bottom: 0.35rem;
+    }
+    & .tile-foot {
+      grid-column: 2;
+      grid-row: 1 / span 3;
+      align-self: center;
+      margin: 0;
+    }
+    // The whole tile opens the block, so phones show only Practise.
+    & .tile-foot:has(.tile-go) .set-go {
+      display: none;
+    }
+  }
+}
+.tile-foot {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  & .set-go {
+    margin-left: auto;
+  }
+}
+a.tile-go {
+  position: relative;
+  z-index: 1;
+  font-family: var(--title);
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: 9px;
+  color: var(--pri-ink) !important;
+  background: var(--bc) !important;
+  text-decoration: none !important;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px -3px color-mix(in srgb, var(--bc) 70%, transparent);
+  &:hover {
+    filter: brightness(1.08);
+  }
+}
+.qlinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.3rem 0 0.5rem;
+  @media (max-width: 520px) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.45rem;
+    margin-top: 1rem;
+  }
+}
+a.qlink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.85rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 10px;
+  background: var(--paper) !important;
+  color: var(--dark) !important;
+  font-family: var(--title);
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: none !important;
+  &:hover {
+    border-color: var(--darkgray);
+  }
+  & .ico,
+  & svg {
+    color: var(--darkgray);
+    flex: none;
   }
 }
