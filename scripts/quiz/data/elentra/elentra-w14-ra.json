@@ -9,63 +9,96 @@
  "questions": [
   {
    "c": "Vaccine types",
-   "p": "Name 4 live vaccines",
+   "p": "Which of the following are live vaccines?",
    "o": [
-    "Influenza (injection), hepatitis B, tetanus, pertussis",
-    "MMR, yellow fever, varicella, oral typhoid",
-    "Hib, pneumococcal conjugate, meningococcal, HPV",
-    "Rabies, hepatitis A, inactivated polio, COVID-19 mRNA"
+    "Hepatitis B",
+    "MMR",
+    "Varicella",
+    "Tetanus toxoid",
+    "Inactivated polio (IPV)",
+    "Yellow fever",
+    "HPV",
+    "Oral typhoid",
+    "Pneumococcal conjugate"
    ],
-   "a": 1,
-   "e": "Correct: B. Elentra's short-answer key: MMR, Yellow Fever, Varicella, Typhoid (oral)\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "a": [
+    1,
+    2,
+    5,
+    7
+   ],
+   "e": "Correct: B, C, F and H. Elentra's short-answer key: MMR, Yellow Fever, Varicella, Typhoid (oral). Hepatitis B, HPV and pneumococcal conjugate are subunit vaccines, tetanus is a toxoid and IPV is inactivated.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
    "explainedBy": "elentra",
    "format": "converted-short-answer",
-   "l": []
+   "l": [],
+   "multi": true,
+   "rv": 1
   },
   {
    "c": "Beta-lactams",
-   "p": "a) Name the different classes of B-lactam antibiotics.\nb) What is their mechanism of action?",
+   "p": "Which of the following are classes of beta-lactam antibiotics?",
    "o": [
-    "Macrolides, lincosamides and tetracyclines. They block the 50S ribosome.",
-    "Fluoroquinolones. They inhibit DNA gyrase.",
-    "Penicillins, cephalosporins, carbapenems and monobactams. They are bactericidal and block peptidoglycan cross-linking in cell wall synthesis.",
-    "Aminoglycosides. They block the 30S ribosome."
+    "Penicillins",
+    "Macrolides",
+    "Cephalosporins",
+    "Fluoroquinolones",
+    "Carbapenems",
+    "Aminoglycosides",
+    "Monobactams",
+    "Tetracyclines"
    ],
-   "a": 2,
-   "e": "Correct: C. Elentra's short-answer key: a) Answer: Penicillins, Cephalosporins, Carbapenems, Monobactam; b) They are bactericidal antibiotics. They act on cell wall synthesis by inhibiting linking of peptidoglycan\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "a": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "e": "Correct: A, C, E and G. Elentra's short-answer key: a) Answer: Penicillins, Cephalosporins, Carbapenems, Monobactam; b) They are bactericidal antibiotics. They act on cell wall synthesis by inhibiting linking of peptidoglycan. Macrolides, aminoglycosides and tetracyclines block the ribosome. Fluoroquinolones block DNA gyrase.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
    "explainedBy": "elentra",
    "format": "converted-short-answer",
-   "l": []
+   "l": [],
+   "multi": true,
+   "rv": 1
   },
   {
    "c": "Sepsis",
-   "p": "What are the criteria for qSOFA score?",
+   "p": "Which of the following are qSOFA criteria?",
    "o": [
-    "Temperature >38°C, HR >90 and WBC >12",
-    "Respiratory rate ≥22, altered mentation and systolic BP ≤100",
-    "Lactate >2, MAP <65 and vasopressor need",
-    "SpO2 <90%, HR >100 and fever"
+    "Heart rate above 90",
+    "Respiratory rate 22 or more",
+    "Temperature above 38°C",
+    "Altered mentation",
+    "Lactate above 2 mmol/L",
+    "Systolic blood pressure 100 or less",
+    "White cell count above 12"
    ],
-   "a": 1,
-   "e": "Correct: B. Elentra's short-answer key: RR>22, Reduced level of consciousness, sBP <100\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "a": [
+    1,
+    3,
+    5
+   ],
+   "e": "Correct: B, D and F. Elentra's short-answer key: RR>22, Reduced level of consciousness, sBP <100. Heart rate, temperature and white cell count are SIRS criteria. Lactate is part of the definition of septic shock.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
    "explainedBy": "elentra",
    "format": "converted-short-answer",
-   "l": []
+   "l": [],
+   "multi": true,
+   "rv": 1
   },
   {
    "c": "Outbreaks",
    "p": "Define an outbreak",
    "o": [
-    "Any case of a reportable disease",
-    "A disease that is constantly present in a population",
-    "An increase in cases above what is normally expected in a specific area and time period",
-    "A worldwide spread of a new disease"
+    "Any single case of a disease that must be reported to public health",
+    "A disease that is always present at a steady level in a population",
+    "A new disease that spreads across several countries and continents",
+    "An increase in cases above what is normally expected in an area and time"
    ],
-   "a": 2,
-   "e": "Correct: C. Elentra's short-answer key: An increase in the normal number of cases of a disease more than expected in a specific area and time period\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "a": 3,
+   "e": "Correct: D. Elentra's short-answer key: An increase in the normal number of cases of a disease more than expected in a specific area and time period.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
    "explainedBy": "elentra",
    "format": "converted-short-answer",
-   "l": []
+   "l": [],
+   "rv": 1
   },
   {
    "c": "Infection control",
@@ -98,18 +131,30 @@
   },
   {
    "c": "Infection control",
-   "p": "What are the different types of precautions in hospital, name some infections that require these precautions?",
+   "p": "Which of the following pairs of precautions and infections are correct?",
    "o": [
-    "Routine for UTI, contact for C. difficile, droplet/contact for influenza, airborne for measles and primary varicella",
-    "Airborne for UTI, routine for measles, contact for influenza",
-    "Droplet for C. difficile, airborne for influenza, contact for measles",
-    "Contact for all infections"
+    "Routine precautions for an uncomplicated UTI",
+    "Contact precautions for C. difficile",
+    "Airborne precautions for a UTI",
+    "Droplet and contact precautions for influenza",
+    "Contact precautions alone for measles",
+    "Airborne precautions for measles",
+    "Droplet precautions for C. difficile",
+    "Airborne precautions for primary varicella"
    ],
-   "a": 0,
-   "e": "Correct: A. Elentra's short-answer key: Routine: UTI; Contact: C. difficle; Droplet/Contact: Influenza; Airborne: Measles, Primary Varicella\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "a": [
+    0,
+    1,
+    3,
+    5,
+    7
+   ],
+   "e": "Correct: A, B, D, F and H. Elentra's short-answer key: Routine: UTI; Contact: C. difficle; Droplet/Contact: Influenza; Airborne: Measles, Primary Varicella.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
    "explainedBy": "elentra",
    "format": "converted-short-answer",
-   "l": []
+   "l": [],
+   "multi": true,
+   "rv": 1
   }
  ],
  "objectives": {}
