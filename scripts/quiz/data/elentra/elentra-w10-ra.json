@@ -17,7 +17,7 @@
     "Rh immune globulin"
    ],
    "a": 0,
-   "e": "Correct: A. Corticosteroids such as prednisone or dexamethasone are often utilized as first line management in ITP. The rest of answer options are often utilized in second line or beyond",
+   "e": "Correct: A. Corticosteroids such as prednisone or dexamethasone are often utilized as first line management in ITP. The rest of answer options are often utilized in second line or beyond\nB: Splenectomy is a later option, not first line (Elentra's rationale). Right for: ITP that relapses or fails steroids and IVIg.\nC: Rituximab is second line or beyond. Right for: ITP that does not respond to steroids. It is also used in TTP.\nD: Rh immune globulin is not a listed ITP treatment in the notes. Right for: no case in the notes.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -31,7 +31,7 @@
     "No need for monitoring"
    ],
    "a": 3,
-   "e": "Correct: D. The new oral anticoagulants also known as direct oral anticoagulants has a wide therapeutic window and does not require monitoring to determine efficacy unlike warfarin with a narrow therapeutic window requiring monitoring with the INR",
+   "e": "Correct: D. The new oral anticoagulants also known as direct oral anticoagulants has a wide therapeutic window and does not require monitoring to determine efficacy unlike warfarin with a narrow therapeutic window requiring monitoring with the INR\nA: DOACs are not cheaper than warfarin. Right for: no DOAC advantage. Warfarin is the low-cost option. (Outside the notes.)\nB: DOACs are oral only. Right for: unfractionated heparin, given IV or SC.\nC: DOACs are mostly renally cleared, so their half-life lengthens in renal failure. Right for: warfarin, which is preferred in renal failure.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -45,7 +45,7 @@
     "Decrease in protein C and S"
    ],
    "a": 1,
-   "e": "Correct: B. The formation of the platelet hemostatic plug is deemed primary hemostasis",
+   "e": "Correct: B. The formation of the platelet hemostatic plug is deemed primary hemostasis\nA: Venous thrombosis is a clot in a deep vein, not a step of hemostasis. Right for: DVT, from Virchow's triad of stasis, injury and hypercoagulability.\nC: Activating the coagulation factors is secondary hemostasis. Right for: secondary hemostasis, which makes thrombin and fibrin.\nD: Protein C and S are natural anticoagulants. A fall in them raises clot risk. Right for: thrombophilia (protein C or S deficiency) or warfarin's early effect.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -59,7 +59,7 @@
     "Acquired Factor IX inhibitor"
    ],
    "a": 1,
-   "e": "Correct: B. Lupus anticoagulant often leads to clotting (VTE/ATE) instead of bleeding as oppose to the rest of the answers whereby bleeding is the predominant presentation",
+   "e": "Correct: B. Lupus anticoagulant often leads to clotting (VTE/ATE) instead of bleeding as oppose to the rest of the answers whereby bleeding is the predominant presentation\nA: Von Willebrand disease causes mucosal bleeding, not clots. Right for: a bleeding history (nosebleeds, heavy periods) with a possibly long aPTT.\nC: Factor VIII deficiency causes bleeding. Right for: hemophilia A, with joint and muscle bleeds and a long aPTT.\nD: An acquired factor IX inhibitor causes bleeding. Right for: an isolated long aPTT that does not correct on a 50:50 mix in a bleeding patient.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -73,7 +73,7 @@
     "Vitamin K deficiency."
    ],
    "a": 2,
-   "e": "Correct: C. TTP and HUS may lead to fragmentation but does not lead to derangement of PTT or INR. Also, bleeding is uncommon in this situation. Vit K deficiency can lead to prolongation of the PTT and INR in severe deficiency but may not lead to bleeding and does not lead to fragmentation on blood smear. Therefore, DIC is the most appropriate answer which fits the clinical presentation",
+   "e": "Correct: C. TTP and HUS may lead to fragmentation but does not lead to derangement of PTT or INR. Also, bleeding is uncommon in this situation. Vit K deficiency can lead to prolongation of the PTT and INR in severe deficiency but may not lead to bleeding and does not lead to fragmentation on blood smear. Therefore, DIC is the most appropriate answer which fits the clinical presentation\nA: TTP gives schistocytes but rarely bleeding, and the INR and PTT stay normal (Elentra's rationale). Right for: severe thrombocytopenia, schistocytes, confusion and low ADAMTS-13.\nB: HUS also spares the INR and PTT. Right for: a child with bloody diarrhea (E. coli O157:H7), schistocytes and acute kidney injury.\nD: Vitamin K deficiency prolongs clotting times but causes no red cell fragments. Right for: a long INR (then aPTT) with a normal platelet count and film.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -87,7 +87,7 @@
     "Hospital Blood based Blood Banks"
    ],
    "a": 1,
-   "e": "Correct: B. Canadian Blood Services and Hema-Quebec",
+   "e": "Correct: B. Canadian Blood Services and Hema-Quebec\nA: The Red Cross no longer runs Canada's blood supply. Right for: no current supplier. (Outside the notes.)\nC: The International Red Cross does not supply Canada's blood. Right for: no case.\nD: Hospital blood banks test and issue products but do not collect the supply. Right for: blood group, antibody screen and crossmatch before transfusion.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -101,7 +101,7 @@
     "It can be used in renal failure."
    ],
    "a": 2,
-   "e": "Correct: C. Warfarin has teratogenic potential. LMWH is not an oral agent. Both warfarin and LMWH can be utilized in renal failure. Although, in patients with severe renal dysfunction, warfarin is suggested more so than LMWH. LMWH can be associated with HIT and has a higher likelihood for thrombocytopenia than warfarin",
+   "e": "Correct: C. Warfarin has teratogenic potential. LMWH is not an oral agent. Both warfarin and LMWH can be utilized in renal failure. Although, in patients with severe renal dysfunction, warfarin is suggested more so than LMWH. LMWH can be associated with HIT and has a higher likelihood for thrombocytopenia than warfarin\nA: LMWH is given SC, not by mouth. Right for: warfarin and the DOACs, which are oral.\nB: LMWH can cause HIT, so its thrombocytopenia risk is higher than warfarin's. Right for: warfarin over LMWH.\nD: LMWH is renally cleared and builds up in renal failure. Right for: warfarin, preferred in severe renal failure, or unfractionated heparin.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -115,7 +115,7 @@
     "D-Dimer"
    ],
    "a": 1,
-   "e": "Correct: B. INR is the appropriate answer",
+   "e": "Correct: B. INR is the appropriate answer\nA: The aPTT monitors heparin, not warfarin. Right for: unfractionated heparin (60 to 80 seconds) or IV direct thrombin inhibitors.\nC: Fibrinogen level checks clotting protein stores. Right for: DIC or massive bleeding, giving cryoprecipitate if under 1.0 g/L.\nD: D-dimer does not measure drug effect. Right for: ruling out VTE when it is negative.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -129,7 +129,7 @@
     "Hirudin"
    ],
    "a": 0,
-   "e": "Correct: A. Warfarin inhibits the vitamin K-dependent synthesis of biologically active forms of the clotting factors II, VII, IX and X, as well as the regulatory factors protein C, protein S.\nLMWH exerts its anticoagulation properties via antithrombin III\nHirudin is the most potent natural inhibitor of thrombin",
+   "e": "Correct: A. Warfarin inhibits the vitamin K-dependent synthesis of biologically active forms of the clotting factors II, VII, IX and X, as well as the regulatory factors protein C, protein S.\nB: Warfarin blocks vitamin K reductase, lowering II, VII, IX and X plus proteins C and S. Right for: a drug monitored by INR, reversed by vitamin K and PCC.\nC: LMWH works through antithrombin and blocks both Xa and IIa. Right for: an indirect anticoagulant given SC, preferred in cancer and pregnancy.\nD: Hirudin inhibits thrombin. Right for: a direct thrombin inhibitor (lepirudin, desirudin, bivalirudin).\nLMWH exerts its anticoagulation properties via antithrombin III\nHirudin is the most potent natural inhibitor of thrombin",
    "explainedBy": "elentra",
    "l": []
   },
@@ -143,7 +143,7 @@
     "Acquired factor X inhibitor"
    ],
    "a": 1,
-   "e": "Correct: B. Heparin should affect the PTT more so than INR.\nFXIII deficiency should not affect the INR or PTT\nAcquired FX inhibitor will cause prolongation of both INR and PTT\nEarly forms of Vit K deficiency often leads to prolongation of the INR first due to the shorter half life of FVII. In prolonged severe Vit K deficiency, both the INR and PTT can be affected",
+   "e": "Correct: B. Heparin should affect the PTT more so than INR.\nA: Heparin prolongs the PTT more than the INR, and he takes no drugs. Right for: an isolated long aPTT in a patient on heparin.\nC: Factor XIII deficiency leaves the INR and PTT normal. Right for: bleeding with normal INR and PTT, such as umbilical stump bleeding.\nD: An acquired factor X inhibitor prolongs both INR and PTT. Right for: a long INR and aPTT that fail to correct on mixing.\nFXIII deficiency should not affect the INR or PTT\nAcquired FX inhibitor will cause prolongation of both INR and PTT\nEarly forms of Vit K deficiency often leads to prolongation of the INR first due to the shorter half life of FVII. In prolonged severe Vit K deficiency, both the INR and PTT can be affected",
    "explainedBy": "elentra",
    "l": []
   }

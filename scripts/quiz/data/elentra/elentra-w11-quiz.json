@@ -17,7 +17,7 @@
     "t(8;21)"
    ],
    "a": 2,
-   "e": "Correct: C. DIC with myeloblasts full of Auer rods suggests acute promyelocytic leukemia. APL is confirmed by t(15;17), the PML/RARα fusion (Nicole's Notes, Acute Promyelocytic Leukemia). t(9;22) is the Philadelphia chromosome of CML.",
+   "e": "Correct: C. DIC with myeloblasts full of Auer rods suggests acute promyelocytic leukemia. APL is confirmed by t(15;17), the PML/RARα fusion (Nicole's Notes, Acute Promyelocytic Leukemia). t(9;22) is the Philadelphia chromosome of CML.\nA: t(9;22) is the Philadelphia chromosome. Right for: CML and a subset of ALL.\nB: t(11;14) overexpresses cyclin D1. Right for: mantle cell lymphoma.\nD: t(8;21) is not in the notes. Right for: another AML subtype. (Outside the notes.)",
    "explainedBy": "nexus",
    "l": []
   },
@@ -31,7 +31,7 @@
     "Coagulation parameters"
    ],
    "a": 0,
-   "e": "Correct: A. The CBC and standard screening coagulation parameters are completed from peripheral blood. Immunohistochemical staining are completed from soft tissues such as lymph nodes or the bone marrow biopsy. Flow cytometry from the bone marrow aspirate is an integral component of the BM evaluation.",
+   "e": "Correct: A. The CBC and standard screening coagulation parameters are completed from peripheral blood. Immunohistochemical staining are completed from soft tissues such as lymph nodes or the bone marrow biopsy. Flow cytometry from the bone marrow aspirate is an integral component of the BM evaluation.\nB: A CBC is done on peripheral blood. Right for: the first test of the blood counts.\nC: Immunohistochemical stains are done on solid tissue, such as a node or the marrow core biopsy. Right for: the marrow core or a lymph node biopsy.\nD: Coagulation tests are done on peripheral blood. Right for: checking for DIC in acute leukemia.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -45,7 +45,7 @@
     "Tibia"
    ],
    "a": 0,
-   "e": "Correct: A. PSIS under sedation would be most appropriate. In patients younger than 18 months, potentially the tibia may be utilized. Sternal aspirate is possible however, reserved in patients that is unable to complete biopsy via PSIS only. This is in part due to the inability to complete a biopsy of the sternum but also the increased risk for complications due to the proximity of surrounding vasculature and heart.",
+   "e": "Correct: A. PSIS under sedation would be most appropriate. In patients younger than 18 months, potentially the tibia may be utilized. Sternal aspirate is possible however, reserved in patients that is unable to complete biopsy via PSIS only. This is in part due to the inability to complete a biopsy of the sternum but also the increased risk for complications due to the proximity of surrounding vasculature and heart.\nB: The fibula is not a marrow sampling site. Right for: no case.\nC: The sternum allows an aspirate only, in special cases, and sits close to the heart. Right for: an aspirate when the PSIS cannot be used. Never a core biopsy.\nD: The tibia is used only in infants. Right for: a marrow sample in a child under about 18 months.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -59,7 +59,7 @@
     "Monocytes"
    ],
    "a": 0,
-   "e": "Correct: A. Blasts are not usually seen in the peripheral blood. Unexplained blasts in the peripheral blood requires further work up to rule out an underlying bone marrow process.",
+   "e": "Correct: A. Blasts are not usually seen in the peripheral blood. Unexplained blasts in the peripheral blood requires further work up to rule out an underlying bone marrow process.\nB: Lymphocytes circulate normally in the blood. Right for: a cell seen in both marrow and blood.\nC: Reticulocytes are released into the blood normally. Right for: a cell that rises in the blood with hemolysis or blood loss.\nD: Monocytes circulate normally in the blood. Right for: a cell seen in both marrow and blood.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -73,7 +73,7 @@
     "Microangiopathic hemolytic anemia"
    ],
    "a": 2,
-   "e": "Correct: C. Tear drops are seen. Tear drop cells are found primarily in diseases with bone marrow fibrosis, such as: primary myelofibrosis, myelodysplastic syndromes during the late course of the disease, rare form of acute leukemias and myelophthisis caused by metastatic cancers.",
+   "e": "Correct: C. Tear drops are seen. Tear drop cells are found primarily in diseases with bone marrow fibrosis, such as: primary myelofibrosis, myelodysplastic syndromes during the late course of the disease, rare form of acute leukemias and myelophthisis caused by metastatic cancers.\nA: Alcohol gives target cells and macrocytes, not teardrops. Right for: macrocytosis with target cells.\nB: Iron deficiency gives small pale cells and elliptocytes. Right for: a microcytic anemia with high RDW and low ferritin.\nD: MAHA gives schistocytes, not teardrops. Right for: red cell fragments in DIC, TTP or HUS.",
    "explainedBy": "elentra",
    "l": [],
    "img": [
@@ -90,7 +90,7 @@
     "Marrow cellularity showing that there is an increase in the same type of B-lymphocytes"
    ],
    "a": 2,
-   "e": "Correct: C. Flow cytometry is the ideal test for quick and accurate assessment of clonality for most malignant B cell disorders. Clinical history is concerning for a malignant process especially with constitutional B symptoms. Therefore, further work up is necessary including staging CTs, biopsy for histologic evaluation including lab investigations. Reassurance and watchful waiting is inappropriate here as reactive nodes are not often associated with constitutional B symptoms. Also, other features concerning for malignant adenopathy includes: immobile node, non tender node including involvement by multiple nodal regions as well as bilateral involvement",
+   "e": "Correct: C. Flow cytometry is the ideal test for quick and accurate assessment of clonality for most malignant B cell disorders. Clinical history is concerning for a malignant process especially with constitutional B symptoms. Therefore, further work up is necessary including staging CTs, biopsy for histologic evaluation including lab investigations. Reassurance and watchful waiting is inappropriate here as reactive nodes are not often associated with constitutional B symptoms. Also, other features concerning for malignant adenopathy includes: immobile node, non tender node including involvement by multiple nodal regions as well as bilateral involvement\nA: Morphology alone cannot show clonality. Right for: no case. It shows the cells look mature, not that they are one clone.\nB: A normal karyotype does not show clonality. Right for: a normal male karyotype, 46,XY.\nD: An increase in cells does not prove they are one clone. Right for: no case. Reactive cells can increase too.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -104,7 +104,7 @@
     "Philadelphia chromosome"
    ],
    "a": 1,
-   "e": "Correct: B. The JAK2 V617F mutation is the most common mutation seen in ET, followed by CALR and MPL. TET2 is associated with other myeloid neoplasms.\nPh chromosome has to be negative before the diagnosis of ET\nDIC is not a common phenomenon for ET\nET is associated with both bleeding and clotting. Clotting is a common feature shared in the MPNs. The bleeding due to excessive increase in platelets which consumes VWF and the development of acquired von Willebrand disease is less common.",
+   "e": "Correct: B. The JAK2 V617F mutation is the most common mutation seen in ET, followed by CALR and MPL. TET2 is associated with other myeloid neoplasms.\nA: TET2 is linked to other myeloid neoplasms (Elentra's rationale). Right for: no MPN in the notes. ET is JAK2, CALR or MPL.\nC: DIC is not common in ET. Right for: APL, sepsis or obstetric complications.\nD: The Philadelphia chromosome must be absent to diagnose ET. Right for: CML.\nPh chromosome has to be negative before the diagnosis of ET\nDIC is not a common phenomenon for ET\nET is associated with both bleeding and clotting. Clotting is a common feature shared in the MPNs. The bleeding due to excessive increase in platelets which consumes VWF and the development of acquired von Willebrand disease is less common.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -118,7 +118,7 @@
     "Produces an abnormal JAK2 kinase"
    ],
    "a": 2,
-   "e": "Correct: C. The Philadelphia chromosome is a specific genetic abnormality in chromosome 22 of leukemia cancer cells (particularly CML and a subset of ALL). This chromosome is defective and unusually short because of reciprocal translocation, t(9;22)(q34;q11), of genetic material between chromosome 9 and chromosome 22, and contains a fusion gene called BCR-ABL1. This gene is the ABL1 gene of chromosome 9 juxtaposed onto the breakpoint cluster region BCR gene of chromosome 22, coding for a hybrid protein: a tyrosine kinase signalling protein that is \"always on\", causing the cell to divide uncontrollably by interrupting the stability of the genome and impairing various signaling pathways governing the cell cycle.",
+   "e": "Correct: C. The Philadelphia chromosome is a specific genetic abnormality in chromosome 22 of leukemia cancer cells (particularly CML and a subset of ALL). This chromosome is defective and unusually short because of reciprocal translocation, t(9;22)(q34;q11), of genetic material between chromosome 9 and chromosome 22, and contains a fusion gene called BCR-ABL1. This gene is the ABL1 gene of chromosome 9 juxtaposed onto the breakpoint cluster region BCR gene of chromosome 22, coding for a hybrid protein: a tyrosine kinase signalling protein that is \"always on\", causing the cell to divide uncontrollably by interrupting the stability of the genome and impairing various signaling pathways governing the cell cycle.\nA: The Philadelphia chromosome is also found in a subset of ALL (Elentra's rationale). Right for: no case. It is not limited to CML.\nB: It is not diagnostic of PV. Right for: PV is diagnosed with a JAK2 mutation and high Hb.\nD: It makes BCR-ABL, an always-on tyrosine kinase, not JAK2. Right for: JAK2V617F, the PV, ET and PMF mutation.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -132,7 +132,7 @@
     "Rituximab"
    ],
    "a": 1,
-   "e": "Correct: B. Due to his age, he should be started on hydroxyurea. Imatinib is used in CML. Rituximab has no role in the treatment of the MPNs, it is used in B-cell lymphomas. Watchful waiting is not appropriate as we may risk arterial or venous thrombotic events. Phlebotomy would also be correct to perform in conjunction with starting Hydroxyurea.",
+   "e": "Correct: B. Due to his age, he should be started on hydroxyurea. Imatinib is used in CML. Rituximab has no role in the treatment of the MPNs, it is used in B-cell lymphomas. Watchful waiting is not appropriate as we may risk arterial or venous thrombotic events. Phlebotomy would also be correct to perform in conjunction with starting Hydroxyurea.\nA: Imatinib is used in CML. Right for: chronic phase CML.\nC: Watching risks arterial or venous clots, and his age makes him high risk. Right for: no PV patient. Low risk PV still gets phlebotomy and aspirin.\nD: Rituximab has no role in MPNs. Right for: B cell lymphomas and CLL.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -146,7 +146,7 @@
     "Dyskeratosis congenita"
    ],
    "a": 0,
-   "e": "Correct: A. MDS and ALL can cause pancytopenia. However, MDS tends to occur in the adult population as opposed to children. PV is a proliferative disorder and does not present with pancytopenia unless the disease has transformed to myelofibrosis. Dyskeratosis congenita may lead to bone marrow failure however, once again, this should occur earlier in life instead of the elderly. Hence, MDS is the most appropriate answer",
+   "e": "Correct: A. MDS and ALL can cause pancytopenia. However, MDS tends to occur in the adult population as opposed to children. PV is a proliferative disorder and does not present with pancytopenia unless the disease has transformed to myelofibrosis. Dyskeratosis congenita may lead to bone marrow failure however, once again, this should occur earlier in life instead of the elderly. Hence, MDS is the most appropriate answer\nB: PV raises counts and does not cause pancytopenia unless it turns into myelofibrosis. Right for: erythrocytosis in an older adult.\nC: ALL is mainly a childhood leukemia. Right for: pancytopenia with blasts in a child.\nD: Dyskeratosis congenita shows up early in life. Right for: a child with marrow failure, nail dystrophy and oral leukoplakia.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -161,7 +161,7 @@
     "Acute myeloid leukemia"
    ],
    "a": 0,
-   "e": "Correct: A. The CBC+D is in keeping with a significant leukocytosis with a left shift and increase in the myeloid fraction including an eosinophilia and basophilia. There are a few blast cells, however the overwhelming majority are mature myeloid cells. It would be unlikely to a see reactive leukocytosis to this degree and with peripheral blast cells.",
+   "e": "Correct: A. The CBC+D is in keeping with a significant leukocytosis with a left shift and increase in the myeloid fraction including an eosinophilia and basophilia. There are a few blast cells, however the overwhelming majority are mature myeloid cells. It would be unlikely to a see reactive leukocytosis to this degree and with peripheral blast cells.\nB: CLL raises lymphocytes, and hers are normal. Right for: an older adult with lymphocytosis and smudge cells.\nC: A reactive leukocytosis rarely reaches 260 with basophilia and blasts (Elentra's rationale). Right for: neutrophilia with toxic granulation, Döhle bodies and no blasts.\nD: APL shows promyelocytes with many Auer rods and DIC, and the WBC is usually low. Right for: a young adult with DIC and t(15;17).\nE: AML has mostly blasts, while her cells are mostly mature. Right for: pancytopenia or leukocytosis made up of myeloblasts.",
    "explainedBy": "elentra",
    "l": []
   }

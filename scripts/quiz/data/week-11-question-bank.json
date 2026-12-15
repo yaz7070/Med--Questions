@@ -12,7 +12,7 @@
     "Curative splenectomy, CNS prophylaxis in AML"
    ],
    "a": 2,
-   "e": "Correct: C. Surgery is used for diagnosis only, such as resecting a lymph node. Radiotherapy can be curative in limited stage lymphoma and gives CNS prophylaxis in ALL.\nA: This swaps the two roles.\nB: Surgery is for diagnosis only, and the notes do not list radiation for AML palliation.\nD: The notes do not list curative surgery, and CNS prophylaxis is listed for ALL.\nRed herring: The friend's curative splenectomy tempts a curative role for surgery. In hematological malignancy, surgery is for diagnosis only, such as removing a node. Radiotherapy can cure limited-stage lymphoma.\nTakeaway: In blood cancers, surgery mostly diagnoses. Radiation can cure limited disease.",
+   "e": "Correct: C. Surgery is used for diagnosis only, such as resecting a lymph node. Radiotherapy can be curative in limited stage lymphoma and gives CNS prophylaxis in ALL.\nA: This swaps the two roles. Right for: no case.\nB: Surgery is for diagnosis only, and the notes do not list radiation for AML palliation. Right for: no case. CNS prophylaxis in ALL is a radiotherapy role.\nD: The notes do not list curative surgery, and CNS prophylaxis is listed for ALL. Right for: no case.\nRed herring: The friend's curative splenectomy tempts a curative role for surgery. In hematological malignancy, surgery is for diagnosis only, such as removing a node. Radiotherapy can cure limited-stage lymphoma.\nTakeaway: In blood cancers, surgery mostly diagnoses. Radiation can cure limited disease.",
    "l": [
     "W11 8.1",
     "W11 8.2"
@@ -59,7 +59,7 @@
     "All of the above"
    ],
    "a": 0,
-   "e": "Correct: A. The notes list myelosuppression, alopecia and mucositis as common to all classic chemotherapies.\nB: Atrial fibrillation is an ibrutinib toxicity, and myelosuppression is missing.\nC: Atrial fibrillation is an ibrutinib toxicity, and mucositis is missing.\nD: Atrial fibrillation does not belong in the list.\nRed herring: The neighbour's atrial fibrillation came from ibrutinib, a targeted drug, not classic chemotherapy.\nTakeaway: Classic chemotherapy hits fast-dividing cells: marrow, hair, mucosa.",
+   "e": "Correct: A. The notes list myelosuppression, alopecia and mucositis as common to all classic chemotherapies.\nB: Atrial fibrillation is an ibrutinib toxicity, and myelosuppression is missing. Right for: no case.\nC: Atrial fibrillation is an ibrutinib toxicity, and mucositis is missing. Right for: no case.\nD: Atrial fibrillation does not belong in the list. Right for: no case.\nRed herring: The neighbour's atrial fibrillation came from ibrutinib, a targeted drug, not classic chemotherapy.\nTakeaway: Classic chemotherapy hits fast-dividing cells: marrow, hair, mucosa.",
    "l": [
     "W11 7.7"
    ]
@@ -74,7 +74,7 @@
     "PP usually gives a lower effect estimate than ITT"
    ],
    "a": 1,
-   "e": "Correct: B. ITT analyzes patients by assigned group, including those who stop treatment. It almost always gives a more conservative estimate and reflects real-world use.\nA: Completers only is the definition of PP.\nC: Analyzing everyone randomized is ITT, not PP.\nD: PP usually yields a higher estimate, because patients doing poorly tend to drop out.\nRed herring: The large effect in the company's analysis tempts you to trust it. Including only finishers is per-protocol and tends to inflate the effect. ITT keeps everyone randomized and gives a more conservative estimate.\nTakeaway: ITT is conservative and real world. PP inflates the effect.",
+   "e": "Correct: B. ITT analyzes patients by assigned group, including those who stop treatment. It almost always gives a more conservative estimate and reflects real-world use.\nA: Completers only is per-protocol. Right for: the definition of a PP analysis.\nC: Analyzing everyone randomized is ITT, not PP. Right for: the definition of an ITT analysis.\nD: PP usually gives a higher estimate, because patients doing poorly drop out. Right for: no case. It reverses the usual direction.\nRed herring: The large effect in the company's analysis tempts you to trust it. Including only finishers is per-protocol and tends to inflate the effect. ITT keeps everyone randomized and gives a more conservative estimate.\nTakeaway: ITT is conservative and real world. PP inflates the effect.",
    "l": [
     "W11 11.1"
    ]
@@ -105,7 +105,7 @@
     "Phlebotomy, phlebotomy alone for both"
    ],
    "a": 0,
-   "e": "Correct: A. Low-risk PV is treated with phlebotomy. High risk means age 60 or older, or prior thrombosis, and adds cytoreduction with hydroxyurea with or without phlebotomy. Patient 2 is high risk because of the prior DVT.\nB: Ruxolitinib and transplant are listed for primary myelofibrosis.\nC: This reverses the risk groups.\nD: Patient 2's prior thrombosis makes him high risk, which adds hydroxyurea.\nRed herring: Patient 1's smoking and cholesterol tempt you to call him high risk, and Patient 2's DVT had a trigger. High risk in PV means age 60 or older, or any prior thrombosis. Only Patient 2 is high risk.\nTakeaway: High-risk PV: age 60 or older, or any prior thrombosis.",
+   "e": "Correct: A. Low-risk PV is treated with phlebotomy. High risk means age 60 or older, or prior thrombosis, and adds cytoreduction with hydroxyurea with or without phlebotomy. Patient 2 is high risk because of the prior DVT.\nB: Ruxolitinib and transplant are listed for primary myelofibrosis. Right for: PMF symptom control (ruxolitinib) and cure (transplant).\nC: This reverses the risk groups. Right for: no case.\nD: Patient 2's prior thrombosis makes him high risk, which adds hydroxyurea. Right for: two low-risk PV patients under 60 with no clots.\nRed herring: Patient 1's smoking and cholesterol tempt you to call him high risk, and Patient 2's DVT had a trigger. High risk in PV means age 60 or older, or any prior thrombosis. Only Patient 2 is high risk.\nTakeaway: High-risk PV: age 60 or older, or any prior thrombosis.",
    "l": [
     "W11 6.3"
    ]
@@ -120,7 +120,7 @@
     "FSC reflects cell size and SSC reflects granularity"
    ],
    "a": 3,
-   "e": "Correct: D. In flow cytometry, forward scatter (FSC) measures size and side scatter (SSC) measures complexity or granularity.\nA: Samples should be fresh (under 24 hours) and in liquid or disaggregated suspension.\nB: Chromosome changes are studied by cytogenetics.\nC: This reverses the two measures.\nRed herring: Cytogenetics, not flow, looks at chromosomes, and the core is the fixed sample. On flow, forward scatter measures size and side scatter measures granularity.\nTakeaway: FSC is size, SSC is granularity. Immunophenotype is the pattern of antigens.",
+   "e": "Correct: D. In flow cytometry, forward scatter (FSC) measures size and side scatter (SSC) measures complexity or granularity.\nA: Flow samples must be fresh (under 24 hours) and in liquid or suspension. Right for: the marrow core, which is fixed for histology.\nB: Chromosome changes are studied by cytogenetics. Right for: karyotyping and FISH.\nC: This reverses the two measures. Right for: no case. FSC is size and SSC is granularity.\nRed herring: Cytogenetics, not flow, looks at chromosomes, and the core is the fixed sample. On flow, forward scatter measures size and side scatter measures granularity.\nTakeaway: FSC is size, SSC is granularity. Immunophenotype is the pattern of antigens.",
    "l": [
     "W11 9.3"
    ]
@@ -135,7 +135,7 @@
     "Monitor without treatment for now"
    ],
    "a": 3,
-   "e": "Correct: D. Rai stage 0 is low risk. The notes say do NOT treat low risk or asymptomatic CLL.\nA: Transplant is not a first step in asymptomatic, low-risk CLL.\nB: Imatinib is a tyrosine kinase inhibitor for CML.\nC: Chlorambucil is a CLL chemotherapy option once treatment is needed, not for stage 0 without symptoms.\nRed herring: His daughter's urgency tempts active treatment. Low-risk, asymptomatic CLL is not treated.\nTakeaway: CLL is incurable. Low-risk, asymptomatic CLL is watched, not treated.",
+   "e": "Correct: D. Rai stage 0 is low risk. The notes say do NOT treat low risk or asymptomatic CLL.\nA: Transplant is not a first step in low-risk CLL. Right for: high-risk acute leukemia, or CML as a possible cure.\nB: Imatinib is a tyrosine kinase inhibitor for CML. Right for: chronic phase CML.\nC: Chlorambucil is a CLL chemotherapy once treatment is needed. Right for: symptomatic or higher-risk CLL in a frail patient.\nRed herring: His daughter's urgency tempts active treatment. Low-risk, asymptomatic CLL is not treated.\nTakeaway: CLL is incurable. Low-risk, asymptomatic CLL is watched, not treated.",
    "l": [
     "W11 3.3"
    ]
@@ -150,7 +150,7 @@
     "Ruxolitinib, a JAK2 inhibitor"
    ],
    "a": 0,
-   "e": "Correct: A. The notes list allogeneic stem cell transplantation as the curative option for PMF.\nB: Hydroxyurea is a conventional option for symptoms and quality of life.\nC: Transfusions are supportive, not curative.\nD: Ruxolitinib, a JAK inhibitor, is the newer option for symptom control.\nRed herring: Ruxolitinib improved his symptoms and spleen, which tempts you to call it curative. It controls the disease. Allogeneic stem cell transplant is the curative option.\nTakeaway: PMF: transplant to cure, everything else to control symptoms.",
+   "e": "Correct: A. The notes list allogeneic stem cell transplantation as the curative option for PMF.\nB: Hydroxyurea and steroids control symptoms and quality of life. Right for: conventional PMF care.\nC: Transfusions are supportive, not curative. Right for: PMF anemia and low platelets.\nD: Ruxolitinib controls symptoms and shrinks the spleen but does not cure. Right for: the newer symptom-control option in PMF.\nRed herring: Ruxolitinib improved his symptoms and spleen, which tempts you to call it curative. It controls the disease. Allogeneic stem cell transplant is the curative option.\nTakeaway: PMF: transplant to cure, everything else to control symptoms.",
    "l": [
     "W11 8.7"
    ]
@@ -182,7 +182,7 @@
     "Binds PD1 or PDL1 to release the immune brake"
    ],
    "a": 2,
-   "e": "Correct: C. Chlorambucil is an alkylating agent. Alkylating agents crosslink guanine, causing cell arrest and apoptosis.\nA: This is the antimetabolite mechanism, such as methotrexate.\nB: CD20 targeting describes rituximab, a monoclonal antibody.\nD: This is the immune checkpoint inhibitor mechanism.\nRed herring: Rituximab, given at the same time, targets CD20, which tempts you to choose it. Chlorambucil is an alkylating agent that crosslinks guanine.\nTakeaway: Alkylators (cyclophosphamide, chlorambucil, cisplatin, carboplatin) crosslink guanine.",
+   "e": "Correct: C. Chlorambucil is an alkylating agent. Alkylating agents crosslink guanine, causing cell arrest and apoptosis.\nA: Interfering with nucleic acid metabolism is the antimetabolite mechanism. Right for: antimetabolites such as methotrexate.\nB: CD20 targeting is a monoclonal antibody mechanism. Right for: rituximab.\nD: PD1 or PDL1 binding releases the immune brake. Right for: immune checkpoint inhibitors.\nRed herring: Rituximab, given at the same time, targets CD20, which tempts you to choose it. Chlorambucil is an alkylating agent that crosslinks guanine.\nTakeaway: Alkylators (cyclophosphamide, chlorambucil, cisplatin, carboplatin) crosslink guanine.",
    "l": [
     "W11 7.5",
     "W11 7.6"
@@ -199,7 +199,7 @@
     "Secondary erythrocytosis"
    ],
    "a": 4,
-   "e": "Correct: E. An isolated high Hb with a high EPO, negative JAK2 and a clear hypoxic cause in COPD and smoking fits secondary erythrocytosis. Treat the underlying cause.\nA: CML gives a very high WBC with basophilia.\nB: ET mainly raises platelets.\nC: A tumour is possible with a high EPO, but his lung disease already explains it.\nD: PV has a low EPO, usually a JAK2 mutation, and often a high WBC and platelets.\nRed herring: His brother's PV and the gout attack tempt PV, but his JAK2 is negative and EPO is high. A clear hypoxic cause with an isolated high Hb means secondary erythrocytosis.\nTakeaway: Primary means low EPO. Secondary means normal or high EPO.",
+   "e": "Correct: E. An isolated high Hb with a high EPO, negative JAK2 and a clear hypoxic cause in COPD and smoking fits secondary erythrocytosis. Treat the underlying cause.\nA: CML gives a very high WBC with basophilia. Right for: a leukocytosis with basophils and the Philadelphia chromosome.\nB: ET mainly raises platelets, and his are normal. Right for: platelets of 450 or more with a JAK2, CALR or MPL mutation.\nC: A tumour can raise EPO, but his lung disease already explains it. Right for: a high EPO with no hypoxic cause and a renal mass (RCC).\nD: PV has a low EPO and usually a JAK2 mutation. Right for: erythrocytosis with low EPO, JAK2 positive, often with high WBC and platelets.\nRed herring: His brother's PV and the gout attack tempt PV, but his JAK2 is negative and EPO is high. A clear hypoxic cause with an isolated high Hb means secondary erythrocytosis.\nTakeaway: Primary means low EPO. Secondary means normal or high EPO.",
    "l": [
     "W11 5.2",
     "W11 5.3"
@@ -215,7 +215,7 @@
     "The mutant receptor needs more EPO than normal"
    ],
    "a": 0,
-   "e": "Correct: A. JAK2V617F is an acquired somatic mutation in the negative regulatory JH2 pseudokinase domain. The receptor is always phosphorylated and on, so it signals the STAT, PI3K and RAS-MAPK pathways without EPO.\nB: Tumour EPO production is a secondary cause with normal or high EPO.\nC: EPOR mutations are a rare congenital primary cause, while JAK2V617F is acquired.\nD: This reverses the effect. The mutant does not require EPO at all.\nRed herring: A hidden EPO-secreting tumour would raise EPO, not lower it. The mutant receptor signals on its own, without EPO.\nTakeaway: JAK2V617F: valine to phenylalanine, acquired, constitutively on.",
+   "e": "Correct: A. JAK2V617F is an acquired somatic mutation in the negative regulatory JH2 pseudokinase domain. The receptor is always phosphorylated and on, so it signals the STAT, PI3K and RAS-MAPK pathways without EPO.\nB: Tumour EPO raises EPO, but hers is low. Right for: secondary erythrocytosis from an EPO-secreting tumour (RCC, HCC).\nC: EPOR mutations are a rare congenital cause, while JAK2V617F is acquired. Right for: congenital primary erythrocytosis (ECYT1).\nD: This reverses the effect. The mutant does not need EPO at all. Right for: no case.\nRed herring: A hidden EPO-secreting tumour would raise EPO, not lower it. The mutant receptor signals on its own, without EPO.\nTakeaway: JAK2V617F: valine to phenylalanine, acquired, constitutively on.",
    "l": [
     "W11 6.1"
    ]
@@ -245,7 +245,7 @@
     "ATRA, bortezomib, ibrutinib"
    ],
    "a": 1,
-   "e": "Correct: B. The notes list bortezomib (proteasome inhibitor) for MM, all-trans retinoic acid (ATRA) for APL, and ibrutinib (Bruton kinase inhibitor) for CLL.\nA: Ibrutinib is for CLL, and bortezomib is for MM.\nC: Imatinib treats CML, and ATRA is not a CLL drug.\nD: ATRA treats APL, not myeloma.\nRed herring: Imatinib is a famous targeted drug, which tempts you to place it, but it is for CML. Bortezomib is for myeloma, ATRA for APL and ibrutinib for CLL.\nTakeaway: Targeted therapy pairs: CML imatinib, APL ATRA, CLL ibrutinib, MM bortezomib.",
+   "e": "Correct: B. The notes list bortezomib (proteasome inhibitor) for MM, all-trans retinoic acid (ATRA) for APL, and ibrutinib (Bruton kinase inhibitor) for CLL.\nA: Ibrutinib is for CLL and bortezomib for myeloma. Right for: no case. It swaps Patients 1 and 3.\nC: Imatinib treats CML, and ATRA is not a CLL drug. Right for: no case.\nD: ATRA treats APL, not myeloma. Right for: no case.\nRed herring: Imatinib is a famous targeted drug, which tempts you to place it, but it is for CML. Bortezomib is for myeloma, ATRA for APL and ibrutinib for CLL.\nTakeaway: Targeted therapy pairs: CML imatinib, APL ATRA, CLL ibrutinib, MM bortezomib.",
    "l": [
     "W11 8.5",
     "W11 4.4"
@@ -261,7 +261,7 @@
     "A tyrosine kinase inhibitor (imatinib)"
    ],
    "a": 3,
-   "e": "Correct: D. The notes list tyrosine kinase inhibitors (imatinib, nilotinib, dasatinib) as the chronic treatment for CML, with prophylactic allopurinol.\nA: Chlorambucil and fludarabine are CLL chemotherapies.\nB: ATRA treats APL.\nC: 7+3 is AML induction.\nRed herring: His cousin's 7+3 is AML induction. CML in chronic phase is treated with a daily tyrosine kinase inhibitor.\nTakeaway: CML: a TKI for the long term, transplant as a possible cure.",
+   "e": "Correct: D. The notes list tyrosine kinase inhibitors (imatinib, nilotinib, dasatinib) as the chronic treatment for CML, with prophylactic allopurinol.\nA: Chlorambucil and fludarabine are CLL chemotherapies. Right for: CLL that needs treatment.\nB: ATRA treats APL. Right for: acute promyelocytic leukemia with t(15;17).\nC: 7+3 is AML induction. Right for: newly diagnosed AML.\nRed herring: His cousin's 7+3 is AML induction. CML in chronic phase is treated with a daily tyrosine kinase inhibitor.\nTakeaway: CML: a TKI for the long term, transplant as a possible cure.",
    "l": [
     "W11 3.3",
     "W11 8.4"
@@ -311,7 +311,7 @@
     "All of the above"
    ],
    "a": 0,
-   "e": "Correct: A. The notes list IV fluids, leukapheresis and cytoreduction for leukostasis.\nB: Rasburicase belongs to tumour lysis syndrome, and IV fluids are missing.\nC: Rasburicase belongs to tumour lysis syndrome, and leukapheresis is missing.\nD: Rasburicase is not part of the leukostasis plan.\nRed herring: Rasburicase treats tumour lysis syndrome, which the resident has just seen. It is not listed for leukostasis.\nTakeaway: Leukostasis: fluids, leukapheresis, cytoreduction. TLS: hydration, rasburicase, allopurinol, dialysis.",
+   "e": "Correct: A. The notes list IV fluids, leukapheresis and cytoreduction for leukostasis.\nB: Rasburicase belongs to tumour lysis syndrome, and IV fluids are missing. Right for: no case.\nC: Rasburicase belongs to tumour lysis syndrome, and leukapheresis is missing. Right for: no case.\nD: Rasburicase is not part of the leukostasis plan. Right for: no case.\nRed herring: Rasburicase treats tumour lysis syndrome, which the resident has just seen. It is not listed for leukostasis.\nTakeaway: Leukostasis: fluids, leukapheresis, cytoreduction. TLS: hydration, rasburicase, allopurinol, dialysis.",
    "l": [
     "W11 3.5"
    ]
@@ -360,7 +360,7 @@
     "38.0°C, sustained for over 1 hour"
    ],
    "a": 3,
-   "e": "Correct: D. Febrile neutropenia is a single oral temperature above 38.3°C, or 38.0°C or higher sustained over 1 hour.\nA: A single reading of 38.1°C is below the 38.3°C single-reading cutoff.\nB: 37.9°C never reaches 38.0°C, however long it lasts.\nC: A single 38.2°C reading is still below 38.3°C.\nRed herring: Several readings sit just above 38°C, which tempts you to pick them. Febrile neutropenia is a single oral reading above 38.3°C, or 38.0°C or higher sustained over 1 hour.\nTakeaway: Two ways in: one reading above 38.3°C, or 38.0°C or more for over an hour.",
+   "e": "Correct: D. Febrile neutropenia is a single oral temperature above 38.3°C, or 38.0°C or higher sustained over 1 hour.\nA: A single reading of 38.1°C is under the 38.3°C single-reading cutoff. Right for: a fever to recheck, not yet febrile neutropenia.\nB: 37.9°C never reaches 38.0°C, however long it lasts. Right for: no case.\nC: A single 38.2°C reading is still under 38.3°C. Right for: a fever to recheck, not yet febrile neutropenia.\nRed herring: Several readings sit just above 38°C, which tempts you to pick them. Febrile neutropenia is a single oral reading above 38.3°C, or 38.0°C or higher sustained over 1 hour.\nTakeaway: Two ways in: one reading above 38.3°C, or 38.0°C or more for over an hour.",
    "l": [
     "W11 2.3"
    ]
@@ -375,7 +375,7 @@
     "Mild neutropenia from an autoimmune cause"
    ],
    "a": 0,
-   "e": "Correct: A. An ANC of 0.5 to 0.99 × 10^9/L is moderate neutropenia. Clozapine is a listed acquired toxin cause.\nB: A new drug and adult onset point to an acquired cause, not a congenital one.\nC: Severe neutropenia is below 0.5 × 10^9/L.\nD: Mild is 1 to 1.5 × 10^9/L, and nothing here suggests autoimmunity.\nRed herring: His sister's autoimmune disease tempts an autoimmune cause. His ANC was normal before clozapine, a listed drug cause, and 0.5 to 0.99 is moderate.\nTakeaway: ANC bands: mild 1 to 1.5, moderate 0.5 to 0.99, severe below 0.5.",
+   "e": "Correct: A. An ANC of 0.5 to 0.99 × 10^9/L is moderate neutropenia. Clozapine is a listed acquired toxin cause.\nB: A new drug and adult onset point to an acquired cause. Right for: constitutional, cyclic or severe congenital neutropenia (Kostmann).\nC: Severe neutropenia is under 0.5. Right for: an ANC below 0.5 from a drug such as chemotherapy.\nD: Mild is 1 to 1.5, and nothing suggests autoimmunity. Right for: an ANC of 1 to 1.5 in SLE, RA or Felty syndrome.\nRed herring: His sister's autoimmune disease tempts an autoimmune cause. His ANC was normal before clozapine, a listed drug cause, and 0.5 to 0.99 is moderate.\nTakeaway: ANC bands: mild 1 to 1.5, moderate 0.5 to 0.99, severe below 0.5.",
    "l": [
     "W11 2.1",
     "W11 2.2"
@@ -391,7 +391,7 @@
     "Monocytic (M4/M5), hypergranular (M3)"
    ],
    "a": 1,
-   "e": "Correct: B. The hypergranular or typical form (M3, 75% of cases) usually has a decreased WBC. The microgranular form (M3v, 25%) has a WBC above 10.\nA: This reverses the two subtypes.\nC: A high WBC with few granules fits M3v.\nD: M4 and M5 are monoblastic and monocytic leukemias, not APL.\nRed herring: A high WBC sounds like the typical leukemia picture, but in APL the typical hypergranular form has a low WBC. The microgranular form has a WBC above 10.\nTakeaway: APL: M3 has a low WBC and many granules. M3v has a high WBC and few granules.",
+   "e": "Correct: B. The hypergranular or typical form (M3, 75% of cases) usually has a decreased WBC. The microgranular form (M3v, 25%) has a WBC above 10.\nA: This reverses the two subtypes. Right for: no case.\nC: A high WBC with few granules fits M3v. Right for: two patients who both have low WBC and many granules.\nD: M4 and M5 are monoblastic and monocytic leukemias, not APL. Right for: AML with monocytic cells, not t(15;17).\nRed herring: A high WBC sounds like the typical leukemia picture, but in APL the typical hypergranular form has a low WBC. The microgranular form has a WBC above 10.\nTakeaway: APL: M3 has a low WBC and many granules. M3v has a high WBC and few granules.",
    "l": [
     "W11 9.5"
    ]
@@ -423,7 +423,7 @@
     "Digital rectal exam"
    ],
    "a": 3,
-   "e": "Correct: D. The notes specify the GI exam in febrile neutropenia is done with no DRE.\nA: Blood and urine cultures are part of the initial investigations.\nB: A chest x-ray is part of the initial investigations.\nC: Skin and indwelling IV catheter sites are part of the focused exam.\nRed herring: Her rectal pain tempts a digital rectal exam to look for an abscess. In febrile neutropenia, the GI exam is done with no DRE.\nTakeaway: Examine mouth, sinuses, lungs, abdomen, GU, skin and lines, but skip the DRE.",
+   "e": "Correct: D. The notes specify the GI exam in febrile neutropenia is done with no DRE.\nA: True. Blood and urine cultures are part of the initial investigations.\nB: True. A chest x-ray is part of the initial investigations.\nC: True. Skin and indwelling IV catheter sites are part of the focused exam.\nRed herring: Her rectal pain tempts a digital rectal exam to look for an abscess. In febrile neutropenia, the GI exam is done with no DRE.\nTakeaway: Examine mouth, sinuses, lungs, abdomen, GU, skin and lines, but skip the DRE.",
    "l": [
     "W11 2.3"
    ]
@@ -438,7 +438,7 @@
     "Drug reaction, chronic infection (TB), hypothyroidism"
    ],
    "a": 1,
-   "e": "Correct: B. Eosinophilia lists drug reaction (penicillin). Basophilia lists hypothyroidism. Monocytosis lists chronic infection (TB).\nA: Parasites cause eosinophilia, but the penicillin history points to a drug reaction, and the other two pairings are wrong.\nC: Hypothyroidism causes basophilia, not eosinophilia.\nD: TB causes monocytosis, and hypothyroidism causes basophilia.\nRed herring: Patient 2's splenomegaly tempts CML as the cause of basophilia. Cold intolerance and fatigue point to the listed benign cause, hypothyroidism.\nTakeaway: Eosinophils: drugs, allergy, parasites. Basophils: hypothyroidism. Monocytes: TB, endocarditis, IBD.",
+   "e": "Correct: B. Eosinophilia lists drug reaction (penicillin). Basophilia lists hypothyroidism. Monocytosis lists chronic infection (TB).\nA: Parasites cause eosinophilia, but penicillin points to a drug reaction, and the other pairings are wrong. Right for: no case.\nC: Hypothyroidism causes basophilia, not eosinophilia. Right for: no case.\nD: TB causes monocytosis, and hypothyroidism causes basophilia. Right for: no case. It swaps Patients 2 and 3.\nRed herring: Patient 2's splenomegaly tempts CML as the cause of basophilia. Cold intolerance and fatigue point to the listed benign cause, hypothyroidism.\nTakeaway: Eosinophils: drugs, allergy, parasites. Basophils: hypothyroidism. Monocytes: TB, endocarditis, IBD.",
    "l": [
     "W11 1.1"
    ]
@@ -453,7 +453,7 @@
     "A tyrosine kinase inhibitor taken indefinitely"
    ],
    "a": 2,
-   "e": "Correct: C. ALL follows the Dana-Farber protocol over 2 to 3 years. Maintenance gives low-dose intermittent chemotherapy over 2 to 3 years to prevent relapse.\nA: Watch and wait applies to low-risk, asymptomatic CLL.\nB: A 4 to 6 month course with 4 to 6 weeks in hospital is the AML timeline.\nD: Chronic tyrosine kinase inhibitor therapy is the CML approach.\nRed herring: His uncle's 5-month course matches AML, which tempts a short timeline. ALL maintenance is low-dose intermittent chemotherapy for 2 to 3 years.\nTakeaway: ALL treatment runs 2 to 3 years: induction, consolidation, then maintenance, plus CNS and testes prophylaxis.",
+   "e": "Correct: C. ALL follows the Dana-Farber protocol over 2 to 3 years. Maintenance gives low-dose intermittent chemotherapy over 2 to 3 years to prevent relapse.\nA: Watch and wait applies to low-risk, asymptomatic CLL. Right for: Rai stage 0 CLL.\nB: A 4 to 6 month course is the AML timeline. Right for: AML, with 4 to 6 weeks in hospital.\nD: A lifelong tyrosine kinase inhibitor is the CML approach. Right for: chronic phase CML.\nRed herring: His uncle's 5-month course matches AML, which tempts a short timeline. ALL maintenance is low-dose intermittent chemotherapy for 2 to 3 years.\nTakeaway: ALL treatment runs 2 to 3 years: induction, consolidation, then maintenance, plus CNS and testes prophylaxis.",
    "l": [
     "W11 4.3"
    ]
@@ -468,7 +468,7 @@
     "A naked monoclonal antibody that targets CD20"
    ],
    "a": 0,
-   "e": "Correct: A. Tisagenlecleucel is a CAR-T cell therapy, listed for ALL and relapsed DLBCL. CAR-T cells are genetically modified T cells from the patient's own blood.\nB: Linking a tumour marker to a cytotoxic T cell describes a bi-specific antibody.\nC: A radioisotope-carrying antibody is a conjugated antibody, such as Zevalin.\nD: A naked CD20 antibody is rituximab.\nRed herring: Her comparison to rituximab tempts a naked monoclonal antibody. Tisagenlecleucel is a CAR-T therapy: modified T cells from her own blood.\nTakeaway: CAR-T: the patient's own T cells, modified to attack the cancer.",
+   "e": "Correct: A. Tisagenlecleucel is a CAR-T cell therapy, listed for ALL and relapsed DLBCL. CAR-T cells are genetically modified T cells from the patient's own blood.\nB: Linking a tumour marker to a T cell describes a bi-specific antibody. Right for: a bi-specific antibody.\nC: A radioisotope-carrying antibody is a conjugated antibody. Right for: Zevalin.\nD: A naked CD20 antibody is rituximab. Right for: rituximab in B cell lymphoma or CLL.\nRed herring: Her comparison to rituximab tempts a naked monoclonal antibody. Tisagenlecleucel is a CAR-T therapy: modified T cells from her own blood.\nTakeaway: CAR-T: the patient's own T cells, modified to attack the cancer.",
    "l": [
     "W11 8.4",
     "W11 8.6"
@@ -484,7 +484,7 @@
     "ARR 5%, RRR 25%, NNT 20"
    ],
    "a": 3,
-   "e": "Correct: D. ARR = 20% minus 15% = 5%. RR = 15 ÷ 20 = 0.75, so RRR = 1 minus 0.75 = 25%. NNT is the number treated to prevent one bad outcome, 1 ÷ 0.05 = 20.\nA: 75% is the relative risk, not the relative risk reduction.\nB: This swaps ARR and RRR.\nC: 15% is the treatment group's risk, not the ARR.\nRed herring: The side effect rate and survival are extra numbers. Use only the relapse rates: ARR 5%, RR 0.75, RRR 25%, NNT 20.\nTakeaway: ARR is a subtraction. RRR = 1 minus RR. NNT = 1 ÷ ARR.",
+   "e": "Correct: D. ARR = 20% minus 15% = 5%. RR = 15 ÷ 20 = 0.75, so RRR = 1 minus 0.75 = 25%. NNT is the number treated to prevent one bad outcome, 1 ÷ 0.05 = 20.\nA: 75% is the relative risk, not the RRR. Right for: no case.\nB: This swaps ARR and RRR. Right for: no case.\nC: 15% is the treatment group's risk, not the ARR. Right for: no case.\nRed herring: The side effect rate and survival are extra numbers. Use only the relapse rates: ARR 5%, RR 0.75, RRR 25%, NNT 20.\nTakeaway: ARR is a subtraction. RRR = 1 minus RR. NNT = 1 ÷ ARR.",
    "l": [
     "W11 11.3"
    ]
@@ -551,7 +551,7 @@
     "All of the above"
    ],
    "a": 2,
-   "e": "Correct: C. Aplastic anemia, myelofibrosis and vitamin deficiencies are listed under decreased production.\nA: Splenomegaly causes sequestration, and aplastic anemia is missing.\nB: Splenomegaly causes pancytopenia by sequestration, not decreased production.\nD: Splenomegaly belongs to sequestration.\nRed herring: A massive spleen does cause pancytopenia, which tempts you to include it, but through sequestration, not decreased production.\nTakeaway: Pancytopenia: decreased production, increased destruction, or sequestration.",
+   "e": "Correct: C. Aplastic anemia, myelofibrosis and vitamin deficiencies are listed under decreased production.\nA: Splenomegaly causes sequestration, and aplastic anemia is missing. Right for: no case.\nB: Splenomegaly causes pancytopenia by sequestration, not decreased production. Right for: no case.\nD: Splenomegaly belongs to sequestration. Right for: no case.\nRed herring: A massive spleen does cause pancytopenia, which tempts you to include it, but through sequestration, not decreased production.\nTakeaway: Pancytopenia: decreased production, increased destruction, or sequestration.",
    "l": [
     "W11 9.1"
    ]

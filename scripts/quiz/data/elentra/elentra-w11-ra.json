@@ -17,7 +17,7 @@
     "Chronic Myeloid Leukemia"
    ],
    "a": 2,
-   "e": "Correct: C. Leukoerythroblastic is seen in cases of marrow infiltration or fibrosis -for example, in metastatic malignancy, myelofibrosis and severe infections. The constellation of Leukoerythroblastic changes on blood film including enlarged spleen and teardrops are most consistent with myelofibrosis",
+   "e": "Correct: C. Leukoerythroblastic is seen in cases of marrow infiltration or fibrosis -for example, in metastatic malignancy, myelofibrosis and severe infections. The constellation of Leukoerythroblastic changes on blood film including enlarged spleen and teardrops are most consistent with myelofibrosis\nA: Polycythemia vera raises red cells and does not give a leukoerythroblastic film with teardrops. Right for: erythrocytosis with aquagenic pruritus, a ruddy face and a JAK2 mutation.\nB: Essential thrombocythemia raises platelets. Right for: a platelet count of 450 or more with erythromelalgia and a JAK2, CALR or MPL mutation.\nD: CML raises white cells with basophils and a left shift. Right for: high WBC with basophilia, eosinophilia and the Philadelphia chromosome.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -31,7 +31,7 @@
     "Chronic Myeloid Leukemia"
    ],
    "a": 0,
-   "e": "Correct: A. A is the only correct answer. Plus, it would be unlikely to phlebotomize in B, C or D",
+   "e": "Correct: A. A is the only correct answer. Plus, it would be unlikely to phlebotomize in B, C or D\nB: ET is a platelet disorder, and phlebotomy does not treat it. Right for: thrombocytosis with erythromelalgia.\nC: Myelofibrosis is not treated with phlebotomy. Right for: splenomegaly with teardrop cells and a leukoerythroblastic film.\nD: CML is treated with tyrosine kinase inhibitors, not phlebotomy. Right for: a Philadelphia chromosome positive leukocytosis.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -45,7 +45,7 @@
     "Chronic lymphocytic leukemia."
    ],
    "a": 1,
-   "e": "Correct: B. Pancytopenia with inappropriately low retic count plus presence of myeloblasts in peripheral blood is concerning for AML unless proven otherwise. You expect high retic with normo/macro-cytic anemia in AIHA, Megaloblastic anemia should have a high MCV. CLL should lead to increased WBC due to increase in lymphocytic fraction; plus, myeloblast should not be present in A, C or D",
+   "e": "Correct: B. Pancytopenia with inappropriately low retic count plus presence of myeloblasts in peripheral blood is concerning for AML unless proven otherwise. You expect high retic with normo/macro-cytic anemia in AIHA, Megaloblastic anemia should have a high MCV. CLL should lead to increased WBC due to increase in lymphocytic fraction; plus, myeloblast should not be present in A, C or D\nA: AIHA has a high reticulocyte count and no blasts (Elentra's rationale). Right for: anemia with high reticulocytes, spherocytes and a positive DAT.\nC: Megaloblastic anemia has a high MCV and no blasts. Right for: macrocytic pancytopenia with hypersegmented neutrophils.\nD: CLL raises the WBC with small mature lymphocytes. Right for: an older adult with lymphocytosis and smudge cells.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -59,7 +59,7 @@
     "Myelodysplastic syndrome"
    ],
    "a": 0,
-   "e": "Correct: A. Back pain with tender vertebrae, anemia and rouleaux on the blood smear point to multiple myeloma. The abnormal protein causes rouleaux and drives bone thinning, with the spine most commonly affected (Nicole's Notes, Multiple Myeloma).",
+   "e": "Correct: A. Back pain with tender vertebrae, anemia and rouleaux on the blood smear point to multiple myeloma. The abnormal protein causes rouleaux and drives bone thinning, with the spine most commonly affected (Nicole's Notes, Multiple Myeloma).\nB: Follicular lymphoma is an indolent node disease without rouleaux or lytic bone pain. Right for: painless lymphadenopathy in an older adult, with t(14;18).\nC: AML shows blasts, not rouleaux. Right for: pancytopenia with myeloblasts and Auer rods.\nD: MDS causes cytopenias with dysplasia, not rouleaux or bone pain. Right for: an older adult with macrocytosis and cytopenias.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -73,7 +73,7 @@
     "Chronic myeloid leukemia"
    ],
    "a": 2,
-   "e": "Correct: C. Blood firm reveals smudge cells and increase in small looking mature lymphocytes. This is most consistent with C (CLL) especially with clinical picture of the following: Asymptomatic, mild adenopathy with splenomegaly.\nCML would lead to increase in myeloid fractions such as left shift with myelocytes. T-ALL should lead to larger appearing cells and patients are often very symptomatic. Infectious mono is unlikely in an asymptomatic patient. Plus blood film is not consistent with atypical lymphocytosis.",
+   "e": "Correct: C. Blood firm reveals smudge cells and increase in small looking mature lymphocytes. This is most consistent with C (CLL) especially with clinical picture of the following: Asymptomatic, mild adenopathy with splenomegaly.\nA: Mononucleosis is unlikely in a well 82 year old, and the film shows no atypical lymphocytes. Right for: a young person with atypical lymphocytes and a positive Monospot.\nB: T-ALL shows larger blasts, and patients are often very unwell. Right for: a sick child or young adult with blasts and a mediastinal mass.\nD: CML raises myeloid cells with a left shift, not small lymphocytes. Right for: high WBC with myelocytes, basophils and eosinophils.\nCML would lead to increase in myeloid fractions such as left shift with myelocytes. T-ALL should lead to larger appearing cells and patients are often very symptomatic. Infectious mono is unlikely in an asymptomatic patient. Plus blood film is not consistent with atypical lymphocytosis.",
    "explainedBy": "elentra",
    "l": [],
    "img": [
@@ -90,7 +90,7 @@
     "Bone marrow core/films for histological examination."
    ],
    "a": 1,
-   "e": "Correct: B. B is the only correct answer. Tip - non invasive. In clinical practice, BM and lymph node biopsy is not always necessary for diagnosis in CLL",
+   "e": "Correct: B. B is the only correct answer. Tip - non invasive. In clinical practice, BM and lymph node biopsy is not always necessary for diagnosis in CLL\nA: A lymph node aspirate is invasive and not needed in CLL (Elentra's rationale). Right for: lymphoma, where an excisional node biopsy gives the architecture.\nC: Marrow flow cytometry works but needs an invasive marrow aspirate. Right for: a marrow process with no abnormal cells in the blood.\nD: Marrow core biopsy is invasive and not needed to diagnose CLL. Right for: assessing marrow cellularity, fibrosis or infiltration.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -104,7 +104,7 @@
     "Nodular sclerosis Hodgkin lymphoma"
    ],
    "a": 1,
-   "e": "Correct: B. A, B and D are possible for his presentation. However, as ALL tends to predominate in the pediatric setting, this is the MOST likely answer",
+   "e": "Correct: B. A, B and D are possible for his presentation. However, as ALL tends to predominate in the pediatric setting, this is the MOST likely answer\nA: Follicular lymphoma is a disease of older adults. Right for: an older adult with indolent painless nodes and t(14;18).\nC: CML raises the WBC, and his is low. Right for: an older adult with a very high WBC and basophilia.\nD: Nodular sclerosis Hodgkin is possible, but ALL is more common in children and explains the low counts. Right for: a young adult with a mediastinal mass and Reed-Sternberg cells.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -118,7 +118,7 @@
     "Bands and segmented granulocytes"
    ],
    "a": 0,
-   "e": "Correct: A. AML is a disorder of myeloid blasts",
+   "e": "Correct: A. AML is a disorder of myeloid blasts\nB: Myelocytes are later cells. Right for: no leukemia arrest point in the notes. CML has no maturation arrest.\nC: Metamyelocytes are later cells. Right for: no leukemia arrest point in the notes.\nD: Bands and segmented granulocytes are mature cells. Right for: normal cells seen in the blood.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -139,7 +139,7 @@
     2,
     5
    ],
-   "e": "Correct: A, C and F. Rituximab is used in B cell disorders; Aspirin are often necessary in PV and potentially ET (MPNs); ATRA is used in APL.",
+   "e": "Correct: A, C and F. Rituximab is used in B cell disorders; Aspirin are often necessary in PV and potentially ET (MPNs); ATRA is used in APL.\nB: Rituximab treats B cell disorders. Right for: B cell lymphomas, CLL, ITP and TTP.\nD: Supportive transfusions do not treat CML. Right for: supportive care in AML or myelofibrosis.\nE: Aspirin is used in PV and sometimes ET (Elentra's rationale). Right for: polycythemia vera, to prevent thrombosis (81 mg daily).\nG: ATRA is used in APL. Right for: acute promyelocytic leukemia with t(15;17).",
    "explainedBy": "elentra",
    "l": [],
    "multi": true
@@ -162,7 +162,7 @@
     3,
     5
    ],
-   "e": "Correct: A, C, D and F. Myeloma defining events include \"CRAB\", SFLC ratio >100 with involved light chain ratio of >100, BM plasma cells >60% and 2 or more MRI myelomatous lesions of 5mm or larger. Therefore, C and F would be correct. A and D would be indicative of presence of a clonal plasma cell disorder. Lymphadenopathy is an uncommon feature in myeloma. Hypercalcemia instead of hypocalcemia occurs in myeloma.",
+   "e": "Correct: A, C, D and F. Myeloma defining events include \"CRAB\", SFLC ratio >100 with involved light chain ratio of >100, BM plasma cells >60% and 2 or more MRI myelomatous lesions of 5mm or larger. Therefore, C and F would be correct. A and D would be indicative of presence of a clonal plasma cell disorder. Lymphadenopathy is an uncommon feature in myeloma. Hypercalcemia instead of hypocalcemia occurs in myeloma.\nB: Fewer than 10% plasma cells in the marrow fits MGUS, not myeloma. Right for: monoclonal gammopathy of undetermined significance.\nE: An M-protein over 30 g/L is not a myeloma defining event in the notes. Right for: no case in the notes.\nG: Myeloma causes hypercalcemia, not hypocalcemia. Right for: tumour lysis syndrome, where calcium falls.",
    "explainedBy": "elentra",
    "l": [],
    "multi": true
