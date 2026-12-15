@@ -101,6 +101,8 @@ h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,5vw,40px);lin
 .lk{flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--line);color:var(--muted);font-family:var(--display);font-weight:700;font-size:12px;transform:translateY(-1px)}
 .lk.ok{background:var(--ok);color:var(--paper)}
 .fb .alt{color:var(--muted)}
+.fb .rf{display:block;margin-top:3px;color:var(--ink,inherit)}
+.fb .rf b{font-weight:600}
 .fb .take{border-left:3px solid var(--accent);padding:2px 0 2px 12px;color:var(--ink)}
 .fb .take b{color:var(--accent)}
 .fb .core{background:var(--soft);border-radius:8px;padding:10px 14px;color:var(--ink);font-weight:600}
@@ -229,12 +231,13 @@ function triesLine(i, includeCurrent){
   return `<div class="tries">Attempts ${parts}</div>`;
 }
 
+function altLine(k,t){ const i=t.indexOf(" Right for: "); return `<p class="alt"><span class="lk">${k}</span><span>${i<0?esc(t):esc(t.slice(0,i))+`<span class="rf"><b>Right for:</b> ${esc(t.slice(i+12))}</span>`}</span></p>`; }
 function fmtLine(t){
   let m;
   if((m=t.match(/^Correct:\s*([A-E])\.?\s*(.*)$/)) || (m=t.match(/^([A-E]) is correct\.?\s*(.*)$/)))
     return `<p class="why"><span class="lk ok">${m[1]}</span><span>${esc(m[2])}</span></p>`;
   if((m=t.match(/^([A-E]):\s*(.*)$/)))
-    return `<p class="alt"><span class="lk">${m[1]}</span><span>${esc(m[2])}</span></p>`;
+    return altLine(m[1],m[2]);
   if((m=t.match(/^Core concept:\s*(.*)$/i)))
     return `<p class="core"><b>Core concept.</b> ${esc(m[1])}</p>`;
   if((m=t.match(/^Red herring:\s*(.*)$/i)))

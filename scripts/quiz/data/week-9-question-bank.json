@@ -12,7 +12,7 @@
     "Slow progression, using hypomethylating agents"
    ],
    "a": 3,
-   "e": "Correct: D. Higher-risk management aims to alter the course and slow progression with hypomethylating agents such as azacitidine or decitabine, high-dose chemotherapy or stem cell transplant.\nA: Higher-risk disease is treated, not observed.\nB: Lenalidomide is for the del(5q) subtype.\nC: Quality of life with growth factors is the lower-risk approach.\nRed herring: His wish to feel better tempts the quality-of-life approach, which is the lower-risk strategy. Higher-risk MDS is treated to slow progression.\nTakeaway: Lower risk: support. Higher risk: change the course.",
+   "e": "Correct: D. Higher-risk management aims to alter the course and slow progression with hypomethylating agents such as azacitidine or decitabine, high-dose chemotherapy or stem cell transplant.\nA: Higher-risk disease is treated, not observed until AML. Right for: no MDS plan in the notes. Both risk groups get active care.\nB: No MDS drug cures every subtype, and lenalidomide is for one subtype only. Right for: MDS with del(5q), which gives a macrocytic anemia with thrombocytosis.\nC: Quality of life with growth factors is the lower-risk aim. Right for: lower-risk MDS, managed with transfusions under 70 g/L, iron overload care and EPO or G-CSF.\nRed herring: His wish to feel better tempts the quality-of-life approach, which is the lower-risk strategy. Higher-risk MDS is treated to slow progression.\nTakeaway: Lower risk: support. Higher risk: change the course.",
    "l": [
     "W9 10.5"
    ]
@@ -27,7 +27,7 @@
     "Pyridoxine to support heme synthesis"
    ],
    "a": 1,
-   "e": "Correct: B. Repeated transfusion causes iron overload. A ferritin above 1000 is the chelation threshold, and desferoxamine is the listed chelator in thalassemia.\nA: Her stores are already overloaded, so more iron would cause harm.\nC: EPO is not listed for thalassemia. Its indications include renal failure and MDS.\nD: Pyridoxine is occasionally useful in sideroblastic anemia.\nRed herring: Fatigue and a low-meat diet tempt oral iron. Repeated transfusion has already overloaded her stores, and a ferritin above 1000 calls for chelation.\nTakeaway: Transfused thalassemia needs chelation once ferritin passes 1000.",
+   "e": "Correct: B. Repeated transfusion causes iron overload. A ferritin above 1000 is the chelation threshold, and desferoxamine is the listed chelator in thalassemia.\nA: Her stores are already overloaded, so more iron would harm her. Right for: iron deficiency anemia with intact absorption.\nC: EPO is not listed for thalassemia. Right for: chronic renal failure, chemotherapy anemia, anemia in AIDS on antivirals, pre-op use to avoid transfusion, or MDS to cut transfusions.\nD: Pyridoxine does not treat iron overload. Right for: sideroblastic anemia, where it is useful infrequently.\nRed herring: Fatigue and a low-meat diet tempt oral iron. Repeated transfusion has already overloaded her stores, and a ferritin above 1000 calls for chelation.\nTakeaway: Transfused thalassemia needs chelation once ferritin passes 1000.",
    "l": [
     "W9 2.3",
     "W9 1.5"
@@ -44,7 +44,7 @@
     "Anemia of chronic inflammation"
    ],
    "a": 2,
-   "e": "Correct: C. A past solid cancer with bone pain, cytopenias and a leukoerythroblastic film with teardrop cells fits myelophthisis. Metastatic cancer replaces the marrow.\nA: MDS shows dysplasia, not a leukoerythroblastic film.\nB: Her ferritin and MCV are normal.\nD: Aplastic anemia shows a fatty marrow and no leukoerythroblastic picture.\nE: Anemia of chronic inflammation doesn't cause teardrop cells or immature cells.\nRed herring: Methotrexate can suppress the marrow, rheumatoid arthritis tempts anemia of chronic inflammation, and gardening explains the back pain. Only marrow infiltration explains a leukoerythroblastic film with teardrop cells. The normal mammogram does not rule out metastatic spread.\nTakeaway: Teardrop cells: marrow infiltration or myelofibrosis.",
+   "e": "Correct: C. A past solid cancer with bone pain, cytopenias and a leukoerythroblastic film with teardrop cells fits myelophthisis. Metastatic cancer replaces the marrow.\nA: MDS shows dysplasia, not a leukoerythroblastic film with teardrop cells. Right for: an older patient with cytopenias and dysplasia on marrow, at risk of AML.\nB: Her ferritin and MCV are normal. Right for: a microcytic anemia with low ferritin and a high RDW.\nD: Aplastic anemia shows a fatty, hypocellular marrow and no leukoerythroblastic picture. Right for: pancytopenia with a hypocellular, fatty marrow.\nE: Anemia of chronic inflammation does not cause teardrop cells or immature cells. Right for: a mild anemia with a high ferritin and a known chronic illness such as rheumatoid arthritis.\nRed herring: Methotrexate can suppress the marrow, rheumatoid arthritis tempts anemia of chronic inflammation, and gardening explains the back pain. Only marrow infiltration explains a leukoerythroblastic film with teardrop cells. The normal mammogram does not rule out metastatic spread.\nTakeaway: Teardrop cells: marrow infiltration or myelofibrosis.",
    "l": [
     "W9 3.1",
     "W9 3.4"
@@ -60,7 +60,7 @@
     "Patient A, since B12 stores last only months"
    ],
    "a": 0,
-   "e": "Correct: A. Folate stores last about 3 to 6 months, so four months without folate can cause deficiency. B12 stores last 3 to 4 years, so Patient A is not yet deficient.\nB: Folate stores last months, not years.\nC: Only folate stores run out on this timescale.\nD: B12 stores last years, not months.\nRed herring: Patient A looks sicker and has the more dramatic surgery, which tempts you to pick him. B12 stores last years, so he is not yet deficient. Folate stores last only months.\nTakeaway: Folate runs out in months. B12 lasts years.",
+   "e": "Correct: A. Folate stores last about 3 to 6 months, so four months without folate can cause deficiency. B12 stores last 3 to 4 years, so Patient A is not yet deficient.\nB: Folate stores last months, not years. Right for: B12 alone, whose stores last 3 to 4 years.\nC: Only folate stores run out on this timescale. Right for: folate alone.\nD: B12 stores last years, not months. Right for: folate, whose stores last 3 to 6 months.\nRed herring: Patient A looks sicker and has the more dramatic surgery, which tempts you to pick him. B12 stores last years, so he is not yet deficient. Folate stores last only months.\nTakeaway: Folate runs out in months. B12 lasts years.",
    "l": [
     "W9 4.1"
    ]
@@ -76,7 +76,7 @@
     "Hereditary spherocytosis"
    ],
    "a": 4,
-   "e": "Correct: E. Lifelong hemolysis, pigment stones, splenomegaly, an affected parent, spherocytes and a negative DAT fit hereditary spherocytosis, from red cell membrane protein defects.\nA: β-thalassemia minor is microcytic.\nB: Sickle cell disease shows sickle cells.\nC: Warm AIHA has a positive DAT.\nD: G6PD deficiency shows bite cells and is X-linked.\nOn the film: spherocytes, small round red cells without central pallor. Image: Nicole's Notes.\nRed herring: The sulfonamide and Mediterranean background tempt G6PD deficiency, but there are no bite cells and the jaundice is lifelong. Heavy periods tempt iron deficiency, but her MCV is normal. Spherocytes, a negative DAT and an affected mother mean hereditary spherocytosis.\nTakeaway: Confirm with flow cytometry for band 3 protein.",
+   "e": "Correct: E. Lifelong hemolysis, pigment stones, splenomegaly, an affected parent, spherocytes and a negative DAT fit hereditary spherocytosis, from red cell membrane protein defects.\nA: β-thalassemia minor is microcytic, and her MCV is 85. Right for: a mild microcytic anemia with a raised HbA2.\nB: Sickle cell disease shows sickle cells on the film. Right for: a child with dactylitis, pain crises or acute chest syndrome and sickle cells.\nC: Warm AIHA has a positive DAT, and hers is negative. Right for: spherocytes with a positive DAT (IgG), often with CLL, lymphoma, SLE or drugs.\nD: G6PD deficiency shows bite cells and is X-linked. Right for: hemolysis after fava beans, sulfonamides or antimalarials, with bite cells and Heinz bodies.\nOn the film: spherocytes, small round red cells without central pallor. Image: Nicole's Notes.\nRed herring: The sulfonamide and Mediterranean background tempt G6PD deficiency, but there are no bite cells and the jaundice is lifelong. Heavy periods tempt iron deficiency, but her MCV is normal. Spherocytes, a negative DAT and an affected mother mean hereditary spherocytosis.\nTakeaway: Confirm with flow cytometry for band 3 protein.",
    "l": [
     "W9 6.3",
     "W9 3.5"
@@ -95,7 +95,7 @@
     "A somatic PIGA mutation leaves cells exposed"
    ],
    "a": 0,
-   "e": "Correct: A. Bite cells and Heinz bodies after fava beans fit G6PD deficiency. Oxidants that glutathione would normally inactivate denature hemoglobin.\nB: IgG at 37°C is warm autoimmune hemolytic anemia.\nC: Membrane protein defects cause hereditary spherocytosis with spherocytes.\nD: PIGA mutation causes PNH, which is not triggered by food.\nOn the film: bite cells, with a bite taken out of the outer membrane. Image: Nicole's Notes.\nRed herring: The cousin with spherocytosis tempts a membrane defect, but bite cells and Heinz bodies come from oxidant damage to hemoglobin.\nTakeaway: G6PD triggers: infections, antimalarials, sulfonamides, ASA, fava beans.",
+   "e": "Correct: A. Bite cells and Heinz bodies after fava beans fit G6PD deficiency. Oxidants that glutathione would normally inactivate denature hemoglobin.\nB: IgG binding at 37°C is a warm AIHA mechanism. Right for: warm autoimmune hemolytic anemia with spherocytes and a positive DAT.\nC: Membrane protein defects cause spherocytes, not bite cells. Right for: hereditary spherocytosis.\nD: A PIGA mutation causes PNH, which food does not trigger. Right for: paroxysmal nocturnal hemoglobinuria, an acquired clonal intravascular hemolysis.\nOn the film: bite cells, with a bite taken out of the outer membrane. Image: Nicole's Notes.\nRed herring: The cousin with spherocytosis tempts a membrane defect, but bite cells and Heinz bodies come from oxidant damage to hemoglobin.\nTakeaway: G6PD triggers: infections, antimalarials, sulfonamides, ASA, fava beans.",
    "l": [
     "W9 6.1",
     "W9 6.4"
@@ -114,7 +114,7 @@
     "Lenalidomide"
    ],
    "a": 3,
-   "e": "Correct: D. MDS with del(5q) gives a macrocytic anemia with thrombocytosis and is treated with lenalidomide (Revlimid).\nA: These hypomethylating agents are for higher-risk MDS.\nB: Hydroxyurea is listed for sickle cell disease.\nC: Imatinib is a tyrosine kinase inhibitor for CML and GIST.\nRed herring: The high platelets tempt a myeloproliferative label and hydroxyurea. Macrocytic anemia with thrombocytosis is the del(5q) picture, treated with lenalidomide.\nTakeaway: del(5q) MDS means lenalidomide.",
+   "e": "Correct: D. MDS with del(5q) gives a macrocytic anemia with thrombocytosis and is treated with lenalidomide (Revlimid).\nA: Hypomethylating agents are for higher-risk MDS. Right for: higher-risk MDS, to slow progression.\nB: Hydroxyurea is not an MDS drug in the notes. Right for: sickle cell disease, where it raises fetal hemoglobin.\nC: Imatinib is a tyrosine kinase inhibitor. Right for: CML and GIST.\nRed herring: The high platelets tempt a myeloproliferative label and hydroxyurea. Macrocytic anemia with thrombocytosis is the del(5q) picture, treated with lenalidomide.\nTakeaway: del(5q) MDS means lenalidomide.",
    "l": [
     "W9 10.5"
    ]
@@ -129,7 +129,7 @@
     "All of the above"
    ],
    "a": 2,
-   "e": "Correct: C. Loss of proprioception, optic atrophy, anosmia and loss of taste are listed neurological features of B12 deficiency.\nA: Cold intolerance and weight gain point to hypothyroidism.\nB: This misses anosmia and loss of taste, which are B12 features.\nD: Cold intolerance and weight gain belong to hypothyroidism, not B12 deficiency.\nRed herring: Cold intolerance and weight gain are real findings in a macrocytic patient, but they point to hypothyroidism, a non-megaloblastic cause.\nTakeaway: Neurological signs set B12 deficiency apart from other macrocytic causes.",
+   "e": "Correct: C. Loss of proprioception, optic atrophy, anosmia and loss of taste are listed neurological features of B12 deficiency.\nA: Cold intolerance and weight gain point to hypothyroidism, and this choice drops loss of proprioception. Right for: no case. It mixes in a hypothyroid sign.\nB: This misses anosmia and loss of taste, which are also B12 features. Right for: no case. It is incomplete.\nD: Cold intolerance and weight gain belong to hypothyroidism, not B12 deficiency. Right for: no case. Item iii) fits hypothyroidism, a non-megaloblastic cause.\nRed herring: Cold intolerance and weight gain are real findings in a macrocytic patient, but they point to hypothyroidism, a non-megaloblastic cause.\nTakeaway: Neurological signs set B12 deficiency apart from other macrocytic causes.",
    "l": [
     "W9 4.3"
    ]

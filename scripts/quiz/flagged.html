@@ -91,6 +91,8 @@ details[open] .s{display:block;-webkit-line-clamp:unset;color:var(--ink);white-s
 .ex .why,.ex .alt{display:flex;gap:10px;align-items:baseline}
 .ex .why{font-weight:600}
 .ex .alt{color:var(--muted)}
+.ex .rf{display:block;margin-top:3px;color:var(--ink,inherit)}
+.ex .rf b{font-weight:600}
 .lk{flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--line);color:var(--muted);font-weight:700;font-size:12px}
 .lk.ok{background:var(--ok);color:var(--paper)}
 .ex .take{border-left:3px solid var(--accent);padding-left:10px}
@@ -218,10 +220,11 @@ function lastLabel(c){
   return c.last.ok ? ["Right last time","ok"] : ["Missed last time","bad"];
 }
 
+function altLine(k,t){ const i=t.indexOf(" Right for: "); return `<p class="alt"><span class="lk">${k}</span><span>${i<0?esc(t):esc(t.slice(0,i))+`<span class="rf"><b>Right for:</b> ${esc(t.slice(i+12))}</span>`}</span></p>`; }
 function fmtLine(t){
   let m;
   if((m=t.match(/^Correct:\s*([A-K](?:(?:, | and )[A-K])*)\.?\s*(.*)$/))) return `<p class="why"><span class="lk ok ${m[1].length>1?"multi":""}">${m[1]}</span><span>${esc(m[2])}</span></p>`;
-  if((m=t.match(/^([A-K]):\s*(.*)$/))) return `<p class="alt"><span class="lk">${m[1]}</span><span>${esc(m[2])}</span></p>`;
+  if((m=t.match(/^([A-K]):\s*(.*)$/))) return altLine(m[1],m[2]);
   if((m=t.match(/^(Takeaway|High yield|High-yield|Key point|Clues):\s*(.*)$/i))) return `<p class="take"><b>${esc(m[1])}.</b> ${esc(m[2])}</p>`;
   return `<p>${esc(t)}</p>`;
 }

@@ -17,7 +17,7 @@
     "Emphysema"
    ],
    "a": 1,
-   "e": "Correct: B. Acute chest syndrome would be the main consideration especially in a patient with sickle cell disease with hypoxemia and lung infiltrates. ACS is a particular risk factor for patients with sickle cell anemia given that they are relatively immunosuppressed from functional asplenia. We would not typically expect bilateral lung infiltrates with an asthma attack alone, and in parvovirus infections, there is often reticulocytopenia given the association between sickle cell disease and parvovirus B19 related aplastic crisis.",
+   "e": "Correct: B. Acute chest syndrome would be the main consideration especially in a patient with sickle cell disease with hypoxemia and lung infiltrates. ACS is a particular risk factor for patients with sickle cell anemia given that they are relatively immunosuppressed from functional asplenia. We would not typically expect bilateral lung infiltrates with an asthma attack alone, and in parvovirus infections, there is often reticulocytopenia given the association between sickle cell disease and parvovirus B19 related aplastic crisis.\nA: An asthma attack alone would not cause bilateral infiltrates (Elentra's rationale). Right for: wheeze and breathlessness with a clear chest X-ray.\nC: Parvovirus causes an aplastic crisis with few reticulocytes. His reticulocyte response is good. Right for: a sudden Hb drop with reticulocytopenia in sickle cell disease.\nD: Emphysema is a slow, chronic disease, not a sickle cell complication. Right for: none of the sickle cell complications in the notes.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -31,7 +31,7 @@
     "Transferrin saturation"
    ],
    "a": 0,
-   "e": "Correct: A. We would expect RDW to be elevated in iron deficiency anemia. In iron deficiency anemia we would expect the MCV to be low, the ferritin to be low and the transferrin saturation to be low.",
+   "e": "Correct: A. We would expect RDW to be elevated in iron deficiency anemia. In iron deficiency anemia we would expect the MCV to be low, the ferritin to be low and the transferrin saturation to be low.\nB: MCV is low in iron deficiency. Right for: a macrocytic anemia (B12, folate, liver disease), where MCV is high.\nC: Ferritin is low in iron deficiency. Right for: anemia of chronic inflammation or iron overload, where ferritin is high.\nD: Transferrin saturation is low in iron deficiency. Right for: none in the notes. It is low in both iron deficiency and anemia of chronic inflammation.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -45,7 +45,7 @@
     "Vitamin B6"
    ],
    "a": 0,
-   "e": "Correct: A. Pancytopenia with megaloblastic anemia based on lab testing. Clinical picture concerning for malnutrition. Therefore considerations would include deficiency in folic acid or Vit B12.",
+   "e": "Correct: A. Pancytopenia with megaloblastic anemia based on lab testing. Clinical picture concerning for malnutrition. Therefore considerations would include deficiency in folic acid or Vit B12.\nB: Iron deficiency is microcytic and does not cause pancytopenia or hypersegmented neutrophils. Right for: a microcytic anemia with a high RDW and low ferritin.\nC: Vitamin B1 deficiency is not an anemia cause in the notes. Right for: none of the anemias in the notes.\nD: Vitamin B6 deficiency causes an acquired sideroblastic anemia, which is microcytic. Right for: a microcytic anemia with ring sideroblasts in the marrow.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -59,7 +59,7 @@
     "Severe infection"
    ],
    "a": 0,
-   "e": "Correct: A. RBC agglutination seen on blood smear. Therefore, Cold Agglutinin Disease would be most appropriate. WAIHA causes spherocytosis, myeloma may show rouleaux, severe infection may show toxic neutrophils.",
+   "e": "Correct: A. RBC agglutination seen on blood smear. Therefore, Cold Agglutinin Disease would be most appropriate. WAIHA causes spherocytosis, myeloma may show rouleaux, severe infection may show toxic neutrophils.\nB: Warm AIHA shows spherocytes, not clumps (Elentra's rationale). Right for: a film with spherocytes and polychromasia, with an IgG-positive DAT.\nC: Myeloma stacks red cells into rouleaux rather than clumps. Right for: a 'stack of coins' film from paraproteins.\nD: Severe infection shows toxic neutrophils (Elentra's rationale), or rouleaux from inflammatory proteins. Right for: toxic granulation or rouleaux.",
    "explainedBy": "elentra",
    "l": [],
    "img": [
@@ -76,7 +76,7 @@
     "Lucky iron fish"
    ],
    "a": 2,
-   "e": "Correct: C. The CBC is suggestive of iron deficiency anemia despite ferrous sulfate (oral iron supplementation). He likely has poor oral absorption given his history of gastric bypass surgery which is why the ferrous sulfate may not be adequate. Another oral option with similar iron content is not likely to be helpful. The lucky iron fish has only a small amount of iron meant more for prophylaxis purposes and similarly will be affected by oral absorption. IV iron will avoid the absorption issue and is appropriate after a good trial of oral iron. A red cell transfusion would not be appropriate in a stable patient with iron deficiency anemia.",
+   "e": "Correct: C. The CBC is suggestive of iron deficiency anemia despite ferrous sulfate (oral iron supplementation). He likely has poor oral absorption given his history of gastric bypass surgery which is why the ferrous sulfate may not be adequate. Another oral option with similar iron content is not likely to be helpful. The lucky iron fish has only a small amount of iron meant more for prophylaxis purposes and similarly will be affected by oral absorption. IV iron will avoid the absorption issue and is appropriate after a good trial of oral iron. A red cell transfusion would not be appropriate in a stable patient with iron deficiency anemia.\nA: Transfusion is not right for a stable patient with iron deficiency (Elentra's rationale). Right for: an unstable patient or rapid blood loss.\nB: Ferrous fumarate is another oral iron, and bypass surgery blocks oral absorption. Right for: first-line oral iron when absorption works.\nD: The lucky iron fish gives a small dose for prevention and still needs gut absorption (Elentra's rationale). Right for: preventing iron deficiency, not treating it.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -90,7 +90,7 @@
     "All of the above"
    ],
    "a": 3,
-   "e": "Correct: D. Hydroxyurea is recommended in sickle cell anemia to increase the fraction of fetal hemoglobin and has been shown to reduce frequency of pain crises and hospitalizations. Stem cell transplant is a curative treatment. Penicillin prophylaxis is given to children with sickle cell disease until age 5 to reduce the incidence of streptococcus pneumoniae infections.",
+   "e": "Correct: D. Hydroxyurea is recommended in sickle cell anemia to increase the fraction of fetal hemoglobin and has been shown to reduce frequency of pain crises and hospitalizations. Stem cell transplant is a curative treatment. Penicillin prophylaxis is given to children with sickle cell disease until age 5 to reduce the incidence of streptococcus pneumoniae infections.\nA: True, but only part of the answer. Right for: the curative treatment of sickle cell disease.\nB: True, but only part of the answer. Right for: raising fetal hemoglobin to cut pain crises and hospital stays.\nC: True, but only part of the answer. Right for: children under 5 with sickle cell disease, to prevent pneumococcal infection.",
    "explainedBy": "elentra",
    "l": []
   }
