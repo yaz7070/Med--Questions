@@ -247,6 +247,9 @@ h2.ph{font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:-
 .lk.multi{width:auto;padding:0 8px;border-radius:11px}
 .opt.right{border-color:var(--ok);background:var(--okw)}
 .opt.right .k{background:var(--ok);color:var(--paper)}
+.opt.right.missed{border-style:dashed;background:var(--paper)}
+.opt.right.missed .k{background:var(--paper);color:var(--ok);box-shadow:inset 0 0 0 2px var(--ok)}
+.opt.right.missed::after{content:"Missed";margin-left:auto;flex:none;font-size:12.5px;font-weight:700;color:var(--ok)}
 .opt.wrong{border-color:var(--bad);background:var(--badw)}
 .opt.wrong .k{background:var(--bad);color:var(--paper)}
 .strike{flex:none;width:44px;border:1.5px solid var(--line);border-radius:var(--r);background:var(--paper);color:var(--faint);font-size:14px;cursor:pointer;display:grid;place-items:center}
@@ -556,6 +559,9 @@ const TICKWORD = {ok:"right", bad:"wrong", ans:"answered"};
 /* Select-all questions (some Elentra items) list every right option in "a". */
 const multi = q => Array.isArray(q.a);
 const keyOf = q => multi(q) ? q.a : [q.a];
+/* A select-all miss says how close it was: right picks out of the key, plus any wrong picks. */
+function partial(q, pick){ const k=keyOf(q), p=Array.isArray(pick)?pick:[pick], h=p.filter(x=>k.includes(x)).length, w=p.length-h;
+  return `Not quite. You picked ${h} of the ${k.length} right answers${w?` and ${w} wrong one${w>1?"s":""}`:""}.`; }
 function right(q, pick){ if(pick===null||pick===undefined) return false; const k=keyOf(q), p=Array.isArray(pick)?pick:[pick]; return p.length===k.length && k.every(x=>p.includes(x)); }
 const imgs = list => (list&&list.length) ? `<div class="imgs">${list.map(src=>`<a href="${esc(src)}" target="_blank" rel="noopener" title="Open full size"><img src="${esc(src)}" alt="Image for this question" loading="lazy"></a>`).join("")}</div>` : "";
 const ANKI_KEY = "differential-anki", OFF_KEY = "differential-offcontent";
@@ -1194,7 +1200,7 @@ function renderSes(){
   if(shown) document.documentElement.dataset.b = q.b; else document.documentElement.removeAttribute("data-b");
   const opts = q.o.map((o,i)=>{
     const pk = Array.isArray(a) ? a : [a], dr = tm ? (a===null?[]:pk) : (ses.draft&&ses.draft[q.id])||[];
-    let c=""; if(done){ if(keyOf(q).includes(i)) c="right"; else if(pk.includes(i)) c="wrong"; if(c&&justAns===q.id) c+=" now"; } else if(dr.includes(i)) c="sel";
+    let c=""; if(done){ if(keyOf(q).includes(i)) c=multi(q)&&!pk.includes(i)?"right missed":"right"; else if(pk.includes(i)) c="wrong"; if(c&&justAns===q.id) c+=" now"; } else if(dr.includes(i)) c="sel";
     const struck = !done && st.includes(i);
     /* The strike button keeps its space after you answer, so the options do not reflow. */
     const sb = done ? `<span class="strike gone" aria-hidden="true"></span>` : `<button class="strike" data-s="${i}" aria-pressed="${struck}" aria-label="${struck?"Restore":"Strike out"} option ${L[i]}" title="${struck?"Restore":"Strike out"} option">${struck?"↺":"✕"}</button>`;
@@ -1208,7 +1214,7 @@ function renderSes(){
     const topic = q.c && !/^Week \d+$/.test(q.c) ? q.c : "";
     const study = `<div class="study"><span class="sl">Study this</span><span><b>Week ${q.w}</b>: ${esc(D.weeks[q.w]||"")}</span>${q.m&&q.m.length?`<span><b>Module</b>: ${q.m.map(([w,m])=>esc(m)+(w!==q.w?` (Week ${w})`:"")).join("; ")}</span>`:topic?`<span><b>Topic</b>: ${esc(topic)}</span>`:""}</div>`;
     const xby = (q.src==="elentra" && q.x==="nexus" ? `<p class="xby">Explanation written by Nexus</p>` : "") + (q.sa ? `<p class="xby">Short answer in Elentra. Options built from Elentra's key.</p>` : "");
-    fb = `<div class="fb" role="status"><div class="verdict ${ok?"ok":"bad"}">${ok?"Correct.":"Incorrect. The answer is "+keyOf(q).map(i=>L[i]).join(", ")+"."}</div>${coreFirst(q.e).map(fmtLine).join("")}${imgs(q.eimg)}${study}${objs}${xby}${ses.mode==="test"?"":`<div class="fbtools"><button class="btn ghost" id="redo">Reset and redo this question</button></div>`}</div>`;
+    fb = `<div class="fb" role="status"><div class="verdict ${ok?"ok":"bad"}">${ok?"Correct.":(multi(q)?partial(q,a)+" ":"Incorrect. ")+"The answer is "+keyOf(q).map(i=>L[i]).join(", ")+"."}</div>${coreFirst(q.e).map(fmtLine).join("")}${imgs(q.eimg)}${study}${objs}${xby}${ses.mode==="test"?"":`<div class="fbtools"><button class="btn ghost" id="redo">Reset and redo this question</button></div>`}</div>`;
   }
   else if(tm && a!==null) fb = `<div class="pending">Answer saved. You can change it until you submit the test.</div>`;
   const srcTag = q.src==="elentra" ? `<span class="tag src el">${esc(q.set.label)}</span>` : q.src==="test" ? "" : `<span class="tag src">Nexus</span>`;

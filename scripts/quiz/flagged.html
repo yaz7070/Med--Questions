@@ -120,6 +120,9 @@ details[open] .s{display:block;-webkit-line-clamp:unset;color:var(--ink);white-s
 .imgs{display:flex;flex-wrap:wrap;gap:10px}.imgs img{max-width:100%;max-height:420px;border-radius:8px;border:1px solid var(--line);background:#fff}
 .ropt.right{border-color:var(--ok);background:var(--okw)}
 .ropt.right .k{background:var(--ok);color:var(--paper)}
+.ropt.right.missed{border-style:dashed;background:var(--paper)}
+.ropt.right.missed .k{background:var(--paper);color:var(--ok);box-shadow:inset 0 0 0 2px var(--ok)}
+.ropt.right.missed::after{content:"Missed";margin-left:auto;flex:none;font-size:12.5px;font-weight:700;color:var(--ok)}
 .ropt.wrong{border-color:var(--bad);background:var(--badw)}
 .ropt.wrong .k{background:var(--bad);color:var(--paper)}
 .ropt .k{width:28px;height:28px}
@@ -191,6 +194,8 @@ const L = "ABCDEFGHIJK";
 /* Select-all questions (Elentra) store the key as a list of indexes. */
 const keyOf = c => Array.isArray(c.a) ? c.a : [c.a];
 const isMulti = c => Array.isArray(c.a);
+function partial(c, pick){ const k=keyOf(c), p=Array.isArray(pick)?pick:[pick], h=p.filter(x=>k.includes(x)).length, w=p.length-h;
+  return `Not quite. You picked ${h} of the ${k.length} right answers${w?` and ${w} wrong one${w>1?"s":""}`:""}.`; }
 function isRight(c, pick){ if(pick===undefined||pick===null) return false; const k=keyOf(c), p=Array.isArray(pick)?pick:[pick]; return p.length===k.length && k.every(x=>p.includes(x)); }
 const imgs = (list, cls) => (list&&list.length) ? `<div class="${cls||"imgs"}">${list.map(src=>`<img src="${esc(src)}" alt="Image for this question" loading="lazy">`).join("")}</div>` : "";
 
@@ -306,11 +311,11 @@ function renderReview(){
     ${isMulti(c) && !done ? `<p class="help">Select all that apply, then check your answer.</p>` : ""}
     <div class="ropts" role="group" aria-label="Answer options">${c.o.map((o,i)=>{
       const pk = Array.isArray(pick) ? pick : [pick], dr = (review.draft[c.id]||[]);
-      const cls = !done ? (dr.includes(i) ? "sel" : "") : keyOf(c).includes(i) ? "right" : pk.includes(i) ? "wrong" : "";
+      const cls = !done ? (dr.includes(i) ? "sel" : "") : keyOf(c).includes(i) ? (isMulti(c) && !pk.includes(i) ? "right missed" : "right") : pk.includes(i) ? "wrong" : "";
       return `<button class="ropt ${cls}" data-i="${i}" ${done?"disabled":""} ${isMulti(c)&&!done?`aria-pressed="${dr.includes(i)}"`:""}><span class="k">${L[i]}</span><span>${esc(o)}</span></button>`;
     }).join("")}</div>
     ${isMulti(c) && !done ? `<div><button class="btn" id="check" ${(review.draft[c.id]||[]).length?"":"disabled"}>Check answer</button></div>` : ""}
-    ${done ? `<p class="verdict ${isRight(c,pick)?"ok":"bad"}">${isRight(c,pick) ? "Correct." : "Not quite. The answer is "+keyOf(c).map(i=>L[i]).join(", ")+"."}</p>${backHtml(c)}` : ""}
+    ${done ? `<p class="verdict ${isRight(c,pick)?"ok":"bad"}">${isRight(c,pick) ? "Correct." : (isMulti(c) ? partial(c,pick)+" " : "Not quite. ")+"The answer is "+keyOf(c).map(i=>L[i]).join(", ")+"."}</p>${backHtml(c)}` : ""}
     <div class="rowbtns">
       <button class="btn ghost" id="end">End</button>
       <span class="rowbtns">${done && !WRONG ? `<button class="linkbtn" id="rmc">Remove flag</button>` : ""}
