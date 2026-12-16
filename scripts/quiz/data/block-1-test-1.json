@@ -13,7 +13,7 @@
     "Life threatening"
    ],
    "a": 3,
-   "e": "Correct: D. Fatigue and malaise are symptoms not specific to one body system. This is an undifferentiated presentation.\nA: The Pap test question is preventative care, but it is not her main concern.\nB: Multisystem means several symptoms across systems, like fever and cough. She has one vague symptom.\nC: A single typical presentation is specific to one system, like abdominal pain or knee swelling.\nE: Her ABCs and vitals are stable.\nRed herring: Her sister's thyroid disease tempts a system-specific label, and the Pap test tempts E. Her main concern is fatigue without a body system.\nTakeaway: The five presentation types: undifferentiated, single typical, multisystem, life threatening, preventative care.",
+   "e": "Correct: D. Fatigue and malaise are symptoms not specific to one body system. This is an undifferentiated presentation.\nA: The Pap test question is preventative care, but it is not her main concern. Right for: a well patient who comes only for screening.\nB: Multisystem means several symptoms across systems, like fever and cough. She has one vague symptom. Right for: a patient with active symptoms in several systems.\nC: A single typical presentation is specific to one system, like abdominal pain or knee swelling. Right for: a patient with one system-specific symptom.\nE: Her ABCs and vitals are stable. Right for: a patient with failing airway, breathing or circulation.\nRed herring: Her sister's thyroid disease tempts a system-specific label, and the Pap test tempts E. Her main concern is fatigue without a body system.\nTakeaway: The five presentation types: undifferentiated, single typical, multisystem, life threatening, preventative care.",
    "l": [
     "W1 3.3"
    ]
@@ -29,7 +29,7 @@
     "Enhancing the patient-physician relationship"
    ],
    "a": 0,
-   "e": "Correct: A. Exploring disease and illness experiences covers the history, exam and investigations plus FIFE: feelings, ideas, function and expectations. Your questions are FIFE.\nB: Finding common ground covers agreeing on problems, goals, roles and mutual decisions. That comes after FIFE.\nC: Prevention and health promotion is a separate component.\nD: Understanding the whole person looks at proximal and distal contexts.\nE: The relationship builds over time and is not the focus of these questions.\nRed herring: His friend's knee replacement and his wish for a shot tempt finding common ground. You are still eliciting his experience.\nTakeaway: FIFE: feelings, ideas, function, expectations.",
+   "e": "Correct: A. Exploring disease and illness experiences covers the history, exam and investigations plus FIFE: feelings, ideas, function and expectations. Your questions are FIFE.\nB: Finding common ground covers agreeing on problems, goals, roles and mutual decisions. That comes after FIFE. Right for: agreeing on a shared plan.\nC: Prevention and health promotion is a separate component. Right for: offering screening or risk reduction.\nD: Understanding the whole person looks at proximal and distal contexts. Right for: exploring his work, family and culture.\nE: The relationship builds over time and is not the focus of these questions. Right for: trust and continuity built across visits.\nRed herring: His friend's knee replacement and his wish for a shot tempt finding common ground. You are still eliciting his experience.\nTakeaway: FIFE: feelings, ideas, function, expectations.",
    "l": [
     "W1 5.1"
    ]
@@ -45,7 +45,7 @@
     "Infection"
    ],
    "a": 0,
-   "e": "Correct: A. Symmetric, warm, swollen small joints with long morning stiffness, raised inflammation markers and weight loss point to an autoimmune process. VITAMIN C&D lists autoimmune, acquired and allergic causes together.\nB: Her mother's late-life osteoarthritis is degenerative, but Sofia is 34 with inflamed joints.\nC: She has no injury, and playing piano does not explain warm, swollen joints with raised markers.\nD: Her symptoms began at 34, which does not fit a congenital cause.\nE: Her sore throat resolved six weeks before, and she has no fever.\nRed herring: Piano overuse tempts trauma, her mother's arthritis tempts degenerative, and the old sore throat tempts infection.\nTakeaway: VITAMIN C&D: vascular, infection, traumatic, autoimmune, metabolic, iatrogenic, neoplastic, congenital, degenerative.",
+   "e": "Correct: A. Symmetric, warm, swollen small joints with long morning stiffness, raised inflammation markers and weight loss point to an autoimmune process. VITAMIN C&D lists autoimmune, acquired and allergic causes together.\nB: Her mother's late-life osteoarthritis is degenerative, but Sofia is 34 with inflamed joints. Right for: slow wear-and-tear joint pain in an older adult.\nC: She has no injury, and playing piano does not explain warm, swollen joints with raised markers. Right for: joint pain after an injury.\nD: Her symptoms began at 34, which does not fit a congenital cause. Right for: a problem present from birth.\nE: Her sore throat resolved six weeks before, and she has no fever. Right for: a hot joint with fever.\nRed herring: Piano overuse tempts trauma, her mother's arthritis tempts degenerative, and the old sore throat tempts infection.\nTakeaway: VITAMIN C&D: vascular, infection, traumatic, autoimmune, metabolic, iatrogenic, neoplastic, congenital, degenerative.",
    "l": [
     "W1 6.3",
     "W1 6.4"
@@ -62,7 +62,7 @@
     "Discuss with him that no tests are needed and order none"
    ],
    "a": 4,
-   "e": "Correct: E. Only order tests that will change management, discuss with patients whether tests are necessary, and do not order tests for the learning experience or in anticipation of preceptor preference.\nA: Do NOT recommend tests exclusively for the learning experience.\nB: Do NOT recommend tests in anticipation of preceptor preference.\nC: Ordering first and asking later breaks the same rule about preceptor preference.\nD: Consider the least invasive testing option first. No test changes his management.\nRed herring: The resident's teaching idea and the nurse's tip both tempt testing. Neither changes his care.\nTakeaway: Seek clarification if you believe something was ordered unnecessarily.",
+   "e": "Correct: E. Only order tests that will change management, discuss with patients whether tests are necessary, and do not order tests for the learning experience or in anticipation of preceptor preference.\nA: Do NOT recommend tests exclusively for the learning experience. Right for: no case.\nB: Do NOT recommend tests in anticipation of preceptor preference. Right for: no case.\nC: Ordering first and asking later breaks the same rule about preceptor preference. Right for: no case.\nD: Consider the least invasive testing option first. No test changes his management. Right for: no case here.\nRed herring: The resident's teaching idea and the nurse's tip both tempt testing. Neither changes his care.\nTakeaway: Seek clarification if you believe something was ordered unnecessarily.",
    "l": [
     "W1 7.3",
     "W1 7.5"
@@ -78,7 +78,7 @@
     "Protective factor"
    ],
    "a": 2,
-   "e": "Correct: C. Perpetuating factors maintain the problem once it has become established. His fear of movement and inactivity keep the pain going.\nA: The precipitating factor was the specific trigger: lifting the heavy box.\nB: A predisposing factor puts him at risk, like his family history.\nD: Protective factors are strengths, like his church friends and insight.\nRed herring: His father's back pain and the box lift are real factors but fall in other Ps.\nTakeaway: Predisposing, precipitating, perpetuating, protective.",
+   "e": "Correct: C. Perpetuating factors maintain the problem once it has become established. His fear of movement and inactivity keep the pain going.\nA: The precipitating factor was the specific trigger: lifting the heavy box. Right for: the box lift.\nB: A predisposing factor puts him at risk, like his family history. Right for: his family history.\nD: Protective factors are strengths, like his church friends and insight. Right for: his church friends.\nRed herring: His father's back pain and the box lift are real factors but fall in other Ps.\nTakeaway: Predisposing, precipitating, perpetuating, protective.",
    "l": [
     "W1 8.1"
    ]
@@ -94,7 +94,7 @@
     "Multimorbidity"
    ],
    "a": 3,
-   "e": "Correct: D. The prevention paradox states that prevention bringing large benefits to the community offers little to each participating individual. A population strategy shifts the distribution of risk factors.\nA: Tertiary prevention reduces complications in advanced disease.\nB: The clinical approach looks at causes of cases, as the physician describes.\nC: The high-risk strategy is Option 2, which finds high-risk susceptible individuals.\nE: Multimorbidity is the co-existence of 2+ chronic conditions.\nRed herring: The councillor's objection is the paradox itself, and the physician's view tempts the clinical approach.\nTakeaway: Population strategy lowers the mean level of a risk factor in the whole population.",
+   "e": "Correct: D. The prevention paradox states that prevention bringing large benefits to the community offers little to each participating individual. A population strategy shifts the distribution of risk factors.\nA: Tertiary prevention reduces complications in advanced disease. Right for: cardiac rehab after a heart attack.\nB: The clinical approach looks at causes of cases, as the physician describes. Right for: treating each high-risk patient in clinic.\nC: The high-risk strategy is Option 2, which finds high-risk susceptible individuals. Right for: Option 2.\nE: Multimorbidity is the co-existence of 2+ chronic conditions. Right for: a patient with several chronic diseases.\nRed herring: The councillor's objection is the paradox itself, and the physician's view tempts the clinical approach.\nTakeaway: Population strategy lowers the mean level of a risk factor in the whole population.",
    "l": [
     "W1 12.3",
     "W1 11.1"
@@ -110,7 +110,7 @@
     "Paternalistic"
    ],
    "a": 0,
-   "e": "Correct: A. In the interpretive model, patient values are inchoate and conflicting and need elucidation. The physician acts as counselor or advisor.\nB: The deliberative model persuades the patient of the most admirable values.\nC: The informative model assumes values are fixed and known.\nD: The paternalistic model promotes well-being independent of the patient's preferences.\nRed herring: Respect for her choice tempts the informative model, but her values needed clarifying.",
+   "e": "Correct: A. In the interpretive model, patient values are inchoate and conflicting and need elucidation. The physician acts as counselor or advisor.\nB: The deliberative model persuades the patient of the most admirable values. Right for: a physician acting as teacher or friend.\nC: The informative model assumes values are fixed and known. Right for: a physician giving facts only, as a technical expert.\nD: The paternalistic model promotes well-being independent of the patient's preferences. Right for: a physician deciding for the patient.\nRed herring: Respect for her choice tempts the informative model, but her values needed clarifying.",
    "l": [
     "W1 14.1",
     "W1 14.6"
@@ -126,7 +126,7 @@
     "Utilitarianism"
    ],
    "a": 0,
-   "e": "Correct: A. Casuistry is bottom-up reasoning that infers from similar past cases.\nB: Deontology is based on pure reason and duty.\nC: Principlism applies autonomy, beneficence, non-maleficence and justice.\nD: Utilitarianism maximizes utility and minimizes bad.\nRed herring: The single mention of autonomy tempts B.",
+   "e": "Correct: A. Casuistry is bottom-up reasoning that infers from similar past cases.\nB: Deontology is based on pure reason and duty. Right for: following a duty or rule.\nC: Principlism applies autonomy, beneficence, non-maleficence and justice. Right for: weighing the four principles.\nD: Utilitarianism maximizes utility and minimizes bad. Right for: choosing the greatest good for the most people.\nRed herring: The single mention of autonomy tempts B.",
    "l": [
     "W1 14.6"
    ]
@@ -141,7 +141,7 @@
     "Cultural blindness"
    ],
    "a": 3,
-   "e": "Correct: D. Cultural blindness ignores differences, treats everyone the same, and only meets the needs of dominant groups.\nA: Pre-competence exposes cultural issues and assesses needs.\nB: Destructiveness involves forced assimilation and subjugation.\nC: Cultural incapacity involves racism, stereotypes and unfair hiring.\nRed herring: The staff's fairness claim makes it sound neutral, which tempts D or C.",
+   "e": "Correct: D. Cultural blindness ignores differences, treats everyone the same, and only meets the needs of dominant groups.\nA: Pre-competence exposes cultural issues and assesses needs. Right for: a hospital starting to study its cultural gaps.\nB: Destructiveness involves forced assimilation and subjugation. Right for: policies that force assimilation.\nC: Cultural incapacity involves racism, stereotypes and unfair hiring. Right for: stereotyping and biased hiring.\nRed herring: The staff's fairness claim makes it sound neutral, which tempts D or C.",
    "l": [
     "W1 16.1"
    ]
@@ -156,7 +156,7 @@
     "Cervical cancer"
    ],
    "a": 3,
-   "e": "Correct: D. Refugees and migrants have a lower risk for all forms of cancer except cervical cancer.\nA: Lung cancer risk is lower than in the host population.\nB: Colorectal cancer risk is lower than in the host population.\nC: Breast cancer risk is lower than in the host population.\nRed herring: The staff member's point is partly right, which tempts dropping cancer screening entirely.\nTakeaway: Refugees and migrants have more diabetes than the host population.",
+   "e": "Correct: D. Refugees and migrants have a lower risk for all forms of cancer except cervical cancer.\nA: Lung cancer risk is lower than in the host population. Right for: no case.\nB: Colorectal cancer risk is lower than in the host population. Right for: no case.\nC: Breast cancer risk is lower than in the host population. Right for: no case.\nRed herring: The staff member's point is partly right, which tempts dropping cancer screening entirely.\nTakeaway: Refugees and migrants have more diabetes than the host population.",
    "l": [
     "W1 16.5"
    ]
@@ -172,7 +172,7 @@
     "Connexin 32 mutation with progressive atrophy of distal muscles"
    ],
    "a": 2,
-   "e": "Correct: C. Lambert-Eaton myasthenic syndrome is an autoimmune attack against voltage-gated Ca2+ channels at the NMJ. Less Ca2+ entry means less ACh release, since larger Ca2+ gives more ACh.\nA: DMD is an X-linked frameshift disorder of boys.\nB: Myasthenia gravis gives ocular myasthenia, ptosis and diplopia. She has none.\nD: Her weakness began months before the statin.\nE: Charcot Marie Tooth is a connexin 32 disorder with progressive weakness and atrophy, not improvement with exercise.\nRed herring: Her neighbour's myasthenia and her new statin distract. Proximal weakness without eye signs points to Lambert-Eaton.\nTakeaway: ACh release rises with Ca2+ entry at the axon terminal.",
+   "e": "Correct: C. Lambert-Eaton myasthenic syndrome is an autoimmune attack against voltage-gated Ca2+ channels at the NMJ. Less Ca2+ entry means less ACh release, since larger Ca2+ gives more ACh.\nA: DMD is an X-linked frameshift disorder of boys. Right for: a young boy with progressive weakness and calf enlargement.\nB: Myasthenia gravis gives ocular myasthenia, ptosis and diplopia. She has none. Right for: ptosis and double vision that worsen with use.\nD: Her weakness began months before the statin. Right for: weakness that starts after a statin.\nE: Charcot Marie Tooth is a connexin 32 disorder with progressive weakness and atrophy, not improvement with exercise. Right for: distal wasting with abnormal nerve conduction.\nRed herring: Her neighbour's myasthenia and her new statin distract. Proximal weakness without eye signs points to Lambert-Eaton.\nTakeaway: ACh release rises with Ca2+ entry at the axon terminal.",
    "l": [
     "W2 4.6",
     "W2 4.4"
@@ -189,7 +189,7 @@
     "Autosomal dominant type I collagen defect with fragile bones"
    ],
    "a": 0,
-   "e": "Correct: A. Ehlers-Danlos syndrome gives joint hypermobility and skin hyperelasticity from mis- and poorly aligned collagen fibrils, with a defect in lysyl hydroxylase or procollagen peptidase.\nB: Marfan syndrome causes cardiovascular and skeletal pathology. She has normal height and arm span.\nC: Achondroplasia causes short stature.\nD: Scleroderma hardens and tightens skin, the opposite of her stretchy skin.\nE: Osteogenesis imperfecta gives fractures, blue sclera and hearing loss.\nRed herring: Her father's tall frame and aortic surgery tempt Marfan. Her normal proportions and stretchy skin point to Ehlers-Danlos.\nTakeaway: Fibrillin is a component of elastic fibres.",
+   "e": "Correct: A. Ehlers-Danlos syndrome gives joint hypermobility and skin hyperelasticity from mis- and poorly aligned collagen fibrils, with a defect in lysyl hydroxylase or procollagen peptidase.\nB: Marfan syndrome causes cardiovascular and skeletal pathology. She has normal height and arm span. Right for: Marfan syndrome.\nC: Achondroplasia causes short stature. Right for: achondroplasia.\nD: Scleroderma hardens and tightens skin, the opposite of her stretchy skin. Right for: scleroderma.\nE: Osteogenesis imperfecta gives fractures, blue sclera and hearing loss. Right for: osteogenesis imperfecta.\nRed herring: Her father's tall frame and aortic surgery tempt Marfan. Her normal proportions and stretchy skin point to Ehlers-Danlos.\nTakeaway: Fibrillin is a component of elastic fibres.",
    "l": [
     "W2 7.3",
     "W2 5.5"
@@ -206,7 +206,7 @@
     "Both compartments lose volume and their osmolality rises"
    ],
    "a": 2,
-   "e": "Correct: C. Large intake of plain water dilutes the ECF first. Lower ECF osmolality draws water into cells by osmosis, so ICF volume rises and both compartments end with lower osmolality.\nA: Changes always occur to the ECF compartment first.\nB: This pattern fits drinking an isotonic fluid.\nD: This pattern fits dehydration from water loss.\nE: Both losing volume with rising osmolality fits dehydration.\nRed herring: Her coach's heat stroke idea and her heavy sweating tempt dehydration. Her low sodium and moist mouth point to water excess.\nTakeaway: ECF osmolarity is 290 mOsM.",
+   "e": "Correct: C. Large intake of plain water dilutes the ECF first. Lower ECF osmolality draws water into cells by osmosis, so ICF volume rises and both compartments end with lower osmolality.\nA: Changes always occur to the ECF compartment first. Right for: no case.\nB: This pattern fits drinking an isotonic fluid. Right for: drinking isotonic fluid.\nD: This pattern fits dehydration from water loss. Right for: heavy sweating without drinking.\nE: Both losing volume with rising osmolality fits dehydration. Right for: dehydration.\nRed herring: Her coach's heat stroke idea and her heavy sweating tempt dehydration. Her low sodium and moist mouth point to water excess.\nTakeaway: ECF osmolarity is 290 mOsM.",
    "l": [
     "W2 2.6",
     "W2 2.7"
@@ -223,7 +223,7 @@
     "Retrospective cohort study"
    ],
    "a": 4,
-   "e": "Correct: E. Exposure was confirmed from past records, and subjects were grouped by exposure, then followed for outcome. This is a retrospective cohort study.\nA: A case-control study starts with cases and controls and compares exposure. This study started with exposure.\nB: No one was allocated by chance.\nC: Cross-sectional measures exposure and outcome at the same time.\nD: A prospective cohort confirms exposure as it occurs during the study.\nRed herring: The first researcher's point that cancers already occurred tempts B. Grouping by exposure from old records marks a retrospective cohort.\nTakeaway: Incident cases are newly diagnosed. Prevalent cases have been diagnosed for a period of time.",
+   "e": "Correct: E. Exposure was confirmed from past records, and subjects were grouped by exposure, then followed for outcome. This is a retrospective cohort study.\nA: A case-control study starts with cases and controls and compares exposure. This study started with exposure. Right for: comparing nurses with and without cancer for past night work.\nB: No one was allocated by chance. Right for: assigning nurses to shifts at random.\nC: Cross-sectional measures exposure and outcome at the same time. Right for: a one-time survey.\nD: A prospective cohort confirms exposure as it occurs during the study. Right for: following current nurses forward from now.\nRed herring: The first researcher's point that cancers already occurred tempts B. Grouping by exposure from old records marks a retrospective cohort.\nTakeaway: Incident cases are newly diagnosed. Prevalent cases have been diagnosed for a period of time.",
    "l": [
     "W2 10.5"
    ]
@@ -239,7 +239,7 @@
     "MRI is safe, since only metal dental crowns are a contraindication to MRI"
    ],
    "a": 1,
-   "e": "Correct: B. Cardiac pacemakers are a contraindication to MRI. CT cannot visualize internal joint structures, and radiographs cannot either.\nA: CT gives a much larger dose of ionizing radiation and cannot show internal joint structures.\nC: Radiographs cannot differentiate muscles and tendons or show internal joint structures.\nD: Ultrasound is safe and has no pacemaker contraindication in the notes.\nE: A pacemaker is a listed MRI contraindication.\nRed herring: His daughter's 3D argument tempts CT, and the dental crown is a distractor. The pacemaker is the key limit.\nTakeaway: MRI is the most expensive and slowest imaging test.",
+   "e": "Correct: B. Cardiac pacemakers are a contraindication to MRI. CT cannot visualize internal joint structures, and radiographs cannot either.\nA: CT gives a much larger dose of ionizing radiation and cannot show internal joint structures. Right for: no case.\nC: Radiographs cannot differentiate muscles and tendons or show internal joint structures. Right for: no case.\nD: Ultrasound is safe and has no pacemaker contraindication in the notes. Right for: no case.\nE: A pacemaker is a listed MRI contraindication. Right for: no case.\nRed herring: His daughter's 3D argument tempts CT, and the dental crown is a distractor. The pacemaker is the key limit.\nTakeaway: MRI is the most expensive and slowest imaging test.",
    "l": [
     "W2 9.1",
     "W2 9.2"
@@ -256,7 +256,7 @@
     "The sponsor wants intention-to-treat analysis, which keeps only completers"
    ],
    "a": 2,
-   "e": "Correct: C. Intention-to-treat analyzes groups according to the treatment they were assigned, not what they received. Per-protocol includes only patients who completed their allocated treatment, as the sponsor wants.\nA: Per-protocol includes only completers. The statistician wants everyone as assigned.\nB: Blinding does not make the two analyses equal when many stop treatment.\nD: The sponsor's approach is per-protocol.\nE: The sponsor wants per-protocol, not intention-to-treat.\nRed herring: Double blinding and the sponsor's plausible argument distract. The key is analyzing by assignment.\nTakeaway: Internal validity is correct study methodology. External validity is generalizability.",
+   "e": "Correct: C. Intention-to-treat analyzes groups according to the treatment they were assigned, not what they received. Per-protocol includes only patients who completed their allocated treatment, as the sponsor wants.\nA: Per-protocol includes only completers. The statistician wants everyone as assigned. Right for: the sponsor's plan.\nB: Blinding does not make the two analyses equal when many stop treatment. Right for: no case.\nD: The sponsor's approach is per-protocol. Right for: no case.\nE: The sponsor wants per-protocol, not intention-to-treat. Right for: no case.\nRed herring: Double blinding and the sponsor's plausible argument distract. The key is analyzing by assignment.\nTakeaway: Internal validity is correct study methodology. External validity is generalizability.",
    "l": [
     "W2 10.2",
     "W2 10.3"
@@ -272,7 +272,7 @@
     "Adherens junctions"
    ],
    "a": 0,
-   "e": "Correct: A. Hemidesmosomes give cell-matrix adhesion, attaching intermediate filaments to protein complexes linked to the basement membrane.\nB: Gap junctions allow intercellular communication.\nC: Tight junctions form a barrier and set polarity. They do not anchor cells to the basement membrane.\nD: Adherens junctions give cell-cell adhesion through cadherins.\nRed herring: The barrier failure tempts B.",
+   "e": "Correct: A. Hemidesmosomes give cell-matrix adhesion, attaching intermediate filaments to protein complexes linked to the basement membrane.\nB: Gap junctions allow intercellular communication. Right for: a connexin defect such as Charcot Marie Tooth.\nC: Tight junctions form a barrier and set polarity. They do not anchor cells to the basement membrane. Right for: a leaky barrier between cells.\nD: Adherens junctions give cell-cell adhesion through cadherins. Right for: cells separating from each other.\nRed herring: The barrier failure tempts B.",
    "l": [
     "W2 5.4",
     "W2 7.2"
@@ -288,7 +288,7 @@
     "Threshold"
    ],
    "a": 0,
-   "e": "Correct: A. During the absolute refractory period no stimulus will excite the nerve, because V.G. Na+ channels are inactivated.\nB: In the relative refractory period a stronger than normal stimulus works.\nC: Hyperpolarization is movement to more negative values, not an absolute block.\nD: Threshold is the voltage at which an action potential fires.\nRed herring: The student's stronger stimulus describes the relative period.",
+   "e": "Correct: A. During the absolute refractory period no stimulus will excite the nerve, because V.G. Na+ channels are inactivated.\nB: In the relative refractory period a stronger than normal stimulus works. Right for: a stronger stimulus firing late after an AP.\nC: Hyperpolarization is movement to more negative values, not an absolute block. Right for: the undershoot after repolarization.\nD: Threshold is the voltage at which an action potential fires. Right for: the voltage that triggers an AP.\nRed herring: The student's stronger stimulus describes the relative period.",
    "l": [
     "W2 4.2"
    ]
@@ -303,7 +303,7 @@
     "Fibrocartilage has no chondrocytes"
    ],
    "a": 1,
-   "e": "Correct: B. Hyaline cartilage lacks perichondrium at articular surfaces, so it regenerates poorly, as in osteoarthritis.\nA: Elastic cartilage has type II collagen and elastin.\nC: Cartilage is avascular.\nD: Fibrocartilage contains chondrocytes in parallel rows.\nRed herring: The student's claim about dividing chondrocytes tempts ignoring the perichondrium.",
+   "e": "Correct: B. Hyaline cartilage lacks perichondrium at articular surfaces, so it regenerates poorly, as in osteoarthritis.\nA: Elastic cartilage has type II collagen and elastin. Right for: no case.\nC: Cartilage is avascular. Right for: no case.\nD: Fibrocartilage contains chondrocytes in parallel rows. Right for: no case.\nRed herring: The student's claim about dividing chondrocytes tempts ignoring the perichondrium.",
    "l": [
     "W2 5.6"
    ]
@@ -318,7 +318,7 @@
     "Medical reversal"
    ],
    "a": 1,
-   "e": "Correct: B. Lead time is the interval between diagnosis by screening in the preclinical phase and diagnosis by signs and symptoms.\nA: A confounder is an extraneous variable that distorts a relationship.\nC: A type I error finds a difference when none exists.\nD: Medical reversal is a new trial contradicting current practice.\nRed herring: The apparent longer survival tempts calling it a real benefit.",
+   "e": "Correct: B. Lead time is the interval between diagnosis by screening in the preclinical phase and diagnosis by signs and symptoms.\nA: A confounder is an extraneous variable that distorts a relationship. Right for: a third factor linked to both exposure and outcome.\nC: A type I error finds a difference when none exists. Right for: a false positive result.\nD: Medical reversal is a new trial contradicting current practice. Right for: a trial that overturns an accepted treatment.\nRed herring: The apparent longer survival tempts calling it a real benefit.",
    "l": [
     "W2 10.4"
    ]
@@ -334,7 +334,7 @@
     "Spontaneous scribbling"
    ],
    "a": 3,
-   "e": "Correct: D. No single words by 18 months is a listed red flag. Not pointing to objects by 15 months is another. At 18 months a child should say 6-20 single words with meaning.\nA: Babbling is expected from 9 months and does not count as words.\nB: Walking well is expected at 18 months.\nC: Finger feeding is expected.\nE: Spontaneous scribble is an 18-month fine motor skill.\nRed herring: The grandmother's story about the cousin and the passed hearing screen tempt reassurance. The missing words and pointing are red flags.\nTakeaway: Speech and language is the most predictive domain of cognition.",
+   "e": "Correct: D. No single words by 18 months is a listed red flag. Not pointing to objects by 15 months is another. At 18 months a child should say 6-20 single words with meaning.\nA: Babbling is expected from 9 months and does not count as words. Right for: no case, this is normal.\nB: Walking well is expected at 18 months. Right for: no case, this is normal.\nC: Finger feeding is expected. Right for: no case, this is normal.\nE: Spontaneous scribble is an 18-month fine motor skill. Right for: no case, this is normal.\nRed herring: The grandmother's story about the cousin and the passed hearing screen tempt reassurance. The missing words and pointing are red flags.\nTakeaway: Speech and language is the most predictive domain of cognition.",
    "l": [
     "W3 6.1.1",
     "W3 7.1"
@@ -351,7 +351,7 @@
     "Secure with a sensitive temperament"
    ],
    "a": 2,
-   "e": "Correct: C. Insecure-ambivalent infants are highly distressed on separation, angry and reluctant on reunion while still wanting proximity, and will not be calmed by a stranger. Caregivers are inconsistent.\nA: A secure infant is comforted on return and goes back to exploring.\nB: An avoidant infant shows little response to separation and return.\nD: Disorganized infants show contradictory behaviours, like freezing or rocking, often with frightening caregiving.\nE: Temperament is not an attachment style in the notes.\nRed herring: Her brother's secure play and her father's temperament comment distract. Inconsistent caregiving and angry reunion define ambivalent attachment.\nTakeaway: Secure attachment is about 60-65% of infants.",
+   "e": "Correct: C. Insecure-ambivalent infants are highly distressed on separation, angry and reluctant on reunion while still wanting proximity, and will not be calmed by a stranger. Caregivers are inconsistent.\nA: A secure infant is comforted on return and goes back to exploring. Right for: an infant soothed quickly on reunion.\nB: An avoidant infant shows little response to separation and return. Right for: an infant who ignores the parent's leaving and return.\nD: Disorganized infants show contradictory behaviours, like freezing or rocking, often with frightening caregiving. Right for: an infant who freezes or rocks on reunion.\nE: Temperament is not an attachment style in the notes. Right for: no case.\nRed herring: Her brother's secure play and her father's temperament comment distract. Inconsistent caregiving and angry reunion define ambivalent attachment.\nTakeaway: Secure attachment is about 60-65% of infants.",
    "l": [
     "W3 6.5",
     "W3 6.6"
@@ -368,7 +368,7 @@
     "Population risk, as he passes a Y to sons"
    ],
    "a": 4,
-   "e": "Correct: E. The pattern fits X-linked inheritance: males affected, passed through female carriers. Daniel is healthy, so he does not carry the variant on his X. Fathers pass a Y to sons, and affected males cannot transmit the condition to their sons.\nA: Autosomal dominant shows affected people in each generation and affects both sexes.\nB: A healthy male does not carry an X-linked lethal variant.\nC: Autosomal recessive needs both parents to be carriers. Anna has no family history, and the pattern is X-linked.\nD: His mother's carrier risk matters for her sons, not for Daniel's sons.\nRed herring: The paternal cousin rumour and his mother's carrier risk tempt a higher figure. Daniel passes a Y chromosome to his sons.\nTakeaway: Carrier females are sometimes mildly affected due to skewed X inactivation.",
+   "e": "Correct: E. The pattern fits X-linked inheritance: males affected, passed through female carriers. Daniel is healthy, so he does not carry the variant on his X. Fathers pass a Y to sons, and affected males cannot transmit the condition to their sons.\nA: Autosomal dominant shows affected people in each generation and affects both sexes. Right for: a dominant disorder in an affected parent.\nB: A healthy male does not carry an X-linked lethal variant. Right for: an affected woman's sons.\nC: Autosomal recessive needs both parents to be carriers. Anna has no family history, and the pattern is X-linked. Right for: two carrier parents.\nD: His mother's carrier risk matters for her sons, not for Daniel's sons. Right for: the risk to Daniel's brothers.\nRed herring: The paternal cousin rumour and his mother's carrier risk tempt a higher figure. Daniel passes a Y chromosome to his sons.\nTakeaway: Carrier females are sometimes mildly affected due to skewed X inactivation.",
    "l": [
     "W3 4.4",
     "W3 1.5"
@@ -385,7 +385,7 @@
     "Fetal anatomy scan now, since it screens for trisomies at 12 weeks"
    ],
    "a": 3,
-   "e": "Correct: D. NIPT assesses cell-free fetal DNA from the placenta and screens for T13, T18, T21, X and Y. It is indicated with maternal age 40+ or a positive eFTS, and it is non-invasive.\nA: Her positive eFTS and age are indications for NIPT whatever her NT.\nB: Amniocentesis is diagnostic but invasive, with a 1/200 miscarriage risk, and is done at 15-20 weeks.\nC: CVS carries a 1/100 miscarriage risk.\nE: The fetal anatomy scan is at 18-20 weeks and screens for malformations.\nRed herring: Her sister's miscarriage and her NT under 3.5 mm distract. She wants a non-invasive screen, and she meets two NIPT indications.\nTakeaway: CVS is done at 11-13 weeks, amniocentesis at 15-20 weeks.",
+   "e": "Correct: D. NIPT assesses cell-free fetal DNA from the placenta and screens for T13, T18, T21, X and Y. It is indicated with maternal age 40+ or a positive eFTS, and it is non-invasive.\nA: Her positive eFTS and age are indications for NIPT whatever her NT. Right for: no case.\nB: Amniocentesis is diagnostic but invasive, with a 1/200 miscarriage risk, and is done at 15-20 weeks. Right for: a woman who wants a diagnosis after 15 weeks.\nC: CVS carries a 1/100 miscarriage risk. Right for: a woman who wants a diagnosis at 11 to 13 weeks and accepts the risk.\nE: The fetal anatomy scan is at 18-20 weeks and screens for malformations. Right for: mid-pregnancy structural screening.\nRed herring: Her sister's miscarriage and her NT under 3.5 mm distract. She wants a non-invasive screen, and she meets two NIPT indications.\nTakeaway: CVS is done at 11-13 weeks, amniocentesis at 15-20 weeks.",
    "l": [
     "W3 2.6",
     "W3 2.5"
@@ -402,7 +402,7 @@
     "No further testing, since a normal karyotype rules out a chromosome cause"
    ],
    "a": 3,
-   "e": "Correct: D. Microarray shows gene content of chromosome imbalance and is ordered for moderate to severe developmental delay and multiple congenital anomalies. His features fit DiGeorge syndrome, a 22q11.2 microdeletion too small for a karyotype.\nA: Newborn screening targets metabolic and other treatable disorders, not his pattern.\nB: A karyotype shows structure and balanced rearrangements, not small microdeletions.\nC: One miscarriage does not meet the 3+ miscarriage indication.\nE: A normal karyotype does not rule out a microdeletion.\nRed herring: The normal karyotype and the single miscarriage distract. His cleft palate, heart defect, low calcium and infections fit a microdeletion.\nTakeaway: DiGeorge: cleft palate, congenital heart defect, hypocalcemia, immunodeficiency.",
+   "e": "Correct: D. Microarray shows gene content of chromosome imbalance and is ordered for moderate to severe developmental delay and multiple congenital anomalies. His features fit DiGeorge syndrome, a 22q11.2 microdeletion too small for a karyotype.\nA: Newborn screening targets metabolic and other treatable disorders, not his pattern. Right for: a newborn at risk of a treatable metabolic disease.\nB: A karyotype shows structure and balanced rearrangements, not small microdeletions. Right for: a suspected trisomy or balanced translocation.\nC: One miscarriage does not meet the 3+ miscarriage indication. Right for: a couple with 3 or more miscarriages.\nE: A normal karyotype does not rule out a microdeletion. Right for: no case.\nRed herring: The normal karyotype and the single miscarriage distract. His cleft palate, heart defect, low calcium and infections fit a microdeletion.\nTakeaway: DiGeorge: cleft palate, congenital heart defect, hypocalcemia, immunodeficiency.",
    "l": [
     "W3 8.2",
     "W3 9.2"
@@ -419,7 +419,7 @@
     "A loss of about 7%, so she must switch to formula now"
    ],
    "a": 2,
-   "e": "Correct: C. Her loss is 0.25 kg of 3.60 kg, about 7%. Newborns lose 5-10% of weight in the first 1-3 days and regain birth weight by 10-14 days.\nA: Birth weight is regained by 10-14 days, not 3.\nB: Failure to thrive needs weight under 3% and below family norms or crossing 2 major lines over time.\nD: Her loss is about 7%, not 15%.\nE: Normal loss does not call for switching to formula.\nRed herring: The grandmother's insistence and the jaundice tempt formula. Good output and a 7% loss are normal.\nTakeaway: Exclusive breastfeeding to 6 months with 400 IU/day vitamin D.",
+   "e": "Correct: C. Her loss is 0.25 kg of 3.60 kg, about 7%. Newborns lose 5-10% of weight in the first 1-3 days and regain birth weight by 10-14 days.\nA: Birth weight is regained by 10-14 days, not 3. Right for: no case.\nB: Failure to thrive needs weight under 3% and below family norms or crossing 2 major lines over time. Right for: an older infant crossing 2 major lines.\nD: Her loss is about 7%, not 15%. Right for: a newborn who lost well over 10%.\nE: Normal loss does not call for switching to formula. Right for: no case.\nRed herring: The grandmother's insistence and the jaundice tempt formula. Good output and a 7% loss are normal.\nTakeaway: Exclusive breastfeeding to 6 months with 400 IU/day vitamin D.",
    "l": [
     "W3 12.2",
     "W3 6.1.5"
@@ -435,7 +435,7 @@
     "Uniparental disomy"
    ],
    "a": 2,
-   "e": "Correct: C. In a Robertsonian translocation chromosome 21 attaches to chromosome 14. A carrier is healthy but has a risk of trisomy 21 offspring.\nA: A reciprocal translocation exchanges segments between non-homologous chromosomes.\nB: Mosaicism is a mixture of cell lines.\nD: Uniparental disomy is both chromosomes from the same parent.\nRed herring: His good health tempts calling it balanced reciprocal.",
+   "e": "Correct: C. In a Robertsonian translocation chromosome 21 attaches to chromosome 14. A carrier is healthy but has a risk of trisomy 21 offspring.\nA: A reciprocal translocation exchanges segments between non-homologous chromosomes. Right for: a swap of pieces between two chromosomes.\nB: Mosaicism is a mixture of cell lines. Right for: a person with two cell lines, such as mosaic trisomy 21.\nD: Uniparental disomy is both chromosomes from the same parent. Right for: Prader-Willi or Angelman from two copies from one parent.\nRed herring: His good health tempts calling it balanced reciprocal.",
    "l": [
     "W3 8.4"
    ]
@@ -450,7 +450,7 @@
     "Incomplete penetrance"
    ],
    "a": 1,
-   "e": "Correct: B. Anticipation means symptoms become more apparent or severe with each new generation, as in triple repeat disorders.\nA: Pleiotropy is one variant causing effects in different organs.\nC: Locus heterogeneity is different genes causing the same phenotype.\nD: Incomplete penetrance means some carriers show no signs.\nRed herring: The varied severity tempts penetrance.",
+   "e": "Correct: B. Anticipation means symptoms become more apparent or severe with each new generation, as in triple repeat disorders.\nA: Pleiotropy is one variant causing effects in different organs. Right for: Marfan syndrome affecting eye, heart and skeleton.\nC: Locus heterogeneity is different genes causing the same phenotype. Right for: hearing loss from two different genes.\nD: Incomplete penetrance means some carriers show no signs. Right for: a carrier who never develops the disease.\nRed herring: The varied severity tempts penetrance.",
    "l": [
     "W3 1.4"
    ]
@@ -465,7 +465,7 @@
     "No honey before 12 months, no delay of allergens"
    ],
    "a": 3,
-   "e": "Correct: D. No honey under 12 months because of infantile botulism. There is no delay in starting allergenic foods such as eggs and peanut products.\nA: Honey is not given before 12 months, and allergenic foods are not delayed.\nB: Honey is not given before 12 months.\nC: Allergenic foods are not delayed.\nRed herring: The grandmother's allergy fear tempts delaying peanut.",
+   "e": "Correct: D. No honey under 12 months because of infantile botulism. There is no delay in starting allergenic foods such as eggs and peanut products.\nA: Honey is not given before 12 months, and allergenic foods are not delayed. Right for: no case.\nB: Honey is not given before 12 months. Right for: no case under 12 months.\nC: Allergenic foods are not delayed. Right for: no case.\nRed herring: The grandmother's allergy fear tempts delaying peanut.",
    "l": [
     "W3 11.1.3"
    ]
@@ -480,7 +480,7 @@
     "It screens for 3 metabolic disorders only"
    ],
    "a": 2,
-   "e": "Correct: C. Ontario screens for 30 metabolic disorders, most of them autosomal recessive. Wilson and Jungner criteria require treatable diseases with an asymptomatic stage.\nA: Screened conditions must be treatable.\nB: An asymptomatic stage is part of the criteria.\nD: The program screens for 30 metabolic disorders.\nRed herring: The parent's worry about untreatable disease tempts B.",
+   "e": "Correct: C. Ontario screens for 30 metabolic disorders, most of them autosomal recessive. Wilson and Jungner criteria require treatable diseases with an asymptomatic stage.\nA: Screened conditions must be treatable. Right for: no case.\nB: An asymptomatic stage is part of the criteria. Right for: no case.\nD: The program screens for 30 metabolic disorders. Right for: no case.\nRed herring: The parent's worry about untreatable disease tempts B.",
    "l": [
     "W3 3.1",
     "W3 3.2"
@@ -497,7 +497,7 @@
     "ADHD criteria are met, since symptoms started before age 12"
    ],
    "a": 3,
-   "e": "Correct: D. ADHD needs 6+ symptoms persisting at least 6 months, present in two or more settings, with clear impact on function. Leo's symptoms span two months and appear only at school after a move and a family separation.\nA: Average grades do not rule out ADHD. The criteria are not yet met.\nB: Family history raises risk but does not make the diagnosis.\nC: One elevated rating scale from one setting does not meet criteria.\nE: Onset before 12 is one criterion. Duration and settings are not met.\nRed herring: His brother's ADHD and the teacher's form tempt diagnosis. The short duration, one setting and recent stressors argue against it.\nTakeaway: ADHD workup: thorough history from multiple settings, rating scales and psychological tests.",
+   "e": "Correct: D. ADHD needs 6+ symptoms persisting at least 6 months, present in two or more settings, with clear impact on function. Leo's symptoms span two months and appear only at school after a move and a family separation.\nA: Average grades do not rule out ADHD. The criteria are not yet met. Right for: no case.\nB: Family history raises risk but does not make the diagnosis. Right for: no case.\nC: One elevated rating scale from one setting does not meet criteria. Right for: no case.\nE: Onset before 12 is one criterion. Duration and settings are not met. Right for: no case.\nRed herring: His brother's ADHD and the teacher's form tempt diagnosis. The short duration, one setting and recent stressors argue against it.\nTakeaway: ADHD workup: thorough history from multiple settings, rating scales and psychological tests.",
    "l": [
     "W4 7.2",
     "W4 7.1"
@@ -514,7 +514,7 @@
     "They are barred in immunocompromised people, pregnancy and neonates"
    ],
    "a": 4,
-   "e": "Correct: E. Live attenuated vaccines are contraindicated in immunocompromised people, pregnant women and neonates. Arjun is healthy, so the contraindication applies to the recipient, not to the family.\nA: Live vaccines are unstable and need careful storage.\nB: Non-live vaccines need primary series and boosters. Live vaccines give longer lasting immunity.\nC: Live vaccines sometimes result in vaccine-strain disease.\nD: A resolved mild cold is not a listed contraindication.\nRed herring: His grandmother's chemotherapy and Priya's pregnancy tempt withholding. The contraindication list refers to the person receiving the vaccine.\nTakeaway: Healthy children shed vaccine virus in stool for up to 1 month.",
+   "e": "Correct: E. Live attenuated vaccines are contraindicated in immunocompromised people, pregnant women and neonates. Arjun is healthy, so the contraindication applies to the recipient, not to the family.\nA: Live vaccines are unstable and need careful storage. Right for: no case.\nB: Non-live vaccines need primary series and boosters. Live vaccines give longer lasting immunity. Right for: a statement about non-live vaccines.\nC: Live vaccines sometimes result in vaccine-strain disease. Right for: a statement about inactivated vaccines.\nD: A resolved mild cold is not a listed contraindication. Right for: no case.\nRed herring: His grandmother's chemotherapy and Priya's pregnancy tempt withholding. The contraindication list refers to the person receiving the vaccine.\nTakeaway: Healthy children shed vaccine virus in stool for up to 1 month.",
    "l": [
     "W4 11.3"
    ]
@@ -530,7 +530,7 @@
     "Measles vaccine in 2 weeks, once the incubation is over"
    ],
    "a": 0,
-   "e": "Correct: A. For measles PEP, an immunocompetent person over 6 months gets the vaccine within 72 hours. Immune globulin within 4-6 days is for the immunocompromised, pregnant women and infants under 6 months.\nB: Measles PEP is vaccine or IG, not antivirals.\nC: Exposure needs PEP even without symptoms.\nD: IG is for immunocompromised people, pregnant women and infants under 6 months, like his sister.\nE: The vaccine is given within 72 hours as PEP.\nRed herring: The friend's child who got IG tempts B. Kai is immunocompetent and over 6 months.\nTakeaway: High R0 diseases like measles need higher immunization coverage for herd immunity.",
+   "e": "Correct: A. For measles PEP, an immunocompetent person over 6 months gets the vaccine within 72 hours. Immune globulin within 4-6 days is for the immunocompromised, pregnant women and infants under 6 months.\nB: Measles PEP is vaccine or IG, not antivirals. Right for: no case.\nC: Exposure needs PEP even without symptoms. Right for: no case.\nD: IG is for immunocompromised people, pregnant women and infants under 6 months, like his sister. Right for: his infant sister.\nE: The vaccine is given within 72 hours as PEP. Right for: no case.\nRed herring: The friend's child who got IG tempts B. Kai is immunocompetent and over 6 months.\nTakeaway: High R0 diseases like measles need higher immunization coverage for herd immunity.",
    "l": [
     "W4 11.1"
    ]
@@ -546,7 +546,7 @@
     "Physical health and fitness"
    ],
    "a": 0,
-   "e": "Correct: A. Emotional readiness means tolerating separation from a parent, allowing correction and making friends. Mia struggles with all three.\nB: Cultural readiness means the family values school, which hers does.\nC: Cognitive readiness is achievement of previous milestones, which she has met.\nD: Academic readiness covers rhyming, fine motor writing and number concepts. She does well.\nE: Her hearing, vision and health are normal.\nRed herring: Her brother's reading problem tempts academic readiness. Her separation distress and reaction to correction point to emotional readiness.\nTakeaway: If a child is not ready, consider smaller group learning, remediation or specialized programming.",
+   "e": "Correct: A. Emotional readiness means tolerating separation from a parent, allowing correction and making friends. Mia struggles with all three.\nB: Cultural readiness means the family values school, which hers does. Right for: a family that does not value school.\nC: Cognitive readiness is achievement of previous milestones, which she has met. Right for: a child who has missed earlier milestones.\nD: Academic readiness covers rhyming, fine motor writing and number concepts. She does well. Right for: a child who cannot rhyme or count.\nE: Her hearing, vision and health are normal. Right for: a child with untreated hearing or vision loss.\nRed herring: Her brother's reading problem tempts academic readiness. Her separation distress and reaction to correction point to emotional readiness.\nTakeaway: If a child is not ready, consider smaller group learning, remediation or specialized programming.",
    "l": [
     "W4 5.2",
     "W4 4.4"
@@ -563,7 +563,7 @@
     "Separation"
    ],
    "a": 1,
-   "e": "Correct: B. Integration accepts the receiving culture and retains the heritage culture. Amir does both.\nA: Marginalization rejects both cultures.\nC: Assimilation accepts the receiving culture and rejects the heritage culture. He keeps his heritage.\nD: Reactive ethnicity follows discrimination, leading minorities to hold more tightly to heritage culture.\nE: Separation rejects the receiving culture and keeps heritage, like his cousin.\nRed herring: His parents' fear about Canadian music tempts assimilation, and his cousin models separation.\nTakeaway: HEADSS: home, education, activities, drugs, sexuality, suicide.",
+   "e": "Correct: B. Integration accepts the receiving culture and retains the heritage culture. Amir does both.\nA: Marginalization rejects both cultures. Right for: a teen who rejects both cultures.\nC: Assimilation accepts the receiving culture and rejects the heritage culture. He keeps his heritage. Right for: a teen who drops his heritage.\nD: Reactive ethnicity follows discrimination, leading minorities to hold more tightly to heritage culture. Right for: a teen who turns to heritage after discrimination.\nE: Separation rejects the receiving culture and keeps heritage, like his cousin. Right for: his cousin.\nRed herring: His parents' fear about Canadian music tempts assimilation, and his cousin models separation.\nTakeaway: HEADSS: home, education, activities, drugs, sexuality, suicide.",
    "l": [
     "W4 3.1",
     "W4 4.7"
@@ -580,7 +580,7 @@
     "Admit to hospital for observation of the crying"
    ],
    "a": 1,
-   "e": "Correct: B. Colic is prolonged crying over 3 hours a day, more than 3 days a week for more than 3 weeks, in a well infant, peaking at 6 weeks. Treatment is careful evaluation for causes of discomfort, reassurance and support or respite.\nA: She has no signs of allergy and is thriving.\nC: A full exam found no hidden cause, so imaging is not needed.\nD: She has no vomiting or signs of reflux.\nE: She is well and thriving.\nRed herring: The father's online allergy reading tempts B. A thriving infant with normal exam fits colic.\nTakeaway: Hidden causes of discomfort include otitis media, hair tourniquet, constipation and UTI.",
+   "e": "Correct: B. Colic is prolonged crying over 3 hours a day, more than 3 days a week for more than 3 weeks, in a well infant, peaking at 6 weeks. Treatment is careful evaluation for causes of discomfort, reassurance and support or respite.\nA: She has no signs of allergy and is thriving. Right for: an infant with blood in stool, rash or poor growth.\nC: A full exam found no hidden cause, so imaging is not needed. Right for: no case.\nD: She has no vomiting or signs of reflux. Right for: no case.\nE: She is well and thriving. Right for: an unwell infant.\nRed herring: The father's online allergy reading tempts B. A thriving infant with normal exam fits colic.\nTakeaway: Hidden causes of discomfort include otitis media, hair tourniquet, constipation and UTI.",
    "l": [
     "W4 5.1",
     "W4 5.5"
@@ -596,7 +596,7 @@
     "MHC Class I to CD4 T-cells"
    ],
    "a": 2,
-   "e": "Correct: C. MHC Class I is on all nucleated cells and presents peptides from cytosolic proteins, including intracellular pathogens, to CD8 cytotoxic T-cells.\nA: Class II presents external proteins on immune cells, not a liver cell's cytosolic viral proteins.\nB: Class II binds CD4 T-cells.\nD: Class I binds CD8, not CD4, T-cells.\nRed herring: The student's helper T-cell idea tempts C.",
+   "e": "Correct: C. MHC Class I is on all nucleated cells and presents peptides from cytosolic proteins, including intracellular pathogens, to CD8 cytotoxic T-cells.\nA: Class II presents external proteins on immune cells, not a liver cell's cytosolic viral proteins. Right for: a dendritic cell showing engulfed antigen.\nB: Class II binds CD4 T-cells. Right for: no case.\nD: Class I binds CD8, not CD4, T-cells. Right for: no case.\nRed herring: The student's helper T-cell idea tempts C.",
    "l": [
     "W4 11.2",
     "W4 11.5"
@@ -612,7 +612,7 @@
     "Active immunity"
    ],
    "a": 0,
-   "e": "Correct: A. Passive immunity is the transfer of immunoglobulins from human or animal sources, including placental transfer.\nB: Herd immunity is population immunity.\nC: Innate immunity uses PRRs and acts immediately, not transferred antibodies.\nD: Active immunity is when the body makes its own antibodies after an antigen, as with vaccines.\nRed herring: The mother's vaccine comparison tempts active immunity.",
+   "e": "Correct: A. Passive immunity is the transfer of immunoglobulins from human or animal sources, including placental transfer.\nB: Herd immunity is population immunity. Right for: an unvaccinated child protected by high coverage.\nC: Innate immunity uses PRRs and acts immediately, not transferred antibodies. Right for: the first non-specific defence.\nD: Active immunity is when the body makes its own antibodies after an antigen, as with vaccines. Right for: a vaccinated baby.\nRed herring: The mother's vaccine comparison tempts active immunity.",
    "l": [
     "W4 11.1"
    ]
@@ -627,7 +627,7 @@
     "Upstream"
    ],
    "a": 1,
-   "e": "Correct: B. Downstream interventions increase equitable access, at an individual or family level, to health and social services.\nA: Midstream interventions reduce exposure to hazards or promote healthy behaviours.\nC: Primordial prevention prevents risk factors in the whole population.\nD: Upstream interventions reform fundamental social and economic structures at the macro policy level.\nRed herring: The budget change tempts B, but the passes help families reach services.",
+   "e": "Correct: B. Downstream interventions increase equitable access, at an individual or family level, to health and social services.\nA: Midstream interventions reduce exposure to hazards or promote healthy behaviours. Right for: fixing mould in local housing.\nC: Primordial prevention prevents risk factors in the whole population. Right for: stopping risk factors from appearing.\nD: Upstream interventions reform fundamental social and economic structures at the macro policy level. Right for: national income or housing policy.\nRed herring: The budget change tempts B, but the passes help families reach services.",
    "l": [
     "W4 7.5",
     "W1 10.5"
@@ -643,7 +643,7 @@
     "News given in one meeting only"
    ],
    "a": 2,
-   "e": "Correct: C. In the informing interview, both parents are present, the provider is familiar, the diagnosis is given in a timely manner, and time is available at later meetings.\nA: The provider should be familiar to the parents.\nB: The diagnosis is given in a timely manner.\nD: Time is available at subsequent meetings to review information again.\nRed herring: The father's offer to hear it later tempts splitting the news.",
+   "e": "Correct: C. In the informing interview, both parents are present, the provider is familiar, the diagnosis is given in a timely manner, and time is available at later meetings.\nA: The provider should be familiar to the parents. Right for: no case.\nB: The diagnosis is given in a timely manner. Right for: no case.\nD: Time is available at subsequent meetings to review information again. Right for: no case.\nRed herring: The father's offer to hear it later tempts splitting the news.",
    "l": [
     "W4 8.8"
    ]
