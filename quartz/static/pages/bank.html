@@ -413,6 +413,56 @@ details.pick summary small{font-family:var(--body);font-weight:400;font-size:13.
 .acc tr.sep td{font-size:12.5px;font-weight:700;color:var(--faint);text-transform:uppercase;letter-spacing:.03em;padding-top:14px}
 .acc td b{margin-right:0}
 .acc td small{display:block;color:var(--muted);font-size:13px}
+/* Heat map: one grid per block, a column per week, a cell per module. Colour shows accuracy. */
+.heat{display:flex;flex-direction:column;gap:18px}
+.hkey{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:13px;color:var(--muted)}
+.hkey span{display:inline-flex;align-items:center;gap:6px}
+.hkey i{width:18px;height:14px;border-radius:4px;display:inline-block;border:1px solid var(--line)}
+.hb{border-top:3px solid var(--accent);padding-top:8px}
+.hb>header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;margin-bottom:8px}
+.hb>header b{font-family:var(--display);font-weight:800;font-size:16px;color:var(--accent)}
+.hb>header small{font-size:13px;color:var(--muted)}
+.hg{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px}
+.hw{display:flex;flex-direction:column;gap:4px;min-width:0}
+.hc{all:unset;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;border-radius:8px;padding:5px 8px;background:var(--soft);border:1px solid var(--line);color:var(--ink);font-size:12.5px;line-height:1.25;min-width:0}
+.hc .hn{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.hc .hv{display:flex;flex-direction:column;align-items:flex-end;font-size:12px;color:var(--muted);white-space:nowrap;line-height:1.15}
+.hc .hv b{font-family:var(--display);font-weight:800;font-size:14px;color:var(--ink)}
+.hc.wk{font-weight:700;font-size:13.5px;padding:7px 9px}
+.hc.wk .hv b{font-size:16px}
+/* Overview: every week in one strip, grouped by block. Tap a block to see its modules. */
+.hov{display:grid;grid-template-columns:4fr 4fr 4fr 3fr;gap:8px}
+.hob{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:5px;border-radius:10px;padding:6px;border:1.5px solid var(--line);border-top:3px solid var(--accent);background:var(--paper)}
+.hob[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.hob:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
+.hob>small{font-size:12.5px;font-weight:700;color:var(--accent);display:flex;justify-content:space-between;gap:6px}
+.hob>small span{color:var(--muted);font-weight:400}
+.how{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:3px}
+.how .hc{grid-template-columns:1fr;justify-items:center;text-align:center;padding:4px 2px;gap:0;font-size:12px;font-weight:700}
+.how .hc .hv{align-items:center}
+.how .hc .hv b{font-size:13px}
+.hc.h0{background:color-mix(in srgb,var(--bad) 34%,var(--paper));border-color:color-mix(in srgb,var(--bad) 50%,var(--paper))}
+.hc.h1{background:color-mix(in srgb,var(--bad) 13%,var(--paper));border-color:color-mix(in srgb,var(--bad) 28%,var(--paper))}
+.hc.h2{background:color-mix(in srgb,var(--ok) 13%,var(--paper));border-color:color-mix(in srgb,var(--ok) 28%,var(--paper))}
+.hc.h3{background:color-mix(in srgb,var(--ok) 34%,var(--paper));border-color:color-mix(in srgb,var(--ok) 50%,var(--paper))}
+.hc.few{background:var(--paper);border-style:dashed}
+.hc.none{background:var(--paper);color:var(--faint)}
+.hc.few .hv b{color:var(--muted)}
+.hc.none .hv b{color:var(--faint)}
+.hkey i.h0,.hkey i.h1,.hkey i.h2,.hkey i.h3{border:0}
+.hkey i.h0{background:color-mix(in srgb,var(--bad) 34%,var(--paper))}.hkey i.h1{background:color-mix(in srgb,var(--bad) 13%,var(--paper))}
+.hkey i.h2{background:color-mix(in srgb,var(--ok) 13%,var(--paper))}.hkey i.h3{background:color-mix(in srgb,var(--ok) 34%,var(--paper))}
+.hkey i.few{border-style:dashed;background:var(--paper)}
+/* Dark paper needs stronger tints for the two middle steps to read. */
+:root[data-theme="dark"] .hc.h1,:root[data-theme="dark"] .hkey i.h1{background:color-mix(in srgb,var(--bad) 22%,var(--paper))}
+:root[data-theme="dark"] .hc.h2,:root[data-theme="dark"] .hkey i.h2{background:color-mix(in srgb,var(--ok) 20%,var(--paper))}
+button.hc{cursor:pointer}
+button.hc:hover{box-shadow:0 0 0 2px var(--accent)}
+button.hc:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
+@media (max-width:620px){
+  .hov{grid-template-columns:1fr 1fr}
+  .hg{grid-template-columns:minmax(0,1fr)}
+}
 .wrongl{grid-column:1/-1}
 .wrongl a{color:var(--pri);font-weight:700}
 /* Your data */
@@ -635,8 +685,9 @@ function applyHash(){
   else if(m && m[1]==="b"){ prefs.weeks = Object.keys(D.weeks).map(Number).filter(w=>WEEK_BLOCK(w)===+m[2]); prefs.kind="custom"; view="build"; }
   else if(ts){ prefs.kind=ts.k; prefs.pick[ts.k]=ts.slug; view="build"; }
   else if(h==="resume"){ const x=allSes().find(y=>!y.fin && !y.done); if(x){ ses=x; view="ses"; } }
-  if(h && h!=="backup") cue=false;   // a link chose what to show, so there is nothing to point out
+  if(h && h!=="backup" && h!=="heat") cue=false;   // a link chose what to show, so there is nothing to point out
   render();
+  if(h==="heat"){ accOpen=true; accBy="heat"; render(); const el=$("#acc"); if(el){ el.open=true; el.scrollIntoView({block:"start"}); } }
   if(h==="backup"){ const el=$("#data"); if(el){ el.open=true; el.scrollIntoView({block:"start"}); } }
 }
 
@@ -861,7 +912,7 @@ function youPanel(){
       ${qs("bad", `Redo mistakes${st.bad.length?` (${st.bad.length})`:""}`, st.bad.length?`Up to 20 you got wrong, any week`:"Nothing to redo yet", st.bad.length>0)}
       ${qs("weak", wk?`Weakest: Week ${wk.w}`:"Weakest week", wk?`${esc(D.weeks[wk.w]||"")}, ${Math.round(100*wk.pc)}% right so far`:"Shows up after 5 answers in a week", !!wk, wk?WEEK_BLOCK(wk.w):0)}
     </div>
-    ${st.a?`<details class="accd" id="acc" ${accOpen?"open":""}><summary>Accuracy by source, topic and objective</summary><div id="accbody"></div></details>`:""}
+    ${st.a?`<details class="accd" id="acc" ${accOpen?"open":""}><summary>Heat map and accuracy by week, topic and objective</summary><div id="accbody"></div></details>`:""}
   </section>`;
 }
 /* One tap starts a session in the chosen mode. It leaves your builder choices as they are. */
@@ -941,7 +992,55 @@ function wireNarrow(){
 }
 
 /* ---------- accuracy by source, topic and objective ---------- */
-let accBy="src", accOpen=false;
+let accBy="heat", accOpen=false;
+/* ---------- heat map: each block's weeks and modules, coloured by how often you got them right ---------- */
+/* Every answered question counts once in its week, and once in each module it lists. Weekly banks,
+   practice tests and the exam all count. Removed ("gone") questions never reach the bank data. */
+const HEAT_MIN=3; let heatB=0;
+const weekOfQ = q => q.w || (q.m && q.m.length ? q.m[0][0] : 0);
+function heatData(){
+  const wk={}, md={}, mods={};
+  Q.forEach(q=>{ (q.m||[]).forEach(([w,m])=>{ (mods[w]=mods[w]||new Set()).add(m); }); });
+  Q.forEach(q=>{ const s=state(q); if(s==="new") return; const ok=s==="ok"?1:0, w=weekOfQ(q);
+    if(w){ const v=wk[w]=wk[w]||{a:0,r:0,o:{a:0,r:0}}; v.a++; v.r+=ok; if(!(q.m&&q.m.length)){ v.o.a++; v.o.r+=ok; } }
+    (q.m||[]).forEach(([w2,m])=>{ const k=w2+"|"+m, v=md[k]=md[k]||{a:0,r:0}; v.a++; v.r+=ok; });
+  });
+  return {wk, md, mods};
+}
+const heatCls = v => !v||!v.a ? "none" : v.a<HEAT_MIN ? "few" : (p=>p<.5?"h0":p<.7?"h1":p<.85?"h2":"h3")(v.r/v.a);
+const heatVal = v => !v||!v.a ? `<b>–</b><span>not yet</span>` : `<b>${Math.round(100*v.r/v.a)}%</b><span>${v.r} / ${v.a}</span>`;
+const heatTip = (name,v) => name+": "+(!v||!v.a ? "not answered yet" : `${Math.round(100*v.r/v.a)}% right, ${v.r} of ${v.a}`+(v.a<HEAT_MIN?" (too few to colour)":""));
+/* Weekly questions to practise for a week or a module, so a cell only becomes a button when there are some. */
+const heatPool = k => k.startsWith("w") ? Q.filter(q=>q.src!=="test" && q.w===+k.slice(1)) : Q.filter(q=>q.src!=="test" && (q.m||[]).some(([w,m])=>w+"|"+m===k));
+function heatHtml(){
+  const H=heatData();
+  if(!Object.keys(H.wk).length) return `<p class="hint">Answer a few questions and your heat map fills in here.</p>`;
+  const cell=(k,name,v,cls)=>{ const tip=heatTip(name,v), can=heatPool(k).length>0;
+    const inner=`<span class="hn">${esc(name)}</span><span class="hv">${heatVal(v)}</span>`;
+    return can ? `<button class="hc ${cls} ${heatCls(v)}" data-heat="${esc(k)}" title="${esc(tip)}. Tap to practise." aria-label="${esc(tip)}. Practise">${inner}</button>`
+               : `<div class="hc ${cls} ${heatCls(v)}" title="${esc(tip)}" role="img" aria-label="${esc(tip)}">${inner}</div>`; };
+  const blocks=[...new Set(Object.keys(D.weeks).map(w=>WEEK_BLOCK(+w)))].sort();
+  const weeksOf=b=>Object.keys(D.weeks).map(Number).filter(w=>WEEK_BLOCK(w)===b).sort((x,y)=>x-y);
+  const tot=b=>{ let a=0,r=0; weeksOf(b).forEach(w=>{ const v=H.wk[w]; if(v){ a+=v.a; r+=v.r; } }); return {a,r}; };
+  /* Open on the block you are weakest in (10 or more answers), else the first one you started. */
+  if(!heatB){ let best=null; blocks.forEach(b=>{ const t=tot(b); if(t.a>=10 && (!best||t.r/t.a<best.p)) best={b,p:t.r/t.a}; });
+    heatB = best ? best.b : (blocks.find(b=>tot(b).a)||blocks[0]); }
+  const ov=`<div class="hov" role="group" aria-label="Pick a block">${blocks.map(b=>{ const t=tot(b), ws=weeksOf(b);
+    return `<button class="hob" data-heatb="${b}" aria-pressed="${heatB===b}" style="--accent:var(--b${b})"><small>Block ${b}<span>${t.a?Math.round(100*t.r/t.a)+"%":"–"}</span></small><span class="how" style="--n:${ws.length}">${ws.map(w=>{ const v=H.wk[w];
+      return `<span class="hc ${heatCls(v)}" title="${esc(heatTip("Week "+w+": "+(D.weeks[w]||""),v))}"><span class="hn">W${w}</span><span class="hv"><b>${v&&v.a?Math.round(100*v.r/v.a)+"%":"–"}</b></span></span>`; }).join("")}</span></button>`; }).join("")}</div>`;
+  const key=`<div class="hkey" aria-hidden="true"><span><i class="h0"></i>Under 50%</span><span><i class="h1"></i>50 to 69%</span><span><i class="h2"></i>70 to 84%</span><span><i class="h3"></i>85% and up</span><span><i class="few"></i>Fewer than ${HEAT_MIN} answered</span></div>`;
+  const out=[heatB].map(b=>{
+    const weeks=Object.keys(D.weeks).map(Number).filter(w=>WEEK_BLOCK(w)===b).sort((x,y)=>x-y);
+    let a=0,r=0; weeks.forEach(w=>{ const v=H.wk[w]; if(v){ a+=v.a; r+=v.r; } });
+    let weak=null; weeks.forEach(w=>[...(H.mods[w]||[])].forEach(m=>{ const v=H.md[w+"|"+m]; if(v&&v.a>=HEAT_MIN){ const p=v.r/v.a; if(!weak||p<weak.p) weak={m,p}; } }));
+    const bname=(D.blocks&&D.blocks[b]&&(D.blocks[b].name||D.blocks[b].title||D.blocks[b]))||"";
+    const cols=weeks.map(w=>{ const v=H.wk[w], ms=[...(H.mods[w]||[])].sort((x,y)=>x.localeCompare(y,undefined,{numeric:true}));
+      const other=v&&v.o.a ? cell("w"+w,"Elentra, no module listed",v.o,"") : "";
+      return `<div class="hw">${cell("w"+w,`Week ${w}: ${D.weeks[w]||""}`,v,"wk")}${ms.map(m=>cell(w+"|"+m,m,H.md[w+"|"+m],"")).join("")}${other}</div>`; }).join("");
+    return `<section class="hb" data-b="${b}" style="--accent:var(--b${b})" aria-label="Block ${b}"><header><b>Block ${b}${typeof bname==="string"&&bname?": "+esc(bname):""}</b><small>${a?`${Math.round(100*r/a)}% right, ${r} of ${a}`:"Not started"}${weak&&weak.p<.7?` · Weakest: ${esc(weak.m)} (${Math.round(100*weak.p)}%)`:""}</small></header><div class="hg" style="--n:${weeks.length}">${cols}</div></section>`;
+  }).join("");
+  return `<p class="hint">Every question you have answered, weekly and test. Pick a block to see its modules. Tap a week or module to practise up to 20 weekly questions there, missed and new first.</p>${key}<div class="heat">${ov}${out}</div>`;
+}
 function accRows(){
   const g={};
   Q.forEach(q=>{ const s=state(q); if(s==="new") return;
@@ -953,14 +1052,18 @@ function accRows(){
   return Object.entries(g).map(([k,v])=>Object.assign({k, pc:v.r/v.a},v));
 }
 function accHtml(){
+  if(accBy==="heat") return accSeg()+heatHtml();
   const rows=accRows(), enough=rows.filter(r=>r.a>=3).sort((x,y)=>x.pc-y.pc||y.a-x.a), few=rows.filter(r=>r.a<3).sort((x,y)=>y.a-x.a);
   const name = k => accBy==="topic" ? `<b>Week ${esc(k.split("|")[0].slice(1))}</b>: ${esc(k.split("|").slice(1).join("|"))}` : accBy==="obj" ? `<b>${esc(k)}</b> ${esc(D.objectives[k]||"")}` : `<b>${esc(k)}</b>`;
   const row = r => { const pc=Math.round(100*r.pc), cls=pc>=70?"hi":pc>=50?"mid":"lo", pr=accBy!=="src";
     return `<tr><td>${name(r.k)}<span class="meter"><i class="${cls}" style="width:${pc}%"></i></span></td><td><span class="pc ${cls}">${pc}%</span><small>${r.r} / ${r.a}</small></td><td>${pr?`<button class="linkbtn" data-acc="${esc(r.k)}">Practise</button>`:""}</td></tr>`; };
-  const tb=(k,t)=>`<button data-accby="${k}" aria-pressed="${accBy===k}">${t}</button>`;
-  return `<div class="seg">${tb("src","By source")}${tb("topic","By topic")}${tb("obj","By objective")}</div>
+  return `${accSeg()}
     ${rows.length?`<p class="hint">${accBy==="src"?"Every question you have answered, weekly and test.":"Weakest first. Rows need 3 answers to be ranked. Practise starts up to 20 weekly questions there, missed and new first."}</p>
     <table class="past acc"><tbody>${enough.map(row).join("")}${few.length?`<tr class="sep"><td colspan="3">Fewer than 3 answered</td></tr>`+few.map(row).join(""):""}</tbody></table>`:`<p class="hint">Answer a few questions and your accuracy shows up here.</p>`}`;
+}
+function accSeg(){
+  const tb=(k,t)=>`<button data-accby="${k}" aria-pressed="${accBy===k}">${t}</button>`;
+  return `<div class="seg">${tb("heat","Heat map")}${tb("src","By source")}${tb("topic","By topic")}${tb("obj","By objective")}</div>`;
 }
 function wireYou(){
   const d=$("#acc"); if(!d) return;
@@ -972,6 +1075,13 @@ function wireYou(){
       const l=shuffle(all.filter(q=>state(q)!=="ok")).concat(shuffle(all.filter(q=>state(q)==="ok"))).slice(0,20);
       if(!l.length) return;
       newSession(shuffle(l).map(q=>q.id), accBy==="topic" ? "Topic: "+k.split("|").slice(1).join("|") : "Objective "+k);
+    });
+    document.querySelectorAll("[data-heatb]").forEach(b=>b.onclick=()=>{ heatB=+b.dataset.heatb; fill(); focusSel(`[data-heatb="${heatB}"]`); });
+    document.querySelectorAll("[data-heat]").forEach(b=>b.onclick=()=>{
+      const k=b.dataset.heat, all=heatPool(k);
+      const l=shuffle(all.filter(q=>state(q)!=="ok")).concat(shuffle(all.filter(q=>state(q)==="ok"))).slice(0,20);
+      if(!l.length) return;
+      newSession(shuffle(l).map(q=>q.id), k.startsWith("w") ? "Week "+k.slice(1)+": "+(D.weeks[k.slice(1)]||"") : "Topic: "+k.split("|").slice(1).join("|"));
     });
   };
   d.ontoggle=()=>{ accOpen=d.open; if(d.open) fill(); };
