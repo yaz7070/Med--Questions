@@ -395,83 +395,6 @@ html,body{overflow-x:clip}
 /* Restored choices */
 .cue{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:space-between;background:color-mix(in srgb,var(--pri) 8%,var(--paper));border:1.5px solid color-mix(in srgb,var(--pri) 35%,var(--line));border-radius:12px;padding:10px 14px;font-size:14.5px}
 .cue-b{display:flex;gap:16px}
-/* Narrow down */
-.find{display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:10px;padding:0 12px;background:var(--paper);color:var(--faint)}
-.find:focus-within{border-color:var(--pri)}
-.find input{flex:1;min-width:0;border:0;background:none;font:inherit;font-size:16px;color:var(--ink);padding:10px 0;outline:none}
-details.pick{border:1.5px solid var(--line);border-radius:12px;background:var(--paper)}
-details.pick summary{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:11px 14px;cursor:pointer;list-style:none;font-family:var(--display);font-weight:700;font-size:15.5px}
-details.pick summary::-webkit-details-marker{display:none}
-details.pick summary span::before{content:"▸";display:inline-block;margin-right:8px;color:var(--faint);transition:transform .15s ease}
-details.pick[open] summary span::before{transform:rotate(90deg)}
-details.pick summary small{font-family:var(--body);font-weight:400;font-size:13.5px;color:var(--muted)}
-.plist{max-height:340px;overflow:auto;padding:0 6px 8px;border-top:1px solid var(--line)}
-.plist .sub{padding:8px}
-.plist .sub .t{font-size:14.5px;line-height:1.35}
-.tw{font-size:12.5px;font-weight:700;color:var(--faint);letter-spacing:.03em;text-transform:uppercase;margin:10px 8px 2px}
-.oid{font-family:var(--display);margin-right:4px}
-/* Accuracy */
-.accd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:10px}
-.accd>summary{cursor:pointer;color:var(--pri);font-weight:700;font-size:14.5px;list-style:none}
-.accd>summary::-webkit-details-marker{display:none}
-.accd>summary::before{content:"▸";display:inline-block;margin-right:8px;transition:transform .15s ease}
-.accd[open]>summary::before{transform:rotate(90deg)}
-#accbody{display:flex;flex-direction:column;gap:8px;margin-top:10px}
-.acc td{font-size:14.5px;line-height:1.4}
-.acc .meter i.hi{background:var(--ok)}.acc .meter i.mid{background:var(--b4)}.acc .meter i.lo{background:var(--bad)}
-.acc tr.sep td{font-size:12.5px;font-weight:700;color:var(--faint);text-transform:uppercase;letter-spacing:.03em;padding-top:14px}
-.acc td b{margin-right:0}
-.acc td small{display:block;color:var(--muted);font-size:13px}
-/* Heat map: one grid per block, a column per week, a cell per module. Colour shows accuracy. */
-.heat{display:flex;flex-direction:column;gap:18px}
-.hkey{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:13px;color:var(--muted)}
-.hkey span{display:inline-flex;align-items:center;gap:6px}
-.hkey i{width:18px;height:14px;border-radius:4px;display:inline-block;border:1px solid var(--line)}
-.hb{border-top:3px solid var(--accent);padding-top:8px}
-.hb>header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;margin-bottom:8px}
-.hb>header b{font-family:var(--display);font-weight:800;font-size:16px;color:var(--accent)}
-.hb>header small{font-size:13px;color:var(--muted)}
-.hg{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px}
-.hw{display:flex;flex-direction:column;gap:4px;min-width:0}
-.hc{all:unset;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;border-radius:8px;padding:5px 8px;background:var(--soft);border:1px solid var(--line);color:var(--ink);font-size:12.5px;line-height:1.25;min-width:0}
-.hc .hn{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
-.hc .hv{display:flex;flex-direction:column;align-items:flex-end;font-size:12px;color:var(--muted);white-space:nowrap;line-height:1.15}
-.hc .hv b{font-family:var(--display);font-weight:800;font-size:14px;color:var(--ink)}
-.hc.wk{font-weight:700;font-size:13.5px;padding:7px 9px}
-.hc.wk .hv b{font-size:16px}
-/* Overview: every week in one strip, grouped by block. Tap a block to see its modules. */
-.hov{display:grid;grid-template-columns:4fr 4fr 4fr 3fr;gap:8px}
-.hob{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:5px;border-radius:10px;padding:6px;border:1.5px solid var(--line);border-top:3px solid var(--accent);background:var(--paper)}
-.hob[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
-.hob:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
-.hob>small{font-size:12.5px;font-weight:700;color:var(--accent);display:flex;justify-content:space-between;gap:6px}
-.hob>small span{color:var(--muted);font-weight:400}
-.how{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:3px}
-.how .hc{grid-template-columns:1fr;justify-items:center;text-align:center;padding:4px 2px;gap:0;font-size:12px;font-weight:700}
-.how .hc .hv{align-items:center}
-.how .hc .hv b{font-size:13px}
-.hc.h0{background:color-mix(in srgb,var(--bad) 34%,var(--paper));border-color:color-mix(in srgb,var(--bad) 50%,var(--paper))}
-.hc.h1{background:color-mix(in srgb,var(--bad) 13%,var(--paper));border-color:color-mix(in srgb,var(--bad) 28%,var(--paper))}
-.hc.h2{background:color-mix(in srgb,var(--ok) 13%,var(--paper));border-color:color-mix(in srgb,var(--ok) 28%,var(--paper))}
-.hc.h3{background:color-mix(in srgb,var(--ok) 34%,var(--paper));border-color:color-mix(in srgb,var(--ok) 50%,var(--paper))}
-.hc.few{background:var(--paper);border-style:dashed}
-.hc.none{background:var(--paper);color:var(--faint)}
-.hc.few .hv b{color:var(--muted)}
-.hc.none .hv b{color:var(--faint)}
-.hkey i.h0,.hkey i.h1,.hkey i.h2,.hkey i.h3{border:0}
-.hkey i.h0{background:color-mix(in srgb,var(--bad) 34%,var(--paper))}.hkey i.h1{background:color-mix(in srgb,var(--bad) 13%,var(--paper))}
-.hkey i.h2{background:color-mix(in srgb,var(--ok) 13%,var(--paper))}.hkey i.h3{background:color-mix(in srgb,var(--ok) 34%,var(--paper))}
-.hkey i.few{border-style:dashed;background:var(--paper)}
-/* Dark paper needs stronger tints for the two middle steps to read. */
-:root[data-theme="dark"] .hc.h1,:root[data-theme="dark"] .hkey i.h1{background:color-mix(in srgb,var(--bad) 22%,var(--paper))}
-:root[data-theme="dark"] .hc.h2,:root[data-theme="dark"] .hkey i.h2{background:color-mix(in srgb,var(--ok) 20%,var(--paper))}
-button.hc{cursor:pointer}
-button.hc:hover{box-shadow:0 0 0 2px var(--accent)}
-button.hc:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
-@media (max-width:620px){
-  .hov{grid-template-columns:1fr 1fr}
-  .hg{grid-template-columns:minmax(0,1fr)}
-}
 .wrongl{grid-column:1/-1}
 .wrongl a{color:var(--pri);font-weight:700}
 /* Your data */
@@ -512,7 +435,6 @@ button.hc:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
 .qs{padding:8px 12px}
 .qs b{font-size:15px}
 .wrongl{color:var(--pri);font-weight:700}
-.accd{padding-top:8px}
 /* Sources: one row of checkboxes, Elentra's two kinds nested in one box */
 .srow3{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding-bottom:10px;border-bottom:1px solid var(--line)}
 .srow3 .lbl{margin-right:2px}
@@ -537,14 +459,12 @@ button.hc:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
 .wks{padding:3px}
 .wkb{padding:5px 8px;gap:8px}
 .wkb .wt{font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-/* Narrow down folds away */
-.nar>summary,.sets>summary{display:flex;justify-content:space-between;align-items:baseline;gap:10px;cursor:pointer;list-style:none}
-.nar>summary::-webkit-details-marker,.sets>summary::-webkit-details-marker{display:none}
-.nar>summary .ph::before,.sets>summary .ph::before{content:"▸";display:inline-block;margin-right:8px;color:var(--faint);transition:transform .15s ease}
-.nar[open]>summary .ph::before,.sets[open]>summary .ph::before{transform:rotate(90deg)}
-.nar>summary .ph-note,.sets>summary .ph-note{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13.5px}
-.nar[open]>summary{margin-bottom:4px}
-.nar>*+*:not(summary){margin-top:10px}
+/* Settings fold away on phones */
+.sets>summary{display:flex;justify-content:space-between;align-items:baseline;gap:10px;cursor:pointer;list-style:none}
+.sets>summary::-webkit-details-marker{display:none}
+.sets>summary .ph::before{content:"▸";display:inline-block;margin-right:8px;color:var(--faint);transition:transform .15s ease}
+.sets[open]>summary .ph::before{transform:rotate(90deg)}
+.sets>summary .ph-note{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13.5px}
 /* Side panel */
 .side{gap:10px;top:10px}
 .match b{font-size:36px}
@@ -591,7 +511,6 @@ button.hc:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
   .you .quick::-webkit-scrollbar{display:none}
   .you .qs{flex:none;min-width:0}
   .you .qs small{display:none}
-  .nar{padding-bottom:14px}
 }
 /* Lab tables in a stem (stemHtml). Lines in the data that start with "|" form a table. Flagged results get a marker and a tinted row. */
 .stem .stx+.labs,.stem .labs+.stx,.stem .labs+.labs{margin-top:12px}
@@ -632,7 +551,6 @@ table.lab tr.f-crit .lf{color:var(--paper,#fff);background:var(--bad)}
 .you.slim .qs b{font-size:14.5px}
 .you.slim .qs b::after{margin-left:6px}
 .you.slim .qs.lock{display:flex;opacity:.6}
-.you.slim .accd{border-top:0;padding-top:2px}
 .qs[data-f]{--accent:var(--fc);flex-direction:row;align-items:flex-start;gap:10px;background:linear-gradient(135deg,color-mix(in srgb,var(--fc) 8%,var(--paper)),var(--paper) 65%)}
 .qs[data-f]:hover:not(:disabled){border-color:color-mix(in srgb,var(--fc) 65%,var(--line))}
 .qs .qi{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:8px;color:var(--fc);background:color-mix(in srgb,var(--fc) 15%,var(--paper));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--fc) 22%,transparent)}
@@ -646,11 +564,6 @@ table.lab tr.f-crit .lf{color:var(--paper,#fff);background:var(--bad)}
 .qs.pulse{animation:qpulse 1.2s ease-out 2}
 @keyframes qpulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--fc) 55%,transparent)}100%{box-shadow:0 0 0 12px transparent}}
 @media (prefers-reduced-motion:reduce){.qs.pulse{animation:none;outline:2px solid var(--fc);outline-offset:2px}}
-.accd>summary{display:flex;align-items:center;gap:0}
-.accd .hico{flex:none;margin-right:8px}
-.accd.lock{display:flex;align-items:flex-start;gap:8px;margin:0;font-size:14px;color:var(--muted);line-height:1.4}
-.accd.lock .hico{margin:2px 0 0;opacity:.85}
-.accd.lock b{color:var(--ink)}
 #modeseg button[aria-pressed="true"]{border-color:var(--f-mode);background:color-mix(in srgb,var(--f-mode) 10%,var(--paper))}
 @media (min-width:861px){
   .you .quick{grid-column:1/-1;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
@@ -740,15 +653,15 @@ const WEEK_BLOCK = w => (D && D.wb && +D.wb[w]) || 1;
 
 let D = null, Q = [], BYID = {}, prefs = null, ses = null, view = "build";
 let cue = false;
-/* Narrow down and (on phones) the session settings fold away. They stay as you left them while the page is open. */
-let narOpen = false, setsOpenPhone = false;
+/* On phones the session settings fold away. They stay as you left them while the page is open. */
+let setsOpenPhone = false;
 const wide = () => matchMedia("(min-width: 861px)").matches;
 const setsOpen = () => wide() || setsOpenPhone;   // open on wide screens, folded into one Settings line on phones
 /* Mode and timer, kept for each tab: Build your own, Practice test, Final exam. */
 const MODE0 = {custom:"tutor", test:"test", exam:"test"}, TIMER0 = {custom:false, test:true, exam:true};
 const PER_Q = 90;   // seconds a question when the timer is on, about exam pace
 function defaultPrefs(){ return {src:{nexus:true, ra:true, sa:true}, weeks:Object.keys(D.weeks).map(Number), status:"all", count:20, order:"random", kind:"custom", pick:{},
-  modes:Object.assign({},MODE0), timer:Object.assign({},TIMER0), type:"all", topics:[], objs:[], find:""}; }
+  modes:Object.assign({},MODE0), timer:Object.assign({},TIMER0)}; }
 const curMode = () => prefs.modes[prefs.kind] || MODE0[prefs.kind];
 const timed = () => !!prefs.timer[prefs.kind];
 /* "1 h 5 min" style duration. */
@@ -763,7 +676,7 @@ async function boot(){
     D = await r.json();
   }catch(e){ $("#app").innerHTML = `<p class="loading">Could not load the questions. Check your connection and reload.</p>`; return; }
   /* A course with no questions yet (Principles before it starts) shows one line instead of the builder. */
-  if(!D.questions.length){ $("#app").removeAttribute("aria-busy"); $("#app").innerHTML = `<div class="empty-course"><h1>${esc(D.name||"This course")} question bank</h1><p>No questions yet. They show up here as they are added, with the same builder, tests, heat map and adaptive practice.</p></div>`; return; }
+  if(!D.questions.length){ $("#app").removeAttribute("aria-busy"); $("#app").innerHTML = `<div class="empty-course"><h1>${esc(D.name||"This course")} question bank</h1><p>No questions yet. They show up here as they are added, with the same builder, tests and adaptive practice.</p></div>`; return; }
   Q = D.questions.map(q=>{
     const s = D.sets[q.s], w = q.w || s.w;
     const x = Object.assign({}, q, {set:s, w, b:WEEK_BLOCK(w), id:s.slug+"#"+q.n, src:s.src, k:s.k||s.src});
@@ -777,9 +690,8 @@ async function boot(){
   if(!prefs.modes || typeof prefs.modes!=="object") prefs.modes = Object.assign({}, MODE0, {custom: prefs.mode==="test"?"test":"tutor"});
   delete prefs.mode; delete prefs.reveal;
   if(!prefs.timer || typeof prefs.timer!=="object") prefs.timer = Object.assign({}, TIMER0);
-  for(const k of ["topics","objs"]) if(!Array.isArray(prefs[k])) prefs[k]=[];
-  if(!["all","case","disc"].includes(prefs.type)) prefs.type="all";
-  if(typeof prefs.find!=="string") prefs.find="";
+  /* Narrow down was taken out at the student's request, so filters saved by it no longer apply. */
+  delete prefs.type; delete prefs.topics; delete prefs.objs; delete prefs.find;
   cue = !!stored;
   if(!prefs.pick || typeof prefs.pick!=="object") prefs.pick={};
   /* Older choices had one Elentra switch. Carry it over to both Elentra kinds. */
@@ -804,9 +716,8 @@ function applyHash(){
   else if(sid){ const x=allSes().find(y=>y.id===sid[1]); if(x){ ses=x; ses.results=!!ses.fin; put(SES_KEY,ses); mapOpen=null; view="ses"; } }
   else if(h==="quick"){ cue=false; quick20(); return; }
   else if(h==="adapt"){ prefs.kind="custom"; view="build"; }
-  if(h && h!=="backup" && h!=="heat") cue=false;   // a link chose what to show, so there is nothing to point out
+  if(h && h!=="backup") cue=false;   // a link chose what to show, so there is nothing to point out
   render();
-  if(h==="heat"){ accOpen=true; accBy="heat"; render(); const el=$("#acc")||$("#acc0"); if(el){ el.open=true; el.scrollIntoView({block:"start"}); } }
   if(h==="backup"){ const el=$("#data"); if(el){ el.open=true; el.scrollIntoView({block:"start"}); } }
   if(h==="adapt"){ const el=document.querySelector('.qs[data-f="adapt"]'); if(el){ el.scrollIntoView({block:"center"}); el.classList.add("pulse"); if(!el.disabled) el.focus({preventScroll:true}); setTimeout(()=>el.classList.remove("pulse"),2600); } }
 }
@@ -843,22 +754,7 @@ function testsOf(k){ return D.sets.filter(s=>s.src==="test" && s.k===k); }
 function pickedTest(){ const ts=testsOf(prefs.kind); return ts.find(s=>s.slug===prefs.pick[prefs.kind]) || ts[0] || null; }
 function pool(){
   if(prefs.kind!=="custom"){ const t=pickedTest(); return t ? Q.filter(q=>q.set===t) : []; }
-  return Q.filter(q=>prefs.src[q.k] && prefs.weeks.includes(q.w) && narrow(q));
-}
-/* Narrow down (Build your own): case or discrete, topic (module), objective, and a word to find.
-   skip leaves one filter out, so each control can count what it would add. */
-function narrow(q, skip){
-  if(skip!=="type" && prefs.type!=="all" && (prefs.type==="case") !== !!q.cs) return false;
-  if(skip!=="topic" && prefs.topics.length && !(q.m||[]).some(([w,m])=>prefs.topics.includes(w+"|"+m))) return false;
-  if(skip!=="obj" && prefs.objs.length && !(q.l||[]).some(o=>prefs.objs.includes(o))) return false;
-  if(skip!=="find" && prefs.find.trim() && !findOk(q)) return false;
-  return true;
-}
-const narrowed = () => prefs.type!=="all" || prefs.topics.length || prefs.objs.length || !!prefs.find.trim();
-/* Every word must appear in the stem, the options or the explanation. "hypertension" also finds "hypertensive". */
-function findOk(q){
-  if(!q._t) q._t = (q.p+" "+q.o.join(" ")+" "+q.e+" "+(q.c||"")).toLowerCase();
-  return prefs.find.toLowerCase().split(/\s+/).filter(Boolean).every(w=>{ const stem=w.length>6?w.replace(/(ion|ive|ic|ia|s|es)$/,""):w; return q._t.includes(stem); });
+  return Q.filter(q=>prefs.src[q.k] && prefs.weeks.includes(q.w));
 }
 function filtered(){
   const fs = flagSet();
@@ -871,11 +767,11 @@ function savePrefs(){ cue=false; put(PREF_KEY, prefs); }
 
 function renderBuild(){
   document.documentElement.removeAttribute("data-b");
-  /* Source counts follow the ticked weeks and Narrow down, like the week counts. srcAll only decides
+  /* Source counts follow the ticked weeks, like the week counts. srcAll only decides
      whether a source has any questions yet. */
   const srcAll = s => Q.filter(q=>q.k===s).length;
-  const srcN = s => Q.filter(q=>q.k===s && prefs.weeks.includes(q.w) && narrow(q)).length;
-  const inSrc = Q.filter(q=>prefs.src[q.k] && narrow(q));
+  const srcN = s => Q.filter(q=>q.k===s && prefs.weeks.includes(q.w)).length;
+  const inSrc = Q.filter(q=>prefs.src[q.k]);
   const wN = w => inSrc.filter(q=>q.w===w).length;
   const wDone = w => { const qs=inSrc.filter(q=>q.w===w); return qs.length ? qs.filter(q=>state(q)!=="new").length/qs.length : 0; };
   const blocks = Object.keys(D.blocks).map(Number);
@@ -914,8 +810,7 @@ function renderBuild(){
           <div class="srow3" role="group" aria-label="Source"><span class="lbl">Source</span>${srcBtn("nexus","Nexus","Written from Nicole's Notes and the course objectives",srcN("nexus"))}${elBox}</div>
           <div class="ph-row"><h2 class="ph" id="h-wk">Weeks</h2><span><button class="linkbtn" id="all">Select all</button> &nbsp; <button class="linkbtn" id="none">Clear</button></span></div>
           <div class="blocks">${blocks.map(blk).join("")}</div>
-        </section>
-        ${narrowPanel()}` : `
+        </section>` : `
         <section class="panel" aria-labelledby="h-t"><div class="ph-row"><h2 class="ph" id="h-t">${prefs.kind==="exam"?"Final exam":"Practice tests"}</h2><span class="ph-note">${prefs.kind==="exam"?"Summative style, "+allWeeksLabel().toLowerCase():"Pick one"}</span></div>
           <div class="tlist" role="radiogroup" aria-labelledby="h-t">${tlist(prefs.kind)}</div>
         </section>`;
@@ -976,9 +871,8 @@ function renderBuild(){
   document.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{ prefs.pick[prefs.kind]=b.dataset.t; savePrefs(); renderBuild(); focusSel(`[data-t="${b.dataset.t}"]`); });
   document.querySelectorAll("[data-md]").forEach(b=>b.onclick=()=>{ prefs.modes[prefs.kind]=b.dataset.md; savePrefs(); renderBuild(); focusSel(`[data-md="${b.dataset.md}"]`); });
   document.querySelectorAll("[data-tm]").forEach(b=>b.onclick=()=>{ prefs.timer[prefs.kind]=b.dataset.tm==="1"; savePrefs(); renderBuild(); focusSel(`[data-tm="${b.dataset.tm}"]`); });
-  wireNarrow(); wireData(); wireYou();
+  wireData();
   const se=$("#sets"); if(se) se.ontoggle=()=>{ if(!wide()) setsOpenPhone=se.open; };
-  const nr=$("#nar"); if(nr) nr.ontoggle=()=>{ narOpen=nr.open; };
   const cr=$("#cuereset"); if(cr) cr.onclick=()=>{ prefs=Object.assign(defaultPrefs(), {clock:prefs.clock}); savePrefs(); renderBuild(); focusSel("[data-kind]"); };
   const cx=$("#cueok"); if(cx) cx.onclick=()=>{ cue=false; renderBuild(); };
   document.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{ prefs.order=b.dataset.o; savePrefs(); renderBuild(); });
@@ -1026,7 +920,6 @@ function youPanel(){
       ${qs("bad","wrong", `Redo mistakes${st.bad.length?` (${st.bad.length})`:""}`, st.bad.length?`Up to 20 you got wrong, any week`:"Nothing to redo yet", st.bad.length>0)}
       ${qs("weak","weak", wk?`Weakest: Week ${wk.w}`:"Weakest week", wk?`${D.weeks[wk.w]||""}, ${Math.round(100*wk.pc)}% right so far`:"Shows up after 5 answers in a week", !!wk, "", wk?WEEK_BLOCK(wk.w):0)}
     </div>
-    ${st.a?`<details class="accd" id="acc" ${accOpen?"open":""}><summary>${heatIco()}Heat map and accuracy</summary><div id="accbody"></div></details>`:""}
   </section>`;
 }
 /* Feature icons, the same drawings as on the home page. */
@@ -1037,8 +930,6 @@ const FI={
   weak:'<path d="M3 7l6 6 4-4 8 8"/><path d="M21 11v6h-6"/>'
 };
 const fico=k=>`<span class="qi" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${FI[k]||""}</svg></span>`;
-/* The heat map's icon: its four accuracy steps. */
-const heatIco=()=>`<svg class="hico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5" fill="#d6452f"/><rect x="13" y="4" width="7" height="7" rx="1.5" fill="#e9a23b"/><rect x="4" y="13" width="7" height="7" rx="1.5" fill="#9cc95a"/><rect x="13" y="13" width="7" height="7" rx="1.5" fill="#2f9a5c"/></svg>`;
 /* One tap starts a session in the chosen mode. It leaves your builder choices as they are. */
 function quickStart(k){
   const st=poolStats();
@@ -1064,7 +955,7 @@ function quick20(){
 }
 /* ---------- adaptive practice ---------- */
 /* One tap builds a session from your weakest topics. A topic is a question's study module, or its week when it has none.
-   Every answered question counts toward its topic, weekly and test, as in the heat map. A saved wrong answer counts
+   Every answered question counts toward its topic, weekly and test. A saved wrong answer counts
    as a full miss. A right answer that was wrong on an earlier try counts as 0.4 of a miss ("shaky").
    A topic's miss rate is pulled toward your overall rate by AD_K answers, so one miss in a small topic
    does not top the list. Only topics with a miss are ranked.
@@ -1133,148 +1024,12 @@ function cueBanner(){
   if(prefs.kind==="custom"){
     const all=Object.keys(D.weeks).length;
     if(prefs.weeks.length && prefs.weeks.length<all) bits.push(weekLabel(prefs.weeks.slice().sort((a,b)=>a-b)));
-    if(narrowed()) bits.push("filters under Narrow down");
   }
   if(!bits.length) return "";
   const list = bits.length>1 ? bits.slice(0,-1).join(", ")+" and "+bits[bits.length-1] : bits[0];
   return `<div class="cue" role="status"><span><b>Picked up where you left off:</b> ${esc(list)}.</span><span class="cue-b"><button class="linkbtn" id="cuereset">Start fresh</button><button class="linkbtn" id="cueok">Keep</button></span></div>`;
 }
 
-/* ---------- narrow down ---------- */
-let findT=null;
-function narrowPanel(){
-  const base = Q.filter(q=>prefs.src[q.k] && prefs.weeks.includes(q.w));
-  const nType = t => base.filter(q=>narrow(q,"type") && (t==="all" || (t==="case")===!!q.cs)).length;
-  /* Topics: the modules taught in the weeks you picked, with how many questions each has. */
-  const tc={}, oc={};
-  base.forEach(q=>{ if(narrow(q,"topic")) (q.m||[]).forEach(([w,m])=>{ const k=w+"|"+m; tc[k]=(tc[k]||0)+1; }); });
-  base.forEach(q=>{ if(narrow(q,"obj")) (q.l||[]).forEach(o=>{ oc[o]=(oc[o]||0)+1; }); });
-  prefs.topics.forEach(k=>{ if(!(k in tc)) tc[k]=0; });
-  prefs.objs.forEach(k=>{ if(!(k in oc)) oc[k]=0; });
-  const byWeek = obj => { const g={}; Object.keys(obj).forEach(k=>{ const w=parseInt(k.replace(/^W/,""),10)||0; (g[w]=g[w]||[]).push(k); }); return g; };
-  const tg=byWeek(tc), og=byWeek(oc);
-  const tlist = Object.keys(tg).sort((a,b)=>a-b).map(w=>`<p class="tw">Week ${w}</p>`+tg[w].sort().map(k=>{ const m=k.split("|").slice(1).join("|"), on=prefs.topics.includes(k);
-      return `<button class="sub tp" data-topic="${esc(k)}" role="checkbox" aria-checked="${on}"><span class="bx" aria-hidden="true"></span><span class="t">${esc(m)}</span><span class="cnt">${tc[k]}</span></button>`; }).join("")).join("");
-  const nObj = Object.keys(oc).length, tooMany = nObj>160 && !prefs.topics.length;
-  const olist = tooMany ? `<p class="hint">Pick a few weeks or a topic to list their objectives.</p>`
-    : Object.keys(og).sort((a,b)=>a-b).map(w=>`<p class="tw">Week ${w}</p>`+og[w].sort((a,b)=>a.localeCompare(b,undefined,{numeric:true})).map(o=>{ const on=prefs.objs.includes(o);
-      return `<button class="sub tp" data-obj="${esc(o)}" role="checkbox" aria-checked="${on}"><span class="bx" aria-hidden="true"></span><span class="t"><b class="oid">${esc(o.replace(/^W\d+ /,""))}</b> ${esc(D.objectives[o]||"")}</span><span class="cnt">${oc[o]}</span></button>`; }).join("")).join("");
-  const tbtn=(t,lab)=>`<button data-ty="${t}" aria-pressed="${prefs.type===t}">${lab}<small>${nType(t)}</small></button>`;
-  const nOn = [prefs.find.trim()?`"${prefs.find.trim()}"`:"", prefs.type!=="all"?(prefs.type==="case"?"cases":"discrete"):"", prefs.topics.length?prefs.topics.length+" topic"+(prefs.topics.length>1?"s":""):"", prefs.objs.length?prefs.objs.length+" objective"+(prefs.objs.length>1?"s":""):""].filter(Boolean);
-  return `<details class="panel nar" id="nar" ${narOpen||narrowed()?"open":""}><summary><span class="ph" id="h-nar">Narrow down</span><span class="ph-note">${nOn.length?esc(nOn.join(", ")):"Word, case or discrete, topic, objective"}</span></summary>
-    ${narrowed()?`<p><button class="linkbtn" id="clearnar">Clear filters</button></p>`:""}
-    <label class="find"><span class="sr">Find questions that mention a word</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="find" type="search" autocomplete="off" placeholder="Find a word, like hypertension" value="${esc(prefs.find)}"></label>
-    <div><p class="lbl">Question type</p><div class="seg sm" id="typeseg">${tbtn("all","All")}${tbtn("case","Cases")}${tbtn("disc","Discrete")}</div><p class="modehelp">Cases open with a patient. Discrete questions test one fact or idea.</p></div>
-    <details class="pick" ${prefs.topics.length?"open":""}><summary><span>Topics</span><small>${prefs.topics.length?prefs.topics.length+" picked":"Any topic"}</small></summary><div class="plist" role="group" aria-label="Topics">${tlist||`<p class="hint">Pick a week first.</p>`}</div></details>
-    <details class="pick" ${prefs.objs.length?"open":""}><summary><span>Objectives</span><small>${prefs.objs.length?prefs.objs.length+" picked":"Any objective"}</small></summary><div class="plist" role="group" aria-label="Objectives">${olist||`<p class="hint">No objectives listed for these questions.</p>`}</div></details>
-  </details>`;
-}
-function wireNarrow(){
-  const f=$("#find"); if(!f) return;
-  f.oninput=()=>{ clearTimeout(findT); findT=setTimeout(()=>{ prefs.find=f.value; savePrefs(); const pos=f.selectionStart; renderBuild(); const g=$("#find"); if(g){ g.focus(); try{ g.setSelectionRange(pos,pos); }catch(e){} } },260); };
-  document.querySelectorAll("[data-ty]").forEach(b=>b.onclick=()=>{ prefs.type=b.dataset.ty; savePrefs(); renderBuild(); focusSel(`[data-ty="${prefs.type}"]`); });
-  const tog=(arr,k)=>arr.includes(k)?arr.filter(x=>x!==k):[...arr,k];
-  document.querySelectorAll("[data-topic]").forEach(b=>b.onclick=()=>{ prefs.topics=tog(prefs.topics,b.dataset.topic); savePrefs(); renderBuild(); focusSel(`[data-topic="${CSS.escape(b.dataset.topic)}"]`); });
-  document.querySelectorAll("[data-obj]").forEach(b=>b.onclick=()=>{ prefs.objs=tog(prefs.objs,b.dataset.obj); savePrefs(); renderBuild(); focusSel(`[data-obj="${CSS.escape(b.dataset.obj)}"]`); });
-  const c=$("#clearnar"); if(c) c.onclick=()=>{ Object.assign(prefs,{type:"all",topics:[],objs:[],find:""}); savePrefs(); renderBuild(); focusSel("#find"); };
-}
-
-/* ---------- accuracy by source, topic and objective ---------- */
-let accBy="heat", accOpen=false;
-/* ---------- heat map: each block's weeks and modules, coloured by how often you got them right ---------- */
-/* Every answered question counts once in its week, and once in each module it lists. Weekly banks,
-   practice tests and the exam all count. Removed ("gone") questions never reach the bank data. */
-const HEAT_MIN=3; let heatB=0;
-const weekOfQ = q => q.w || (q.m && q.m.length ? q.m[0][0] : 0);
-function heatData(){
-  const wk={}, md={}, mods={};
-  Q.forEach(q=>{ (q.m||[]).forEach(([w,m])=>{ (mods[w]=mods[w]||new Set()).add(m); }); });
-  Q.forEach(q=>{ const s=state(q); if(s==="new") return; const ok=s==="ok"?1:0, w=weekOfQ(q);
-    if(w){ const v=wk[w]=wk[w]||{a:0,r:0,o:{a:0,r:0}}; v.a++; v.r+=ok; if(!(q.m&&q.m.length)){ v.o.a++; v.o.r+=ok; } }
-    (q.m||[]).forEach(([w2,m])=>{ const k=w2+"|"+m, v=md[k]=md[k]||{a:0,r:0}; v.a++; v.r+=ok; });
-  });
-  return {wk, md, mods};
-}
-const heatCls = v => !v||!v.a ? "none" : v.a<HEAT_MIN ? "few" : (p=>p<.5?"h0":p<.7?"h1":p<.85?"h2":"h3")(v.r/v.a);
-const heatVal = v => !v||!v.a ? `<b>–</b><span>not yet</span>` : `<b>${Math.round(100*v.r/v.a)}%</b><span>${v.r} / ${v.a}</span>`;
-const heatTip = (name,v) => name+": "+(!v||!v.a ? "not answered yet" : `${Math.round(100*v.r/v.a)}% right, ${v.r} of ${v.a}`+(v.a<HEAT_MIN?" (too few to colour)":""));
-/* Weekly questions to practise for a week or a module, so a cell only becomes a button when there are some. */
-const heatPool = k => k.startsWith("w") ? Q.filter(q=>q.src!=="test" && q.w===+k.slice(1)) : Q.filter(q=>q.src!=="test" && (q.m||[]).some(([w,m])=>w+"|"+m===k));
-function heatHtml(){
-  const H=heatData();
-  if(!Object.keys(H.wk).length) return `<p class="hint">Answer a few questions and your heat map fills in here.</p>`;
-  const cell=(k,name,v,cls)=>{ const tip=heatTip(name,v), can=heatPool(k).length>0;
-    const inner=`<span class="hn">${esc(name)}</span><span class="hv">${heatVal(v)}</span>`;
-    return can ? `<button class="hc ${cls} ${heatCls(v)}" data-heat="${esc(k)}" title="${esc(tip)}. Tap to practise." aria-label="${esc(tip)}. Practise">${inner}</button>`
-               : `<div class="hc ${cls} ${heatCls(v)}" title="${esc(tip)}" role="img" aria-label="${esc(tip)}">${inner}</div>`; };
-  const blocks=[...new Set(Object.keys(D.weeks).map(w=>WEEK_BLOCK(+w)))].sort();
-  const weeksOf=b=>Object.keys(D.weeks).map(Number).filter(w=>WEEK_BLOCK(w)===b).sort((x,y)=>x-y);
-  const tot=b=>{ let a=0,r=0; weeksOf(b).forEach(w=>{ const v=H.wk[w]; if(v){ a+=v.a; r+=v.r; } }); return {a,r}; };
-  /* Open on the block you are weakest in (10 or more answers), else the first one you started. */
-  if(!heatB){ let best=null; blocks.forEach(b=>{ const t=tot(b); if(t.a>=10 && (!best||t.r/t.a<best.p)) best={b,p:t.r/t.a}; });
-    heatB = best ? best.b : (blocks.find(b=>tot(b).a)||blocks[0]); }
-  const ov=`<div class="hov" role="group" aria-label="Pick a block">${blocks.map(b=>{ const t=tot(b), ws=weeksOf(b);
-    return `<button class="hob" data-heatb="${b}" aria-pressed="${heatB===b}" style="--accent:var(--b${b})"><small>Block ${b}<span>${t.a?Math.round(100*t.r/t.a)+"%":"–"}</span></small><span class="how" style="--n:${ws.length}">${ws.map(w=>{ const v=H.wk[w];
-      return `<span class="hc ${heatCls(v)}" title="${esc(heatTip("Week "+w+": "+(D.weeks[w]||""),v))}"><span class="hn">W${w}</span><span class="hv"><b>${v&&v.a?Math.round(100*v.r/v.a)+"%":"–"}</b></span></span>`; }).join("")}</span></button>`; }).join("")}</div>`;
-  const key=`<div class="hkey" aria-hidden="true"><span><i class="h0"></i>Under 50%</span><span><i class="h1"></i>50 to 69%</span><span><i class="h2"></i>70 to 84%</span><span><i class="h3"></i>85% and up</span><span><i class="few"></i>Fewer than ${HEAT_MIN} answered</span></div>`;
-  const out=[heatB].map(b=>{
-    const weeks=Object.keys(D.weeks).map(Number).filter(w=>WEEK_BLOCK(w)===b).sort((x,y)=>x-y);
-    let a=0,r=0; weeks.forEach(w=>{ const v=H.wk[w]; if(v){ a+=v.a; r+=v.r; } });
-    let weak=null; weeks.forEach(w=>[...(H.mods[w]||[])].forEach(m=>{ const v=H.md[w+"|"+m]; if(v&&v.a>=HEAT_MIN){ const p=v.r/v.a; if(!weak||p<weak.p) weak={m,p}; } }));
-    const bname=(D.blocks&&D.blocks[b]&&(D.blocks[b].name||D.blocks[b].title||D.blocks[b]))||"";
-    const cols=weeks.map(w=>{ const v=H.wk[w], ms=[...(H.mods[w]||[])].sort((x,y)=>x.localeCompare(y,undefined,{numeric:true}));
-      const other=v&&v.o.a ? cell("w"+w,"Elentra, no module listed",v.o,"") : "";
-      return `<div class="hw">${cell("w"+w,`Week ${w}: ${D.weeks[w]||""}`,v,"wk")}${ms.map(m=>cell(w+"|"+m,m,H.md[w+"|"+m],"")).join("")}${other}</div>`; }).join("");
-    return `<section class="hb" data-b="${b}" style="--accent:var(--b${b})" aria-label="Block ${b}"><header><b>Block ${b}${typeof bname==="string"&&bname?": "+esc(bname):""}</b><small>${a?`${Math.round(100*r/a)}% right, ${r} of ${a}`:"Not started"}${weak&&weak.p<.7?` · Weakest: ${esc(weak.m)} (${Math.round(100*weak.p)}%)`:""}</small></header><div class="hg" style="--n:${weeks.length}">${cols}</div></section>`;
-  }).join("");
-  return `<p class="hint">Every question you have answered, weekly and test. Pick a block to see its modules. Tap a week or module to practise up to 20 weekly questions there, missed and new first.</p>${key}<div class="heat">${ov}${out}</div>`;
-}
-function accRows(){
-  const g={};
-  Q.forEach(q=>{ const s=state(q); if(s==="new") return;
-    const keys = accBy==="src" ? [q.src==="test" ? (q.set.k==="exam"?"Final exam":"Practice tests") : q.src==="elentra" ? q.set.label.replace(/^Elentra /,"Elentra ") : "Nexus"]
-      : accBy==="topic" ? (q.m&&q.m.length ? q.m.map(([w,m])=>"W"+w+"|"+m) : ["W"+q.w+"|"+(D.weeks[q.w]||"")+" (no module listed)"])
-      : (q.l&&q.l.length ? q.l : []);
-    keys.forEach(k=>{ const v=g[k]=g[k]||{a:0,r:0,ids:[]}; v.a++; if(s==="ok") v.r++; v.ids.push(q.id); });
-  });
-  return Object.entries(g).map(([k,v])=>Object.assign({k, pc:v.r/v.a},v));
-}
-function accHtml(){
-  if(accBy==="heat") return accSeg()+heatHtml();
-  const rows=accRows(), enough=rows.filter(r=>r.a>=3).sort((x,y)=>x.pc-y.pc||y.a-x.a), few=rows.filter(r=>r.a<3).sort((x,y)=>y.a-x.a);
-  const name = k => accBy==="topic" ? `<b>Week ${esc(k.split("|")[0].slice(1))}</b>: ${esc(k.split("|").slice(1).join("|"))}` : accBy==="obj" ? `<b>${esc(k)}</b> ${esc(D.objectives[k]||"")}` : `<b>${esc(k)}</b>`;
-  const row = r => { const pc=Math.round(100*r.pc), cls=pc>=70?"hi":pc>=50?"mid":"lo", pr=accBy!=="src";
-    return `<tr><td>${name(r.k)}<span class="meter"><i class="${cls}" style="width:${pc}%"></i></span></td><td><span class="pc ${cls}">${pc}%</span><small>${r.r} / ${r.a}</small></td><td>${pr?`<button class="linkbtn" data-acc="${esc(r.k)}">Practise</button>`:""}</td></tr>`; };
-  return `${accSeg()}
-    ${rows.length?`<p class="hint">${accBy==="src"?"Every question you have answered, weekly and test.":"Weakest first. Rows need 3 answers to be ranked. Practise starts up to 20 weekly questions there, missed and new first."}</p>
-    <table class="past acc"><tbody>${enough.map(row).join("")}${few.length?`<tr class="sep"><td colspan="3">Fewer than 3 answered</td></tr>`+few.map(row).join(""):""}</tbody></table>`:`<p class="hint">Answer a few questions and your accuracy shows up here.</p>`}`;
-}
-function accSeg(){
-  const tb=(k,t)=>`<button data-accby="${k}" aria-pressed="${accBy===k}">${t}</button>`;
-  return `<div class="seg">${tb("heat","Heat map")}${tb("src","By source")}${tb("topic","By topic")}${tb("obj","By objective")}</div>`;
-}
-function wireYou(){
-  const d=$("#acc"); if(!d) return;
-  const fill=()=>{ $("#accbody").innerHTML=accHtml();
-    document.querySelectorAll("[data-accby]").forEach(b=>b.onclick=()=>{ accBy=b.dataset.accby; fill(); focusSel(`[data-accby="${accBy}"]`); });
-    document.querySelectorAll("[data-acc]").forEach(b=>b.onclick=()=>{
-      const k=b.dataset.acc, inK = accBy==="topic" ? q=>(q.m||[]).some(([w,m])=>"W"+w+"|"+m===k) : q=>(q.l||[]).includes(k);
-      const all=Q.filter(q=>q.src!=="test" && inK(q));
-      const l=shuffle(all.filter(q=>state(q)!=="ok")).concat(shuffle(all.filter(q=>state(q)==="ok"))).slice(0,20);
-      if(!l.length) return;
-      newSession(shuffle(l).map(q=>q.id), accBy==="topic" ? "Topic: "+k.split("|").slice(1).join("|") : "Objective "+k);
-    });
-    document.querySelectorAll("[data-heatb]").forEach(b=>b.onclick=()=>{ heatB=+b.dataset.heatb; fill(); focusSel(`[data-heatb="${heatB}"]`); });
-    document.querySelectorAll("[data-heat]").forEach(b=>b.onclick=()=>{
-      const k=b.dataset.heat, all=heatPool(k);
-      const l=shuffle(all.filter(q=>state(q)!=="ok")).concat(shuffle(all.filter(q=>state(q)==="ok"))).slice(0,20);
-      if(!l.length) return;
-      newSession(shuffle(l).map(q=>q.id), k.startsWith("w") ? "Week "+k.slice(1)+": "+(D.weeks[k.slice(1)]||"") : "Topic: "+k.split("|").slice(1).join("|"));
-    });
-  };
-  d.ontoggle=()=>{ accOpen=d.open; if(d.open) fill(); };
-  if(d.open) fill();
-}
 
 /* ---------- your data: backup, restore and reset ---------- */
 const BACKUP_AT="differential-backup-at";
@@ -1363,7 +1118,7 @@ function sideUpdate(setInput){
   $("#nmatch").textContent = m; $("#mn").textContent = m;
   const weeks = [...prefs.weeks].sort((a,b)=>a-b);
   $("#mix").textContent = !custom ? (t ? t.title + (prefs.status==="all" ? ", in its published order." : ", only the questions you picked under Show.") : "Nothing here yet.")
-    : !weeks.length ? "No weeks picked." : (weeks.length===Object.keys(D.weeks).length ? "All "+weeks.length+" weeks" : weekLabel(weeks)) + ", " + srcLabel() + (narrowed() ? ", narrowed down" : "") + ".";
+    : !weeks.length ? "No weeks picked." : (weeks.length===Object.keys(D.weeks).length ? "All "+weeks.length+" weeks" : weekLabel(weeks)) + ", " + srcLabel() + ".";
   if(custom){
     if(setInput) $("#count").value = n || prefs.count;
     $("#quick").innerHTML = [10,20,40].filter(x=>x<m).map(x=>`<button data-n="${x}" aria-pressed="${n===x}">${x}</button>`).join("") + (m ? `<button data-n="${m}" aria-pressed="${n===m}">All ${m}</button>` : "");
@@ -1375,7 +1130,7 @@ function sideUpdate(setInput){
   const lab = !n ? "Start" : custom ? `Start ${n} question${n===1?"":"s"}` : `Start ${prefs.kind==="exam"?"the exam":"this test"} (${n})`;
   $("#go").textContent = lab; $("#go2").textContent = lab;
   $("#go").disabled = $("#go2").disabled = !n;
-  $("#why0").textContent = n ? "" : !custom ? "No questions match. Try another filter under Show." : !prefs.weeks.length ? "Tick at least one week." : !["nexus","ra","sa"].some(k=>prefs.src[k]) ? "Pick a source." : narrowed() ? "No questions match. Loosen a filter under Narrow down or Show." : "No questions match. Try another filter under Show.";
+  $("#why0").textContent = n ? "" : !custom ? "No questions match. Try another filter under Show." : !prefs.weeks.length ? "Tick at least one week." : !["nexus","ra","sa"].some(k=>prefs.src[k]) ? "Pick a source." : "No questions match. Try another filter under Show.";
 }
 function srcLabel(){ const s=[]; if(prefs.src.nexus) s.push("Nexus"); const ra=prefs.src.ra&&Q.some(q=>q.k==="ra"), sa=prefs.src.sa&&Q.some(q=>q.k==="sa"); if(ra&&sa) s.push("Elentra"); else if(ra) s.push("Elentra readiness assessment"); else if(sa) s.push("Elentra self-assessment"); return (s.length>2 ? s.slice(0,-1).join(", ")+" and "+s[s.length-1] : s.join(" and "))+" questions"; }
 /* "Weeks 1 to 15": every week of the course. */

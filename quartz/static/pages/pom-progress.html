@@ -9,8 +9,8 @@
    Reads only what this browser saved: each set's answers ("differential-<slug>", with every try's time),
    the session list ("differential-bank-sessions") and the open session. It writes nothing.
    Links go to the question bank by hash: #s-<id> opens one session, #quick starts 20 mixed questions,
-   #w<n> ticks one week, #b<n> one block, #heat opens the heat map.
-   Same tokens as the bank. Accuracy uses the heat map's four steps. */
+   #w<n> ticks one week, #b<n> one block.
+   Same tokens as the bank. Accuracy uses four colour steps. */
 :root{
   --bg:#faf9f6;--paper:#ffffff;--ink:#201e19;--muted:#615d54;--faint:#6f6b62;--line:#e5e1d6;--soft:#f3f1eb;--tick:#e4e2dc;
   --ok:#1d7a46;--bad:#b42318;
@@ -70,30 +70,7 @@ h1{font-family:var(--display);font-weight:800;font-size:clamp(26px,3.4vw,32px);l
 
 .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
 
-/* Activity: one square a day for the last 20 weeks (12 on phones), Monday at the top. The grid fills the panel's width. */
-.cal{flex:1;min-width:0;display:grid;grid-template-rows:repeat(7,auto);grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px}
-.cal i{aspect-ratio:1;border-radius:4px;background:var(--tick);min-width:7px}
-.cal i.l1{background:color-mix(in srgb,var(--ink) 22%,var(--paper))}
-.cal i.l2{background:color-mix(in srgb,var(--ink) 42%,var(--paper))}
-.cal i.l3{background:color-mix(in srgb,var(--ink) 64%,var(--paper))}
-.cal i.l4{background:var(--ink)}
-.cal i.today{box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--pri)}
-.cal i.fut{background:transparent}
-.calwrap{display:flex;gap:6px}
-.days{display:grid;grid-template-rows:repeat(7,minmax(0,1fr));gap:4px;font-size:11.5px;color:var(--faint);line-height:1}
-.days span{display:flex;align-items:center}
-.legend{display:flex;align-items:center;gap:4px;font-size:12.5px;color:var(--faint)}
-.legend i{width:11px;height:11px;border-radius:3px;background:var(--tick)}
-
-/* Accuracy by week: one bar a week, coloured by the heat map's steps */
-.bars{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;align-items:end;height:150px;padding-top:18px}
-.bar{position:relative;display:flex;flex-direction:column;justify-content:flex-end;height:100%;min-width:0}
-.bar span{display:block;border-radius:6px 6px 3px 3px;background:var(--c,var(--tick));min-height:4px;transition:height .6s cubic-bezier(.2,.7,.2,1)}
-.bar b{position:absolute;left:0;right:0;text-align:center;font-family:var(--display);font-size:12.5px;font-weight:800;color:var(--ink);transform:translateY(-18px)}
-.bar.none span{background:var(--tick);min-height:4px}
-.bar.none b{display:none}
-.blab{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;font-size:11.5px;color:var(--faint);text-align:center;margin-top:-4px}
-.blab span{overflow:hidden;white-space:nowrap;text-overflow:clip}
+/* The four accuracy steps as colours, used by Focus next and the session scores */
 .c0{--c:var(--h0)}.c1{--c:var(--h1)}.c2{--c:var(--h2)}.c3{--c:var(--h3)}
 
 /* Blocks */
@@ -143,7 +120,7 @@ h1{font-family:var(--display);font-weight:800;font-size:clamp(26px,3.4vw,32px);l
 @keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .in>*{animation:rise .45s cubic-bezier(.2,.7,.2,1) both}
 .in>*:nth-child(2){animation-delay:.05s}.in>*:nth-child(3){animation-delay:.1s}.in>*:nth-child(4){animation-delay:.15s}.in>*:nth-child(5){animation-delay:.2s}.in>*:nth-child(6){animation-delay:.25s}
-@media (prefers-reduced-motion:reduce){.in>*{animation:none}.meter i,.bar span{transition:none}.btn:hover{transform:none}}
+@media (prefers-reduced-motion:reduce){.in>*{animation:none}.meter i{transition:none}.btn:hover{transform:none}}
 
 @media (max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:620px){
@@ -183,15 +160,12 @@ const keyOf = q => Array.isArray(q.a) ? q.a : [q.a];
 function right(q, pick){ if(pick===null||pick===undefined) return false; const k=keyOf(q), p=Array.isArray(pick)?pick:[pick]; return p.length===k.length && k.every(x=>p.includes(x)); }
 /* Percent that never rounds a start down to 0: 3 of 1,188 shows "<1%". */
 function pct(a,n){ if(!n||!a) return "0%"; const p=100*a/n; return p<1 ? "<1%" : p>99 && a<n ? ">99%" : Math.round(p)+"%"; }
-/* The heat map's four steps: under 50, 50 to 69, 70 to 84, 85 and up. */
+/* Four colour steps: under 50, 50 to 69, 70 to 84, 85 and up. */
 const step = p => p<.5 ? 0 : p<.7 ? 1 : p<.85 ? 2 : 3;
 const DAY = 864e5;
 const dkey = d => d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();
 const midnight = d => { const x=new Date(d); x.setHours(0,0,0,0); return x; };
-const monday = d => { const x=midnight(d); x.setDate(x.getDate()-((x.getDay()+6)%7)); return x; };
 const n0 = n => n.toLocaleString();
-/* "1 answer", "2 answers" */
-const pl = (n, w) => n0(n)+" "+(n===1 ? w : w+"s");
 function when(t){ const d=new Date(t); if(isNaN(d)) return ""; const days=Math.floor((midnight(new Date())-midnight(d))/DAY);
   return days<1 ? "Today" : days<2 ? "Yesterday" : days<7 ? d.toLocaleDateString(undefined,{weekday:"long"}) : d.toLocaleDateString(undefined,{month:"short",day:"numeric"}); }
 
@@ -209,7 +183,7 @@ async function boot(){
 function collect(){
   const sets={}; D.sets.forEach(s=>sets[s.slug]=get("differential-"+s.slug));
   let A=0, R=0;
-  const blk={}, wk={}, day={}, wkAcc={};
+  const blk={}, wk={}, day={};
   Q.forEach(q=>{
     const d=sets[q.set.slug], r=d&&d.answers&&d.answers["q"+q.n];
     const st = (!r || r.pick===null || r.pick===undefined || (r.rv||0)!==(q.rv||0)) ? "new" : right(q,r.pick) ? "ok" : "bad";
@@ -218,11 +192,10 @@ function collect(){
     if(b){ const v=blk[b]=blk[b]||{n:0,a:0,r:0}; v.n++; if(st!=="new"){ v.a++; if(st==="ok") v.r++; } }
     if(st!=="new"){ A++; if(st==="ok") R++;
       if(q.w){ const v=wk[q.w]=wk[q.w]||{a:0,r:0}; v.a++; if(st==="ok") v.r++; } }
-    /* Every try has its time, so days and weeks count what you did then, redos included. */
+    /* Every try has its time, so days count what you did then, redos included. */
     (r && Array.isArray(r.tries) && (r.rv||0)===(q.rv||0) ? r.tries : []).forEach(t=>{
       const at=new Date(t && t.at); if(isNaN(at)) return;
       const k=dkey(at); day[k]=(day[k]||0)+1;
-      const m=+monday(at), v=wkAcc[m]=wkAcc[m]||{a:0,r:0}; v.a++; if(t.ok) v.r++;
     });
   });
   /* Streak: days in a row with at least one answer, counting today if you have started. */
@@ -232,7 +205,7 @@ function collect(){
   keys.forEach((t,i)=>{ cur = i && Math.round((t-keys[i-1])/DAY)===1 ? cur+1 : 1; best=Math.max(best,cur); });
   const sum = (from,to) => { let n=0; for(let t=+midnight(from); t<=+midnight(to); t+=DAY){ const x=new Date(t); n+=day[dkey(x)]||0; } return n; };
   const now=new Date(), wkAgo=new Date(now-6*DAY), w2=new Date(now-13*DAY), w2e=new Date(now-7*DAY);
-  return {N:Q.length, A, R, blk, wk, day, wkAcc, run, best, last7:sum(wkAgo,now), prev7:sum(w2,w2e), days:keys.length};
+  return {N:Q.length, A, R, blk, wk, day, run, best, last7:sum(wkAgo,now), prev7:sum(w2,w2e), days:keys.length};
 }
 /* Saved sessions, newest first. A session that holds a question since removed keeps the rest. */
 function sessions(){
@@ -254,7 +227,7 @@ function render(){
     ? `<a class="btn pri" href="${BANK}#s-${esc(go.id)}" target="_top">Continue <small>${esc(go.label)}, ${go.a} of ${go.n}</small></a>`
     : `<a class="btn pri" href="${BANK}#quick" target="_top">Start 20 questions</a>`;
   const head = `<header class="top"><div><h1>Progress</h1><p class="lede">${S.A?"How you are doing, saved in this browser.":"Your streak, accuracy and sessions show up here as you answer."}</p></div>
-    <div class="acts">${main}<a class="btn ghost" href="${BANK}" target="_top">Choose weeks</a></div></header>`;
+    <div class="acts">${main}</div></header>`;
 
   if(!D.questions.length){   // a course with no questions yet
     app.className="wrap in";
@@ -264,7 +237,7 @@ function render(){
   if(!S.A && !L.length){
     app.className="wrap in";
     app.innerHTML = head + `<section class="empty"><h2>Nothing here yet</h2><p>Answer your first question and this page fills in. Nexus keeps everything in this browser, with no account.</p>
-      <ol class="steps"><li><b>1. Start</b>Tap Start 20 questions for a mixed set, or Choose weeks to pick your own.</li><li><b>2. Answer</b>Tutor mode explains every option as you go.</li><li><b>3. Track</b>Come back here for your streak, accuracy by week and every session.</li></ol></section>`;
+      <ol class="steps"><li><b>1. Start</b>Tap Start 20 questions for a mixed set, or pick your own weeks in the Question bank.</li><li><b>2. Answer</b>Tutor mode explains every option as you go.</li><li><b>3. Track</b>Come back here for your streak, accuracy and every session.</li></ol></section>`;
     return;
   }
 
@@ -275,33 +248,6 @@ function render(){
     <div class="stat"><span class="k">Right</span><span class="v" style="color:var(--h${step(S.R/(S.A||1))})">${S.A?pc+"%":"–"}</span><span class="d">${n0(S.R)} right, ${n0(S.A-S.R)} wrong</span></div>
     <div class="stat"><span class="k">Streak</span><span class="v">${S.run}<small>${S.run===1?"day":"days"}</small></span><span class="d">${S.best>S.run?`Best ${S.best} days`:S.run?"Your best yet":"Answer one today to start"}</span></div>
     <div class="stat"><span class="k">Last 7 days</span><span class="v">${n0(S.last7)}<small>${S.last7===1?"answer":"answers"}</small></span><span class="d">${S.prev7||S.last7?(diff>0?`<span class="up">${n0(diff)} more</span> than the week before`:diff<0?`<span class="dn">${n0(-diff)} fewer</span> than the week before`:"Same as the week before"):"Redos count too"}</span></div>
-  </section>`;
-
-  /* Activity: 20 weeks of days (12 on phones), Monday first, ending this week */
-  const WK = matchMedia("(max-width:620px)").matches ? 12 : 20;
-  const today=midnight(new Date()), first=new Date(+monday(today)-(WK-1)*7*DAY);
-  const cells=[]; let active=0;
-  for(let i=0;i<WK*7;i++){
-    const d=new Date(first); d.setDate(first.getDate()+i);
-    const n=S.day[dkey(d)]||0, fut=d>today; if(n && !fut) active++;
-    const lv = fut ? "fut" : !n ? "" : n<5 ? "l1" : n<15 ? "l2" : n<30 ? "l3" : "l4";
-    const lab = fut ? "" : d.toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric"})+": "+(n?pl(n,"answer"):"nothing");
-    cells.push(`<i class="${lv}${+d===+today?" today":""}" ${lab?`title="${esc(lab)}"`:`aria-hidden="true"`}></i>`);
-  }
-  const act = `<section class="panel" aria-labelledby="h-act"><div class="ph-row"><h2 class="ph" id="h-act">Activity</h2><span class="note">${pl(active,"day")} with answers in ${WK} weeks</span></div>
-    <div class="calwrap"><div class="days" aria-hidden="true"><span>M</span><span></span><span>W</span><span></span><span>F</span><span></span><span></span></div><div class="cal" role="img" aria-label="Answers each day for the last ${WK} weeks. You studied on ${pl(active,"day")}.">${cells.join("")}</div></div>
-    <div class="ph-row"><span class="legend" aria-hidden="true">Less <i></i><i class="l1" style="background:color-mix(in srgb,var(--ink) 22%,var(--paper))"></i><i style="background:color-mix(in srgb,var(--ink) 42%,var(--paper))"></i><i style="background:color-mix(in srgb,var(--ink) 64%,var(--paper))"></i><i style="background:var(--ink)"></i> More</span><span class="note">${S.days} study ${S.days===1?"day":"days"} in all</span></div>
-  </section>`;
-
-  /* Accuracy by week: the last 8 weeks, Monday to Sunday */
-  const wks=[]; for(let i=7;i>=0;i--) wks.push(+monday(today)-i*7*DAY);
-  const shown=wks.filter(m=>S.wkAcc[m]).length;
-  const bars = wks.map(m=>{ const v=S.wkAcc[m];
-    if(!v) return `<div class="bar none" title="No answers"><span></span></div>`;
-    const p=v.r/v.a; return `<div class="bar c${step(p)}" title="${Math.round(100*p)}% right of ${pl(v.a,"answer")}"><b>${Math.round(100*p)}%</b><span style="height:${Math.max(4,100*p)}%"></span></div>`; }).join("");
-  const blab = wks.map((m,i)=>`<span>${i===7?"This wk":new Date(m).toLocaleDateString(undefined,{month:"short",day:"numeric"})}</span>`).join("");
-  const accP = `<section class="panel" aria-labelledby="h-acc"><div class="ph-row"><h2 class="ph" id="h-acc">Accuracy by week</h2><span class="note">Every try, redos included</span></div>
-    ${shown?`<div class="bars" role="img" aria-label="Percent right each week for the last 8 weeks">${bars}</div><div class="blab" aria-hidden="true">${blab}</div>`:`<p class="hint">No answers in the last 8 weeks.</p>`}
   </section>`;
 
   /* Blocks */
@@ -316,7 +262,7 @@ function render(){
   const focus = `<section class="panel" aria-labelledby="h-foc"><div class="ph-row"><h2 class="ph" id="h-foc">Focus next</h2><span class="note">Your weakest weeks</span></div>
     ${weak.length?`<ul class="focus">${weak.map(x=>`<li data-b="${WEEK_BLOCK(x.w)}" class="c${step(x.p)}"><span class="pc">${Math.round(100*x.p)}%</span><span class="t"><b>Week ${x.w}: ${esc(D.weeks[x.w]||"")}</b><small>${x.a} answered</small></span><a class="btn sm" href="${BANK}#w${x.w}" target="_top">Practise</a></li>`).join("")}</ul>`
       :`<p class="hint">${S.A?"No weak week yet. A week shows here once you have 5 answers in it and get under 85% right.":"Answer a few questions to see your weakest weeks."}</p>`}
-    <div class="more"><a href="${BANK}#heat" target="_top">Open the heat map</a>${bad?`<a href="${HOME}wrong-answers/" target="_top">Redo ${n0(bad)} wrong ${bad===1?"answer":"answers"}</a>`:""}<a href="${BANK}#adapt" target="_top">Adaptive practice</a></div>
+    <div class="more">${bad?`<a href="${HOME}wrong-answers/" target="_top">Redo ${n0(bad)} wrong ${bad===1?"answer":"answers"}</a>`:""}<a href="${BANK}#adapt" target="_top">Adaptive practice</a></div>
   </section>`;
 
   /* Sessions: every one you started, the open ones first */
@@ -331,7 +277,7 @@ function render(){
     <ul class="slist">${cut.map(row).join("")}</ul>${list.length>6?`<p><button class="linkbtn" id="all">${showAll?"Show fewer":`Show all ${list.length}`}</button></p>`:""}</section>` : "";
 
   app.className = "wrap" + (render.once ? "" : " in"); render.once = true;
-  app.innerHTML = head + stats + `<div class="grid">${act}${accP}</div><div class="grid">${blkP}${focus}</div>` + sesP
+  app.innerHTML = head + stats + `<div class="grid">${blkP}${focus}</div>` + sesP
     + `<p class="foot">Progress saves only in this browser. <a href="${BANK}#backup" target="_top">Back it up</a> so a cleared browser does not wipe it.</p>`;
   const b=$("#all"); if(b) b.onclick=()=>{ showAll=!showAll; render(); };
 }

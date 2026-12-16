@@ -623,7 +623,6 @@ def build_course(course):
     # It replaces the old row of quick links, so the home page keeps its height.
     FEAT_ICON = {
         "adapt": '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M12 12l7-7M16 5h3v3"/>',
-        "heat": '<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>',
         "wrong": '<circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/>',
         "flag": '<path d="M5 21V4M5 4h12l-2.5 4 2.5 4H5"/>',
         "mode": '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M10 2h4"/>',
@@ -640,7 +639,6 @@ def build_course(course):
 
     feats = [
         ("adapt", P + "/question-bank/#adapt", "Adaptive practice", "20 questions from your weakest topics, rebuilt as you go.", "New"),
-        ("heat", P + "/question-bank/#heat", "Heat map", "Every week and module, coloured by how often you get it right.", ""),
         ("wrong", P + "/wrong-answers/", "Wrong answers", "Every question you missed, ready to redo until it sticks.", ""),
         ("flag", P + "/flagged/", "Flagged", "Questions you saved for later. Redo them or export to Anki.", ""),
         ("mode", P + "/question-bank/", "Tutor or Test mode", "Tutor explains every option. Test hides answers and runs a 90 s timer.", ""),
@@ -665,8 +663,7 @@ def build_course(course):
         tiles.append(f'<li class="tiles-empty"><p class="empty-note">Blocks show up here once {e(CO["name"])} starts.</p></li>')
     if has_q:
         lede = "Brand new practice material, in one place. Built with Claude for the Class of 2030."
-        acts = (f'<a id="resume" class="btn pri" hidden></a><a id="start" class="btn pri" href="{P}/question-bank/#quick">Start 20 questions</a>'
-                f'<a class="btn" href="{P}/question-bank/">Choose weeks</a>')
+        acts = f'<a id="resume" class="btn pri" hidden></a><a id="start" class="btn pri" href="{P}/question-bank/#quick">Start 20 questions</a>'
         prog_line = (f'<p class="progress-line"><span class="pg-bar wide" aria-hidden="true"><i data-sum-bar="all"></i></span><span data-sum="all"></span>'
                      f'<a class="see-prog" href="{P}/progress/">See your progress</a></p>\n'
                      f'<p class="backup-line">Progress saves only in this browser. <a href="{P}/question-bank/#backup">Back it up</a> so a cleared browser does not wipe it.</p>\n')
