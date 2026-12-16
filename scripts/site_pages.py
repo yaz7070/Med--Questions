@@ -134,7 +134,7 @@ def week_stems(w):
         d = json.loads(f.read_text())
         if f.parent.name == "elentra" and int(d["week"]) != w:
             continue
-        out += [re.sub(r"\s+", " ", q["p"]).strip() for q in d["questions"] if not q.get("gone")]
+        out += [re.sub(r"\s+", " ", re.sub(r"\s*\|\s*", " ", q["p"])).strip() for q in d["questions"] if not q.get("gone")]
     return out
 
 
