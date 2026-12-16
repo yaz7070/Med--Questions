@@ -16,7 +16,29 @@
    "e": "Correct: D. Hematoxylin is a basic stain that binds acids (DNA, RNA, ribosomes), so they look blue (basophilic). Eosin is an acid stain that binds basic cytoplasmic proteins, so they look pink (acidophilic).\nA: Eosin is the acid stain, and ribosomes stain blue. Right for: no case. Eosin is the acid stain.\nB: Hematoxylin is the basic stain, not the acid stain. Right for: no case. Hematoxylin is the basic stain.\nC: Lipids wash out in processing and look empty on H&E. Right for: no case. Fat looks empty on H&E.\nE: This reverses the two stains. Right for: no case. It reverses the stains.\nRed herring: The classmate's claim swaps the stains. Pink cytoplasm and blue nuclei show which stain binds which.\nCore concept: Basophilic means blue with hematoxylin (nucleic acids). Acidophilic or eosinophilic means pink with eosin (cytoplasmic proteins, muscle).\nWhat to know: H&E shows tissue structure. Special stains (Ziehl-Neelsen, PAS) pick out organisms or molecules.",
    "l": [
     "W2 6.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Hematoxylin is a basic stain, so it binds acids such as DNA, RNA and ribosomes and turns them blue.",
+      "Eosin is an acid stain, so it binds basic cytoplasmic proteins and turns them pink.",
+      "That is why the nuclei are blue and the muscle cytoplasm is pink. The classmate has the stains swapped."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "H&E stains",
+      "t": [
+       "|Stain|Type|Colours",
+       "|Hematoxylin|Basic|Acids blue: DNA, RNA, ribosomes",
+       "|Eosin|Acid|Bases pink: cytoplasmic proteins, muscle"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -32,7 +54,29 @@
    "e": "Correct: B. The notes list the gallbladder with the teeth, tongue, salivary glands, liver and pancreas as accessory organs of the digestive system.\nA: The lymphatic system includes nodes, spleen and thymus. Right for: the spleen, thymus or lymph nodes.\nC: The pancreas has endocrine roles, but the gallbladder does not. Right for: the pancreas, thyroid or adrenal glands.\nD: The gallbladder has no reproductive role. Right for: the ovaries, testes or uterus.\nE: The urinary bladder stores urine. The gallbladder stores bile. Right for: the kidneys, ureters and urinary bladder.\nRed herring: The word 'bladder' points to the urinary system. Storage of bile places it in digestion.\nCore concept: Digestive system: oral cavity, pharynx, esophagus, stomach, intestines, plus accessory organs (teeth, tongue, gallbladder, salivary glands, liver, pancreas).\nWhat to know: The gallbladder is lined by simple columnar epithelium, like the rest of the digestive tract.",
    "l": [
     "W2 8.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The gallbladder stores bile, not urine.",
+      "The notes list it with the teeth, tongue, salivary glands, liver and pancreas as accessory digestive organs."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Digestive system in the notes",
+      "t": [
+       "|Part|Structures",
+       "|Major organs|Oral cavity, pharynx, esophagus, stomach, small and large intestine, anus",
+       "|Accessory organs|Teeth, tongue, gallbladder, salivary glands, liver, pancreas",
+       "The urinary system is the kidneys, ureters, bladder and urethra."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -49,7 +93,51 @@
    "l": [
     "W2 2.7",
     "W2 3.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Plain water enters the ECF first and dilutes it, so ECF osmolality falls.",
+      "Water then moves into the cells by osmosis.",
+      "Both compartments gain volume and both end up hypo-osmolar."
+     ]
+    },
+    "flow": {
+     "h": "Plain water to swollen cells",
+     "s": [
+      "Large volumes of plain water",
+      "ECF diluted :: Na+ 124",
+      "Water moves into cells by osmosis",
+      "Cells swell"
+     ]
+    },
+    "near": [
+     3,
+     4
+    ],
+    "more": [
+     {
+      "h": "Darrow-Yannet patterns",
+      "t": [
+       "|Change|ECF volume|ICF volume|Osmolality",
+       "|Lose water more than salt|Down|Down|Up",
+       "|Gain plain water|Up|Up|Down",
+       "|Gain isotonic fluid|Up|Same|Same",
+       "|Lose isotonic fluid|Down|Same|Same",
+       "Changes always start in the ECF."
+      ],
+      "out": 1
+     },
+     {
+      "h": "Body fluid compartments",
+      "t": [
+       "Total body water is about 60% of body weight.",
+       "ICF holds most of the water and is high in K+. ECF is high in Na+ and Cl-.",
+       "Normal ECF osmolarity is 290 mOsM."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -83,7 +171,38 @@
    "l": [
     "W3 6.1.1",
     "W4 8.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Noor sits, transfers toys, babbles a series of sounds and plays peek-a-boo, which fits 9 months.",
+      "Standing with support is the newest 9-month skill. Not standing becomes a red flag at 15 months.",
+      "Her cousin walking early doesn't make her late."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Milestones around 9 months",
+      "t": [
+       "|Age|What to expect",
+       "|6 months|Sits without support, transfers objects, stranger anxiety starts",
+       "|9 months|Stands with support when helped up, babbles a series of sounds, plays peek-a-boo, object permanence",
+       "|10 months|Moves upright along furniture, pincer grasp, responds to name",
+       "|12 months|Walks, first single words"
+      ]
+     },
+     {
+      "h": "Global developmental delay",
+      "t": [
+       "Failure to meet expected milestones in 2 or more areas of function at 5 years or younger.",
+       "Early intervention works best when it starts early, because the young brain is plastic."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -99,7 +218,50 @@
    "e": "Correct: E. By 2 years a child should put 2 words together. Not doing so is listed as a red flag.\nA: Running and climbing stairs are on track for 24 months. Right for: a normal 24-month-old.\nB: Single words are expected, and 50 or more is the 24-month marker. Having words is not the red flag. Right for: a normal 18 to 24-month-old.\nC: Pointing to body parts is an 18-month skill. Right for: a normal 18-month-old.\nD: Tantrums are normal from 18 to 36 months. Right for: a normal child from 18 to 36 months.\nRed herring: Comparing him with his sister distracts from the milestone itself.\nCore concept: Language red flags: no single words by 18 months, no 2-word phrases by 2 years.\nWhat to know: Speech and language is the most predictive domain of cognition. Social and adaptive is the least predictive.",
    "l": [
     "W4 8.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "By 2 years a child should put 2 words together.",
+      "Running, climbing stairs, pointing to body parts and tantrums are all normal at this age.",
+      "He has single words but no phrases, so language is the domain to act on."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Red flags in development",
+      "t": [
+       "- No social smile by 2 months.",
+       "- Hands still fisted at 4 months.",
+       "- Not sitting by 9 months.",
+       "- Not pointing by 15 months.",
+       "- Not walking or no single words by 18 months.",
+       "- No 2-word phrases by 2 years.",
+       "- Loss of skills at any age."
+      ]
+     },
+     {
+      "h": "Language milestones",
+      "t": [
+       "|Age|Language",
+       "|12 months|Single words, points, jargon",
+       "|15 months|Follows one-step commands",
+       "|18 months|6 to 20 words",
+       "|24 months|50+ words, 2-word phrases"
+      ]
+     },
+     {
+      "h": "Early intervention",
+      "t": [
+       "Works best when started as early as possible, while the brain is most plastic.",
+       "Includes therapists, family training and counselling, and help navigating services."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -116,7 +278,32 @@
    "l": [
     "W3 5.4",
     "W3 8.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Puffy hands and feet at birth, a webbed neck and a heart murmur fit Turner syndrome.",
+      "The murmur is often from coarctation of the aorta.",
+      "Turner is 45,X, a missing X. The uncle with Down syndrome is a distractor."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Chromosome disorders",
+      "t": [
+       "|Syndrome|Karyotype|Clues",
+       "|Turner|45,X|Short, amenorrhea, webbed neck, coarctation, normal intelligence",
+       "|Klinefelter|47,XXY|Tall, small testes, gynecomastia, infertility",
+       "|Patau|Trisomy 13|Midline defects, cleft palate, polydactyly",
+       "|Edward|Trisomy 18|Overlapping fingers, rocker bottom feet, heart defects",
+       "|DiGeorge|22q11.2 deletion|Cleft palate, heart defect, low calcium, immunodeficiency"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -132,7 +319,41 @@
    "e": "Correct: B. Midline defects, cleft palate and polydactyly are the features of Patau syndrome (trisomy 13).\nA: Down syndrome does not classically give polydactyly and midline clefts. Right for: Down syndrome, with hypotonia, a flat face and developmental delay.\nC: Edwards shows cardiac defects and delicate features. Right for: Edwards syndrome, with cardiac defects and delicate features.\nD: Ehlers-Danlos is a collagen disorder, not a chromosomal one. Right for: a collagen disorder with stretchy skin and loose joints.\nE: Turner shows puffy hands and a webbed neck. Right for: Turner syndrome, with puffy hands and feet and a webbed neck.\nRed herring: The normal scan tempts you to rule out a trisomy. Screening tests do not exclude one.\nCore concept: Patau: midline defects, cleft palate, polydactyly, severe developmental delay (47,+13).\nWhat to know: Screens give risk, not a diagnosis. Diagnosis needs CVS or amniocentesis with a karyotype.",
    "l": [
     "W3 5.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Cleft lip and palate, extra fingers and a midline scalp defect are midline defects with polydactyly.",
+      "That signature belongs to trisomy 13, Patau syndrome."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Chromosome disorders",
+      "t": [
+       "|Syndrome|Karyotype|Clues",
+       "|Turner|45,X|Short, amenorrhea, webbed neck, coarctation, normal intelligence",
+       "|Klinefelter|47,XXY|Tall, small testes, gynecomastia, infertility",
+       "|Patau|Trisomy 13|Midline defects, cleft palate, polydactyly",
+       "|Edward|Trisomy 18|Overlapping fingers, rocker bottom feet, heart defects",
+       "|DiGeorge|22q11.2 deletion|Cleft palate, heart defect, low calcium, immunodeficiency"
+      ]
+     },
+     {
+      "h": "The three trisomies",
+      "t": [
+       "|Trisomy|Signature",
+       "|21 (Down)|Developmental delay, hypotonia, flat face, upslanting eyes, single palmar crease",
+       "|13 (Patau)|Midline defects, cleft palate, polydactyly, severe delay",
+       "|18 (Edwards)|Cardiac defects, clenched hands, delicate features",
+       "Puffy hands and feet at birth point to Turner, 45,X."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -149,7 +370,27 @@
    "l": [
     "W3 5.4",
     "W3 9.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Developmental delay is a feature of trisomy 21.",
+      "Polydactyly points to trisomy 13, and puffy hands and feet at birth point to Turner."
+     ]
+    },
+    "more": [
+     {
+      "h": "The three trisomies",
+      "t": [
+       "|Trisomy|Signature",
+       "|21 (Down)|Developmental delay, hypotonia, flat face, upslanting eyes, single palmar crease",
+       "|13 (Patau)|Midline defects, cleft palate, polydactyly, severe delay",
+       "|18 (Edwards)|Cardiac defects, clenched hands, delicate features",
+       "Puffy hands and feet at birth point to Turner, 45,X."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -166,7 +407,43 @@
    "l": [
     "W3 2.5",
     "W3 2.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She wants a test with no miscarriage risk, so it has to be a screen, not CVS or amniocentesis.",
+      "NIPT screens for trisomy 13, 18 and 21 from blood, and age 40 or more is an indication.",
+      "A positive NIPT would still need CVS or amniocentesis to diagnose."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Prenatal screening and diagnosis",
+      "t": [
+       "|Test|When|Type",
+       "|NT ultrasound|11 to 13w6d|Screen",
+       "|eFTS|11 to 13w6d|Screen for T18, T21 (cut-off 1 in 350)",
+       "|NIPT|After 9 weeks|Screen for T13, T18, T21, X, Y",
+       "|Fetal anatomy scan|18 to 20 weeks|Screen for malformations",
+       "|CVS|11 to 13 weeks|Diagnostic, 1 in 100 miscarriage",
+       "|Amniocentesis|15 to 20 weeks|Diagnostic, 1 in 200 miscarriage"
+      ]
+     },
+     {
+      "h": "Who gets NIPT",
+      "t": [
+       "- A previous pregnancy with a trisomy",
+       "- Maternal age 40 or more",
+       "- NT over 3.5 mm",
+       "- A positive eFTS",
+       "A positive NIPT is still a screen. It needs CVS or amniocentesis to confirm."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -183,7 +460,53 @@
    "l": [
     "W3 11.1.3",
     "W9 1.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Jonah drinks about 5 cups of milk a day from a bottle and eats little food.",
+      "The milk crowds out iron-rich foods, and homo milk itself is low in iron.",
+      "Fix the cause: an open cup, less milk and iron-containing foods."
+     ]
+    },
+    "flow": {
+     "h": "How too much milk causes anemia",
+     "s": [
+      "Bottle of homo milk all day :: fills him up",
+      "Less appetite for iron-rich food",
+      "Iron stores run low after 6 months",
+      "Too little iron for heme :: small, pale red cells",
+      "Low ferritin, low MCV :: iron deficiency anemia"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Feeding from 6 to 24 months",
+      "t": [
+       "- Open cups from 6 months. Bottles discouraged after 12 months.",
+       "- No honey before 12 months, because of infant botulism.",
+       "- Start lumpy textures.",
+       "- Iron-rich foods: fortified cereal, meat, tofu, legumes, eggs.",
+       "- Don't delay eggs or peanut products.",
+       "- Homo milk can't replace breastmilk or formula."
+      ]
+     },
+     {
+      "h": "Iron studies side by side",
+      "t": [
+       "|Test|Iron deficiency|Chronic inflammation",
+       "|Ferritin|Low|High",
+       "|Serum iron|Low|Low",
+       "|Transferrin|High|Low",
+       "|Transferrin saturation|Low|Low",
+       "|RDW|High|Normal"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -199,7 +522,38 @@
    "e": "Correct: D. HPV is a protein-based, non-live vaccine. Measles, varicella, rotavirus and BCG are live attenuated vaccines.\nA: Varicella is live. Right for: a true statement. Varicella is live.\nB: Rotavirus is live. Right for: a true statement. Rotavirus is live.\nC: BCG is a live bacterial vaccine. Right for: a true statement. BCG is live.\nE: Measles vaccine is live. Right for: a true statement. Measles vaccine is live.\nRed herring: HPV is given to adolescents with other routine vaccines, which makes it easy to lump in with MMR and varicella.\nCore concept: Live vaccines give strong, lasting immunity but are contraindicated in the immunocompromised, in pregnancy and in neonates. Non-live vaccines are safe but often need adjuvants and boosters.\nWhat to know: Live: measles, oral polio, rotavirus, varicella, yellow fever, BCG, oral typhoid. Non-live: IPV, hepatitis A, pertussis, tetanus, hepatitis B, HPV, Shingrix.",
    "l": [
     "W4 11.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "HPV vaccine is made of viral proteins, so it is non-live.",
+      "Varicella, rotavirus, BCG and measles are all live attenuated vaccines.",
+      "Live vaccines are the ones to avoid around severe immune compromise."
+     ]
+    },
+    "more": [
+     {
+      "h": "Vaccine types",
+      "t": [
+       "|Type|Examples|Key point",
+       "|Live attenuated|Measles, varicella, rotavirus, yellow fever, BCG, oral polio, oral typhoid|Strong, lasting response, but can cause vaccine-strain disease",
+       "|Inactivated whole cell|IPV, hepatitis A, pertussis, cholera|Can't cause disease, weaker, needs a primary series",
+       "|Toxoid|Tetanus, diphtheria|Mostly antibody response",
+       "|Subunit, polysaccharide, conjugate|Hepatitis B, HPV, Shingrix, Hib, pneumococcal, MCV-4, meningococcal C|Antibody wanes, boosters needed"
+      ]
+     },
+     {
+      "h": "Who can't get live vaccines",
+      "t": [
+       "- Immunocompromised people.",
+       "- Pregnant women.",
+       "- Neonates.",
+       "Live vaccines are also unstable and need careful storage and handling.",
+       "Healthy children can shed vaccine virus in stool for up to 1 month."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -232,7 +586,39 @@
    "e": "Correct: D. Deriving what ought to be done only from what is the case is the is-ought fallacy. A fact about patient choices does not, by itself, settle what doctors ought to do. The objective asks you to describe the relation between facts and values.\nA: Confounding is a third factor in a study, not a reasoning flaw about values. Right for: a third factor linked to both exposure and outcome that distorts a study result.\nB: Paternalism is a model of the physician-patient relationship. Right for: a physician deciding for a patient on what the physician thinks is best.\nC: Casuistry is case-based reasoning, not an error. Right for: case-based ethical reasoning that compares a case to clear past cases.\nE: Publication bias concerns unpublished studies. Right for: a review that misses unpublished negative studies.\nRed herring: The flu shot detail tempts a study-design answer. The flaw is in moving from fact to value.\nCore concept: Facts describe what is. Values say what ought to be. Ethical reasoning needs a value premise to link them. (Outside source: the is-ought fallacy is from philosophy, not Nicole's Notes.)\nWhat to know: Practical ethical decision-making starts with recognition: gather data considering the relevant values.",
    "l": [
     "W1 14.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "\"Most patients decline the flu shot\" is a fact about what is.",
+      "\"Doctors ought to stop offering it\" is a value claim about what should be.",
+      "Jumping from one to the other with no value premise is the is-ought fallacy."
+     ]
+    },
+    "more": [
+     {
+      "h": "Is and ought",
+      "t": [
+       "A fact tells you what is. A value tells you what ought to be.",
+       "You need a value premise to get from one to the other. Skipping it is the is-ought fallacy."
+      ],
+      "out": 1
+     },
+     {
+      "h": "Ethical theories",
+      "t": [
+       "|Theory|Core idea",
+       "|Deontology|Duty and reason, never use people only as a means",
+       "|Utilitarianism|Maximize good, minimize bad",
+       "|Principlism|Autonomy, beneficence, non-maleficence, justice",
+       "|Casuistry|Reason from similar past cases",
+       "|Narrative ethics|Stories, identity and context",
+       "|Pragmatism|Look for a third option",
+       "|Virtue ethics|Character, balance between vices"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 5",
@@ -249,7 +635,40 @@
    "l": [
     "W5 9.3",
     "W5 9.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Vomiting drops her volume and BP, and low BP sets off renin release.",
+      "Angiotensin II then raises aldosterone, Na+ reabsorption, vasoconstriction, ADH and thirst.",
+      "Every step pushes volume and BP back up."
+     ]
+    },
+    "flow": {
+     "h": "Angiotensin II actions",
+     "s": [
+      "Low BP or high K+ :: renin",
+      "Angiotensin II",
+      "Aldosterone :: Na+ reabsorbed",
+      "Vasoconstriction :: TPR up",
+      "ADH and thirst :: volume up"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "RAAS",
+      "t": [
+       "Low BP and high extracellular K+ activate RAAS.",
+       "Angiotensin II raises aldosterone, Na+ reabsorption, vasoconstriction, ADH and thirst.",
+       "ANP and BNP inhibit RAAS.",
+       "Plasma osmolality is guarded before ECF volume."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 5",
@@ -265,7 +684,30 @@
    "e": "Correct: E. Sympathetic outflow is thoracolumbar (T1 to L2/3). Parasympathetic outflow is craniosacral and has no component in spinal nerves to skin or limbs. Sweat secretion is sympathetic.\nA: Sweat secretion is a sympathetic action. Right for: no case. Sweating is sympathetic.\nB: Sympathetic pre-synaptic neurons are short and post-synaptic neurons are long. Right for: the parasympathetic system, with long pre-synaptic and short post-synaptic neurons.\nC: This reverses the two systems. Right for: no case. It reverses the two systems.\nD: Only sympathetic fibres reach skin through spinal nerves. Right for: no case. Only sympathetic fibres reach skin.\nRed herring: Sweating feels like a calm, 'rest' function to some students. It is a fight or flight action.\nCore concept: SNS: thoracolumbar, fight or flight, short pre and long post neurons. PNS: craniosacral, rest and digest.\nWhat to know: Only T1 to L2/3 send white rami to the sympathetic chain. All spinal nerves get grey rami.",
    "l": [
     "W5 9.7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Sympathetic outflow leaves the cord from T1 to L2/3, so it is thoracolumbar.",
+      "Parasympathetic outflow is craniosacral and sends no fibres to the skin or limbs.",
+      "Sweat glands get only sympathetic fibres."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Sympathetic versus parasympathetic control",
+      "t": [
+       "|SNS|PNS",
+       "|Raises HR and contractility|Lowers HR and contractility",
+       "|Constricts arterioles, raises TPR|Does not innervate blood vessels",
+       "|Raises MAP|Lowers MAP"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 6",
@@ -282,7 +724,37 @@
    "l": [
     "W6 6.4",
     "W12 4.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Size, node spread and metastasis describe stage, so 4 cm and 3 nodes tell her how far it has spread.",
+      "\"Poorly differentiated\" describes how the cells look, which is grade.",
+      "Poorly differentiated is high grade, not low grade."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Stage versus grade",
+      "t": [
+       "|Term|Describes|Scale",
+       "|Stage|Size and spread|0 in situ, I small, II grown, III nodes or nearby tissue, IV distant organs",
+       "|Grade|How cells look|I well differentiated, III poorly differentiated and aggressive"
+      ]
+     },
+     {
+      "h": "TNM",
+      "t": [
+       "T: size and extent of the primary tumour, from Tis to T4.",
+       "N: regional lymph node involvement, N0 to N3.",
+       "M: distant metastasis, M0 or M1."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 6",
@@ -298,7 +770,30 @@
    "e": "Correct: E. Neoadjuvant treatment is given before surgery to shrink tumours. Adjuvant treatment is given after surgery for micro-metastatic disease.\nA: This reverses the order. Right for: no case. It reverses the order.\nB: The second treatment aims at micro-metastases, not comfort. Right for: neoadjuvant treatment followed by symptom relief for incurable disease.\nC: The first treatment is before surgery, so it is not adjuvant. Right for: no case.\nD: Both treatments here aim to cure, not to relieve symptoms. Right for: no case.\nRed herring: 'Adjuvant' sounds like the first add-on, which tempts the reversed order. 'Neo' means before.\nCore concept: Neoadjuvant: before surgery, to shrink. Adjuvant: after surgery, to clear micro-metastases.\nWhat to know: Treatment intent: curative, adjuvant, neoadjuvant, palliative.",
    "l": [
     "W6 6.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Treatment before surgery to shrink the tumour is neoadjuvant.",
+      "Treatment after surgery to clear micro-metastatic disease is adjuvant."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Timing of cancer treatment",
+      "t": [
+       "|Term|Meaning",
+       "|Neoadjuvant|Before surgery, to shrink the tumour",
+       "|Adjuvant|After surgery, for micrometastatic disease",
+       "|Palliative|Relieve suffering and improve quality of life",
+       "|Supportive|Symptom care, counselling, navigation"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 7",
@@ -315,7 +810,39 @@
    "l": [
     "W7 9.2",
     "W7 9.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Agnes does her own personal care but needs help with shopping, meals and housework.",
+      "Help with these higher IADLs, while still independent for bathing, is CFS 5, mildly frail.",
+      "Vulnerable (4) means slowed but not yet needing help."
+     ]
+    },
+    "near": [
+     0,
+     2
+    ],
+    "more": [
+     {
+      "h": "Clinical Frailty Scale, 4 to 7",
+      "t": [
+       "|Score|Description",
+       "|4 Vulnerable|Independent, but slowed up",
+       "|5 Mildly frail|Help with higher IADLs: shopping, meals, housework",
+       "|6 Moderately frail|Help with all outside activities and housework, stairs, bathing, maybe dressing",
+       "|7 Severely frail|Fully dependent for personal care"
+      ]
+     },
+     {
+      "h": "Frailty",
+      "t": [
+       "Frailty is low reserve and high vulnerability to stressors. It is not the same as comorbidity, disability or aging.",
+       "It raises the risk of falls, hospitalization, dependency and death."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 7",
@@ -331,7 +858,32 @@
    "e": "Correct: C. In older adults, MI often presents with abdominal pain, nausea, acute functional decline or delirium instead of chest pain.\nA: Atypical hyperthyroidism presents with new atrial fibrillation, weakness, apathy and fatigue. Right for: an older adult with new atrial fibrillation, weakness, apathy and fatigue.\nB: Dementia does not cause sudden abdominal pain and delirium. Right for: no case. Dementia is slow and does not cause sudden pain.\nD: Atypical rapid AF presents with anorexia, fatigue and falls. Right for: an older adult with anorexia, fatigue and falls.\nE: The dinner story is a distractor, and food poisoning does not explain the delirium. Right for: no case. Food poisoning does not explain the delirium.\nRed herring: The family dinner offers an easy story for her nausea. The lack of chest pain does not rule out MI in an older adult.\nCore concept: Older adults present atypically. MI: abdominal pain, nausea, delirium. Appendicitis: diffuse pain, dysuria, delirium. Depression: lack of sadness.\nWhat to know: Geriatric syndromes: weakness, falls, delirium, incontinence, functional decline, weight loss.",
    "l": [
     "W7 9.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Older adults with an MI often have no chest pain.",
+      "Nausea, abdominal pain and new delirium can be the whole picture.",
+      "Blaming food or dementia risks missing it, so think MI and get an ECG."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Atypical presentations in older adults",
+      "t": [
+       "|Disease|Atypical picture",
+       "|Rapid AF|Anorexia, fatigue, falls",
+       "|Acute MI|Abdominal pain, nausea, functional decline, delirium",
+       "|Hyperthyroidism|New AF, weakness, apathy, delirium",
+       "|Appendicitis|Diffuse pain, dysuria, tachypnea, delirium",
+       "|Depression|No sadness, appetite and sleep change"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 8",
@@ -348,7 +900,35 @@
    "l": [
     "W8 O36",
     "W8 O39"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "ACE inhibitors work less well as monotherapy in Black Canadians.",
+      "Asian patients reach about twice the rosuvastatin level at the same dose.",
+      "African American patients need about twice the tacrolimus dose because of CYP3A5 variation."
+     ]
+    },
+    "more": [
+     {
+      "h": "Sex and race in prescribing",
+      "t": [
+       "- Women: lower zolpidem metabolism, more morning sedation and impaired driving",
+       "- Women: more statin myopathy, more ACE inhibitor cough, more QT prolongation",
+       "- Asians: 2x the rosuvastatin level of Caucasians at the same dose",
+       "- African Americans: about 2x the tacrolimus dose",
+       "- Black Canadians: ACE inhibitors work less well as monotherapy"
+      ]
+     },
+     {
+      "h": "Tacrolimus and CYP3A5",
+      "t": [
+       "Tacrolimus is metabolized by CYP3A5, which varies genetically.",
+       "The notes say African Americans need about twice the dose."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 8",
@@ -364,7 +944,26 @@
    "e": "Correct: A. GFR is low at birth (10 to 15 mL/min/m2 in a term newborn), doubles by 1 week, doubles again by 1 month, and reaches adult values at 6 to 12 months.\nB: Newborns have increased percutaneous absorption. Right for: no case. Newborns absorb more through the skin.\nC: CYP450 activity is low at birth and exceeds adult values at 3 to 6 years. Right for: no case. CYP450 activity is low at birth.\nD: GFR is low at birth. Right for: no case. GFR is low at birth.\nE: Newborns produce less stomach acid. Right for: no case. Newborns make less stomach acid.\nRed herring: The adult mg/kg plan assumes adult clearance. Newborn clearance is lower.\nCore concept: Newborns clear drugs more slowly: low GFR, low CYP activity, low phase II conjugation. Doses and intervals must account for this.\nWhat to know: Chloramphenicol causes grey baby syndrome in neonates. Higher penicillin absorption comes from less acid degradation.",
    "l": [
     "W8 O37"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A term newborn's GFR is low, about 10 to 15 mL/min/m2.",
+      "It doubles by 1 week, doubles again by 1 month and reaches adult values at 6 to 12 months.",
+      "A kidney-cleared drug at an adult mg/kg dose would build up."
+     ]
+    },
+    "more": [
+     {
+      "h": "Newborn kidney clearance",
+      "t": [
+       "GFR is low at birth and lower in premature babies.",
+       "It doubles by 1 week and again by 1 month, and reaches adult values at 6 to 12 months.",
+       "Kidney-cleared drugs need dose increases as the kidneys mature."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 8",
@@ -381,7 +980,42 @@
    "l": [
     "W8 O6",
     "W8 O4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Drug A reaches half its maximum at 2 mg and drug B at 20 mg, so drug A is more potent.",
+      "Drug B reaches a maximum twice as high, so drug B is more efficacious.",
+      "Potency is about dose. Efficacy is about the ceiling."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Potency and efficacy",
+      "t": [
+       "|Term|Measure|Read it from",
+       "|Potency|EC50, the dose for 50% of the maximum|How far left the curve sits",
+       "|Efficacy|Emax, the biggest effect|How high the curve goes",
+       "A drug can be more potent and still less efficacious."
+      ]
+     },
+     {
+      "h": "Agonists and antagonists",
+      "t": [
+       "|Drug|What it does",
+       "|Full agonist|Complete activation",
+       "|Partial agonist|Less than full effect. Acts as an agonist alone, as an antagonist beside a full agonist",
+       "|Inverse agonist|Lowers the number of active receptors",
+       "|Competitive antagonist|Lowers potency (EC50 shifts right), Emax unchanged",
+       "|Non-competitive antagonist|Lowers efficacy (Emax falls), EC50 unchanged",
+       "|Positive allosteric modulator|Helps the agonist bind"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 8",
@@ -397,7 +1031,45 @@
    "e": "Correct: E. The agonist still reaches full effect at higher doses, so efficacy is kept but potency falls. That is competitive antagonism.\nA: An inverse agonist produces the opposite effect of an agonist. Right for: a drug that binds the receptor and gives the opposite effect of an agonist.\nB: A full agonist does not oppose the opioid. Right for: a drug that binds and gives the maximal response.\nC: A non-competitive antagonist lowers the maximum effect. Right for: an antagonist that lowers the maximum effect, which high agonist doses cannot overcome.\nD: A partial agonist produces a submaximal response on its own. Right for: a drug that gives a submaximal response even at full occupancy.\nRed herring: 'Binds the same receptor' tempts a partial agonist. The key clue is that the maximum is unchanged.\nCore concept: Competitive: right shift, same maximum. Non-competitive: lower maximum.\nWhat to know: Potency and efficacy are read off the dose-response curve.",
    "l": [
     "W8 O4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The drug sits on the same site as the opioid and competes with it.",
+      "Enough opioid still reaches the same maximum, so efficacy is kept and only potency falls.",
+      "That is a competitive antagonist. The curve shifts right with the same top."
+     ]
+    },
+    "flow": {
+     "h": "Reading a shifted dose-response curve",
+     "s": [
+      "Does the curve's top fall? :: efficacy (Emax) lost, non-competitive",
+      "Does the curve slide right with the same top? :: potency lost, competitive",
+      "More agonist overcomes a competitive block :: not a non-competitive one"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Competitive versus non-competitive",
+      "t": [
+       "|Antagonist|Curve|Potency|Efficacy",
+       "|Competitive (reversible)|Shifts right|Lower|Same",
+       "|Non-competitive|Max drops|Same|Lower"
+      ]
+     },
+     {
+      "h": "Where antagonists bind",
+      "t": [
+       "Competitive: same active site, reversible. Lowers potency, keeps efficacy.",
+       "Non-competitive: active site irreversibly, or an allosteric site. Lowers efficacy.",
+       "Orthosteric site = the agonist's main binding site. Allosteric sites are any others."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 8",
@@ -414,7 +1086,45 @@
    "l": [
     "W8 O36",
     "W8 O35"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Codeine is a prodrug. CYP2D6 turns it into morphine.",
+      "Extra working copies of CYP2D6 make an ultrarapid metabolizer.",
+      "The child made too much morphine too fast, which caused drowsiness and slow breathing."
+     ]
+    },
+    "flow": {
+     "h": "Codeine needs CYP2D6",
+     "s": [
+      "Codeine is a prodrug with little activity",
+      "CYP2D6 demethylates it to morphine",
+      "Poor metabolizer or CYP2D6 inhibitor :: little morphine, little pain relief",
+      "Ultrarapid metabolizer :: extra morphine, more relief and serious toxicity"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "CYP2D6 phenotypes",
+      "t": [
+       "CYP2D6 activity shows poor, intermediate, normal and ultrarapid metabolizers.",
+       "Paroxetine and fluoxetine inhibit CYP2D6, which mimics a poor metabolizer.",
+       "Morphine needs no activation, so CYP2D6 does not change it."
+      ]
+     },
+     {
+      "h": "Ultrarapid codeine risk",
+      "t": [
+       "Too much morphine causes sedation and respiratory depression, which can be fatal."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 6",
@@ -430,7 +1140,33 @@
    "e": "Correct: E. The notes list all three: a common language, guiding treatment, estimating prognosis, comparing results and standardizing clinical trials.\nA: i) and iii) are also reasons. Right for: no case. ii) is also a reason.\nB: ii) is also a reason. Right for: no case.\nC: i) is also a reason. Right for: no case.\nD: iii) is also a reason. Right for: no case.\nRed herring: Standardizing trials sounds like a research goal, not a clinical one. The notes list it as a reason for staging.\nCore concept: Staging gives a shared language that guides treatment, prognosis and research.\nWhat to know: TNM: T for the primary tumour, N for nodes, M for metastasis.",
    "l": [
     "W6 6.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "All three are reasons for staging in the notes.",
+      "Staging gives a common language, guides treatment, estimates prognosis, compares results and standardizes trials."
+     ]
+    },
+    "more": [
+     {
+      "h": "Stage versus grade",
+      "t": [
+       "|Term|Describes|Scale",
+       "|Stage|Size and spread|0 in situ, I small, II grown, III nodes or nearby tissue, IV distant organs",
+       "|Grade|How cells look|I well differentiated, III poorly differentiated and aggressive"
+      ]
+     },
+     {
+      "h": "TNM",
+      "t": [
+       "T: size and extent of the primary tumour, from Tis to T4.",
+       "N: regional lymph node involvement, N0 to N3.",
+       "M: distant metastasis, M0 or M1."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 10",
@@ -447,7 +1183,50 @@
    "l": [
     "W10 4.2.3",
     "W10 4.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Margaret has a long aPTT alone, with normal platelets and INR.",
+      "It doesn't correct on mixing, so something in her plasma is blocking a factor.",
+      "New deep bleeding at 71 with no past bleeding or family history fits an acquired FVIII inhibitor."
+     ]
+    },
+    "flow": {
+     "h": "Reading a 50:50 mixing study",
+     "s": [
+      "Long aPTT :: mix patient plasma with normal plasma",
+      "Corrects :: a factor deficiency, normal plasma supplied the missing factor",
+      "Does not correct :: an inhibitor is blocking the added factor",
+      "Corrects partly :: several factor deficiencies or an inhibitor"
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Reading the PT and aPTT",
+      "t": [
+       "|Pattern|Pathway|Usual causes",
+       "|aPTT long alone|Intrinsic: VIII, IX, XI, contact factors|Hemophilia A or B, vWD, FXI deficiency, heparin, lupus anticoagulant, FVIII inhibitor",
+       "|PT/INR long alone|Extrinsic: VII|Warfarin, vitamin K deficiency, liver disease",
+       "|Both long|Common: X, V, II, fibrinogen|Severe vitamin K lack, liver disease, DIC, DOACs",
+       "|Both normal|None|Platelet disorder, vWD with normal FVIII, FXIII deficiency, vessel disorder",
+       "A 50:50 mix that corrects means a deficiency. No correction means an inhibitor."
+      ]
+     },
+     {
+      "h": "Clues to an acquired bleeding disorder",
+      "t": [
+       "- No bleeding with earlier surgery or births",
+       "- No family history",
+       "- New bleeding late in life",
+       "Deep muscle bleeds and joint bleeds point to a clotting factor problem, not platelets."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 10",
@@ -481,7 +1260,52 @@
    "l": [
     "W10 2.1",
     "W10 7.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Rivaroxaban is a direct factor Xa inhibitor.",
+      "Factor Xa sits in secondary hemostasis, the cascade that builds the fibrin clot.",
+      "Warfarin is the drug that blocks vitamin K recycling."
+     ]
+    },
+    "flow": {
+     "h": "Secondary hemostasis in three phases",
+     "s": [
+      "Initiation :: TF and VIIa make a little Xa and thrombin",
+      "Amplification :: thrombin activates V, VIII, XI and platelets",
+      "Propagation :: IXa and VIIIa (tenase) make more Xa",
+      "Prothrombinase :: Xa, Va, calcium and phospholipid make a burst of thrombin",
+      "Thrombin turns fibrinogen into fibrin :: XIIIa cross-links it"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Three stages of hemostasis",
+      "t": [
+       "|Stage|What happens|Drugs that act here",
+       "|Primary|Platelet plug|ASA, clopidogrel",
+       "|Secondary|Fibrin clot through the cascade|Heparins, warfarin, DOACs",
+       "|Tertiary|Fibrinolysis breaks the clot|tPA"
+      ]
+     },
+     {
+      "h": "Anticoagulants at a glance",
+      "t": [
+       "|Drug|Acts on|Route|Monitor|Reversal",
+       "|UFH|IIa and Xa via antithrombin|IV or SC|aPTT or anti-Xa|Protamine, 1 mg per 100 U in the last 2 to 2.5 h",
+       "|LMWH (dalteparin, enoxaparin)|Mostly Xa via antithrombin|SC|Anti-Xa if needed|Protamine partly",
+       "|Fondaparinux|Xa only via antithrombin|SC|Anti-Xa if needed|None in the notes",
+       "|Warfarin|Blocks VKORC1: II, VII, IX, X, C, S|Oral|INR 2 to 3|Vitamin K plus PCC",
+       "|Rivaroxaban, apixaban, edoxaban|Xa directly|Oral|None|Andexanet alfa",
+       "|Dabigatran|Thrombin directly|Oral|None|Idarucizumab"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 10",
@@ -497,7 +1321,29 @@
    "e": "Correct: A. Idarucizumab is a monoclonal antibody that reverses dabigatran. Protamine reverses recent UFH. Warfarin bleeding needs vitamin K plus PCC. Andexanet alfa reverses the Xa inhibitors.\nB: This swaps the dabigatran and apixaban antidotes. Right for: no case. It swaps the dabigatran and apixaban antidotes.\nC: Protamine does not reverse dabigatran. Right for: no case.\nD: Vitamin K does nothing for heparin, and protamine does nothing for warfarin. Right for: no case.\nE: Andexanet reverses Xa inhibitors, not heparin, and protamine does not reverse apixaban. Right for: no case.\nRed herring: Protamine has partial effect on LMWH, which tempts you to use it widely. It does not touch DOACs or warfarin.\nCore concept: Match the antidote to the target. Thrombin inhibitor: idarucizumab. Xa inhibitor: andexanet alfa. Heparin: protamine. Vitamin K antagonist: vitamin K plus PCC.\nWhat to know: PCCs are also the emergency option for DOAC bleeding when a specific antidote is not available. Fondaparinux has no protamine effect.",
    "l": [
     "W10 7.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Dabigatran is a thrombin inhibitor, reversed by idarucizumab.",
+      "Recent UFH is reversed by protamine.",
+      "Warfarin with bleeding needs vitamin K plus PCC. Apixaban is an Xa inhibitor, reversed by andexanet alfa."
+     ]
+    },
+    "more": [
+     {
+      "h": "Antidotes by target",
+      "t": [
+       "|Drug|Reversal",
+       "|Dabigatran (thrombin inhibitor)|Idarucizumab",
+       "|Rivaroxaban, apixaban (Xa inhibitors)|Andexanet alfa",
+       "|UFH|Protamine",
+       "|Warfarin|Vitamin K plus PCC",
+       "PCC is the emergency option for DOAC bleeding when the specific antidote isn't available."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 10",
@@ -514,7 +1360,49 @@
    "l": [
     "W10 7.3",
     "W10 9.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Joseph has an intracranial bleed on warfarin, so reversal can't wait.",
+      "PCC replaces factors II, VII, IX and X at once. IV vitamin K keeps them up once the PCC wears off.",
+      "His new antibiotic likely pushed the INR up, but that changes nothing now."
+     ]
+    },
+    "flow": {
+     "h": "Reversing warfarin in a brain bleed",
+     "s": [
+      "Warfarin blocks factors II, VII, IX and X",
+      "PCC :: replaces those factors at once",
+      "Vitamin K IV :: the liver makes new factors over hours",
+      "PCC wears off :: vitamin K keeps the INR down"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Antidotes by target",
+      "t": [
+       "|Drug|Reversal",
+       "|Dabigatran (thrombin inhibitor)|Idarucizumab",
+       "|Rivaroxaban, apixaban (Xa inhibitors)|Andexanet alfa",
+       "|UFH|Protamine",
+       "|Warfarin|Vitamin K plus PCC",
+       "PCC is the emergency option for DOAC bleeding when the specific antidote isn't available."
+      ]
+     },
+     {
+      "h": "Vitamin K and the factors",
+      "t": [
+       "Vitamin K dependent: II, VII, IX, X, protein C and protein S.",
+       "FVII has the shortest half-life, so the INR rises first when vitamin K runs low. FV is not vitamin K dependent, so it stays normal.",
+       "Liver disease lowers almost all factors, FV included."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 10",
@@ -531,7 +1419,39 @@
    "l": [
     "W10 7.1",
     "W10 8.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Ravi is on dialysis. LMWH and DOACs are cleared by the kidneys, so the notes pair renal failure with warfarin.",
+      "Ana is pregnant, so LMWH. Warfarin crosses the placenta.",
+      "Leo has active cancer, so LMWH."
+     ]
+    },
+    "more": [
+     {
+      "h": "Choosing an anticoagulant",
+      "t": [
+       "|Patient|Choice|Why",
+       "|Renal failure or dialysis|Warfarin|LMWH and DOACs build up when the kidneys fail",
+       "|Pregnancy|LMWH|Warfarin crosses the placenta",
+       "|Active cancer|LMWH|The notes pair cancer with LMWH",
+       "|Most others|DOAC|Oral, no routine monitoring"
+      ]
+     },
+     {
+      "h": "UFH or LMWH",
+      "t": [
+       "|Feature|UFH|LMWH",
+       "|Cleared by|RES in the liver|Kidneys",
+       "|Renal failure|Safe|Builds up",
+       "|Pharmacokinetics|Unpredictable|Predictable, dosed by weight",
+       "|Monitoring|aPTT 2 to 4 times a day or anti-Xa|Anti-Xa, not aPTT",
+       "|Side effects|HIT, bleeding, osteoporosis|Less HIT"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 10",
@@ -547,7 +1467,29 @@
    "e": "Correct: B. The heparins are injections (IV or SC). Warfarin and the DOACs are oral drugs.\nA: DOACs are oral, and warfarin is oral. Right for: no case.\nC: Most anticoagulants are not IV. Only the heparins and parenteral DTIs are injected. Right for: no case.\nD: UFH is not oral. Right for: no case.\nE: LMWH is an injection and DOACs are pills. Right for: no case.\nRed herring: The resident's claim that heparin is IV only is half right. SC dosing is how LMWH is given at home.\nCore concept: Route decides setting: SC LMWH works at home, IV UFH suits hospital use where you need quick on and off.\nWhat to know: UFH has a short half-life and full protamine reversal, so it fits patients who need urgent surgery or have renal failure.",
    "l": [
     "W10 7.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "UFH is given IV or SC, and LMWH is given SC.",
+      "Warfarin and the DOACs are taken by mouth."
+     ]
+    },
+    "more": [
+     {
+      "h": "Anticoagulants at a glance",
+      "t": [
+       "|Drug|Acts on|Route|Monitor|Reversal",
+       "|UFH|IIa and Xa via antithrombin|IV or SC|aPTT or anti-Xa|Protamine, 1 mg per 100 U in the last 2 to 2.5 h",
+       "|LMWH (dalteparin, enoxaparin)|Mostly Xa via antithrombin|SC|Anti-Xa if needed|Protamine partly",
+       "|Fondaparinux|Xa only via antithrombin|SC|Anti-Xa if needed|None in the notes",
+       "|Warfarin|Blocks VKORC1: II, VII, IX, X, C, S|Oral|INR 2 to 3|Vitamin K plus PCC",
+       "|Rivaroxaban, apixaban, edoxaban|Xa directly|Oral|None|Andexanet alfa",
+       "|Dabigatran|Thrombin directly|Oral|None|Idarucizumab"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 10",
@@ -585,7 +1527,37 @@
    ],
    "img": [
     "../figs/film-07.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Fever, confusion, a platelet count of 14 and a pending ADAMTS13 point to TTP.",
+      "In TTP the platelets are being used up in clots in small vessels.",
+      "Giving platelets adds fuel to that clotting, so platelet transfusion is the order to hold."
+     ]
+    },
+    "more": [
+     {
+      "h": "Why platelets harm in TTP",
+      "t": [
+       "Low ADAMTS13 leaves huge vWF multimers in the blood.",
+       "Platelets stick to them and form clots in small vessels.",
+       "Transfused platelets join those clots. Plasma exchange is the treatment."
+      ]
+     },
+     {
+      "h": "Platelet-consuming disorders",
+      "t": [
+       "|Disorder|Mechanism|Clue|Treatment",
+       "|ITP|Antibodies destroy platelets|Platelets alone low, often after a virus|Steroids, IVIg, rituximab, TPO mimetics, splenectomy",
+       "|TTP|Low ADAMTS-13, huge vWF multimers|Very sick, neuro signs, schistocytes|Plasma exchange, steroids, rituximab",
+       "|HUS|Shiga toxin damages glomeruli|Child, bloody diarrhea, kidney injury|Supportive, avoid antibiotics, dialysis",
+       "|DIC|Clotting runs wild and uses up factors|Bleeding and clots, high D-dimer, low fibrinogen|Treat the cause, replace products",
+       "|HIT|Antibodies to heparin-PF4 activate platelets|Clots on day 5 to 10 of heparin|Stop heparin, non-heparin anticoagulant"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 10",
@@ -601,7 +1573,40 @@
    "e": "Correct: E. Hives without breathing or blood pressure changes is a minor allergic (urticarial) reaction. None of the listed reactions fits.\nA: TACO causes dyspnea with fluid overload. She has no crackles and no raised JVP, despite her heart failure. Right for: dyspnea with fluid overload, crackles and a raised JVP, often in heart failure.\nB: TRALI causes dyspnea and hypoxia. She has normal oxygen and clear lungs. Right for: acute dyspnea and hypoxia with bilateral infiltrates and no fluid overload.\nC: She is afebrile, so it is not FNHTR, even with her past history. Right for: fever and chills during a transfusion with no hemolysis.\nD: Acute hemolysis causes fever, hypotension and hemolysis. She has none. Right for: fever, hypotension and hemolysis soon after an ABO-incompatible unit.\nRed herring: Her heart failure tempts TACO, and her old fever tempts FNHTR. Normal vitals, clear lungs and hives only point to a minor allergic reaction.\nCore concept: Sort transfusion reactions by the main sign: dyspnea (TRALI, TACO), fever (FNHTR, bacteria, hemolysis), urticaria (minor allergic), hypotension (anaphylaxis, bradykinin, hemolysis).\nWhat to know: Read every option before you pick. Summative items use 'None of the above' when the picture fits a reaction that is not listed.",
    "l": [
     "W10 9.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Farah has hives only, with normal breathing, normal oxygen and a normal BP.",
+      "That is a minor allergic reaction, which isn't on the list.",
+      "No crackles or raised JVP rules out TACO, and no fever rules out FNHTR."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "A minor allergic reaction",
+      "t": [
+       "Hives alone, with normal breathing and blood pressure, is a minor allergic reaction.",
+       "Hives with low BP, wheeze or swelling is anaphylaxis."
+      ]
+     },
+     {
+      "h": "Transfusion risks by clue",
+      "t": [
+       "|Clue|Reactions to think of",
+       "|Fever|Bacterial contamination, acute hemolytic reaction, FNHTR",
+       "|Dyspnea|TRALI, TACO",
+       "|Hives|Minor allergic reaction, anaphylaxis",
+       "|Hypotension|Bradykinin-mediated hypotension",
+       "|Hemolysis afterwards|Acute or delayed hemolytic reactions",
+       "|Cytopenias afterwards|TA-GvHD, post-transfusion purpura, alloimmune thrombocytopenia or neutropenia"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 10",
@@ -635,7 +1640,54 @@
    "l": [
     "W9 1.2",
     "W9 1.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Mateo drinks 1.2 L of milk a day and is a picky eater.",
+      "A ferritin of 4 is diagnostic of iron deficiency. Pencil cells and a high RDW fit too.",
+      "Thalassemia trait would give a normal ferritin, so the cousin is a distractor."
+     ]
+    },
+    "flow": {
+     "h": "How too much milk causes anemia",
+     "s": [
+      "Bottle of homo milk all day :: fills him up",
+      "Less appetite for iron-rich food",
+      "Iron stores run low after 6 months",
+      "Too little iron for heme :: small, pale red cells",
+      "Low ferritin, low MCV :: iron deficiency anemia"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Microcytic anemia: TAILS",
+      "t": [
+       "Small, pale cells form because precursor nuclei divide faster than hemoglobin is made.",
+       "|Cause|Problem|Key clue",
+       "|Iron deficiency|Not enough heme|Low ferritin, high transferrin, high RDW",
+       "|Chronic inflammation|Iron trapped by hepcidin|High ferritin, low serum iron, low transferrin",
+       "|Sideroblastic|Iron cannot enter heme|Ring sideroblasts, Pappenheimer bodies",
+       "|Thalassemia|Not enough globin|Normal RDW, high RBC, target cells",
+       "|Lead poisoning|Not enough heme|Basophilic stippling"
+      ]
+     },
+     {
+      "h": "Iron studies side by side",
+      "t": [
+       "|Test|Iron deficiency|Chronic inflammation",
+       "|Ferritin|Low|High",
+       "|Serum iron|Low|Low",
+       "|Transferrin|High|Low",
+       "|Transferrin saturation|Low|Low",
+       "|RDW|High|Normal"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 9",
@@ -651,7 +1703,42 @@
    "e": "Correct: B. In severe beta-thalassemia the marrow overproduces red cells to make up for ineffective erythropoiesis. The expanding marrow deforms bone. The notes call this bone deformities from an over-productive marrow.\nA: Vitamin D deficiency causes rickets, not marrow expansion with a big spleen. Right for: rickets, with bowed legs and soft bones in a vitamin D deficient child.\nC: Lymphoma does not fit lifelong transfusion need from birth with carrier parents. Right for: no case. Lymphoma does not cause lifelong transfusion need.\nD: Iron overload harms the heart and liver, not bone shape. Right for: heart failure or cirrhosis from transfusion iron overload.\nE: Myeloma is a disease of older adults. Right for: an older adult with bone pain, lytic lesions and an M-protein.\nRed herring: His regular transfusions tempt iron overload. The bone change comes from the marrow working too hard.\nCore concept: Expect bone change in severe hemolytic or ineffective red cell disease. The marrow expands to keep up.\nWhat to know: Beta-thalassemia is common in Mediterranean groups. Minor (heterozygous) shows a high HbA2. Intermediate shows bone disease and splenomegaly.",
    "l": [
     "W9 2.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "He needs regular transfusions and both parents have microcytosis, so this is beta-thalassemia major.",
+      "The marrow overworks to make up for ineffective red cell production.",
+      "The expanding marrow widens the skull and pushes out the forehead and cheekbones."
+     ]
+    },
+    "flow": {
+     "h": "Why beta-thalassemia changes the skull",
+     "s": [
+      "Too little beta globin :: ineffective red cell production",
+      "Severe anemia :: marrow works overtime",
+      "Marrow space expands :: widened skull and prominent cheekbones",
+      "Extra red cell breakdown :: big spleen"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Thalassemias",
+      "t": [
+       "|Type|Features",
+       "|Alpha trait|Mild anemia. Southeast Asia, Africa",
+       "|HbH disease|Hemolytic anemia, splenomegaly",
+       "|Bart's|Hydrops fetalis, stillbirth",
+       "|Beta minor|Heterozygous, high HbA2. Mediterranean",
+       "|Beta major|Homozygous, high HbF, transfusions",
+       "Treatment: transfusion by severity, chelation with desferoxamine, genetic counselling."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 11",
@@ -668,7 +1755,40 @@
    "l": [
     "W11 6.5",
     "W11 6.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A platelet count of 980 with burning hands points to essential thrombocythemia.",
+      "About half of ET has JAK2. Most of the rest have CALR or MPL.",
+      "A negative JAK2 makes a CALR mutation the best support."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "The three classic MPNs",
+      "t": [
+       "|Feature|PV|ET|PMF",
+       "|Too much of|Red cells|Platelets|Fibrosis, so counts fall",
+       "|JAK2|90 to 95%|50 to 60%|50 to 60%",
+       "|Other drivers|JAK2 exon 12|CALR, MPL W515L/K|CALR, MPL W515L/K",
+       "|Clues|Aquagenic pruritus, ruddy face, low EPO|Erythromelalgia, ocular migraines|Teardrop cells, leukoerythroblastic film, big spleen",
+       "|Treatment|ASA 81 mg, hct under 0.45, phlebotomy or hydroxyurea|Individual goals|Transplant to cure, ruxolitinib and support for symptoms"
+      ]
+     },
+     {
+      "h": "Testing a suspected ET",
+      "t": [
+       "First rule out BCR-ABL, because CML treatment differs.",
+       "JAK2 V617F is found in 50 to 60%.",
+       "If JAK2 is negative, look for CALR or MPL."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 11",
@@ -703,7 +1823,62 @@
    "l": [
     "W11 9.5",
     "W11 8.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "t(15;17) with Auer rods, a low fibrinogen and a raised INR means APL with DIC.",
+      "ATRA targets the retinoic acid receptor and lets the blocked cells mature."
+     ]
+    },
+    "flow": {
+     "h": "How ATRA treats APL",
+     "s": [
+      "t(15;17) :: PML-RARA fusion",
+      "Promyelocytes stop maturing",
+      "Their granules set off DIC :: bleeding",
+      "ATRA :: cells mature past the block"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "APL in brief",
+      "t": [
+       "- 10 to 15% of AML, median age 40",
+       "- t(15;17), the PML/RARα fusion, confirms it",
+       "- Blasts with 2 or more Auer rods, HLA-DR negative on flow",
+       "- M3 (75%): hypergranular, low WBC. M3v (25%): few granules, WBC over 10",
+       "- Dangers: hemorrhage (often cerebral), DIC, TLS, leukostasis, febrile neutropenia",
+       "- Treatment: ATRA, arsenic, chemotherapy if high risk"
+      ]
+     },
+     {
+      "h": "Targeted drugs and their targets",
+      "t": [
+       "|Drug|Target|Disease",
+       "|Rituximab|CD20|B cell lymphomas, CLL, ITP, AIHA",
+       "|Daratumumab|CD38|Myeloma",
+       "|Imatinib|BCR-ABL tyrosine kinase|CML, GIST",
+       "|Ibrutinib|Bruton kinase|CLL",
+       "|Bortezomib|Proteasome|Myeloma",
+       "|Lenalidomide|Immune modulator|Myeloma, MDS with del(5q)",
+       "|ATRA|Retinoic acid receptor alpha|APL",
+       "|Nivolumab, pembrolizumab|PD-1|Myeloma, Hodgkin, lung cancer"
+      ]
+     },
+     {
+      "h": "Why APL bleeds",
+      "t": [
+       "APL promyelocytes are full of granules with procoagulant and fibrinolytic activity. Released into the blood, they set off DIC and abnormal fibrinolysis, which is why early bleeding deaths are common.",
+       "ATRA lets the cells mature past the block, which settles the coagulopathy. That is why ATRA is started as soon as APL is suspected."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 11",
@@ -719,7 +1894,53 @@
    "e": "Correct: E. High potassium, phosphate and uric acid with low calcium and failing kidneys right after chemotherapy is tumour lysis syndrome. Dying tumour cells release their contents.\nA: Dehydration explains a rising creatinine but not the high phosphate and uric acid with low calcium. Right for: dehydration with a rising creatinine and normal electrolytes.\nB: His calcium is low, not high. Right for: a high calcium, such as in myeloma.\nC: DIC shows bleeding and abnormal clotting tests. Right for: bleeding with abnormal clotting tests and low fibrinogen.\nD: Leukostasis causes breathing and neurologic symptoms from sludging, not this electrolyte pattern. Right for: a very high WBC with breathing or neurologic symptoms.\nRed herring: His recent gastroenteritis offers dehydration as a cause. The electrolyte pattern after chemotherapy points to TLS.\nCore concept: TLS: hyperphosphatemia, hyperuricemia, hyperkalemia, hypocalcemia and acidosis, leading to acute renal failure. Highest risk with high WBC and fast-growing tumours.\nWhat to know: TLS happens spontaneously or as a result of treatment. Leukostasis is the other high WBC emergency.",
    "l": [
     "W11 3.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Liam has a WBC of 180 and started chemo 12 hours ago.",
+      "High potassium, phosphate and uric acid with low calcium and rising creatinine is tumour lysis syndrome.",
+      "Dehydration can't explain the electrolytes, though it adds to the kidney risk."
+     ]
+    },
+    "flow": {
+     "h": "How tumour lysis harms the kidneys",
+     "s": [
+      "Chemo kills many fast-growing cells at once",
+      "Cells spill K+, phosphate and nucleic acids",
+      "Nucleic acids :: uric acid",
+      "Phosphate binds calcium :: low calcium, cramps",
+      "Uric acid and calcium phosphate clog the kidney :: acute renal failure"
+     ]
+    },
+    "near": [
+     3,
+     0
+    ],
+    "more": [
+     {
+      "h": "TLS versus leukostasis",
+      "t": [
+       "|Feature|TLS|Leukostasis",
+       "|Cause|Tumour cells die and release their contents|Big, sticky blasts get stuck in small vessels",
+       "|Setting|Spontaneous or after treatment|AML, ALL with a high blast count",
+       "|Signs|Renal failure, arrhythmias, seizures, acidosis|Dyspnea, hypoxia, confusion, headache, visual change, priapism",
+       "|Workup|Urate, potassium, phosphate, creatinine, calcium|CXR, ECG, cardiac enzymes",
+       "|Treatment|Hydration, allopurinol, rasburicase, dialysis|IV fluids, leukapheresis, cytoreduction"
+      ]
+     },
+     {
+      "h": "Preventing TLS",
+      "t": [
+       "- Hydration",
+       "- Allopurinol to lower uric acid",
+       "- Rasburicase to clear uric acid from the blood",
+       "- Monitor labs often",
+       "- Dialysis if the kidneys fail"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 12",
@@ -735,7 +1956,33 @@
    "e": "Correct: C. Nodes above and below the diaphragm make stage III. Weight loss over 10% in 6 months and night sweats are B symptoms. That gives IIIB.\nA: Stage II is limited to one side of the diaphragm. The groin nodes are below it. Right for: nodes on one side of the diaphragm with B symptoms.\nB: A means no B symptoms. He has two. Right for: nodes on both sides of the diaphragm with no B symptoms.\nD: Stage IV needs diffuse extralymphatic organ involvement, such as liver or bone marrow. Right for: diffuse extralymphatic disease, such as liver or marrow, with B symptoms.\nE: Stage II and no B symptoms are both wrong. Right for: nodes on one side of the diaphragm with no B symptoms.\nRed herring: Itch is common in Hodgkin lymphoma but is not a B symptom. The soap story is a distractor.\nCore concept: Ann Arbor: I one region, II two or more on the same side of the diaphragm, III both sides, IV diffuse extralymphatic spread. Add B for fever, night sweats or weight loss over 10%.\nWhat to know: The diaphragm is the dividing line between stage II and stage III.",
    "l": [
     "W12 5.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Nodes in the neck and mediastinum are above the diaphragm. Groin nodes are below it.",
+      "Both sides of the diaphragm make stage III.",
+      "Night sweats and a 12% weight loss are B symptoms, so IIIB. The rash is not a B symptom."
+     ]
+    },
+    "near": [
+     3,
+     1
+    ],
+    "more": [
+     {
+      "h": "Ann Arbor staging",
+      "t": [
+       "|Stage|Where the disease is",
+       "|I|One node region, or one extralymphatic site (IE)",
+       "|II|Two or more node regions, or an extralymphatic site plus nodes, on the same side of the diaphragm",
+       "|III|Node regions on both sides of the diaphragm, with or without the spleen or one extralymphatic site",
+       "|IV|Diffuse involvement of one or more extralymphatic organs, including bone marrow",
+       "Add A if there are no B symptoms and B if there are."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 12",
@@ -752,7 +1999,33 @@
    "l": [
     "W12 4.8",
     "W12 5.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Large cells with two nuclei are Reed-Sternberg cells.",
+      "Orderly spread to the next node group is contiguous spread.",
+      "Both are Hodgkin lymphoma features. Skipping node groups fits non-Hodgkin."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Hodgkin versus non-Hodgkin",
+      "t": [
+       "|Feature|Hodgkin (15%)|Non-Hodgkin (85%)",
+       "|Who|Younger, males more than females|Older",
+       "|Site|Nodal, extranodal is rare|Nodal or extranodal",
+       "|Spread|Contiguous|Contiguous or non-contiguous",
+       "|Cells|Reed-Sternberg cells in an inflammatory background|No RS cells, no inflammatory background",
+       "|Flow cytometry|No monoclonal pattern|Monoclonal pattern",
+       "|Treatment|All treated, aim to cure|Some low grades treated, some incurable"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 12",
@@ -769,7 +2042,51 @@
    "l": [
     "W12 5.5",
     "W12 4.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Dorothy has follicular lymphoma with no symptoms and normal counts.",
+      "Follicular lymphoma is indolent and not curable, so early chemo doesn't help her.",
+      "Watch and wait until symptoms develop. R-CHOP cured her neighbour's DLBCL, which is aggressive."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Indolent or aggressive",
+      "t": [
+       "|Type|Course|Approach",
+       "|Indolent, like follicular|Slow, relapsing, not curable|Watch and wait until symptoms",
+       "|Aggressive, like DLBCL|Fast, curable|Treat at once to cure",
+       "Stage I indolent disease is potentially curable with radiation."
+      ]
+     },
+     {
+      "h": "The three NHLs to know",
+      "t": [
+       "|Feature|DLBCL|Follicular|SLL or CLL",
+       "|Share|Most common NHL, 50%|Second, 30 to 40%|30% of all leukemias",
+       "|Behaviour|Aggressive, rapidly fatal if untreated|Indolent|Indolent",
+       "|Node|Lost structure, large nuclei, visible nucleoli|Follicular pattern, t(14;18)|Smudge cells",
+       "|Treatment|CHOP-R, aim to cure|Watch and wait, BR then rituximab|Do not treat low risk"
+      ]
+     },
+     {
+      "h": "Translocations to know",
+      "t": [
+       "|Translocation|Gene change|Lymphoma",
+       "|t(8;14)|c-Myc activation|Burkitt, starry-sky pattern",
+       "|t(14;18)|Bcl-2 activation|Follicular",
+       "|t(11;14)|Cyclin D1 overexpression|Mantle cell",
+       "|t(11;18)|MALT1 activation|MALT",
+       "|t(2;5)|ALK1 mutation|Anaplastic large cell"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 12",
@@ -785,7 +2102,40 @@
    "e": "Correct: E. He has an M-protein with fewer than 10% marrow plasma cells and no CRAB features. That is MGUS.\nA: Myeloma needs organ damage (CRAB). He has none. Right for: myeloma with CRAB features.\nB: An M-protein is monoclonal, not polyclonal. Right for: a reactive rise in many antibodies, such as chronic infection or inflammation.\nC: Plasma cell leukemia shows plasma cells in the blood. He has a normal count. Right for: circulating plasma cells on the blood film.\nD: Smoldering myeloma needs 10% or more marrow plasma cells. Right for: 10% or more marrow plasma cells or an M-protein of 30 g/L or more, with no CRAB.\nRed herring: Back pain and diabetes point to bone and kidney damage. The pain settled, the skeletal survey is clean and creatinine is normal.\nCore concept: MGUS: under 10% plasma cells and no CRAB. Smoldering: 10% or more and no CRAB. Myeloma: 10% or more with CRAB.\nWhat to know: CRAB: hypercalcemia over 2.52 mmol/L, renal insufficiency (creatinine over 175 µmol/L or CrCl under 40 mL/min), anemia (Hb under 100 or a 20 g drop), bone lesions.",
    "l": [
     "W12 7.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Arthur has an M-protein with 6% marrow plasma cells.",
+      "His calcium, creatinine and Hb are normal and he has no lytic lesions, so there is no CRAB.",
+      "Under 10% plasma cells with no CRAB is MGUS."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "The plasma cell spectrum",
+      "t": [
+       "|Stage|Marrow plasma cells|CRAB|Plan and risk",
+       "|MGUS|Under 10%|No|Monitor 1 to 2 times a year. 0.5 to 2% risk of myeloma",
+       "|Smoldering myeloma|10% or more|No|Follow up every 3 to 6 months. 5 to 25% risk of myeloma",
+       "|Overt myeloma|10% or more|Yes|Therapy",
+       "|Plasma cell leukemia|Plasma cells in blood (20%)|Yes|High dose combination chemo. A medical emergency"
+      ]
+     },
+     {
+      "h": "CRAB cutoffs",
+      "t": [
+       "- Calcium over 2.52 mmol/L",
+       "- Renal: creatinine over 175 µmol/L or CrCl under 40 mL/min",
+       "- Anemia: Hb under 100, or 20 g below baseline",
+       "- Bone: lytic lesions or fractures on X-ray, CT, PET-CT or MRI. Skeletal survey is the standard of care"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 12",
@@ -804,7 +2154,27 @@
    ],
    "img": [
     "../figs/film-03.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "CRAB is organ damage: calcium, renal, anemia and bone.",
+      "His calcium of 2.9, creatinine of 210, Hb of 92 and lytic lesions each count.",
+      "Rouleaux are a film finding from paraprotein, not a CRAB criterion."
+     ]
+    },
+    "more": [
+     {
+      "h": "CRAB cutoffs",
+      "t": [
+       "- Calcium over 2.52 mmol/L",
+       "- Renal: creatinine over 175 µmol/L or CrCl under 40 mL/min",
+       "- Anemia: Hb under 100, or 20 g below baseline",
+       "- Bone: lytic lesions or fractures on X-ray, CT, PET-CT or MRI. Skeletal survey is the standard of care"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 12",
@@ -821,7 +2191,39 @@
    "l": [
     "W11 8.5",
     "W12 5.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Rituximab works where there are CD20-positive B cells.",
+      "DLBCL, follicular lymphoma, CLL and ITP all use it.",
+      "Myeloma plasma cells have lost CD20, so rituximab does little there."
+     ]
+    },
+    "more": [
+     {
+      "h": "Why myeloma misses rituximab",
+      "t": [
+       "Rituximab binds CD20 on B cells.",
+       "Plasma cells have lost CD20, so myeloma uses anti-CD38 antibodies and lenalidomide."
+      ]
+     },
+     {
+      "h": "Targeted drugs and their targets",
+      "t": [
+       "|Drug|Target|Disease",
+       "|Rituximab|CD20|B cell lymphomas, CLL, ITP, AIHA",
+       "|Daratumumab|CD38|Myeloma",
+       "|Imatinib|BCR-ABL tyrosine kinase|CML, GIST",
+       "|Ibrutinib|Bruton kinase|CLL",
+       "|Bortezomib|Proteasome|Myeloma",
+       "|Lenalidomide|Immune modulator|Myeloma, MDS with del(5q)",
+       "|ATRA|Retinoic acid receptor alpha|APL",
+       "|Nivolumab, pembrolizumab|PD-1|Myeloma, Hodgkin, lung cancer"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 12",
@@ -837,7 +2239,31 @@
    "e": "Correct: E. Between fractions, tumour cells shift into radiosensitive phases of the cell cycle (redistribution) and hypoxic tumour cells regain oxygen (reoxygenation). Both make cancer cells more sensitive.\nA: Repopulation favours normal tissue regrowth. Right for: no case. Repopulation favours normal tissue.\nB: Resistance is not one of the four Rs. Right for: no case. Resistance is not one of the four Rs.\nC: Repair and repopulation help normal tissue recover between fractions. Right for: how fractionation spares normal tissue.\nD: Repair favours normal tissue. Right for: no case.\nRed herring: Repair sounds like it helps you, but it helps the normal tissue more than the tumour.\nCore concept: Four Rs: repair, repopulation (normal tissue wins), redistribution, reoxygenation (tumour becomes more sensitive).\nWhat to know: Brachytherapy places decaying radioactive isotopes close to the tumour, mostly gynecological and GU tumours.",
    "l": [
     "W12 12.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Between fractions, tumour cells shift into radiosensitive phases of the cycle. That is redistribution.",
+      "Hypoxic tumour cells regain oxygen and become more sensitive. That is reoxygenation.",
+      "Repair and repopulation mostly help normal tissue recover."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "The four Rs of radiobiology",
+      "t": [
+       "- Repair of sublethal damage between fractions",
+       "- Repopulation, or regrowth of cells between fractions",
+       "- Redistribution of cells into radiosensitive phases of the cycle",
+       "- Reoxygenation of hypoxic cells, which makes them more sensitive",
+       "The notes link repair and repopulation to normal tissue, and redistribution and reoxygenation to cancer cells."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 12",
@@ -853,7 +2279,31 @@
    "e": "Correct: A. Permanent implants that deliver radiation over days to months are low dose rate brachytherapy.\nB: Total body irradiation is used before stem cell transplant. Right for: conditioning before a stem cell transplant.\nC: Stereotactic radiosurgery is a focused external technique. Right for: focused high doses to small targets such as brain metastases.\nD: IMRT is external beam, like his friend's. Right for: external beam radiation shaped to the tumour.\nE: HDR uses temporary implants that deliver dose over minutes. Right for: temporary implants that give their dose over minutes.\nRed herring: His friend's external beam course is the contrast. Seeds placed inside the gland are brachytherapy.\nCore concept: Brachytherapy puts the source next to the tumour. LDR seeds are permanent. HDR sources are temporary.\nWhat to know: Common uses: prostate and gynecologic tumours.",
    "l": [
     "W12 12.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Seeds placed in the prostate and left there are a permanent implant.",
+      "Permanent implants deliver their dose over days to months, which is low dose rate brachytherapy.",
+      "High dose rate uses temporary sources that give their dose over minutes."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Ways to give radiation",
+      "t": [
+       "|Modality|What it does",
+       "|External beam|X-ray or electron beams, 5 days a week for 1 to 10 weeks",
+       "|Brachytherapy|Radioactive sources placed near the tumour. LDR over days to months, HDR over minutes",
+       "|IMRT|Shapes the dose to spare normal tissue nearby",
+       "|SABR and radiosurgery|Very high doses in 1 to 5 treatments with 1 mm accuracy"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 12",
@@ -870,7 +2320,44 @@
    "l": [
     "W9 13.2",
     "W9 13.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "They have identified the problem and set an aim. The next step is to understand the problem.",
+      "Root cause analysis is the most forgotten step, and a fishbone diagram captures all possible causes.",
+      "Buying bed alarms jumps ahead to solutions."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Quality improvement steps",
+      "t": [
+       "- 1. Identify the problem",
+       "- 2. Set a SMART goal",
+       "- 3. Understand the problem with root cause analysis, the most forgotten step",
+       "- 4. Generate and select solutions",
+       "- 5. Create a measurement plan",
+       "- 6. Try small tests of change (PDSA)",
+       "- 7. Analyze",
+       "- 8. Sustain the gains or start again at step 3"
+      ]
+     },
+     {
+      "h": "QI tools and their uses",
+      "t": [
+       "|Tool|Use",
+       "|Fishbone diagram|Root cause analysis, all possible causes",
+       "|Process map|Root cause analysis, steps in a process",
+       "|Family of measures|Measurement plan",
+       "|Run chart|Data over time"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 12",
