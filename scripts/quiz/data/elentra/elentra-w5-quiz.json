@@ -20,7 +20,31 @@
    "a": 3,
    "e": "Correct: D. Long-standing high blood pressure damages blood vessels in target organs: brain (cerebrovascular disease), eyes (retinal hemorrhage), kidneys (impaired renal function) and penile vessels (erectile dysfunction). Liver cirrhosis is not a complication of hypertension. (Outside the notes: target organ damage in hypertension.)\nA: True. Hypertension damages penile vessels. Right for: a real complication.\nB: True. Hypertension damages the kidneys. Right for: a real complication.\nC: True. Hypertension damages brain vessels. Right for: a real complication.\nE: True. Hypertension damages retinal vessels. Right for: a real complication.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "High blood pressure damages vessels in the brain, eyes, kidneys and penis.",
+      "Liver cirrhosis is not a complication."
+     ]
+    },
+    "more": [
+     {
+      "h": "Target organ damage from hypertension",
+      "t": [
+       "Hemodynamic stress injures endothelium.",
+       "Complications: atherosclerosis and MI, cardiac hypertrophy and heart failure, multi-infarct dementia, aortic dissection, cerebral hemorrhage, renal failure."
+      ]
+     },
+     {
+      "h": "Eyes and erectile function",
+      "t": [
+       "Hypertensive retinopathy causes retinal hemorrhages. Damaged penile arteries cause erectile dysfunction."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Health equity",
@@ -35,7 +59,35 @@
    "a": 4,
    "e": "Correct: E. All of the above may impact one's ability to seek care.\nA: True, but only part of the answer. Right for: one barrier to care.\nB: True, but only part of the answer. Right for: one barrier to care.\nC: True, but only part of the answer. Right for: one barrier to care.\nD: True, but only part of the answer. Right for: one barrier to care.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Childcare, transit, understanding of the test and work all affect whether bloodwork gets done."
+     ]
+    },
+    "more": [
+     {
+      "h": "Barriers to getting tests done",
+      "t": [
+       "- Childcare and work hours",
+       "- Transport",
+       "- Understanding of the test and why it matters",
+       "- Language and health literacy",
+       "The poorest fifth of Canadians use screening less and wait longer."
+      ]
+     },
+     {
+      "h": "Equity",
+      "t": [
+       "|Term|Meaning",
+       "|Horizontal|Equal treatment of equals",
+       "|Vertical|Unequal treatment of those who are unequal in relevant ways",
+       "The poorest fifth of Canadians use cancer screening less."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Baroreceptor reflex",
@@ -50,7 +102,47 @@
    "a": 2,
    "e": "Correct: C. In order to return blood pressure (Mean arterial pressure or MAP) back to normal you must increase cardiac output (CO) and total peripheral resistance (TPR). Recall that MAP = CO x TPR. The baroreceptors in the carotid sinus detect the drop in MAP and they signal the cardiovascular center in the brainstem. This center, in turn, increase sympathetic output to the heart, which will increase both heart rate and stroke volume resulting in an increase in cardiac output. The cardiovascular center will also increase sympathetic output to the blood vessels (mainly arterioles) causing them to vasoconstrict. This will increase the total peripheral resistance, which will also help to increase MAP back to normal.\nA: A slower heart and wider vessels lower BP further. Right for: the response to high BP.\nB: A slower heart lowers cardiac output. Right for: no case.\nD: Dilation lowers TPR and BP. Right for: no case.\nE: A slower heart lowers BP. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Baroreceptors sense the drop and raise sympathetic output.",
+      "Heart rate rises and vessels constrict, so CO and TPR bring MAP back up."
+     ]
+    },
+    "flow": {
+     "h": "Baroreceptor reflex on standing",
+     "s": [
+      "Blood pools in the legs :: MAP falls",
+      "Carotid sinus and aortic arch sense the drop",
+      "Cardiovascular centre raises sympathetic output",
+      "HR and contractility rise :: CO up",
+      "Arterioles constrict :: TPR up",
+      "MAP = CO x TPR returns to normal"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "The MAP equations",
+      "t": [
+       "MAP = CO x TPR, and CO = HR x SV.",
+       "Anything that raises HR, SV or TPR raises MAP."
+      ]
+     },
+     {
+      "h": "Sympathetic versus parasympathetic control",
+      "t": [
+       "|SNS|PNS",
+       "|Raises HR and contractility|Lowers HR and contractility",
+       "|Constricts arterioles, raises TPR|Does not innervate blood vessels",
+       "|Raises MAP|Lowers MAP"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Blood pressure",
@@ -65,7 +157,46 @@
    "a": 1,
    "e": "Correct: B. Constriction of a blood vessel will decrease the radius of the vessel. This will in turn increase the total peripheral resistance (TPR), the total resistance the blood will encounter in the systemic circulatory system. If TPR increases, we know that the mean arterial pressure (MAP) will also increase because it is directly related to TPR; Recall the equation MAP = Co x TPR (where CO = Cardiac Output). Therefore, when blood vessels in the peripheral circulation vasoconstrict, MAP will increase.\nA: 140/90 or more is high risk, not borderline. Right for: no case.\nC: Veins are the capacitance vessels. Right for: no case.\nD: The autonomic nervous system is involuntary. Right for: no case.\nE: Lower stroke volume lowers cardiac output and MAP. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Vasoconstriction narrows vessels and raises TPR, which raises MAP.",
+      "140/90 is high risk, veins are capacitance vessels, and lower stroke volume lowers MAP."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "The MAP equations",
+      "t": [
+       "MAP = CO x TPR, and CO = HR x SV.",
+       "Anything that raises HR, SV or TPR raises MAP."
+      ]
+     },
+     {
+      "h": "Blood pressure risk",
+      "t": [
+       "|Risk|BP",
+       "|Low|120/80",
+       "|Medium|121 to 139 / 80 to 89",
+       "|High|140/90 or more"
+      ]
+     },
+     {
+      "h": "Where the blood sits",
+      "t": [
+       "|Vessels|Share of 5 L|Role",
+       "|Systemic veins|70%|Capacitance",
+       "|Heart and lungs|15%|Pulmonary circulation",
+       "|Systemic arteries|10%|Distribution",
+       "|Capillaries|5%|Exchange"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "RAAS",
@@ -80,7 +211,50 @@
    "a": 0,
    "e": "Correct: A. The RAA pathway is activated when blood pressure drops. Aldosterone is the hormone that directly activate the mineralocorticoid receptors, leading in increased reabsorption of sodium by the kidney. Angiotensin II has the potential to increase sodium reabsorption by stimulating the secretion of aldosterone by the adrenal glands (indirect effect). Angiotensin II is a potent vasoconstrictor and acts in the hypothalamus, stimulating thirst via the release of ADH or vasopressin. Vasopressin can also promote vasoconstriction; however, its actions are focused on increasing water retention. Atrial natriuretic peptide (ANP) and B-type natriuretic peptide (BNP) have opposite actions of angiotensin; these peptides promote vasodilation and promote natriuresis (sodium excretion).\nB: Aldosterone raises Na+ reabsorption directly, not indirectly, and does not cause thirst. Right for: the hormone that acts directly on the kidney.\nC: ANP lowers BP by causing Na+ loss and vasodilation. Right for: volume overload.\nD: BNP lowers BP like ANP. Right for: volume overload.\nE: Vasopressin mainly holds water and constricts vessels. Right for: high osmolality or low volume.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Angiotensin II raises sodium reabsorption through aldosterone, constricts vessels and triggers thirst.",
+      "Aldosterone acts on sodium directly, so it is the close miss."
+     ]
+    },
+    "flow": {
+     "h": "Angiotensin II actions",
+     "s": [
+      "Low BP or high K+ :: renin",
+      "Angiotensin II",
+      "Aldosterone :: Na+ reabsorbed",
+      "Vasoconstriction :: TPR up",
+      "ADH and thirst :: volume up"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "RAAS",
+      "t": [
+       "Low BP and high extracellular K+ activate RAAS.",
+       "Angiotensin II raises aldosterone, Na+ reabsorption, vasoconstriction, ADH and thirst.",
+       "ANP and BNP inhibit RAAS.",
+       "Plasma osmolality is guarded before ECF volume."
+      ]
+     },
+     {
+      "h": "Hormonal control (slow)",
+      "t": [
+       "|Hormone|Effect on MAP",
+       "|Epinephrine on alpha receptors|Constricts, raises",
+       "|Angiotensin II|Constricts, raises, adds thirst",
+       "|ADH|Water reabsorption, raises",
+       "|Epinephrine on beta2 (muscle, heart, liver)|Dilates, lowers",
+       "|ANP from stretched atria|Dilates, lowers"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Baroreceptor reflex",
@@ -95,7 +269,30 @@
    "a": 2,
    "e": "Correct: C. Low pressure (volume) receptors in the atria and great veins signal the cardiovascular centre about blood volume and pressure. The reflex is neural, not driven by adrenal hormones, and both the aortic arch and carotid sinus sense high pressure, so A and D are wrong. B is close, since high pressure receptors also monitor arterial pressure, but Elentra keyed C. (Outside the notes: baroreceptor physiology.)\nA: The baroreceptor reflex is neural, not hormonal. Right for: no case.\nB: Arguably true, but Elentra keyed C. Right for: a statement about high pressure receptors.\nD: Both the aortic arch and carotid sinus sense high pressure. Right for: no case.\nE: A and D are wrong, so not all are correct. Right for: no case.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Low pressure receptors in the atria and great veins tell the cardiovascular centre about volume and pressure.",
+      "The reflex is neural, and both arch and sinus sense high pressure."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Two kinds of baroreceptor",
+      "t": [
+       "|Type|Where|Senses",
+       "|High pressure|Carotid sinus, aortic arch|Arterial pressure",
+       "|Low pressure (volume)|Atria, great veins|Blood volume",
+       "The reflex is neural, so it acts in seconds."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Specimen collection",
@@ -109,7 +306,58 @@
    "a": 1,
    "e": "Correct: B. K-EDTA from the lavender top tube would increase the potassium concentration and the EDTA would chelate the calcium and magnesium in the patient's blood, resulting in critically high results for potassium and critically low results for calcium and magnesium. Drinking milk would not cause the calcium or magnesium results to go from so low to normal. Hemolysis could significantly increase the potassium result (because of the high intracellular potassium content in cells such as red blood cells), but would not have a significant effect on calcium or magnesium results. The reference intervals have not changed between the two analyses and have nothing to do with the discrepancies.\nA: Milk does not move serum calcium and magnesium from critically low to normal, since both are tightly controlled. It also does not explain a potassium over 10. Right for: no case.\nC: Hemolysis raises potassium but does not lower calcium and magnesium. Right for: a high potassium alone in a hemolyzed sample.\nD: Potassium, calcium and magnesium all went from critical values to normal, a far bigger change than normal test-to-test variation. Right for: two samples whose results differ by less than the test's normal variation.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Very high K+ with near-zero Ca2+ and Mg2+ points to K-EDTA contamination.",
+      "Hemolysis would raise K+ but not drop calcium and magnesium."
+     ]
+    },
+    "flow": {
+     "h": "Approach to an unexpected lab result",
+     "s": [
+      "Understand the issue :: compare with related tests, previous values, presentation",
+      "Pre-analytical :: wrong test, prep, collection, transport, processing",
+      "Analytical :: random error, lab mix-up, method",
+      "Post-analytical :: transcription, reporting mix-up, wrong reference interval",
+      "Consult a lab professional",
+      "Consider more testing :: repeat or another method",
+      "Consider the result could be correct"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Why K-EDTA gives this pattern",
+      "t": [
+       "Lavender tubes hold potassium EDTA. Carried into another tube, it adds potassium.",
+       "EDTA chelates calcium and magnesium, so they read near zero.",
+       "Values this extreme with a patient at a routine visit point to a sample problem."
+      ]
+     },
+     {
+      "h": "Common pre-analytical errors",
+      "t": [
+       "- Wrong tube or order of draw",
+       "- Under-filled tubes, or tubes not mixed properly",
+       "- Hemolysis",
+       "- Extreme temperature or storage",
+       "- Delayed transport or processing"
+      ]
+     },
+     {
+      "h": "Order of draw matters",
+      "t": [
+       "Wrong order of draw and wrong tube type are pre-analytical errors.",
+       "Draw EDTA tubes after serum and heparin tubes so carryover can't contaminate them."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Mental health screening",
@@ -124,7 +372,40 @@
    "a": 1,
    "e": "Correct: B. The PHQ-9 asks questions aimed at evaluating the presence and severity of depressive symptoms. The GAD7 asks about anxiety symptoms, screening for anxiety disorders, including generalized anxiety disorder and panic disorder. The CAGE questionnaire screens for alcohol use disorders. The DAST-10 is actually the Drug Abuse Screening Tool (not the Depression and Anxiety screening tool) and screens for Drug Abuse. the BPS does not exist.\nA: GAD-7 screens for anxiety. Right for: anxiety.\nC: CAGE screens for alcohol use disorder. Right for: alcohol use.\nD: DAST-10 is the Drug Abuse Screening Test. Right for: drug use.\nE: BPS-12 is not a validated depression screen. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The PHQ-9 screens for depression and grades its severity."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Which tool screens for what",
+      "t": [
+       "|Tool|Screens for",
+       "|PHQ9|Depression",
+       "|GAD7|Anxiety",
+       "|CAGE, AUDIT|Alcohol use",
+       "|DAST-10|Non-alcohol drug use"
+      ]
+     },
+     {
+      "h": "PHQ9 scoring",
+      "t": [
+       "|Score|Severity|Plan",
+       "|0 to 4|Minimal|None",
+       "|5 to 9|Mild|Watchful waiting, repeat at follow-up",
+       "|10 to 14|Moderate|Consider pharmacotherapy or CBT",
+       "|15 to 19|Moderately severe|Pharmacotherapy and CBT",
+       "|20 to 27|Severe|Pharmacotherapy, CBT, psychiatrist referral"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cell death",
@@ -136,7 +417,25 @@
    "a": 0,
    "e": "Correct: A. Apoptosis (programmed cell death) is a tightly regulated process, designed to avoid damage to the surrounding tissues. Necrosis involves loss of cell membrane integrity and spillage of cellular contents into the surrounding tissues, and results in an inflammatory response to clear up the damage.\nB: Necrosis spills cell contents and causes inflammation. Right for: a cell death that triggers inflammation.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Apoptosis is controlled, and fragments are eaten before they leak, so no inflammation follows."
+     ]
+    },
+    "more": [
+     {
+      "h": "Necrosis versus apoptosis",
+      "t": [
+       "|Necrosis|Apoptosis",
+       "|Always pathologic|Often physiologic",
+       "|Membrane bursts, contents leak|Controlled breakdown",
+       "|Inflammation around it|No inflammation"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Body systems",
@@ -151,7 +450,26 @@
    "a": 4,
    "e": "Correct: E. The kidneys remove wastes from the blood and produce urine, because the patient is not producing urine properly, the malfunctioning organs are the kidneys.\nA: The ureter carries urine to the bladder. Right for: an obstruction of urine flow.\nB: The spleen filters blood cells. Right for: removing old red cells.\nC: The bladder stores urine. Right for: trouble storing or emptying urine.\nD: The liver processes toxins but does not make urine. Right for: jaundice or clotting problems.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The kidneys remove wastes from the blood and make urine."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Urinary system",
+      "t": [
+       "Blood reaches the nephron through the renal arteries.",
+       "Glomerulus filters, the tubule reclaims water, ions and nutrients, and urine drains to ureter and bladder."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Venous embolism",
@@ -166,7 +484,28 @@
    "a": 2,
    "e": "Correct: C. Vascular drainage of the lower limbs is through the systemic veins into the right side of the heart. The right ventricle sends blood to the lungs, where the first capillary beds are encountered. Thus, the thrombus (blood clot) would lodge in the capillary beds of the lungs, producing a thromboembolism.\nA: A venous clot reaches the lungs first. Right for: a clot from the left heart or carotid.\nB: Kidneys are reached by arterial emboli. Right for: an arterial embolus.\nD: The liver gets clots from the portal system. Right for: a clot from the gut veins.\nE: A venous clot passes through the heart to the lungs. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Leg veins drain to the right heart, which pumps to the lungs.",
+      "The lungs hold the first capillary bed the clot meets."
+     ]
+    },
+    "flow": {
+     "h": "Path of a leg clot",
+     "s": [
+      "Deep leg vein",
+      "Inferior vena cava",
+      "Right atrium, right ventricle",
+      "Pulmonary artery",
+      "First capillary bed :: lungs, a pulmonary embolism"
+     ]
+    },
+    "near": [
+     4
+    ]
+   }
   },
   {
    "c": "Portal circulation",
@@ -181,7 +520,23 @@
    "a": 2,
    "e": "Correct: C. All blood from the gastrointestinal system is drained through the portal system to be processed in the liver.\nA: Lung blood drains to the left heart. Right for: no case.\nB: Lymph drains to the thoracic duct. Right for: no case.\nD: Endocrine glands drain to systemic veins. Right for: no case.\nE: Muscle drains to systemic veins. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The portal vein drains the GI tract to the liver."
+     ]
+    },
+    "more": [
+     {
+      "h": "Portal circulation",
+      "t": [
+       "Nutrients from the gut go into the portal vein, through the liver, then to the IVC and right atrium.",
+       "Portal hypertension backs blood up into the GI tract."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Nervous system",
@@ -196,7 +551,29 @@
    "a": 1,
    "e": "Correct: B. Dorsal root ganglia consist of cell bodies of the unipolar general sensory (afferent) neurons and have no synapses.\nA: The anterior horn has synapses on motor neurons. Right for: no case.\nC: Sympathetic chain ganglia hold synapses. Right for: no case.\nD: Dendrites receive synapses. Right for: no case.\nE: Cell bodies receive synapses. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Dorsal root ganglia hold the cell bodies of sensory neurons and have no synapses."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Where synapses happen",
+      "t": [
+       "|Structure|Synapse?",
+       "|Dorsal root ganglion|No, only sensory cell bodies",
+       "|Dorsal and ventral grey horns|Yes",
+       "|Sympathetic chain ganglia|Yes, for most sympathetic fibres",
+       "|Dendrites and cell bodies|Yes"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Referred pain",
@@ -211,7 +588,33 @@
    "a": 1,
    "e": "Correct: B. Superior spread of the abscess would cause visceral pain derived from the diaphragm because the diaphragm is closely related to the superior pole of the left kidney. The visceral sensory fibres conveying pain from the kidney are derived from the T12-L1 vertebral levels, which leads to referred pain in the lower abdomen and proximal medial thigh. Involvement of the diaphragm would refer pain to the left lower cervical and shoulder regions because the phrenic nerve, derived from vertebral levels C3-5, innervates the diaphragm.\nA: The transverse colon refers to the periumbilical area. Right for: no case.\nC: The pancreas refers pain to the back. Right for: no case.\nD: The duodenum refers to the epigastrium. Right for: no case.\nE: The liver is on the right. Right for: right shoulder pain.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The upper pole of the left kidney sits against the diaphragm.",
+      "An abscess spreading up irritates the diaphragm, and that pain is referred to the shoulder."
+     ]
+    },
+    "flow": {
+     "h": "Referred pain",
+     "s": [
+      "Visceral afferent from the organ",
+      "Splanchnic nerve, sympathetic chain, spinal nerve",
+      "Dorsal horn at the same levels as body wall sensation",
+      "Brain reads it as body wall pain :: diffuse, achy"
+     ]
+    },
+    "more": [
+     {
+      "h": "Shoulder tip pain",
+      "t": [
+       "The diaphragm's sensory supply is the phrenic nerve (C3 to C5), so irritation is felt over the shoulder."
+      ],
+      "out": 1
+     }
+    ]
+   }
   }
  ],
  "objectives": {}
