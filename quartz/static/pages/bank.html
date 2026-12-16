@@ -313,10 +313,13 @@ details.xfold>summary:focus-visible{outline:2px solid var(--accent);outline-offs
 @media (max-width:560px){.xhow{padding:12px}.xflow li{padding-left:30px}}
 
 .fbtools{display:flex;justify-content:flex-end}
-.offrow{display:flex}
+.offrow{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;font-size:13.5px}
+.offon{color:var(--bad);font-weight:700}
+.offgh{color:var(--accent);font-weight:700;text-underline-offset:3px}
+.offnote{color:var(--faint);font-size:13px}
 .offbtn{font-size:13.5px;color:var(--faint);background:none;border:0;padding:2px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .offbtn:hover{color:var(--bad)}
-.offbtn[aria-pressed="true"]{color:var(--bad);font-weight:700}
+.offbtn[aria-pressed="true"]{color:var(--muted)}
 .nav{display:flex;justify-content:space-between;gap:10px}
 .btn{font-family:var(--display);font-weight:700;font-size:15px;padding:10px 20px;border:1.5px solid var(--accent);border-radius:8px;background:var(--accent);color:var(--paper);cursor:pointer;white-space:nowrap;box-shadow:0 1px 2px color-mix(in srgb,var(--accent) 25%,transparent),0 4px 12px -4px color-mix(in srgb,var(--accent) 40%,transparent)}
 .btn.ghost,.btn:disabled{box-shadow:none}
@@ -681,7 +684,10 @@ const put = (k,v) => { try{ localStorage.setItem(k, JSON.stringify(v)); return t
 /* Block of a week, from the course's data ("wb"). */
 const WEEK_BLOCK = w => (D && D.wb && +D.wb[w]) || 1;
 
-let D = null, Q = [], BYID = {}, prefs = null, ses = null, view = "build";
+let D = null, Q = [], QA = [], BYID = {}, prefs = null, ses = null, view = "build";
+/* QA holds every question. Q leaves out the ones you hid as not in course content, so counts, sessions,
+   tests, heat map and adaptive practice never use them. BYID keeps them all, so saved sessions still open. */
+function syncQ(){ const h=new Set(offAll().map(x=>x.id)); Q = h.size ? QA.filter(q=>!h.has(q.id)) : QA; }
 let cue = false;
 /* On phones the session settings fold away. They stay as you left them while the page is open. */
 let setsOpenPhone = false;
@@ -707,11 +713,12 @@ async function boot(){
   }catch(e){ $("#app").innerHTML = `<p class="loading">Could not load the questions. Check your connection and reload.</p>`; return; }
   /* A course with no questions yet (Principles before it starts) shows one line instead of the builder. */
   if(!D.questions.length){ $("#app").removeAttribute("aria-busy"); $("#app").innerHTML = `<div class="empty-course"><h1>${esc(D.name||"This course")} question bank</h1><p>No questions yet. They show up here as they are added, with the same builder, tests and adaptive practice.</p></div>`; return; }
-  Q = D.questions.map(q=>{
+  QA = D.questions.map(q=>{
     const s = D.sets[q.s], w = q.w || s.w;
     const x = Object.assign({}, q, {set:s, w, b:WEEK_BLOCK(w), id:s.slug+"#"+q.n, src:s.src, k:s.k||s.src});
     BYID[x.id] = x; return x;
   });
+  syncQ();
   const stored = get(PREF_KEY);
   prefs = Object.assign(defaultPrefs(), stored||{});
   if(!["custom","test","exam"].includes(prefs.kind)) prefs.kind="custom";
@@ -831,7 +838,7 @@ function renderBuild(){
   const custom = prefs.kind==="custom";
   const you = custom ? youPanel() : "";
   /* One row per practice test (or exam), with how much of it you have answered. */
-  const trow = s => { const d=setData(s.slug), a=d&&d.answers?Object.values(d.answers).filter(r=>r&&r.pick!==null&&r.pick!==undefined).length:0, on=pickedTest()===s;
+  const trow = s0 => { const qs=Q.filter(q=>q.set===s0), s=Object.assign({}, s0, {n:qs.length}), on=pickedTest()===s0, a=qs.filter(q=>state(q)!=="new").length;
     return `<button class="trow" data-t="${esc(s.slug)}" data-b="${s.b}" role="radio" aria-checked="${on}"><span class="rd" aria-hidden="true"></span><span class="t"><b>${esc(s.title)}</b><small>${s.k==="exam"?allWeeksLabel()+" &middot; ":""}${s.n} questions &middot; ${dur(s.n*PER_Q)}</small></span><span class="tp"><span class="pg" aria-hidden="true"><i style="width:${100*a/s.n}%"></i></span>${a?`${a} of ${s.n} done`:"Not started"}</span></button>`; };
   const tlist = k => { const ts=testsOf(k); if(k==="exam") return ts.map(trow).join("");
     return blocks.map(b=>{ const r=ts.filter(s=>s.b===b); return r.length?`<p class="tgrp">Block ${b} &middot; ${esc(D.blocks[b]||"")}</p>${r.map(trow).join("")}`:""; }).join(""); };
@@ -1514,19 +1521,37 @@ function refreshFlags(){
   if(changed) put(ANKI_KEY,{v:1,cards:cs});
 }
 function offAll(){ const d=get(OFF_KEY); return d && Array.isArray(d.items) ? d.items : []; }
-function offButton(q){ const s=offAll().some(x=>x.id===q.id); return `<button class="offbtn" id="off" aria-pressed="${s}">${s?"Reported as not in course content. Undo":"Not in course content?"}</button>`; }
+/* Not in course content: one tap hides the question from your practice from then on and opens a
+   prefilled GitHub issue, so the question can be checked and removed for everyone. Undo brings it back.
+   The Flagged page lists every hidden question with Unhide and Report. */
+function offItem(q){ return {id:q.id, slug:q.set.slug, set:q.set.title, b:q.b, w:q.w, course:D.name||COURSE, href:q.set.href, n:q.n, c:q.c, p:q.p, key:keyOf(q).map(i=>q.o[i]).join(" + "), at:new Date().toISOString()}; }
+function offButton(q){
+  if(!offAll().some(x=>x.id===q.id)) return `<button class="offbtn" id="off" aria-pressed="false" title="Hides this question from your practice and opens a report on GitHub">Not in course content?</button>`;
+  return `<span class="offon">Hidden from your practice.</span><a class="offgh" href="${esc(issueUrl(offItem(q)))}" target="_blank" rel="noopener">Report on GitHub</a><span class="offnote">(needs a free GitHub account)</span><button class="offbtn" id="off" aria-pressed="true">Undo</button>`;
+}
 function offToggle(q){
-  let it=offAll();
-  if(it.some(x=>x.id===q.id)) it=it.filter(x=>x.id!==q.id);
-  else it.push({id:q.id, slug:q.set.slug, set:q.set.title, b:q.b, href:q.set.href, n:q.n, c:q.c, p:q.p, key:keyOf(q).map(i=>q.o[i]).join(" + "), at:new Date().toISOString()});
-  put(OFF_KEY,{v:1,items:it});
+  let it=offAll(); const on=it.some(x=>x.id===q.id);
+  if(on) it=it.filter(x=>x.id!==q.id); else it.push(offItem(q));
+  put(OFF_KEY,{v:1,items:it}); syncQ();
+  if(!on) window.open(issueUrl(offItem(q)), "_blank", "noopener");
+}
+/* A prefilled new issue on the site's GitHub repository. The label applies only for people who can triage
+   the repository, so the title also starts with [Not in course]. Shared with the Flagged page. */
+function issueUrl(x){
+  const stem=stemPlain(x.p).replace(/\s+/g," ").trim(), cut=(t,n)=>t.length>n ? t.slice(0,n).replace(/\s+\S*$/,"")+"…" : t;
+  const title=`[Not in course] ${x.set}, Q${x.n}: ${cut(stem,70)}`;
+  const body=["Reported from Nexus as not in the course content.","",
+    `- Question id: ${x.id}`, `- Course: ${x.course||COURSE}`, `- Week: ${x.w||"not set"} (Block ${x.b||"not set"})`, `- Set: ${x.set}, question ${x.n}`, `- Topic: ${x.c||"not set"}`,"",
+    "Stem:", "> "+cut(stem,600),"", "Why it is not in the course (optional):",""].join("\n");
+  const enc=encodeURIComponent;
+  return `https://github.com/yaz7070/Med--Questions/issues/new?labels=not-in-course&title=${enc(title)}&body=${enc(body)}`;
 }
 
 /* ---------- keys ---------- */
 addEventListener("keydown", e=>{
   if(view!=="ses" || !ses || ses.results || e.metaKey || e.ctrlKey || e.altKey || /INPUT|TEXTAREA/.test(e.target.tagName)) return;
   /* Enter on a focused button presses that button, except Flag, strike and report, where it means Next. */
-  if(e.key==="Enter" && e.target.tagName==="BUTTON" && !e.target.matches("#anki,.strike,#off")) return;
+  if(e.key==="Enter" && (e.target.tagName==="A" || (e.target.tagName==="BUTTON" && !e.target.matches("#anki,.strike,#off")))) return;
   const q=sq(), k=e.key.toUpperCase(), i=k.length===1 ? L.indexOf(k) : -1;
   if(k==="F" && q.o.length<6 && !e.shiftKey){ $("#anki").click(); e.preventDefault(); }
   else if(i>=0 && i<q.o.length){ if(e.shiftKey && !isDone(q.id)) strike(i); else choose(i); e.preventDefault(); }
@@ -1537,7 +1562,7 @@ addEventListener("keydown", e=>{
 });
 addEventListener("storage", e=>{ if(!D) return; if(e.key && e.key.startsWith("differential-")){ for(const k in cache) delete cache[k]; if(e.key===SES_KEY) return; render(); } });
 
-function render(){ for(const k in cache) delete cache[k]; if(view==="ses" && ses) renderSes(); else { view="build"; renderBuild(); } }
+function render(){ for(const k in cache) delete cache[k]; if(D && QA.length) syncQ(); if(view==="ses" && ses) renderSes(); else { view="build"; renderBuild(); } }
 boot();
 </script>
 </body></html>

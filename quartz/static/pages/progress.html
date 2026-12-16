@@ -169,18 +169,23 @@ const n0 = n => n.toLocaleString();
 function when(t){ const d=new Date(t); if(isNaN(d)) return ""; const days=Math.floor((midnight(new Date())-midnight(d))/DAY);
   return days<1 ? "Today" : days<2 ? "Yesterday" : days<7 ? d.toLocaleDateString(undefined,{weekday:"long"}) : d.toLocaleDateString(undefined,{month:"short",day:"numeric"}); }
 
-let D=null, Q=[], BYID={};
+let D=null, Q=[], QA=[], BYID={};
 async function boot(){
   try{ const r=await fetch(CP+"bank-data.json",{cache:"no-cache"}); D=await r.json(); }
   catch(e){ $("#app").innerHTML=`<p class="hint">Could not load your progress. Check your connection and reload.</p>`; return; }
   Q = D.questions.map(q=>{ const s=D.sets[q.s], w=q.w||s.w; const x=Object.assign({},q,{set:s,w,id:s.slug+"#"+q.n}); BYID[x.id]=x; return x; });
+  QA = Q;
   render();
   addEventListener("storage", render);
   addEventListener("pageshow", e=>{ if(e.persisted) render(); });
 }
+/* Questions you hid as not in course content stay out of every count here, as in the bank. */
+function hideOff(){ let d=null; try{ d=JSON.parse(localStorage.getItem("differential-offcontent")||"null"); }catch(e){}
+  const h=new Set(d && Array.isArray(d.items) ? d.items.map(x=>x && x.id) : []); Q = h.size ? QA.filter(q=>!h.has(q.id)) : QA; }
 
 /* Everything this page shows, worked out from what this browser saved. */
 function collect(){
+  hideOff();
   const sets={}; D.sets.forEach(s=>sets[s.slug]=get("differential-"+s.slug));
   let A=0, R=0;
   const blk={}, wk={}, day={};

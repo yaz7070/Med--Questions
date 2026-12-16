@@ -30,23 +30,37 @@ description: "Weeks 1 to 4. Tasks of a physician, the human body, early life, th
 <script>
 (function(){
   const Q = [{"s": "week-1-bank", "n": 19, "x": [9, 11, 12, 13, 17, 20, 23, 24], "b": 1, "w": 1, "k": "bank", "src": "nexus", "t": "Week 1 Question Bank"}, {"s": "week-2-bank", "n": 24, "x": [3, 8, 11, 15, 19, 23, 27, 32], "b": 1, "w": 2, "k": "bank", "src": "nexus", "t": "Week 2 Question Bank"}, {"s": "week-3-bank", "n": 23, "x": [2, 3, 5, 11, 17, 23, 26], "b": 1, "w": 3, "k": "bank", "src": "nexus", "t": "Week 3 Question Bank"}, {"s": "week-4-bank", "n": 21, "x": [2, 6, 10, 11, 14, 18, 20, 21, 25], "b": 1, "w": 4, "k": "bank", "src": "nexus", "t": "Week 4 Question Bank"}, {"s": "block-1-test-1", "n": 40, "b": 1, "k": "test", "t": "Block 1 Practice Test 1", "h": "fom/question-bank/#t-block-1-test-1"}, {"s": "block-1-test-2", "n": 40, "b": 1, "k": "test", "t": "Block 1 Practice Test 2", "h": "fom/question-bank/#t-block-1-test-2"}, {"s": "elentra-w1-quiz", "n": 10, "b": 1, "w": 1, "k": "bank", "src": "elentra", "t": "Week 1 Quiz"}, {"s": "elentra-w2-quiz", "n": 22, "b": 1, "w": 2, "k": "bank", "src": "elentra", "t": "Week 2 Quiz"}, {"s": "elentra-w2-ra", "n": 5, "b": 1, "w": 2, "k": "bank", "src": "elentra", "t": "Week 2 Readiness assessment"}, {"s": "elentra-w3-quiz", "n": 16, "b": 1, "w": 3, "k": "bank", "src": "elentra", "t": "Week 3 Quiz"}, {"s": "elentra-w3-ra", "n": 14, "b": 1, "w": 3, "k": "bank", "src": "elentra", "t": "Week 3 Readiness assessment"}, {"s": "elentra-w4-quiz", "n": 16, "x": [10], "b": 1, "w": 4, "k": "bank", "src": "elentra", "t": "Week 4 Quiz"}, {"s": "elentra-w4-ra", "n": 16, "b": 1, "w": 4, "k": "bank", "src": "elentra", "t": "Week 4 Readiness assessment"}], ROOT = "../../", KP = "differential-", CQ = "fom/";
+  let H = {};
+  function hidden(){
+    let o = null;
+    try { o = JSON.parse(localStorage.getItem("differential-offcontent") || "null"); } catch(e) {}
+    H = {};
+    for (const x of (o && Array.isArray(o.items) ? o.items : [])) {
+      const i = String(x && x.id || "").lastIndexOf("#");
+      if (i > 0) (H[x.id.slice(0, i)] = H[x.id.slice(0, i)] || []).push(+x.id.slice(i + 1));
+    }
+  }
   function stat(q){
     let d = null;
     try { d = JSON.parse(localStorage.getItem("differential-" + q.s) || "null"); } catch(e) {}
     let a = 0, c = 0;
+    const h = H[q.s] || [];   // questions hidden as not in course content stay out of every count
     if (d && d.answers) for (const k in d.answers) {
       const r = d.answers[k];
       if (q.x && q.x.indexOf(+k.slice(1)) >= 0) continue;
+      if (h.indexOf(+k.slice(1)) >= 0) continue;
       if (r && r.pick !== null && r.pick !== undefined) { a++; if (r.ok) c++; }
     }
-    return {a: Math.min(a, q.n), c: c, u: (d && d.updatedAt) || ""};
+    const n = q.n - h.filter(i => !(q.x && q.x.indexOf(i) >= 0)).length;
+    return {a: Math.min(a, n), c: c, u: (d && d.updatedAt) || "", n: n};
   }
   function each(sel, fn){ document.querySelectorAll(sel).forEach(fn); }
   function run(){
+    hidden();
     const sums = {all: {a: 0, n: 0}}, wk = {};
     let last = null;
-    for (const q of Q) {
-      const s = stat(q);
+    for (const q0 of Q) {
+      const s = stat(q0), q = Object.assign({}, q0, {n: s.n});
       sums[q.b] = sums[q.b] || {a: 0, n: 0, c: 0};
       sums[q.b].a += s.a; sums[q.b].n += q.n; sums[q.b].c += s.c; sums.all.a += s.a; sums.all.n += q.n; sums.all.c = (sums.all.c || 0) + s.c;
       if (q.w) { const w = wk[q.w] = wk[q.w] || {a: 0, c: 0, n: 0}; w.a += s.a; w.c += s.c; w.n += q.n; }

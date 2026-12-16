@@ -54,23 +54,37 @@ description: "Weeks 13 to 15. Fever, antibiotics, sepsis and immune dysfunction.
 <script>
 (function(){
   const Q = [{"s": "week-13-question-bank", "n": 30, "x": [16], "b": 4, "w": 13, "k": "bank", "src": "nexus", "t": "Week 13 Question Bank"}, {"s": "week-14-question-bank", "n": 32, "b": 4, "w": 14, "k": "bank", "src": "nexus", "t": "Week 14 Question Bank"}, {"s": "week-15-question-bank", "n": 29, "x": [22], "b": 4, "w": 15, "k": "bank", "src": "nexus", "t": "Week 15 Question Bank"}, {"s": "block-4-practice-test-1", "n": 41, "b": 4, "k": "test", "t": "Block 4 Practice Test 1", "h": "fom/question-bank/#t-block-4-practice-test-1"}, {"s": "elentra-w13-quiz", "n": 12, "b": 4, "w": 13, "k": "bank", "src": "elentra", "t": "Week 13 Quiz"}, {"s": "elentra-w13-ra", "n": 10, "b": 4, "w": 13, "k": "bank", "src": "elentra", "t": "Week 13 Readiness assessment"}, {"s": "elentra-w14-quiz", "n": 8, "x": [4], "b": 4, "w": 14, "k": "bank", "src": "elentra", "t": "Week 14 Quiz"}, {"s": "elentra-w14-ra", "n": 7, "b": 4, "w": 14, "k": "bank", "src": "elentra", "t": "Week 14 Readiness assessment"}, {"s": "elentra-w15-quiz", "n": 13, "b": 4, "w": 15, "k": "bank", "src": "elentra", "t": "Week 15 Quiz"}, {"s": "elentra-w15-ra", "n": 5, "x": [6, 7], "b": 4, "w": 15, "k": "bank", "src": "elentra", "t": "Week 15 Readiness assessment"}], ROOT = "../../", KP = "differential-", CQ = "fom/";
+  let H = {};
+  function hidden(){
+    let o = null;
+    try { o = JSON.parse(localStorage.getItem("differential-offcontent") || "null"); } catch(e) {}
+    H = {};
+    for (const x of (o && Array.isArray(o.items) ? o.items : [])) {
+      const i = String(x && x.id || "").lastIndexOf("#");
+      if (i > 0) (H[x.id.slice(0, i)] = H[x.id.slice(0, i)] || []).push(+x.id.slice(i + 1));
+    }
+  }
   function stat(q){
     let d = null;
     try { d = JSON.parse(localStorage.getItem("differential-" + q.s) || "null"); } catch(e) {}
     let a = 0, c = 0;
+    const h = H[q.s] || [];   // questions hidden as not in course content stay out of every count
     if (d && d.answers) for (const k in d.answers) {
       const r = d.answers[k];
       if (q.x && q.x.indexOf(+k.slice(1)) >= 0) continue;
+      if (h.indexOf(+k.slice(1)) >= 0) continue;
       if (r && r.pick !== null && r.pick !== undefined) { a++; if (r.ok) c++; }
     }
-    return {a: Math.min(a, q.n), c: c, u: (d && d.updatedAt) || ""};
+    const n = q.n - h.filter(i => !(q.x && q.x.indexOf(i) >= 0)).length;
+    return {a: Math.min(a, n), c: c, u: (d && d.updatedAt) || "", n: n};
   }
   function each(sel, fn){ document.querySelectorAll(sel).forEach(fn); }
   function run(){
+    hidden();
     const sums = {all: {a: 0, n: 0}}, wk = {};
     let last = null;
-    for (const q of Q) {
-      const s = stat(q);
+    for (const q0 of Q) {
+      const s = stat(q0), q = Object.assign({}, q0, {n: s.n});
       sums[q.b] = sums[q.b] || {a: 0, n: 0, c: 0};
       sums[q.b].a += s.a; sums[q.b].n += q.n; sums[q.b].c += s.c; sums.all.a += s.a; sums.all.n += q.n; sums.all.c = (sums.all.c || 0) + s.c;
       if (q.w) { const w = wk[q.w] = wk[q.w] || {a: 0, c: 0, n: 0}; w.a += s.a; w.c += s.c; w.n += q.n; }
