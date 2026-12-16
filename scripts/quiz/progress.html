@@ -70,9 +70,9 @@ h1{font-family:var(--display);font-weight:800;font-size:clamp(26px,3.4vw,32px);l
 
 .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
 
-/* Activity: one square a day for the last 12 weeks, Monday at the top */
-.cal{display:grid;grid-template-rows:repeat(7,auto);grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;max-width:440px}
-.cal i{aspect-ratio:1;border-radius:4px;background:var(--tick);min-width:9px}
+/* Activity: one square a day for the last 20 weeks (12 on phones), Monday at the top. The grid fills the panel's width. */
+.cal{flex:1;min-width:0;display:grid;grid-template-rows:repeat(7,auto);grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px}
+.cal i{aspect-ratio:1;border-radius:4px;background:var(--tick);min-width:7px}
 .cal i.l1{background:color-mix(in srgb,var(--ink) 22%,var(--paper))}
 .cal i.l2{background:color-mix(in srgb,var(--ink) 42%,var(--paper))}
 .cal i.l3{background:color-mix(in srgb,var(--ink) 64%,var(--paper))}
@@ -187,6 +187,8 @@ const dkey = d => d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();
 const midnight = d => { const x=new Date(d); x.setHours(0,0,0,0); return x; };
 const monday = d => { const x=midnight(d); x.setDate(x.getDate()-((x.getDay()+6)%7)); return x; };
 const n0 = n => n.toLocaleString();
+/* "1 answer", "2 answers" */
+const pl = (n, w) => n0(n)+" "+(n===1 ? w : w+"s");
 function when(t){ const d=new Date(t); if(isNaN(d)) return ""; const days=Math.floor((midnight(new Date())-midnight(d))/DAY);
   return days<1 ? "Today" : days<2 ? "Yesterday" : days<7 ? d.toLocaleDateString(undefined,{weekday:"long"}) : d.toLocaleDateString(undefined,{month:"short",day:"numeric"}); }
 
@@ -264,21 +266,22 @@ function render(){
     <div class="stat"><span class="k">Answered</span><span class="v">${n0(S.A)}<small>of ${n0(S.N)}</small></span><div class="meter" aria-hidden="true"><i style="width:${100*S.A/S.N}%"></i></div><span class="d">${pct(S.A,S.N)} of every question in Nexus</span></div>
     <div class="stat"><span class="k">Right</span><span class="v" style="color:var(--h${step(S.R/(S.A||1))})">${S.A?pc+"%":"–"}</span><span class="d">${n0(S.R)} right, ${n0(S.A-S.R)} wrong</span></div>
     <div class="stat"><span class="k">Streak</span><span class="v">${S.run}<small>${S.run===1?"day":"days"}</small></span><span class="d">${S.best>S.run?`Best ${S.best} days`:S.run?"Your best yet":"Answer one today to start"}</span></div>
-    <div class="stat"><span class="k">Last 7 days</span><span class="v">${n0(S.last7)}<small>answers</small></span><span class="d">${S.prev7||S.last7?(diff>0?`<span class="up">${n0(diff)} more</span> than the week before`:diff<0?`<span class="dn">${n0(-diff)} fewer</span> than the week before`:"Same as the week before"):"Redos count too"}</span></div>
+    <div class="stat"><span class="k">Last 7 days</span><span class="v">${n0(S.last7)}<small>${S.last7===1?"answer":"answers"}</small></span><span class="d">${S.prev7||S.last7?(diff>0?`<span class="up">${n0(diff)} more</span> than the week before`:diff<0?`<span class="dn">${n0(-diff)} fewer</span> than the week before`:"Same as the week before"):"Redos count too"}</span></div>
   </section>`;
 
-  /* Activity: 12 weeks of days, Monday first, ending this week */
-  const today=midnight(new Date()), first=new Date(+monday(today)-11*7*DAY);
+  /* Activity: 20 weeks of days (12 on phones), Monday first, ending this week */
+  const WK = matchMedia("(max-width:620px)").matches ? 12 : 20;
+  const today=midnight(new Date()), first=new Date(+monday(today)-(WK-1)*7*DAY);
   const cells=[]; let active=0;
-  for(let i=0;i<84;i++){
+  for(let i=0;i<WK*7;i++){
     const d=new Date(first); d.setDate(first.getDate()+i);
     const n=S.day[dkey(d)]||0, fut=d>today; if(n && !fut) active++;
     const lv = fut ? "fut" : !n ? "" : n<5 ? "l1" : n<15 ? "l2" : n<30 ? "l3" : "l4";
-    const lab = fut ? "" : d.toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric"})+": "+(n?n+(n===1?" answer":" answers"):"nothing");
+    const lab = fut ? "" : d.toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric"})+": "+(n?pl(n,"answer"):"nothing");
     cells.push(`<i class="${lv}${+d===+today?" today":""}" ${lab?`title="${esc(lab)}"`:`aria-hidden="true"`}></i>`);
   }
-  const act = `<section class="panel" aria-labelledby="h-act"><div class="ph-row"><h2 class="ph" id="h-act">Activity</h2><span class="note">${active} ${active===1?"day":"days"} with answers in 12 weeks</span></div>
-    <div class="calwrap"><div class="days" aria-hidden="true"><span>M</span><span></span><span>W</span><span></span><span>F</span><span></span><span></span></div><div class="cal" role="img" aria-label="Answers each day for the last 12 weeks. You studied on ${active} days.">${cells.join("")}</div></div>
+  const act = `<section class="panel" aria-labelledby="h-act"><div class="ph-row"><h2 class="ph" id="h-act">Activity</h2><span class="note">${pl(active,"day")} with answers in ${WK} weeks</span></div>
+    <div class="calwrap"><div class="days" aria-hidden="true"><span>M</span><span></span><span>W</span><span></span><span>F</span><span></span><span></span></div><div class="cal" role="img" aria-label="Answers each day for the last ${WK} weeks. You studied on ${pl(active,"day")}.">${cells.join("")}</div></div>
     <div class="ph-row"><span class="legend" aria-hidden="true">Less <i></i><i class="l1" style="background:color-mix(in srgb,var(--ink) 22%,var(--paper))"></i><i style="background:color-mix(in srgb,var(--ink) 42%,var(--paper))"></i><i style="background:color-mix(in srgb,var(--ink) 64%,var(--paper))"></i><i style="background:var(--ink)"></i> More</span><span class="note">${S.days} study ${S.days===1?"day":"days"} in all</span></div>
   </section>`;
 
@@ -287,7 +290,7 @@ function render(){
   const shown=wks.filter(m=>S.wkAcc[m]).length;
   const bars = wks.map(m=>{ const v=S.wkAcc[m];
     if(!v) return `<div class="bar none" title="No answers"><span></span></div>`;
-    const p=v.r/v.a; return `<div class="bar c${step(p)}" title="${Math.round(100*p)}% right of ${v.a} answers"><b>${Math.round(100*p)}%</b><span style="height:${Math.max(4,100*p)}%"></span></div>`; }).join("");
+    const p=v.r/v.a; return `<div class="bar c${step(p)}" title="${Math.round(100*p)}% right of ${pl(v.a,"answer")}"><b>${Math.round(100*p)}%</b><span style="height:${Math.max(4,100*p)}%"></span></div>`; }).join("");
   const blab = wks.map((m,i)=>`<span>${i===7?"This wk":new Date(m).toLocaleDateString(undefined,{month:"short",day:"numeric"})}</span>`).join("");
   const accP = `<section class="panel" aria-labelledby="h-acc"><div class="ph-row"><h2 class="ph" id="h-acc">Accuracy by week</h2><span class="note">Every try, redos included</span></div>
     ${shown?`<div class="bars" role="img" aria-label="Percent right each week for the last 8 weeks">${bars}</div><div class="blab" aria-hidden="true">${blab}</div>`:`<p class="hint">No answers in the last 8 weeks.</p>`}

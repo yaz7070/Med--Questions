@@ -646,6 +646,20 @@ table.lab tr.f-crit .lf{color:var(--paper,#fff);background:var(--bad)}
 
 /* Feature colours on the quick starts and the Tutor or Test switch (see "What's in Nexus" on home). */
 [data-f="adapt"]{--fc:var(--f-adapt)}[data-f="wrong"]{--fc:var(--f-wrong)}[data-f="new"]{--fc:var(--f-new)}[data-f="weak"]{--fc:var(--f-heat)}
+/* Slim top of the builder: one Continue strip, then one row of quick starts. */
+.cont{flex-direction:row;align-items:center;gap:10px 16px;flex-wrap:wrap;padding:10px 12px}
+.cont .golist{flex:1;min-width:min(100%,320px)}
+.cont .srow2{border:0;padding:0 0 0 4px}
+.hlink{font-size:14px;font-weight:700;color:var(--pri);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.bh .hlink{margin-left:auto}
+.you.slim{display:flex;flex-direction:column;gap:8px;padding-top:12px;padding-bottom:12px}
+.you.slim .qlbl{font-size:12.5px;font-weight:700;color:var(--faint);text-transform:uppercase;letter-spacing:.05em;margin:0}
+.you.slim .quick{display:flex;flex-wrap:wrap;gap:8px}
+.you.slim .qs{flex:0 1 auto;align-items:center;padding:7px 12px;border-radius:10px}
+.you.slim .qs b{font-size:14.5px}
+.you.slim .qs b::after{margin-left:6px}
+.you.slim .qs.lock{display:flex;opacity:.6}
+.you.slim .accd{border-top:0;padding-top:2px}
 .qs[data-f]{--accent:var(--fc);flex-direction:row;align-items:flex-start;gap:10px;background:linear-gradient(135deg,color-mix(in srgb,var(--fc) 8%,var(--paper)),var(--paper) 65%)}
 .qs[data-f]:hover:not(:disabled){border-color:color-mix(in srgb,var(--fc) 65%,var(--line))}
 .qs .qi{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:8px;color:var(--fc);background:color-mix(in srgb,var(--fc) 15%,var(--paper));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--fc) 22%,transparent)}
@@ -749,7 +763,7 @@ let cue = false;
 /* Narrow down and (on phones) the session settings fold away. They stay as you left them while the page is open. */
 let narOpen = false, setsOpenPhone = false;
 const wide = () => matchMedia("(min-width: 861px)").matches;
-const setsOpen = () => wide() || setsOpenPhone;   // true while the builder shows choices restored from the last visit
+const setsOpen = () => wide() || setsOpenPhone;   // open on wide screens, folded into one Settings line on phones
 /* Mode and timer, kept for each tab: Build your own, Practice test, Final exam. */
 const MODE0 = {custom:"tutor", test:"test", exam:"test"}, TIMER0 = {custom:false, test:true, exam:true};
 const PER_Q = 90;   // seconds a question when the timer is on, about exam pace
@@ -875,14 +889,17 @@ function savePrefs(){ cue=false; put(PREF_KEY, prefs); }
 
 function renderBuild(){
   document.documentElement.removeAttribute("data-b");
-  const srcN = s => Q.filter(q=>q.k===s).length;
+  /* Source counts follow the ticked weeks and Narrow down, like the week counts. srcAll only decides
+     whether a source has any questions yet. */
+  const srcAll = s => Q.filter(q=>q.k===s).length;
+  const srcN = s => Q.filter(q=>q.k===s && prefs.weeks.includes(q.w) && narrow(q)).length;
   const inSrc = Q.filter(q=>prefs.src[q.k] && narrow(q));
   const wN = w => inSrc.filter(q=>q.w===w).length;
   const wDone = w => { const qs=inSrc.filter(q=>q.w===w); return qs.length ? qs.filter(q=>state(q)!=="new").length/qs.length : 0; };
   const blocks = Object.keys(D.blocks).map(Number);
   const weeksOf = b => Object.keys(D.weeks).map(Number).filter(w=>WEEK_BLOCK(w)===b);
   /* Sources sit in one row above the weeks: Nexus, then Elentra with its two kinds nested in one group. */
-  const srcBtn = (k, name, desc, n) => `<button class="sch" data-src="${k}" aria-pressed="${!!prefs.src[k] && n>0}" ${n?"":"disabled"} title="${desc}"><span class="bx" aria-hidden="true"></span><b>${name}</b><span class="cnt">${n||"Soon"}</span></button>`;
+  const srcBtn = (k, name, desc, n) => `<button class="sch" data-src="${k}" aria-pressed="${!!prefs.src[k] && srcAll(k)>0}" ${srcAll(k)?"":"disabled"} title="${desc}"><span class="bx" aria-hidden="true"></span><b>${name}</b><span class="cnt">${srcAll(k)?n:"Soon"}</span></button>`;
   const elOn = ["ra","sa"].filter(k=>prefs.src[k]).length, elN = srcN("ra")+srcN("sa");
   const sub = (k, name, desc) => `<button class="sch sub2" data-sub="${k}" role="checkbox" aria-checked="${!!prefs.src[k]}" title="${desc}"><span class="bx" aria-hidden="true"></span>${name}<span class="cnt">${srcN(k)}</span></button>`;
   const elBox = `<span class="sgrp ${elOn?"on":""}" role="group" aria-label="Elentra"><button class="sch" data-el role="checkbox" aria-checked="${elOn===2?"true":elOn?"mixed":"false"}" title="Readiness assessments and weekly self-assessments from the course"><span class="bx" aria-hidden="true"></span><b>Elentra</b><span class="cnt">${elN}</span></button>${sub("ra","Readiness","Readiness assessments")}${sub("sa","Self-assessments","Weekly self-assessments")}</span>`;
@@ -900,12 +917,9 @@ function renderBuild(){
   const goRow = x => { const st=sesStats(x);
     return `<li class="srow2"><span class="t"><b>${esc(x.label)}</b>${modeTag(x)}<small>${st.a} of ${st.n} answered${st.scored&&st.a?`, ${st.r} right`:""} &middot; ${when(x.u||x.at)}</small></span>
       <button class="btn pri sm" data-open="${x.id}">Resume</button><button class="xbtn" data-drop="${x.id}" data-label="${esc(x.label)}" title="Remove this session" aria-label="Remove ${esc(x.label)}">&times;</button></li>`; };
-  const pastRow = x => { const st=sesStats(x), pc=st.n?Math.round(100*st.r/st.n):0;
-    return `<tr><td><b>${esc(x.label)}</b> ${modeTag(x)}<small>${when(x.fin)}</small></td><td><span class="pc ${pc>=70?"hi":pc>=50?"mid":"lo"}">${pc}%</span><small>${st.r} / ${st.n}</small></td><td><button class="linkbtn" data-open="${x.id}">Review</button></td></tr>`; };
-  const resume = (going.length || past.length) ? `<section class="panel sess" aria-labelledby="h-ses">
-      ${going.length?`<div class="ph-row"><h2 class="ph" id="h-ses">In progress</h2><span class="ph-note">${going.length} open</span></div><ul class="golist">${going.slice(0,2).map(goRow).join("")}</ul>${going.length>2?`<details class="pastd more"><summary><span class="ph-note">Show ${going.length-2} more</span></summary><ul class="golist">${going.slice(2).map(goRow).join("")}</ul></details>`:""}`:""}
-      ${past.length?`<details class="pastd" ${going.length?"":"open"}><summary><span class="ph">Past sessions</span><span class="ph-note">${past.length} finished</span></summary><table class="past"><tbody>${past.map(pastRow).join("")}</tbody></table></details>`:""}
-    </section>` : "";
+  /* Only the newest open session shows here, as one slim strip. Every session, open or finished, is on the Progress tab. */
+  const allLink = `<a class="hlink" href="${ROOT}progress/" target="_top">${going.length>1?`All ${going.length} open sessions`:past.length?"All sessions":"Your progress"}</a>`;
+  const resume = going.length ? `<section class="panel cont" aria-label="Open session"><ul class="golist">${goRow(going[0])}</ul>${allLink}</section>` : "";
   const custom = prefs.kind==="custom";
   const you = custom ? youPanel() : "";
   /* One row per practice test (or exam), with how much of it you have answered. */
@@ -929,6 +943,7 @@ function renderBuild(){
   $("#app").innerHTML = `<header class="bh">
       <h1>Question bank</h1>
       <p class="lede">${custom?"Tick weeks and sources, then start.":prefs.kind==="exam"?"The summative practice exam, run as one session.":"Each practice test runs whole, in its own order."}</p>
+      ${!going.length && past.length ? allLink : ""}
     </header>
     ${cueBanner()}
     ${resume}
@@ -1003,15 +1018,6 @@ function renderBuild(){
   sideUpdate(true);
 }
 /* ---------- your progress ---------- */
-/* Days you answered at least one question, from the saved tries in every set. */
-function studyDays(){
-  const days=new Set(), key=d=>{ const x=new Date(d); return isNaN(x)?"":x.getFullYear()+"-"+(x.getMonth()+1)+"-"+x.getDate(); };
-  let today=0; const tk=key(new Date());
-  D.sets.forEach(s=>{ const d=setData(s.slug); if(!d||!d.answers) return; Object.values(d.answers).forEach(r=>{ (r&&Array.isArray(r.tries)?r.tries:[]).forEach(t=>{ const k=key(t.at); if(!k) return; days.add(k); if(k===tk) today++; }); }); });
-  let run=0; const d=new Date(); if(!days.has(key(d))) d.setDate(d.getDate()-1);
-  while(days.has(key(d))){ run++; d.setDate(d.getDate()-1); }
-  return {run, today};
-}
 /* Weekly questions only (practice tests and the exam stay out), with each one's saved state. */
 function poolStats(){
   const weekly=Q.filter(q=>q.src!=="test"), by={};
@@ -1022,26 +1028,23 @@ function poolStats(){
   return {weekly, n:weekly.length, a, r, weak, bad:weekly.filter(q=>state(q)==="bad")};
 }
 function youPanel(){
-  const st=poolStats(), dd=studyDays(), pc=st.a?Math.round(100*st.r/st.a):0;
+  const st=poolStats();
   const fresh=pool().filter(q=>state(q)==="new").length;
-  /* Quick starts: each has its feature colour and icon, a name and one line on what it does.
-     Adaptive practice stays on show, locked, until the first miss, so a new visitor learns it exists. */
-  const qs=(k,f,title,sub,on,lock,b)=>on||lock?`<button class="qs ${on?"":"lock"}" ${on?`data-qs="${k}"`:"disabled"} data-f="${f}" ${b?`data-b="${b}" style="--fc:var(--b${b})"`:""} ${on?"":`title="${esc(lock)}"`}>${fico(f)}<span class="qx"><b>${title}</b><small>${on?sub:esc(lock)}</small></span></button>`:"";
-  const head = st.a
-    ? `<div class="yh"><b>Your progress</b><div class="ystats"><span><b>${st.a}</b> of ${st.n} answered</span><span><b>${pc}%</b> right</span>${dd.run>=2?`<span><b>${dd.run}</b> days in a row</span>`:""}${dd.today?`<span><b>${dd.today}</b> today</span>`:""}${st.bad.length?`<a class="wrongl" href="${ROOT}wrong-answers/" target="_top">See wrong answers</a>`:""}</div></div>`
-    : `<div class="yh"><b>Start anywhere</b><div class="ystats"><span>Answers save in this browser. The tools below fill in as you answer.</span></div></div>`;
+  /* Quick starts: one row of small buttons, each with its feature colour, icon and name. The line on what
+     each does shows on hover. Adaptive practice stays on show, locked, until the first miss, so a new visitor learns it exists. */
+  const qs=(k,f,title,sub,on,lock,b)=>on||lock?`<button class="qs ${on?"":"lock"}" ${on?`data-qs="${k}"`:"disabled"} data-f="${f}" ${b?`data-b="${b}" style="--fc:var(--b${b})"`:""} title="${esc(on?sub:lock)}">${fico(f)}<span class="qx"><b>${title}</b></span></button>`:"";
   const wk=st.weak, ad=adaptiveTopics().slice(0,3);
   const adSub = ad.length ? "Weakest: "+ad.map(t=>topicName(t.k)).join(", ") : "";
-  return `<section class="panel you" aria-label="Your progress">
-    <div class="ring" style="--p:${st.n?100*st.a/st.n:0}"><span><b>${pct(st.a,st.n)}</b><small>done</small></span></div>${head}
+  /* Streak, accuracy and the ring moved to the Progress tab. */
+  return `<section class="panel you slim" aria-label="Quick start">
+    <p class="qlbl">Quick start</p>
     <div class="quick" id="quick-starts">
-      ${qs("adapt","adapt",`Adaptive practice<em class="nb">New</em>`, `${AD_N} from your weakest topics. ${esc(adSub)}`, ad.length>0, `${AD_N} questions from your weakest topics. Unlocks after your first wrong answer.`)}
+      ${qs("adapt","adapt","Adaptive practice", `${AD_N} from your weakest topics. ${adSub}`, ad.length>0, `${AD_N} questions from your weakest topics. Unlocks after your first wrong answer.`)}
       ${qs("new","new", `${Math.min(10,fresh)||10} new questions`, fresh?`Unanswered, from ${prefs.weeks.length===Object.keys(D.weeks).length?"all weeks":weekLabel(prefs.weeks.slice().sort((x,y)=>x-y))}`:"None left in the weeks you picked", fresh>0)}
       ${qs("bad","wrong", `Redo mistakes${st.bad.length?` (${st.bad.length})`:""}`, st.bad.length?`Up to 20 you got wrong, any week`:"Nothing to redo yet", st.bad.length>0)}
-      ${qs("weak","weak", wk?`Weakest: Week ${wk.w}`:"Weakest week", wk?`${esc(D.weeks[wk.w]||"")}, ${Math.round(100*wk.pc)}% right so far`:"Shows up after 5 answers in a week", !!wk, "", wk?WEEK_BLOCK(wk.w):0)}
+      ${qs("weak","weak", wk?`Weakest: Week ${wk.w}`:"Weakest week", wk?`${D.weeks[wk.w]||""}, ${Math.round(100*wk.pc)}% right so far`:"Shows up after 5 answers in a week", !!wk, "", wk?WEEK_BLOCK(wk.w):0)}
     </div>
-    ${st.a?`<details class="accd" id="acc" ${accOpen?"open":""}><summary>${heatIco()}Heat map and accuracy by week, topic and objective</summary><div id="accbody"></div></details>`
-      :`<p class="accd lock" id="acc0">${heatIco()}<span><b>Heat map</b> colours every week and module by how often you get it right. It fills in as you answer.</span></p>`}
+    ${st.a?`<details class="accd" id="acc" ${accOpen?"open":""}><summary>${heatIco()}Heat map and accuracy</summary><div id="accbody"></div></details>`:""}
   </section>`;
 }
 /* Feature icons, the same drawings as on the home page. */

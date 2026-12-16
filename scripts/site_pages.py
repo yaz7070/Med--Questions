@@ -642,7 +642,7 @@ quick = "".join(feat_li(*f) for f in feats)
 home = fm("Nexus", 'description: "Practice questions, flowcharts and notes for Schulich Foundations of Medicine."\n') + f'''<section class="hero home" style="--bc:var(--pri)"><div>
 <p class="crumb">Schulich MD 2030 &middot; Foundations of Medicine</p>
 <h1 class="hero-title">Nexus</h1>
-<p class="hero-lede">{BANK_N} practice questions in one bank, {n_tests} practice tests{exam_bit}. Made with Claude for the class of 2030.</p>
+<p class="hero-lede">Brand new practice material, in one place. Built with Claude for the Class of 2030.</p>
 <p class="hero-actions"><a id="resume" class="btn pri" hidden></a><a id="start" class="btn pri" href="/question-bank/#quick">Start 20 questions</a><a class="btn" href="/question-bank/">Choose weeks</a></p>
 <p class="progress-line"><span class="pg-bar wide" aria-hidden="true"><i data-sum-bar="all"></i></span><span data-sum="all"></span><a class="see-prog" href="/progress/">See your progress</a></p>
 <p class="backup-line">Progress saves only in this browser. <a href="/question-bank/#backup">Back it up</a> so a cleared browser does not wipe it.</p>
