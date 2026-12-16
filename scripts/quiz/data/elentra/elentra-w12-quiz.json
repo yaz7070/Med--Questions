@@ -19,7 +19,49 @@
    "a": 2,
    "e": "Correct: C. The patient has enlarged lymph nodes on both sides of the diaphragm and a big spleen but no other organ involvement. That makes him stage 3. He has no B-symptoms; he has lost 5 pounds but this does not represent more than 10% of his baseline weight so would not be considered a B-symptom. He is therefore stage 3A.\nA: Stage 2 is one side of the diaphragm only, and he has no B symptoms. Right for: two or more node regions on one side, with B symptoms.\nB: B needs B symptoms, and 5 lb is under 10% of his weight. Right for: the same spread with fevers, night sweats or over 10% weight loss.\nD: Stage 4 needs diffuse extralymphatic organ or marrow involvement. Right for: marrow or diffuse organ involvement without B symptoms.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Ann Arbor stage says where the disease is. The letter after it says whether B symptoms are present.",
+      "Nodes above and below the diaphragm make stage III. The notes put splenic involvement inside stage III, so his big spleen does not push him to stage IV.",
+      "Stage IV needs diffuse involvement of an extralymphatic organ, such as the bone marrow."
+     ]
+    },
+    "flow": {
+     "h": "Staging him step by step",
+     "s": [
+      "Which side of the diaphragm? :: Neck, axilla and mediastinum above, abdomen below",
+      "Both sides :: Stage III",
+      "Diffuse organ or marrow disease? :: No, only the spleen, so not stage IV",
+      "B symptoms? :: 5 of 175 lb is about 3%, well under 10%",
+      "No fevers or sweats either :: Letter A, so stage 3A"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Ann Arbor staging",
+      "t": [
+       "|Stage|Where the disease is",
+       "|I|One node region, or one extralymphatic site (IE)",
+       "|II|Two or more node regions, or an extralymphatic site plus nodes, on the same side of the diaphragm",
+       "|III|Node regions on both sides of the diaphragm, with or without the spleen or one extralymphatic site",
+       "|IV|Diffuse involvement of one or more extralymphatic organs, including bone marrow",
+       "Add A if there are no B symptoms and B if there are."
+      ]
+     },
+     {
+      "h": "B symptoms",
+      "t": [
+       "Fever, night sweats and weight loss of more than 10% of body weight.",
+       "Count the weight loss as a percent of body weight, not in pounds."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Radiation toxicity",
@@ -33,7 +75,48 @@
    "a": 0,
    "e": "Correct: A. Radiation therapy is localized to the tissue of interest but side effects may occur if radiation affects normal tissue which leads to unwanted toxicity. Therefore, the approach to this question has to be to review the anatomy surrounding the radiation field. In this case, radiation of the mediastinum may lead to toxicity to breast tissue, pericardium and thyroid.\nB: True. Breast tissue sits in the mediastinal field and can develop secondary cancer. Right for: a true late effect of mediastinal radiation.\nC: True. Radiation pericarditis follows mediastinal radiation. Right for: a true effect of mediastinal radiation.\nD: True. Hypothyroidism is a late effect when the thyroid is in the field. Right for: a true late effect of mediastinal radiation.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Radiation only harms tissue inside the field. So the way in is the anatomy around the field.",
+      "A mediastinal field covers the pericardium, and its edges catch breast tissue and the thyroid.",
+      "The ovaries and testes are in the pelvis, far from this field. The notes list infertility when the testicles and ovaries are in the field, with sterility possible above 2 Gy to the ovaries."
+     ]
+    },
+    "flow": {
+     "h": "Map the field",
+     "s": [
+      "Mediastinum treated :: 30 Gy after chemo",
+      "Pericardium in the field :: radiation pericarditis",
+      "Breast tissue at the edge :: secondary breast cancer",
+      "Thyroid at the upper edge :: hypothyroidism",
+      "Pelvis far away :: no infertility from this field"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Radiation effects by timing",
+      "t": [
+       "|Timing|Effects",
+       "|Common|Fatigue, occipital hair loss, mild skin erythema, esophagitis, dry mouth, dry cough, nausea, diarrhea",
+       "|Subacute|Myelosuppression, pneumonitis at 6 to 12 weeks, pericarditis, L'Hermitte's sign, xerostomia",
+       "|Late|Hypothyroidism, herpes zoster, infertility, secondary cancers"
+      ]
+     },
+     {
+      "h": "Where infertility does come from",
+      "t": [
+       "Infertility after lymphoma treatment usually comes from the chemotherapy, mainly alkylating agents such as cyclophosphamide, not from mediastinal radiation.",
+       "That is why fertility preservation is discussed before treatment starts."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Chemotherapy",
@@ -47,7 +130,58 @@
    "a": 3,
    "e": "Correct: D. Alkylating agents prevent cell division primarily by cross-linking strands of DNA. Because of continued synthesis of other cell constituents, such as RNA and protein, growth is unbalanced, and the cell dies. Alkylating agents can work in any phase of the cell cycle\nA: True, but only part of the answer. Right for: how alkylating agents act on DNA.\nB: True, but only part of the answer. Alkylators can work in any phase. Right for: how alkylating agents affect the cell cycle.\nC: True, but only part of the answer. Right for: the use of alkylators in blood cancers.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Alkylating agents attach alkyl groups to DNA. The notes say they crosslink guanine, so the strands cannot separate to divide or enter S phase.",
+      "The cell arrests and dies by apoptosis.",
+      "They damage DNA directly, so they are not tied to one phase. Elentra's rationale says they work in any phase, which includes G1.",
+      "Cyclophosphamide is the C in CHOP-R, so they are used in blood cancers."
+     ]
+    },
+    "flow": {
+     "h": "From drug to cell death",
+     "s": [
+      "Alkylating agent :: cyclophosphamide, chlorambucil, cisplatin, carboplatin",
+      "Alkyl groups bind DNA :: guanine crosslinks",
+      "Strands cannot separate :: no division, no S phase",
+      "Cell cycle arrest",
+      "Apoptosis"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Chemo classes in the notes",
+      "t": [
+       "|Class|Examples|How it works",
+       "|Alkylating agents|Cyclophosphamide, chlorambucil, cisplatin, carboplatin|Crosslink guanine so DNA cannot divide",
+       "|Anti-metabolites|Methotrexate, 5-fluorouracil, 6-mercaptopurine, 6-thioguanine|Interfere with nucleic acid metabolism",
+       "|Anti-tumour antibiotics|Doxorubicin, daunorubicin, bleomycin|Inhibit topoisomerase II, intercalate DNA, make ROS",
+       "|Topoisomerase inhibitors|Etoposide, anthracyclines|Stop DNA uncoiling, so no replication",
+       "|Anti-microtubule agents|Vincristine, paclitaxel, docetaxel|Disrupt M phase"
+      ]
+     },
+     {
+      "h": "Toxicity shared by classic chemo",
+      "t": [
+       "- Myelosuppression, with a higher risk of infection",
+       "- Alopecia",
+       "- Mucositis"
+      ]
+     },
+     {
+      "h": "A cyclophosphamide side effect to know",
+      "t": [
+       "Cyclophosphamide can cause hemorrhagic cystitis. Fluids and mesna help prevent it."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Oncologic emergencies",
@@ -61,7 +195,60 @@
    "a": 2,
    "e": "Correct: C. The case describes development of SVC syndrome: The superior vena cava is formed by the junction of the left and right innominate (brachiocephalic) veins and is tasked with returning blood from the head, neck, upper extremities and torso back to the heart. In SVC syndrome, the SVC is blocked. In this case, likely from a mediastinal mass as per the CXR. The resulting venous congestion produces a clinical scenario relating to increased upper body venous pressures. The most common signs and symptoms include face or neck swelling, upper extremity swelling, dyspnea, cough, and dilated chest vein collaterals.\nA: Tumour lysis follows cell breakdown, often after chemotherapy, and does not cause face and arm swelling. Right for: high potassium, phosphate and urate with renal failure.\nB: Hypercalcemia causes thirst, vomiting and confusion, not upper body swelling. Right for: myeloma with bone damage.\nD: Leukostasis follows a very high blast count. Right for: AML or ALL with high blasts, dyspnea and confusion.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The SVC drains the head, neck, arms and upper chest back to the heart.",
+      "A large mediastinal mass can press on it, and blood backs up in the veins above the block.",
+      "Venous pressure in the upper body rises. That gives face, neck and arm swelling, dyspnea, cough and dilated collateral veins on the chest."
+     ]
+    },
+    "flow": {
+     "h": "How the mass causes her swelling",
+     "s": [
+      "Mediastinal mass :: widened mediastinum on CXR",
+      "Mass presses on the SVC :: blood from the head and arms cannot drain",
+      "Upper body venous pressure rises",
+      "Fluid leaks into the tissues :: face and arm swelling",
+      "Collateral veins open :: dilated veins on the chest"
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Who gets a mediastinal mass like hers",
+      "t": [
+       "An anterior mass in a young adult with night sweats and cough fits lymphoma, one of the 5Ts.",
+       "Speed of onset helps. Days suggests lymphoblastic lymphoma or a non-seminomatous germ cell tumour. Months suggests HL, NHL or seminoma. Years suggests thymoma or teratoma."
+      ]
+     },
+     {
+      "h": "Other mass effects to look for",
+      "t": [
+       "- Stridor, hoarseness, dysphagia, hemoptysis",
+       "- Pemberton sign",
+       "- Horner syndrome from the sympathetic chain",
+       "- Hypotension from compression of the heart"
+      ]
+     },
+     {
+      "h": "Pemberton sign",
+      "t": [
+       "Raising both arms above the head for about a minute causes facial congestion when the thoracic inlet is narrowed."
+      ],
+      "out": 1
+     },
+     {
+      "h": "Treatment",
+      "t": [
+       "The notes list radiation for vascular compression, including SVC syndrome, as a palliative use. Biopsy first where it is safe, since treatment depends on the cause."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Tumor lysis syndrome",
@@ -75,7 +262,83 @@
    "a": 2,
    "e": "Correct: C. DLBCL is potentially curable in ~2/3 of patients with chemoimmunotherapy. Radiation in DLBCL is often reserved in limited stage disease but often in combination with chemoimmunotherapy – rarely alone. DLBCL is an aggressive lymphoma with rapid cell growth. With therapy, due to her heavy burden of disease as well as the high efficacy of chemoimmunotherapy, tumor lysis syndrome may develop from rapid breakdown of the cancer cells with their contents released into the blood.\nA: DLBCL is curable in about two thirds of patients (Elentra's rationale). Right for: indolent lymphomas such as follicular lymphoma.\nB: Radiation alone is rare in DLBCL, and she has advanced disease. Right for: limited stage lymphoma, where radiation can cure.\nD: DLBCL is aggressive and fast growing, so treatment is not deferred. Right for: indolent follicular lymphoma or low-risk CLL.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "DLBCL is an aggressive lymphoma. Its cells divide fast, which makes them very sensitive to chemotherapy.",
+      "She has a heavy burden of disease: an 8 x 12 cm abdominal mass, nodes on both sides of the diaphragm, a high LDH and a uric acid that is already high.",
+      "When chemo-immunotherapy kills that many cells at once, their contents spill into the blood. That is tumour lysis syndrome. The notes list its labs as high urate, potassium, phosphate and creatinine with low calcium, leading to renal failure, arrhythmias, seizures and metabolic acidosis."
+     ]
+    },
+    "flow": {
+     "h": "Why each lab moves",
+     "s": [
+      "CHOP-R kills many cells at once :: cells burst",
+      "Potassium spills out :: hyperkalemia, arrhythmias",
+      "Phosphate spills out :: phosphate binds calcium, so calcium falls and seizures can follow",
+      "DNA is broken down :: purines become uric acid",
+      "Urate and calcium phosphate crystals block kidney tubules :: creatinine rises, acute renal failure"
+     ],
+     "out": 1
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "CHOP-R, not ABVD",
+      "t": [
+       "ABVD (adriamycin, bleomycin, vinblastine, dacarbazine) is the Hodgkin lymphoma regimen.",
+       "DLBCL is treated with CHOP-R, chemo-immunotherapy repeated every 21 days.",
+       "|Drug|Given|Class",
+       "|Cyclophosphamide|IV, day 1|Alkylating agent",
+       "|Hydroxyadriamycin (doxorubicin)|IV, day 1|Anti-tumour antibiotic",
+       "|Oncovin (vincristine)|IV, day 1|Anti-microtubule agent",
+       "|Prednisone|Oral, days 1 to 5|Glucocorticoid",
+       "|Rituximab|IV, day 1|Anti-CD20 antibody",
+       "Stage I to II gets 3 cycles. Stage III to IV gets 6 cycles."
+      ]
+     },
+     {
+      "h": "Preventing TLS",
+      "t": [
+       "- Hydration",
+       "- Allopurinol to lower uric acid",
+       "- Rasburicase to clear uric acid from the blood",
+       "- Monitor labs often",
+       "- Dialysis if the kidneys fail"
+      ]
+     },
+     {
+      "h": "Allopurinol or rasburicase",
+      "t": [
+       "Allopurinol blocks xanthine oxidase, so less new uric acid is made. It does not remove uric acid that is already there.",
+       "Rasburicase is an enzyme that breaks existing uric acid down to allantoin, which the kidneys clear easily. It works within hours, so it suits a patient whose uric acid is already high.",
+       "Rasburicase is avoided in G6PD deficiency because it can cause hemolysis."
+      ],
+      "out": 1
+     },
+     {
+      "h": "Prognosis in DLBCL",
+      "t": [
+       "Risk is scored with the International Prognostic Index (IPI).",
+       "Germinal centre B-cell (GCB) type does better than activated B-cell (ABC) type.",
+       "Elentra's rationale says about two thirds of patients are cured with chemo-immunotherapy."
+      ]
+     },
+     {
+      "h": "TLS versus leukostasis",
+      "t": [
+       "|Feature|TLS|Leukostasis",
+       "|Cause|Tumour cells die and release their contents|Big, sticky blasts get stuck in small vessels",
+       "|Setting|Spontaneous or after treatment|AML, ALL with a high blast count",
+       "|Workup|Urate, potassium, phosphate, creatinine, calcium|CXR, ECG, cardiac enzymes",
+       "|Treatment|Hydration, allopurinol, rasburicase, dialysis|IV fluids, leukapheresis, cytoreduction"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Lymphoma workup",
@@ -89,7 +352,47 @@
    "a": 1,
    "e": "Correct: B. PET CT staging has been shown to be both diagnostic and prognosticating in the management of lymphoma. Also, PET guided biopsy has been shown to improve on the diagnostic accuracies in some lymphomas such as transformed lymphoma.\nA: A bone scan is not routine. Right for: suspected lymphoma bone involvement.\nC: Allergy testing has no role. Right for: no lymphoma workup.\nD: A mammogram does not stage lymphoma. Right for: breast cancer screening or a breast mass.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "PET measures how much glucose tissue takes up and uses. Lymphoma tissue uses a lot, so involved nodes light up.",
+      "Pairing PET with CT shows exactly where the active disease is, which stages the lymphoma.",
+      "Elentra's rationale adds that PET-CT also predicts outcome and can guide where to biopsy."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Lymphadenopathy workup in the notes",
+      "t": [
+       "- Bloodwork: CBC and differential, LDH, calcium, albumin, liver and kidney function, HBV, HCV, HIV",
+       "- Biopsy: histology, flow cytometry, gram stain, AFB, cultures",
+       "- Imaging: ultrasound, CT, CXR, PET",
+       "- Extra tests: cardiac wall motion before chemo, lumbar puncture for lymphoma in CSF, bone scan for bone involvement"
+      ]
+     },
+     {
+      "h": "Choosing a biopsy",
+      "t": [
+       "|Method|Strength|Limit",
+       "|FNA|Quick, cheap, least invasive, no surgeon or OR|No architecture, so lymphoma cannot be sub-classified. False negatives",
+       "|Core biopsy|Widely used, done by radiologists. Best with 16 to 18 gauge needles plus flow|Only the tissue sampled. May be too little for cytogenetics",
+       "|Excisional|Always representative, no false negatives, shows architecture|Needs a surgeon, often an OR. Costly. Not for very sick patients",
+       "A node must be over 1 cm to be tested clinically."
+      ]
+     },
+     {
+      "h": "Why the heart is checked first",
+      "t": [
+       "Doxorubicin, the H in CHOP-R and the A in ABVD, can damage heart muscle. A baseline echo or MUGA scan checks function before it starts."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Plasma cell disorders",
@@ -104,7 +407,60 @@
    "a": 0,
    "e": "Correct: A. This patient has no CRAB features (hypercalcemia, renal impairment, anemia or bony lytic lesions. Bone marrow biopsy plasma cell content was 10-60% and free light chain ratio is low in keeping with smoldering myeloma.\nB: A solitary plasmacytoma is a single tumour without 25% marrow plasma cells. Right for: one solid plasma cell tumour.\nC: Overt myeloma needs CRAB features, and he has none. Right for: myeloma with hypercalcemia, renal failure, anemia or lytic lesions.\nD: MGUS has under 10% marrow plasma cells, and he has 25%. Right for: a small M-protein with under 10% plasma cells.\nE: Plasma cell leukemia shows plasma cells in the blood (20%). Right for: a medical emergency with circulating plasma cells.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Plasma cell disorders form a spectrum. Two questions sort them: how much of the marrow is plasma cells, and is there organ damage (CRAB)?",
+      "He has 25% clonal plasma cells. That is 10% or more, so he is past MGUS.",
+      "His calcium, kidneys and hemoglobin are normal and imaging shows no lytic lesions. With no CRAB, it is not overt myeloma.",
+      "10% or more plasma cells without CRAB is smoldering myeloma."
+     ]
+    },
+    "flow": {
+     "h": "Sorting a monoclonal protein",
+     "s": [
+      "M protein found :: IgA kappa, 31 g/L",
+      "Marrow plasma cells? :: 25%, so not MGUS",
+      "CRAB features? :: none, so not overt myeloma",
+      "Plasma cells in the blood? :: no, so not plasma cell leukemia",
+      "Smoldering myeloma :: follow up every 3 to 6 months"
+     ]
+    },
+    "near": [
+     2,
+     3
+    ],
+    "more": [
+     {
+      "h": "The plasma cell spectrum",
+      "t": [
+       "|Stage|Marrow plasma cells|CRAB|Plan and risk",
+       "|MGUS|Under 10%|No|Monitor 1 to 2 times a year. 0.5 to 2% risk of myeloma",
+       "|Smoldering myeloma|10% or more|No|Follow up every 3 to 6 months. 5 to 25% risk of myeloma",
+       "|Overt myeloma|10% or more|Yes|Therapy",
+       "|Plasma cell leukemia|Plasma cells in blood (20%)|Yes|High dose combination chemo. A medical emergency"
+      ]
+     },
+     {
+      "h": "CRAB cutoffs",
+      "t": [
+       "- Calcium over 2.52 mmol/L",
+       "- Renal: creatinine over 175 µmol/L or CrCl under 40 mL/min",
+       "- Anemia: Hb under 100, or 20 g below baseline",
+       "- Bone: lytic lesions or fractures on X-ray, CT, PET-CT or MRI. Skeletal survey is the standard of care"
+      ]
+     },
+     {
+      "h": "Why his light chain ratio matters",
+      "t": [
+       "Current myeloma criteria (IMWG) also treat some markers as myeloma even without CRAB: 60% or more marrow plasma cells, a free light chain ratio of 100 or more, or more than one focal lesion on MRI.",
+       "His ratio of 67 and 25% plasma cells fall below those cutoffs, so he stays smoldering."
+      ],
+      "out": 1
+     }
+    ]
+   }
   }
  ],
  "objectives": {}
