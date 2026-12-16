@@ -19,7 +19,17 @@
    "a": 2,
    "e": "Correct: C. Answer is 50% (C) as it is an autosomal dominant condition\nA: 1% does not match any Mendelian pattern. Right for: no case.\nB: 25% fits two carrier parents in recessive disease. Right for: a recessive disorder such as cystic fibrosis.\nD: 75% is the chance of an affected-type child when two dominant carriers have a child. Right for: two parents who both carry a dominant allele.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Autosomal dominant means each child of an affected parent has a 50% chance."
+     ]
+    },
+    "near": [
+     1
+    ]
+   }
   },
   {
    "c": "Chromosome disorders",
@@ -33,7 +43,30 @@
    "a": 1,
    "e": "Correct: B. Klinefelter syndrome is 47,XXY: tall stature, gynecomastia, small testes, learning disability and infertility (Nicole's Notes, Chromosome Disorders). 45,X is Turner syndrome. Trisomy 13 is Patau and trisomy 18 is Edwards.\nA: 45,X is Turner syndrome. Right for: Turner syndrome.\nC: Trisomy 13 is Patau syndrome. Right for: Patau syndrome.\nD: Trisomy 18 is Edwards syndrome. Right for: Edwards syndrome.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Klinefelter syndrome is 47,XXY."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Chromosome disorders",
+      "t": [
+       "|Syndrome|Karyotype|Clues",
+       "|Turner|45,X|Short, amenorrhea, webbed neck, coarctation, normal intelligence",
+       "|Klinefelter|47,XXY|Tall, small testes, gynecomastia, infertility",
+       "|Patau|Trisomy 13|Midline defects, cleft palate, polydactyly",
+       "|Edward|Trisomy 18|Overlapping fingers, rocker bottom feet, heart defects",
+       "|DiGeorge|22q11.2 deletion|Cleft palate, heart defect, low calcium, immunodeficiency"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Autosomal recessive",
@@ -47,7 +80,14 @@
    "a": 0,
    "e": "Correct: A. Cystic fibrosis is autosomal recessive, caused by CFTR mutations such as ΔF508 (Nicole's Notes, Medical Conditions and Disorders). Patau, Turner and Down syndromes are chromosome number disorders, not single-gene recessive conditions.\nB: Patau syndrome is trisomy 13, a chromosome number disorder. Right for: a trisomy.\nC: Turner syndrome is 45,X, a chromosome number disorder. Right for: a sex chromosome aneuploidy.\nD: Down syndrome is trisomy 21, a chromosome number disorder. Right for: a trisomy.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Cystic fibrosis is autosomal recessive. The others are chromosome number disorders."
+     ]
+    }
+   }
   },
   {
    "c": "X-linked inheritance",
@@ -61,7 +101,28 @@
    "a": 0,
    "e": "Correct: A. Duchenne muscular dystrophy is X-linked (Nicole's Notes, Dystrophy (DMD)). A carrier mother passes the affected X to half her children.\nB: Autosomal dominant shows every generation and male-to-male spread. Right for: Huntington disease or ADPKD.\nC: Mitochondrial disease passes from the mother to all her children. Right for: a maternally inherited mtDNA disease.\nD: Autosomal recessive affects siblings of two carriers. Right for: cystic fibrosis.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Duchenne is X-linked."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "X-linked clues",
+      "t": [
+       "- Males are affected almost only.",
+       "- Carrier females pass it to sons.",
+       "- No male-to-male transmission.",
+       "- Carrier females can be mildly affected from skewed X inactivation."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "X-linked inheritance",
@@ -75,7 +136,28 @@
    "a": 3,
    "e": "Correct: D. A carrier mother has one affected X. Each child has a 50% chance of inheriting it. Sons who inherit it are affected and daughters who inherit it are carriers, so not all sons are affected and not all daughters are carriers.\nA: Daughters get a normal X from the father, so they are not affected. Right for: no case.\nB: Only half of her daughters are carriers. Right for: an affected father, whose daughters all carry it.\nC: Only half of her sons are affected. Right for: no case.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Each child has a 50% chance of getting her mutant X."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "A carrier mother's children",
+      "t": [
+       "|Child|If they get her affected X",
+       "|Son|Affected",
+       "|Daughter|Carrier",
+       "Each child has a 50% chance."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Developmental delay",
@@ -89,7 +171,26 @@
    "a": 2,
    "e": "Correct: C. Prematurity, particularly when associated with very low birth weight, is a well-established biological risk factor for developmental delay. Preterm infants are at increased risk for brain injury, chronic lung disease, metabolic disturbances, and neurodevelopmental impairment due to interrupted brain maturation and exposure to neonatal complications.\nA: Limited access to education is a social risk factor, not biological. Right for: a social risk factor.\nB: Poor attachment is a psychological risk factor. Right for: a psychological risk factor.\nD: Family instability is a social risk factor. Right for: a social risk factor.\nOption C is correct because it directly represents a biological risk factor affecting neurological development, as emphasized in the image (e.g., prematurity, birth complications).\nOption A (limited access to education) is a social risk factor, which may influence development but is not biological.\nOption B (poor parent–child attachment) is categorized as a psychological risk factor.\nOption D (family instability/caregiver stress) is a social risk factor that can contribute to delay but does not directly impair neurodevelopment in the same mechanistic way as prematurity.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Prematurity with very low birth weight is a biological risk for delay."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Global developmental delay",
+      "t": [
+       "Failure to meet milestones in 2 or more areas at 5 years or younger.",
+       "Prematurity with very low birth weight is a known biological risk."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Early intervention",
@@ -104,7 +205,23 @@
    "a": 4,
    "e": "Correct: E. Early intervention for developmental delay is most effective when it is early, multidisciplinary, family-centred, and embedded in a child’s natural environments.\nA: True, but only part of the answer. Right for: therapist-led early intervention.\nB: True, but only part of the answer. Right for: early learning settings.\nC: True, but only part of the answer. Right for: community play programs.\nD: True, but only part of the answer. Right for: caregiver coaching.\nTherapist-led services (OT, PT, SLP) address specific delays in motor, language, feeding, sensory processing, and functional skills.\nDaycare and early learning settings provide rich opportunities for peer interaction, language exposure, and adaptive skill development.\nCommunity-based programs such as drop‑in play centres and library programs reduce isolation and foster social play in developmentally supportive environments.\nParent and caregiver coaching equips families to reinforce developmental skills consistently during everyday activities, which is a core principle of effective early intervention.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Early intervention includes all of these: services, group settings, play and parent coaching."
+     ]
+    },
+    "more": [
+     {
+      "h": "Early intervention",
+      "t": [
+       "Works best when started as early as possible, while the brain is most plastic.",
+       "Includes therapists, family training and counselling, and help navigating services."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Infant nutrition",
@@ -118,7 +235,26 @@
    "a": 1,
    "e": "Correct: B. Current recommendations support exclusive breastfeeding for the first 6 months, with continued breastfeeding alongside complementary foods up to 2 years. However, it’s important to emphasize that “fed is best.” Breastfeeding should be a positive experience for both the infant and the parent—it should not cause significant stress, physical strain, or negatively impact a parent’s mental well-being. When breastfeeding becomes challenging, it can affect milk production and make feeding more difficult for the infant.\nA: Solids start at about 6 months, not 3. Right for: no case.\nC: Switching to formula is not the recommendation when breastfeeding goes well. Right for: a parent who cannot or chooses not to breastfeed.\nD: Solids start at about 6 months, not 4. Right for: no case.\nAs clinicians, we should take an open, supportive approach and give parents permission to consider mixed feeding or formula when needed. Many parents may feel guilt or a sense of failure if they are unable to breastfeed, and they often need reassurance from their healthcare provider that choosing an alternative is still providing excellent care for their child.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Exclusive breastfeeding is recommended for 6 months."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Infant feeding",
+      "t": [
+       "Exclusive breastfeeding to 6 months, continuing up to 2 years.",
+       "Add 400 IU of vitamin D daily and iron-rich foods after 6 months."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Breastfeeding",
@@ -132,7 +268,24 @@
    "a": 2,
    "e": "Correct: C. Skin-to-skin contact at birth and early initiation of breastfeeding significantly increase breastfeeding success and duration.\nA: Delaying the first feed lowers success. Right for: no case.\nB: Early pacifier use can interfere with breastfeeding. Right for: no case.\nD: Formula right away is not needed in a healthy newborn. Right for: a newborn with a medical reason to supplement.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Skin-to-skin contact and early feeding help breastfeeding start well."
+     ]
+    },
+    "more": [
+     {
+      "h": "Starting breastfeeding well",
+      "t": [
+       "Skin-to-skin contact and early feeding raise success and duration.",
+       "Delayed feeding, early pacifiers and routine formula work against it."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Vitamin D",
@@ -146,7 +299,26 @@
    "a": 1,
    "e": "Correct: B. Breast milk is low in vitamin D, so all breastfed infants require supplementation to prevent rickets.\nA: Iron is not routinely needed for a healthy term baby at 3 months. Right for: a preterm or low birth weight infant.\nC: Multivitamins are not routinely needed. Right for: no case.\nD: Breast milk is low in vitamin D, so supplements are needed. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Breastfed babies need 400 IU of vitamin D daily."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Infant feeding",
+      "t": [
+       "Exclusive breastfeeding to 6 months, continuing up to 2 years.",
+       "Add 400 IU of vitamin D daily and iron-rich foods after 6 months."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Growth faltering",
@@ -160,7 +332,34 @@
    "a": 1,
    "e": "Correct: B. Growth faltering is a new term replacing the old term “failure to thrive” describing a child’s drop in weight percentiles.\nA: Stunting is low height for age, and his height is preserved. Right for: a child with low length for age.\nC: Marasmus is severe calorie deficiency with wasting. Right for: severe wasting with no edema.\nD: Kwashiorkor is protein deficiency with edema. Right for: a child with edema after weaning.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Weight dropped while height held, which is growth faltering."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Growth faltering",
+      "t": [
+       "Weight under the 3rd percentile and family norm, or crossing 2 major percentile lines.",
+       "Use WHO growth charts and correct for prematurity until 24 months."
+      ]
+     },
+     {
+      "h": "Marasmus or kwashiorkor",
+      "t": [
+       "|Condition|Cause|Look",
+       "|Marasmus|Too few calories|Skin and bones",
+       "|Kwashiorkor|Too little protein|Swelling from low plasma protein"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Malnutrition",
@@ -174,7 +373,27 @@
    "a": 1,
    "e": "Correct: B. Kwashiorkor results from protein deficiency and presents with edema due to low plasma proteins, often after weaning.\nA: Marasmus is calorie deficiency with wasting and no edema. Right for: severe wasting with no edema.\nC: Iron deficiency causes pallor and fatigue, not edema. Right for: a pale toddler drinking lots of cow's milk.\nD: Vitamin D deficiency causes rickets. Right for: bowed legs and wide wrists.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Swelling from a low-protein diet after weaning is kwashiorkor."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Marasmus or kwashiorkor",
+      "t": [
+       "|Condition|Cause|Look",
+       "|Marasmus|Too few calories|Skin and bones",
+       "|Kwashiorkor|Too little protein|Swelling from low plasma protein"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Iron deficiency",
@@ -188,7 +407,23 @@
    "a": 1,
    "e": "Correct: B. Iron deficiency leads to microcytic anemia, especially after 6 months when iron stores are depleted.\nA: B12 deficiency causes a macrocytic anemia. Right for: a macrocytic anemia in an infant of a B12-deficient vegan mother.\nC: Folate deficiency causes a macrocytic anemia. Right for: a macrocytic anemia with low folate.\nD: Vitamin C deficiency causes scurvy. Right for: bleeding gums and easy bruising.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "With no iron-rich foods after 6 months, iron deficiency gives a microcytic anemia."
+     ]
+    },
+    "more": [
+     {
+      "h": "Iron after 6 months",
+      "t": [
+       "Iron stores run low after 6 months, so iron-rich foods start then.",
+       "Iron deficiency gives a microcytic anemia."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Vitamin D",
@@ -202,7 +437,30 @@
    "a": 2,
    "e": "Correct: C. Vitamin D deficiency causes rickets, especially in breastfed infants in northern climates.\nA: Iron deficiency causes anemia. Right for: pallor and fatigue after 6 months.\nB: Vitamin A deficiency causes night blindness. Right for: night blindness and dry skin.\nD: Zinc deficiency is not linked to bowed legs. Right for: no case in the notes.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Bowed legs in an unsupplemented breastfed baby point to vitamin D deficiency."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Vitamin deficiencies",
+      "t": [
+       "|Vitamin|Deficiency",
+       "|A|Night blindness",
+       "|B12|Pernicious anemia, large RBCs",
+       "|C|Scurvy",
+       "|D|Rickets in children",
+       "|K1|Bleeding"
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {}
