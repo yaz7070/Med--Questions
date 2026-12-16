@@ -18,7 +18,7 @@
     "The wife’s mother is a carrier of a balanced translocation."
    ],
    "a": 2,
-   "e": "Correct: C. History of consanguinity in the couple ( not their parents) would be an indication to refer.",
+   "e": "Correct: C. History of consanguinity in the couple ( not their parents) would be an indication to refer.\nA: True. A Robertsonian translocation carrier should be referred. Right for: a referral indication.\nB: True. A balanced translocation carrier should be referred. Right for: a referral indication.\nD: True. Three or more miscarriages is a referral trigger. Right for: a referral indication.\nE: True. A parent who carries a balanced translocation means the wife may carry it too. Right for: a referral indication.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -33,7 +33,7 @@
     "Gerry is her nephew (her brother’s son)"
    ],
    "a": 1,
-   "e": "Correct: B. We would expect her to inherit the X chromosome from her mother who might be a carrier for that X linked condition",
+   "e": "Correct: B. We would expect her to inherit the X chromosome from her mother who might be a carrier for that X linked condition\nA: Her paternal aunt's son is linked through her father, who would be affected if he carried it. Right for: no direct risk.\nC: Her father's brother is linked through her father, who passes her a normal X. Right for: no direct risk.\nD: Her husband's sister's son is not her relative, and the father passes no X to a son. Right for: no direct risk to the baby.\nE: Her brother's son got his X from his own mother, not her family. Right for: no direct risk.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -47,7 +47,7 @@
     "MIcroduplications"
    ],
    "a": 0,
-   "e": "Correct: A. Balanced chromosomal rearrangements are missed on microarray.",
+   "e": "Correct: A. Balanced chromosomal rearrangements are missed on microarray.\nB: Microarray detects imbalanced rearrangements well. Right for: a test both methods can detect.\nC: Microdeletions are too small for a karyotype but show on microarray. Right for: a reason to order microarray.\nD: Microduplications are too small for a karyotype but show on microarray. Right for: a reason to order microarray.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -62,7 +62,7 @@
     "The provincial newborn screening test is designed to detect disorders which are particularly prevalent in Ontario"
    ],
    "a": 0,
-   "e": "Correct: A. Screening tests are not diagnostic. We need to assess.",
+   "e": "Correct: A. Screening tests are not diagnostic. We need to assess.\nB: Screening is not diagnostic, so a positive result needs follow-up whatever the disease rarity. Right for: no case.\nC: One mutation may be paired with another undetected one, and the baby still needs assessment. Right for: no case.\nD: A screen is not a diagnosis. Right for: a baby with a confirmed diagnosis.\nE: The panel targets serious, treatable disorders, not local prevalence. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -77,7 +77,7 @@
     "A 500kb duplication in the DMD gene"
    ],
    "a": 2,
-   "e": "Correct: C. A microarray will not detect a balanced translocation",
+   "e": "Correct: C. A microarray will not detect a balanced translocation\nA: True. Microarray detects Turner syndrome, a whole missing X. Right for: something microarray detects.\nB: True. Microarray detects a 15q11.2 deletion. Right for: something microarray detects.\nD: True. Microarray can detect mosaic trisomy 21. Right for: something microarray detects.\nE: True. A 500 kb duplication is within microarray range. Right for: something microarray detects.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -91,7 +91,7 @@
     "Arrange for a hearing test now"
    ],
    "a": 3,
-   "e": "Correct: D. Hearing should be assessed whenever there is concern—whether due to developmental delays or parental observations. Early identification is crucial, as timely intervention (such as cochlear implantation, when appropriate) can significantly improve speech and language development. The earlier hearing loss is addressed, the greater the potential for optimal outcomes due to the brain’s heightened receptivity to auditory input during early childhood.",
+   "e": "Correct: D. Hearing should be assessed whenever there is concern—whether due to developmental delays or parental observations. Early identification is crucial, as timely intervention (such as cochlear implantation, when appropriate) can significantly improve speech and language development. The earlier hearing loss is addressed, the greater the potential for optimal outcomes due to the brain’s heightened receptivity to auditory input during early childhood.\nA: Passing the newborn screen does not rule out later or missed hearing loss. Right for: no case.\nB: Waiting delays intervention while the brain is most receptive. Right for: no case.\nC: A normal ear exam does not rule out hearing loss. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -105,7 +105,7 @@
     "the child has temper tantrums"
    ],
    "a": 2,
-   "e": "Correct: C. you should be concerned about a child wtih minimal eye contact at 18 months as that can be a sign of ASD",
+   "e": "Correct: C. you should be concerned about a child wtih minimal eye contact at 18 months as that can be a sign of ASD\nA: 16 words is within the 6 to 20 words expected at 18 months. Right for: no case, this is normal.\nB: Running is a 24-month milestone. Right for: a 2-year-old who cannot run.\nD: Tantrums are normal from 18 to 36 months. Right for: no case, this is normal.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -119,7 +119,7 @@
     "a rooting reflex to develop at 48 hours of age"
    ],
    "a": 0,
-   "e": "Correct: A. Symmetry is an important physical finding in infants. Asymmetry warrants a careful examination to determine the cause",
+   "e": "Correct: A. Symmetry is an important physical finding in infants. Asymmetry warrants a careful examination to determine the cause\nB: Newborns breathe through the nose. Right for: no case.\nC: Acrocyanosis of the hands and feet is common in healthy newborns. Right for: no case.\nD: The rooting reflex is present at birth. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -134,7 +134,7 @@
     "support is needed to help with infant attachment behaviors"
    ],
    "a": 1,
-   "e": "Correct: B. Infants regain their birth weight by 10 days of age",
+   "e": "Correct: B. Infants regain their birth weight by 10 days of age\nA: Losing up to 10% in the first week is normal, so formula is not needed. Right for: weight loss well over 10% or poor feeding.\nC: Feeding is going well enough. Right for: a mother with latch or supply problems.\nD: Nothing points to a gap in her diet. Right for: no case.\nE: Nothing points to an attachment problem. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -149,7 +149,7 @@
     "Hypothyroidism"
    ],
    "a": 0,
-   "e": "Correct: A. When growth rate decreases and weight plotted on the correct growth chart crosses two major percentile lines we describe this as failure to thrive for which there is a large differential diagnosis.",
+   "e": "Correct: A. When growth rate decreases and weight plotted on the correct growth chart crosses two major percentile lines we describe this as failure to thrive for which there is a large differential diagnosis.\nB: Short stature tracks a low percentile steadily. His length is still at the 25th percentile. Right for: a child who grows along a low line.\nC: His weight fell, so obesity does not fit. Right for: weight above the 95th percentile.\nD: His weight fell, so overfeeding does not fit. Right for: rapid weight gain across percentiles.\nE: Hypothyroidism is one cause to consider, but the finding itself is growth faltering. Right for: a cause on the differential.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -164,7 +164,7 @@
     "Play cooperatively with another child"
    ],
    "a": 3,
-   "e": "Correct: D. Jumping on 2 feet is a 2 year motor milestone",
+   "e": "Correct: D. Jumping on 2 feet is a 2 year motor milestone\nA: Hopping on one foot is a 5-year milestone. Right for: a 5-year-old.\nB: Riding a tricycle comes around 3 years (outside the notes). Right for: a 3-year-old.\nC: Using pronouns is a 3-year milestone. Right for: a 3-year-old.\nE: Cooperative play is a 4-year milestone. Right for: a 4-year-old.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -179,7 +179,7 @@
     "not appropriate to assess as he has only been in Canada 6 months"
    ],
    "a": 2,
-   "e": "Correct: C. Language should be assessed in the language that the child knows best. The description is typical of 15 months",
+   "e": "Correct: C. Language should be assessed in the language that the child knows best. The description is typical of 15 months\nA: A 6-month-old babbles and has no words. Right for: babbling with no words.\nB: A 9-month-old has no words with meaning. Right for: babbling and responding to name.\nD: A 2-year-old has 50+ words and puts 2 words together. Right for: two-word phrases.\nE: Language should be assessed in the language the child knows best. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -194,7 +194,7 @@
     "breastmilk and rice cereal"
    ],
    "a": 0,
-   "e": "Correct: A. Breast is best for the first 6 months",
+   "e": "Correct: A. Breast is best for the first 6 months\nB: Cow's milk is not given in the first year. Right for: a child over 9 to 12 months.\nC: Formula is not needed when breastfeeding goes well. Right for: a mother who cannot fully breastfeed.\nD: Formula is the substitute when breast milk is not possible. Right for: a mother who cannot breastfeed.\nE: Solids start after 6 months. Right for: an infant over 6 months.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -208,7 +208,7 @@
     "Mitochondrial"
    ],
    "a": 2,
-   "e": "Correct: C. Answer is c- DMD is a classic example of X linked Inheritance.",
+   "e": "Correct: C. Answer is c- DMD is a classic example of X linked Inheritance.\nA: Autosomal dominant shows every generation and male-to-male spread. Right for: Huntington disease or achondroplasia.\nB: Autosomal recessive affects siblings of carrier parents. Right for: cystic fibrosis.\nD: Mitochondrial disease passes through the mother to all her children. Right for: a maternally inherited mtDNA disease.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -222,7 +222,7 @@
     "50% for a boy"
    ],
    "a": 0,
-   "e": "Correct: A. A- they are down to population risk. Mike would have inherited the Y chromosome from his father who is healthy and an affected. They are therefore down to population risk",
+   "e": "Correct: A. A- they are down to population risk. Mike would have inherited the Y chromosome from his father who is healthy and an affected. They are therefore down to population risk\nB: 25% fits two carrier parents in recessive disease. Right for: a recessive disorder with both parents carriers.\nC: 50% fits a dominant disorder with one affected parent. Right for: an autosomal dominant parent.\nD: 50% of boys fits a carrier mother. Right for: a mother who carries DMD.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -236,7 +236,7 @@
     "Service coordination to help families navigate the healthcare system"
    ],
    "a": 2,
-   "e": "Correct: C. Answer: c as this is not a component of early intervention",
+   "e": "Correct: C. Answer: c as this is not a component of early intervention\nA: True. Developmental therapy is part of early intervention. Right for: an early intervention component.\nB: True. Family training and counselling are part of early intervention. Right for: an early intervention component.\nD: True. Service coordination is part of early intervention. Right for: an early intervention component.",
    "explainedBy": "elentra",
    "l": []
   }

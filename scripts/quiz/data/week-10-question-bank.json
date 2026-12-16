@@ -13,7 +13,7 @@
     "Hemophilia A"
    ],
    "a": 1,
-   "e": "Correct: B. vWF activity is a third of the antigen, well under 70%, so the vWF that is present doesn't work. That is a qualitative defect, type 2 VWD.\nA: Glanzmann thrombasthenia has normal vWF.\nC: Type 3 has almost no vWF at all.\nD: Type 1 lowers antigen and activity in proportion.\nE: Hemophilia A is X-linked and causes joint and muscle bleeds.\nRed herring: Her maternal uncle tempts hemophilia A, but she has mucosal bleeding, not joint bleeds, and her father is affected too. The ibuprofen and viral illness tempt a platelet problem, but her count is normal. vWF activity is a third of antigen, under 70%: type 2 VWD.\nTakeaway: Type 2 has 4 subtypes: 2A, 2B, 2M and 2N.",
+   "e": "Correct: B. vWF activity is a third of the antigen, well under 70%, so the vWF that is present doesn't work. That is a qualitative defect, type 2 VWD.\nA: Glanzmann thrombasthenia has normal vWF. Right for: mucosal bleeding from a platelet aggregation defect, with normal vWF and platelet count.\nC: Type 3 has almost no vWF at all. Right for: the rare severe form, with joint and muscle bleeds and near-absent vWF.\nD: Type 1 lowers antigen and activity in proportion. Right for: mucosal bleeding with vWF antigen and activity reduced to the same degree.\nE: Hemophilia A is X-linked and causes joint and muscle bleeds. Right for: a boy with deep bleeds and low FVIII but normal vWF.\nRed herring: Her maternal uncle tempts hemophilia A, but she has mucosal bleeding, not joint bleeds, and her father is affected too. The ibuprofen and viral illness tempt a platelet problem, but her count is normal. vWF activity is a third of antigen, under 70%: type 2 VWD.\nTakeaway: Type 2 has 4 subtypes: 2A, 2B, 2M and 2N.",
    "l": [
     "W10 11.1",
     "W10 4.2.3"
@@ -29,7 +29,7 @@
     "Glucocorticoids such as prednisone or dexamethasone"
    ],
    "a": 2,
-   "e": "Correct: C. Plasma exchange to replace ADAMTS-13 treats TTP.\nA: Rituximab is an ITP treatment (and also used in TTP).\nB: TPO mimetics (romiplostim, eltrombopag) are an ITP treatment.\nD: Glucocorticoids are an ITP treatment.\nRed herring: Her friend's TTP tempts you to borrow its treatment. Plasma exchange replaces ADAMTS-13 in TTP and is not an ITP treatment. Rituximab is used in both.\nTakeaway: ITP: steroids, IVIg, splenectomy, rituximab, TPO mimetics, immune suppression.",
+   "e": "Correct: C. Plasma exchange to replace ADAMTS-13 treats TTP.\nA: True. Rituximab is an ITP treatment, and it is also used in TTP. Right for: a true part of ITP management.\nB: True. TPO mimetics (romiplostim, eltrombopag) treat ITP. Right for: a true part of ITP management.\nD: True. Glucocorticoids are first-line ITP treatment. Right for: a true part of ITP management.\nRed herring: Her friend's TTP tempts you to borrow its treatment. Plasma exchange replaces ADAMTS-13 in TTP and is not an ITP treatment. Rituximab is used in both.\nTakeaway: ITP: steroids, IVIg, splenectomy, rituximab, TPO mimetics, immune suppression.",
    "l": [
     "W10 3.5"
    ]
@@ -44,7 +44,7 @@
     "Primary hemostasis, then secondary hemostasis"
    ],
    "a": 3,
-   "e": "Correct: D. Mucocutaneous bleeding suggests platelets or vWF. Deep bleeding into joints and muscles suggests coagulation factor deficiency.\nA: This reverses the patterns.\nB: Hyperfibrinolysis is not suggested, and joints point to factors.\nC: Joint and muscle bleeds point to coagulation factors.\nRed herring: Each patient has one feature from the other pattern: a sprain-related ankle swelling and a winter nosebleed. Judge by the dominant pattern: mucocutaneous bleeding is primary, deep spontaneous bleeding is secondary.\nTakeaway: Primary = mucocutaneous, often immediate. Secondary = deep, less immediate.",
+   "e": "Correct: D. Mucocutaneous bleeding suggests platelets or vWF. Deep bleeding into joints and muscles suggests coagulation factor deficiency.\nA: This reverses the patterns. Right for: no case. Deep bleeds came second, mucosal first.\nB: Hyperfibrinolysis is not suggested, and joint bleeds point to factors. Right for: no case.\nC: Joint and muscle bleeds point to coagulation factors, not platelets. Right for: no case. Only Patient 1 is primary.\nRed herring: Each patient has one feature from the other pattern: a sprain-related ankle swelling and a winter nosebleed. Judge by the dominant pattern: mucocutaneous bleeding is primary, deep spontaneous bleeding is secondary.\nTakeaway: Primary = mucocutaneous, often immediate. Secondary = deep, less immediate.",
    "l": [
     "W10 4.1",
     "W10 5.3"
@@ -77,7 +77,7 @@
     "Normal, normal, negative"
    ],
    "a": 2,
-   "e": "Correct: C. ISTH BAT normal cut-offs are under 4 in adult males and under 6 in adult females. PBQ is positive above 2.\nA: The woman's 5 is under 6, so it is normal.\nB: This reverses the sex-specific cut-offs, and PBQ 3 is positive.\nD: The man's 5 is above his cut-off, and a PBQ of 3 is positive.\nRed herring: The woman's heavy periods tempt you to call her score abnormal. Cut-offs differ by sex: under 6 is normal for adult women, under 4 for adult men. A PBQ above 2 is positive.\nTakeaway: A normal BAT has a high negative predictive value for a mild bleeding disorder.",
+   "e": "Correct: C. ISTH BAT normal cut-offs are under 4 in adult males and under 6 in adult females. PBQ is positive above 2.\nA: The woman's 5 is under her cut-off of 6, so it is normal. Right for: no case.\nB: This reverses the sex-specific cut-offs, and a PBQ of 3 is positive. Right for: no case.\nD: The man's 5 is above his cut-off of 4, and a PBQ of 3 is positive. Right for: no case.\nRed herring: The woman's heavy periods tempt you to call her score abnormal. Cut-offs differ by sex: under 6 is normal for adult women, under 4 for adult men. A PBQ above 2 is positive.\nTakeaway: A normal BAT has a high negative predictive value for a mild bleeding disorder.",
    "l": [
     "W10 4.1"
    ]
@@ -92,7 +92,7 @@
     "TAFI inhibits plasmin formation and suppresses fibrinolysis"
    ],
    "a": 3,
-   "e": "Correct: D. TAFI (thrombin activatable fibrinolysis inhibitor) inhibits formation of plasmin.\nA: Thrombin, not t-PA, converts fibrinogen to fibrin. t-PA converts plasminogen to plasmin.\nB: D-dimers come from plasmin acting on cross-linked fibrin.\nC: PAI-1 inhibits t-PA. It slows breakdown.\nRed herring: Thrombin and t-PA are both enzymes that act on fibrin-related proteins, which makes them easy to swap. t-PA makes plasmin. Plasmin makes D-dimers. TAFI and PAI-1 put on the brakes.\nTakeaway: t-PA makes plasmin. Plasmin makes D-dimers. TAFI, PAI-1 and antiplasmin apply the brakes.",
+   "e": "Correct: D. TAFI (thrombin activatable fibrinolysis inhibitor) inhibits formation of plasmin.\nA: Thrombin, not t-PA, turns fibrinogen into fibrin. Right for: thrombin. t-PA turns plasminogen into plasmin.\nB: D-dimers come from plasmin acting on cross-linked fibrin. Right for: plasmin, not thrombin.\nC: PAI-1 inhibits t-PA and slows clot breakdown. Right for: no case. It describes the opposite of PAI-1's job.\nRed herring: Thrombin and t-PA are both enzymes that act on fibrin-related proteins, which makes them easy to swap. t-PA makes plasmin. Plasmin makes D-dimers. TAFI and PAI-1 put on the brakes.\nTakeaway: t-PA makes plasmin. Plasmin makes D-dimers. TAFI, PAI-1 and antiplasmin apply the brakes.",
    "l": [
     "W10 2.2"
    ]
@@ -108,7 +108,7 @@
     "EDTA-dependent pseudothrombocytopenia"
    ],
    "a": 4,
-   "e": "Correct: E. No bleeding ever, a normal exam, an EDTA tube and platelet clumps on the film fit pseudothrombocytopenia. Antibodies bind platelets in EDTA, and the counter misses the clumps.\nA: Bernard Soulier causes bleeding.\nB: TTP brings hemolysis and a sick patient.\nC: ITP is a diagnosis of exclusion and shows no clumps.\nD: Sequestration needs a large spleen.\nRed herring: His sister's ITP, the recent cold and ibuprofen all point toward ITP. No bleeding ever, an EDTA tube and platelet clumps mean pseudothrombocytopenia. Repeat in a citrate tube.\nTakeaway: Repeat the count in a sodium citrate tube.",
+   "e": "Correct: E. No bleeding ever, a normal exam, an EDTA tube and platelet clumps on the film fit pseudothrombocytopenia. Antibodies bind platelets in EDTA, and the counter misses the clumps.\nA: Bernard Soulier syndrome causes bleeding, and he has never bled. Right for: a lifelong mucosal bleeder with a platelet adhesion defect.\nB: TTP brings hemolysis, schistocytes and a very sick patient. Right for: severe thrombocytopenia with schistocytes, confusion and low ADAMTS-13.\nC: ITP is a diagnosis of exclusion and shows no clumps. Right for: isolated low platelets with mucocutaneous bleeding and a normal film.\nD: Sequestration needs a large spleen, and he has none. Right for: moderate thrombocytopenia with splenomegaly.\nRed herring: His sister's ITP, the recent cold and ibuprofen all point toward ITP. No bleeding ever, an EDTA tube and platelet clumps mean pseudothrombocytopenia. Repeat in a citrate tube.\nTakeaway: Repeat the count in a sodium citrate tube.",
    "l": [
     "W10 3.3",
     "W10 3.1"
@@ -160,7 +160,7 @@
     "Hb 72 g/L, age 40, refuses blood products"
    ],
    "a": 1,
-   "e": "Correct: B. Hb 70 to 90 g/L with risk of cardiac ischemia is an indication.\nA: Without symptoms or cardiac risk, the threshold is under 70.\nC: 95 is above the listed thresholds.\nD: Patient refusal is a contraindication. Consider EPO, iron, B12 and folate.\nRed herring: The 40-year-old has the lowest Hb, which tempts you to pick her, but she refuses blood products. Hb 70 to 90 with risk of cardiac ischemia is an indication.\nTakeaway: 1 unit RBC raises Hb by about 10 g/L.",
+   "e": "Correct: B. Hb 70 to 90 g/L with risk of cardiac ischemia is an indication.\nA: Without symptoms or cardiac risk, the threshold is under 70. Right for: no transfusion. A Hb under 70 g/L would qualify.\nC: 95 is above the listed thresholds. Right for: no transfusion. Check for iron, B12 or folate before surgery.\nD: Patient refusal is a contraindication. Right for: alternatives such as EPO, iron, B12 and folate.\nRed herring: The 40-year-old has the lowest Hb, which tempts you to pick her, but she refuses blood products. Hb 70 to 90 with risk of cardiac ischemia is an indication.\nTakeaway: 1 unit RBC raises Hb by about 10 g/L.",
    "l": [
     "W10 9.4"
    ]
@@ -175,7 +175,7 @@
     "A patient with platelets 80 x 10^9/L going for neurosurgery"
    ],
    "a": 3,
-   "e": "Correct: D. Neurosurgery needs platelets above 100 x 10^9/L.\nA: TTP is a contraindication because it fuels further thrombosis.\nB: HIT is a contraindication.\nC: Prophylactic transfusion without bleeding or a procedure targets under 10.\nRed herring: The TTP patient has the lowest count, which tempts you to give platelets. Platelet transfusion is avoided in TTP and HIT. Neurosurgery needs a count above 100.\nTakeaway: Platelet thresholds: under 10, under 50 for invasive surgery, under 100 for neurosurgery.",
+   "e": "Correct: D. Neurosurgery needs platelets above 100 x 10^9/L.\nA: TTP is a contraindication because platelets fuel more thrombosis. Right for: plasma exchange, not platelets.\nB: HIT is a contraindication. Right for: stopping all heparin and starting a non-heparin anticoagulant.\nC: Without bleeding or a procedure, the target is under 10. Right for: no transfusion. A count under 10 would qualify.\nRed herring: The TTP patient has the lowest count, which tempts you to give platelets. Platelet transfusion is avoided in TTP and HIT. Neurosurgery needs a count above 100.\nTakeaway: Platelet thresholds: under 10, under 50 for invasive surgery, under 100 for neurosurgery.",
    "l": [
     "W10 9.4",
     "W10 3.5"
@@ -191,7 +191,7 @@
     "Until discharge only"
    ],
    "a": 2,
-   "e": "Correct: C. Hip fracture is the highest VTE risk. Prophylaxis runs at least 7 to 10 days, extended to 4 to 6 weeks with cancer or past VTE.\nA: Prophylaxis is time limited.\nB: 7 to 10 days applies without cancer or prior VTE.\nD: Prophylaxis continues while he is not ambulatory and beyond discharge.\nRed herring: His past DVT and his daughter's question tempt lifelong treatment. This is prophylaxis after hip fracture surgery, extended to 4 to 6 weeks because of his past VTE.\nTakeaway: Virchow's triad: stasis, injury, hypercoagulability.",
+   "e": "Correct: C. Hip fracture is the highest VTE risk. Prophylaxis runs at least 7 to 10 days, extended to 4 to 6 weeks with cancer or past VTE.\nA: Prophylaxis is time limited. Right for: no prophylaxis plan. Lifelong anticoagulation is for treatment of idiopathic VTE in men.\nB: 7 to 10 days applies without cancer or prior VTE. Right for: hip fracture surgery in a patient with no past VTE or cancer.\nD: Prophylaxis continues while he is not ambulatory and past discharge. Right for: no case.\nRed herring: His past DVT and his daughter's question tempt lifelong treatment. This is prophylaxis after hip fracture surgery, extended to 4 to 6 weeks because of his past VTE.\nTakeaway: Virchow's triad: stasis, injury, hypercoagulability.",
    "l": [
     "W10 6.1",
     "W10 6.2"
@@ -207,7 +207,7 @@
     "Cryoprecipitate: room temperature, up to 5 years"
    ],
    "a": 1,
-   "e": "Correct: B. Platelets stay at room temperature with constant slow mixing to preserve function, up to 7 days.\nA: Plasma is frozen at -18 °C for up to 1 year.\nC: Red cells are refrigerated at 4 °C for up to 42 days.\nD: Cryo is frozen at -18 °C for up to 1 year.\nRed herring: The fridge and freezer products are easy to mix up. Platelets are the only product kept at room temperature, with constant slow mixing, for up to 7 days.\nTakeaway: Fibrinogen concentrate and PCCs are lyophilized with virus inactivation.",
+   "e": "Correct: B. Platelets stay at room temperature with constant slow mixing to preserve function, up to 7 days.\nA: Plasma is frozen at -18 °C, not kept in the fridge. Right for: red cells are the 4 °C product.\nC: Red cells are refrigerated at 4 °C, not kept at room temperature. Right for: platelets, fibrinogen concentrate and PCCs are the room temperature products.\nD: Cryo is frozen at -18 °C for up to 1 year. Right for: fibrinogen concentrate, kept at room temperature for up to 5 years.\nRed herring: The fridge and freezer products are easy to mix up. Platelets are the only product kept at room temperature, with constant slow mixing, for up to 7 days.\nTakeaway: Fibrinogen concentrate and PCCs are lyophilized with virus inactivation.",
    "l": [
     "W10 9.6"
    ]
@@ -223,7 +223,7 @@
     "EDTA-dependent pseudothrombocytopenia"
    ],
    "a": 0,
-   "e": "Correct: A. A large spleen with mild cytopenias, a normal marrow full of megakaryocytes and no sign of destruction points to sequestration.\nB: His marrow is normal and full of megakaryocytes.\nC: TTP shows schistocytes and hemolysis.\nD: ITP is a diagnosis of exclusion, and the large spleen explains the count.\nE: The film shows no clumps.\nRed herring: His brother's ITP and the recent cold tempt ITP, but ITP does not cause a large spleen or low WBC. Beer tempts liver disease, but his liver tests are normal. Mild cytopenias with a big spleen and a normal marrow mean sequestration.\nTakeaway: Low platelets: less production, more destruction, or sequestration.",
+   "e": "Correct: A. A large spleen with mild cytopenias, a normal marrow full of megakaryocytes and no sign of destruction points to sequestration.\nB: His marrow is normal and full of megakaryocytes. Right for: aplastic anemia, MDS, marrow infiltration or B12/folate deficiency.\nC: TTP shows schistocytes and hemolysis. Right for: severe thrombocytopenia with schistocytes and low ADAMTS-13.\nD: ITP does not cause a large spleen or a low WBC. Right for: isolated low platelets with no other cause found.\nE: The film shows no clumps. Right for: a low count in an EDTA tube with platelet clumps on the film.\nRed herring: His brother's ITP and the recent cold tempt ITP, but ITP does not cause a large spleen or low WBC. Beer tempts liver disease, but his liver tests are normal. Mild cytopenias with a big spleen and a normal marrow mean sequestration.\nTakeaway: Low platelets: less production, more destruction, or sequestration.",
    "l": [
     "W10 3.1",
     "W10 3.3"
@@ -239,7 +239,7 @@
     "Idarucizumab, then vitamin K IV plus PCC"
    ],
    "a": 2,
-   "e": "Correct: C. Warfarin emergency reversal = vitamin K plus PCC (vitamin K prevents rebound coagulopathy once PCC wears off). Dabigatran's antidote is idarucizumab, a monoclonal antibody.\nA: Protamine reverses heparin, not warfarin.\nB: Protamine has no effect on dabigatran.\nD: This reverses the two antidotes.\nRed herring: Patient 1's aspirin and Patient 2's kidney impairment are true but do not change the antidote. Warfarin is reversed with vitamin K plus PCC. Dabigatran is reversed with idarucizumab.\nTakeaway: Andexanet alfa targets Xa inhibitors. Protamine targets UFH (partial for LMWH).",
+   "e": "Correct: C. Warfarin emergency reversal = vitamin K plus PCC (vitamin K prevents rebound coagulopathy once PCC wears off). Dabigatran's antidote is idarucizumab, a monoclonal antibody.\nA: Protamine reverses heparin, not warfarin. Right for: unfractionated heparin, then idarucizumab for dabigatran.\nB: Protamine has no effect on dabigatran. Right for: warfarin then heparin reversal.\nD: This reverses the two antidotes. Right for: no case.\nRed herring: Patient 1's aspirin and Patient 2's kidney impairment are true but do not change the antidote. Warfarin is reversed with vitamin K plus PCC. Dabigatran is reversed with idarucizumab.\nTakeaway: Andexanet alfa targets Xa inhibitors. Protamine targets UFH (partial for LMWH).",
    "l": [
     "W10 7.3"
    ]
@@ -254,7 +254,7 @@
     "25 mg"
    ],
    "a": 3,
-   "e": "Correct: D. Protamine is 1 mg per 100 units of UFH given in the last 2 to 2.5 hours. 1000 U/h x 2.5 h = 2500 U, so 25 mg.\nA: 10 mg covers only 1 hour of infusion.\nB: 60 mg counts all 6 hours. UFH from earlier has already cleared (half-life 60 to 90 minutes).\nC: 100 mg is the maximum single dose. Too much causes hypotension and a weak anticoagulant effect.\nRed herring: The 6 hours and the starting bolus tempt you to add up all the heparin given. Only heparin given in the last 2 to 2.5 hours counts: 1000 U/h × 2.5 h = 2500 U, so 25 mg.\nTakeaway: Only recent heparin counts because of the short half-life.",
+   "e": "Correct: D. Protamine is 1 mg per 100 units of UFH given in the last 2 to 2.5 hours. 1000 U/h x 2.5 h = 2500 U, so 25 mg.\nA: 10 mg covers only 1 hour of infusion. Right for: 1000 units of UFH given in the last 2 to 2.5 hours.\nB: 60 mg counts all 6 hours, but older UFH has cleared (half-life 60 to 90 minutes). Right for: 6000 units given in the last 2 to 2.5 hours.\nC: 100 mg is the maximum single dose and is far too much here. Right for: 10,000 units or more given in the last 2 to 2.5 hours.\nRed herring: The 6 hours and the starting bolus tempt you to add up all the heparin given. Only heparin given in the last 2 to 2.5 hours counts: 1000 U/h × 2.5 h = 2500 U, so 25 mg.\nTakeaway: Only recent heparin counts because of the short half-life.",
    "l": [
     "W10 7.3"
    ]
@@ -269,7 +269,7 @@
     "Wear a helmet when riding a bicycle"
    ],
    "a": 0,
-   "e": "Correct: A. Routine dental care is recommended because it prevents the need for dental surgery.\nB: Avoiding aspirin is recommended.\nC: Home infusion prophylaxis is the norm in Canada for severe hemophilia.\nD: Protective gear is recommended.\nRed herring: Worry about bleeding tempts avoiding the dentist. Routine dental care is recommended because it prevents the need for dental surgery.\nTakeaway: Primary prophylaxis prevents joint bleeds and has improved life expectancy.",
+   "e": "Correct: A. Routine dental care is recommended because it prevents the need for dental surgery.\nB: True. Avoiding aspirin and other antiplatelet agents is recommended. Right for: a true precaution in hemophilia.\nC: True. Home prophylactic infusion is the norm in Canada for severe hemophilia. Right for: a true precaution in hemophilia.\nD: True. Protective gear such as a helmet is recommended. Right for: a true precaution in hemophilia.\nRed herring: Worry about bleeding tempts avoiding the dentist. Routine dental care is recommended because it prevents the need for dental surgery.\nTakeaway: Primary prophylaxis prevents joint bleeds and has improved life expectancy.",
    "l": [
     "W10 10.1"
    ]
@@ -284,7 +284,7 @@
     "Unpredictable pharmacokinetics"
    ],
    "a": 1,
-   "e": "Correct: B. UFH is degraded by the RES in the liver and is safe in renal failure. LMWH is the one that accumulates.\nA: Osteoporosis is an adverse event of UFH.\nC: HIT is an adverse event of UFH, about 3 times more than with LMWH.\nD: UFH is heterogeneous with unpredictable pharmacokinetics.\nRed herring: Her kidney disease tempts you to call accumulation a UFH problem. UFH is cleared by the liver and is safe in renal failure. LMWH is the one that accumulates.\nTakeaway: LMWH vs UFH: less bleeding, less HIT, less osteoporosis, home treatment, but renal clearance.",
+   "e": "Correct: B. UFH is degraded by the RES in the liver and is safe in renal failure. LMWH is the one that accumulates.\nA: True. Osteoporosis is an adverse event of UFH. Right for: a true limit of UFH.\nC: True. HIT is an adverse event of UFH, more often than with LMWH. Right for: a true limit of UFH.\nD: True. UFH is heterogeneous, with unpredictable pharmacokinetics. Right for: a true limit of UFH.\nRed herring: Her kidney disease tempts you to call accumulation a UFH problem. UFH is cleared by the liver and is safe in renal failure. LMWH is the one that accumulates.\nTakeaway: LMWH vs UFH: less bleeding, less HIT, less osteoporosis, home treatment, but renal clearance.",
    "l": [
     "W10 7.2"
    ]
@@ -299,7 +299,7 @@
     "A contact activator"
    ],
    "a": 0,
-   "e": "Correct: A. PT reagent contains thromboplastin (tissue factor), which drives the extrinsic pathway via FVII. The aPTT reagent has no tissue factor.\nB: Both tests add calcium chloride to overcome citrate.\nC: Both reagents contain phospholipid.\nD: The contact activator belongs to the aPTT, not the PT.\nRed herring: Warfarin prolonging both tests is a distractor. Calcium and phospholipid are in both reagents. Only the PT reagent contains tissue factor.\nTakeaway: PT = TF-driven (VII, then X, V, II, I). aPTT = contact-driven (XII, XI, IX, VIII, then common).",
+   "e": "Correct: A. PT reagent contains thromboplastin (tissue factor), which drives the extrinsic pathway via FVII. The aPTT reagent has no tissue factor.\nB: Both tests add calcium chloride to overcome the citrate. Right for: a component the PT and aPTT share.\nC: Both reagents contain phospholipid. Right for: a component the PT and aPTT share.\nD: The contact activator belongs to the aPTT, not the PT. Right for: the aPTT reagent.\nRed herring: Warfarin prolonging both tests is a distractor. Calcium and phospholipid are in both reagents. Only the PT reagent contains tissue factor.\nTakeaway: PT = TF-driven (VII, then X, V, II, I). aPTT = contact-driven (XII, XI, IX, VIII, then common).",
    "l": [
     "W10 4.2.1",
     "W10 4.2.2"
@@ -316,7 +316,7 @@
     "Acquired hemophilia A from an FVIII inhibitor"
    ],
    "a": 4,
-   "e": "Correct: E. New, severe bleeding in an older adult with no past bleeding, an isolated long aPTT that does not correct on mixing, and very low FVIII fit an acquired inhibitor against FVIII. Correction means a deficiency, while no correction means an inhibitor.\nA: Congenital hemophilia shows up in childhood, and the mixing study would correct.\nB: Vitamin K deficiency prolongs the INR first.\nC: Factor XII deficiency doesn't cause bleeding.\nD: Type 1 VWD causes mucosal bleeding, and the mixing study would correct.\nRed herring: Her brother's hemophilia A tempts congenital hemophilia, but she never bled before and the mixing study does not correct. Aspirin and fish oil tempt a platelet effect, but her aPTT is long. A new FVIII inhibitor explains it.\nTakeaway: Acquired bleeding disorders include hemophilia A, VWD and platelet disorders.",
+   "e": "Correct: E. New, severe bleeding in an older adult with no past bleeding, an isolated long aPTT that does not correct on mixing, and very low FVIII fit an acquired inhibitor against FVIII. Correction means a deficiency, while no correction means an inhibitor.\nA: Congenital hemophilia shows up in childhood, and the mixing study would correct. Right for: a boy with lifelong joint bleeds and low FVIII that corrects on mixing.\nB: Vitamin K deficiency prolongs the INR first, and hers is normal. Right for: a long INR, then aPTT, that corrects with vitamin K.\nC: Factor XII deficiency lengthens the aPTT but causes no bleeding. Right for: a long aPTT found on routine testing in someone who never bleeds.\nD: Type 1 VWD causes mucosal bleeding, and the mixing study would correct. Right for: nosebleeds and heavy periods with proportionally low vWF.\nRed herring: Her brother's hemophilia A tempts congenital hemophilia, but she never bled before and the mixing study does not correct. Aspirin and fish oil tempt a platelet effect, but her aPTT is long. A new FVIII inhibitor explains it.\nTakeaway: Acquired bleeding disorders include hemophilia A, VWD and platelet disorders.",
    "l": [
     "W10 4.2.3",
     "W10 4.1"
@@ -333,7 +333,7 @@
     "Hemophilia B"
    ],
    "a": 4,
-   "e": "Correct: E. Joint and muscle bleeds in a boy with an affected maternal uncle, a long aPTT that corrects on mixing, and normal FVIII and vWF point to hemophilia B, factor IX deficiency.\nA: Factor VII deficiency prolongs the PT/INR.\nB: Type 1 VWD causes mucosal bleeding and a low vWF.\nC: An inhibitor would not correct on mixing.\nD: Hemophilia A would have a low FVIII.\nRed herring: The uncle and joint bleeds tempt hemophilia A, but his FVIII is normal. His sister's heavy periods and his nosebleed tempt VWD, but his vWF is normal. That leaves factor IX: hemophilia B.\nTakeaway: Hemophilia A and B are both X-linked and mostly affect males.",
+   "e": "Correct: E. Joint and muscle bleeds in a boy with an affected maternal uncle, a long aPTT that corrects on mixing, and normal FVIII and vWF point to hemophilia B, factor IX deficiency.\nA: Factor VII deficiency prolongs the PT/INR, and his is normal. Right for: an isolated long PT/INR with a normal aPTT.\nB: Type 1 VWD causes mucosal bleeding and a low vWF, and his vWF is normal. Right for: nosebleeds and heavy periods with proportionally low vWF.\nC: An inhibitor would not correct on mixing. Right for: a long aPTT that fails to correct on a 50:50 mix.\nD: Hemophilia A would have a low FVIII, and his is normal. Right for: a boy with joint bleeds and low FVIII activity.\nRed herring: The uncle and joint bleeds tempt hemophilia A, but his FVIII is normal. His sister's heavy periods and his nosebleed tempt VWD, but his vWF is normal. That leaves factor IX: hemophilia B.\nTakeaway: Hemophilia A and B are both X-linked and mostly affect males.",
    "l": [
     "W10 11.1",
     "W10 11.2"
@@ -349,7 +349,7 @@
     "30 U/kg rFVIII, then 60 U/kg rFIX"
    ],
    "a": 3,
-   "e": "Correct: D. 60% divided by 2% per U/kg = 30 U/kg FVIII. 60% divided by 1% per U/kg = 60 U/kg FIX.\nA: This multiplies by 2 instead of dividing.\nB: This swaps the recovery rates.\nC: FIX recovery is half that of FVIII, so FIX needs double.\nRed herring: Their weights tempt you to calculate total units. The question asks for U/kg, which does not depend on weight.\nTakeaway: Joint bleeds target over 50%.",
+   "e": "Correct: D. 60% divided by 2% per U/kg = 30 U/kg FVIII. 60% divided by 1% per U/kg = 60 U/kg FIX.\nA: This multiplies by 2 instead of dividing. Right for: no case.\nB: This swaps the recovery rates. Right for: no case. FVIII gives 2% per U/kg and FIX gives 1%.\nC: FIX recovery is half that of FVIII, so FIX needs double. Right for: a 30% target for FIX, not 60%.\nRed herring: Their weights tempt you to calculate total units. The question asks for U/kg, which does not depend on weight.\nTakeaway: Joint bleeds target over 50%.",
    "l": [
     "W10 5.4"
    ]
@@ -365,7 +365,7 @@
     "All of the above"
    ],
    "a": 2,
-   "e": "Correct: C. HIT antibodies form against the heparin-PF4 complex and activate platelets, causing thrombosis. Onset is 5 to 10 days. Anti-PF4 ELISA and the serotonin assay support it.\nA: Includes iii). Platelet transfusions are avoided in HIT.\nB: Includes iii) and drops ii).\nD: Leaves out iv), which is true.\nE: iii) is false.\nRed herring: A low count with a worried family tempts platelet transfusion. Platelet transfusions are avoided in HIT.\nTakeaway: HIT pathophysiology: antibody to heparin-PF4 activates platelets, causing consumption and thrombosis.",
+   "e": "Correct: C. HIT antibodies form against the heparin-PF4 complex and activate platelets, causing thrombosis. Onset is 5 to 10 days. Anti-PF4 ELISA and the serotonin assay support it.\nA: This includes iii), and platelet transfusions are avoided in HIT. Right for: no case.\nB: This includes iii) and drops ii). Right for: no case.\nD: This leaves out iv), which is true. Right for: no case. It is incomplete.\nE: iii) is false. Right for: no case.\nRed herring: A low count with a worried family tempts platelet transfusion. Platelet transfusions are avoided in HIT.\nTakeaway: HIT pathophysiology: antibody to heparin-PF4 activates platelets, causing consumption and thrombosis.",
    "l": [
     "W10 3.4"
    ]
@@ -399,7 +399,7 @@
     "All of the above"
    ],
    "a": 2,
-   "e": "Correct: C. Glanzmann and Bernard Soulier are platelet disorders (primary). Hemophilia B is FIX (secondary). vWD is primary, and type 3 also loses FVIII.\nA: Leaves out iii), which is true.\nB: Includes iv) and drops iii).\nD: Includes iv). Bernard Soulier is a platelet adhesion disorder.\nE: iv) is false.\nRed herring: Bernard Soulier is a rare name that sounds like a factor disorder. It is a platelet adhesion disorder, so it is primary.\nTakeaway: Platelets and vWF = primary. Coagulation factors = secondary.",
+   "e": "Correct: C. Glanzmann and Bernard Soulier are platelet disorders (primary). Hemophilia B is FIX (secondary). vWD is primary, and type 3 also loses FVIII.\nA: This leaves out iii), which is true. Right for: no case. It is incomplete.\nB: This includes iv) and drops iii). Right for: no case.\nD: This includes iv), and Bernard Soulier is a platelet adhesion disorder. Right for: no case.\nE: iv) is false. Right for: no case.\nRed herring: Bernard Soulier is a rare name that sounds like a factor disorder. It is a platelet adhesion disorder, so it is primary.\nTakeaway: Platelets and vWF = primary. Coagulation factors = secondary.",
    "l": [
     "W10 11.1",
     "W10 11.2"
@@ -415,7 +415,7 @@
     "A 70 year old with PE after a long hospitalization"
    ],
    "a": 0,
-   "e": "Correct: A. Indications include idiopathic events, age under 55 and unusual location such as the brain. She meets all three.\nB: Arthroplasty is a strong provoking factor, and he is over 55.\nC: Cancer explains the clot, and she is over 55.\nD: Hospitalization is a provoking factor, and he is over 55.\nRed herring: The 72-year-old's sister tempts family history, but his clot had a clear surgical trigger at an older age. The 28-year-old meets three criteria: idiopathic, under 55 and an unusual site.\nTakeaway: Thrombophilias: FV Leiden, prothrombin mutation, protein C, S, antithrombin deficiency, antiphospholipid antibodies.",
+   "e": "Correct: A. Indications include idiopathic events, age under 55 and unusual location such as the brain. She meets all three.\nB: Arthroplasty is a strong provoking factor, and he is over 55. Right for: extended prophylaxis after surgery, not a thrombophilia screen.\nC: Cancer explains the clot, and she is over 55. Right for: LMWH for at least 6 months for cancer-associated thrombosis.\nD: Hospitalization is a provoking factor, and he is over 55. Right for: 3 months of treatment for a major transient risk factor.\nRed herring: The 72-year-old's sister tempts family history, but his clot had a clear surgical trigger at an older age. The 28-year-old meets three criteria: idiopathic, under 55 and an unusual site.\nTakeaway: Thrombophilias: FV Leiden, prothrombin mutation, protein C, S, antithrombin deficiency, antiphospholipid antibodies.",
    "l": [
     "W10 6.1"
    ]
@@ -430,7 +430,7 @@
     "Rivaroxaban"
    ],
    "a": 1,
-   "e": "Correct: B. Fondaparinux is a synthetic pentasaccharide that binds antithrombin and inhibits Xa.\nA: UFH needs antithrombin but inhibits IIa, Xa, IXa, XIa and XIIa.\nC: Dabigatran is a direct thrombin inhibitor.\nD: Rivaroxaban inhibits Xa directly without antithrombin.\nRed herring: Her HIT history rules out UFH. Rivaroxaban inhibits Xa but is direct, with no antithrombin. Fondaparinux is the indirect, Xa-only drug.\nTakeaway: Thrombin inhibition needs at least 18 saccharides to bridge antithrombin and thrombin.",
+   "e": "Correct: B. Fondaparinux is a synthetic pentasaccharide that binds antithrombin and inhibits Xa.\nA: UFH needs antithrombin but inhibits IIa, Xa, IXa, XIa and XIIa, and she has had HIT. Right for: an IV anticoagulant in renal failure, reversed with protamine.\nC: Dabigatran is a direct thrombin inhibitor. Right for: an oral DTI reversed with idarucizumab.\nD: Rivaroxaban inhibits Xa directly, with no antithrombin. Right for: an oral direct Xa inhibitor with no monitoring.\nRed herring: Her HIT history rules out UFH. Rivaroxaban inhibits Xa but is direct, with no antithrombin. Fondaparinux is the indirect, Xa-only drug.\nTakeaway: Thrombin inhibition needs at least 18 saccharides to bridge antithrombin and thrombin.",
    "l": [
     "W10 7.1"
    ]
@@ -445,7 +445,7 @@
     "Factor IXa with Factor VIIIa (tenase)"
    ],
    "a": 3,
-   "e": "Correct: D. In propagation, IXa plus VIIIa forms the tenase complex, which converts more X to Xa.\nA: TF/VIIa activates only a small amount of IX and X in the initiation phase.\nB: This is the prothrombinase complex. It converts prothrombin to thrombin, downstream of Xa.\nC: Thrombin activates XIII to cross-link fibrin. It does not form a complex that activates X.\nRed herring: TF with VIIa also converts X to Xa, but only in small amounts during initiation. The burst in propagation comes from tenase: IXa with VIIIa.\nTakeaway: Initiation = TF/VIIa (small burst). Propagation = tenase (IXa/VIIIa) then prothrombinase (Xa/Va).",
+   "e": "Correct: D. In propagation, IXa plus VIIIa forms the tenase complex, which converts more X to Xa.\nA: TF/VIIa activates only a small amount of IX and X. Right for: the initiation phase.\nB: This is prothrombinase, which turns prothrombin into thrombin. Right for: the step after Xa forms.\nC: Thrombin activates XIII to cross-link fibrin. Right for: fibrin clot stabilization.\nRed herring: TF with VIIa also converts X to Xa, but only in small amounts during initiation. The burst in propagation comes from tenase: IXa with VIIIa.\nTakeaway: Initiation = TF/VIIa (small burst). Propagation = tenase (IXa/VIIIa) then prothrombinase (Xa/Va).",
    "l": [
     "W10 2.1"
    ]
@@ -460,7 +460,7 @@
     "Vitamin K deficiency, then liver disease"
    ],
    "a": 0,
-   "e": "Correct: A. Patient 1 has a low vitamin K factor (FVII) with normal FV, which is not vitamin K dependent. Patient 2 shows consumption: low platelets, low fibrinogen, high D-dimer and all factors down.\nB: This reverses the two patterns.\nC: Liver disease lowers FV and fibrinogen. Patient 1 has normal FV and fibrinogen.\nD: Liver disease does not raise D-dimer or give low platelets with global consumption, and FVIII rises in liver disease.\nRed herring: Patient 1's wine tempts liver disease, but liver disease lowers FV too, and hers is normal. A low FVII with a normal FV means vitamin K deficiency.\nTakeaway: FV is the tiebreaker: normal in vitamin K deficiency, low in liver disease and DIC.",
+   "e": "Correct: A. Patient 1 has a low vitamin K factor (FVII) with normal FV, which is not vitamin K dependent. Patient 2 shows consumption: low platelets, low fibrinogen, high D-dimer and all factors down.\nB: This reverses the two patterns. Right for: no case.\nC: Liver disease lowers FV and fibrinogen, and Patient 1 has normal FV and fibrinogen. Right for: a long PT and aPTT with low FV and fibrinogen but no consumption.\nD: Liver disease does not raise D-dimer or cause global consumption. Right for: no case. Patient 2 is DIC.\nRed herring: Patient 1's wine tempts liver disease, but liver disease lowers FV too, and hers is normal. A low FVII with a normal FV means vitamin K deficiency.\nTakeaway: FV is the tiebreaker: normal in vitamin K deficiency, low in liver disease and DIC.",
    "l": [
     "W10 4.2.3"
    ]
@@ -475,7 +475,7 @@
     "Consent is waived whenever the patient is over 80"
    ],
    "a": 1,
-   "e": "Correct: B. Consent is written, explains procedure, risks, benefits and alternatives in a capable patient, and is documented. It is waived in urgent need without an SDM.\nA: Consent is written and documented.\nC: Alternatives belong in the discussion.\nD: Age alone is not a reason to waive consent.\nRed herring: His age and the chaos tempt shortcuts like verbal-only consent or an age rule. Consent is waived only when need is urgent and no SDM is available.\nTakeaway: Transfusion steps: need, consent, then blood bank tests (group, screen, crossmatch).",
+   "e": "Correct: B. Consent is written, explains procedure, risks, benefits and alternatives in a capable patient, and is documented. It is waived in urgent need without an SDM.\nA: Consent is written and documented. Right for: no case.\nC: Alternatives belong in the discussion. Right for: no case. Consent covers procedure, risks, benefits and alternatives.\nD: Age alone is not a reason to waive consent. Right for: no case.\nRed herring: His age and the chaos tempt shortcuts like verbal-only consent or an age rule. Consent is waived only when need is urgent and no SDM is available.\nTakeaway: Transfusion steps: need, consent, then blood bank tests (group, screen, crossmatch).",
    "l": [
     "W10 9.3"
    ]
@@ -490,7 +490,7 @@
     "Its effect reflects lower thrombin, and Factor II has a long half-life"
    ],
    "a": 3,
-   "e": "Correct: D. Warfarin blocks synthesis of II, VII, IX, X, protein C and S. Existing factors decay at their own half-lives, and the full effect depends on falling thrombin (II, 60 to 72 h).\nA: HIT is caused by heparin, not warfarin.\nB: Warfarin inhibits vitamin K reductase (VKORC1). It does not become a thrombin inhibitor.\nC: Warfarin does not act on antithrombin. Heparins need antithrombin.\nRed herring: An INR of 2.2 on day 3 tempts you to stop the overlap. The early INR rise reflects factor VII, which has a short half-life. The full effect depends on falling thrombin (factor II), which takes days.\nTakeaway: FVII falls first (3 to 8 h), so the INR rises before full protection.",
+   "e": "Correct: D. Warfarin blocks synthesis of II, VII, IX, X, protein C and S. Existing factors decay at their own half-lives, and the full effect depends on falling thrombin (II, 60 to 72 h).\nA: HIT is caused by heparin, not warfarin. Right for: no case. Warfarin is started only once platelets recover from HIT.\nB: Warfarin inhibits vitamin K reductase (VKORC1). It does not become a thrombin inhibitor. Right for: dabigatran, a direct thrombin inhibitor.\nC: Warfarin does not act on antithrombin. Right for: the heparins and fondaparinux, which need antithrombin.\nRed herring: An INR of 2.2 on day 3 tempts you to stop the overlap. The early INR rise reflects factor VII, which has a short half-life. The full effect depends on falling thrombin (factor II), which takes days.\nTakeaway: FVII falls first (3 to 8 h), so the INR rises before full protection.",
    "l": [
     "W10 7.1"
    ]
@@ -505,7 +505,7 @@
     "INR every 1 to 2 days"
    ],
    "a": 2,
-   "e": "Correct: C. LMWH has a high anti-Xa to anti-IIa ratio, so it barely affects the aPTT. Monitor anti-Xa directly in pregnancy and renal failure.\nA: The aPTT monitors UFH, not LMWH.\nB: TT detects thrombin inhibition, which LMWH has little of.\nD: INR monitors warfarin.\nRed herring: A normal aPTT tempts you to think LMWH is not working, but LMWH barely affects the aPTT. Anti-Xa is used in pregnancy and renal failure.\nTakeaway: UFH = aPTT 2 to 4 times daily. LMWH = no routine monitoring, anti-Xa if needed.",
+   "e": "Correct: C. LMWH has a high anti-Xa to anti-IIa ratio, so it barely affects the aPTT. Monitor anti-Xa directly in pregnancy and renal failure.\nA: The aPTT monitors UFH, not LMWH. Right for: unfractionated heparin, checked 2 to 4 times a day.\nB: TT detects thrombin inhibition, which LMWH has little of. Right for: fibrinogen problems or heparin and DTI effect.\nD: INR monitors warfarin. Right for: warfarin, checked every 1 to 2 days at the start.\nRed herring: A normal aPTT tempts you to think LMWH is not working, but LMWH barely affects the aPTT. Anti-Xa is used in pregnancy and renal failure.\nTakeaway: UFH = aPTT 2 to 4 times daily. LMWH = no routine monitoring, anti-Xa if needed.",
    "l": [
     "W10 7.1",
     "W10 8.3"
@@ -560,7 +560,7 @@
     "ITP, von Willebrand disease, hemophilia"
    ],
    "a": 1,
-   "e": "Correct: B. Hemarthrosis in a toddler boy suggests hemophilia. Menorrhagia with iron deficiency suggests vWD. Isolated severe thrombocytopenia after a virus suggests ITP.\nA: Menorrhagia is a vWF pattern, and petechiae with low platelets fits ITP.\nC: Joint bleeding points to factors, not vWF.\nD: This reverses the first and last cases.\nRed herring: Each family history points to another child's disorder. Judge each child by their own pattern: hemarthrosis in a toddler boy, menorrhagia in a teen girl, isolated low platelets after a virus.\nTakeaway: Petechiae = platelets. Joints = hemophilia. Epistaxis and menorrhagia = vWD.",
+   "e": "Correct: B. Hemarthrosis in a toddler boy suggests hemophilia. Menorrhagia with iron deficiency suggests vWD. Isolated severe thrombocytopenia after a virus suggests ITP.\nA: Menorrhagia is a vWF pattern, and petechiae with low platelets fit ITP. Right for: no case. It swaps Child 2 and Child 3.\nC: Joint bleeding points to factors, not vWF. Right for: no case. It swaps Child 1 and Child 2.\nD: This reverses the first and last cases. Right for: no case.\nRed herring: Each family history points to another child's disorder. Judge each child by their own pattern: hemarthrosis in a toddler boy, menorrhagia in a teen girl, isolated low platelets after a virus.\nTakeaway: Petechiae = platelets. Joints = hemophilia. Epistaxis and menorrhagia = vWD.",
    "l": [
     "W10 5.1",
     "W10 5.3"
@@ -577,7 +577,7 @@
     "All of the above"
    ],
    "a": 0,
-   "e": "Correct: A. Aspirin hits cyclooxygenase (less TXA2). Clopidogrel hits P2Y12. Abciximab targets GPIIb/IIIa and blocks aggregation, so iii) is false.\nB: This includes iii). Abciximab targets GPIIb/IIIa, not GPIb/IX.\nC: This includes iii) and drops iv).\nD: This leaves out iv), which is true.\nE: iii) is false, so not all statements hold.\nRed herring: Statements iii) and iv) both describe abciximab, so one must be wrong. GPIb/IX is the adhesion receptor missing in Bernard Soulier. Abciximab targets GPIIb/IIIa.\nTakeaway: Three drugs, three targets: COX (aspirin), P2Y12 (clopidogrel), GPIIb/IIIa (abciximab).",
+   "e": "Correct: A. Aspirin hits cyclooxygenase (less TXA2). Clopidogrel hits P2Y12. Abciximab targets GPIIb/IIIa and blocks aggregation, so iii) is false.\nB: This includes iii). Abciximab targets GPIIb/IIIa, not GPIb/IX. Right for: no case.\nC: This includes iii) and drops iv). Right for: no case.\nD: This leaves out iv), which is true. Right for: no case. It is incomplete.\nE: iii) is false. Right for: no case.\nRed herring: Statements iii) and iv) both describe abciximab, so one must be wrong. GPIb/IX is the adhesion receptor missing in Bernard Soulier. Abciximab targets GPIIb/IIIa.\nTakeaway: Three drugs, three targets: COX (aspirin), P2Y12 (clopidogrel), GPIIb/IIIa (abciximab).",
    "l": [
     "W10 1.4"
    ]
@@ -593,7 +593,7 @@
     "Hemolytic-uremic syndrome"
    ],
    "a": 4,
-   "e": "Correct: E. A young child with a diarrheal prodrome, then hemolytic anemia with schistocytes, low platelets, acute kidney injury and a normal ADAMTS-13 has HUS, most often from Shiga toxin from E. coli O157:H7.\nA: TTP has a low ADAMTS-13 and more neurological signs.\nB: ALL shows blasts and doesn't cause schistocytes.\nC: ITP has no hemolysis or kidney injury.\nD: DIC raises the INR and lowers fibrinogen.\nRed herring: Her aunt's TTP tempts TTP, but Mia's ADAMTS-13 is normal and kidney injury dominates. The cold tempts ITP, which has no schistocytes. A diarrheal prodrome then hemolysis, low platelets and kidney injury mean HUS.\nTakeaway: HUS: supportive care. Avoid antibiotics and platelet transfusions.",
+   "e": "Correct: E. A young child with a diarrheal prodrome, then hemolytic anemia with schistocytes, low platelets, acute kidney injury and a normal ADAMTS-13 has HUS, most often from Shiga toxin from E. coli O157:H7.\nA: TTP has a low ADAMTS-13 and more neurological signs. Right for: an adult with schistocytes, severe thrombocytopenia, confusion and low ADAMTS-13.\nB: ALL shows blasts and does not cause schistocytes. Right for: a child with blasts, cytopenias and bone pain. (Week 11.)\nC: ITP has no hemolysis or kidney injury. Right for: a child with petechiae and isolated low platelets after a virus.\nD: DIC raises the INR and lowers fibrinogen, and hers are normal. Right for: sepsis or APL with schistocytes, high INR, low fibrinogen and high D-dimer.\nRed herring: Her aunt's TTP tempts TTP, but Mia's ADAMTS-13 is normal and kidney injury dominates. The cold tempts ITP, which has no schistocytes. A diarrheal prodrome then hemolysis, low platelets and kidney injury mean HUS.\nTakeaway: HUS: supportive care. Avoid antibiotics and platelet transfusions.",
    "l": [
     "W10 3.4",
     "W10 3.5"
@@ -625,7 +625,7 @@
     "Protein C and Protein S: Factors V and VIII"
    ],
    "a": 3,
-   "e": "Correct: D. Protein C and S block amplification by targeting FV and FVIII.\nA: PAI-1 inhibits t-PA and plasmin, a fibrinolysis regulator.\nB: Antithrombin binds IX, X and XI (and thrombin), blocking thrombin already generated.\nC: TFPI blocks initiation by targeting TF-VIIa and Xa.\nRed herring: PAI-1 sounds like it targets clotting, but it inhibits t-PA in fibrinolysis. Protein C and S switch off factors V and VIII.\nTakeaway: TFPI = initiation. Protein C/S = V and VIII. Antithrombin = thrombin, IX, X, XI.",
+   "e": "Correct: D. Protein C and S block amplification by targeting FV and FVIII.\nA: PAI-1 inhibits t-PA and plasmin. Right for: a brake on fibrinolysis.\nB: Antithrombin binds IX, X and XI and thrombin, not TF/VIIa only. Right for: TFPI targets TF-VIIa.\nC: TFPI blocks initiation by targeting TF-VIIa and Xa. Right for: Protein C and S target V and VIII.\nRed herring: PAI-1 sounds like it targets clotting, but it inhibits t-PA in fibrinolysis. Protein C and S switch off factors V and VIII.\nTakeaway: TFPI = initiation. Protein C/S = V and VIII. Antithrombin = thrombin, IX, X, XI.",
    "l": [
     "W10 2.1",
     "W10 2.2"
@@ -642,7 +642,7 @@
     "Type 3 von Willebrand disease"
    ],
    "a": 4,
-   "e": "Correct: E. Almost absent vWF with a low FVIII causes both mucosal and joint bleeding. That is type 3 VWD, the rare severe form, since vWF normally protects FVIII.\nA: Type 2 is qualitative, with vWF antigen present.\nB: FXIII deficiency has a normal aPTT.\nC: Type 1 is a partial deficiency with milder bleeding.\nD: Hemophilia A is X-linked and has normal vWF.\nRed herring: The ankle bleed and low FVIII tempt hemophilia A, but she is a girl with no affected males and her vWF is nearly absent. Both parents carry mild VWD, so she inherited it from both: type 3 VWD.\nTakeaway: vWF adheres platelets to collagen and carries FVIII.",
+   "e": "Correct: E. Almost absent vWF with a low FVIII causes both mucosal and joint bleeding. That is type 3 VWD, the rare severe form, since vWF normally protects FVIII.\nA: Type 2 is qualitative, with vWF antigen present. Right for: vWF activity under 70% of the antigen.\nB: FXIII deficiency has a normal aPTT. Right for: bleeding with normal INR and PTT, such as umbilical stump bleeding.\nC: Type 1 is a partial deficiency with milder bleeding. Right for: mucosal bleeding with proportionally low vWF.\nD: Hemophilia A is X-linked and has normal vWF. Right for: a boy with joint bleeds, low FVIII and normal vWF.\nRed herring: The ankle bleed and low FVIII tempt hemophilia A, but she is a girl with no affected males and her vWF is nearly absent. Both parents carry mild VWD, so she inherited it from both: type 3 VWD.\nTakeaway: vWF adheres platelets to collagen and carries FVIII.",
    "l": [
     "W10 11.1",
     "W10 1.3"

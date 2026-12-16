@@ -18,7 +18,7 @@
     "Haemophilia secondary to factor XIII deficiency, recessive"
    ],
    "a": 0,
-   "e": "Correct: A. Answer B and C is associated with a thrombotic disorder and not bleeding. Hemophilia A tends to affect males however, female carriers may have a bleeding phenotype. FXIII deficiency is rare. Statistically, VWD is most likely and except for VWD2N and 3, is inherited mostly in an autosomal dominant manner",
+   "e": "Correct: A. Answer B and C is associated with a thrombotic disorder and not bleeding. Hemophilia A tends to affect males however, female carriers may have a bleeding phenotype. FXIII deficiency is rare. Statistically, VWD is most likely and except for VWD2N and 3, is inherited mostly in an autosomal dominant manner\nB: Protein C deficiency causes clots, not bleeding. Right for: an inherited thrombophilia with VTE, autosomal dominant.\nC: Factor V Leiden causes clots, and it is autosomal dominant. Right for: the most common inherited thrombophilia (10 to 20% of DVT/PE).\nD: Hemophilia A mainly affects males and gives joint bleeds. Right for: a boy with joint or muscle bleeds and low factor VIII.\nE: Factor XIII deficiency is rare. Right for: bleeding with a normal INR and PTT, such as umbilical stump bleeding.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -32,7 +32,7 @@
     "Rouleaux"
    ],
    "a": 2,
-   "e": "Correct: C. Based on low hemoglobin and an elevated retic count, we are concerned with hemolysis or blood loss. Together with thrombocytopenia, it would be imperative to rule out an underlying microangiopathic hemolytic anemia. Therefore, assessment of schistocytes on blood smear would be required. His clinical picture with prolonged PTT and elevated INR would be consistent with DIC",
+   "e": "Correct: C. Based on low hemoglobin and an elevated retic count, we are concerned with hemolysis or blood loss. Together with thrombocytopenia, it would be imperative to rule out an underlying microangiopathic hemolytic anemia. Therefore, assessment of schistocytes on blood smear would be required. His clinical picture with prolonged PTT and elevated INR would be consistent with DIC\nA: Target cells do not explain low platelets with hemolysis. Right for: liver disease, alcohol, hyposplenism or thalassemia.\nB: Spherocytes point to immune or membrane hemolysis, not MAHA. Right for: hereditary spherocytosis or warm AIHA.\nD: Rouleaux reflect extra protein, not red cell fragments. Right for: multiple myeloma or severe inflammation.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -47,7 +47,7 @@
     "Fondaparinux"
    ],
    "a": 0,
-   "e": "Correct: A. Warfarin requires monitoring of the INR due to the narrow therapeutic window. Other listed anticoagulants may not require monitoring.",
+   "e": "Correct: A. Warfarin requires monitoring of the INR due to the narrow therapeutic window. Other listed anticoagulants may not require monitoring.\nB: LMWH generally needs no lab monitoring. Right for: VTE in cancer or pregnancy. Anti-Xa is checked only in special cases.\nC: Apixaban, a direct Xa inhibitor, needs no monitoring. Right for: VTE or atrial fibrillation treatment with a fixed oral dose.\nD: Rivaroxaban, a direct Xa inhibitor, needs no monitoring. Right for: oral VTE treatment and prevention.\nE: Fondaparinux generally needs no monitoring. Right for: SC VTE treatment, or anticoagulation in HIT.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -61,7 +61,7 @@
     "Chronic lymphocytic leukemia"
    ],
    "a": 0,
-   "e": "Correct: A. Schistocytes seen in the setting of thrombocytopenia. Hence, most concerning for MAHA – (Disseminated Intravascular Coagulation (DIC); Thrombotic Thrombocytopenic Purpura (TTP); Hemolytic Uremic Syndrome (HUS)\nHELLP syndrome; Malignant hypertension; Scleroderma;\nAntiphospholipid Syndrome (APS)\nOther medical causes: malignancy, renal allograft rejection, vasculitides\nDrugs: chemotherapy; Clopidogrel (Plavix) associated with TTP\nNonvascular causes: prosthetic valve (more common with mechanical, more common at aortic valve), LVAD, TIPS, coil embolization, patched AV shunt, AVM)",
+   "e": "Correct: A. Schistocytes seen in the setting of thrombocytopenia. Hence, most concerning for MAHA – (Disseminated Intravascular Coagulation (DIC); Thrombotic Thrombocytopenic Purpura (TTP); Hemolytic Uremic Syndrome (HUS)\nB: ITP gives low platelets with normal red cells and no schistocytes. Right for: isolated thrombocytopenia, a diagnosis of exclusion.\nC: Hypersplenism pools platelets but does not fragment red cells. Right for: moderate thrombocytopenia with an enlarged spleen.\nD: CLL shows small mature lymphocytes and smudge cells, not schistocytes. Right for: an older adult with lymphocytosis. (Week 12.)\nHELLP syndrome; Malignant hypertension; Scleroderma;\nAntiphospholipid Syndrome (APS)\nOther medical causes: malignancy, renal allograft rejection, vasculitides\nDrugs: chemotherapy; Clopidogrel (Plavix) associated with TTP\nNonvascular causes: prosthetic valve (more common with mechanical, more common at aortic valve), LVAD, TIPS, coil embolization, patched AV shunt, AVM)",
    "explainedBy": "elentra",
    "l": [],
    "img": [
@@ -78,7 +78,7 @@
     "Fibrin polymerization"
    ],
    "a": 1,
-   "e": "Correct: B. Interaction of Von Willebrand protein with platelets is associated with Primary hemostasis with the goal of forming a platelet plug.",
+   "e": "Correct: B. Interaction of Von Willebrand protein with platelets is associated with Primary hemostasis with the goal of forming a platelet plug.\nA: Fibrinolysis breaks the clot down after hemostasis. Right for: t-PA turning plasminogen into plasmin, which makes D-dimers.\nC: The coagulation cascade is secondary hemostasis. Right for: secondary hemostasis.\nD: Fibrin polymerization is clot formation, after secondary hemostasis. Right for: thrombin turning fibrinogen into fibrin, stabilized by factor XIII.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -92,7 +92,7 @@
     "Avoid antibiotics, supportive management and treat underlying cause"
    ],
    "a": 0,
-   "e": "Correct: A. Platelet transfusions has been shown to be deleterious with concerns for thrombotic events. Plasma exchange is key to replace the deficient ADAMTS13 in TTP. Steroids and rituximab are utilized to remove autoantibodies against ADAMTS13",
+   "e": "Correct: A. Platelet transfusions has been shown to be deleterious with concerns for thrombotic events. Plasma exchange is key to replace the deficient ADAMTS13 in TTP. Steroids and rituximab are utilized to remove autoantibodies against ADAMTS13\nB: Platelet transfusions are avoided in TTP. Right for: no case. Plasma exchange alone is right, the platelets are not.\nC: Steroids and rituximab fit, but platelets are avoided and plasma exchange is missing. Right for: no case.\nD: Avoiding antibiotics with supportive care is the HUS plan. Right for: hemolytic uremic syndrome.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -106,7 +106,7 @@
     "Factor XIII deficiency"
    ],
    "a": 3,
-   "e": "Correct: D. F9 deficiency will cause isolate prolonged aPTT, Protein S deficiency will not affect INR/aPTT and is a thrombotic condition, F5 Leiden will not affect INR/aPTT and is a thrombotic condition. F13 deficiency is the right answer and an important differential for neonatal bleeding.",
+   "e": "Correct: D. F9 deficiency will cause isolate prolonged aPTT, Protein S deficiency will not affect INR/aPTT and is a thrombotic condition, F5 Leiden will not affect INR/aPTT and is a thrombotic condition. F13 deficiency is the right answer and an important differential for neonatal bleeding.\nA: Factor IX deficiency gives an isolated long aPTT. Right for: hemophilia B.\nB: Protein S deficiency is a clotting disorder with normal tests. Right for: inherited thrombophilia with VTE.\nC: Factor V Leiden is a clotting disorder with normal tests. Right for: the most common inherited thrombophilia.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -120,7 +120,7 @@
     "Cryoprecipitate"
    ],
    "a": 1,
-   "e": "Correct: B. Platelets, unlike red blood cells, cryoppt and plasma, are stored at room temperature because platelets transfused after refrigeration at 4 degrees C are rapidly cleared from the circulation",
+   "e": "Correct: B. Platelets, unlike red blood cells, cryoppt and plasma, are stored at room temperature because platelets transfused after refrigeration at 4 degrees C are rapidly cleared from the circulation\nA: Red cells are stored at 4°C. Right for: the refrigerator product, kept up to 42 days.\nC: Plasma is frozen at -18°C. Right for: the freezer product, kept up to 1 year.\nD: Cryoprecipitate is frozen at -18°C. Right for: fibrinogen replacement, kept up to 1 year.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -135,7 +135,7 @@
     "Dabigatran"
    ],
    "a": 2,
-   "e": "Correct: C. Dalteparin (LMWH) is available as IV or subcutaneous administration. The rest are oral therapy – warfarin, edoxaban, rivaroxaban and dabigatran",
+   "e": "Correct: C. Dalteparin (LMWH) is available as IV or subcutaneous administration. The rest are oral therapy – warfarin, edoxaban, rivaroxaban and dabigatran\nA: True. Warfarin is oral. Right for: a true statement. Warfarin is an oral anticoagulant.\nB: True. Edoxaban, a direct Xa inhibitor, is oral. Right for: a true statement. Edoxaban is an oral anticoagulant.\nD: True. Rivaroxaban, a direct Xa inhibitor, is oral. Right for: a true statement. Rivaroxaban is an oral anticoagulant.\nE: True. Dabigatran, a direct thrombin inhibitor, is oral. Right for: a true statement. Dabigatran is an oral anticoagulant.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -149,7 +149,7 @@
     "Decreased INR and PTT"
    ],
    "a": 2,
-   "e": "Correct: C. In DIC, fibrinogen decreases with increase in INR and prolonged aPTT. Also, as fibrin degradation occurs, D-dimer is elevated. As DIC can induce hemolysis, anemia can occur instead of polycythemia",
+   "e": "Correct: C. In DIC, fibrinogen decreases with increase in INR and prolonged aPTT. Also, as fibrin degradation occurs, D-dimer is elevated. As DIC can induce hemolysis, anemia can occur instead of polycythemia\nA: D-dimer is high in DIC as fibrin breaks down. Right for: a negative D-dimer, used to rule out VTE.\nB: DIC causes anemia from hemolysis, not polycythemia. Right for: erythrocytosis, as in polycythemia vera.\nD: DIC raises the INR and PTT. Right for: no case. Clotting times do not fall below normal in disease.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -164,7 +164,7 @@
     "Chromosomal"
    ],
    "a": 2,
-   "e": "Correct: C. Severe hemophilia A and B is most likely which are inherited in an x-linked recessive manner. Severe hemophilia may cause spontaneous joint bleeding. Prophylactic factor replacement could help reduce bleeding events and preserve joint function",
+   "e": "Correct: C. Severe hemophilia A and B is most likely which are inherited in an x-linked recessive manner. Severe hemophilia may cause spontaneous joint bleeding. Prophylactic factor replacement could help reduce bleeding events and preserve joint function\nA: Autosomal dominant fits von Willebrand disease or thrombophilias, not a boy with joint bleeds. Right for: type 1 VWD or factor V Leiden.\nB: Autosomal recessive does not fit two affected brothers with joint bleeds on factor. Right for: sickle cell disease or β-thalassemia major.\nD: Multifactorial inheritance does not fit a single factor deficiency. Right for: common complex traits. (Outside the notes.)\nE: No chromosome disorder causes hemophilia. Right for: trisomies such as Down syndrome.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -179,7 +179,7 @@
     "Factor VII"
    ],
    "a": 2,
-   "e": "Correct: C. The vitamin K dependent factors are II, VII, IX and X, plus proteins C and S (Nicole's Notes, Hemostasis: vitamin K dependent X, IX, VII, II). Factor XI is not vitamin K dependent.",
+   "e": "Correct: C. The vitamin K dependent factors are II, VII, IX and X, plus proteins C and S (Nicole's Notes, Hemostasis: vitamin K dependent X, IX, VII, II). Factor XI is not vitamin K dependent.\nA: True. Factor IX is vitamin K dependent. Right for: a true statement. Factor IX is a vitamin K dependent factor.\nB: True. Factor II is vitamin K dependent. Right for: a true statement. Factor II is a vitamin K dependent factor.\nD: True. Protein C is vitamin K dependent. Right for: a true statement. Protein C is a vitamin K dependent factor.\nE: True. Factor VII is vitamin K dependent. Right for: a true statement. Factor VII is a vitamin K dependent factor.",
    "explainedBy": "nexus",
    "l": []
   }

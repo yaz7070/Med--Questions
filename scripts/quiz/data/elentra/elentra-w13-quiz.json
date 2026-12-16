@@ -17,7 +17,7 @@
     "Enterococcus species"
    ],
    "a": 1,
-   "e": "Correct: B. Coagulase-negative staphylococci are common skin flora and may contaminate a blood culture during collection, especially when only one of several sets is positive. By contrast, S. aureus, E. coli, and Enterococcus species are more often clinically significant when recovered from blood. Interpretation must still consider the patient's symptoms, intravascular devices, and the number and timing of positive cultures.",
+   "e": "Correct: B. Coagulase-negative staphylococci are common skin flora and may contaminate a blood culture during collection, especially when only one of several sets is positive. By contrast, S. aureus, E. coli, and Enterococcus species are more often clinically significant when recovered from blood. Interpretation must still consider the patient's symptoms, intravascular devices, and the number and timing of positive cultures.\nA: S. aureus in any blood culture is usually a true pathogen. Right for: a blood isolate that is almost never a contaminant.\nC: E. coli in blood is usually a true pathogen. Right for: Gram-negative bacteremia from a urinary or abdominal source.\nD: Enterococcus in blood is usually clinically significant. Right for: bacteremia from a urinary or abdominal source.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -32,7 +32,7 @@
     "Interleukin-12"
    ],
    "a": 1,
-   "e": "Correct: B. Interleukin-4 promotes Th2 differentiation and supports antibody-mediated responses. Interferon-gamma, interleukin-2, and lymphotoxin are associated with Th1 activity. Interleukin-12 is produced mainly by antigen-presenting cells and promotes differentiation toward a Th1 response.",
+   "e": "Correct: B. Interleukin-4 promotes Th2 differentiation and supports antibody-mediated responses. Interferon-gamma, interleukin-2, and lymphotoxin are associated with Th1 activity. Interleukin-12 is produced mainly by antigen-presenting cells and promotes differentiation toward a Th1 response.\nA: IFN-gamma is a Th1 cytokine. Right for: Th1 activation of macrophages.\nC: Lymphotoxin is linked to Th1 activity. Right for: a Th1 response.\nD: IL-2 is linked to Th1 activity. Right for: T cell growth and Th1 responses.\nE: IL-12 comes from APCs and drives Th1. Right for: pushing naive T cells toward Th1.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -47,7 +47,7 @@
     "TAP transporters"
    ],
    "a": 0,
-   "e": "Correct: A. Extracellular antigens taken up by phagocytosis are processed in endosomal or lysosomal compartments and are presented on HLA class II molecules to CD4-positive T cells. HLA class I presentation typically involves cytosolic proteins processed by proteasomes and transported into the endoplasmic reticulum by TAP.",
+   "e": "Correct: A. Extracellular antigens taken up by phagocytosis are processed in endosomal or lysosomal compartments and are presented on HLA class II molecules to CD4-positive T cells. HLA class I presentation typically involves cytosolic proteins processed by proteasomes and transported into the endoplasmic reticulum by TAP.\nB: Class I shows cytosolic proteins to CD8 T cells. Right for: viral proteins made inside the cell.\nC: Cytosolic proteases cut proteins for class I. Right for: the class I pathway.\nD: The ER loads peptides onto class I. Right for: the class I pathway.\nE: TAP moves cytosolic peptides into the ER for class I. Right for: the class I pathway.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -62,7 +62,7 @@
     "All of the above are correct."
    ],
    "a": 4,
-   "e": "Correct: E. Viruses cause most episodes of acute pharyngitis. Group A streptococcal pharyngitis can be followed by acute rheumatic fever, and timely antibiotic therapy reduces this risk. Throat culture is a standard laboratory method for confirming S. pyogenes, although rapid antigen tests and nucleic acid amplification tests may also be used depending on local practice.",
+   "e": "Correct: E. Viruses cause most episodes of acute pharyngitis. Group A streptococcal pharyngitis can be followed by acute rheumatic fever, and timely antibiotic therapy reduces this risk. Throat culture is a standard laboratory method for confirming S. pyogenes, although rapid antigen tests and nucleic acid amplification tests may also be used depending on local practice.\nA: True, but only part of the answer. Right for: the cause of most sore throats.\nB: True, but only part of the answer. Right for: the late complication of GAS pharyngitis.\nC: True, but only part of the answer. Right for: why we treat GAS pharyngitis.\nD: True, but only part of the answer. Right for: the standard test for GAS.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -77,7 +77,7 @@
     "Pseudomonas aeruginosa"
    ],
    "a": 4,
-   "e": "Correct: E. Pseudomonas aeruginosa is a motile, oxidase-positive, non-fermenting Gram-negative rod. Pyocyanin production, a grape-like odor, hospital-associated infection, and substantial intrinsic or acquired antimicrobial resistance are classic clues.",
+   "e": "Correct: E. Pseudomonas aeruginosa is a motile, oxidase-positive, non-fermenting Gram-negative rod. Pyocyanin production, a grape-like odor, hospital-associated infection, and substantial intrinsic or acquired antimicrobial resistance are classic clues.\nA: E. coli ferments lactose and is oxidase negative. Right for: UTI and Gram-negative sepsis from the gut.\nB: Y. pestis is not a hospital non-fermenter. Right for: plague.\nC: S. Typhi is oxidase negative. Right for: typhoid fever.\nD: Shigella is non-motile and oxidase negative. Right for: bloody dysentery.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -92,7 +92,7 @@
     "Reduced glucose uptake and cellular metabolism"
    ],
    "a": 2,
-   "e": "Correct: C. Co-stimulatory signaling, such as CD28 binding to B7 molecules, supports T-cell survival, interleukin-2 production, proliferation, and increased cellular metabolism. Inadequate co-stimulation can instead result in anergy.",
+   "e": "Correct: C. Co-stimulatory signaling, such as CD28 binding to B7 molecules, supports T-cell survival, interleukin-2 production, proliferation, and increased cellular metabolism. Inadequate co-stimulation can instead result in anergy.\nA: Co-stimulation does not load antigen onto MHC. Right for: no case.\nB: Anergy follows a lack of co-stimulation. Right for: signal 1 without signal 2.\nD: Co-stimulation raises IL-2, not lowers it. Right for: no case.\nE: Co-stimulation raises metabolism. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -107,7 +107,7 @@
     "No investigations; treat empirically for cystitis"
    ],
    "a": 3,
-   "e": "Correct: D. Urinalysis can support a diagnosis of cystitis, and urine culture can identify the organism and its antimicrobial susceptibility pattern. Because a new sexual partner raises the possibility of urethritis, nucleic acid amplification testing for N. gonorrhoeae and C. trachomatis should also be considered. In routine practice, urine culture is not required for every uncomplicated cystitis case, so testing should be adapted to the clinical context and local guidelines.",
+   "e": "Correct: D. Urinalysis can support a diagnosis of cystitis, and urine culture can identify the organism and its antimicrobial susceptibility pattern. Because a new sexual partner raises the possibility of urethritis, nucleic acid amplification testing for N. gonorrhoeae and C. trachomatis should also be considered. In routine practice, urine culture is not required for every uncomplicated cystitis case, so testing should be adapted to the clinical context and local guidelines.\nA: Urinalysis alone misses the organism and STIs. Right for: supporting a diagnosis of cystitis.\nB: Culture alone misses urethritis from an STI. Right for: finding the organism and its susceptibility.\nC: NAAT alone misses cystitis. Right for: urethritis from gonorrhea or chlamydia.\nE: A new partner means STIs need testing. Right for: simple cystitis with no STI risk.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -122,7 +122,7 @@
     "Peptidoglycan"
    ],
    "a": 3,
-   "e": "Correct: D. Pattern-recognition receptors detect conserved microbial structures such as mannans, lipopolysaccharide, viral nucleic acids, and peptidoglycan. Pertussis toxin is a secreted virulence protein rather than one of the classic conserved structural patterns recognized by these receptors.",
+   "e": "Correct: D. Pattern-recognition receptors detect conserved microbial structures such as mannans, lipopolysaccharide, viral nucleic acids, and peptidoglycan. Pertussis toxin is a secreted virulence protein rather than one of the classic conserved structural patterns recognized by these receptors.\nA: Mannans are a classic PAMP. Right for: a fungal PAMP.\nB: LPS is a classic PAMP, seen by TLR4. Right for: a Gram-negative PAMP.\nC: Viral RNA is a classic PAMP. Right for: a viral PAMP.\nE: Peptidoglycan is a classic PAMP. Right for: a bacterial PAMP.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -137,7 +137,7 @@
     "Staphylococcus epidermidis from Streptococcus pyogenes"
    ],
    "a": 1,
-   "e": "Correct: B. Staphylococcus aureus is typically coagulase positive, whereas Staphylococcus epidermidis and most other coagulase-negative staphylococci are coagulase negative. The test is therefore used after identifying a Gram-positive, catalase-positive coccus as a staphylococcus.",
+   "e": "Correct: B. Staphylococcus aureus is typically coagulase positive, whereas Staphylococcus epidermidis and most other coagulase-negative staphylococci are coagulase negative. The test is therefore used after identifying a Gram-positive, catalase-positive coccus as a staphylococcus.\nA: Catalase separates staphylococci from streptococci first. Right for: the catalase test.\nC: Neither organism is a staphylococcus. Right for: no case.\nD: Gram stain separates these two. Right for: the Gram stain.\nE: Catalase separates these two. Right for: the catalase test.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -151,7 +151,7 @@
     "Cutaneous arterioles sense temperature changes and then initiate vasoconstriction or vasodilation."
    ],
    "a": 2,
-   "e": "Correct: C. Thermoreceptors are sensors, whereas sweat glands, skeletal muscles, and cutaneous blood vessels act as effectors. Brown adipose tissue generates heat in response to cold, not heat. The hypothalamus serves as the integrating control centre and coordinates responses such as sweating, shivering, vasodilation, and vasoconstriction.",
+   "e": "Correct: C. Thermoreceptors are sensors, whereas sweat glands, skeletal muscles, and cutaneous blood vessels act as effectors. Brown adipose tissue generates heat in response to cold, not heat. The hypothalamus serves as the integrating control centre and coordinates responses such as sweating, shivering, vasodilation, and vasoconstriction.\nA: Thermoreceptors are sensors, not effectors. Right for: no case.\nB: Brown fat makes heat in the cold. Right for: the response to cold.\nD: Arterioles are effectors and do not sense temperature. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -165,7 +165,7 @@
     "None of the above"
    ],
    "a": 0,
-   "e": "Correct: A. Real-time reverse-transcription PCR detects viral RNA, so it is a molecular test. Antigen tests detect viral proteins, whereas serologic tests detect antibodies produced by the patient.",
+   "e": "Correct: A. Real-time reverse-transcription PCR detects viral RNA, so it is a molecular test. Antigen tests detect viral proteins, whereas serologic tests detect antibodies produced by the patient.\nB: Antigen tests detect viral proteins. Right for: a rapid antigen test.\nC: Serology detects the patient's antibodies. Right for: past infection or immunity.\nD: PCR for RNA is a molecular test. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -179,7 +179,7 @@
     "Gram-negative cocci"
    ],
    "a": 2,
-   "e": "Correct: C. The organisms retain the purple crystal-violet stain, indicating that they are Gram positive. Their spherical shape and grape-like clustered arrangement are characteristic of staphylococci.",
+   "e": "Correct: C. The organisms retain the purple crystal-violet stain, indicating that they are Gram positive. Their spherical shape and grape-like clustered arrangement are characteristic of staphylococci.\nA: Chains mean streptococci. Right for: streptococci.\nB: Bacilli are rods. Right for: rods such as Listeria or Clostridium.\nD: Gram-negative cocci stain pink. Right for: Neisseria.",
    "explainedBy": "elentra",
    "l": [],
    "img": [

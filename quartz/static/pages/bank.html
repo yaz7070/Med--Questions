@@ -269,6 +269,8 @@ h2.ph{font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:-
 .lk{flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--line);color:var(--muted);font-family:var(--display);font-weight:700;font-size:12px;transform:translateY(-1px)}
 .lk.ok{background:var(--ok);color:var(--paper)}
 .fb .alt{color:var(--muted)}
+.fb .rf{display:block;margin-top:3px;color:var(--ink,inherit)}
+.fb .rf b{font-weight:600}
 .fb .take{border-left:3px solid var(--accent);padding:2px 0 2px 12px}
 .fb .take b{color:var(--accent)}
 .fb .core{background:var(--soft);border-radius:8px;padding:10px 14px;color:var(--ink);font-weight:600}
@@ -1291,11 +1293,12 @@ setInterval(()=>{
   if(ses.t%10===0) saveSes();
 }, 1000);
 let justAns=null;   // the question you just answered, so its options animate once
+function altLine(k,t){ const i=t.indexOf(" Right for: "); return `<p class="alt"><span class="lk">${k}</span><span>${i<0?esc(t):esc(t.slice(0,i))+`<span class="rf"><b>Right for:</b> ${esc(t.slice(i+12))}</span>`}</span></p>`; }
 function fmtLine(t){
   let m;
   if((m=t.match(/^Correct:\s*([A-K](?:(?:, | and )[A-K])*)\.?\s*(.*)$/)) || (m=t.match(/^([A-K]) is correct\.?\s*(.*)$/)))
     return `<p class="why"><span class="lk ok ${m[1].length>1?"multi":""}">${m[1]}</span><span>${esc(m[2])}</span></p>`;
-  if((m=t.match(/^([A-K]):\s*(.*)$/))) return `<p class="alt"><span class="lk">${m[1]}</span><span>${esc(m[2])}</span></p>`;
+  if((m=t.match(/^([A-K]):\s*(.*)$/))) return altLine(m[1],m[2]);
   if((m=t.match(/^Core concept:\s*(.*)$/i))) return `<p class="core"><b>Core concept.</b> ${esc(m[1])}</p>`;
   if((m=t.match(/^(What to know|Takeaway|High yield|High-yield|Key point):\s*(.*)$/i))) return `<p class="take"><b>What to know.</b> ${esc(m[2])}</p>`;
   if((m=t.match(/^(Clues|Red herring):\s*(.*)$/i))) return `<p class="take"><b>${esc(m[1])}.</b> ${esc(m[2])}</p>`;
@@ -1323,7 +1326,7 @@ function renderSes(){
     /* What to study: the week, and the module from the question's objectives (or its topic when it has none). */
     const topic = q.c && !/^Week \d+$/.test(q.c) ? q.c : "";
     const study = `<div class="study"><span class="sl">Study this</span><span><b>Week ${q.w}</b>: ${esc(D.weeks[q.w]||"")}</span>${q.m&&q.m.length?`<span><b>Module</b>: ${q.m.map(([w,m])=>esc(m)+(w!==q.w?` (Week ${w})`:"")).join("; ")}</span>`:topic?`<span><b>Topic</b>: ${esc(topic)}</span>`:""}</div>`;
-    const xby = (q.src==="elentra" && q.x==="nexus" ? `<p class="xby">Explanation written by Nexus</p>` : "") + (q.sa ? `<p class="xby">Short answer in Elentra. Options built from Elentra's key.</p>` : "");
+    const xby = (q.src==="elentra" ? (q.x==="nexus" ? `<p class="xby">Explanation written by Nexus</p>` : /^[A-K]:/m.test(q.e||"") ? `<p class="xby">Rationale from Elentra. Notes on the other options written by Nexus.</p>` : "") : "") + (q.sa ? `<p class="xby">Short answer in Elentra. Options built from Elentra's key.</p>` : "");
     fb = `<div class="fb" role="status"><div class="verdict ${ok?"ok":"bad"}">${ok?"Correct.":(multi(q)?partial(q,a)+" ":"Incorrect. ")+"The answer is "+keyOf(q).map(i=>L[i]).join(", ")+"."}</div>${coreFirst(q.e).map(fmtLine).join("")}${imgs(q.eimg)}${study}${objs}${xby}${ses.mode==="test"?"":`<div class="fbtools"><button class="btn ghost" id="redo">Reset and redo this question</button></div>`}</div>`;
   }
   else if(tm && a!==null) fb = `<div class="pending">Answer saved. You can change it until you submit the test.</div>`;

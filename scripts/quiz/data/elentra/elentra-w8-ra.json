@@ -18,7 +18,7 @@
     "It is impossible to predict the effect"
    ],
    "a": 2,
-   "e": "Correct: C. The correct answer is C – there would be more drug absorbed as most of the drug dose enters circulation through the vascular beds in the oral cavity without seeing the liver first. The fraction of the dose that is swallowed will be subjected to first pass metabolism.",
+   "e": "Correct: C. The correct answer is C – there would be more drug absorbed as most of the drug dose enters circulation through the vascular beds in the oral cavity without seeing the liver first. The fraction of the dose that is swallowed will be subjected to first pass metabolism.\nA: Sublingual absorption skips the liver, so more drug, not less, reaches the blood. Right for: oral dosing of a drug with high first-pass metabolism.\nB: Skipping first-pass metabolism changes the amount absorbed. Right for: a drug with no first-pass metabolism.\nD: The oral mucosa absorbs the drug well. Right for: no case.\nE: The effect is predictable. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -33,7 +33,7 @@
     "More effective pain relief, fewer side effects"
    ],
    "a": 3,
-   "e": "Correct: D. The correct answer is D – More effective pain relief but with the risk of serious side effects including respiratory depression and potentially death. A single dose may not produce any appreciable effects but over time the increased metabolism will result in more morphine and the risk of morphine side effects.",
+   "e": "Correct: D. The correct answer is D – More effective pain relief but with the risk of serious side effects including respiratory depression and potentially death. A single dose may not produce any appreciable effects but over time the increased metabolism will result in more morphine and the risk of morphine side effects.\nA: More morphine is made over several days. Right for: a single dose, which may show no clear effect.\nB: Ultrarapid metabolism makes more morphine, so pain relief improves. Right for: no case.\nC: Less relief and fewer side effects fit a poor metabolizer. Right for: a CYP2D6 poor metabolizer.\nE: More morphine brings more side effects, not fewer. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -47,7 +47,7 @@
     "Steady-state concentration"
    ],
    "a": 0,
-   "e": "Correct: A. Half-life (t1/2) is the time for the blood concentration of a drug to decline by one-half. A dose is usually removed after 3 to 5 half-lives (Nicole's Notes, Clinical Pharmacology).",
+   "e": "Correct: A. Half-life (t1/2) is the time for the blood concentration of a drug to decline by one-half. A dose is usually removed after 3 to 5 half-lives (Nicole's Notes, Clinical Pharmacology).\nB: A loading dose is a larger first dose. Right for: reaching therapeutic levels faster.\nC: The therapeutic window is a range of concentrations. Right for: levels above the minimum effective but below toxic.\nD: Steady state is a concentration, not a time or a dose. Right for: input rate equal to elimination rate.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -61,7 +61,7 @@
     "Steady-state concentration"
    ],
    "a": 3,
-   "e": "Correct: D. Steady-state concentration is reached when the rate of drug input equals the rate of elimination.",
+   "e": "Correct: D. Steady-state concentration is reached when the rate of drug input equals the rate of elimination.\nA: Half-life is the time for blood levels to fall by half. Right for: how long a drug takes to clear, about 3 to 5 half-lives.\nB: A loading dose is a larger first dose. Right for: reaching therapeutic levels faster.\nC: The therapeutic window is a range of concentrations. Right for: levels above the minimum effective but below toxic.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -75,7 +75,7 @@
     "Steady-state concentration"
    ],
    "a": 2,
-   "e": "Correct: C. The therapeutic window is the range between the minimum effective concentration and the toxic concentration.",
+   "e": "Correct: C. The therapeutic window is the range between the minimum effective concentration and the toxic concentration.\nA: Half-life is the time for blood levels to fall by half. Right for: how long a drug takes to clear, about 3 to 5 half-lives.\nB: A loading dose is a larger first dose. Right for: reaching therapeutic levels faster.\nD: Steady state is a concentration, not a time or a dose. Right for: input rate equal to elimination rate.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -89,7 +89,7 @@
     "Steady-state concentration"
    ],
    "a": 1,
-   "e": "Correct: B. A loading dose is larger than the maintenance dose and reaches therapeutic concentrations more rapidly (Nicole's Notes, Clinical Pharmacology).",
+   "e": "Correct: B. A loading dose is larger than the maintenance dose and reaches therapeutic concentrations more rapidly (Nicole's Notes, Clinical Pharmacology).\nA: Half-life is the time for blood levels to fall by half. Right for: how long a drug takes to clear, about 3 to 5 half-lives.\nC: The therapeutic window is a range of concentrations. Right for: levels above the minimum effective but below toxic.\nD: Steady state is a concentration, not a time or a dose. Right for: input rate equal to elimination rate.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -104,7 +104,7 @@
     "Non-competitive antagonist"
    ],
    "a": 3,
-   "e": "Correct: D. The answer is D – Competitive antagonist; Note that naloxone has shifted the dose response curve for morphine to the right. That means that a higher concentration of morphine is needed to promote the maximal effect. Since morphine can still achieve Emax in the presence of naloxone, this is a competitive antagonist. If you add more morphine you can displace naloxone. The purple curve represents morphine in the presence of a non-competitive antagonist (same EC50 but lower Emax). It could also represent a partial agonist.",
+   "e": "Correct: D. The answer is D – Competitive antagonist; Note that naloxone has shifted the dose response curve for morphine to the right. That means that a higher concentration of morphine is needed to promote the maximal effect. Since morphine can still achieve Emax in the presence of naloxone, this is a competitive antagonist. If you add more morphine you can displace naloxone. The purple curve represents morphine in the presence of a non-competitive antagonist (same EC50 but lower Emax). It could also represent a partial agonist.\nA: A full agonist would add effect, not shift the curve right. Right for: a drug that reaches Emax on its own.\nB: A partial agonist lowers the maximal effect. Right for: a curve with a lower Emax.\nC: An inverse agonist gives the opposite effect. Right for: no case.\nE: A non-competitive antagonist lowers Emax with the same EC50. Right for: the purple curve.",
    "explainedBy": "elentra",
    "l": [],
    "img": [
@@ -122,7 +122,7 @@
     "At higher concentrations, the pharmacological targets (enzyme molecules) are saturated and thus, an increase in dose has little effect in the response"
    ],
    "a": 1,
-   "e": "Correct: B. the correct answer is B. Some drugs present a close to linear dose-response relationship; for those, the response is proportional to the changes in dose. For other drugs, doubling the dose produce an effect that is much lower or much higher than double. For warfarin, if you compare two concentrations (200 and 400 ng/ml), the response seems to be lower than expected. If you then compare it at higher concentrations, doubling the dose produces a response that is much higher than expected. At higher concentrations, warfarin dose-response curve seems to present an exponential relationship. Therefore, options A and E are incorrect. Patient B is more sensitive to warfarin than patient A. Patient B need 400 ng/ml of warfarin to achieve and INR of 2.5 while patient A required a higher dose (close to 600 nm/ml). This can be related to the patient genetic background. Since this patient is more sensitive to warfarin, they are at a higher risk of developing and adverse effect than patient A when given the same dose. If you interpret efficacy as the ability to achieve an INR of 5 (maximal response presented in this figure), then warfarin is equally efficacious in both patients. The difference is that the dose required to achieve and INR of 5 is different in both patients.",
+   "e": "Correct: B. the correct answer is B. Some drugs present a close to linear dose-response relationship; for those, the response is proportional to the changes in dose. For other drugs, doubling the dose produce an effect that is much lower or much higher than double. For warfarin, if you compare two concentrations (200 and 400 ng/ml), the response seems to be lower than expected. If you then compare it at higher concentrations, doubling the dose produces a response that is much higher than expected. At higher concentrations, warfarin dose-response curve seems to present an exponential relationship. Therefore, options A and E are incorrect. Patient B is more sensitive to warfarin than patient A. Patient B need 400 ng/ml of warfarin to achieve and INR of 2.5 while patient A required a higher dose (close to 600 nm/ml). This can be related to the patient genetic background. Since this patient is more sensitive to warfarin, they are at a higher risk of developing and adverse effect than patient A when given the same dose. If you interpret efficacy as the ability to achieve an INR of 5 (maximal response presented in this figure), then warfarin is equally efficacious in both patients. The difference is that the dose required to achieve and INR of 5 is different in both patients.\nA: Warfarin's dose-response is not linear. Right for: a drug with a close to linear dose-response.\nC: Patient B is more sensitive, so B bleeds first. Right for: no case.\nD: Both reach the same maximal INR, so efficacy is equal. Right for: no case.\nE: At high levels the curve rises steeply, not flat. Right for: a drug that saturates its targets.",
    "explainedBy": "elentra",
    "l": [],
    "img": [

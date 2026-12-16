@@ -13,7 +13,7 @@
     "Multiple problems or multisystem"
    ],
    "a": 1,
-   "e": "Correct: B. She came for screening advice after a family diagnosis, with a normal exam. Cancer and metabolic screening such as a Pap test or fecal blood test is the preventative care or health promotion presentation.\nA: Undifferentiated means a symptom not specific to one body system, such as fatigue. Her fatigue has a clear cause and is not why she came.\nC: Life threatening relates to the ABCs. Her vitals and exam are normal.\nD: Single typical means a symptom specific to one body system, such as diarrhea. She has no bowel symptoms.\nE: Multiple problems means several symptoms across body systems. Her cough has settled and her fatigue is explained.\nRed herring: The fatigue tempts undifferentiated, and the recent cough plus fatigue tempts multisystem. Both are explained or resolved, and her stated reason for the visit is screening.\nTakeaway: The five types are undifferentiated, single typical, multiple problems or multisystem, life threatening, and preventative care or health promotion.",
+   "e": "Correct: B. She came for screening advice after a family diagnosis, with a normal exam. Cancer and metabolic screening such as a Pap test or fecal blood test is the preventative care or health promotion presentation.\nA: Undifferentiated means a symptom not specific to one body system, such as fatigue. Her fatigue has a clear cause and is not why she came. Right for: a patient whose main concern is fatigue or weight loss with no clear system.\nC: Life threatening relates to the ABCs. Her vitals and exam are normal. Right for: a patient with failing airway, breathing or circulation.\nD: Single typical means a symptom specific to one body system, such as diarrhea. She has no bowel symptoms. Right for: a patient who comes in for diarrhea or a sore knee alone.\nE: Multiple problems means several symptoms across body systems. Her cough has settled and her fatigue is explained. Right for: a patient with active symptoms in several systems at once.\nRed herring: The fatigue tempts undifferentiated, and the recent cough plus fatigue tempts multisystem. Both are explained or resolved, and her stated reason for the visit is screening.\nTakeaway: The five types are undifferentiated, single typical, multiple problems or multisystem, life threatening, and preventative care or health promotion.",
    "l": [
     "W1 3.3"
    ]
@@ -29,7 +29,7 @@
     "Life threatening"
    ],
    "a": 4,
-   "e": "Correct: E. Low oxygen saturation, low blood pressure and fast breathing point to a breathing and circulation problem. A life threatening presentation is managed by the ABCs first, and the diagnostic pathway starts with asking if the patient is stable.\nA: Screening has no place while his airway, breathing and circulation are failing.\nB: His week of tiredness is undifferentiated, but it is not what threatens him now.\nC: He has symptoms in several systems, but the unstable vitals take priority over sorting them.\nD: Knee swelling or diarrhea alone would be single typical. Neither explains his vitals.\nRed herring: The fatigue, knee effusion and loose stools tempt undifferentiated, single typical or multisystem labels. His SpO2 of 84% and BP of 88/52 make this a life threatening presentation that comes first.\nTakeaway: Step one of the diagnostic pathway is: Is the patient stable? Vitals?",
+   "e": "Correct: E. Low oxygen saturation, low blood pressure and fast breathing point to a breathing and circulation problem. A life threatening presentation is managed by the ABCs first, and the diagnostic pathway starts with asking if the patient is stable.\nA: Screening has no place while his airway, breathing and circulation are failing. Right for: a well patient who comes for a Pap test or fecal blood test.\nB: His week of tiredness is undifferentiated, but it is not what threatens him now. Right for: a stable patient whose main problem is fatigue.\nC: He has symptoms in several systems, but the unstable vitals take priority over sorting them. Right for: a stable patient with problems in several systems.\nD: Knee swelling or diarrhea alone would be single typical. Neither explains his vitals. Right for: a stable patient with one symptom in one system.\nRed herring: The fatigue, knee effusion and loose stools tempt undifferentiated, single typical or multisystem labels. His SpO2 of 84% and BP of 88/52 make this a life threatening presentation that comes first.\nTakeaway: Step one of the diagnostic pathway is: Is the patient stable? Vitals?",
    "l": [
     "W1 3.2",
     "W1 3.3"
@@ -46,7 +46,7 @@
     "Being realistic"
    ],
    "a": 3,
-   "e": "Correct: D. Agreeing on problems, goals, roles and a mutual decision about the walking program, physiotherapy and return to work is finding common ground, component 3.\nA: Exploring disease and illness uses the history, exam, investigations and FIFE. Asking what he fears is that step, but the question asks about the agreed plan.\nB: Prevention and health promotion would add screening or risk reduction, which is not the focus here.\nC: Understanding the whole person looks at proximal and distal contexts, such as his job and family.\nE: Being realistic is component 6 and concerns time and resources, not a shared decision.\nRed herring: His fears about his father's disc and his lost hockey game tempt the illness experience and whole person components. The question asks about the plan both parties agreed on, which is common ground.\nTakeaway: The six components in order: illness and disease, whole person, common ground, prevention, relationship, realistic.",
+   "e": "Correct: D. Agreeing on problems, goals, roles and a mutual decision about the walking program, physiotherapy and return to work is finding common ground, component 3.\nA: Exploring disease and illness uses the history, exam, investigations and FIFE. Asking what he fears is that step, but the question asks about the agreed plan. Right for: asking about his feelings, ideas, function and expectations.\nB: Prevention and health promotion would add screening or risk reduction, which is not the focus here. Right for: offering screening or advice to lower future risk.\nC: Understanding the whole person looks at proximal and distal contexts, such as his job and family. Right for: exploring how his work, family and culture shape his illness.\nE: Being realistic is component 6 and concerns time and resources, not a shared decision. Right for: planning care around limited time and resources.\nRed herring: His fears about his father's disc and his lost hockey game tempt the illness experience and whole person components. The question asks about the plan both parties agreed on, which is common ground.\nTakeaway: The six components in order: illness and disease, whole person, common ground, prevention, relationship, realistic.",
    "l": [
     "W1 5.1"
    ]
@@ -62,7 +62,7 @@
     "What do you think is causing these headaches?"
    ],
    "a": 1,
-   "e": "Correct: B. Expectations ask what the patient hopes to get out of the medical visit. Asking what she hoped to get from the visit targets that component directly.\nA: Asking how the symptom makes her feel explores Feelings.\nC: Family history is part of the history, not FIFE.\nD: Asking about the effect on work and enjoyment explores Function.\nE: Asking what she thinks is wrong explores Ideas.\nRed herring: Her aunt's brain tumour tempts a fear question, which is Ideas or family history. You already know you want her hopes for the visit, which is Expectations.\nTakeaway: FIFE: Feelings, Ideas, Function, Expectations.",
+   "e": "Correct: B. Expectations ask what the patient hopes to get out of the medical visit. Asking what she hoped to get from the visit targets that component directly.\nA: Asking how the symptom makes her feel explores Feelings. Right for: the Feelings part of FIFE.\nC: Family history is part of the history, not FIFE. Right for: taking the family history.\nD: Asking about the effect on work and enjoyment explores Function. Right for: the Function part of FIFE.\nE: Asking what she thinks is wrong explores Ideas. Right for: the Ideas part of FIFE.\nRed herring: Her aunt's brain tumour tempts a fear question, which is Ideas or family history. You already know you want her hopes for the visit, which is Expectations.\nTakeaway: FIFE: Feelings, Ideas, Function, Expectations.",
    "l": [
     "W1 5.1",
     "W1 5.3"
@@ -79,7 +79,7 @@
     "Only order tests which will change patient management, and seek clarification if a test was ordered unnecessarily"
    ],
    "a": 0,
-   "e": "Correct: A. No test would change management for a mild viral picture, and ordering the x-ray because the preceptor did last week would be anticipating her preference. Both principles support ordering nothing.\nB: Discussing necessity with the patient fits, but no test was ordered for you to question.\nC: The least invasive option still assumes a test is needed. No test has been ordered for you to question.\nD: The learning experience principle fits your wish to see a requisition, but least invasive testing does not apply when no test is needed.\nE: Changing management fits, but no test has been ordered for you to question.\nRed herring: Your wish to learn the requisition tempts the learning experience principle, and the patient's request tempts the discussion principle. The two that best justify ordering nothing are management change and not anticipating preceptor preference, since the preceptor's past habit is what would drive the order.\nTakeaway: Choosing Wisely Canada lists six principles for learners.",
+   "e": "Correct: A. No test would change management for a mild viral picture, and ordering the x-ray because the preceptor did last week would be anticipating her preference. Both principles support ordering nothing.\nB: Discussing necessity with the patient fits, but no test was ordered for you to question. Right for: a preceptor has ordered a test that seems unneeded.\nC: The least invasive option still assumes a test is needed. No test has been ordered for you to question. Right for: choosing between tests when one is needed and another was ordered without reason.\nD: The learning experience principle fits your wish to see a requisition, but least invasive testing does not apply when no test is needed. Right for: a needed test where you might pick a more invasive one to learn from.\nE: Changing management fits, but no test has been ordered for you to question. Right for: an unneeded test already ordered by someone else.\nRed herring: Your wish to learn the requisition tempts the learning experience principle, and the patient's request tempts the discussion principle. The two that best justify ordering nothing are management change and not anticipating preceptor preference, since the preceptor's past habit is what would drive the order.\nTakeaway: Choosing Wisely Canada lists six principles for learners.",
    "l": [
     "W1 7.3",
     "W1 7.5"
@@ -96,7 +96,7 @@
     "Metabolic or mental health"
    ],
    "a": 1,
-   "e": "Correct: B. A medication started by a clinician three weeks before the confusion is an iatrogenic cause. The I in VITAMIN C&D stands for iatrogenic.\nA: Vascular causes are possible with her blood pressure, but she has no focal weakness.\nC: Degenerative causes develop slowly. She was managing her finances until two weeks ago.\nD: Her head injury fits traumatic, but she had no loss of consciousness and the confusion followed the new drug.\nE: Thyroid disease or grief would fall under metabolic or mental health. Her TSH was normal and grief does not explain a two-week change.\nRed herring: The fall tempts traumatic, the thyroid history and bereavement tempt metabolic or mental health, and her high blood pressure tempts vascular. The timing after a new drug and the dry mouth point to an iatrogenic cause.\nTakeaway: VITAMIN C&D: vascular, infection or inflammation, traumatic or toxic, autoimmune, metabolic or mental health, iatrogenic, neoplastic, congenital, degenerative.",
+   "e": "Correct: B. A medication started by a clinician three weeks before the confusion is an iatrogenic cause. The I in VITAMIN C&D stands for iatrogenic.\nA: Vascular causes are possible with her blood pressure, but she has no focal weakness. Right for: sudden confusion with focal weakness, as in a stroke.\nC: Degenerative causes develop slowly. She was managing her finances until two weeks ago. Right for: slow decline over months to years, as in dementia.\nD: Her head injury fits traumatic, but she had no loss of consciousness and the confusion followed the new drug. Right for: confusion after a significant head injury or a toxin.\nE: Thyroid disease or grief would fall under metabolic or mental health. Her TSH was normal and grief does not explain a two-week change. Right for: confusion with an abnormal TSH, sodium or glucose, or a mood disorder.\nRed herring: The fall tempts traumatic, the thyroid history and bereavement tempt metabolic or mental health, and her high blood pressure tempts vascular. The timing after a new drug and the dry mouth point to an iatrogenic cause.\nTakeaway: VITAMIN C&D: vascular, infection or inflammation, traumatic or toxic, autoimmune, metabolic or mental health, iatrogenic, neoplastic, congenital, degenerative.",
    "l": [
     "W1 6.3",
     "W1 6.4"
@@ -113,7 +113,7 @@
     "Punch biopsy"
    ],
    "a": 2,
-   "e": "Correct: C. Fine needle aspiration samples cells and suits a palpable or deep lesion. That matches a palpable neck node and a request for cells with the least invasion.\nA: Needle core biopsy samples tissue and suits deeper lesions.\nB: Excisional biopsy removes tissue for diagnosis and treatment, which goes beyond the request.\nD: Incisional biopsy removes tissue for diagnosis and is more invasive than an aspirate.\nE: Punch biopsy takes a shallow tissue sample of skin lesions, which would suit the mole, not the node.\nRed herring: The darker mole tempts a punch biopsy, and his wife's cold suggests a reactive node that needs no biopsy. The question asks about the neck node and a cell sample, which is fine needle aspiration.\nTakeaway: FNA gives cells. Core, punch, incisional and excisional give tissue.",
+   "e": "Correct: C. Fine needle aspiration samples cells and suits a palpable or deep lesion. That matches a palpable neck node and a request for cells with the least invasion.\nA: Needle core biopsy samples tissue and suits deeper lesions. Right for: a deep lesion where tissue structure is needed.\nB: Excisional biopsy removes tissue for diagnosis and treatment, which goes beyond the request. Right for: removing a whole lesion to diagnose and treat it at once.\nD: Incisional biopsy removes tissue for diagnosis and is more invasive than an aspirate. Right for: sampling part of a large lesion.\nE: Punch biopsy takes a shallow tissue sample of skin lesions, which would suit the mole, not the node. Right for: a skin lesion such as the mole on his back.\nRed herring: The darker mole tempts a punch biopsy, and his wife's cold suggests a reactive node that needs no biopsy. The question asks about the neck node and a cell sample, which is fine needle aspiration.\nTakeaway: FNA gives cells. Core, punch, incisional and excisional give tissue.",
    "l": [
     "W1 7.1",
     "W1 7.2"
@@ -130,7 +130,7 @@
     "His mother's depression"
    ],
    "a": 2,
-   "e": "Correct: C. A perpetuating factor maintains the problem once it is established. His isolation keeps him withdrawn and makes his mood worse.\nA: A family history of alcohol use disorder puts him at risk, which is predisposing.\nB: The breakup is the specific trigger to onset, which is precipitating.\nD: A supportive friend reduces severity, which is protective.\nE: A family history of depression puts him at risk, which is predisposing.\nRed herring: The breakup tempts as the most dramatic factor, but it started the problem. The isolation is what keeps it going.\nTakeaway: Predisposing puts at risk, precipitating triggers, perpetuating maintains, protective reduces severity.",
+   "e": "Correct: C. A perpetuating factor maintains the problem once it is established. His isolation keeps him withdrawn and makes his mood worse.\nA: A family history of alcohol use disorder puts him at risk, which is predisposing. Right for: a predisposing factor.\nB: The breakup is the specific trigger to onset, which is precipitating. Right for: a precipitating factor.\nD: A supportive friend reduces severity, which is protective. Right for: a protective factor.\nE: A family history of depression puts him at risk, which is predisposing. Right for: a predisposing factor.\nRed herring: The breakup tempts as the most dramatic factor, but it started the problem. The isolation is what keeps it going.\nTakeaway: Predisposing puts at risk, precipitating triggers, perpetuating maintains, protective reduces severity.",
    "l": [
     "W1 8.1"
    ]
@@ -163,7 +163,7 @@
     "Step 2, therapeutic objective"
    ],
    "a": 0,
-   "e": "Correct: A. Instructions and warnings such as taking the drug with food and returning with fever are step 5, give patient information.\nB: Start treatment is writing the prescription, which you already did.\nC: Treatment choice weighs contraindications, interactions and comedications, which you already did.\nD: Monitor treatment means deciding to continue, adjust or stop at follow-up.\nE: The therapeutic objective, a cure, was agreed earlier.\nRed herring: The return precautions tempt monitoring, and the review of her allergy and breastfeeding tempts treatment choice. Telling her what to do and what to watch for is giving information.\nTakeaway: 1 problem, 2 objective, 3 choice, 4 start, 5 information, 6 monitor.",
+   "e": "Correct: A. Instructions and warnings such as taking the drug with food and returning with fever are step 5, give patient information.\nB: Start treatment is writing the prescription, which you already did. Right for: step 4, writing the prescription.\nC: Treatment choice weighs contraindications, interactions and comedications, which you already did. Right for: step 3, choosing a drug around her sulfa allergy.\nD: Monitor treatment means deciding to continue, adjust or stop at follow-up. Right for: step 6, the follow-up visit.\nE: The therapeutic objective, a cure, was agreed earlier. Right for: step 2, setting the goal of treatment.\nRed herring: The return precautions tempt monitoring, and the review of her allergy and breastfeeding tempts treatment choice. Telling her what to do and what to watch for is giving information.\nTakeaway: 1 problem, 2 objective, 3 choice, 4 start, 5 information, 6 monitor.",
    "l": [
     "W1 9.3"
    ]
@@ -231,7 +231,7 @@
     "Determination"
    ],
    "a": 2,
-   "e": "Correct: C. Explaining why the problem exists, distinguishing the cause and highlighting ethical issues is evaluation, step 3.\nA: Designation, step 2, clarifies goals and describes the conflict. The team already did this.\nB: Clarification, step 4, evaluates the feasible options and their implications.\nD: Recognition, step 1, gathers data and relevant values. The team already did this.\nE: Determination, step 5, decides the best solution.\nRed herring: The word clarifies in the designation step and the name of step 4 both tempt clarification. Explaining the cause and naming the issues is evaluation.\nTakeaway: Recognition, designation, evaluation, clarification, determination, implementation.",
+   "e": "Correct: C. Explaining why the problem exists, distinguishing the cause and highlighting ethical issues is evaluation, step 3.\nA: Designation, step 2, clarifies goals and describes the conflict. The team already did this. Right for: step 2, naming the conflict and goals.\nB: Clarification, step 4, evaluates the feasible options and their implications. Right for: step 4, weighing the options.\nD: Recognition, step 1, gathers data and relevant values. The team already did this. Right for: step 1, gathering facts and values.\nE: Determination, step 5, decides the best solution. Right for: step 5, choosing what to do.\nRed herring: The word clarifies in the designation step and the name of step 4 both tempt clarification. Explaining the cause and naming the issues is evaluation.\nTakeaway: Recognition, designation, evaluation, clarification, determination, implementation.",
    "l": [
     "W1 14.4"
    ]
@@ -247,7 +247,7 @@
     "PTSD is less prevalent among refugees than the host population"
    ],
    "a": 3,
-   "e": "Correct: D. The WHO list says refugees and migrants have a lower risk for all forms of cancer, except cervical cancer. She has never had a Pap test, so cervical screening matters.\nA: Refugees and migrants have more diabetes than the host population.\nB: Refugees and migrants are likely to be healthy in general.\nC: The exception for cervical cancer makes this wrong.\nE: PTSD seems more prevalent among refugees and asylum seekers.\nRed herring: Her husband's work injury points to the labour migrant item, and her son interpreting points to access barriers. Both are true points on the list but do not answer her cancer risk question.\nTakeaway: Labour migrants are the largest group of migrants globally and have more work-related injuries.",
+   "e": "Correct: D. The WHO list says refugees and migrants have a lower risk for all forms of cancer, except cervical cancer. She has never had a Pap test, so cervical screening matters.\nA: Refugees and migrants have more diabetes than the host population. Right for: no case, the risk is higher.\nB: Refugees and migrants are likely to be healthy in general. Right for: no case, they tend to arrive healthy.\nC: The exception for cervical cancer makes this wrong. Right for: no case, since cervical cancer risk is not lower.\nE: PTSD seems more prevalent among refugees and asylum seekers. Right for: no case, PTSD is more common.\nRed herring: Her husband's work injury points to the labour migrant item, and her son interpreting points to access barriers. Both are true points on the list but do not answer her cancer risk question.\nTakeaway: Labour migrants are the largest group of migrants globally and have more work-related injuries.",
    "l": [
     "W1 16.5"
    ]
@@ -262,7 +262,7 @@
     "His wife's worry about a clot"
    ],
    "a": 0,
-   "e": "Correct: A. A sign is what the health care practitioner identifies on physical exam. You found the swelling and warmth.\nB: Feeling that the leg is wrong is also a symptom.\nC: A tight feeling is what the patient perceives as not normal, a symptom.\nD: A relative's worry is history, not a sign or symptom of the patient.\nRed herring: The wife's family history of a clot draws attention but is neither a sign nor a symptom.\nTakeaway: Symptom: what the patient perceives as not normal for them.",
+   "e": "Correct: A. A sign is what the health care practitioner identifies on physical exam. You found the swelling and warmth.\nB: Feeling that the leg is wrong is also a symptom. Right for: a symptom, what the patient perceives.\nC: A tight feeling is what the patient perceives as not normal, a symptom. Right for: a symptom.\nD: A relative's worry is history, not a sign or symptom of the patient. Right for: collateral history.\nRed herring: The wife's family history of a clot draws attention but is neither a sign nor a symptom.\nTakeaway: Symptom: what the patient perceives as not normal for them.",
    "l": [
     "W1 3.1"
    ]
@@ -293,7 +293,7 @@
     "Low physical activity"
    ],
    "a": 2,
-   "e": "Correct: C. A risk condition is a chronic condition that contributes to risk of disease. Pre-diabetes is listed as a risk condition, with obesity and hypertension.\nA: Diet is a behaviour, which makes it a risk factor.\nB: Smoking is a behaviour, which makes it a risk factor.\nD: Physical activity is a behaviour, which makes it a risk factor.\nRed herring: Her BMI of 33 is also a risk condition but is not an option. The three behaviours are all risk factors.\nTakeaway: Risk factors: smoking, alcohol, diet, physical activity. Risk conditions: obesity, hypertension, pre-diabetes, high cholesterol, metabolic syndrome.",
+   "e": "Correct: C. A risk condition is a chronic condition that contributes to risk of disease. Pre-diabetes is listed as a risk condition, with obesity and hypertension.\nA: Diet is a behaviour, which makes it a risk factor. Right for: a risk factor.\nB: Smoking is a behaviour, which makes it a risk factor. Right for: a risk factor.\nD: Physical activity is a behaviour, which makes it a risk factor. Right for: a risk factor.\nRed herring: Her BMI of 33 is also a risk condition but is not an option. The three behaviours are all risk factors.\nTakeaway: Risk factors: smoking, alcohol, diet, physical activity. Risk conditions: obesity, hypertension, pre-diabetes, high cholesterol, metabolic syndrome.",
    "l": [
     "W1 11.2"
    ]
@@ -308,7 +308,7 @@
     "Undifferentiated presentation"
    ],
    "a": 2,
-   "e": "Correct: C. Co-morbidity means an index disease holds priority over other co-occurring chronic diseases. The COPD is the index disease at this visit.\nA: Multimorbidity is the co-existence of 2 or more chronic conditions without one taking priority.\nB: A risk condition contributes to risk of disease, such as hypertension.\nD: An undifferentiated presentation is a symptom not specific to one body system.\nRed herring: Three chronic conditions tempt multimorbidity. The visit gives one disease priority, which is co-morbidity.\nTakeaway: Multimorbidity: 2 or more chronic conditions. Co-morbidity: an index disease takes priority.",
+   "e": "Correct: C. Co-morbidity means an index disease holds priority over other co-occurring chronic diseases. The COPD is the index disease at this visit.\nA: Multimorbidity is the co-existence of 2 or more chronic conditions without one taking priority. Right for: several chronic conditions managed as equals.\nB: A risk condition contributes to risk of disease, such as hypertension. Right for: pre-diabetes, obesity or hypertension.\nD: An undifferentiated presentation is a symptom not specific to one body system. Right for: a patient with fatigue and no clear system.\nRed herring: Three chronic conditions tempt multimorbidity. The visit gives one disease priority, which is co-morbidity.\nTakeaway: Multimorbidity: 2 or more chronic conditions. Co-morbidity: an index disease takes priority.",
    "l": [
     "W1 11.1"
    ]
@@ -340,7 +340,7 @@
     "Narrative ethics"
    ],
    "a": 2,
-   "e": "Correct: C. Virtue ethics focuses on the character of the individual and balances character traits between vices.\nA: Casuistry reasons bottom-up from similar past cases, which is the resident's comment, not the teaching.\nB: Deontology is based on pure reason and duty.\nD: Narrative ethics uses personal identity and storytelling.\nRed herring: The resident's comment about past cases points to casuistry. The teaching itself is about character and balance between vices.\nTakeaway: Virtue ethics pursues eudaemonia.",
+   "e": "Correct: C. Virtue ethics focuses on the character of the individual and balances character traits between vices.\nA: Casuistry reasons bottom-up from similar past cases, which is the resident's comment, not the teaching. Right for: deciding by comparing to past similar cases.\nB: Deontology is based on pure reason and duty. Right for: following a duty or rule whatever the outcome.\nD: Narrative ethics uses personal identity and storytelling. Right for: deciding through the patient's life story.\nRed herring: The resident's comment about past cases points to casuistry. The teaching itself is about character and balance between vices.\nTakeaway: Virtue ethics pursues eudaemonia.",
    "l": [
     "W1 14.7",
     "W1 14.6"
@@ -356,7 +356,7 @@
     "Principlism"
    ],
    "a": 1,
-   "e": "Correct: B. Social intuitionism runs moral dilemma, then moral judgement, then rationalization. She judged first and rationalized after.\nA: Ethical deliberation runs dilemma, then rational deliberation, then judgement. That is what the colleague suggests.\nC: Casuistry infers from similar past cases.\nD: Principlism weighs autonomy, beneficence, non-maleficence and justice.\nRed herring: The colleague's advice describes ethical deliberation, which tempts the reader. The doctor judged before reasoning.\nTakeaway: Intuitionism: judgement before reasons. Deliberation: reasons before judgement.",
+   "e": "Correct: B. Social intuitionism runs moral dilemma, then moral judgement, then rationalization. She judged first and rationalized after.\nA: Ethical deliberation runs dilemma, then rational deliberation, then judgement. That is what the colleague suggests. Right for: reasoning through a dilemma before judging.\nC: Casuistry infers from similar past cases. Right for: deciding by comparing to past cases.\nD: Principlism weighs autonomy, beneficence, non-maleficence and justice. Right for: balancing the four principles.\nRed herring: The colleague's advice describes ethical deliberation, which tempts the reader. The doctor judged before reasoning.\nTakeaway: Intuitionism: judgement before reasons. Deliberation: reasons before judgement.",
    "l": [
     "W1 14.2"
    ]
@@ -403,7 +403,7 @@
     "The founder of germ theory"
    ],
    "a": 1,
-   "e": "Correct: B. Galen took clinical Hippocratic medicine and set it within a wider anatomy and physiology framework.\nA: Osler emphasized the doctor-patient relationship and bedside manner. That is the student's confusion.\nC: Hippocrates rejected magical healing and introduced the practitioner as diagnostician and therapist.\nD: Germ theory focuses on identifying the organism, a lab test and a chemotherapeutic agent.\nRed herring: The bedside manner detail points to Osler. The anatomy and physiology framework is Galen.\nTakeaway: Humoral theory: blood, yellow bile, black bile, phlegm.",
+   "e": "Correct: B. Galen took clinical Hippocratic medicine and set it within a wider anatomy and physiology framework.\nA: Osler emphasized the doctor-patient relationship and bedside manner. That is the student's confusion. Right for: the physician who stressed bedside manner.\nC: Hippocrates rejected magical healing and introduced the practitioner as diagnostician and therapist. Right for: the physician who replaced magic with clinical observation.\nD: Germ theory focuses on identifying the organism, a lab test and a chemotherapeutic agent. Right for: the idea that a specific microbe causes a specific disease.\nRed herring: The bedside manner detail points to Osler. The anatomy and physiology framework is Galen.\nTakeaway: Humoral theory: blood, yellow bile, black bile, phlegm.",
    "l": [
     "W1 15.3"
    ]
@@ -418,7 +418,7 @@
     "Be aware"
    ],
    "a": 3,
-   "e": "Correct: D. Be aware means knowing collection techniques: container, fixative, patient ID and ordering the test.\nA: Communicate is talking to the lab, patient and family. She did that afterward.\nB: Acquire is preparing for the sample, specimen or test.\nC: Expedite is contacting the lab or imaging about urgency.\nRed herring: Her call to the lab points at communicate, which she did. The wrong container and missing ID are be aware errors.\nTakeaway: ABCDE: acquire, be aware, communicate, diagnose, expedite.",
+   "e": "Correct: D. Be aware means knowing collection techniques: container, fixative, patient ID and ordering the test.\nA: Communicate is talking to the lab, patient and family. She did that afterward. Right for: telling the lab, patient and family about the test.\nB: Acquire is preparing for the sample, specimen or test. Right for: getting ready to take the sample.\nC: Expedite is contacting the lab or imaging about urgency. Right for: calling the lab to speed up an urgent result.\nRed herring: Her call to the lab points at communicate, which she did. The wrong container and missing ID are be aware errors.\nTakeaway: ABCDE: acquire, be aware, communicate, diagnose, expedite.",
    "l": [
     "W1 5.2",
     "W1 7.1"
@@ -434,7 +434,7 @@
     "Past medical history"
    ],
    "a": 0,
-   "e": "Correct: A. The review of systems covers general, HEENT, CVS, RS, GI, GU, MSK, skin, neurologic system and psychiatric.\nB: The HPI describes the chief complaint in detail.\nC: The physical exam is a separate step after the history.\nD: Past medical history lists previous illnesses.\nRed herring: The list of body systems tempts physical examination. These are symptoms asked about in the history, which is the review of systems.\nTakeaway: The diagnostic pathway: stable, Hx, PEx, Ix, DDx, Tx and follow-up.",
+   "e": "Correct: A. The review of systems covers general, HEENT, CVS, RS, GI, GU, MSK, skin, neurologic system and psychiatric.\nB: The HPI describes the chief complaint in detail. Right for: the detailed story of the chest pain.\nC: The physical exam is a separate step after the history. Right for: what you find when you examine him.\nD: Past medical history lists previous illnesses. Right for: his earlier diagnoses.\nRed herring: The list of body systems tempts physical examination. These are symptoms asked about in the history, which is the review of systems.\nTakeaway: The diagnostic pathway: stable, Hx, PEx, Ix, DDx, Tx and follow-up.",
    "l": [
     "W1 5.3"
    ]

@@ -13,7 +13,7 @@
     "Review the folder of results from his family doctor"
    ],
    "a": 2,
-   "e": "Correct: C. The diagnostic pathway starts with: is the patient stable? Vitals? Airway, breathing, circulation, blood pressure, heart rate, respiratory rate, temperature and O2 saturation. His low BP, high HR and low SpO2 make this a life threatening presentation.\nA: The differential follows the history and exam.\nB: A full history comes after stability is assessed.\nD: The exam is focused or general, and it follows the stability check and history.\nE: Reviewing past tests does not come before ABCs in an unstable patient.\nRed herring: The son's detailed history and the student's thorough questions tempt you to start with the history. His vitals show he is unstable.\nTakeaway: Life threatening presentations are about the ABCs.",
+   "e": "Correct: C. The diagnostic pathway starts with: is the patient stable? Vitals? Airway, breathing, circulation, blood pressure, heart rate, respiratory rate, temperature and O2 saturation. His low BP, high HR and low SpO2 make this a life threatening presentation.\nA: The differential follows the history and exam. Right for: a stable patient after history and exam.\nB: A full history comes after stability is assessed. Right for: a stable patient.\nD: The exam is focused or general, and it follows the stability check and history. Right for: a stable patient after the history.\nE: Reviewing past tests does not come before ABCs in an unstable patient. Right for: a stable patient during the work-up.\nRed herring: The son's detailed history and the student's thorough questions tempt you to start with the history. His vitals show he is unstable.\nTakeaway: Life threatening presentations are about the ABCs.",
    "l": [
     "W1 5.2",
     "W1 3.2"
@@ -30,7 +30,7 @@
     "Her ADLs and IADLs are both preserved, since she bathes herself"
    ],
    "a": 1,
-   "e": "Correct: B. IADLs include cooking, cleaning, transportation, laundry and managing finances, which she has lost. ADLs are feeding, dressing, bathing and walking, which she still does.\nA: She still feeds, dresses, bathes and walks, so her ADLs are intact.\nC: A normal cognitive screen does not mean normal function.\nD: Deficits in ADLs point to home healthcare or a nursing facility. Her ADLs are intact.\nE: She has lost cooking, laundry, finances and driving.\nRed herring: Her daughter's nursing home comment tempts C. Her intact ADLs argue against it.\nTakeaway: IADL support improves quality of life.",
+   "e": "Correct: B. IADLs include cooking, cleaning, transportation, laundry and managing finances, which she has lost. ADLs are feeding, dressing, bathing and walking, which she still does.\nA: She still feeds, dresses, bathes and walks, so her ADLs are intact. Right for: a patient who cannot bathe or dress but manages her money.\nC: A normal cognitive screen does not mean normal function. Right for: no case.\nD: Deficits in ADLs point to home healthcare or a nursing facility. Her ADLs are intact. Right for: a patient who cannot bathe, dress or feed herself.\nE: She has lost cooking, laundry, finances and driving. Right for: a fully independent patient.\nRed herring: Her daughter's nursing home comment tempts C. Her intact ADLs argue against it.\nTakeaway: IADL support improves quality of life.",
    "l": [
     "W1 8.3"
    ]
@@ -46,7 +46,7 @@
     "Monitor the treatment"
    ],
    "a": 0,
-   "e": "Correct: A. Step 2 is the therapeutic objective: curative, symptomatic or preventative. You agreed his objective is preventative.\nB: Step 1, defining the problem, was confirming hypertension.\nC: Step 3, treatment choice, comes next when you consider contraindications and interactions.\nD: Step 5 gives instructions and warnings after starting treatment.\nE: Step 6 continues, adjusts or stops treatment.\nRed herring: His question about which pill and his friend's advice tempt step 3. You have only agreed on the goal.\nTakeaway: WHO 6 steps: problem, objective, treatment choice, start, information, monitor.",
+   "e": "Correct: A. Step 2 is the therapeutic objective: curative, symptomatic or preventative. You agreed his objective is preventative.\nB: Step 1, defining the problem, was confirming hypertension. Right for: confirming the diagnosis.\nC: Step 3, treatment choice, comes next when you consider contraindications and interactions. Right for: picking a drug around his other conditions.\nD: Step 5 gives instructions and warnings after starting treatment. Right for: telling him how to take the drug.\nE: Step 6 continues, adjusts or stops treatment. Right for: the follow-up visit.\nRed herring: His question about which pill and his friend's advice tempt step 3. You have only agreed on the goal.\nTakeaway: WHO 6 steps: problem, objective, treatment choice, start, information, monitor.",
    "l": [
     "W1 9.3"
    ]
@@ -62,7 +62,7 @@
     "Receding pandemics stage"
    ],
    "a": 0,
-   "e": "Correct: A. In the degenerative and man-made diseases stage, increased tobacco and alcohol use and higher fat and calorie intake mean deaths from chronic conditions overtake infections. Life expectancy is about 60, with examples including North Africa.\nB: Delayed degenerative diseases has life expectancy 70+, with prevention and treatment lowering age-adjusted rates and more aging-related conditions such as Alzheimer's.\nC: Pestilence and famine has life expectancy about 35, with malnutrition and infection predominating.\nD: This is not a stage in the notes.\nE: Receding pandemics has life expectancy about 50, with infection falling and chronic disease only starting.\nRed herring: The first student's focus on heart disease tempts B. Rising age-adjusted rates and life expectancy of 60 fit the earlier stage.\nTakeaway: High income countries are in the delayed degenerative diseases stage.",
+   "e": "Correct: A. In the degenerative and man-made diseases stage, increased tobacco and alcohol use and higher fat and calorie intake mean deaths from chronic conditions overtake infections. Life expectancy is about 60, with examples including North Africa.\nB: Delayed degenerative diseases has life expectancy 70+, with prevention and treatment lowering age-adjusted rates and more aging-related conditions such as Alzheimer's. Right for: a country with life expectancy over 70 and more dementia.\nC: Pestilence and famine has life expectancy about 35, with malnutrition and infection predominating. Right for: a country with life expectancy near 35.\nD: This is not a stage in the notes. Right for: no case.\nE: Receding pandemics has life expectancy about 50, with infection falling and chronic disease only starting. Right for: a country with life expectancy near 50.\nRed herring: The first student's focus on heart disease tempts B. Rising age-adjusted rates and life expectancy of 60 fit the earlier stage.\nTakeaway: High income countries are in the delayed degenerative diseases stage.",
    "l": [
     "W1 13.2",
     "W1 10.2"
@@ -79,7 +79,7 @@
     "Pragmatism"
    ],
    "a": 2,
-   "e": "Correct: C. Utilitarianism aims to maximize utility and minimize bad, here by saving the most lives.\nA: Virtue ethics focuses on the character of the individual.\nB: Deontology is based on duty and never treating others merely as a means, the second member's view.\nD: Casuistry reasons from similar past cases, the fourth member's view.\nE: Pragmatism looks for a third outside the box solution, the third member's view.\nRed herring: Each other member models a different theory, which tempts a mix-up.\nTakeaway: Principlism: autonomy, beneficence, non-maleficence, justice.",
+   "e": "Correct: C. Utilitarianism aims to maximize utility and minimize bad, here by saving the most lives.\nA: Virtue ethics focuses on the character of the individual. Right for: asking what a wise and good doctor would do.\nB: Deontology is based on duty and never treating others merely as a means, the second member's view. Right for: the second member.\nD: Casuistry reasons from similar past cases, the fourth member's view. Right for: the fourth member.\nE: Pragmatism looks for a third outside the box solution, the third member's view. Right for: the third member.\nRed herring: Each other member models a different theory, which tempts a mix-up.\nTakeaway: Principlism: autonomy, beneficence, non-maleficence, justice.",
    "l": [
     "W1 14.6",
     "W1 14.4"
@@ -96,7 +96,7 @@
     "Risk factors and risk conditions are the same, so no separation applies"
    ],
    "a": 2,
-   "e": "Correct: C. Risk factors are characteristics or behaviours such as smoking, alcohol, diet and physical activity. Risk conditions are chronic conditions such as obesity, hypertension, pre-diabetes and high cholesterol.\nA: Family history is not the only risk factor, and behaviours are risk factors.\nB: Pre-diabetes is a risk condition, and alcohol and diet are risk factors.\nD: This reverses the two groups.\nE: The notes define them separately.\nRed herring: His brother's heart attack distracts. The split is behaviour versus chronic condition.\nTakeaway: Multimorbidity is the co-existence of 2+ chronic conditions.",
+   "e": "Correct: C. Risk factors are characteristics or behaviours such as smoking, alcohol, diet and physical activity. Risk conditions are chronic conditions such as obesity, hypertension, pre-diabetes and high cholesterol.\nA: Family history is not the only risk factor, and behaviours are risk factors. Right for: no case.\nB: Pre-diabetes is a risk condition, and alcohol and diet are risk factors. Right for: no case.\nD: This reverses the two groups. Right for: no case.\nE: The notes define them separately. Right for: no case.\nRed herring: His brother's heart attack distracts. The split is behaviour versus chronic condition.\nTakeaway: Multimorbidity is the co-existence of 2+ chronic conditions.",
    "l": [
     "W1 11.2",
     "W1 12.3"
@@ -112,7 +112,7 @@
     "Primary prevention"
    ],
    "a": 3,
-   "e": "Correct: D. Primary prevention targets people with 1+ risk factors, managing risk factors to prevent development of disease.\nA: Tertiary prevention reduces complications of symptomatic or advanced disease.\nB: Primordial prevention prevents risk factors in the entire population.\nC: Secondary prevention is early diagnosis and prompt treatment of limited disease.\nRed herring: Her friend's reasoning tempts B. High cholesterol is a risk, not the disease.",
+   "e": "Correct: D. Primary prevention targets people with 1+ risk factors, managing risk factors to prevent development of disease.\nA: Tertiary prevention reduces complications of symptomatic or advanced disease. Right for: cardiac rehab after a heart attack.\nB: Primordial prevention prevents risk factors in the entire population. Right for: stopping high cholesterol from developing in the first place.\nC: Secondary prevention is early diagnosis and prompt treatment of limited disease. Right for: screening to find disease early.\nRed herring: Her friend's reasoning tempts B. High cholesterol is a risk, not the disease.",
    "l": [
     "W1 12.3"
    ]
@@ -127,7 +127,7 @@
     "Incisional biopsy"
    ],
    "a": 0,
-   "e": "Correct: A. An excisional biopsy removes tissue for diagnosis and/or treatment.\nB: A needle core biopsy samples deeper lesions.\nC: A punch biopsy takes a shallow skin sample.\nD: An incisional biopsy samples tissue for diagnosis only.\nRed herring: The skin location tempts C.",
+   "e": "Correct: A. An excisional biopsy removes tissue for diagnosis and/or treatment.\nB: A needle core biopsy samples deeper lesions. Right for: a deep mass.\nC: A punch biopsy takes a shallow skin sample. Right for: sampling part of a skin rash or lesion.\nD: An incisional biopsy samples tissue for diagnosis only. Right for: taking part of a large lesion.\nRed herring: The skin location tempts C.",
    "l": [
     "W1 5.2"
    ]
@@ -142,7 +142,7 @@
     "Humoral theory"
    ],
    "a": 0,
-   "e": "Correct: A. Germ theory: identify the micro-organism, develop a laboratory diagnostic test, discover a chemotherapeutic agent.\nB: Galen set Hippocratic medicine within anatomy and physiology.\nC: Osler emphasized the doctor-patient relationship and bedside manner.\nD: Humoral theory is about blood, yellow bile, black bile and phlegm.\nRed herring: The historical setting tempts B.",
+   "e": "Correct: A. Germ theory: identify the micro-organism, develop a laboratory diagnostic test, discover a chemotherapeutic agent.\nB: Galen set Hippocratic medicine within anatomy and physiology. Right for: Galen.\nC: Osler emphasized the doctor-patient relationship and bedside manner. Right for: Osler.\nD: Humoral theory is about blood, yellow bile, black bile and phlegm. Right for: Hippocratic medicine.\nRed herring: The historical setting tempts B.",
    "l": [
     "W1 15.3"
    ]
@@ -157,7 +157,7 @@
     "Cultural safety"
    ],
    "a": 1,
-   "e": "Correct: B. Cultural humility is recognizing that our own perspective is not the only and not necessarily the correct perspective.\nA: Cultural proficiency implements changes to services based on cultural needs.\nC: Cultural blindness ignores differences.\nD: Cultural safety fosters a spiritually, socially and emotionally safe environment.\nRed herring: Her respectful tone tempts cultural safety.",
+   "e": "Correct: B. Cultural humility is recognizing that our own perspective is not the only and not necessarily the correct perspective.\nA: Cultural proficiency implements changes to services based on cultural needs. Right for: a clinic that redesigns services for cultural needs.\nC: Cultural blindness ignores differences. Right for: treating everyone the same.\nD: Cultural safety fosters a spiritually, socially and emotionally safe environment. Right for: care the patient feels safe in.\nRed herring: Her respectful tone tempts cultural safety.",
    "l": [
     "W1 16.1"
    ]
@@ -173,7 +173,7 @@
     "Spinal cord lesion"
    ],
    "a": 3,
-   "e": "Correct: D. In myopathy, nerve conduction is often normal, but compound muscle amplitude is reduced. Generalized proximal weakness fits a muscle disorder.\nA: In neuropathy, nerve conduction is expected to be abnormal, especially in demyelinating diseases. His conduction is normal.\nB: The amplitude and EMG are abnormal.\nC: NMJ disorders affect the eyes and swallowing and are tested with repetitive nerve stimulation.\nE: A spinal cord lesion gives UMN signs. His reflexes are normal.\nRed herring: His brother's neuropathy tempts B. Normal conduction speed and normal sensation rule it out.\nTakeaway: Repetitive nerve stimulation tests the NMJ.",
+   "e": "Correct: D. In myopathy, nerve conduction is often normal, but compound muscle amplitude is reduced. Generalized proximal weakness fits a muscle disorder.\nA: In neuropathy, nerve conduction is expected to be abnormal, especially in demyelinating diseases. His conduction is normal. Right for: slowed conduction.\nB: The amplitude and EMG are abnormal. Right for: no case.\nC: NMJ disorders affect the eyes and swallowing and are tested with repetitive nerve stimulation. Right for: ptosis and fatigable weakness.\nE: A spinal cord lesion gives UMN signs. His reflexes are normal. Right for: brisk reflexes and spasticity.\nRed herring: His brother's neuropathy tempts B. Normal conduction speed and normal sensation rule it out.\nTakeaway: Repetitive nerve stimulation tests the NMJ.",
    "l": [
     "W2 4.6"
    ]
@@ -189,7 +189,7 @@
     "ICF volume rises first and the ECF stays the same"
    ],
    "a": 3,
-   "e": "Correct: D. Isotonic saline has the same osmolarity as the ECF. ECF volume rises, ECF osmolality does not change, and so no water shifts into or out of the ICF.\nA: Water moves only with an osmotic gradient. Isotonic fluid creates none.\nB: Nothing in the infusion shrinks the compartments.\nC: Rising ECF osmolality fits a hypertonic load or water loss.\nE: Changes always occur to the ECF compartment first.\nRed herring: The classmate's reasoning and the heart failure concern tempt B. Isotonic fluid stays in the ECF.\nTakeaway: Tonicity is the ability of a solution to cause osmosis across a membrane.",
+   "e": "Correct: D. Isotonic saline has the same osmolarity as the ECF. ECF volume rises, ECF osmolality does not change, and so no water shifts into or out of the ICF.\nA: Water moves only with an osmotic gradient. Isotonic fluid creates none. Right for: drinking plain water.\nB: Nothing in the infusion shrinks the compartments. Right for: no case.\nC: Rising ECF osmolality fits a hypertonic load or water loss. Right for: hypertonic saline or dehydration.\nE: Changes always occur to the ECF compartment first. Right for: no case.\nRed herring: The classmate's reasoning and the heart failure concern tempt B. Isotonic fluid stays in the ECF.\nTakeaway: Tonicity is the ability of a solution to cause osmosis across a membrane.",
    "l": [
     "W2 2.6",
     "W2 2.7"
@@ -206,7 +206,7 @@
     "About 93%"
    ],
    "a": 0,
-   "e": "Correct: A. PPV is positive with disease divided by all positives: 40 / (40 + 15) = 40/55, about 73%.\nB: 80% is the sensitivity, 40/50.\nC: 25% is the prevalence of strep in the sample.\nD: 90% is the specificity, 135/150.\nE: About 93% is the NPV, 135/145.\nRed herring: The nurse's answer and the cost and time figures distract. PPV uses only the positive results.\nTakeaway: Sensitivity identifies people with disease. Specificity identifies people without it.",
+   "e": "Correct: A. PPV is positive with disease divided by all positives: 40 / (40 + 15) = 40/55, about 73%.\nB: 80% is the sensitivity, 40/50. Right for: the sensitivity.\nC: 25% is the prevalence of strep in the sample. Right for: the prevalence.\nD: 90% is the specificity, 135/150. Right for: the specificity.\nE: About 93% is the NPV, 135/145. Right for: the negative predictive value.\nRed herring: The nurse's answer and the cost and time figures distract. PPV uses only the positive results.\nTakeaway: Sensitivity identifies people with disease. Specificity identifies people without it.",
    "l": [
     "W2 10.5",
     "W1 10.1"
@@ -223,7 +223,7 @@
     "Type I error from poor blinding"
    ],
    "a": 0,
-   "e": "Correct: A. A type II error is when the study shows no difference when a difference exists. Power, 1 minus beta, is the probability of finding a true difference, and a small trial has low power.\nB: Lead time applies to screening, not treatment trials.\nC: A type I error shows a difference when none exists. The first trial found no difference.\nD: Both trials were randomized with the same design.\nE: Blinding was in place, and a type I error does not fit.\nRed herring: The student's idea describes a type I error, and the authors' defence distracts. The small size points to low power.\nTakeaway: Power = 1 minus beta.",
+   "e": "Correct: A. A type II error is when the study shows no difference when a difference exists. Power, 1 minus beta, is the probability of finding a true difference, and a small trial has low power.\nB: Lead time applies to screening, not treatment trials. Right for: a screening study.\nC: A type I error shows a difference when none exists. The first trial found no difference. Right for: a false positive result.\nD: Both trials were randomized with the same design. Right for: a trial where groups differ at baseline.\nE: Blinding was in place, and a type I error does not fit. Right for: no case.\nRed herring: The student's idea describes a type I error, and the authors' defence distracts. The small size points to low power.\nTakeaway: Power = 1 minus beta.",
    "l": [
     "W2 10.4",
     "W2 10.1"
@@ -240,7 +240,7 @@
     "Type I collagen formation in bone matrix"
    ],
    "a": 1,
-   "e": "Correct: B. Achondroplasia is autosomal dominant with FGFR3 gain of function, causing excessive inhibition of cartilage growth and abnormal endochondral ossification. Endochondral ossification sets the length of long bones.\nA: Intramembranous ossification forms the skull and clavicle without a cartilage template.\nC: Fibrillin defects cause Marfan syndrome.\nD: Osteoclast resorption is not the defect here.\nE: Type I collagen defects cause osteogenesis imperfecta.\nRed herring: Her normal skull size and her parents' average height distract. A new dominant FGFR3 mutation fits achondroplasia.\nTakeaway: Endochondral bone replaces a cartilage template: long bones, vertebrae, base of skull.",
+   "e": "Correct: B. Achondroplasia is autosomal dominant with FGFR3 gain of function, causing excessive inhibition of cartilage growth and abnormal endochondral ossification. Endochondral ossification sets the length of long bones.\nA: Intramembranous ossification forms the skull and clavicle without a cartilage template. Right for: a defect in flat bone formation.\nC: Fibrillin defects cause Marfan syndrome. Right for: Marfan syndrome.\nD: Osteoclast resorption is not the defect here. Right for: a disorder of bone resorption.\nE: Type I collagen defects cause osteogenesis imperfecta. Right for: osteogenesis imperfecta.\nRed herring: Her normal skull size and her parents' average height distract. A new dominant FGFR3 mutation fits achondroplasia.\nTakeaway: Endochondral bone replaces a cartilage template: long bones, vertebrae, base of skull.",
    "l": [
     "W2 5.9",
     "W2 7.3"
@@ -257,7 +257,7 @@
     "Ultrasound of the head, since it has the lowest cost"
    ],
    "a": 1,
-   "e": "Correct: B. T2-weighted images use long TE and TR and show damaged or pathologic tissue and fluids best, as a bright signal.\nA: Radiographs cannot visualize the brain.\nC: T1-weighted images use short TE and TR and give a mostly grey or black image.\nD: Proton density images reveal dense tissue such as cartilage and tendon.\nE: Ultrasound is safe and cheap but not the choice for this brain lesion.\nRed herring: The husband's wish for speed and the resident's anatomy argument distract. Fluid and damaged tissue show best on T2.\nTakeaway: MRI is contraindicated with pacemakers, cochlear implants and ferromagnetic implants.",
+   "e": "Correct: B. T2-weighted images use long TE and TR and show damaged or pathologic tissue and fluids best, as a bright signal.\nA: Radiographs cannot visualize the brain. Right for: no case.\nC: T1-weighted images use short TE and TR and give a mostly grey or black image. Right for: anatomy with dark fluid.\nD: Proton density images reveal dense tissue such as cartilage and tendon. Right for: imaging cartilage and tendon.\nE: Ultrasound is safe and cheap but not the choice for this brain lesion. Right for: no case.\nRed herring: The husband's wish for speed and the resident's anatomy argument distract. Fluid and damaged tissue show best on T2.\nTakeaway: MRI is contraindicated with pacemakers, cochlear implants and ferromagnetic implants.",
    "l": [
     "W2 9.1"
    ]
@@ -272,7 +272,7 @@
     "Oligodendrocytes, each covering many axons"
    ],
    "a": 3,
-   "e": "Correct: D. Oligodendrocytes myelinate in the CNS, and one cell myelinates many axons.\nA: Astrocytes maintain the blood-brain barrier.\nB: One oligodendrocyte covers many axons, not one segment.\nC: Schwann cells myelinate in the PNS.\nRed herring: The classmate's Schwann cell idea tempts B.",
+   "e": "Correct: D. Oligodendrocytes myelinate in the CNS, and one cell myelinates many axons.\nA: Astrocytes maintain the blood-brain barrier. Right for: the blood-brain barrier.\nB: One oligodendrocyte covers many axons, not one segment. Right for: no case.\nC: Schwann cells myelinate in the PNS. Right for: peripheral nerves.\nRed herring: The classmate's Schwann cell idea tempts B.",
    "l": [
     "W2 5.14",
     "W2 6.4"
@@ -288,7 +288,7 @@
     "Visceral, contracts spontaneously, has gap junctions"
    ],
    "a": 1,
-   "e": "Correct: B. Multiunit smooth muscle requires nerve stimulation to contract and has no gap junctions, as in the iris of the eye.\nA: This describes skeletal muscle.\nC: This describes cardiac muscle.\nD: Visceral smooth muscle contracts spontaneously with gap junctions, as in the intestine.\nRed herring: The student's comparison with the intestine tempts B.",
+   "e": "Correct: B. Multiunit smooth muscle requires nerve stimulation to contract and has no gap junctions, as in the iris of the eye.\nA: This describes skeletal muscle. Right for: skeletal muscle.\nC: This describes cardiac muscle. Right for: cardiac muscle.\nD: Visceral smooth muscle contracts spontaneously with gap junctions, as in the intestine. Right for: the intestine.\nRed herring: The student's comparison with the intestine tempts B.",
    "l": [
     "W2 5.12",
     "W2 6.3"
@@ -304,7 +304,7 @@
     "A bands and H zones"
    ],
    "a": 2,
-   "e": "Correct: C. I bands and H zones shorten during muscle contraction, and sarcomeres shorten.\nA: A bands do not shorten.\nB: Z lines move closer together but are lines, not bands that shorten.\nD: A bands do not shorten.\nRed herring: The student's guess about thick filaments tempts A band answers.",
+   "e": "Correct: C. I bands and H zones shorten during muscle contraction, and sarcomeres shorten.\nA: A bands do not shorten. Right for: no case.\nB: Z lines move closer together but are lines, not bands that shorten. Right for: no case.\nD: A bands do not shorten. Right for: no case.\nRed herring: The student's guess about thick filaments tempts A band answers.",
    "l": [
     "W2 4.8",
     "W2 5.13"
@@ -320,7 +320,7 @@
     "Paracrine signalling"
    ],
    "a": 3,
-   "e": "Correct: D. Paracrine signalling releases chemical messengers over relatively short distances.\nA: Synaptic signalling uses neurotransmitters from nerve cells.\nB: Endocrine hormones travel in the bloodstream to target cells.\nC: Autocrine signalling is a cell signalling to itself.\nRed herring: The release of a chemical tempts B.",
+   "e": "Correct: D. Paracrine signalling releases chemical messengers over relatively short distances.\nA: Synaptic signalling uses neurotransmitters from nerve cells. Right for: a neuron signalling across a synapse.\nB: Endocrine hormones travel in the bloodstream to target cells. Right for: a hormone acting at a distant organ.\nC: Autocrine signalling is a cell signalling to itself. Right for: a cell that responds to its own messenger.\nRed herring: The release of a chemical tempts B.",
    "l": [
     "W2 4.1"
    ]
@@ -336,7 +336,7 @@
     "A paternal 15q11-q13 deletion, explained by genomic imprinting"
    ],
    "a": 4,
-   "e": "Correct: E. Prader-Willi syndrome (hypotonia, hypogonadism, hypomentia, obesity) comes from a paternal 15q11-q13 deletion. Genomic imprinting is the differential expression of a gene depending on the parent of origin.\nA: A maternal deletion gives Angelman syndrome, Clara's picture.\nB: Mitochondrial inheritance is maternal transmission of mtDNA.\nC: Parent of origin, not size, explains the different syndromes.\nD: Anticipation is worsening over generations in triplet repeat disorders.\nRed herring: The resident's deletion size idea tempts E. Parent of origin decides the syndrome.\nTakeaway: Uniparental disomy is another cause: two maternal copies in Prader-Willi.",
+   "e": "Correct: E. Prader-Willi syndrome (hypotonia, hypogonadism, hypomentia, obesity) comes from a paternal 15q11-q13 deletion. Genomic imprinting is the differential expression of a gene depending on the parent of origin.\nA: A maternal deletion gives Angelman syndrome, Clara's picture. Right for: Clara.\nB: Mitochondrial inheritance is maternal transmission of mtDNA. Right for: a disease passed from a mother to all her children.\nC: Parent of origin, not size, explains the different syndromes. Right for: two genes causing the same phenotype.\nD: Anticipation is worsening over generations in triplet repeat disorders. Right for: Huntington disease or myotonic dystrophy.\nRed herring: The resident's deletion size idea tempts E. Parent of origin decides the syndrome.\nTakeaway: Uniparental disomy is another cause: two maternal copies in Prader-Willi.",
    "l": [
     "W3 1.4",
     "W3 9.3"
@@ -353,7 +353,7 @@
     "46,XX with a 22q11.2 deletion"
    ],
    "a": 2,
-   "e": "Correct: C. Turner syndrome gives puffy hands and feet at birth, webbed neck, coarctation of the aorta, short stature, primary amenorrhea and normal intelligence. The karyotype is 45,X.\nA: Trisomy 18 gives marked developmental delay and overlapping fingers.\nB: Trisomy 13 gives midline defects, cleft palate and polydactyly.\nD: 47,XXY is Klinefelter syndrome in males.\nE: DiGeorge gives cleft palate, heart defects, hypocalcemia and immunodeficiency.\nRed herring: Her friend's sister with heart surgery tempts Marfan thinking, and her school success argues against a trisomy.\nTakeaway: Turner syndrome is also linked with visual-perceptual difficulties.",
+   "e": "Correct: C. Turner syndrome gives puffy hands and feet at birth, webbed neck, coarctation of the aorta, short stature, primary amenorrhea and normal intelligence. The karyotype is 45,X.\nA: Trisomy 18 gives marked developmental delay and overlapping fingers. Right for: Edwards syndrome.\nB: Trisomy 13 gives midline defects, cleft palate and polydactyly. Right for: Patau syndrome.\nD: 47,XXY is Klinefelter syndrome in males. Right for: a tall male with small testes.\nE: DiGeorge gives cleft palate, heart defects, hypocalcemia and immunodeficiency. Right for: DiGeorge syndrome.\nRed herring: Her friend's sister with heart surgery tempts Marfan thinking, and her school success argues against a trisomy.\nTakeaway: Turner syndrome is also linked with visual-perceptual difficulties.",
    "l": [
     "W3 5.4",
     "W3 8.3"
@@ -370,7 +370,7 @@
     "Abstract reasoning"
    ],
    "a": 0,
-   "e": "Correct: A. Looking for an object seen hidden is object permanence, achieved in the sensorimotor stage (birth to 2 years).\nB: Reversibility develops in the concrete operational stage.\nC: Symbolic play develops in the preoperational stage (2-7 years).\nD: Conservation develops in the concrete operational stage (7-11 years).\nE: Abstract ideas develop in the formal operational stage (12+ years).\nRed herring: Her stranger anxiety and her cousin's walking distract. Both are normal at her age.\nTakeaway: Stranger anxiety starts around 6 months.",
+   "e": "Correct: A. Looking for an object seen hidden is object permanence, achieved in the sensorimotor stage (birth to 2 years).\nB: Reversibility develops in the concrete operational stage. Right for: a 7 to 11 year old.\nC: Symbolic play develops in the preoperational stage (2-7 years). Right for: a 2 to 7 year old.\nD: Conservation develops in the concrete operational stage (7-11 years). Right for: a 7 to 11 year old.\nE: Abstract ideas develop in the formal operational stage (12+ years). Right for: an adolescent.\nRed herring: Her stranger anxiety and her cousin's walking distract. Both are normal at her age.\nTakeaway: Stranger anxiety starts around 6 months.",
    "l": [
     "W3 6.1.1",
     "W3 6.7"
@@ -387,7 +387,7 @@
     "Iron only, since her mother already takes vitamin D herself"
    ],
    "a": 3,
-   "e": "Correct: D. Breastfed infants need 400 IU/day of vitamin D. Iron supplementation is for high-risk groups, including birth weight under 3 kg and prematurity under 37 weeks.\nA: Breastfed infants need vitamin D.\nB: She is in two iron high-risk groups.\nC: Solid foods start around 6 months, with iron-containing foods after 6 months.\nE: Maternal vitamin D does not replace the infant's 400 IU/day.\nRed herring: Her friend's term baby and the grandmother's cereal idea distract. Prematurity and low birth weight call for iron.\nTakeaway: Correct age until 24 months if born before 37 weeks.",
+   "e": "Correct: D. Breastfed infants need 400 IU/day of vitamin D. Iron supplementation is for high-risk groups, including birth weight under 3 kg and prematurity under 37 weeks.\nA: Breastfed infants need vitamin D. Right for: no case.\nB: She is in two iron high-risk groups. Right for: a term, normal weight breastfed baby.\nC: Solid foods start around 6 months, with iron-containing foods after 6 months. Right for: a 6-month-old.\nE: Maternal vitamin D does not replace the infant's 400 IU/day. Right for: no case.\nRed herring: Her friend's term baby and the grandmother's cereal idea distract. Prematurity and low birth weight call for iron.\nTakeaway: Correct age until 24 months if born before 37 weeks.",
    "l": [
     "W3 12.3",
     "W3 11.1.2"
@@ -404,7 +404,7 @@
     "Uniparental disomy in both children"
    ],
    "a": 2,
-   "e": "Correct: C. Gonadal mosaicism is a mutation arising only in the gonads. It explains recurrences of apparently new dominant mutations, with no phenotypic effect in the parent and about 1% recurrence risk.\nA: Incomplete penetrance needs the variant in the parent's blood.\nB: Somatic mosaicism gives a less severe presentation in limited tissues of the person.\nD: The disorder is dominant, and neither parent carries the variant in blood.\nE: Uniparental disomy does not explain a recurrent dominant variant.\nRed herring: The father's chemical exposure and the miscarriage distract. A new dominant mutation that recurs points to gonadal mosaicism.\nTakeaway: Somatic mosaicism explains milder autosomal dominant disease in limited tissues.",
+   "e": "Correct: C. Gonadal mosaicism is a mutation arising only in the gonads. It explains recurrences of apparently new dominant mutations, with no phenotypic effect in the parent and about 1% recurrence risk.\nA: Incomplete penetrance needs the variant in the parent's blood. Right for: a parent who carries the variant without signs.\nB: Somatic mosaicism gives a less severe presentation in limited tissues of the person. Right for: a person with milder, patchy disease.\nD: The disorder is dominant, and neither parent carries the variant in blood. Right for: two carrier parents of a recessive disease.\nE: Uniparental disomy does not explain a recurrent dominant variant. Right for: two copies of a chromosome from one parent.\nRed herring: The father's chemical exposure and the miscarriage distract. A new dominant mutation that recurs points to gonadal mosaicism.\nTakeaway: Somatic mosaicism explains milder autosomal dominant disease in limited tissues.",
    "l": [
     "W3 1.2",
     "W3 9.3"
@@ -421,7 +421,7 @@
     "Failure to thrive from a kidney cause"
    ],
    "a": 3,
-   "e": "Correct: D. Kwashiorkor is swelling due to low plasma protein from inadequate intake of protein. His starchy diet is low in protein despite enough calories.\nA: Marasmus is a skin and bones appearance from inadequate total calories.\nB: Iron deficiency gives microcytic anemia, not edema.\nC: Rickets is childhood vitamin D deficiency.\nE: His urine protein is negative, so the low albumin is not from the kidney.\nRed herring: His sister's thin look tempts marasmus, and the nurse's kidney idea tempts E. Negative urine protein and a low-protein diet point to kwashiorkor.\nTakeaway: Protein provides 4 kcal per gram.",
+   "e": "Correct: D. Kwashiorkor is swelling due to low plasma protein from inadequate intake of protein. His starchy diet is low in protein despite enough calories.\nA: Marasmus is a skin and bones appearance from inadequate total calories. Right for: severe wasting with no edema.\nB: Iron deficiency gives microcytic anemia, not edema. Right for: a pale toddler with low ferritin.\nC: Rickets is childhood vitamin D deficiency. Right for: bowed legs and wide wrists.\nE: His urine protein is negative, so the low albumin is not from the kidney. Right for: edema with heavy proteinuria.\nRed herring: His sister's thin look tempts marasmus, and the nurse's kidney idea tempts E. Negative urine protein and a low-protein diet point to kwashiorkor.\nTakeaway: Protein provides 4 kcal per gram.",
    "l": [
     "W3 13.2",
     "W3 12.2"
@@ -437,7 +437,7 @@
     "Protein hydrolysate formula"
    ],
    "a": 0,
-   "e": "Correct: A. Soy formula is used for vegetarians, lactase deficiency and galactosemia.\nB: Hydrolyzed whey lowers osmolality and improves gastric emptying.\nC: Standard formula contains lactose.\nD: Protein hydrolysate is for babies who cannot digest or are allergic to intact protein.\nRed herring: Allergy formulas tempt C.",
+   "e": "Correct: A. Soy formula is used for vegetarians, lactase deficiency and galactosemia.\nB: Hydrolyzed whey lowers osmolality and improves gastric emptying. Right for: a baby with reflux or slow emptying.\nC: Standard formula contains lactose. Right for: a healthy baby who is not breastfed.\nD: Protein hydrolysate is for babies who cannot digest or are allergic to intact protein. Right for: cow's milk protein allergy.\nRed herring: Allergy formulas tempt C.",
    "l": [
     "W3 11.1"
    ]
@@ -452,7 +452,7 @@
     "Adequate Intake"
    ],
    "a": 1,
-   "e": "Correct: B. The RDA equals the EAR plus 2 SD and meets the needs of 97.5% of the population.\nA: The UL is the highest intake unlikely to pose risk.\nC: The EAR meets the needs of 50% of the population.\nD: The AI is used when an RDA cannot be calculated.\nRed herring: The student's guess tempts B.",
+   "e": "Correct: B. The RDA equals the EAR plus 2 SD and meets the needs of 97.5% of the population.\nA: The UL is the highest intake unlikely to pose risk. Right for: the upper safe limit.\nC: The EAR meets the needs of 50% of the population. Right for: the intake that covers half the population.\nD: The AI is used when an RDA cannot be calculated. Right for: a nutrient without enough data for an RDA.\nRed herring: The student's guess tempts B.",
    "l": [
     "W3 11.1"
    ]
@@ -467,7 +467,7 @@
     "0.8-1 mg/day from 3 months before pregnancy"
    ],
    "a": 3,
-   "e": "Correct: D. Folic acid 0.8-1 mg/day begins 3 months before pregnancy and continues through the first trimester.\nA: It starts before pregnancy, at 0.8-1 mg.\nB: The notes give 0.8-1 mg/day.\nC: It starts 3 months before pregnancy, not in the second trimester.\nRed herring: Starting at a positive test is a common mistake.",
+   "e": "Correct: D. Folic acid 0.8-1 mg/day begins 3 months before pregnancy and continues through the first trimester.\nA: It starts before pregnancy, at 0.8-1 mg. Right for: no case.\nB: The notes give 0.8-1 mg/day. Right for: no case in the notes.\nC: It starts 3 months before pregnancy, not in the second trimester. Right for: no case.\nRed herring: Starting at a positive test is a common mistake.",
    "l": [
     "W3 2.7"
    ]
@@ -482,7 +482,7 @@
     "It is below the expected 30 kg at 5 years"
    ],
    "a": 1,
-   "e": "Correct: B. Average weights are 10 kg at 1 year, 20 kg at 5 years and 30 kg at 10 years.\nA: 10 kg is the expected weight at 1 year.\nC: 40 kg is not an expected weight at 5 years.\nD: 30 kg is the expected weight at 10 years.\nRed herring: The cousin comparison tempts calling him underweight.",
+   "e": "Correct: B. Average weights are 10 kg at 1 year, 20 kg at 5 years and 30 kg at 10 years.\nA: 10 kg is the expected weight at 1 year. Right for: a 1-year-old.\nC: 40 kg is not an expected weight at 5 years. Right for: no case.\nD: 30 kg is the expected weight at 10 years. Right for: a 10-year-old.\nRed herring: The cousin comparison tempts calling him underweight.",
    "l": [
     "W3 6.1.5"
    ]
@@ -498,7 +498,7 @@
     "Watch for symptoms and treat only if he becomes unwell"
    ],
    "a": 2,
-   "e": "Correct: C. For rabies PEP, an unvaccinated person with a high-risk exposure gets immune globulin as soon as possible and a 4-dose primary vaccine series. Exposure to a bat counts as high risk.\nA: Two boosters are for people previously vaccinated.\nB: Pre-exposure vaccine is for travellers, wildlife workers, spelunkers and hunters before exposure.\nD: One dose is not the PEP schedule.\nE: PEP is given after exposure but before onset of disease.\nRed herring: His friends' advice and the lack of a visible bite tempt waiting. Bat exposure in an unvaccinated person calls for IG and vaccine.\nTakeaway: Immunosuppressed people get a 5-dose series.",
+   "e": "Correct: C. For rabies PEP, an unvaccinated person with a high-risk exposure gets immune globulin as soon as possible and a 4-dose primary vaccine series. Exposure to a bat counts as high risk.\nA: Two boosters are for people previously vaccinated. Right for: a previously vaccinated person after exposure.\nB: Pre-exposure vaccine is for travellers, wildlife workers, spelunkers and hunters before exposure. Right for: a wildlife worker before any exposure.\nD: One dose is not the PEP schedule. Right for: no case.\nE: PEP is given after exposure but before onset of disease. Right for: no case.\nRed herring: His friends' advice and the lack of a visible bite tempt waiting. Bat exposure in an unvaccinated person calls for IG and vaccine.\nTakeaway: Immunosuppressed people get a 5-dose series.",
    "l": [
     "W4 11.1",
     "W4 11.4"
@@ -515,7 +515,7 @@
     "Vaccine only, since she is under 50 and immunocompetent"
    ],
    "a": 1,
-   "e": "Correct: B. For hepatitis A PEP, immune globulin within 2 weeks is for the immunocompromised, infants under 6 months, people with chronic liver disease or over 40 years. Linda has chronic liver disease and is over 40.\nA: Hepatitis A PEP is IG or vaccine, not antivirals.\nC: PEP is given within 2 weeks.\nD: The window is 2 weeks, so it is still open.\nE: Vaccine within 2 weeks is for immunocompetent people aged 6 months to 40 years, like her daughter.\nRed herring: Her friend's advice tempts vaccine only. Her liver disease and age call for IG.\nTakeaway: PEP is given after a high-risk event but before onset of disease.",
+   "e": "Correct: B. For hepatitis A PEP, immune globulin within 2 weeks is for the immunocompromised, infants under 6 months, people with chronic liver disease or over 40 years. Linda has chronic liver disease and is over 40.\nA: Hepatitis A PEP is IG or vaccine, not antivirals. Right for: no case.\nC: PEP is given within 2 weeks. Right for: no case.\nD: The window is 2 weeks, so it is still open. Right for: an exposure more than 2 weeks ago.\nE: Vaccine within 2 weeks is for immunocompetent people aged 6 months to 40 years, like her daughter. Right for: her daughter.\nRed herring: Her friend's advice tempts vaccine only. Her liver disease and age call for IG.\nTakeaway: PEP is given after a high-risk event but before onset of disease.",
    "l": [
     "W4 11.1"
    ]
@@ -531,7 +531,7 @@
     "Jake has Becker from a frameshift, Ryan has Duchenne from an in-frame mutation"
    ],
    "a": 1,
-   "e": "Correct: B. Duchenne muscular dystrophy is X-linked with a frameshift mutation and is genetic lethal. Becker muscular dystrophy is X-linked with an in-frame mutation and is not genetic lethal.\nA: These are NMJ disorders, not dystrophies.\nC: A frameshift mutation fits Duchenne, not Becker.\nD: The mutation types differ, which explains the different courses.\nE: This reverses the mutation types.\nRed herring: Ryan's mother's hope and the shared gene tempt a single diagnosis. Frameshift versus in-frame decides it.\nTakeaway: Both are progressive muscle degeneration and weakness.",
+   "e": "Correct: B. Duchenne muscular dystrophy is X-linked with a frameshift mutation and is genetic lethal. Becker muscular dystrophy is X-linked with an in-frame mutation and is not genetic lethal.\nA: These are NMJ disorders, not dystrophies. Right for: no case.\nC: A frameshift mutation fits Duchenne, not Becker. Right for: no case.\nD: The mutation types differ, which explains the different courses. Right for: no case.\nE: This reverses the mutation types. Right for: no case.\nRed herring: Ryan's mother's hope and the shared gene tempt a single diagnosis. Frameshift versus in-frame decides it.\nTakeaway: Both are progressive muscle degeneration and weakness.",
    "l": [
     "W2 7.1",
     "W3 1.3"
@@ -548,7 +548,7 @@
     "Reactive ethnicity"
    ],
    "a": 3,
-   "e": "Correct: D. Latency means an exposure at one point in the life course has an effect on health years to decades later, despite intervening experiences.\nA: Pathways are a sequence where one stage sets up later exposures, which is Lee.\nB: Selective optimization is about rescaling goals in aging.\nC: Accumulation is multiple exposures that combine, which is Tom.\nE: Reactive ethnicity is about discrimination and heritage culture.\nRed herring: The colleague's view tempts B. Rosa had one early exposure with a late effect.\nTakeaway: ACEs have effects across the lifespan.",
+   "e": "Correct: D. Latency means an exposure at one point in the life course has an effect on health years to decades later, despite intervening experiences.\nA: Pathways are a sequence where one stage sets up later exposures, which is Lee. Right for: Lee.\nB: Selective optimization is about rescaling goals in aging. Right for: an older adult adjusting goals.\nC: Accumulation is multiple exposures that combine, which is Tom. Right for: Tom.\nE: Reactive ethnicity is about discrimination and heritage culture. Right for: holding to heritage after discrimination.\nRed herring: The colleague's view tempts B. Rosa had one early exposure with a late effect.\nTakeaway: ACEs have effects across the lifespan.",
    "l": [
     "W4 7.3"
    ]
@@ -564,7 +564,7 @@
     "Explain confidentiality and interview Jordan without the parent"
    ],
    "a": 4,
-   "e": "Correct: E. The developmental approach explains confidentiality and capacity, interviews the youth without parents when safe, and uses open-ended questions without jargon. HEADSS covers home, education, activities, drugs, sexuality and suicide.\nA: One concern from the family does not replace a full HEADSS.\nB: Use open-ended questions and avoid medical jargon.\nC: The parent's presence limits what Jordan shares.\nD: Psychosocial screening is part of every adolescent assessment.\nRed herring: The parent's claim and the sister's history distract. Jordan's falling grades and withdrawal call for a private HEADSS.\nTakeaway: Encourage collaboration with parents when possible and safe.",
+   "e": "Correct: E. The developmental approach explains confidentiality and capacity, interviews the youth without parents when safe, and uses open-ended questions without jargon. HEADSS covers home, education, activities, drugs, sexuality and suicide.\nA: One concern from the family does not replace a full HEADSS. Right for: no case.\nB: Use open-ended questions and avoid medical jargon. Right for: no case.\nC: The parent's presence limits what Jordan shares. Right for: no case.\nD: Psychosocial screening is part of every adolescent assessment. Right for: no case.\nRed herring: The parent's claim and the sister's history distract. Jordan's falling grades and withdrawal call for a private HEADSS.\nTakeaway: Encourage collaboration with parents when possible and safe.",
    "l": [
     "W4 3.1",
     "W4 4.7"
@@ -581,7 +581,7 @@
     "Change schools to remove the stress"
    ],
    "a": 0,
-   "e": "Correct: A. School avoidance is often linked to shy temperament or separation anxiety. Management is return to school, anxiety management, coaching and support, and addressing reinforcers.\nB: Staying home reinforces the avoidance.\nC: Nothing in the case suggests ADHD.\nD: She has no red flags, and her pain is absent on weekends.\nE: She has friends and no bullying, so changing schools does not address the anxiety.\nRed herring: The father's request for a scope distracts. Weekday-only symptoms in a shy child fit school avoidance.\nTakeaway: Consider past trauma or bullying, and assess for learning or language disorders.",
+   "e": "Correct: A. School avoidance is often linked to shy temperament or separation anxiety. Management is return to school, anxiety management, coaching and support, and addressing reinforcers.\nB: Staying home reinforces the avoidance. Right for: no case.\nC: Nothing in the case suggests ADHD. Right for: a child with inattention and hyperactivity in several settings.\nD: She has no red flags, and her pain is absent on weekends. Right for: abdominal pain with red flags.\nE: She has friends and no bullying, so changing schools does not address the anxiety. Right for: no case.\nRed herring: The father's request for a scope distracts. Weekday-only symptoms in a shy child fit school avoidance.\nTakeaway: Consider past trauma or bullying, and assess for learning or language disorders.",
    "l": [
     "W4 5.1",
     "W4 5.5"
@@ -597,7 +597,7 @@
     "Conjugate, such as Hib"
    ],
    "a": 3,
-   "e": "Correct: D. Conjugate vaccines include Haemophilus influenzae type B (Hib), pneumococcal, MCV-4 and meningococcal C.\nA: IPV is an inactivated whole cell viral vaccine.\nB: Live attenuated vaccines contain weakened organisms.\nC: Tetanus toxoid is an inactivated bacterial toxin.\nRed herring: The student's link between strong response and live vaccines tempts B.",
+   "e": "Correct: D. Conjugate vaccines include Haemophilus influenzae type B (Hib), pneumococcal, MCV-4 and meningococcal C.\nA: IPV is an inactivated whole cell viral vaccine. Right for: inactivated polio.\nB: Live attenuated vaccines contain weakened organisms. Right for: MMR or varicella.\nC: Tetanus toxoid is an inactivated bacterial toxin. Right for: tetanus or diphtheria toxoid.\nRed herring: The student's link between strong response and live vaccines tempts B.",
    "l": [
     "W4 11.3"
    ]
@@ -612,7 +612,7 @@
     "Complement activation"
    ],
    "a": 2,
-   "e": "Correct: C. Opsonization means antibodies bind the surface antigen of the pathogen to facilitate phagocytosis.\nA: Antigen presentation is done by MHC on cells, not antibodies.\nB: Neutralization blocks the biological activity of the antigen.\nD: Complement activation is a separate function.\nRed herring: The student's neutralizing idea tempts B.",
+   "e": "Correct: C. Opsonization means antibodies bind the surface antigen of the pathogen to facilitate phagocytosis.\nA: Antigen presentation is done by MHC on cells, not antibodies. Right for: a dendritic cell showing peptide to a T cell.\nB: Neutralization blocks the biological activity of the antigen. Right for: antibodies blocking a toxin.\nD: Complement activation is a separate function. Right for: antibody triggering the complement cascade.\nRed herring: The student's neutralizing idea tempts B.",
    "l": [
     "W4 11.2"
    ]
@@ -627,7 +627,7 @@
     "All aggression after age 3 is abnormal"
    ],
    "a": 2,
-   "e": "Correct: C. Under 6 years, aggression is to get something. Over 6 years, aggression is to retaliate.\nA: Retaliation is the over 6 pattern.\nB: Aggression to get something is the under 6 pattern.\nD: The notes give normal patterns by age.\nRed herring: The younger sibling's behaviour tempts B.",
+   "e": "Correct: C. Under 6 years, aggression is to get something. Over 6 years, aggression is to retaliate.\nA: Retaliation is the over 6 pattern. Right for: no case.\nB: Aggression to get something is the under 6 pattern. Right for: no case, this is her 4-year-old.\nD: The notes give normal patterns by age. Right for: no case.\nRed herring: The younger sibling's behaviour tempts B.",
    "l": [
     "W4 7.1"
    ]
@@ -642,7 +642,7 @@
     "Innate immunity through PRRs"
    ],
    "a": 3,
-   "e": "Correct: D. Innate immunity acts immediately or within hours, recognizes PAMPs through pattern recognition receptors such as Toll-like receptors, and starts non-specific inflammation.\nA: Passive immunity is transfer of immunoglobulins.\nB: BCRs are adaptive antigen-specific receptors.\nC: TCRs are antigen-specific receptors of adaptive immunity, which develops over time.\nRed herring: The student's T-cell idea tempts B.",
+   "e": "Correct: D. Innate immunity acts immediately or within hours, recognizes PAMPs through pattern recognition receptors such as Toll-like receptors, and starts non-specific inflammation.\nA: Passive immunity is transfer of immunoglobulins. Right for: a newborn with maternal antibodies.\nB: BCRs are adaptive antigen-specific receptors. Right for: a B cell response days later.\nC: TCRs are antigen-specific receptors of adaptive immunity, which develops over time. Right for: a T cell response days later.\nRed herring: The student's T-cell idea tempts B.",
    "l": [
     "W4 11.5"
    ]

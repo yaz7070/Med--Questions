@@ -13,7 +13,7 @@
     "Marfan syndrome"
    ],
    "a": 3,
-   "e": "Correct: D. Joint hypermobility, hyperelastic skin and mis- and poorly aligned collagen fibrils fit Ehlers-Danlos syndrome, a defect in lysyl hydroxylase or procollagen peptidase.\nA: Scleroderma causes hardening and tightening of skin from excess collagen. Her skin is soft and stretchy.\nB: Osteogenesis imperfecta causes fractures, blue or grey sclera and hearing loss. She has white sclerae and normal hearing.\nC: Achondroplasia causes short stature from an FGFR3 gain of function mutation. Her stature is normal.\nE: Marfan syndrome is a fibrillin 1 mutation with loss of elastic fiber organization and cardiovascular and skeletal disease. She is average height with a normal arm span.\nRed herring: Her tall father with a valve problem tempts Marfan, and her brother's fractures tempt osteogenesis imperfecta. Her own normal height, white sclerae, normal hearing and hyperelastic skin point away from both.\nTakeaway: Collagen synthesis needs peptidase removal of non-helical domains and lysyl oxidase cross-linking.",
+   "e": "Correct: D. Joint hypermobility, hyperelastic skin and mis- and poorly aligned collagen fibrils fit Ehlers-Danlos syndrome, a defect in lysyl hydroxylase or procollagen peptidase.\nA: Scleroderma causes hardening and tightening of skin from excess collagen. Her skin is soft and stretchy. Right for: tight, hard skin from autoimmune excess collagen.\nB: Osteogenesis imperfecta causes fractures, blue or grey sclera and hearing loss. She has white sclerae and normal hearing. Right for: repeated fractures with blue sclera.\nC: Achondroplasia causes short stature from an FGFR3 gain of function mutation. Her stature is normal. Right for: short limbs and short stature with an FGFR3 mutation.\nE: Marfan syndrome is a fibrillin 1 mutation with loss of elastic fiber organization and cardiovascular and skeletal disease. She is average height with a normal arm span. Right for: a tall patient with long arms, lens problems and aortic disease.\nRed herring: Her tall father with a valve problem tempts Marfan, and her brother's fractures tempt osteogenesis imperfecta. Her own normal height, white sclerae, normal hearing and hyperelastic skin point away from both.\nTakeaway: Collagen synthesis needs peptidase removal of non-helical domains and lysyl oxidase cross-linking.",
    "l": [
     "W2 7.3",
     "W2 5.5"
@@ -30,7 +30,7 @@
     "Marfan syndrome"
    ],
    "a": 1,
-   "e": "Correct: B. Repeated fractures, blue-grey sclerae, early hearing loss in a parent and dentinogenesis imperfecta fit osteogenesis imperfecta, an autosomal dominant type I collagen disorder.\nA: Achondroplasia causes short stature. He is on the 25th percentile.\nC: Scleroderma causes skin hardening, which he lacks.\nD: Ehlers-Danlos causes joint hypermobility and hyperelastic skin. His skin and joints are normal.\nE: Marfan syndrome causes cardiovascular and skeletal disease with loss of elastic fiber organization, not fractures with blue sclera.\nRed herring: The social worker's concern tempts non-accidental injury, and his height on the 25th percentile tempts achondroplasia. Blue-grey sclerae, grey teeth and his mother's fractures and hearing loss point to a dominant collagen disorder.\nTakeaway: Osteogenesis imperfecta: bone fractures, blue or grey sclera, hearing loss, dentinogenesis imperfecta.",
+   "e": "Correct: B. Repeated fractures, blue-grey sclerae, early hearing loss in a parent and dentinogenesis imperfecta fit osteogenesis imperfecta, an autosomal dominant type I collagen disorder.\nA: Achondroplasia causes short stature. He is on the 25th percentile. Right for: short limbs and short stature with an FGFR3 mutation.\nC: Scleroderma causes skin hardening, which he lacks. Right for: tight, hard skin from excess collagen.\nD: Ehlers-Danlos causes joint hypermobility and hyperelastic skin. His skin and joints are normal. Right for: loose joints and stretchy skin with poorly packed collagen.\nE: Marfan syndrome causes cardiovascular and skeletal disease with loss of elastic fiber organization, not fractures with blue sclera. Right for: a tall patient with a fibrillin 1 mutation.\nRed herring: The social worker's concern tempts non-accidental injury, and his height on the 25th percentile tempts achondroplasia. Blue-grey sclerae, grey teeth and his mother's fractures and hearing loss point to a dominant collagen disorder.\nTakeaway: Osteogenesis imperfecta: bone fractures, blue or grey sclera, hearing loss, dentinogenesis imperfecta.",
    "l": [
     "W2 7.3"
    ]
@@ -64,7 +64,7 @@
     "Myasthenia gravis"
    ],
    "a": 4,
-   "e": "Correct: E. Ocular myasthenia, ptosis, diplopia, trouble swallowing and dysarthria that fatigue with use fit myasthenia gravis. Transmission fails at low ACh quantal release or rundown, which repetitive nerve stimulation shows.\nA: Scleroderma hardens skin. Her aunt's diagnosis is not her own.\nB: Lambert-Eaton is an attack on voltage-gated Ca2+ channels. Her antibodies are negative.\nC: Becker dystrophy causes progressive muscle degeneration, not fatigable ptosis.\nD: Charcot Marie Tooth causes progressive weakness and atrophy. Her nerve conduction is normal.\nRed herring: Her aunt's scleroderma and her recent viral illness are distractors. Fatigable eye and bulbar weakness with a decrement on repetitive stimulation point to myasthenia gravis.\nTakeaway: Myasthenia gravis: do repetitive nerve stimulation.",
+   "e": "Correct: E. Ocular myasthenia, ptosis, diplopia, trouble swallowing and dysarthria that fatigue with use fit myasthenia gravis. Transmission fails at low ACh quantal release or rundown, which repetitive nerve stimulation shows.\nA: Scleroderma hardens skin. Her aunt's diagnosis is not her own. Right for: tight, hard skin from excess collagen.\nB: Lambert-Eaton is an attack on voltage-gated Ca2+ channels. Her antibodies are negative. Right for: weakness that improves with use and Ca2+ channel antibodies.\nC: Becker dystrophy causes progressive muscle degeneration, not fatigable ptosis. Right for: an X-linked in-frame dystrophin mutation with slow leg weakness.\nD: Charcot Marie Tooth causes progressive weakness and atrophy. Her nerve conduction is normal. Right for: distal wasting with abnormal nerve conduction and a connexin 32 mutation.\nRed herring: Her aunt's scleroderma and her recent viral illness are distractors. Fatigable eye and bulbar weakness with a decrement on repetitive stimulation point to myasthenia gravis.\nTakeaway: Myasthenia gravis: do repetitive nerve stimulation.",
    "l": [
     "W2 4.6"
    ]
@@ -80,7 +80,7 @@
     "Charcot Marie Tooth disease"
    ],
    "a": 2,
-   "e": "Correct: C. An X-linked in-frame mutation with progressive weakness, an affected maternal uncle still working at 48, and a myopathic pattern fit Becker muscular dystrophy, which is not genetic lethal.\nA: Lambert-Eaton is an autoimmune Ca2+ channel attack in adults.\nB: Myasthenia gravis causes fatigable ocular and bulbar weakness, which he lacks.\nD: Duchenne is an X-linked frameshift mutation and is genetic lethal. His mutation is in-frame.\nE: Charcot Marie Tooth is a neuropathy, so nerve conduction would be abnormal. His conduction is normal.\nRed herring: His father's numb feet tempt a neuropathy such as Charcot Marie Tooth. Normal nerve conduction with reduced muscle amplitude is a myopathy, and the in-frame mutation is Becker.\nTakeaway: Myopathy: nerve conduction is often normal, but compound muscle amplitude is reduced. Neuropathy: nerve conduction is abnormal.",
+   "e": "Correct: C. An X-linked in-frame mutation with progressive weakness, an affected maternal uncle still working at 48, and a myopathic pattern fit Becker muscular dystrophy, which is not genetic lethal.\nA: Lambert-Eaton is an autoimmune Ca2+ channel attack in adults. Right for: an adult with weakness that improves with use and Ca2+ channel antibodies.\nB: Myasthenia gravis causes fatigable ocular and bulbar weakness, which he lacks. Right for: ptosis and double vision that worsen through the day.\nD: Duchenne is an X-linked frameshift mutation and is genetic lethal. His mutation is in-frame. Right for: a young boy with a frameshift dystrophin mutation and early loss of walking.\nE: Charcot Marie Tooth is a neuropathy, so nerve conduction would be abnormal. His conduction is normal. Right for: distal wasting with abnormal nerve conduction.\nRed herring: His father's numb feet tempt a neuropathy such as Charcot Marie Tooth. Normal nerve conduction with reduced muscle amplitude is a myopathy, and the in-frame mutation is Becker.\nTakeaway: Myopathy: nerve conduction is often normal, but compound muscle amplitude is reduced. Neuropathy: nerve conduction is abnormal.",
    "l": [
     "W2 4.6",
     "W2 4.3"
@@ -97,7 +97,7 @@
     "ECF volume rises and ICF volume falls"
    ],
    "a": 2,
-   "e": "Correct: C. A hyperosmotic ECF draws water out of cells by osmosis, so both compartments shrink and both become more concentrated. Changes always occur to the ECF compartment first.\nA: Water moves into cells only when the ECF becomes hypotonic.\nB: ICF stays the same only when the fluid lost is isotonic to the ECF.\nD: Changes always occur to the ECF compartment first.\nE: The ECF cannot rise when he lost fluid.\nRed herring: His diuretic and his brother's Addison's disease tempt a sodium-losing process with low Na+. His Na+ is high, so the ECF is hypertonic and pulls water from cells.\nTakeaway: ECF osmolarity is 290 mOsM. Tonicity is the ability of a solution to cause osmosis across a membrane.",
+   "e": "Correct: C. A hyperosmotic ECF draws water out of cells by osmosis, so both compartments shrink and both become more concentrated. Changes always occur to the ECF compartment first.\nA: Water moves into cells only when the ECF becomes hypotonic. Right for: drinking large amounts of plain water.\nB: ICF stays the same only when the fluid lost is isotonic to the ECF. Right for: isotonic loss such as hemorrhage.\nD: Changes always occur to the ECF compartment first. Right for: no case.\nE: The ECF cannot rise when he lost fluid. Right for: no case with fluid loss.\nRed herring: His diuretic and his brother's Addison's disease tempt a sodium-losing process with low Na+. His Na+ is high, so the ECF is hypertonic and pulls water from cells.\nTakeaway: ECF osmolarity is 290 mOsM. Tonicity is the ability of a solution to cause osmosis across a membrane.",
    "l": [
     "W2 2.7",
     "W2 2.6"
@@ -114,7 +114,7 @@
     "Cells swell from K+ loss"
    ],
    "a": 0,
-   "e": "Correct: A. Water moves down its concentration gradient. A hypotonic ECF has more water than the ICF, so water enters cells and they swell.\nB: Water, not Na+, follows the osmotic gradient here, and the gradient favours swelling.\nC: Cells shrink in a hypertonic ECF, as in water loss.\nD: Cell volume stays the same in an isotonic solution.\nE: K+ is the main ICF ion, but her problem is a hypotonic ECF.\nRed herring: Her mother's diabetes insipidus tempts a high Na+ picture, and her cold is a distractor. Her Na+ of 124 and the water intake show a hypotonic ECF.\nTakeaway: Hypo or hypernatremia relates to Addison's disease and diabetes insipidus in the notes.",
+   "e": "Correct: A. Water moves down its concentration gradient. A hypotonic ECF has more water than the ICF, so water enters cells and they swell.\nB: Water, not Na+, follows the osmotic gradient here, and the gradient favours swelling. Right for: no case.\nC: Cells shrink in a hypertonic ECF, as in water loss. Right for: a high sodium from sweating without drinking.\nD: Cell volume stays the same in an isotonic solution. Right for: isotonic fluid gain or loss.\nE: K+ is the main ICF ion, but her problem is a hypotonic ECF. Right for: no case.\nRed herring: Her mother's diabetes insipidus tempts a high Na+ picture, and her cold is a distractor. Her Na+ of 124 and the water intake show a hypotonic ECF.\nTakeaway: Hypo or hypernatremia relates to Addison's disease and diabetes insipidus in the notes.",
    "l": [
     "W2 2.6",
     "W2 3.1"
@@ -149,7 +149,7 @@
     "T2-weighted"
    ],
    "a": 4,
-   "e": "Correct: E. T2-weighted images have long TE and TR and show damaged or pathologic tissue and fluids best, with a bright signal.\nA: Ultrasound uses sound waves.\nB: Proton density images have a short TE and long TR and reveal dense tissue such as cartilage and tendon.\nC: T1-weighted images have short TE and TR and are mostly grey or black.\nD: CT uses x-rays, not echo and repetition times.\nRed herring: The knee MRI tempts proton density, which suits cartilage and tendon. A long TE and long TR with bright fluid is T2.\nTakeaway: T1: short TE and TR. T2: long TE and TR. PD: short TE, long TR.",
+   "e": "Correct: E. T2-weighted images have long TE and TR and show damaged or pathologic tissue and fluids best, with a bright signal.\nA: Ultrasound uses sound waves. Right for: imaging with sound waves, where fluid is black.\nB: Proton density images have a short TE and long TR and reveal dense tissue such as cartilage and tendon. Right for: imaging cartilage and tendon.\nC: T1-weighted images have short TE and TR and are mostly grey or black. Right for: the first set of images, with dark fluid.\nD: CT uses x-rays, not echo and repetition times. Right for: x-ray based cross-sectional imaging.\nRed herring: The knee MRI tempts proton density, which suits cartilage and tendon. A long TE and long TR with bright fluid is T2.\nTakeaway: T1: short TE and TR. T2: long TE and TR. PD: short TE, long TR.",
    "l": [
     "W2 9.3",
     "W2 9.1"
@@ -166,7 +166,7 @@
     "Cross-sectional study"
    ],
    "a": 2,
-   "e": "Correct: C. Cases are compared with controls with respect to exposure. Newly diagnosed cases are incident cases, which identify risk factors but require waiting and exclude deaths.\nA: A prospective cohort confirms exposure as it occurs during the study.\nB: Prevalent cases have been diagnosed for a period of time and allow the study to start right away.\nD: A retrospective cohort confirms exposure from past records and follows exposed and unexposed groups to the outcome. This study starts from the outcome.\nE: A cross-sectional study measures exposure and outcome at the same point in time.\nRed herring: The second reviewer's comment about past exposure tempts retrospective cohort. Groups chosen by disease status make it case-control.\nTakeaway: Prevalent cases tend to identify characteristics of survival rather than risk.",
+   "e": "Correct: C. Cases are compared with controls with respect to exposure. Newly diagnosed cases are incident cases, which identify risk factors but require waiting and exclude deaths.\nA: A prospective cohort confirms exposure as it occurs during the study. Right for: following night workers and day workers forward to see who gets cancer.\nB: Prevalent cases have been diagnosed for a period of time and allow the study to start right away. Right for: using women diagnosed years ago, as the first reviewer asks.\nD: A retrospective cohort confirms exposure from past records and follows exposed and unexposed groups to the outcome. This study starts from the outcome. Right for: starting from past exposure records and looking forward to cancer.\nE: A cross-sectional study measures exposure and outcome at the same point in time. Right for: a one-time survey of shift work and cancer.\nRed herring: The second reviewer's comment about past exposure tempts retrospective cohort. Groups chosen by disease status make it case-control.\nTakeaway: Prevalent cases tend to identify characteristics of survival rather than risk.",
    "l": [
     "W2 10.5"
    ]
@@ -200,7 +200,7 @@
     "69%"
    ],
    "a": 0,
-   "e": "Correct: A. Sensitivity is positive with disease divided by all with disease. 180 of 200 is 90%.\nB: 80% does not match the 2x2 table. Specificity is 720 of 800, which is 90%, not 80%.\nC: 20% is 200 of 1,000, the share of patients with the condition.\nD: 10% is the false negative share, 20 of 200.\nE: 69% is the PPV: 180 of 260 positives.\nRed herring: The cost, the 15-minute result and the rural doctor's kidney disease patients are distractors. The kidney point raises external validity but does not change the calculation.\nTakeaway: PPV: positive with disease over all positives. NPV: negative without disease over all negatives.",
+   "e": "Correct: A. Sensitivity is positive with disease divided by all with disease. 180 of 200 is 90%.\nB: 80% does not match the 2x2 table. Specificity is 720 of 800, which is 90%, not 80%. Right for: no case.\nC: 20% is 200 of 1,000, the share of patients with the condition. Right for: the prevalence.\nD: 10% is the false negative share, 20 of 200. Right for: the false negative rate.\nE: 69% is the PPV: 180 of 260 positives. Right for: the positive predictive value.\nRed herring: The cost, the 15-minute result and the rural doctor's kidney disease patients are distractors. The kidney point raises external validity but does not change the calculation.\nTakeaway: PPV: positive with disease over all positives. NPV: negative without disease over all negatives.",
    "l": [
     "W2 10.3",
     "W2 10.6"
@@ -217,7 +217,7 @@
     "Impaired Cl- transport from a CFTR gene mutation"
    ],
    "a": 4,
-   "e": "Correct: E. Salty skin, recurrent lung infections and poor weight gain fit cystic fibrosis, an autosomal recessive CFTR mutation (∆F508) with impaired Cl- transport.\nA: Connexin 32 mutation is Charcot Marie Tooth.\nB: An attack on V.G. Ca2+ channels is Lambert-Eaton.\nC: Fibrillin 1 mutation is Marfan syndrome.\nD: Excess collagen from autoimmunity is scleroderma.\nRed herring: His cousin's asthma tempts an airway diagnosis, and his healthy parents seem to argue against a genetic cause. Two carrier parents fit autosomal recessive inheritance.\nTakeaway: Cystic fibrosis also causes male infertility.",
+   "e": "Correct: E. Salty skin, recurrent lung infections and poor weight gain fit cystic fibrosis, an autosomal recessive CFTR mutation (∆F508) with impaired Cl- transport.\nA: Connexin 32 mutation is Charcot Marie Tooth. Right for: distal weakness with abnormal nerve conduction.\nB: An attack on V.G. Ca2+ channels is Lambert-Eaton. Right for: weakness that improves with use.\nC: Fibrillin 1 mutation is Marfan syndrome. Right for: a tall patient with lens and aortic problems.\nD: Excess collagen from autoimmunity is scleroderma. Right for: tight, hard skin.\nRed herring: His cousin's asthma tempts an airway diagnosis, and his healthy parents seem to argue against a genetic cause. Two carrier parents fit autosomal recessive inheritance.\nTakeaway: Cystic fibrosis also causes male infertility.",
    "l": [
     "W2 3.2",
     "W2 7.1"
@@ -234,7 +234,7 @@
     "The nerve fails because all of its V.G. K+ channels have already closed"
    ],
    "a": 3,
-   "e": "Correct: D. In the relative refractory period a stronger than normal stimulus is required because some V.G. Na+ channels have recovered. The stronger stimulus fired an AP, which rules out the absolute period.\nA: In the absolute refractory period no stimulus will excite the nerve. The stronger stimulus worked.\nB: The pump maintains gradients but does not explain a higher threshold after an AP.\nC: The AP is all-or-none and unidirectional.\nE: During hyperpolarization V.G. K+ channels are still closing slowly, which makes the membrane more negative.\nRed herring: The lab partner's claim tempts the absolute refractory period. The success of the stronger stimulus proves the relative period.\nTakeaway: Hyperpolarization to -90 mV happens because K+ keeps leaving as V.G. K+ channels close slowly.",
+   "e": "Correct: D. In the relative refractory period a stronger than normal stimulus is required because some V.G. Na+ channels have recovered. The stronger stimulus fired an AP, which rules out the absolute period.\nA: In the absolute refractory period no stimulus will excite the nerve. The stronger stimulus worked. Right for: a stimulus of any strength that fails right after an AP.\nB: The pump maintains gradients but does not explain a higher threshold after an AP. Right for: no case.\nC: The AP is all-or-none and unidirectional. Right for: a graded potential, such as an EPP.\nE: During hyperpolarization V.G. K+ channels are still closing slowly, which makes the membrane more negative. Right for: no case.\nRed herring: The lab partner's claim tempts the absolute refractory period. The success of the stronger stimulus proves the relative period.\nTakeaway: Hyperpolarization to -90 mV happens because K+ keeps leaving as V.G. K+ channels close slowly.",
    "l": [
     "W2 4.2",
     "W2 4.3"
@@ -269,7 +269,7 @@
     "Fibrocartilage, with type I and II collagen"
    ],
    "a": 2,
-   "e": "Correct: C. Hyaline cartilage gives a smooth surface for joint movement and covers articular ends. It lacks perichondrium, so it regenerates poorly, as in osteoarthritis.\nA: Elastic cartilage gives shape and elasticity in the ear and epiglottis.\nB: Dense regular tissue forms tendons and ligaments.\nD: Hematopoietic tissue is bone marrow, lymph nodes and spleen.\nE: Fibrocartilage resists compression and forms menisci and intervertebral disks.\nRed herring: The meniscus and his slipped disc point to fibrocartilage. The articular surface with poor repair is hyaline.\nTakeaway: Hyaline: epiphyseal plates, articular ends, walls of the respiratory system.",
+   "e": "Correct: C. Hyaline cartilage gives a smooth surface for joint movement and covers articular ends. It lacks perichondrium, so it regenerates poorly, as in osteoarthritis.\nA: Elastic cartilage gives shape and elasticity in the ear and epiglottis. Right for: the ear and epiglottis.\nB: Dense regular tissue forms tendons and ligaments. Right for: tendons and ligaments.\nD: Hematopoietic tissue is bone marrow, lymph nodes and spleen. Right for: marrow, nodes and spleen.\nE: Fibrocartilage resists compression and forms menisci and intervertebral disks. Right for: his slipped disc and the menisci.\nRed herring: The meniscus and his slipped disc point to fibrocartilage. The articular surface with poor repair is hyaline.\nTakeaway: Hyaline: epiphyseal plates, articular ends, walls of the respiratory system.",
    "l": [
     "W2 5.6"
    ]
@@ -285,7 +285,7 @@
     "ACh binding to nicotinic receptors on the end plate"
    ],
    "a": 0,
-   "e": "Correct: A. The voltage sensor opens Ca2+ channels on the lateral sac of the SR. Ca2+ then binds troponin so tropomyosin rolls off the myosin binding sites. Blocking those channels stops contraction even though the NMJ works.\nB: Axon terminal Ca2+ channels release ACh, which still happens.\nC: ACh breakdown causes relaxation, not failure of contraction.\nD: The EPP still forms.\nE: ACh binding happens before ECC and is intact.\nRed herring: The student's prediction that a working NMJ guarantees contraction is the distractor. ECC needs SR Ca2+ release after the NMJ.\nTakeaway: Relaxation: Ca2+ ATPase pumps Ca2+ back into the SR.",
+   "e": "Correct: A. The voltage sensor opens Ca2+ channels on the lateral sac of the SR. Ca2+ then binds troponin so tropomyosin rolls off the myosin binding sites. Blocking those channels stops contraction even though the NMJ works.\nB: Axon terminal Ca2+ channels release ACh, which still happens. Right for: Lambert-Eaton, where ACh release fails.\nC: ACh breakdown causes relaxation, not failure of contraction. Right for: the step that ends the signal.\nD: The EPP still forms. Right for: a block of the end plate response, such as a nicotinic blocker.\nE: ACh binding happens before ECC and is intact. Right for: myasthenia gravis, where receptors are attacked.\nRed herring: The student's prediction that a working NMJ guarantees contraction is the distractor. ECC needs SR Ca2+ release after the NMJ.\nTakeaway: Relaxation: Ca2+ ATPase pumps Ca2+ back into the SR.",
    "l": [
     "W2 4.5",
     "W2 4.9"
@@ -302,7 +302,7 @@
     "Becker muscular dystrophy"
    ],
    "a": 2,
-   "e": "Correct: C. Progressive muscle weakness and atrophy with an abnormal nerve conduction study and a connexin 32 mutation fit Charcot Marie Tooth. Connexins form gap junction channels.\nA: Myasthenia gravis causes fatigable ocular and bulbar weakness.\nB: Ehlers-Danlos is a collagen fibril defect with hyperelastic skin.\nD: Lambert-Eaton is an autoimmune Ca2+ channel attack.\nE: Becker is a myopathy with normal conduction and enlarged calves.\nRed herring: The family history tempts an X-linked dystrophy, but his mother is affected and his calves are thin. The abnormal conduction and channel-forming protein point to a connexin defect.\nTakeaway: Gap junctions: connexins intermix and form channels for intercellular communication.",
+   "e": "Correct: C. Progressive muscle weakness and atrophy with an abnormal nerve conduction study and a connexin 32 mutation fit Charcot Marie Tooth. Connexins form gap junction channels.\nA: Myasthenia gravis causes fatigable ocular and bulbar weakness. Right for: ptosis and double vision that worsen with use.\nB: Ehlers-Danlos is a collagen fibril defect with hyperelastic skin. Right for: loose joints and stretchy skin.\nD: Lambert-Eaton is an autoimmune Ca2+ channel attack. Right for: weakness that improves with use and Ca2+ channel antibodies.\nE: Becker is a myopathy with normal conduction and enlarged calves. Right for: an X-linked in-frame dystrophin mutation.\nRed herring: The family history tempts an X-linked dystrophy, but his mother is affected and his calves are thin. The abnormal conduction and channel-forming protein point to a connexin defect.\nTakeaway: Gap junctions: connexins intermix and form channels for intercellular communication.",
    "l": [
     "W2 7.2",
     "W2 5.4"
@@ -334,7 +334,7 @@
     "Stratified squamous, lining the esophagus"
    ],
    "a": 2,
-   "e": "Correct: C. Transitional epithelium allows urinary organs to expand and stretch and lines the bladder, urethra and ureters.\nA: Simple cuboidal absorbs and secretes in renal tubules.\nB: Pseudostratified secretes mucus and lines the trachea.\nD: Stratified squamous protects against abrasion in the skin, mouth and esophagus.\nRed herring: Several layers tempt stratified squamous. Stretching with filling is the transitional clue.",
+   "e": "Correct: C. Transitional epithelium allows urinary organs to expand and stretch and lines the bladder, urethra and ureters.\nA: Simple cuboidal absorbs and secretes in renal tubules. Right for: renal tubules and gland ducts.\nB: Pseudostratified secretes mucus and lines the trachea. Right for: the trachea.\nD: Stratified squamous protects against abrasion in the skin, mouth and esophagus. Right for: the skin, mouth and esophagus.\nRed herring: Several layers tempt stratified squamous. Stretching with filling is the transitional clue.",
    "l": [
     "W2 5.3",
     "W2 6.1"
@@ -350,7 +350,7 @@
     "Hematoxylin is a basic stain that colours acidic structures such as RNA blue"
    ],
    "a": 3,
-   "e": "Correct: D. Hematoxylin is a basic stain that stains acids blue. DNA, RNA and ribosomes are basophilic.\nA: Hematoxylin is basic, and it stains acids.\nB: Ribosomes are basophilic and stain blue with hematoxylin.\nC: Eosin is an acid stain that colours bases pink, such as cytoplasmic proteins.\nRed herring: The student's claim that blue structures are basic reverses the rule.",
+   "e": "Correct: D. Hematoxylin is a basic stain that stains acids blue. DNA, RNA and ribosomes are basophilic.\nA: Hematoxylin is basic, and it stains acids. Right for: no case.\nB: Ribosomes are basophilic and stain blue with hematoxylin. Right for: no case.\nC: Eosin is an acid stain that colours bases pink, such as cytoplasmic proteins. Right for: no case.\nRed herring: The student's claim that blue structures are basic reverses the rule.",
    "l": [
     "W2 6.1"
    ]
@@ -365,7 +365,7 @@
     "Cardiac muscle, single nucleus"
    ],
    "a": 2,
-   "e": "Correct: C. Multiunit smooth muscle requires nerve stimulation to contract and has no gap junctions, as in the iris.\nA: Skeletal muscle is voluntary and striated.\nB: Visceral smooth muscle has spontaneous contractions and gap junctions, as in the intestine.\nD: Cardiac muscle is exclusively in the heart and striated.\nRed herring: Both being involuntary tempts visceral. The need for nerve firing and no gap junctions marks multiunit.",
+   "e": "Correct: C. Multiunit smooth muscle requires nerve stimulation to contract and has no gap junctions, as in the iris.\nA: Skeletal muscle is voluntary and striated. Right for: voluntary muscle attached to bone.\nB: Visceral smooth muscle has spontaneous contractions and gap junctions, as in the intestine. Right for: the intestine wall.\nD: Cardiac muscle is exclusively in the heart and striated. Right for: the heart.\nRed herring: Both being involuntary tempts visceral. The need for nerve firing and no gap junctions marks multiunit.",
    "l": [
     "W2 5.12"
    ]
@@ -397,7 +397,7 @@
     "Astrocytes"
    ],
    "a": 1,
-   "e": "Correct: B. Oligodendrocytes myelinate many axons in the CNS.\nA: Ependymal cells line the ventricles and move CSF.\nC: Schwann cells myelinate a segment of a single axon in the PNS.\nD: Astrocytes form a scaffold and maintain the blood-brain barrier.\nRed herring: Schwann cells are the best-known myelin cells, which tempts B. The CNS location and many axons point to oligodendrocytes.",
+   "e": "Correct: B. Oligodendrocytes myelinate many axons in the CNS.\nA: Ependymal cells line the ventricles and move CSF. Right for: the lining of the ventricles.\nC: Schwann cells myelinate a segment of a single axon in the PNS. Right for: a disease of peripheral nerve myelin.\nD: Astrocytes form a scaffold and maintain the blood-brain barrier. Right for: the blood-brain barrier.\nRed herring: Schwann cells are the best-known myelin cells, which tempts B. The CNS location and many axons point to oligodendrocytes.",
    "l": [
     "W2 5.14",
     "W2 6.4"
@@ -413,7 +413,7 @@
     "Secondary active transport by symport"
    ],
    "a": 3,
-   "e": "Correct: D. Secondary transport uses the potential energy of a gradient made by primary transport. Same direction is symport.\nA: Facilitated diffusion moves down a gradient, not against it.\nB: Primary transport takes energy directly from ATP. That is the Na+/K+ pump.\nC: Antiport moves substances in opposite directions.\nRed herring: The Na+/K+ pump in the setup is primary, which tempts B. Glucose uses the Na+ gradient indirectly.",
+   "e": "Correct: D. Secondary transport uses the potential energy of a gradient made by primary transport. Same direction is symport.\nA: Facilitated diffusion moves down a gradient, not against it. Right for: glucose moving into a cell down its gradient through a carrier.\nB: Primary transport takes energy directly from ATP. That is the Na+/K+ pump. Right for: the Na+/K+ pump.\nC: Antiport moves substances in opposite directions. Right for: an exchanger such as Na+ in and Ca2+ out.\nRed herring: The Na+/K+ pump in the setup is primary, which tempts B. Glucose uses the Na+ gradient indirectly.",
    "l": [
     "W2 2.5"
    ]
@@ -428,7 +428,7 @@
     "It sets the RMP alone, without any help from leak channels"
    ],
    "a": 1,
-   "e": "Correct: B. The Na+/K+ pump maintains the gradient by moving 3 Na+ out and 2 K+ in. Leak K+ channels help set a negative RMP.\nA: The pump does not move Cl-.\nC: The ion numbers and directions are reversed.\nD: Leak potassium channels contribute to the negative RMP.\nRed herring: The student's claim that the pump alone sets the RMP ignores the leak channels.",
+   "e": "Correct: B. The Na+/K+ pump maintains the gradient by moving 3 Na+ out and 2 K+ in. Leak K+ channels help set a negative RMP.\nA: The pump does not move Cl-. Right for: no case.\nC: The ion numbers and directions are reversed. Right for: no case.\nD: Leak potassium channels contribute to the negative RMP. Right for: no case.\nRed herring: The student's claim that the pump alone sets the RMP ignores the leak channels.",
    "l": [
     "W2 2.4",
     "W2 4.2"
@@ -460,7 +460,7 @@
     "Hyaline cartilage, with type II collagen in isogenous groups"
    ],
    "a": 0,
-   "e": "Correct: A. Brown fat stores energy for newborns and provides thermoregulation. Its adipocytes are multilocular with abundant mitochondria.\nB: Dense irregular tissue forms the dermis and capsules.\nC: White fat is unilocular and provides insulation and energy storage for adults.\nD: Hyaline cartilage gives shape and flexibility.\nRed herring: Adult fat tempts the student's picture. The newborn's thermoregulation points to brown fat.",
+   "e": "Correct: A. Brown fat stores energy for newborns and provides thermoregulation. Its adipocytes are multilocular with abundant mitochondria.\nB: Dense irregular tissue forms the dermis and capsules. Right for: the dermis and organ capsules.\nC: White fat is unilocular and provides insulation and energy storage for adults. Right for: adult fat.\nD: Hyaline cartilage gives shape and flexibility. Right for: joint surfaces and the trachea.\nRed herring: Adult fat tempts the student's picture. The newborn's thermoregulation points to brown fat.",
    "l": [
     "W2 5.10"
    ]
@@ -475,7 +475,7 @@
     "Axial"
    ],
    "a": 0,
-   "e": "Correct: A. The sagittal plane divides left and right.\nB: The transverse plane divides superior and inferior.\nC: The coronal plane divides anterior and posterior.\nD: Axial is the same as transverse.\nRed herring: Both sagittal and coronal planes are vertical, which tempts coronal.",
+   "e": "Correct: A. The sagittal plane divides left and right.\nB: The transverse plane divides superior and inferior. Right for: a slice that splits top from bottom.\nC: The coronal plane divides anterior and posterior. Right for: a slice that splits front from back.\nD: Axial is the same as transverse. Right for: a slice that splits top from bottom.\nRed herring: Both sagittal and coronal planes are vertical, which tempts coronal.",
    "l": [
     "W2 8.1"
    ]
@@ -490,7 +490,7 @@
     "Grey on radiograph and grey on ultrasound"
    ],
    "a": 1,
-   "e": "Correct: B. Air is least dense and black, but bright on ultrasound.\nA: Bone and metal are white on radiographs.\nC: Air is bright on ultrasound, not black.\nD: Soft tissue is grey.\nRed herring: The student's expectation that air is black everywhere is the trap.",
+   "e": "Correct: B. Air is least dense and black, but bright on ultrasound.\nA: Bone and metal are white on radiographs. Right for: how bone appears on a radiograph.\nC: Air is bright on ultrasound, not black. Right for: how fluid appears on ultrasound.\nD: Soft tissue is grey. Right for: how soft tissue appears on a radiograph.\nRed herring: The student's expectation that air is black everywhere is the trap.",
    "l": [
     "W2 9.3"
    ]
@@ -505,7 +505,7 @@
     "A type II error"
    ],
    "a": 2,
-   "e": "Correct: C. A confounder is an extraneous variable whose presence affects the variables studied so results do not reflect the actual relationship.\nA: Publication bias concerns which studies get published.\nB: Lead time is the interval between screening diagnosis and clinical diagnosis.\nD: A type II error shows no difference when one exists.\nRed herring: Lung cancer and screening language tempt lead time.",
+   "e": "Correct: C. A confounder is an extraneous variable whose presence affects the variables studied so results do not reflect the actual relationship.\nA: Publication bias concerns which studies get published. Right for: positive studies being more likely to be published.\nB: Lead time is the interval between screening diagnosis and clinical diagnosis. Right for: screening that seems to lengthen survival only by earlier diagnosis.\nD: A type II error shows no difference when one exists. Right for: a study that misses a real effect.\nRed herring: Lung cancer and screening language tempt lead time.",
    "l": [
     "W2 10.6"
    ]

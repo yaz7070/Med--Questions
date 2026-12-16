@@ -12,7 +12,7 @@
     "Diabetes"
    ],
    "a": 3,
-   "e": "Correct: D. An FPG of 7.0 mmol/L or more and an A1C of 6.5% or more both fall in the diabetes band. His FPG is 7.3 and his A1C is 6.7.\nA: Normal is FPG below 5.6 mmol/L and A1C below 5.5%.\nB: Prediabetes is FPG 6.1-6.9 mmol/L and A1C 6.0-6.4%. Both his values sit above that band.\nC: At risk is FPG 5.6-6.0 mmol/L and A1C 5.5-5.9%.\nRed herring: His sister's prediabetes points to B. His thirst has an innocent explanation in hot work. The numbers settle the band, not the history.\nTakeaway: Diabetes: FPG 7.0 mmol/L or more, A1C 6.5% or more. Screen adults 40 and over every 3 years.",
+   "e": "Correct: D. An FPG of 7.0 mmol/L or more and an A1C of 6.5% or more both fall in the diabetes band. His FPG is 7.3 and his A1C is 6.7.\nA: Normal is FPG below 5.6 mmol/L and A1C below 5.5%. Right for: FPG below 5.6 and A1C below 5.5%.\nB: Prediabetes is FPG 6.1-6.9 mmol/L and A1C 6.0-6.4%. Both his values sit above that band. Right for: FPG 6.1-6.9 or A1C 6.0-6.4%.\nC: At risk is FPG 5.6-6.0 mmol/L and A1C 5.5-5.9%. Right for: FPG 5.6-6.0 or A1C 5.5-5.9%.\nRed herring: His sister's prediabetes points to B. His thirst has an innocent explanation in hot work. The numbers settle the band, not the history.\nTakeaway: Diabetes: FPG 7.0 mmol/L or more, A1C 6.5% or more. Screen adults 40 and over every 3 years.",
    "l": [
     "W5 6.5",
     "W5 8.1"
@@ -29,7 +29,7 @@
     "Repeat the lipid panel fasting before any treatment"
    ],
    "a": 3,
-   "e": "Correct: D. A Framingham risk of 20% or more is high. The notes pair high risk with lifestyle interventions, a high-potency statin, and consider aspirin.\nA: A moderate-potency statin is for medium risk, 10-19%.\nB: Lifestyle interventions stay part of every risk band.\nC: Lifestyle changes and a 5-year retest are for low risk, below 10%.\nE: The lipid panel is non-fasting. A fasting repeat adds nothing.\nRed herring: His brother's blood pressure pill and his borderline BP pull attention to hypertension. The failed diet advice tempts D. The 23% risk decides the plan.\nTakeaway: Framingham risk: below 10% low, 10-19% medium, 20% or more high.",
+   "e": "Correct: D. A Framingham risk of 20% or more is high. The notes pair high risk with lifestyle interventions, a high-potency statin, and consider aspirin.\nA: A moderate-potency statin is for medium risk, 10-19%. Right for: medium Framingham risk, 10-19%.\nB: Lifestyle interventions stay part of every risk band. Right for: no case.\nC: Lifestyle changes and a 5-year retest are for low risk, below 10%. Right for: low Framingham risk, below 10%.\nE: The lipid panel is non-fasting. A fasting repeat adds nothing. Right for: no case.\nRed herring: His brother's blood pressure pill and his borderline BP pull attention to hypertension. The failed diet advice tempts D. The 23% risk decides the plan.\nTakeaway: Framingham risk: below 10% low, 10-19% medium, 20% or more high.",
    "l": [
     "W5 11.1",
     "W5 6.5"
@@ -46,7 +46,7 @@
     "Moderate anxiety, refer for further evaluation"
    ],
    "a": 0,
-   "e": "Correct: A. An AUDIT total of 16-19 is high risk. The advice is to cut down or stop drinking completely. Her score is 17.\nB: Low risk is 0-7.\nC: Addiction likely is 20 or more.\nD: Medium risk is 8-15.\nE: Her GAD-7 of 5 is minimal anxiety. Moderate anxiety is 11-15.\nRed herring: Her work stress and poor sleep suggest anxiety, but her GAD-7 is 5. Her father's drinking history and heavy coffee use are distractors. The AUDIT total sets the band.\nTakeaway: AUDIT: 0-7 low, 8-15 medium, 16-19 high, 20+ addiction likely.",
+   "e": "Correct: A. An AUDIT total of 16-19 is high risk. The advice is to cut down or stop drinking completely. Her score is 17.\nB: Low risk is 0-7. Right for: an AUDIT score of 0-7.\nC: Addiction likely is 20 or more. Right for: an AUDIT score of 20 or more.\nD: Medium risk is 8-15. Right for: an AUDIT score of 8-15.\nE: Her GAD-7 of 5 is minimal anxiety. Moderate anxiety is 11-15. Right for: a GAD-7 of 11-15.\nRed herring: Her work stress and poor sleep suggest anxiety, but her GAD-7 is 5. Her father's drinking history and heavy coffee use are distractors. The AUDIT total sets the band.\nTakeaway: AUDIT: 0-7 low, 8-15 medium, 16-19 high, 20+ addiction likely.",
    "l": [
     "W5 3.2",
     "W5 2.3"
@@ -63,7 +63,7 @@
     "Pre-analytical"
    ],
    "a": 2,
-   "e": "Correct: C. The analyzer gave the right value. The error happened after analysis, in reporting. Transcription error and patient mix-up in reporting are post-analytical explanations.\nA: Analytical covers random error, sample mix-up by the lab, and method differences. The analyzer read her sample correctly.\nB: Patient preparation is a pre-analytical factor, and it was fine.\nD: The lab measured 4.4 mmol/L. The 6.6 belongs to another patient.\nE: Pre-analytical covers sample collection, transport and patient preparation. Her sample was collected and transported correctly.\nRed herring: The late courier points to a pre-analytical delay. Her blood pressure drug tempts you to accept the result. The instrument record rules out both.\nTakeaway: Pre-analytical is before testing, analytical is during, post-analytical is after (transcription, reporting, reference interval).",
+   "e": "Correct: C. The analyzer gave the right value. The error happened after analysis, in reporting. Transcription error and patient mix-up in reporting are post-analytical explanations.\nA: Analytical covers random error, sample mix-up by the lab, and method differences. The analyzer read her sample correctly. Right for: random error, a lab sample mix-up or a method difference.\nB: Patient preparation is a pre-analytical factor, and it was fine. Right for: a patient who did not fast or prepare as told.\nD: The lab measured 4.4 mmol/L. The 6.6 belongs to another patient. Right for: a value that matches the patient's true state.\nE: Pre-analytical covers sample collection, transport and patient preparation. Her sample was collected and transported correctly. Right for: errors in collection, transport or patient preparation.\nRed herring: The late courier points to a pre-analytical delay. Her blood pressure drug tempts you to accept the result. The instrument record rules out both.\nTakeaway: Pre-analytical is before testing, analytical is during, post-analytical is after (transcription, reporting, reference interval).",
    "l": [
     "W5 7.3",
     "W5 7.4"
@@ -80,7 +80,7 @@
     "About 33%"
    ],
    "a": 2,
-   "e": "Correct: C. Disease present 100: TP = 90, FN = 10. Disease absent 900: TN = 720, FP = 180. NPV = TN/(TN + FN) = 720/730, about 99%.\nA: 80% is the specificity.\nB: 90% is the sensitivity.\nD: 72% is the share of all 1000 people who are true negatives.\nE: 33% is the PPV: 90/(90 + 180).\nRed herring: The survival gain hints at lead-time bias, and the costs hint at value for money. Neither enters the NPV calculation.\nTakeaway: NPV = TN/(TN + FN). PPV = TP/(TP + FP). Predictive values change with prevalence.",
+   "e": "Correct: C. Disease present 100: TP = 90, FN = 10. Disease absent 900: TN = 720, FP = 180. NPV = TN/(TN + FN) = 720/730, about 99%.\nA: 80% is the specificity. Right for: specificity, TN/(TN + FP).\nB: 90% is the sensitivity. Right for: sensitivity, TP/(TP + FN).\nD: 72% is the share of all 1000 people who are true negatives. Right for: no case.\nE: 33% is the PPV: 90/(90 + 180). Right for: PPV, TP/(TP + FP).\nRed herring: The survival gain hints at lead-time bias, and the costs hint at value for money. Neither enters the NPV calculation.\nTakeaway: NPV = TN/(TN + FN). PPV = TP/(TP + FP). Predictive values change with prevalence.",
    "l": [
     "W5 7.1",
     "W5 6.4"
@@ -97,7 +97,7 @@
     "Necrosis"
    ],
    "a": 1,
-   "e": "Correct: B. Atrophy is a reduction in cell size or number that shrinks a tissue. Disuse is a listed cause, and his leg was in a cast for six weeks.\nA: Hyperplasia is an increase in cell number.\nC: Metaplasia is a change from one specialized cell type to another, such as Barrett esophagus.\nD: Hypertrophy is an increase in cell size. It fits his trained left leg, not the right.\nE: Necrosis is pathologic cell death with inflammation. His calf has no warmth, redness or tenderness.\nRed herring: His stronger left leg points to hypertrophy, and his heartburn points to metaplasia. His fear that the muscle died points to necrosis. The cast and the soft, non-tender calf point to disuse atrophy.\nTakeaway: Adaptations are reversible: hyperplasia, metaplasia, atrophy, hypertrophy.",
+   "e": "Correct: B. Atrophy is a reduction in cell size or number that shrinks a tissue. Disuse is a listed cause, and his leg was in a cast for six weeks.\nA: Hyperplasia is an increase in cell number. Right for: more cells, as in the endometrium under estrogen.\nC: Metaplasia is a change from one specialized cell type to another, such as Barrett esophagus. Right for: one cell type replaced by another, as in Barrett esophagus.\nD: Hypertrophy is an increase in cell size. It fits his trained left leg, not the right. Right for: his trained left leg, with bigger cells.\nE: Necrosis is pathologic cell death with inflammation. His calf has no warmth, redness or tenderness. Right for: pathologic cell death with inflammation.\nRed herring: His stronger left leg points to hypertrophy, and his heartburn points to metaplasia. His fear that the muscle died points to necrosis. The cast and the soft, non-tender calf point to disuse atrophy.\nTakeaway: Adaptations are reversible: hyperplasia, metaplasia, atrophy, hypertrophy.",
    "l": [
     "W5 9.9",
     "W5 9.8"
@@ -113,7 +113,7 @@
     "Length bias"
    ],
    "a": 3,
-   "e": "Correct: D. Length bias overestimates survival in screened groups because screening finds slowly progressing cases, while fast cases appear after symptoms.\nA: Lead-time bias comes from finding the same disease earlier, so the clock starts sooner. The stem stresses slow versus fast tumours.\nB: Prevalence changes predictive values. It does not explain the survival gain.\nC: Reference intervals relate to lab results in healthy people, not to survival.\nRed herring: Longer survival after screening tempts lead-time bias. The stem's clue is slow tumours found by screens and fast tumours found by symptoms.",
+   "e": "Correct: D. Length bias overestimates survival in screened groups because screening finds slowly progressing cases, while fast cases appear after symptoms.\nA: Lead-time bias comes from finding the same disease earlier, so the clock starts sooner. The stem stresses slow versus fast tumours. Right for: the same disease found earlier, so survival looks longer.\nB: Prevalence changes predictive values. It does not explain the survival gain. Right for: changed predictive values.\nC: Reference intervals relate to lab results in healthy people, not to survival. Right for: no case.\nRed herring: Longer survival after screening tempts lead-time bias. The stem's clue is slow tumours found by screens and fast tumours found by symptoms.",
    "l": [
     "W5 8.2",
     "W5 6.4"
@@ -129,7 +129,7 @@
     "More than 60"
    ],
    "a": 0,
-   "e": "Correct: A. Establishing a reference interval needs more than 120 patients per partition.\nB: 1000 is not required. The notes set the number at more than 120.\nC: More than 20 per partition is enough to verify an existing interval, not to establish one.\nD: 60 per partition is not a number the notes give.\nRed herring: The manufacturer's range points to verification, which needs only 20. Building from scratch is establishing.",
+   "e": "Correct: A. Establishing a reference interval needs more than 120 patients per partition.\nB: 1000 is not required. The notes set the number at more than 120. Right for: no case.\nC: More than 20 per partition is enough to verify an existing interval, not to establish one. Right for: verifying an existing interval.\nD: 60 per partition is not a number the notes give. Right for: no case.\nRed herring: The manufacturer's range points to verification, which needs only 20. Building from scratch is establishing.",
    "l": [
     "W5 7.2.1",
     "W5 7.2.6"
@@ -145,7 +145,7 @@
     "Vertical equity"
    ],
    "a": 2,
-   "e": "Correct: C. Horizontal equity is equal treatment of equals in relevant respects. People with the same reading get the same care.\nA: Health inequality describes a difference in health between groups, not a program design.\nB: Health inequity is an unfair difference. The program aims at equity, not inequity.\nD: Vertical equity is unequal treatment for those who are unequal in relevant respects.\nRed herring: The mention of income and neighbourhood tempts vertical equity. The program treats equals the same, whatever their income.",
+   "e": "Correct: C. Horizontal equity is equal treatment of equals in relevant respects. People with the same reading get the same care.\nA: Health inequality describes a difference in health between groups, not a program design. Right for: a measured difference in health between groups.\nB: Health inequity is an unfair difference. The program aims at equity, not inequity. Right for: an unfair, avoidable difference in health.\nD: Vertical equity is unequal treatment for those who are unequal in relevant respects. Right for: more care for those with more need.\nRed herring: The mention of income and neighbourhood tempts vertical equity. The program treats equals the same, whatever their income.",
    "l": [
     "W5 4.1",
     "W5 4.3"
@@ -161,7 +161,7 @@
     "Connective tissue remodelling"
    ],
    "a": 0,
-   "e": "Correct: A. Granulation tissue is new thin-walled capillaries, leukocytes, loose connective tissue and proliferating fibroblasts. It is step 2 of scar formation.\nB: Regeneration restores normal tissue without a scar.\nC: Angiogenesis is step 1, new vessel formation, before fibroblasts fill the tissue.\nD: Connective tissue remodelling is step 3, with a stable fibrous scar.\nRed herring: The new capillaries tempt angiogenesis alone. The fibroblasts and loose matrix mark granulation tissue.\nTakeaway: Scar formation: angiogenesis, granulation tissue, connective tissue remodelling.",
+   "e": "Correct: A. Granulation tissue is new thin-walled capillaries, leukocytes, loose connective tissue and proliferating fibroblasts. It is step 2 of scar formation.\nB: Regeneration restores normal tissue without a scar. Right for: labile tissue that heals without a scar.\nC: Angiogenesis is step 1, new vessel formation, before fibroblasts fill the tissue. Right for: step 1 of scar formation.\nD: Connective tissue remodelling is step 3, with a stable fibrous scar. Right for: step 3, a stable fibrous scar.\nRed herring: The new capillaries tempt angiogenesis alone. The fibroblasts and loose matrix mark granulation tissue.\nTakeaway: Scar formation: angiogenesis, granulation tissue, connective tissue remodelling.",
    "l": [
     "W5 9.11",
     "W5 9.12"
@@ -178,7 +178,7 @@
     "Abscess"
    ],
    "a": 0,
-   "e": "Correct: A. Lumpy, nodular breasts with pain that varies with the menstrual cycle fit fibrocystic change. The ultrasound shows cysts within fibrous tissue.\nB: A fibroadenoma is a single, firm, mobile nodule. She has diffuse nodularity and no dominant mass.\nC: Cancer is rare at her age and the ultrasound shows no solid mass.\nD: Fat necrosis follows trauma. Her minor bump left no bruise and the lumps came first.\nE: An abscess is a collection of pus with acute inflammation. She has no fever or redness.\nRed herring: Her aunt's breast cancer points to E. The cupboard bump points to fat necrosis. Cyclic pain in both breasts and a benign ultrasound point to fibrocystic change.\nTakeaway: VITAMIN C&D for breast masses: abscess, fat necrosis, fibroadenoma or cancer, cyst or fibrocystic change.",
+   "e": "Correct: A. Lumpy, nodular breasts with pain that varies with the menstrual cycle fit fibrocystic change. The ultrasound shows cysts within fibrous tissue.\nB: A fibroadenoma is a single, firm, mobile nodule. She has diffuse nodularity and no dominant mass. Right for: a single, firm, mobile nodule in a young woman.\nC: Cancer is rare at her age and the ultrasound shows no solid mass. Right for: a hard, fixed mass with skin or nipple change.\nD: Fat necrosis follows trauma. Her minor bump left no bruise and the lumps came first. Right for: a firm lump after breast trauma.\nE: An abscess is a collection of pus with acute inflammation. She has no fever or redness. Right for: a hot, red, tender lump with fever.\nRed herring: Her aunt's breast cancer points to E. The cupboard bump points to fat necrosis. Cyclic pain in both breasts and a benign ultrasound point to fibrocystic change.\nTakeaway: VITAMIN C&D for breast masses: abscess, fat necrosis, fibroadenoma or cancer, cyst or fibrocystic change.",
    "l": [
     "W6 2.4",
     "W6 2.3"
@@ -195,7 +195,7 @@
     "Breast ultrasound"
    ],
    "a": 4,
-   "e": "Correct: E. Ultrasound is the first modality for a palpable lump and for women under 30. She is 26 with a palpable mass.\nA: Full body CT is for staging after a biopsy. It is not used in workup or screening.\nB: No blood or urine test helps identify the type of breast mass.\nC: MRI is for screening high-risk groups and staging local disease, not the first test for a lump.\nD: Mammography is used for screening and diagnosis, but ultrasound comes first under age 30.\nRed herring: Her mother's cancer and her request for a CT point to D. Her roommate's mammogram points to B. Her age and the palpable lump point to ultrasound.\nTakeaway: Under 30 with a palpable lump: ultrasound first. CT only for staging after biopsy.",
+   "e": "Correct: E. Ultrasound is the first modality for a palpable lump and for women under 30. She is 26 with a palpable mass.\nA: Full body CT is for staging after a biopsy. It is not used in workup or screening. Right for: staging after a biopsy.\nB: No blood or urine test helps identify the type of breast mass. Right for: no case.\nC: MRI is for screening high-risk groups and staging local disease, not the first test for a lump. Right for: high-risk screening and local staging.\nD: Mammography is used for screening and diagnosis, but ultrasound comes first under age 30. Right for: a lump in a woman 30 or older.\nRed herring: Her mother's cancer and her request for a CT point to D. Her roommate's mammogram points to B. Her age and the palpable lump point to ultrasound.\nTakeaway: Under 30 with a palpable lump: ultrasound first. CT only for staging after biopsy.",
    "l": [
     "W6 3.2",
     "W6 1.3"
@@ -212,7 +212,7 @@
     "PSA every 2-4 years from age 55 to 69, as for men in the general population"
    ],
    "a": 3,
-   "e": "Correct: D. For men with HBOC, the notes list a clinical breast exam every 6-12 months, an annual DRE and annual PSA from age 45, and an annual physical exam.\nA: Prophylactic surgery at 35 or 40 applies to women for ovarian risk.\nB: BRCA-positive men have a 12% breast cancer risk and need surveillance.\nC: Annual mammogram and MRI from age 30 are for HBOC women.\nE: General population prostate screening is men 55-69 every 2-4 years. He is high risk.\nRed herring: His daughters' testing question is a separate issue, since children should not be tested for adult-onset conditions. His father's late prostate cancer tempts general screening. His BRCA2 result sets the plan.\nTakeaway: BRCA men: CBE every 6-12 months, annual DRE and PSA from 45.",
+   "e": "Correct: D. For men with HBOC, the notes list a clinical breast exam every 6-12 months, an annual DRE and annual PSA from age 45, and an annual physical exam.\nA: Prophylactic surgery at 35 or 40 applies to women for ovarian risk. Right for: a BRCA-positive woman, for ovarian risk.\nB: BRCA-positive men have a 12% breast cancer risk and need surveillance. Right for: no case.\nC: Annual mammogram and MRI from age 30 are for HBOC women. Right for: a BRCA-positive woman from age 30.\nE: General population prostate screening is men 55-69 every 2-4 years. He is high risk. Right for: average-risk men 55 to 69.\nRed herring: His daughters' testing question is a separate issue, since children should not be tested for adult-onset conditions. His father's late prostate cancer tempts general screening. His BRCA2 result sets the plan.\nTakeaway: BRCA men: CBE every 6-12 months, annual DRE and PSA from 45.",
    "l": [
     "W6 6.3",
     "W6 7.11"
@@ -229,7 +229,7 @@
     "Test Maya only if Hannah's sister tests positive first"
    ],
    "a": 1,
-   "e": "Correct: B. The notes advise avoiding testing children for adult-onset conditions. Risks include stigmatization, increased anxiety and vulnerable child parenting. Testing is each person's own choice.\nA: BRCA1 risk reduction starts in adulthood, so a result does not change her care as a child.\nC: Parental consent does not override the advice against testing children for adult-onset conditions.\nD: Breast MRI screening for HBOC starts at age 30.\nE: Testing the unaffected aunt does not make testing a child appropriate.\nRed herring: Both parents agreeing tempts B. The aunt's plan to test tempts D. Maya is a child and BRCA1 is an adult-onset risk.\nTakeaway: Avoid testing children for adult-onset conditions. Test an affected relative first.",
+   "e": "Correct: B. The notes advise avoiding testing children for adult-onset conditions. Risks include stigmatization, increased anxiety and vulnerable child parenting. Testing is each person's own choice.\nA: BRCA1 risk reduction starts in adulthood, so a result does not change her care as a child. Right for: no case.\nC: Parental consent does not override the advice against testing children for adult-onset conditions. Right for: no case.\nD: Breast MRI screening for HBOC starts at age 30. Right for: HBOC women from age 30.\nE: Testing the unaffected aunt does not make testing a child appropriate. Right for: no case.\nRed herring: Both parents agreeing tempts B. The aunt's plan to test tempts D. Maya is a child and BRCA1 is an adult-onset risk.\nTakeaway: Avoid testing children for adult-onset conditions. Test an affected relative first.",
    "l": [
     "W6 9.1",
     "W6 6.3"
@@ -246,7 +246,7 @@
     "Stage II, grade II"
    ],
    "a": 1,
-   "e": "Correct: B. Spread to at least one other organ, the liver, makes it stage IV (M1). Poorly differentiated, highly proliferative cells are grade III.\nA: Grade I cells resemble normal cells. His are poorly differentiated.\nC: Both the stage and the grade are too low.\nD: Stage III means lymph node or local spread without spread to another organ. His liver lesions make it stage IV.\nE: Stage II has not spread. His cancer is in nodes and liver.\nRed herring: The positive lymph nodes tempt stage III. His back pain after a ladder fall tempts a spinal metastasis, but his exam is normal. The liver biopsy sets stage IV.\nTakeaway: Stage is size and spread (TNM). Grade is how the cells look under a microscope.",
+   "e": "Correct: B. Spread to at least one other organ, the liver, makes it stage IV (M1). Poorly differentiated, highly proliferative cells are grade III.\nA: Grade I cells resemble normal cells. His are poorly differentiated. Right for: no case.\nC: Both the stage and the grade are too low. Right for: no case.\nD: Stage III means lymph node or local spread without spread to another organ. His liver lesions make it stage IV. Right for: node or local spread without spread to another organ.\nE: Stage II has not spread. His cancer is in nodes and liver. Right for: a cancer that has not spread.\nRed herring: The positive lymph nodes tempt stage III. His back pain after a ladder fall tempts a spinal metastasis, but his exam is normal. The liver biopsy sets stage IV.\nTakeaway: Stage is size and spread (TNM). Grade is how the cells look under a microscope.",
    "l": [
     "W6 4.2",
     "W6 6.4"
@@ -263,7 +263,7 @@
     "Hepatitis B infection"
    ],
    "a": 3,
-   "e": "Correct: D. Schistosoma, the blood fluke, is linked to bladder cancer in the notes' carcinogen table. He was treated for blood fluke infection twice.\nA: H. pylori is linked to gastric cancer, and it was his brother's infection.\nB: HTLV-1 is linked to adult T-cell lymphoma.\nC: The liver fluke is linked to cholangiocarcinoma, the bile duct.\nE: Hepatitis B is linked to hepatocellular carcinoma, not bladder cancer.\nRed herring: His hepatitis B and his brother's H. pylori point to other cancers. Smoking and the dye factory are chemical exposures, not microbial ones. The blood fluke history fits bladder cancer.\nTakeaway: Schistosoma: bladder. Liver fluke: bile duct. HTLV-1: adult T-cell lymphoma.",
+   "e": "Correct: D. Schistosoma, the blood fluke, is linked to bladder cancer in the notes' carcinogen table. He was treated for blood fluke infection twice.\nA: H. pylori is linked to gastric cancer, and it was his brother's infection. Right for: gastric cancer.\nB: HTLV-1 is linked to adult T-cell lymphoma. Right for: adult T-cell lymphoma.\nC: The liver fluke is linked to cholangiocarcinoma, the bile duct. Right for: cholangiocarcinoma.\nE: Hepatitis B is linked to hepatocellular carcinoma, not bladder cancer. Right for: hepatocellular carcinoma.\nRed herring: His hepatitis B and his brother's H. pylori point to other cancers. Smoking and the dye factory are chemical exposures, not microbial ones. The blood fluke history fits bladder cancer.\nTakeaway: Schistosoma: bladder. Liver fluke: bile duct. HTLV-1: adult T-cell lymphoma.",
    "l": [
     "W6 7.7",
     "W6 7.6"
@@ -279,7 +279,7 @@
     "Negative for malignancy"
    ],
    "a": 0,
-   "e": "Correct: A. Suspicious for malignancy sits one step below positive. It fits strong concern without a definite call.\nB: Atypia present, favour reactive leans toward a benign cause.\nC: Positive for malignancy is a definite diagnosis.\nD: Negative for malignancy means no cancer seen.\nRed herring: Clearly abnormal cells tempt positive. The small sample prevents a definite call.\nTakeaway: Order of certainty: positive, suspicious, atypia cannot exclude, atypia favour reactive, negative.",
+   "e": "Correct: A. Suspicious for malignancy sits one step below positive. It fits strong concern without a definite call.\nB: Atypia present, favour reactive leans toward a benign cause. Right for: atypical cells that probably have a benign cause.\nC: Positive for malignancy is a definite diagnosis. Right for: a definite diagnosis of cancer.\nD: Negative for malignancy means no cancer seen. Right for: a sample with no cancer seen.\nRed herring: Clearly abnormal cells tempt positive. The small sample prevents a definite call.\nTakeaway: Order of certainty: positive, suspicious, atypia cannot exclude, atypia favour reactive, negative.",
    "l": [
     "W6 3.5"
    ]
@@ -294,7 +294,7 @@
     "A proto-oncogene that became an oncogene through gain of function"
    ],
    "a": 3,
-   "e": "Correct: D. RET is a proto-oncogene. A single hit with gain of function turns it into an oncogene.\nA: The two-hit model applies to tumour suppressor genes, not RET.\nB: Tumour suppressor genes such as p53, Rb and BRCA need both alleles hit.\nC: Telomerase gives limitless replication. RET drives growth signals.\nRed herring: Her young age suggests an inherited two-hit tumour suppressor. The single allele points to a proto-oncogene.",
+   "e": "Correct: D. RET is a proto-oncogene. A single hit with gain of function turns it into an oncogene.\nA: The two-hit model applies to tumour suppressor genes, not RET. Right for: the first hit in a tumour suppressor such as Rb.\nB: Tumour suppressor genes such as p53, Rb and BRCA need both alleles hit. Right for: p53, Rb or BRCA after two hits.\nC: Telomerase gives limitless replication. RET drives growth signals. Right for: limitless replication.\nRed herring: Her young age suggests an inherited two-hit tumour suppressor. The single allele points to a proto-oncogene.",
    "l": [
     "W6 7.9",
     "W6 7.8"
@@ -310,7 +310,7 @@
     "Liver"
    ],
    "a": 2,
-   "e": "Correct: C. Worldwide incidence ranks lung, breast, colorectum, prostate, then stomach, linked to H. pylori.\nA: Pancreas is third in Canadian mortality.\nB: Bladder is fifth in Canada, not worldwide.\nD: Liver appears in worldwide mortality, linked to hepatitis B and C.\nRed herring: Bladder is the Canadian fifth. Liver appears in the worldwide mortality list.",
+   "e": "Correct: C. Worldwide incidence ranks lung, breast, colorectum, prostate, then stomach, linked to H. pylori.\nA: Pancreas is third in Canadian mortality. Right for: third in Canadian cancer deaths.\nB: Bladder is fifth in Canada, not worldwide. Right for: fifth by incidence in Canada.\nD: Liver appears in worldwide mortality, linked to hepatitis B and C. Right for: worldwide cancer deaths, linked to hepatitis B and C.\nRed herring: Bladder is the Canadian fifth. Liver appears in the worldwide mortality list.",
    "l": [
     "W6 7.1"
    ]
@@ -325,7 +325,7 @@
     "Do not confront the denial at this first interview"
    ],
    "a": 3,
-   "e": "Correct: D. In the Perception step, if a patient is in denial, do not confront the denial at the first interview.\nA: Strategy comes last, after knowledge and empathy.\nB: Confronting denial at the first meeting goes against SPIKES.\nC: Perception comes before Knowledge. It tells you what he already believes.\nRed herring: He feels fine and calls it a cyst, which tempts a firm correction. SPIKES advises against confronting denial at first.",
+   "e": "Correct: D. In the Perception step, if a patient is in denial, do not confront the denial at the first interview.\nA: Strategy comes last, after knowledge and empathy. Right for: the last step, after knowledge and empathy.\nB: Confronting denial at the first meeting goes against SPIKES. Right for: no case.\nC: Perception comes before Knowledge. It tells you what he already believes. Right for: no case.\nRed herring: He feels fine and calls it a cyst, which tempts a firm correction. SPIKES advises against confronting denial at first.",
    "l": [
     "W6 5.5"
    ]
@@ -341,7 +341,7 @@
     "2, possible cognitive impairment"
    ],
    "a": 4,
-   "e": "Correct: E. Alertness normal = 0. One AMT4 mistake = 1. Fewer than 7 months = 1. No acute change = 0. The total is 2. A score of 1-3 suggests possible cognitive impairment.\nA: 1 misses the point for fewer than 7 months backwards.\nB: A score of 4 would need an abnormal alertness or an acute change. She has neither.\nC: 6 adds 4 points for acute change, which her nurse and daughter deny.\nD: 3 is still in the 1-3 band, which means cognitive impairment, not delirium.\nRed herring: Her fall, sleeping pill, sherry and past UTI are delirium triggers, which tempt a delirium score. No acute change and normal alertness keep her below 4.\nTakeaway: 4-AT: 4+ possible delirium, 1-3 possible cognitive impairment.",
+   "e": "Correct: E. Alertness normal = 0. One AMT4 mistake = 1. Fewer than 7 months = 1. No acute change = 0. The total is 2. A score of 1-3 suggests possible cognitive impairment.\nA: 1 misses the point for fewer than 7 months backwards. Right for: no case.\nB: A score of 4 would need an abnormal alertness or an acute change. She has neither. Right for: a score of 4 or more with an abnormal alertness or acute change.\nC: 6 adds 4 points for acute change, which her nurse and daughter deny. Right for: no case.\nD: 3 is still in the 1-3 band, which means cognitive impairment, not delirium. Right for: no case.\nRed herring: Her fall, sleeping pill, sherry and past UTI are delirium triggers, which tempt a delirium score. No acute change and normal alertness keep her below 4.\nTakeaway: 4-AT: 4+ possible delirium, 1-3 possible cognitive impairment.",
    "l": [
     "W7 8.3",
     "W7 8.1"
@@ -358,7 +358,7 @@
     "GAD-7"
    ],
    "a": 1,
-   "e": "Correct: B. The Cornell Scale for Depression in Dementia is the notes' depression tool for people with dementia. He has moderate Alzheimer disease and cannot report his mood well.\nA: The MoCA screens for cognitive impairment, not depression.\nC: The PHQ-9 relies on self-report, which his dementia limits.\nD: The 4-AT screens for delirium.\nE: The GAD-7 screens for anxiety.\nRed herring: His recent bereavement and his I'm fine answer are clues to depression in older adults, who often deny low mood. His low MoCA tempts a cognitive tool. The question is which depression tool fits a person with dementia.\nTakeaway: Screen everyone over 60 and new LTC residents for depression. Cornell Scale for dementia.",
+   "e": "Correct: B. The Cornell Scale for Depression in Dementia is the notes' depression tool for people with dementia. He has moderate Alzheimer disease and cannot report his mood well.\nA: The MoCA screens for cognitive impairment, not depression. Right for: screening for cognitive impairment.\nC: The PHQ-9 relies on self-report, which his dementia limits. Right for: depression in a patient who can self-report.\nD: The 4-AT screens for delirium. Right for: screening for delirium.\nE: The GAD-7 screens for anxiety. Right for: screening for anxiety.\nRed herring: His recent bereavement and his I'm fine answer are clues to depression in older adults, who often deny low mood. His low MoCA tempts a cognitive tool. The question is which depression tool fits a person with dementia.\nTakeaway: Screen everyone over 60 and new LTC residents for depression. Cornell Scale for dementia.",
    "l": [
     "W7 5.3",
     "W7 5.4"
@@ -375,7 +375,7 @@
     "Normal pressure hydrocephalus"
    ],
    "a": 2,
-   "e": "Correct: C. Age under 60 and a rapid decline over 1-2 months are listed under Abnormal presentation. He is 57 with a two-month decline.\nA: Intracranial lesion needs a cancer history, a focal sign or significant stroke risk. He has none of these.\nB: Normal labs rule out mimickers. They do not remove the indication for imaging.\nD: Bleeding risk needs head trauma, anticoagulation or a bleeding disorder. His bump was minor a year ago and he takes no blood thinners.\nE: Normal pressure hydrocephalus needs gait disturbance and urinary incontinence. He has neither.\nRed herring: His mother's Alzheimer disease points to a slow familial pattern, but his course is fast. The old head bump tempts bleeding risk. His age and fast decline fit Abnormal presentation.\nTakeaway: BRAIN: Bleeding risk, Abnormal presentation, Intracranial lesion, NPH. CT first, MRI best for vascular change.",
+   "e": "Correct: C. Age under 60 and a rapid decline over 1-2 months are listed under Abnormal presentation. He is 57 with a two-month decline.\nA: Intracranial lesion needs a cancer history, a focal sign or significant stroke risk. He has none of these. Right for: a cancer history, a focal sign or high stroke risk.\nB: Normal labs rule out mimickers. They do not remove the indication for imaging. Right for: no case.\nD: Bleeding risk needs head trauma, anticoagulation or a bleeding disorder. His bump was minor a year ago and he takes no blood thinners. Right for: head trauma, anticoagulation or a bleeding disorder.\nE: Normal pressure hydrocephalus needs gait disturbance and urinary incontinence. He has neither. Right for: gait change with urinary incontinence.\nRed herring: His mother's Alzheimer disease points to a slow familial pattern, but his course is fast. The old head bump tempts bleeding risk. His age and fast decline fit Abnormal presentation.\nTakeaway: BRAIN: Bleeding risk, Abnormal presentation, Intracranial lesion, NPH. CT first, MRI best for vascular change.",
    "l": [
     "W7 7.5",
     "W7 7.4"
@@ -392,7 +392,7 @@
     "4, vulnerable"
    ],
    "a": 0,
-   "e": "Correct: A. A score of 6 means help with all outside activities and housekeeping, problems with stairs, help with bathing and possibly dressing. That matches Ruth.\nB: Terminally ill, 9, has a life expectancy under 6 months.\nC: Mildly frail, 5, needs help only with high order IADLs. Ruth also needs help bathing and with stairs.\nD: Severely frail, 7, is completely dependent for personal care. She feeds herself and toilets alone.\nE: Vulnerable, 4, is not dependent on others for daily help.\nRed herring: Her past fitness tempts a low score. Her weight loss and slow gait tempt a high score. Her current function, with help bathing and on stairs, sets the score at 6.",
+   "e": "Correct: A. A score of 6 means help with all outside activities and housekeeping, problems with stairs, help with bathing and possibly dressing. That matches Ruth.\nB: Terminally ill, 9, has a life expectancy under 6 months. Right for: life expectancy under 6 months.\nC: Mildly frail, 5, needs help only with high order IADLs. Ruth also needs help bathing and with stairs. Right for: help with high order IADLs only.\nD: Severely frail, 7, is completely dependent for personal care. She feeds herself and toilets alone. Right for: full dependence for personal care.\nE: Vulnerable, 4, is not dependent on others for daily help. Right for: slowing down but not dependent on others.\nRed herring: Her past fitness tempts a low score. Her weight loss and slow gait tempt a high score. Her current function, with help bathing and on stairs, sets the score at 6.",
    "l": [
     "W7 9.2",
     "W7 9.3"
@@ -409,7 +409,7 @@
     "Cervical spinal cord"
    ],
    "a": 1,
-   "e": "Correct: B. Weakness of the eyes and swallowing localizes to the neuromuscular junction in the notes. Her limbs are strong.\nA: Her reduced ankle reflexes and toe vibration fit her known diabetic nerve damage, not her eye and swallowing weakness.\nC: A brain lesion gives hemibody, face or cranial nerve signs with UMN features. She has no UMN signs or language change.\nD: Muscle disease gives generalized proximal weakness.\nE: The cervical cord gives quadriparesis. Her limbs are strong.\nRed herring: Her stroke risk factors and her brother's stroke point to the brain. Her diabetic foot findings point to multiple nerves. Eye and swallowing weakness with strong limbs points to the NMJ.\nTakeaway: Pattern of weakness: eyes and swallowing NMJ, generalized proximal muscle, quadriparesis cervical cord.",
+   "e": "Correct: B. Weakness of the eyes and swallowing localizes to the neuromuscular junction in the notes. Her limbs are strong.\nA: Her reduced ankle reflexes and toe vibration fit her known diabetic nerve damage, not her eye and swallowing weakness. Right for: distal sensory loss and low ankle reflexes, as in diabetic neuropathy.\nC: A brain lesion gives hemibody, face or cranial nerve signs with UMN features. She has no UMN signs or language change. Right for: hemibody, face or cranial nerve signs with UMN features.\nD: Muscle disease gives generalized proximal weakness. Right for: generalized proximal weakness.\nE: The cervical cord gives quadriparesis. Her limbs are strong. Right for: quadriparesis with UMN signs.\nRed herring: Her stroke risk factors and her brother's stroke point to the brain. Her diabetic foot findings point to multiple nerves. Eye and swallowing weakness with strong limbs points to the NMJ.\nTakeaway: Pattern of weakness: eyes and swallowing NMJ, generalized proximal muscle, quadriparesis cervical cord.",
    "l": [
     "W7 6.4",
     "W7 6.3"
@@ -426,7 +426,7 @@
     "CBC, TSH, electrolytes, calcium with albumin, glucose, vitamin B12"
    ],
    "a": 4,
-   "e": "Correct: E. The notes list CBC, TSH, electrolytes, calcium (with albumin), glucose and vitamin B12 to rule out mimickers.\nA: Lipid panel and vitamin D are not on the list.\nB: Chest X-ray and ECG are not routine and are not on the list.\nC: PSA and ferritin are not on the list.\nD: Mimickers such as B12 deficiency and thyroid problems still need to be ruled out.\nRed herring: His diabetes tempts A1C and his age tempts PSA. Neither is part of the dementia workup in the notes.\nTakeaway: Dementia mimickers: delirium, depression, drugs, metabolic causes such as B12 and thyroid.",
+   "e": "Correct: E. The notes list CBC, TSH, electrolytes, calcium (with albumin), glucose and vitamin B12 to rule out mimickers.\nA: Lipid panel and vitamin D are not on the list. Right for: no case.\nB: Chest X-ray and ECG are not routine and are not on the list. Right for: no case.\nC: PSA and ferritin are not on the list. Right for: no case.\nD: Mimickers such as B12 deficiency and thyroid problems still need to be ruled out. Right for: no case.\nRed herring: His diabetes tempts A1C and his age tempts PSA. Neither is part of the dementia workup in the notes.\nTakeaway: Dementia mimickers: delirium, depression, drugs, metabolic causes such as B12 and thyroid.",
    "l": [
     "W7 7.4",
     "W7 7.3"
@@ -442,7 +442,7 @@
     "Avoid drugs that cause hypoglycemia to reach an A1C below 7.5%. Moderate control is better"
    ],
    "a": 3,
-   "e": "Correct: D. Choosing Wisely advises avoiding drugs known to cause hypoglycemia to reach an A1C below 7.5% in many adults 65 and over. Moderate control is generally better.\nA: Stopping all drugs at an age cutoff is not in the notes.\nB: Tight control with hypoglycemic drugs raises risk in older adults.\nC: The notes favour moderate control, not tight control, after 65.\nRed herring: The specialist's tight target sounds evidence based. Her falls make hypoglycemia more dangerous.",
+   "e": "Correct: D. Choosing Wisely advises avoiding drugs known to cause hypoglycemia to reach an A1C below 7.5% in many adults 65 and over. Moderate control is generally better.\nA: Stopping all drugs at an age cutoff is not in the notes. Right for: no case.\nB: Tight control with hypoglycemic drugs raises risk in older adults. Right for: no case.\nC: The notes favour moderate control, not tight control, after 65. Right for: no case.\nRed herring: The specialist's tight target sounds evidence based. Her falls make hypoglycemia more dangerous.",
    "l": [
     "W7 2.6",
     "W7 2.5"
@@ -458,7 +458,7 @@
     "Basal ganglia"
    ],
    "a": 3,
-   "e": "Correct: D. Basal ganglia dysfunction causes difficulty initiating movement, slow movement and rigidity without weakness.\nA: Internal capsule lesions interrupt motor axons and cause weakness.\nB: Cerebellar lesions cause poor coordination without weakness. His coordination is normal.\nC: Motor cortex lesions cause weakness on the opposite side.\nRed herring: No weakness tempts the cerebellum, which also spares strength. Normal coordination and rigidity point to the basal ganglia.",
+   "e": "Correct: D. Basal ganglia dysfunction causes difficulty initiating movement, slow movement and rigidity without weakness.\nA: Internal capsule lesions interrupt motor axons and cause weakness. Right for: weakness from interrupted motor axons.\nB: Cerebellar lesions cause poor coordination without weakness. His coordination is normal. Right for: poor coordination without weakness.\nC: Motor cortex lesions cause weakness on the opposite side. Right for: weakness on the opposite side.\nRed herring: No weakness tempts the cerebellum, which also spares strength. Normal coordination and rigidity point to the basal ganglia.",
    "l": [
     "W7 6.1",
     "W7 6.2"
@@ -474,7 +474,7 @@
     "Her heart condition"
    ],
    "a": 1,
-   "e": "Correct: B. ODB covers people under 25 or over 65, in long-term care, or receiving home care. She is 68.\nA: Lack of private insurance is not an eligibility criterion.\nC: Income is not one of the eligibility groups listed in the notes.\nD: A diagnosis does not set eligibility.\nRed herring: Her lack of insurance and money worries draw attention. Her age sets eligibility.",
+   "e": "Correct: B. ODB covers people under 25 or over 65, in long-term care, or receiving home care. She is 68.\nA: Lack of private insurance is not an eligibility criterion. Right for: no case.\nC: Income is not one of the eligibility groups listed in the notes. Right for: no case.\nD: A diagnosis does not set eligibility. Right for: no case.\nRed herring: Her lack of insurance and money worries draw attention. Her age sets eligibility.",
    "l": [
     "W7 3.5",
     "W7 3.3"
@@ -490,7 +490,7 @@
     "10% per year"
    ],
    "a": 3,
-   "e": "Correct: D. People with MCI are at higher risk of dementia: 10% per year, compared to 1-3% per year in the general population.\nA: 40% is the share of dementia risk that is potentially modifiable.\nB: 1-3% per year is the general population rate.\nC: 60% is the share of dementia risk that is unknown.\nRed herring: His full independence tempts the general population rate. The 40% and 60% figures describe dementia risk factors, not conversion.",
+   "e": "Correct: D. People with MCI are at higher risk of dementia: 10% per year, compared to 1-3% per year in the general population.\nA: 40% is the share of dementia risk that is potentially modifiable. Right for: the share of dementia risk that is modifiable.\nB: 1-3% per year is the general population rate. Right for: the yearly dementia rate in the general population.\nC: 60% is the share of dementia risk that is unknown. Right for: the share of dementia risk that is unknown.\nRed herring: His full independence tempts the general population rate. The 40% and 60% figures describe dementia risk factors, not conversion.",
    "l": [
     "W7 7.3",
     "W7 7.6"
@@ -507,7 +507,7 @@
     "St. John's Wort inhibits CYP3A4 and raises felodipine levels"
    ],
    "a": 1,
-   "e": "Correct: B. St. John's Wort is a potent CYP3A4 inducer. Enzyme induction means lower drug levels, so felodipine works less well. The timing fits his new supplement.\nA: His old and new cuffs agree, and the office reading is also high.\nC: Grapefruit inhibits CYP3A4, which raises levels, not lowers them. His weekly habit is also unchanged.\nD: His blister pack shows correct use.\nE: St. John's Wort is an inducer, not an inhibitor, and higher felodipine levels would lower BP.\nRed herring: Grapefruit juice is a known CYP3A4 interaction, but it inhibits, and his habit has not changed. The new cuff and his sister's stroke are distractors.\nTakeaway: Enzyme induction = lower drug levels. Enzyme inhibition = higher drug levels.",
+   "e": "Correct: B. St. John's Wort is a potent CYP3A4 inducer. Enzyme induction means lower drug levels, so felodipine works less well. The timing fits his new supplement.\nA: His old and new cuffs agree, and the office reading is also high. Right for: readings that differ between cuffs.\nC: Grapefruit inhibits CYP3A4, which raises levels, not lowers them. His weekly habit is also unchanged. Right for: higher felodipine levels and low BP.\nD: His blister pack shows correct use. Right for: a patient who misses doses.\nE: St. John's Wort is an inducer, not an inhibitor, and higher felodipine levels would lower BP. Right for: no case.\nRed herring: Grapefruit juice is a known CYP3A4 interaction, but it inhibits, and his habit has not changed. The new cuff and his sister's stroke are distractors.\nTakeaway: Enzyme induction = lower drug levels. Enzyme inhibition = higher drug levels.",
    "l": [
     "W8 O45",
     "W8 O46"
@@ -524,7 +524,7 @@
     "The children's multivitamin"
    ],
    "a": 1,
-   "e": "Correct: B. The notes list liver damage from valproic acid in children under 4. Amira is 3 and started valproic acid four weeks ago.\nA: Tetracycline causes dental staining, and she did not take it.\nC: Her acetaminophen was a correct weight-based dose two weeks ago.\nD: Amoxicillin is not linked to liver damage in the notes' pediatric table, and her brother's rash is not relevant.\nE: A multivitamin is not in the pediatric ADR table.\nRed herring: The recent antibiotic and her brother's drug rash point to amoxicillin. The acetaminophen points to an overdose, but the dose was correct. Her age and valproic acid fit the notes.\nTakeaway: Pediatric ADRs: aspirin Reye, chloramphenicol grey baby, valproic acid liver damage under 4.",
+   "e": "Correct: B. The notes list liver damage from valproic acid in children under 4. Amira is 3 and started valproic acid four weeks ago.\nA: Tetracycline causes dental staining, and she did not take it. Right for: dental staining in children.\nC: Her acetaminophen was a correct weight-based dose two weeks ago. Right for: liver injury after an overdose.\nD: Amoxicillin is not linked to liver damage in the notes' pediatric table, and her brother's rash is not relevant. Right for: no case.\nE: A multivitamin is not in the pediatric ADR table. Right for: no case.\nRed herring: The recent antibiotic and her brother's drug rash point to amoxicillin. The acetaminophen points to an overdose, but the dose was correct. Her age and valproic acid fit the notes.\nTakeaway: Pediatric ADRs: aspirin Reye, chloramphenicol grey baby, valproic acid liver damage under 4.",
    "l": [
     "W8 O38",
     "W8 O39"
@@ -541,7 +541,7 @@
     "Stage 3, give the usual dose"
    ],
    "a": 2,
-   "e": "Correct: C. A GFR of 15-29 is stage 4. A creatinine clearance of 10-50 mL/min calls for 75% of the usual penicillin dose. Her value is 22.\nA: Stage 5 is GFR below 15.\nB: Her GFR of 22 is below the stage 3 range.\nD: 20-50% of the dose is for a clearance below 10 mL/min.\nE: Stage 3 is GFR 30-59, and the usual dose needs a clearance above 50.\nRed herring: Her sister's sulfa rash and her ACE inhibitor distract. Her fever and high glucose do not change the dose. Her GFR and clearance set the answer.\nTakeaway: CKD stages: 1 over 90, 2 60-89, 3 30-59, 4 15-29, 5 below 15.",
+   "e": "Correct: C. A GFR of 15-29 is stage 4. A creatinine clearance of 10-50 mL/min calls for 75% of the usual penicillin dose. Her value is 22.\nA: Stage 5 is GFR below 15. Right for: GFR below 15.\nB: Her GFR of 22 is below the stage 3 range. Right for: GFR 30-59.\nD: 20-50% of the dose is for a clearance below 10 mL/min. Right for: creatinine clearance below 10 mL/min.\nE: Stage 3 is GFR 30-59, and the usual dose needs a clearance above 50. Right for: creatinine clearance above 50 mL/min.\nRed herring: Her sister's sulfa rash and her ACE inhibitor distract. Her fever and high glucose do not change the dose. Her GFR and clearance set the answer.\nTakeaway: CKD stages: 1 over 90, 2 60-89, 3 30-59, 4 15-29, 5 below 15.",
    "l": [
     "W8 O34",
     "W8 O39"
@@ -558,7 +558,7 @@
     "Lower the dose because of his GFR of 65"
    ],
    "a": 2,
-   "e": "Correct: C. A loading dose is larger than the maintenance dose and reaches therapeutic concentrations more rapidly.\nA: Waiting a week leaves his severe symptoms untreated.\nB: Time to steady state is independent of dose. Doubling raises the level but does not shorten the time.\nD: Splitting the same daily dose changes peaks and troughs, not the time to steady state.\nE: A GFR of 65 is stage 2 and does not explain the delay.\nRed herring: Doubling the dose sounds faster, but steady state time is independent of dose. His kidney disease distracts.\nTakeaway: Steady state takes 3-5 half-lives, independent of dose. A loading dose gets there sooner.",
+   "e": "Correct: C. A loading dose is larger than the maintenance dose and reaches therapeutic concentrations more rapidly.\nA: Waiting a week leaves his severe symptoms untreated. Right for: a drug that is not urgent.\nB: Time to steady state is independent of dose. Doubling raises the level but does not shorten the time. Right for: no case.\nD: Splitting the same daily dose changes peaks and troughs, not the time to steady state. Right for: smoothing peaks and troughs.\nE: A GFR of 65 is stage 2 and does not explain the delay. Right for: a GFR low enough to need dose change.\nRed herring: Doubling the dose sounds faster, but steady state time is independent of dose. His kidney disease distracts.\nTakeaway: Steady state takes 3-5 half-lives, independent of dose. A loading dose gets there sooner.",
    "l": [
     "W8 O29",
     "W8 O32"
@@ -575,7 +575,7 @@
     "Unpredictable ADR, intolerance"
    ],
    "a": 1,
-   "e": "Correct: B. Thrush while taking antibiotics is the notes' example of a secondary pharmacologic side effect, a predictable non-immunologic ADR. The drug, dose and route were correct.\nA: The pharmacist found no error. An ADR happens despite the right drug, dose and route.\nC: A pharmacological side effect is a direct effect of the drug, such as dry mouth from antihistamines.\nD: She has no rash, hives or swelling to suggest an immune reaction.\nE: Intolerance is a reaction to a single small dose, such as tinnitus after one aspirin.\nRed herring: Her inhaled steroid also causes thrush, but she rinses her mouth and the problem began during the antibiotic course. Her old sulfa reaction points to an immunologic ADR.",
+   "e": "Correct: B. Thrush while taking antibiotics is the notes' example of a secondary pharmacologic side effect, a predictable non-immunologic ADR. The drug, dose and route were correct.\nA: The pharmacist found no error. An ADR happens despite the right drug, dose and route. Right for: harm from a prescribing or dispensing error.\nC: A pharmacological side effect is a direct effect of the drug, such as dry mouth from antihistamines. Right for: a direct drug effect, such as dry mouth from antihistamines.\nD: She has no rash, hives or swelling to suggest an immune reaction. Right for: rash, hives or swelling from an immune reaction.\nE: Intolerance is a reaction to a single small dose, such as tinnitus after one aspirin. Right for: a reaction to one small dose, such as tinnitus after one aspirin.\nRed herring: Her inhaled steroid also causes thrush, but she rinses her mouth and the problem began during the antibiotic course. Her old sulfa reaction points to an immunologic ADR.",
    "l": [
     "W8 O43",
     "W8 O41"
@@ -592,7 +592,7 @@
     "Choose your standard treatment by NNT and NNH"
    ],
    "a": 2,
-   "e": "Correct: C. Step 2 is to specify the therapeutic objective. It asks the patient about goals of care and considers curative versus palliative aims. She wants comfort at home.\nA: Verifying suitability, including kidney disease, is step 3b.\nB: Information and warnings are step 5.\nD: Monitoring and stopping are step 6.\nE: Choosing a standard treatment is step 3a, after the objective is set.\nRed herring: Her kidney disease and her son's fear of addiction pull toward later steps. The next step after defining the problem is setting the goal with her.\nTakeaway: WHO 6 steps: define problem, specify objective, choose and verify treatment, start, inform, monitor.",
+   "e": "Correct: C. Step 2 is to specify the therapeutic objective. It asks the patient about goals of care and considers curative versus palliative aims. She wants comfort at home.\nA: Verifying suitability, including kidney disease, is step 3b. Right for: step 3b.\nB: Information and warnings are step 5. Right for: step 5.\nD: Monitoring and stopping are step 6. Right for: step 6.\nE: Choosing a standard treatment is step 3a, after the objective is set. Right for: step 3a, after the objective is set.\nRed herring: Her kidney disease and her son's fear of addiction pull toward later steps. The next step after defining the problem is setting the goal with her.\nTakeaway: WHO 6 steps: define problem, specify objective, choose and verify treatment, start, inform, monitor.",
    "l": [
     "W8 O10",
     "W8 O12"
@@ -608,7 +608,7 @@
     "Intracellular receptor, thyroid hormones"
    ],
    "a": 0,
-   "e": "Correct: A. Ligand-gated ion channels give a fast response through changes in membrane potential. Benzodiazepines target them.\nB: Enzyme-linked receptors such as insulin receptors act through phosphorylation.\nC: G protein-coupled receptors act through protein phosphorylation, not direct ion flow.\nD: Intracellular receptors give the slow response that fits Drug B.\nRed herring: Drug B's slow gene effect tempts the intracellular class. The question asks about Drug A.",
+   "e": "Correct: A. Ligand-gated ion channels give a fast response through changes in membrane potential. Benzodiazepines target them.\nB: Enzyme-linked receptors such as insulin receptors act through phosphorylation. Right for: insulin, through phosphorylation.\nC: G protein-coupled receptors act through protein phosphorylation, not direct ion flow. Right for: antihistamines.\nD: Intracellular receptors give the slow response that fits Drug B. Right for: thyroid hormones, Drug B.\nRed herring: Drug B's slow gene effect tempts the intracellular class. The question asks about Drug A.",
    "l": [
     "W8 O3",
     "W8 O1"
@@ -624,7 +624,7 @@
     "Inverse agonist"
    ],
    "a": 3,
-   "e": "Correct: D. An inverse agonist decreases the number of activated receptors.\nA: A negative allosteric modulator prevents agonist binding at the orthosteric site.\nB: A competitive antagonist has no intrinsic activity and only prevents agonist binding.\nC: A partial agonist produces less than the full effect but still activates.\nRed herring: Lowered activity tempts an antagonist. Antagonists only block. This drug lowers activity on its own.",
+   "e": "Correct: D. An inverse agonist decreases the number of activated receptors.\nA: A negative allosteric modulator prevents agonist binding at the orthosteric site. Right for: a drug that changes agonist binding from another site.\nB: A competitive antagonist has no intrinsic activity and only prevents agonist binding. Right for: a drug with no intrinsic activity that blocks the agonist.\nC: A partial agonist produces less than the full effect but still activates. Right for: a drug that activates the receptor but not fully.\nRed herring: Lowered activity tempts an antagonist. Antagonists only block. This drug lowers activity on its own.",
    "l": [
     "W8 O4"
    ]
@@ -639,7 +639,7 @@
     "Transdermal"
    ],
    "a": 0,
-   "e": "Correct: A. Sublingual drugs go straight to the heart. The notes give nitric oxide for angina as the example.\nB: Intramuscular has an intermediate onset and is painful.\nC: Oral drugs face first-pass metabolism and a slower onset.\nD: Transdermal allows prolonged release, not fast relief.\nRed herring: Transdermal patches also bypass the liver, but they suit prolonged release, not fast relief.",
+   "e": "Correct: A. Sublingual drugs go straight to the heart. The notes give nitric oxide for angina as the example.\nB: Intramuscular has an intermediate onset and is painful. Right for: depot drugs and vaccines.\nC: Oral drugs face first-pass metabolism and a slower onset. Right for: routine long-term drugs.\nD: Transdermal allows prolonged release, not fast relief. Right for: prolonged release over hours or days.\nRed herring: Transdermal patches also bypass the liver, but they suit prolonged release, not fast relief.",
    "l": [
     "W8 O9",
     "W8 O7"
@@ -655,7 +655,7 @@
     "Pan-Canadian Pharmaceutical Alliance"
    ],
    "a": 0,
-   "e": "Correct: A. The Canadian Agency for Drugs and Technologies in Health evaluates value for money.\nB: The PMPRB sets price ceilings, which has already happened.\nC: The Health Products and Food Branch approves drugs for sale.\nD: The pan-Canadian Pharmaceutical Alliance negotiates the price.\nRed herring: The price ceiling tempts the PMPRB. Value for money is a different step.",
+   "e": "Correct: A. The Canadian Agency for Drugs and Technologies in Health evaluates value for money.\nB: The PMPRB sets price ceilings, which has already happened. Right for: setting price ceilings.\nC: The Health Products and Food Branch approves drugs for sale. Right for: approving drugs for sale.\nD: The pan-Canadian Pharmaceutical Alliance negotiates the price. Right for: negotiating prices for provinces.\nRed herring: The price ceiling tempts the PMPRB. Value for money is a different step.",
    "l": [
     "W8 O21",
     "W8 O16"

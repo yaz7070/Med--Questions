@@ -18,7 +18,7 @@
     "Chest radiograph"
    ],
    "a": 0,
-   "e": "Correct: A. Arterial blood gases can identify impaired oxygenation or metabolic acidosis, a complete blood count may show an inflammatory response, cultures may identify the causative organism, and chest imaging may assess an alternative source or complication. Troponin is primarily used to assess myocardial injury and is not a core investigation for establishing sepsis, although it may be helpful when cardiac injury is suspected.",
+   "e": "Correct: A. Arterial blood gases can identify impaired oxygenation or metabolic acidosis, a complete blood count may show an inflammatory response, cultures may identify the causative organism, and chest imaging may assess an alternative source or complication. Troponin is primarily used to assess myocardial injury and is not a core investigation for establishing sepsis, although it may be helpful when cardiac injury is suspected.\nB: True. ABGs are useful, since they show poor oxygenation or acidosis. Right for: a useful test in sepsis.\nC: True. A CBC is useful, since it can show an inflammatory response. Right for: a useful test in sepsis.\nD: True. Cultures are useful, since they can find the organism. Right for: a useful test in sepsis.\nE: True. A chest film is useful, since it checks for another source or a complication. Right for: a useful test in sepsis.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -33,7 +33,7 @@
     "Mild shortness of breath"
    ],
    "a": 3,
-   "e": "Correct: D. Low urine output may reflect renal hypoperfusion or acute kidney dysfunction and therefore provides direct evidence of organ dysfunction. Fever and tachycardia are systemic responses to infection but do not, by themselves, establish organ dysfunction. The term “severe sepsis” was used historically for sepsis accompanied by organ dysfunction; current terminology generally uses “sepsis” for infection with life-threatening organ dysfunction.",
+   "e": "Correct: D. Low urine output may reflect renal hypoperfusion or acute kidney dysfunction and therefore provides direct evidence of organ dysfunction. Fever and tachycardia are systemic responses to infection but do not, by themselves, establish organ dysfunction. The term “severe sepsis” was used historically for sepsis accompanied by organ dysfunction; current terminology generally uses “sepsis” for infection with life-threatening organ dysfunction.\nA: Fever is a systemic response, not organ dysfunction. Right for: a sign of infection.\nB: A recent procedure is a source, not organ dysfunction. Right for: the cause of the infection.\nC: Tachycardia is a systemic response, not organ dysfunction. Right for: a sign of the inflammatory response.\nE: Mild shortness of breath alone does not show organ failure. Right for: a symptom to follow.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -48,7 +48,7 @@
     "Clindamycin, imipenem, and amoxicillin–clavulanate"
    ],
    "a": 2,
-   "e": "Correct: C. Imipenem, cefazolin, and amoxicillin are all beta-lactam antibiotics that inhibit peptidoglycan cross-linking during bacterial cell-wall synthesis. The other groups include agents that primarily inhibit DNA replication or protein synthesis.",
+   "e": "Correct: C. Imipenem, cefazolin, and amoxicillin are all beta-lactam antibiotics that inhibit peptidoglycan cross-linking during bacterial cell-wall synthesis. The other groups include agents that primarily inhibit DNA replication or protein synthesis.\nA: Ciprofloxacin inhibits DNA gyrase. Right for: no case.\nB: Clindamycin and gentamicin inhibit protein synthesis. Right for: no case.\nD: Doxycycline and clarithromycin inhibit protein synthesis. Right for: no case.\nE: Clindamycin inhibits protein synthesis. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -79,7 +79,7 @@
     "Inactivated hepatitis A vaccine"
    ],
    "a": 2,
-   "e": "Correct: C. Measles-containing vaccines are live attenuated vaccines. In patients with severe immunocompromise, the weakened vaccine virus may replicate excessively, so these vaccines are generally avoided. The other listed vaccines are non-live vaccines.",
+   "e": "Correct: C. Measles-containing vaccines are live attenuated vaccines. In patients with severe immunocompromise, the weakened vaccine virus may replicate excessively, so these vaccines are generally avoided. The other listed vaccines are non-live vaccines.\nA: Hib is a conjugate vaccine, not live. Right for: a non-live vaccine safe in immunocompromise.\nB: The polysaccharide vaccine is not live. Right for: a non-live vaccine for asplenia and older adults.\nD: Hepatitis B is a subunit vaccine. Right for: a non-live vaccine.\nE: The hepatitis A vaccine is inactivated. Right for: a non-live vaccine.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -94,7 +94,7 @@
     "Clindamycin"
    ],
    "a": 3,
-   "e": "Correct: D. Gram-positive cocci in clusters suggest Staphylococcus species. A person who injects drugs is at increased risk of Staphylococcus aureus bacteremia and infective endocarditis, including infection caused by methicillin-resistant S. aureus. Vancomycin provides appropriate initial MRSA coverage. Therapy should be narrowed when identification and susceptibility results become available.",
+   "e": "Correct: D. Gram-positive cocci in clusters suggest Staphylococcus species. A person who injects drugs is at increased risk of Staphylococcus aureus bacteremia and infective endocarditis, including infection caused by methicillin-resistant S. aureus. Vancomycin provides appropriate initial MRSA coverage. Therapy should be narrowed when identification and susceptibility results become available.\nA: Pip-tazo misses MRSA. Right for: broad Gram-negative and anaerobic cover.\nB: Cefazolin misses MRSA. Right for: MSSA once susceptibility is known.\nC: Ciprofloxacin is weak against staphylococci. Right for: Gram-negative infections.\nE: Clindamycin is not reliable for S. aureus bacteremia. Right for: anaerobes and some skin infections.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -108,7 +108,7 @@
     "An organism transmitted by droplets cannot also spread by contact or other routes."
    ],
    "a": 1,
-   "e": "Correct: B. Droplet transmission traditionally refers to respiratory particles produced during coughing, sneezing, or speaking that generally travel over a short distance and contact the eyes, nose, or mouth of another person. Unlike classic airborne particles, they are not defined by prolonged suspension and wide dispersal through air currents. In practice, respiratory particles exist along a continuum rather than at a single strict size cutoff.",
+   "e": "Correct: B. Droplet transmission traditionally refers to respiratory particles produced during coughing, sneezing, or speaking that generally travel over a short distance and contact the eyes, nose, or mouth of another person. Unlike classic airborne particles, they are not defined by prolonged suspension and wide dispersal through air currents. In practice, respiratory particles exist along a continuum rather than at a single strict size cutoff.\nA: Small particles that stay suspended are airborne. Right for: airborne transmission.\nC: Wide spread on air currents is airborne. Right for: airborne transmission.\nD: Droplet organisms can also spread by contact. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -122,7 +122,7 @@
     "Vector-borne transmission"
    ],
    "a": 1,
-   "e": "Correct: B. Measles spreads through infectious respiratory particles that can remain suspended in the air and may be inhaled by susceptible individuals. Because of this efficient airborne spread, patients with suspected or confirmed measles require airborne precautions.",
+   "e": "Correct: B. Measles spreads through infectious respiratory particles that can remain suspended in the air and may be inhaled by susceptible individuals. Because of this efficient airborne spread, patients with suspected or confirmed measles require airborne precautions.\nA: Measles is not contact only. Right for: C. difficile and MRSA.\nC: Measles particles stay in the air. Right for: meningitis, pertussis and rubella.\nD: Measles has no vector. Right for: malaria or Lyme disease.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -136,7 +136,7 @@
     "A cytokine produced by the host after infection"
    ],
    "a": 2,
-   "e": "Correct: C. Vaccines commonly generate neutralizing antibodies against accessible viral surface proteins. These antibodies can block viral attachment or entry before infection is established. Targeting host-cell proteins could disrupt normal host functions, while a cytokine produced after infection would not provide specific pre-exposure protection.",
+   "e": "Correct: C. Vaccines commonly generate neutralizing antibodies against accessible viral surface proteins. These antibodies can block viral attachment or entry before infection is established. Targeting host-cell proteins could disrupt normal host functions, while a cytokine produced after infection would not provide specific pre-exposure protection.\nA: Targeting host proteins disrupts normal host function. Right for: no case.\nB: Targeting a host receptor disrupts normal host function. Right for: no case.\nD: A host cytokine comes after infection starts. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   }

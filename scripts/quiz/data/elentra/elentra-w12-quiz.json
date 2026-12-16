@@ -17,7 +17,7 @@
     "4A"
    ],
    "a": 2,
-   "e": "Correct: C. The patient has enlarged lymph nodes on both sides of the diaphragm and a big spleen but no other organ involvement. That makes him stage 3. He has no B-symptoms; he has lost 5 pounds but this does not represent more than 10% of his baseline weight so would not be considered a B-symptom. He is therefore stage 3A.",
+   "e": "Correct: C. The patient has enlarged lymph nodes on both sides of the diaphragm and a big spleen but no other organ involvement. That makes him stage 3. He has no B-symptoms; he has lost 5 pounds but this does not represent more than 10% of his baseline weight so would not be considered a B-symptom. He is therefore stage 3A.\nA: Stage 2 is one side of the diaphragm only, and he has no B symptoms. Right for: two or more node regions on one side, with B symptoms.\nB: B needs B symptoms, and 5 lb is under 10% of his weight. Right for: the same spread with fevers, night sweats or over 10% weight loss.\nD: Stage 4 needs diffuse extralymphatic organ or marrow involvement. Right for: marrow or diffuse organ involvement without B symptoms.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -31,7 +31,7 @@
     "Hypothyroidism"
    ],
    "a": 0,
-   "e": "Correct: A. Radiation therapy is localized to the tissue of interest but side effects may occur if radiation affects normal tissue which leads to unwanted toxicity. Therefore, the approach to this question has to be to review the anatomy surrounding the radiation field. In this case, radiation of the mediastinum may lead to toxicity to breast tissue, pericardium and thyroid.",
+   "e": "Correct: A. Radiation therapy is localized to the tissue of interest but side effects may occur if radiation affects normal tissue which leads to unwanted toxicity. Therefore, the approach to this question has to be to review the anatomy surrounding the radiation field. In this case, radiation of the mediastinum may lead to toxicity to breast tissue, pericardium and thyroid.\nB: True. Breast tissue sits in the mediastinal field and can develop secondary cancer. Right for: a true late effect of mediastinal radiation.\nC: True. Radiation pericarditis follows mediastinal radiation. Right for: a true effect of mediastinal radiation.\nD: True. Hypothyroidism is a late effect when the thyroid is in the field. Right for: a true late effect of mediastinal radiation.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -45,7 +45,7 @@
     "All of the above"
    ],
    "a": 3,
-   "e": "Correct: D. Alkylating agents prevent cell division primarily by cross-linking strands of DNA. Because of continued synthesis of other cell constituents, such as RNA and protein, growth is unbalanced, and the cell dies. Alkylating agents can work in any phase of the cell cycle",
+   "e": "Correct: D. Alkylating agents prevent cell division primarily by cross-linking strands of DNA. Because of continued synthesis of other cell constituents, such as RNA and protein, growth is unbalanced, and the cell dies. Alkylating agents can work in any phase of the cell cycle\nA: True, but only part of the answer. Right for: how alkylating agents act on DNA.\nB: True, but only part of the answer. Alkylators can work in any phase. Right for: how alkylating agents affect the cell cycle.\nC: True, but only part of the answer. Right for: the use of alkylators in blood cancers.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -59,7 +59,7 @@
     "Leukostasis"
    ],
    "a": 2,
-   "e": "Correct: C. The case describes development of SVC syndrome: The superior vena cava is formed by the junction of the left and right innominate (brachiocephalic) veins and is tasked with returning blood from the head, neck, upper extremities and torso back to the heart. In SVC syndrome, the SVC is blocked. In this case, likely from a mediastinal mass as per the CXR. The resulting venous congestion produces a clinical scenario relating to increased upper body venous pressures. The most common signs and symptoms include face or neck swelling, upper extremity swelling, dyspnea, cough, and dilated chest vein collaterals.",
+   "e": "Correct: C. The case describes development of SVC syndrome: The superior vena cava is formed by the junction of the left and right innominate (brachiocephalic) veins and is tasked with returning blood from the head, neck, upper extremities and torso back to the heart. In SVC syndrome, the SVC is blocked. In this case, likely from a mediastinal mass as per the CXR. The resulting venous congestion produces a clinical scenario relating to increased upper body venous pressures. The most common signs and symptoms include face or neck swelling, upper extremity swelling, dyspnea, cough, and dilated chest vein collaterals.\nA: Tumour lysis follows cell breakdown, often after chemotherapy, and does not cause face and arm swelling. Right for: high potassium, phosphate and urate with renal failure.\nB: Hypercalcemia causes thirst, vomiting and confusion, not upper body swelling. Right for: myeloma with bone damage.\nD: Leukostasis follows a very high blast count. Right for: AML or ALL with high blasts, dyspnea and confusion.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -73,7 +73,7 @@
     "The lymphoma is slow growing, so treatment can be deferred for several months"
    ],
    "a": 2,
-   "e": "Correct: C. DLBCL is potentially curable in ~2/3 of patients with chemoimmunotherapy. Radiation in DLBCL is often reserved in limited stage disease but often in combination with chemoimmunotherapy – rarely alone. DLBCL is an aggressive lymphoma with rapid cell growth. With therapy, due to her heavy burden of disease as well as the high efficacy of chemoimmunotherapy, tumor lysis syndrome may develop from rapid breakdown of the cancer cells with their contents released into the blood.",
+   "e": "Correct: C. DLBCL is potentially curable in ~2/3 of patients with chemoimmunotherapy. Radiation in DLBCL is often reserved in limited stage disease but often in combination with chemoimmunotherapy – rarely alone. DLBCL is an aggressive lymphoma with rapid cell growth. With therapy, due to her heavy burden of disease as well as the high efficacy of chemoimmunotherapy, tumor lysis syndrome may develop from rapid breakdown of the cancer cells with their contents released into the blood.\nA: DLBCL is curable in about two thirds of patients (Elentra's rationale). Right for: indolent lymphomas such as follicular lymphoma.\nB: Radiation alone is rare in DLBCL, and she has advanced disease. Right for: limited stage lymphoma, where radiation can cure.\nD: DLBCL is aggressive and fast growing, so treatment is not deferred. Right for: indolent follicular lymphoma or low-risk CLL.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -87,7 +87,7 @@
     "A mammogram"
    ],
    "a": 1,
-   "e": "Correct: B. PET CT staging has been shown to be both diagnostic and prognosticating in the management of lymphoma. Also, PET guided biopsy has been shown to improve on the diagnostic accuracies in some lymphomas such as transformed lymphoma.",
+   "e": "Correct: B. PET CT staging has been shown to be both diagnostic and prognosticating in the management of lymphoma. Also, PET guided biopsy has been shown to improve on the diagnostic accuracies in some lymphomas such as transformed lymphoma.\nA: A bone scan is not routine. Right for: suspected lymphoma bone involvement.\nC: Allergy testing has no role. Right for: no lymphoma workup.\nD: A mammogram does not stage lymphoma. Right for: breast cancer screening or a breast mass.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -102,7 +102,7 @@
     "Plasma cell leukemia"
    ],
    "a": 0,
-   "e": "Correct: A. This patient has no CRAB features (hypercalcemia, renal impairment, anemia or bony lytic lesions. Bone marrow biopsy plasma cell content was 10-60% and free light chain ratio is low in keeping with smoldering myeloma.",
+   "e": "Correct: A. This patient has no CRAB features (hypercalcemia, renal impairment, anemia or bony lytic lesions. Bone marrow biopsy plasma cell content was 10-60% and free light chain ratio is low in keeping with smoldering myeloma.\nB: A solitary plasmacytoma is a single tumour without 25% marrow plasma cells. Right for: one solid plasma cell tumour.\nC: Overt myeloma needs CRAB features, and he has none. Right for: myeloma with hypercalcemia, renal failure, anemia or lytic lesions.\nD: MGUS has under 10% marrow plasma cells, and he has 25%. Right for: a small M-protein with under 10% plasma cells.\nE: Plasma cell leukemia shows plasma cells in the blood (20%). Right for: a medical emergency with circulating plasma cells.",
    "explainedBy": "elentra",
    "l": []
   }

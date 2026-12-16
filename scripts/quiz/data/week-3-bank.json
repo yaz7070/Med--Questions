@@ -13,7 +13,7 @@
     "Noonan syndrome"
    ],
    "a": 0,
-   "e": "Correct: A. Short stature, primary amenorrhea, a webbed neck, past coarctation of the aorta, puffy hands and feet at birth, normal intelligence with visual-perceptual difficulty and a 45,X karyotype fit Turner syndrome.\nB: Trisomy 18 is 47,+18 with cardiac defects, rocker bottom feet and marked developmental delay.\nC: DiGeorge is a 22q11.2 microdeletion with cleft palate, heart defect, hypocalcemia and immunodeficiency.\nD: Klinefelter syndrome is 47,XXY in a tall male with small testes.\nE: Noonan syndrome is linked to an elevated NT in the notes, but her karyotype is 45,X.\nRed herring: Her cousin's Klinefelter tempts a sex chromosome answer of 47,XXY, and the aortic surgery tempts DiGeorge's heart defect. The 45,X karyotype and amenorrhea settle it.\nTakeaway: Turner karyotypes: 45,X, 45,X/46,XX mosaic, 46,X,iXq, 45,X/46,XY.",
+   "e": "Correct: A. Short stature, primary amenorrhea, a webbed neck, past coarctation of the aorta, puffy hands and feet at birth, normal intelligence with visual-perceptual difficulty and a 45,X karyotype fit Turner syndrome.\nB: Trisomy 18 is 47,+18 with cardiac defects, rocker bottom feet and marked developmental delay. Right for: a newborn with clenched hands, rocker bottom feet and a heart defect.\nC: DiGeorge is a 22q11.2 microdeletion with cleft palate, heart defect, hypocalcemia and immunodeficiency. Right for: a child with a heart defect, low calcium and infections.\nD: Klinefelter syndrome is 47,XXY in a tall male with small testes. Right for: a tall boy with small testes and a 47,XXY karyotype.\nE: Noonan syndrome is linked to an elevated NT in the notes, but her karyotype is 45,X. Right for: a Turner-like picture with a normal karyotype.\nRed herring: Her cousin's Klinefelter tempts a sex chromosome answer of 47,XXY, and the aortic surgery tempts DiGeorge's heart defect. The 45,X karyotype and amenorrhea settle it.\nTakeaway: Turner karyotypes: 45,X, 45,X/46,XX mosaic, 46,X,iXq, 45,X/46,XY.",
    "l": [
     "W3 9.3",
     "W3 8.2"
@@ -66,7 +66,7 @@
     "Amniocentesis"
    ],
    "a": 0,
-   "e": "Correct: A. She wants a diagnostic answer and accepts a small risk. CVS samples the placenta at 11 to 13 weeks with a 1 in 100 miscarriage risk, so it is the earliest diagnostic option.\nB: The anatomy scan is at 18 to 20 weeks and screens for malformations.\nC: NIPT is a screen, not a diagnostic test.\nD: Repeating the screen gives another risk, not a diagnosis.\nE: Amniocentesis is diagnostic but is done at 15 to 20 weeks.\nRed herring: Her brother-in-law's cystic fibrosis and the cold medication are distractors. NT over 3.5 mm and a positive eFTS need diagnosis, and CVS is the earliest.\nTakeaway: NT over 3.5 mm is linked to aneuploidy, congenital heart defect, skeletal dysplasia and Noonan syndrome.",
+   "e": "Correct: A. She wants a diagnostic answer and accepts a small risk. CVS samples the placenta at 11 to 13 weeks with a 1 in 100 miscarriage risk, so it is the earliest diagnostic option.\nB: The anatomy scan is at 18 to 20 weeks and screens for malformations. Right for: looking for structural malformations mid-pregnancy.\nC: NIPT is a screen, not a diagnostic test. Right for: a high-accuracy screen that carries no miscarriage risk.\nD: Repeating the screen gives another risk, not a diagnosis. Right for: no case.\nE: Amniocentesis is diagnostic but is done at 15 to 20 weeks. Right for: a diagnostic test after 15 weeks.\nRed herring: Her brother-in-law's cystic fibrosis and the cold medication are distractors. NT over 3.5 mm and a positive eFTS need diagnosis, and CVS is the earliest.\nTakeaway: NT over 3.5 mm is linked to aneuploidy, congenital heart defect, skeletal dysplasia and Noonan syndrome.",
    "l": [
     "W3 2.5",
     "W3 2.6"
@@ -101,7 +101,7 @@
     "Chromosomal microarray"
    ],
    "a": 4,
-   "e": "Correct: E. Microarray shows the gene content of chromosome imbalance and is ordered for moderate to severe developmental delays and multiple congenital anomalies.\nA: Parental karyotypes suit first degree relatives with translocations or 3 or more miscarriages.\nB: A karyotype is ordered for suspected chromosome syndromes and shows structure. It was already normal.\nC: FISH uses probes for one region and needs a suspected syndrome.\nD: QF-PCR quantifies specific DNA regions and is not the broad test.\nRed herring: The normal karyotype tempts a repeat, and parental testing tempts after a heart defect. Delay plus multiple anomalies is the microarray indication.\nTakeaway: ACMG classes: 1 pathogenic, 2 likely pathogenic, 3 VUS, 4 likely benign, 5 benign.",
+   "e": "Correct: E. Microarray shows the gene content of chromosome imbalance and is ordered for moderate to severe developmental delays and multiple congenital anomalies.\nA: Parental karyotypes suit first degree relatives with translocations or 3 or more miscarriages. Right for: a couple with 3 or more miscarriages.\nB: A karyotype is ordered for suspected chromosome syndromes and shows structure. It was already normal. Right for: a first test for a suspected trisomy.\nC: FISH uses probes for one region and needs a suspected syndrome. Right for: confirming a suspected 22q11.2 deletion.\nD: QF-PCR quantifies specific DNA regions and is not the broad test. Right for: a rapid check for the common trisomies.\nRed herring: The normal karyotype tempts a repeat, and parental testing tempts after a heart defect. Delay plus multiple anomalies is the microarray indication.\nTakeaway: ACMG classes: 1 pathogenic, 2 likely pathogenic, 3 VUS, 4 likely benign, 5 benign.",
    "l": [
     "W3 8.2",
     "W3 9.2"
@@ -118,7 +118,7 @@
     "Autosomal recessive"
    ],
    "a": 2,
-   "e": "Correct: C. Males affected almost exclusively, transmission from carrier daughters to sons, and no male-to-male transmission fit X-linked inheritance. Carrier females are mildly affected from skewed X inactivation.\nA: Autosomal dominant shows people with the condition in each generation and male-to-male transmission. The daughters were unaffected.\nB: Mitochondrial disease passes through the mother to all children, and the grandfather passed it on through daughters.\nD: Digenic effects need two nonallelic genes and do not explain a sex pattern.\nE: Autosomal recessive usually affects one sibship in one generation.\nPedigree: an affected grandfather, two unaffected daughters who each have an affected son, and an unaffected son whose children are all well. No male-to-male spread. Drawn for Nexus.\nRed herring: The mildly affected daughter tempts a dominant pattern. Skewed X inactivation explains a mildly affected carrier.\nTakeaway: Affected males cannot transmit an X-linked condition to their sons.",
+   "e": "Correct: C. Males affected almost exclusively, transmission from carrier daughters to sons, and no male-to-male transmission fit X-linked inheritance. Carrier females are mildly affected from skewed X inactivation.\nA: Autosomal dominant shows people with the condition in each generation and male-to-male transmission. The daughters were unaffected. Right for: a family with an affected person in every generation and father-to-son spread.\nB: Mitochondrial disease passes through the mother to all children, and the grandfather passed it on through daughters. Right for: a mother who passes the trait to all her children.\nD: Digenic effects need two nonallelic genes and do not explain a sex pattern. Right for: a disease that needs variants in two different genes.\nE: Autosomal recessive usually affects one sibship in one generation. Right for: affected siblings born to two healthy carrier parents.\nPedigree: an affected grandfather, two unaffected daughters who each have an affected son, and an unaffected son whose children are all well. No male-to-male spread. Drawn for Nexus.\nRed herring: The mildly affected daughter tempts a dominant pattern. Skewed X inactivation explains a mildly affected carrier.\nTakeaway: Affected males cannot transmit an X-linked condition to their sons.",
    "l": [
     "W3 4.4",
     "W3 1.5"
@@ -138,7 +138,7 @@
     "Anticipation, Huntington disease"
    ],
    "a": 4,
-   "e": "Correct: E. Anticipation means symptoms become more apparent or severe with each generation, as in triple repeat disorders. A CAG repeat with gain of function fits Huntington disease.\nA: Penetrance is the fraction of carriers who show the phenotype. Every generation here is affected.\nB: Myotonic dystrophy I is a CTG repeat.\nC: Friedreich ataxia is a GAA repeat, and gonadal mosaicism explains recurrent new dominant mutations.\nD: Fragile X is a CGG repeat with transcriptional silencing.\nRed herring: The uncle's myotonic dystrophy and the cousin's fragile X tempt the wrong repeat. CAG settles Huntington disease.\nTakeaway: Fragile X CGG, Friedreich GAA, Huntington CAG, myotonic dystrophy I CTG.",
+   "e": "Correct: E. Anticipation means symptoms become more apparent or severe with each generation, as in triple repeat disorders. A CAG repeat with gain of function fits Huntington disease.\nA: Penetrance is the fraction of carriers who show the phenotype. Every generation here is affected. Right for: a carrier who never shows the disease.\nB: Myotonic dystrophy I is a CTG repeat. Right for: anticipation with a CTG repeat.\nC: Friedreich ataxia is a GAA repeat, and gonadal mosaicism explains recurrent new dominant mutations. Right for: a GAA repeat ataxia.\nD: Fragile X is a CGG repeat with transcriptional silencing. Right for: a boy with learning disability and a CGG repeat.\nRed herring: The uncle's myotonic dystrophy and the cousin's fragile X tempt the wrong repeat. CAG settles Huntington disease.\nTakeaway: Fragile X CGG, Friedreich GAA, Huntington CAG, myotonic dystrophy I CTG.",
    "l": [
     "W3 1.4",
     "W3 1.2"
@@ -155,7 +155,7 @@
     "Not pointing to objects of interest or desire"
    ],
    "a": 4,
-   "e": "Correct: E. Not pointing to objects of interest or desire by 15 months is a red flag. He is 18 months and not pointing. He also has fewer than 6 words, which is below the 18-month milestone.\nA: Walking well at 18 months is normal.\nB: A tower of two blocks is an 18-month fine motor milestone.\nC: Babbling is expected, though it does not replace words.\nD: Spontaneous scribble is an 18-month milestone.\nRed herring: His cousin and his father's view that boys talk later tempt reassurance, and the ear infections tempt a hearing cause alone. Not pointing at 18 months is a red flag regardless.\nTakeaway: Speech and language is the most predictive of cognition. Gross motor is the least predictive.",
+   "e": "Correct: E. Not pointing to objects of interest or desire by 15 months is a red flag. He is 18 months and not pointing. He also has fewer than 6 words, which is below the 18-month milestone.\nA: Walking well at 18 months is normal. Right for: no case, this is a normal milestone.\nB: A tower of two blocks is an 18-month fine motor milestone. Right for: no case, this is a normal milestone.\nC: Babbling is expected, though it does not replace words. Right for: no case, this is normal.\nD: Spontaneous scribble is an 18-month milestone. Right for: no case, this is a normal milestone.\nRed herring: His cousin and his father's view that boys talk later tempt reassurance, and the ear infections tempt a hearing cause alone. Not pointing at 18 months is a red flag regardless.\nTakeaway: Speech and language is the most predictive of cognition. Gross motor is the least predictive.",
    "l": [
     "W3 6.1.1",
     "W3 7.1"
@@ -172,7 +172,7 @@
     "Abnormal, because she should have doubled her birth weight by this age"
    ],
    "a": 3,
-   "e": "Correct: D. Newborns lose 5 to 10% of weight in the first 1 to 3 days and regain birth weight by 10 to 14 days. She lost 270 g, about 8%, and is now 20 g short of birth weight on day 12.\nA: A 5 to 10% loss in the first days is normal.\nB: Her weight has not crossed two major percentile lines.\nC: Failure to thrive is weight below 3% and family norm or crossing 2 major percentile lines. She is within the expected pattern.\nE: Doubling birth weight happens at 4 to 5 months.\nRed herring: The neighbour's formula baby and the grandmother's cereal advice tempt intervention. Her weight loss and regain fit the normal newborn pattern.\nTakeaway: Double birth weight at 4 to 5 months, triple at 1 year.",
+   "e": "Correct: D. Newborns lose 5 to 10% of weight in the first 1 to 3 days and regain birth weight by 10 to 14 days. She lost 270 g, about 8%, and is now 20 g short of birth weight on day 12.\nA: A 5 to 10% loss in the first days is normal. Right for: no case.\nB: Her weight has not crossed two major percentile lines. Right for: a baby who drops across two major percentile lines.\nC: Failure to thrive is weight below 3% and family norm or crossing 2 major percentile lines. She is within the expected pattern. Right for: a baby still well below birth weight after 2 weeks.\nE: Doubling birth weight happens at 4 to 5 months. Right for: a 4 to 5 month old.\nRed herring: The neighbour's formula baby and the grandmother's cereal advice tempt intervention. Her weight loss and regain fit the normal newborn pattern.\nTakeaway: Double birth weight at 4 to 5 months, triple at 1 year.",
    "l": [
     "W3 6.1.5",
     "W3 12.2"
@@ -207,7 +207,7 @@
     "A positive screen confirms the disease, so no further testing is needed afterward"
    ],
    "a": 3,
-   "e": "Correct: D. Ontario screens for 30 metabolic disorders, most autosomal recessive. Wilson and Junger criteria require an asymptomatic stage, which explains why Ava looks well. Two healthy carrier parents fit recessive inheritance.\nA: The criteria require an asymptomatic stage, so a healthy baby is expected.\nB: Most are autosomal recessive.\nC: The criteria require a treatable disease with available management.\nE: A screen identifies risk. The positive result led to a callback for further testing.\nRed herring: The parents' lack of family history tempts a dominant or new disorder. Healthy carrier parents fit recessive inheritance.\nTakeaway: Wilson and Junger: disease serious with known natural history, acceptable and reliable test, treatable.",
+   "e": "Correct: D. Ontario screens for 30 metabolic disorders, most autosomal recessive. Wilson and Junger criteria require an asymptomatic stage, which explains why Ava looks well. Two healthy carrier parents fit recessive inheritance.\nA: The criteria require an asymptomatic stage, so a healthy baby is expected. Right for: no case.\nB: Most are autosomal recessive. Right for: no case.\nC: The criteria require a treatable disease with available management. Right for: no case.\nE: A screen identifies risk. The positive result led to a callback for further testing. Right for: no case, a diagnostic test confirms.\nRed herring: The parents' lack of family history tempts a dominant or new disorder. Healthy carrier parents fit recessive inheritance.\nTakeaway: Wilson and Junger: disease serious with known natural history, acceptable and reliable test, treatable.",
    "l": [
     "W3 3.1",
     "W3 3.2"
@@ -224,7 +224,7 @@
     "Add a little honey to his cereal daily to help prevent colds this winter"
    ],
    "a": 3,
-   "e": "Correct: D. He is in an iron supplementation high-risk group: premature under 37 weeks, birth weight under 3 kg and an iron-deficient mother. Iron-containing foods start after 6 months, and allergenic foods are not delayed.\nA: Open cups support mature feeding skills from over 6 months.\nB: Homo milk does not replace breastmilk or formula.\nC: There is no delay in starting allergenic foods such as eggs and peanut products.\nE: No honey under 12 months because of infantile botulism.\nRed herring: His father's hay fever tempts delaying allergens, and the grandmother's honey advice is a trap. His prematurity and low birth weight make iron the priority.\nTakeaway: Iron high-risk groups: birth weight under 3 kg, under 37 weeks, prenatal alcohol, maternal diabetes, iron-deficient mothers.",
+   "e": "Correct: D. He is in an iron supplementation high-risk group: premature under 37 weeks, birth weight under 3 kg and an iron-deficient mother. Iron-containing foods start after 6 months, and allergenic foods are not delayed.\nA: Open cups support mature feeding skills from over 6 months. Right for: no case.\nB: Homo milk does not replace breastmilk or formula. Right for: no case, homo milk starts at 9 to 12 months.\nC: There is no delay in starting allergenic foods such as eggs and peanut products. Right for: no case.\nE: No honey under 12 months because of infantile botulism. Right for: no case under 12 months.\nRed herring: His father's hay fever tempts delaying allergens, and the grandmother's honey advice is a trap. His prematurity and low birth weight make iron the priority.\nTakeaway: Iron high-risk groups: birth weight under 3 kg, under 37 weeks, prenatal alcohol, maternal diabetes, iron-deficient mothers.",
    "l": [
     "W3 11.1.2",
     "W3 12.3"
@@ -241,7 +241,7 @@
     "Vitamin D, cholecalciferol"
    ],
    "a": 4,
-   "e": "Correct: E. Vitamin D increases Ca2+ absorption. Childhood deficiency causes rickets. Breastfed infants need 400 IU of vitamin D a day, which he never received.\nA: B12 deficiency causes pernicious anemia with large red cells.\nB: Vitamin A deficiency causes night blindness and hyperkeratosis.\nC: Vitamin C deficiency causes scurvy. He has normal gums and no bruising.\nD: Vitamin K deficiency causes hemorrhage.\nRed herring: His pallor tempts anemia, and his aunt's scurvy idea tempts vitamin C. The bowed legs and missed supplement point to vitamin D.\nTakeaway: Fat-soluble vitamins: A, D, E, K.",
+   "e": "Correct: E. Vitamin D increases Ca2+ absorption. Childhood deficiency causes rickets. Breastfed infants need 400 IU of vitamin D a day, which he never received.\nA: B12 deficiency causes pernicious anemia with large red cells. Right for: a macrocytic anemia with neurological signs.\nB: Vitamin A deficiency causes night blindness and hyperkeratosis. Right for: night blindness and dry, rough skin.\nC: Vitamin C deficiency causes scurvy. He has normal gums and no bruising. Right for: bleeding gums and easy bruising.\nD: Vitamin K deficiency causes hemorrhage. Right for: a newborn with bleeding who missed vitamin K.\nRed herring: His pallor tempts anemia, and his aunt's scurvy idea tempts vitamin C. The bowed legs and missed supplement point to vitamin D.\nTakeaway: Fat-soluble vitamins: A, D, E, K.",
    "l": [
     "W3 14.5",
     "W3 12.2"
@@ -258,7 +258,7 @@
     "Anticipation"
    ],
    "a": 0,
-   "e": "Correct: A. Locus heterogeneity means mutations in different genes at different chromosomal loci cause the same phenotype.\nB: Incomplete penetrance explains the carrier father who hears normally, not the two genes.\nC: Pleiotropy is one gene causing effects in multiple organs.\nD: Allelic heterogeneity is different variants in the same gene with different phenotypes. That is the resident's error.\nE: Anticipation is worsening with each generation.\nRed herring: The father who carries a variant but hears normally points to incomplete penetrance. The question asks about two genes giving one phenotype.\nTakeaway: Penetrance is the fraction of carriers who show the phenotype.",
+   "e": "Correct: A. Locus heterogeneity means mutations in different genes at different chromosomal loci cause the same phenotype.\nB: Incomplete penetrance explains the carrier father who hears normally, not the two genes. Right for: a carrier who does not show the trait.\nC: Pleiotropy is one gene causing effects in multiple organs. Right for: one gene affecting eyes, heart and skeleton, as in Marfan.\nD: Allelic heterogeneity is different variants in the same gene with different phenotypes. That is the resident's error. Right for: different variants in one gene.\nE: Anticipation is worsening with each generation. Right for: a triplet repeat disorder that worsens down the family.\nRed herring: The father who carries a variant but hears normally points to incomplete penetrance. The question asks about two genes giving one phenotype.\nTakeaway: Penetrance is the fraction of carriers who show the phenotype.",
    "l": [
     "W3 1.3",
     "W3 1.4"
@@ -275,7 +275,7 @@
     "Keep her current multivitamin and wait until she is pregnant to review her family history"
    ],
    "a": 2,
-   "e": "Correct: C. Preconception primary prevention reviews personal and family history and refers if genetic conditions are present. Folic acid 0.8 to 1 mg daily starts 3 months before pregnancy. Avoid alcohol and saunas or heat stress.\nA: Stopping vitamins removes folic acid.\nB: Folic acid should begin 3 months before pregnancy.\nD: Amniocentesis is done in pregnancy at 15 to 20 weeks.\nE: Family history review and referral belong before pregnancy, and her dose is below 0.8 to 1 mg.\nRed herring: Her multivitamin with folic acid tempts reassurance, but the dose is too low. The family history of Tay-Sachs and spina bifida supports referral.\nTakeaway: French Canadian and Ashkenazi Jewish backgrounds carry Tay-Sachs risk.",
+   "e": "Correct: C. Preconception primary prevention reviews personal and family history and refers if genetic conditions are present. Folic acid 0.8 to 1 mg daily starts 3 months before pregnancy. Avoid alcohol and saunas or heat stress.\nA: Stopping vitamins removes folic acid. Right for: no case.\nB: Folic acid should begin 3 months before pregnancy. Right for: no case, starting at a missed period is too late.\nD: Amniocentesis is done in pregnancy at 15 to 20 weeks. Right for: a diagnostic test during pregnancy.\nE: Family history review and referral belong before pregnancy, and her dose is below 0.8 to 1 mg. Right for: no case.\nRed herring: Her multivitamin with folic acid tempts reassurance, but the dose is too low. The family history of Tay-Sachs and spina bifida supports referral.\nTakeaway: French Canadian and Ashkenazi Jewish backgrounds carry Tay-Sachs risk.",
    "l": [
     "W3 2.1",
     "W3 2.2"
@@ -310,7 +310,7 @@
     "Ashkenazi Jewish background of both partners"
    ],
    "a": 4,
-   "e": "Correct: E. Ethnic background prompts genetic consideration. Ashkenazi Jewish background carries Tay-Sachs, BRCA1, Canavan disease and familial dysautonomia, and the infant death in the family fits.\nA: A normal pregnancy is not a trigger.\nB: High cholesterol is not listed as a genetic trigger. Early onset heart disease or sudden death is.\nC: The trigger is 3 or more miscarriages or stillbirths.\nD: Maternal age 40 or more is an NIPT indication.\nRed herring: Her mother's breast cancer at 45 tempts a cancer referral, which is also valid since under 50 counts. The strongest prenatal trigger, with an infant death in the family, is the shared Ashkenazi background.\nTakeaway: Cancer triggers: multiple members, onset under 50, multiple primaries, less commonly affected sex.",
+   "e": "Correct: E. Ethnic background prompts genetic consideration. Ashkenazi Jewish background carries Tay-Sachs, BRCA1, Canavan disease and familial dysautonomia, and the infant death in the family fits.\nA: A normal pregnancy is not a trigger. Right for: no case.\nB: High cholesterol is not listed as a genetic trigger. Early onset heart disease or sudden death is. Right for: a relative with early heart disease or sudden death.\nC: The trigger is 3 or more miscarriages or stillbirths. Right for: a woman with 3 or more miscarriages.\nD: Maternal age 40 or more is an NIPT indication. Right for: a woman 40 or older at delivery.\nRed herring: Her mother's breast cancer at 45 tempts a cancer referral, which is also valid since under 50 counts. The strongest prenatal trigger, with an infant death in the family, is the shared Ashkenazi background.\nTakeaway: Cancer triggers: multiple members, onset under 50, multiple primaries, less commonly affected sex.",
    "l": [
     "W3 2.4",
     "W3 9.1"
@@ -327,7 +327,7 @@
     "Pruning for vision, sculpting for language"
    ],
    "a": 0,
-   "e": "Correct: A. In a critical period a permanent deficit results if stimuli are missed, as in visual development. In a sensitive period, skills become harder but not impossible to acquire, as in language.\nB: Language improves, so it is not a critical period.\nC: Vision is permanent, so it is not a sensitive period.\nD: The notes pair vision with critical periods and language with sensitive periods.\nE: Pruning removes unused connections and sculpting strengthens used ones. They do not explain the contrast.\nRed herring: The early intervention comment tempts a general plasticity answer. The permanent versus improving outcome is the critical versus sensitive distinction.\nTakeaway: Early intervention relies on brain plasticity.",
+   "e": "Correct: A. In a critical period a permanent deficit results if stimuli are missed, as in visual development. In a sensitive period, skills become harder but not impossible to acquire, as in language.\nB: Language improves, so it is not a critical period. Right for: no case.\nC: Vision is permanent, so it is not a sensitive period. Right for: no case.\nD: The notes pair vision with critical periods and language with sensitive periods. Right for: no case, this swaps the pair.\nE: Pruning removes unused connections and sculpting strengthens used ones. They do not explain the contrast. Right for: how the brain refines connections with use.\nRed herring: The early intervention comment tempts a general plasticity answer. The permanent versus improving outcome is the critical versus sensitive distinction.\nTakeaway: Early intervention relies on brain plasticity.",
    "l": [
     "W3 7.4"
    ]
@@ -342,7 +342,7 @@
     "Polyplasmy"
    ],
    "a": 0,
-   "e": "Correct: A. Heteroplasmy is a mixture of normal and mutant mtDNA in a cell, with a threshold effect and random segregation.\nB: Haploinsufficiency is one working allele that is not enough.\nC: Uniparental disomy is two chromosomes from one parent.\nD: Polyplasmy is multiple copies of mtDNA per cell, not a mixture.\nRed herring: The husband's brother tempts a paternal route, but mitochondria are maternally inherited.",
+   "e": "Correct: A. Heteroplasmy is a mixture of normal and mutant mtDNA in a cell, with a threshold effect and random segregation.\nB: Haploinsufficiency is one working allele that is not enough. Right for: a dominant disease from loss of one copy.\nC: Uniparental disomy is two chromosomes from one parent. Right for: Prader-Willi or Angelman from two copies from one parent.\nD: Polyplasmy is multiple copies of mtDNA per cell, not a mixture. Right for: the many mtDNA copies in each cell.\nRed herring: The husband's brother tempts a paternal route, but mitochondria are maternally inherited.",
    "l": [
     "W3 1.1"
    ]
@@ -357,7 +357,7 @@
     "Gain of function"
    ],
    "a": 3,
-   "e": "Correct: D. A gain of function mutation increases the activity of the normal gene product. Achondroplasia is an FGFR3 gain of function mutation.\nA: Pleiotropy is one gene causing effects in several organs.\nB: Dominant negative means a mutant protein interferes with the normal one. That is the student's guess.\nC: Haploinsufficiency is one working allele that is not enough.\nRed herring: The idea of blocking the normal protein tempts dominant negative.",
+   "e": "Correct: D. A gain of function mutation increases the activity of the normal gene product. Achondroplasia is an FGFR3 gain of function mutation.\nA: Pleiotropy is one gene causing effects in several organs. Right for: one gene affecting many organs.\nB: Dominant negative means a mutant protein interferes with the normal one. That is the student's guess. Right for: a mutant protein that blocks the normal one, as in osteogenesis imperfecta.\nC: Haploinsufficiency is one working allele that is not enough. Right for: a dominant disease from loss of one copy.\nRed herring: The idea of blocking the normal protein tempts dominant negative.",
    "l": [
     "W3 1.5"
    ]
@@ -372,7 +372,7 @@
     "The father is affected because his variants are in cis"
    ],
    "a": 1,
-   "e": "Correct: B. Trans means two different mutations on different alleles of the same gene, so the individual is affected. Cis variants on one allele leave a person unaffected.\nA: Two different mutations in trans still cause disease.\nC: One variant makes a carrier in recessive disease.\nD: Cis variants on one allele leave the individual not affected.\nRed herring: The father carries two variants, which tempts calling him affected.",
+   "e": "Correct: B. Trans means two different mutations on different alleles of the same gene, so the individual is affected. Cis variants on one allele leave a person unaffected.\nA: Two different mutations in trans still cause disease. Right for: no case.\nC: One variant makes a carrier in recessive disease. Right for: no case.\nD: Cis variants on one allele leave the individual not affected. Right for: no case.\nRed herring: The father carries two variants, which tempts calling him affected.",
    "l": [
     "W3 1.5"
    ]
@@ -404,7 +404,7 @@
     "Trust vs. mistrust"
    ],
    "a": 2,
-   "e": "Correct: C. Autonomy vs. shame and doubt runs from 18 months to 3 years, with the virtue of will.\nA: Initiative vs. guilt runs from 3 to 5 years.\nB: Industry vs. inferiority runs from 5 to 13 years.\nD: Trust vs. mistrust runs from birth to 18 months.\nRed herring: The friend's trust comment tempts the first stage.",
+   "e": "Correct: C. Autonomy vs. shame and doubt runs from 18 months to 3 years, with the virtue of will.\nA: Initiative vs. guilt runs from 3 to 5 years. Right for: a preschooler starting play and plans.\nB: Industry vs. inferiority runs from 5 to 13 years. Right for: a school-age child building skills.\nD: Trust vs. mistrust runs from birth to 18 months. Right for: an infant learning to rely on caregivers.\nRed herring: The friend's trust comment tempts the first stage.",
    "l": [
     "W3 6.6"
    ]
@@ -419,7 +419,7 @@
     "Positive reinforcement"
    ],
    "a": 0,
-   "e": "Correct: A. Negative reinforcement is the ending of a negative event that increases the behaviour.\nB: Response cost removes a positive reinforcer to decrease behaviour.\nC: Punishment adds an event that decreases the behaviour.\nD: Positive reinforcement adds a positive event.\nRed herring: The unpleasant nagging tempts punishment, but the behaviour increases.",
+   "e": "Correct: A. Negative reinforcement is the ending of a negative event that increases the behaviour.\nB: Response cost removes a positive reinforcer to decrease behaviour. Right for: taking away screen time for misbehaviour.\nC: Punishment adds an event that decreases the behaviour. Right for: scolding that makes a behaviour less likely.\nD: Positive reinforcement adds a positive event. Right for: praise or a reward that increases a behaviour.\nRed herring: The unpleasant nagging tempts punishment, but the behaviour increases.",
    "l": [
     "W3 6.4"
    ]
@@ -450,7 +450,7 @@
     "Soy-based formula"
    ],
    "a": 2,
-   "e": "Correct: C. Protein hydrolysate formula is for babies who cannot digest or are allergic to intact protein, or have fat malabsorption.\nA: Lactose free removes lactose, not intact protein.\nB: Hydrolyzed whey lowers osmolality and improves gastric emptying.\nD: Soy suits vegetarians, lactase deficiency and galactosemia.\nRed herring: The vegetarian parents tempt soy.",
+   "e": "Correct: C. Protein hydrolysate formula is for babies who cannot digest or are allergic to intact protein, or have fat malabsorption.\nA: Lactose free removes lactose, not intact protein. Right for: a baby who cannot digest lactose.\nB: Hydrolyzed whey lowers osmolality and improves gastric emptying. Right for: a baby with reflux or slow emptying.\nD: Soy suits vegetarians, lactase deficiency and galactosemia. Right for: a baby with galactosemia or vegetarian parents and no allergy.\nRed herring: The vegetarian parents tempt soy.",
    "l": [
     "W3 13.1"
    ]
@@ -465,7 +465,7 @@
     "No fat or lactose"
    ],
    "a": 0,
-   "e": "Correct: A. Colostrum contains IgA, IgM and IgG, before transitional and mature milk.\nB: Breast milk protein is 60-80% whey and 20-40% casein.\nC: Formula has more minerals, though its iron is absorbed less.\nD: Breast milk is 50% fat and 40% lactose.\nRed herring: The friend's advice to discard it tempts a negative view of colostrum.",
+   "e": "Correct: A. Colostrum contains IgA, IgM and IgG, before transitional and mature milk.\nB: Breast milk protein is 60-80% whey and 20-40% casein. Right for: no case.\nC: Formula has more minerals, though its iron is absorbed less. Right for: no case.\nD: Breast milk is 50% fat and 40% lactose. Right for: no case.\nRed herring: The friend's advice to discard it tempts a negative view of colostrum.",
    "l": [
     "W3 12.1"
    ]
@@ -480,7 +480,7 @@
     "Failure to thrive"
    ],
    "a": 1,
-   "e": "Correct: B. Infants triple birth weight by 1 year, and a 1-year-old weighs about 10 kg.\nA: Nothing suggests a BMI above the 95th percentile.\nC: Doubling happens at 4 to 5 months.\nD: His weight is well above the failure to thrive range.\nRed herring: The cousin's lower weight tempts calling him overweight.",
+   "e": "Correct: B. Infants triple birth weight by 1 year, and a 1-year-old weighs about 10 kg.\nA: Nothing suggests a BMI above the 95th percentile. Right for: a child whose BMI is above the 95th percentile.\nC: Doubling happens at 4 to 5 months. Right for: no case, doubling is the 4 to 5 month mark.\nD: His weight is well above the failure to thrive range. Right for: weight below the 3rd percentile or crossing 2 major lines.\nRed herring: The cousin's lower weight tempts calling him overweight.",
    "l": [
     "W3 6.1.5"
    ]
@@ -495,7 +495,7 @@
     "Adenine"
    ],
    "a": 1,
-   "e": "Correct: B. RNA is single-stranded, degrades quickly, contains uracil and is translated into proteins.\nA: Guanine is in both DNA and RNA.\nC: Thymine marks DNA.\nD: Adenine is in both DNA and RNA.\nRed herring: Adenine and guanine appear in both and tempt a guess.",
+   "e": "Correct: B. RNA is single-stranded, degrades quickly, contains uracil and is translated into proteins.\nA: Guanine is in both DNA and RNA. Right for: no case, it marks neither.\nC: Thymine marks DNA. Right for: the first molecule, DNA.\nD: Adenine is in both DNA and RNA. Right for: no case, it marks neither.\nRed herring: Adenine and guanine appear in both and tempt a guess.",
    "l": [
     "W3 14.1"
    ]

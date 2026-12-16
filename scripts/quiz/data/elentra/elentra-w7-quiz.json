@@ -18,7 +18,7 @@
     "Abstaining from alcohol after age 50"
    ],
    "a": 3,
-   "e": "Correct: D. People who have relatives who have reached very old age are more likely to live to 100",
+   "e": "Correct: D. People who have relatives who have reached very old age are more likely to live to 100\nA: Smoking shortens life rather than predicting longevity. Right for: a risk factor for early death.\nB: Introversion is not a known predictor of long life. Right for: no case.\nC: Having a child with Down syndrome after 35 is not linked to longevity. Right for: no case.\nE: Abstaining from alcohol is not the predictor tested here. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -33,7 +33,7 @@
     "Peripheral nerves"
    ],
    "a": 2,
-   "e": "Correct: C. As in all neurology questions, the first step is determining if this is an UMN or LMN problem. This patient has hyperreflexia in his legs and upgoing plantar responses, which suggests that it is an UMN problem. Because there are bilateral leg symptoms and no arm symptoms, the best localization is thoracic spinal cord. In adults, the spinal cord ends at approximately the L1 level. Below the L1 level in the spinal canal is the “cauda equina” which is the collection of the lumbar and sacral spinal roots. Spinal roots are part of the LMN pathway. So, if there is a lesion in the lumbar spine, the patient’s cauda equina/spinal roots are compromised and they will present with LMN findings (aflexia or hyporeflexia).",
+   "e": "Correct: C. As in all neurology questions, the first step is determining if this is an UMN or LMN problem. This patient has hyperreflexia in his legs and upgoing plantar responses, which suggests that it is an UMN problem. Because there are bilateral leg symptoms and no arm symptoms, the best localization is thoracic spinal cord. In adults, the spinal cord ends at approximately the L1 level. Below the L1 level in the spinal canal is the “cauda equina” which is the collection of the lumbar and sacral spinal roots. Spinal roots are part of the LMN pathway. So, if there is a lesion in the lumbar spine, the patient’s cauda equina/spinal roots are compromised and they will present with LMN findings (aflexia or hyporeflexia).\nA: A brainstem lesion would bring cranial nerve signs. Right for: crossed signs with cranial nerve deficits.\nB: A cervical lesion would affect the arms too. Right for: upper motor neuron signs in arms and legs.\nD: A lumbar lesion gives lower motor neuron signs in the legs. Right for: weak, floppy legs with lost reflexes.\nE: Peripheral nerve damage gives lower motor neuron signs. Right for: weakness with low tone and low reflexes.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -48,7 +48,7 @@
     "Right occipital lobe lesion"
    ],
    "a": 3,
-   "e": "Correct: D. She cannot see the right visual field with either eye, so this is a right homonymous field loss. A lesion behind the chiasm on the left side causes it, here the left occipital lobe, which handles vision (Nicole's Notes, Visual System Pathway). A retinal or optic nerve lesion affects one eye only, and a chiasm lesion causes bitemporal loss.",
+   "e": "Correct: D. She cannot see the right visual field with either eye, so this is a right homonymous field loss. A lesion behind the chiasm on the left side causes it, here the left occipital lobe, which handles vision (Nicole's Notes, Visual System Pathway). A retinal or optic nerve lesion affects one eye only, and a chiasm lesion causes bitemporal loss.\nA: A right retinal lesion affects only the right eye. Right for: vision loss in one eye.\nB: A right optic nerve lesion blinds the right eye. Right for: total loss of vision in the right eye.\nC: A chiasm lesion cuts the crossing nasal fibres. Right for: bitemporal hemianopia.\nE: A right occipital lesion causes a left field loss. Right for: left homonymous hemianopia.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -63,7 +63,7 @@
     "Word finding difficulties"
    ],
    "a": 3,
-   "e": "Correct: D. MCI crosses over to dementia when the cognitive change impacts usual function",
+   "e": "Correct: D. MCI crosses over to dementia when the cognitive change impacts usual function\nA: Amnesia can occur without dementia. Right for: no case on its own.\nB: A low MoCA score screens but does not diagnose. Right for: picking who needs a full workup.\nC: Irritability alone does not define dementia. Right for: a mood or behaviour change.\nE: Word finding trouble alone is not enough. Right for: one cognitive domain, as in MCI.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -81,7 +81,7 @@
     2,
     3
    ],
-   "e": "Correct: C and D. Fraility is not inevitable. Frail patients tend to lose rather than gain weight. Disability does not equal frailty.",
+   "e": "Correct: C and D. Fraility is not inevitable. Frail patients tend to lose rather than gain weight. Disability does not equal frailty.\nA: Frailty is not inevitable with age. Right for: no case.\nB: Disability and frailty are different. Right for: no case.\nE: Weight loss, not weight gain, marks frailty. Right for: no case.",
    "explainedBy": "elentra",
    "l": [],
    "multi": true
@@ -101,7 +101,7 @@
     0,
     2
    ],
-   "e": "Correct: A and C. Two common extrinsic risk factors for falls are alcohol and sedating medications such as sleeping pills. The other recommendations for smoking, sleep and weight loss are relevant to general health, but not specifically to reduce the risk of falls.",
+   "e": "Correct: A and C. Two common extrinsic risk factors for falls are alcohol and sedating medications such as sleeping pills. The other recommendations for smoking, sleep and weight loss are relevant to general health, but not specifically to reduce the risk of falls.\nB: Smoking is a general health risk, not a fall risk factor. Right for: general health screening.\nD: Driving is a safety topic but not a fall risk. Right for: assessing driving safety.\nE: Sleep habits are not the fall risk factor here. Right for: general health review.\nF: Weight is not the fall risk factor here. Right for: nutrition and frailty screening.",
    "explainedBy": "elentra",
    "l": [],
    "multi": true
@@ -116,7 +116,7 @@
     "Decreased ability to shiver"
    ],
    "a": 2,
-   "e": "Correct: C. Aging reduces thermoregulation (Nicole's Notes, Physiological and Anatomical Changes Due to Aging: ↓ thermoregulation), so older adults are at risk in extreme heat. Thirst drive decreases with age, it does not increase.",
+   "e": "Correct: C. Aging reduces thermoregulation (Nicole's Notes, Physiological and Anatomical Changes Due to Aging: ↓ thermoregulation), so older adults are at risk in extreme heat. Thirst drive decreases with age, it does not increase.\nA: Thirst decreases with age. Right for: no case.\nB: Nocturia does not explain trouble with heat and cold. Right for: urinary changes with age.\nD: Shivering decreases with age. Right for: no case.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -131,7 +131,7 @@
     "Take dimenhydrinate (gravol) for nausea"
    ],
    "a": 3,
-   "e": "Correct: D. Simplifying this very complicated medication regime is the first step to improve medication adherence. This can be achieved by switching to once daily formulations where possible. Name-brand medications have no fewer side effects than generic brands. Using a new drug to treat a potential side effect of medications only complicates the regime further (creating a prescribing cascade)",
+   "e": "Correct: D. Simplifying this very complicated medication regime is the first step to improve medication adherence. This can be achieved by switching to once daily formulations where possible. Name-brand medications have no fewer side effects than generic brands. Using a new drug to treat a potential side effect of medications only complicates the regime further (creating a prescribing cascade)\nA: Taking pills on an empty stomach does not cut pill burden. Right for: no case.\nB: Name brand drugs do not help adherence. Right for: no case.\nC: Spacing doses out adds complexity. Right for: no case.\nE: Adding gravol starts a prescribing cascade. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -145,7 +145,7 @@
     "Somatic symptoms common in older adults make screening tools for depression not helpful"
    ],
    "a": 2,
-   "e": "Correct: C. Screening tools such as the PHQ, GDS and Cornell are not diagnostic of depression, a further history of DSM symptoms is required. These tools however are validated to screen for depression in older adults. Screening in hospital should only be done when the patient’s medical issues have stabilized.",
+   "e": "Correct: C. Screening tools such as the PHQ, GDS and Cornell are not diagnostic of depression, a further history of DSM symptoms is required. These tools however are validated to screen for depression in older adults. Screening in hospital should only be done when the patient’s medical issues have stabilized.\nA: Screening tools are useful in cognitive impairment. Right for: no case.\nB: Waiting until the patient is stable is not the point here. Right for: screening during delirium.\nD: The tools are validated. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -159,7 +159,7 @@
     "Food safety"
    ],
    "a": 1,
-   "e": "Correct: B. safety issues that are relevant to screen for in all older adults include their medication use/abuse and falls history and/or risk. Although safety concerns, water, food and firearm safety would not be necessary to assess in all well older adults. Incontinence is an important geriatric syndrome but would not be considered a safety concern.",
+   "e": "Correct: B. safety issues that are relevant to screen for in all older adults include their medication use/abuse and falls history and/or risk. Although safety concerns, water, food and firearm safety would not be necessary to assess in all well older adults. Incontinence is an important geriatric syndrome but would not be considered a safety concern.\nA: Water intake is not the safety item here. Right for: hydration review.\nC: Firearm safety matters but is not the answer here. Right for: home safety screening.\nD: Food intake is not the safety item here. Right for: nutrition screening.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -173,7 +173,7 @@
     "Amoxicillin"
    ],
    "a": 3,
-   "e": "Correct: D. The symptoms that the patient experienced with trimethoprim-sulfamethoxazole, ciprofloxacin and nitrofurantoin are consistent with adverse drug reactions or intolerances. These are not considered true allergies. The wheezing and hypotension that occurred with amoxicillin is consistent with an anaphylactic allergic reaction.",
+   "e": "Correct: D. The symptoms that the patient experienced with trimethoprim-sulfamethoxazole, ciprofloxacin and nitrofurantoin are consistent with adverse drug reactions or intolerances. These are not considered true allergies. The wheezing and hypotension that occurred with amoxicillin is consistent with an anaphylactic allergic reaction.\nA: Diarrhea on ciprofloxacin is an intolerance, not the best choice here. Right for: a drug side effect.\nB: TMP-SMX can harm the kidneys in older adults. Right for: a renal adverse drug reaction.\nC: Nitrofurantoin caused nausea. Right for: a drug intolerance.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -188,7 +188,7 @@
     "Rowland Universal Dementia Assessment (RUDAS)"
    ],
    "a": 4,
-   "e": "Correct: E. This patient has a lower education level and English is her second language. The MoCA would therefore not be an appropriate test. The RUDAS is less affected by cultural and linguistic factors. The mini-cog needs to be followed by another screening tool. The 4-AT assesses for delirium and the GDS screens for depression.",
+   "e": "Correct: E. This patient has a lower education level and English is her second language. The MoCA would therefore not be an appropriate test. The RUDAS is less affected by cultural and linguistic factors. The mini-cog needs to be followed by another screening tool. The 4-AT assesses for delirium and the GDS screens for depression.\nA: The MoCA is biased by education. Right for: screening a patient with formal schooling.\nB: The Mini-Cog needs follow-up testing. Right for: a quick first screen.\nC: The GDS screens for depression. Right for: depression in older adults.\nD: The 4-AT screens for delirium. Right for: acute confusion.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -202,7 +202,7 @@
     "It is consistent with a diagnosis of mild cognitive impairment"
    ],
    "a": 1,
-   "e": "Correct: B. Francesca’s level of education, first language being italian and history of manual work will impact her performance on standardized testing, particularly a MoCA. There is no evidence of functional decline so she would not meet the criteria for dementia. It hard to know what her baseline MoCA is. If this MoCA was lower a prior we could consider a diagnosis of mild cognitive impairment.",
+   "e": "Correct: B. Francesca’s level of education, first language being italian and history of manual work will impact her performance on standardized testing, particularly a MoCA. There is no evidence of functional decline so she would not meet the criteria for dementia. It hard to know what her baseline MoCA is. If this MoCA was lower a prior we could consider a diagnosis of mild cognitive impairment.\nA: A cutoff of 26 ignores education and language. Right for: a score read without context.\nC: Dementia needs a decline in daily function. Right for: a low score with functional loss.\nD: MCI needs a known earlier baseline. Right for: a decline from a known prior score.",
    "explainedBy": "elentra",
    "l": []
   }

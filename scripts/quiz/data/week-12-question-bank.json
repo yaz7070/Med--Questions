@@ -13,7 +13,7 @@
     "Follicular lymphoma"
    ],
    "a": 0,
-   "e": "Correct: A. A child with a fast-growing abdominal mass, a very high LDH and a starry-sky pattern has Burkitt lymphoma, from t(8;14) with c-Myc activation.\nB: DLBCL shows sheets of large cells without a starry-sky pattern.\nC: ALL presents with blasts in the blood and marrow failure.\nD: Anaplastic large cell lymphoma has t(2;5) with ALK1.\nE: Follicular lymphoma is indolent and seen in older adults.\nRed herring: The right lower quadrant pain tempts appendicitis, and his uncle's follicular lymphoma tempts the same diagnosis. A starry-sky pattern with very high mitotic activity in a child means Burkitt lymphoma.\nTakeaway: Watch for tumour lysis syndrome when treatment starts.",
+   "e": "Correct: A. A child with a fast-growing abdominal mass, a very high LDH and a starry-sky pattern has Burkitt lymphoma, from t(8;14) with c-Myc activation.\nB: DLBCL shows sheets of large cells without a starry-sky pattern. Right for: an older adult with a painless, rapidly enlarging mass.\nC: ALL presents with blasts in the blood and marrow failure. Right for: a child with pancytopenia, bone pain and blasts.\nD: Anaplastic large cell lymphoma has t(2;5) with ALK1. Right for: a lymphoma with the ALK1 translocation.\nE: Follicular lymphoma is indolent and seen in older adults. Right for: waxing and waning nodes in an older adult with t(14;18).\nRed herring: The right lower quadrant pain tempts appendicitis, and his uncle's follicular lymphoma tempts the same diagnosis. A starry-sky pattern with very high mitotic activity in a child means Burkitt lymphoma.\nTakeaway: Watch for tumour lysis syndrome when treatment starts.",
    "l": [
     "W12 4.6"
    ]
@@ -28,7 +28,7 @@
     "A 7-year-old whose 2.5 cm node shrank on antibiotics"
    ],
    "a": 1,
-   "e": "Correct: B. Non-tender nodes over 1 cm with onset in the neonatal period are a listed concerning feature.\nA: Small nodes with an ear infection fit a reactive cause.\nC: Tender nodes with throat symptoms suggest an infection, and ENT symptoms are reassuring.\nD: Nodes of 2 cm or more are concerning when they grow or fail to resolve after 2 weeks of antibiotics. This one shrank.\nRed herring: The 7-year-old has the biggest node, but it shrank on antibiotics, which points to infection. A non-tender node over 1 cm in a newborn is a listed concerning feature.\nTakeaway: In children, benign causes are more likely the younger the child, except in the neonatal period.",
+   "e": "Correct: B. Non-tender nodes over 1 cm with onset in the neonatal period are a listed concerning feature.\nA: Small nodes with an ear infection fit a reactive cause. Right for: reassurance and follow-up.\nC: Tender nodes with throat symptoms suggest infection. Right for: a reactive node from a sore throat.\nD: This node shrank on antibiotics. Right for: concern only if a node of 2 cm or more grows or fails to resolve after 2 weeks of antibiotics.\nRed herring: The 7-year-old has the biggest node, but it shrank on antibiotics, which points to infection. A non-tender node over 1 cm in a newborn is a listed concerning feature.\nTakeaway: In children, benign causes are more likely the younger the child, except in the neonatal period.",
    "l": [
     "W12 3.3",
     "W12 3.2"
@@ -44,7 +44,7 @@
     "It carries the highest infection risk of all the sampling options available"
    ],
    "a": 2,
-   "e": "Correct: C. FNA gives no nodal architecture, so it cannot sub-classify lymphoma. It also cannot separate benign from malignant low grade LPD.\nA: FNA needs no surgeon and no OR.\nB: FNA is the least expensive option.\nD: FNA has a lower risk of infection and complications.\nRed herring: Speed and cost sound like the issue, but FNA is fast and cheap. The problem is that it loses node architecture, so lymphoma cannot be sub-classified.\nTakeaway: FNA is easy and cheap but cannot show architecture.",
+   "e": "Correct: C. FNA gives no nodal architecture, so it cannot sub-classify lymphoma. It also cannot separate benign from malignant low grade LPD.\nA: FNA needs no surgeon and no OR. Right for: excisional biopsy.\nB: FNA is the least expensive option. Right for: excisional biopsy, the most costly.\nD: FNA has a lower risk of infection and complications. Right for: no case. The surgical options carry more risk.\nRed herring: Speed and cost sound like the issue, but FNA is fast and cheap. The problem is that it loses node architecture, so lymphoma cannot be sub-classified.\nTakeaway: FNA is easy and cheap but cannot show architecture.",
    "l": [
     "W12 1.6"
    ]
@@ -60,7 +60,7 @@
     "Diffuse large B-cell lymphoma"
    ],
    "a": 3,
-   "e": "Correct: D. Popcorn cells that are CD20 and CD45 positive and CD15 and CD30 negative, in a nodular pattern, with early-stage disease and no B symptoms, fit NLPHL, 5% of HL.\nA: Nodular sclerosis shows lacunar cells that are CD15 and CD30 positive and CD20 negative.\nB: SLL is a disease of older adults with smudge cells and blood involvement.\nC: Follicular lymphoma has a follicular pattern without popcorn cells.\nE: DLBCL is a rapidly enlarging mass with loss of node structure.\nRed herring: His brother's nodular sclerosis HL tempts the same type, but nodular sclerosis is CD15 and CD30 positive. The dental abscess tempts reactive nodes. Popcorn cells that are CD20 positive and CD15 and CD30 negative mean NLPHL.\nTakeaway: NLPHL: mostly early stage, indolent, with an excellent prognosis.",
+   "e": "Correct: D. Popcorn cells that are CD20 and CD45 positive and CD15 and CD30 negative, in a nodular pattern, with early-stage disease and no B symptoms, fit NLPHL, 5% of HL.\nA: Nodular sclerosis shows lacunar cells that are CD15 and CD30 positive and CD20 negative. Right for: a young adult with a mediastinal mass and collagen bands.\nB: SLL is a disease of older adults with smudge cells and blood involvement. Right for: the nodal form of CLL.\nC: Follicular lymphoma has a follicular pattern without popcorn cells. Right for: indolent nodes with t(14;18).\nE: DLBCL is a rapidly enlarging mass with loss of node structure. Right for: an aggressive large B cell lymphoma.\nRed herring: His brother's nodular sclerosis HL tempts the same type, but nodular sclerosis is CD15 and CD30 positive. The dental abscess tempts reactive nodes. Popcorn cells that are CD20 positive and CD15 and CD30 negative mean NLPHL.\nTakeaway: NLPHL: mostly early stage, indolent, with an excellent prognosis.",
    "l": [
     "W12 4.2",
     "W12 4.7"
@@ -76,7 +76,7 @@
     "Aggressive describes clinical behaviour. Both sides of the diaphragm is stage III"
    ],
    "a": 3,
-   "e": "Correct: D. Indolent, aggressive and very aggressive describe clinical behaviour. Ann Arbor staging describes spread, and nodes on both sides of the diaphragm is stage III.\nA: This swaps behaviour and stage.\nB: Stage II stays on one side of the diaphragm.\nC: Stage IV means diffuse extralymphatic involvement, and behaviour is not a stage.\nRed herring: Her husband links \"aggressive\" with spread, which tempts you to merge grade and stage. Aggressive describes behaviour. Nodes on both sides of the diaphragm is stage III.\nTakeaway: Behaviour describes the tumour. Stage describes where it is.",
+   "e": "Correct: D. Indolent, aggressive and very aggressive describe clinical behaviour. Ann Arbor staging describes spread, and nodes on both sides of the diaphragm is stage III.\nA: This swaps behaviour and stage. Right for: no case.\nB: Stage II stays on one side of the diaphragm. Right for: nodes in two or more regions on the same side.\nC: Stage IV means diffuse extralymphatic involvement, and behaviour is not a stage. Right for: no case.\nRed herring: Her husband links \"aggressive\" with spread, which tempts you to merge grade and stage. Aggressive describes behaviour. Nodes on both sides of the diaphragm is stage III.\nTakeaway: Behaviour describes the tumour. Stage describes where it is.",
    "l": [
     "W12 4.3",
     "W12 5.3"
@@ -92,7 +92,7 @@
     "DLBCL is indolent and is usually incurable with treatment"
    ],
    "a": 0,
-   "e": "Correct: A. DLBCL has a better prognosis if it is of germinal centre B-cell type rather than activated B-cell type.\nB: Follicular lymphoma uses the FLIPI.\nC: Median survival in CLL is 10 to 15 years if caught early.\nD: DLBCL is aggressive but responds well to treatment.\nRed herring: The follicular lymphoma patient tempts you toward the standard IPI, but follicular lymphoma has its own index. DLBCL of germinal centre type does better than activated B-cell type.\nTakeaway: IPI for DLBCL, FLIPI for follicular.",
+   "e": "Correct: A. DLBCL has a better prognosis if it is of germinal centre B-cell type rather than activated B-cell type.\nB: Follicular lymphoma uses the FLIPI. Right for: DLBCL, which uses the standard IPI.\nC: Median survival in CLL is 10 to 15 years if caught early. Right for: no case.\nD: DLBCL is aggressive but responds well to treatment. Right for: follicular lymphoma, which is indolent and mostly incurable.\nRed herring: The follicular lymphoma patient tempts you toward the standard IPI, but follicular lymphoma has its own index. DLBCL of germinal centre type does better than activated B-cell type.\nTakeaway: IPI for DLBCL, FLIPI for follicular.",
    "l": [
     "W12 5.4"
    ]
@@ -125,7 +125,7 @@
     "Daratumumab targets the CD20 that plasma cells carry"
    ],
    "a": 1,
-   "e": "Correct: B. Plasma cells do not express CD20, the target of rituximab. Daratumumab targets CD38 and is listed for myeloma.\nA: Rituximab targets CD20.\nC: Plasma cells do not express CD20, so a CD20 antibody would miss them.\nD: Daratumumab targets CD38, and plasma cells do not carry CD20.\nRed herring: Her friend's success with rituximab tempts you to think it would work. Plasma cells lack CD20. Daratumumab targets CD38.\nTakeaway: Rituximab is for B-cell lymphomas. Daratumumab is for myeloma.",
+   "e": "Correct: B. Plasma cells do not express CD20, the target of rituximab. Daratumumab targets CD38 and is listed for myeloma.\nA: Rituximab targets CD20, not CD38. Right for: daratumumab is the CD38 antibody.\nC: Plasma cells lack CD20, so a CD20 antibody would miss them. Right for: no case.\nD: Daratumumab targets CD38, and plasma cells lack CD20. Right for: rituximab is the CD20 antibody.\nRed herring: Her friend's success with rituximab tempts you to think it would work. Plasma cells lack CD20. Daratumumab targets CD38.\nTakeaway: Rituximab is for B-cell lymphomas. Daratumumab is for myeloma.",
    "l": [
     "W12 7.1"
    ]
@@ -141,7 +141,7 @@
     "Follicular lymphoma"
    ],
    "a": 4,
-   "e": "Correct: E. Widespread painless nodes in an older adult with an indolent course, a follicular pattern and t(14;18) with Bcl-2 activation fit follicular lymphoma, the second most common NHL.\nA: Burkitt has t(8;14) and a starry-sky pattern.\nB: DLBCL grows fast, with large cells and loss of node structure.\nC: Mantle cell lymphoma has t(11;14) with cyclin D1.\nD: NLPHL shows popcorn cells, not t(14;18).\nRed herring: The cold, the cat and the old TB all offer benign causes of nodes. Waxing and waning widespread nodes with a follicular pattern and t(14;18) mean follicular lymphoma.\nTakeaway: Follicular lymphoma: watch and wait until symptoms develop.",
+   "e": "Correct: E. Widespread painless nodes in an older adult with an indolent course, a follicular pattern and t(14;18) with Bcl-2 activation fit follicular lymphoma, the second most common NHL.\nA: Burkitt has t(8;14) and a starry-sky pattern. Right for: a child with a fast-growing abdominal mass.\nB: DLBCL grows fast, with large cells and loss of node structure. Right for: a painless, rapidly enlarging mass.\nC: Mantle cell lymphoma has t(11;14) with cyclin D1. Right for: a lymphoma with cyclin D1 overexpression.\nD: NLPHL shows popcorn cells, not t(14;18). Right for: CD20 positive popcorn cells in early-stage nodes.\nRed herring: The cold, the cat and the old TB all offer benign causes of nodes. Waxing and waning widespread nodes with a follicular pattern and t(14;18) mean follicular lymphoma.\nTakeaway: Follicular lymphoma: watch and wait until symptoms develop.",
    "l": [
     "W12 4.6",
     "W12 5.5"
@@ -157,7 +157,7 @@
     "All of the above"
    ],
    "a": 2,
-   "e": "Correct: C. Fever over 1 week, night sweats, weight loss over 10% and supraclavicular nodes are listed features concerning for malignancy.\nA: A tender small node with throat symptoms is not a red flag. Absence of ENT symptoms is the concerning feature.\nB: This leaves out the supraclavicular node, a listed red flag.\nD: Statement ii) is not a concerning feature.\nRed herring: Any node in an adult can feel worrying, but a tender node with a sore throat is the classic reactive pattern.\nTakeaway: Red flags: B symptoms, supraclavicular, generalized, fixed or matted, abnormal CXR or CBC.",
+   "e": "Correct: C. Fever over 1 week, night sweats, weight loss over 10% and supraclavicular nodes are listed features concerning for malignancy.\nA: A tender small node with throat symptoms is not a red flag. Absence of ENT symptoms is the concerning feature. Right for: no case.\nB: This leaves out the supraclavicular node, a listed red flag. Right for: no case.\nD: Statement ii) is not a concerning feature. Right for: no case.\nRed herring: Any node in an adult can feel worrying, but a tender node with a sore throat is the classic reactive pattern.\nTakeaway: Red flags: B symptoms, supraclavicular, generalized, fixed or matted, abnormal CXR or CBC.",
    "l": [
     "W12 2.3"
    ]
@@ -172,7 +172,7 @@
     "t(2;5) with an ALK1 mutation"
    ],
    "a": 0,
-   "e": "Correct: A. A starry-sky pattern is the mark of Burkitt lymphoma, which carries t(8;14) and c-Myc activation.\nB: t(11;14) with cyclin D1 is mantle cell lymphoma.\nC: t(14;18) with Bcl-2 is follicular lymphoma.\nD: t(2;5) with ALK1 is anaplastic large cell lymphoma.\nRed herring: The uncle's follicular lymphoma tempts t(14;18). A starry-sky pattern means Burkitt lymphoma, with t(8;14) and c-Myc activation.\nTakeaway: Starry sky means Burkitt means t(8;14).",
+   "e": "Correct: A. A starry-sky pattern is the mark of Burkitt lymphoma, which carries t(8;14) and c-Myc activation.\nB: t(11;14) with cyclin D1 is a different lymphoma. Right for: mantle cell lymphoma.\nC: t(14;18) with Bcl-2 is a different lymphoma. Right for: follicular lymphoma.\nD: t(2;5) with ALK1 is a different lymphoma. Right for: anaplastic large cell lymphoma.\nRed herring: The uncle's follicular lymphoma tempts t(14;18). A starry-sky pattern means Burkitt lymphoma, with t(8;14) and c-Myc activation.\nTakeaway: Starry sky means Burkitt means t(8;14).",
    "l": [
     "W12 4.6"
    ]
@@ -205,7 +205,7 @@
     "It damages only cancer cells and spares normal cells"
    ],
    "a": 3,
-   "e": "Correct: D. Radiation damages the DNA of both normal and cancer cells. So the claim that it spares normal cells is false.\nA: True. There is a slight risk of secondary cancer many years later.\nB: True. Radiation only works on tumour cells in the field.\nC: True. External beam radiation is painless.\nRed herring: \"Painless\" and \"slight second cancer risk\" sound like the risky claims, but both are true. Radiation damages DNA in normal and cancer cells alike.\nTakeaway: Every tissue has a dose limit. Spinal cord, bowel, kidney and lungs often limit treatment.",
+   "e": "Correct: D. Radiation damages the DNA of both normal and cancer cells. So the claim that it spares normal cells is false.\nA: True. There is a slight risk of a second cancer many years later. Right for: a true statement about radiation.\nB: True. Radiation only works on tumour cells in the field. Right for: a true statement about radiation.\nC: True. External beam radiation is painless. Right for: a true statement about radiation.\nRed herring: \"Painless\" and \"slight second cancer risk\" sound like the risky claims, but both are true. Radiation damages DNA in normal and cancer cells alike.\nTakeaway: Every tissue has a dose limit. Spinal cord, bowel, kidney and lungs often limit treatment.",
    "l": [
     "W12 12.2"
    ]
@@ -220,7 +220,7 @@
     "Having ear, nose and throat symptoms makes malignancy more likely"
    ],
    "a": 2,
-   "e": "Correct: C. Lymphadenopathy is common in children, and benign causes are more likely at a younger age.\nA: Lymphoid tissue mass peaks in adolescence.\nB: Lymphadenopathy is found in about 90% of children aged 4 to 8.\nD: The absence of ENT symptoms is the concerning feature.\nRed herring: ENT symptoms make a node feel more serious, but they point to infection. Benign causes are more likely the younger the child.\nTakeaway: Peak lymphoid mass is in adolescence. Nodes are very common in young children.",
+   "e": "Correct: C. Lymphadenopathy is common in children, and benign causes are more likely at a younger age.\nA: Lymphoid tissue mass peaks in adolescence. Right for: no case.\nB: Nodes are found in about 90% of children aged 4 to 8. Right for: no case.\nD: The absence of ENT symptoms is the concerning feature. Right for: no case. ENT symptoms point to infection.\nRed herring: ENT symptoms make a node feel more serious, but they point to infection. Benign causes are more likely the younger the child.\nTakeaway: Peak lymphoid mass is in adolescence. Nodes are very common in young children.",
    "l": [
     "W12 3.1"
    ]
@@ -235,7 +235,7 @@
     "Follow up every 3-6 months. Risk of myeloma is 5-25%"
    ],
    "a": 0,
-   "e": "Correct: A. MGUS is monitored once or twice a year and carries a 0.5 to 2% risk of myeloma.\nB: MGUS is asymptomatic and is monitored, not treated.\nC: High dose combination chemotherapy is for plasma cell leukemia.\nD: Follow-up every 3 to 6 months with a 5 to 25% risk is smoldering myeloma.\nRed herring: Her friend's every-few-months follow-up and 5 to 25% risk belong to smoldering myeloma. MGUS is monitored once or twice a year, with a 0.5 to 2% risk.\nTakeaway: MGUS is watched. Smoldering is watched more closely. Myeloma is treated.",
+   "e": "Correct: A. MGUS is monitored once or twice a year and carries a 0.5 to 2% risk of myeloma.\nB: MGUS is asymptomatic and is monitored, not treated. Right for: no case.\nC: High dose combination chemotherapy is for plasma cell leukemia. Right for: plasma cell leukemia, a medical emergency.\nD: Follow-up every 3 to 6 months with a 5 to 25% risk is a different stage. Right for: smoldering myeloma.\nRed herring: Her friend's every-few-months follow-up and 5 to 25% risk belong to smoldering myeloma. MGUS is monitored once or twice a year, with a 0.5 to 2% risk.\nTakeaway: MGUS is watched. Smoldering is watched more closely. Myeloma is treated.",
    "l": [
     "W12 7.3",
     "W12 7.4"
@@ -251,7 +251,7 @@
     "Hodgkin lymphoma is usually nodal, and extranodal disease is rare"
    ],
    "a": 1,
-   "e": "Correct: B. Hodgkin lymphoma spreads contiguously, from neck to supraclavicular, thorax and abdomen. Non-Hodgkin lymphoma can spread non-contiguously. So this statement is false.\nA: True. All HL patients must be treated with the aim to cure.\nC: True. RS cells in an inflammatory background are the HL hallmark.\nD: True. HL is nodal, and extranodal disease is rare.\nRed herring: \"Non-contiguous\" sounds like an aggressive feature that fits Hodgkin. Hodgkin spreads contiguously. Non-Hodgkin can skip.\nTakeaway: HL: contiguous, nodal, RS cells, curable. NHL: varied spread, monoclonal.",
+   "e": "Correct: B. Hodgkin lymphoma spreads contiguously, from neck to supraclavicular, thorax and abdomen. Non-Hodgkin lymphoma can spread non-contiguously. So this statement is false.\nA: True. All HL patients are treated with the aim of cure. Right for: a true statement about Hodgkin lymphoma.\nC: True. RS cells in an inflammatory background are the HL hallmark. Right for: a true statement about Hodgkin lymphoma.\nD: True. HL is nodal, and extranodal disease is rare. Right for: a true statement about Hodgkin lymphoma.\nRed herring: \"Non-contiguous\" sounds like an aggressive feature that fits Hodgkin. Hodgkin spreads contiguously. Non-Hodgkin can skip.\nTakeaway: HL: contiguous, nodal, RS cells, curable. NHL: varied spread, monoclonal.",
    "l": [
     "W12 4.8"
    ]
@@ -266,7 +266,7 @@
     "It suits severely sick patients who cannot go to the OR"
    ],
    "a": 2,
-   "e": "Correct: C. Excisional biopsy is always representative, has no false negatives and shows the architecture. It also gives enough tissue for every study.\nA: No surgeon and lowest cost describe FNA.\nB: Least invasive and fastest describe FNA.\nD: Excisional biopsy cannot be done on severely sick compromised patients.\nRed herring: His wish for the quickest test tempts FNA or core biopsy. Excisional biopsy is more invasive but shows architecture and has no false negatives.\nTakeaway: Excisional biopsy is the most complete sample but needs a surgeon.",
+   "e": "Correct: C. Excisional biopsy is always representative, has no false negatives and shows the architecture. It also gives enough tissue for every study.\nA: No surgeon and lowest cost describe FNA. Right for: fine needle aspiration.\nB: Least invasive and fastest describe FNA. Right for: fine needle aspiration.\nD: Excisional biopsy cannot be done on severely sick patients. Right for: FNA or core biopsy in a patient too sick for the OR.\nRed herring: His wish for the quickest test tempts FNA or core biopsy. Excisional biopsy is more invasive but shows architecture and has no false negatives.\nTakeaway: Excisional biopsy is the most complete sample but needs a surgeon.",
    "l": [
     "W12 4.4"
    ]
@@ -281,7 +281,7 @@
     "A Hodgkin, B non-Hodgkin"
    ],
    "a": 3,
-   "e": "Correct: D. Hodgkin lymphoma affects younger patients, mostly males, and spreads contiguously through nodes. Non-Hodgkin lymphoma affects older patients and can be extranodal and non-contiguous.\nA: Patient A is young with contiguous nodal spread, which fits HL.\nB: This reverses the age and spread patterns.\nC: Patient B has extranodal disease in an older adult, which fits NHL.\nRed herring: Itch and H. pylori are real associations but are not needed. Young, male and contiguous spread fits Hodgkin. Older, extranodal and non-contiguous fits non-Hodgkin.\nTakeaway: Young, nodal and contiguous points to HL. Older and extranodal points to NHL.",
+   "e": "Correct: D. Hodgkin lymphoma affects younger patients, mostly males, and spreads contiguously through nodes. Non-Hodgkin lymphoma affects older patients and can be extranodal and non-contiguous.\nA: Patient A is young with contiguous nodal spread, which fits HL. Right for: no case.\nB: This reverses the age and spread patterns. Right for: no case.\nC: Patient B has extranodal disease in an older adult, which fits NHL. Right for: no case.\nRed herring: Itch and H. pylori are real associations but are not needed. Young, male and contiguous spread fits Hodgkin. Older, extranodal and non-contiguous fits non-Hodgkin.\nTakeaway: Young, nodal and contiguous points to HL. Older and extranodal points to NHL.",
    "l": [
     "W12 5.1"
    ]
@@ -296,7 +296,7 @@
     "Radiation pneumonitis"
    ],
    "a": 1,
-   "e": "Correct: B. Hypothyroidism is listed as a late effect, and thyroid replacement is recommended.\nA: L'Hermitte's sign is a subacute effect from transient demyelination.\nC: Myelosuppression is subacute, after high volume pelvic marrow radiation.\nD: Radiation pneumonitis is subacute, within 6 to 12 weeks.\nRed herring: L'Hermitte's sign and pneumonitis both appear after radiation, which makes them tempting. They are subacute. Hypothyroidism is a late effect.\nTakeaway: Late effects: hypothyroidism, zoster, infertility, secondary cancers.",
+   "e": "Correct: B. Hypothyroidism is listed as a late effect, and thyroid replacement is recommended.\nA: L'Hermitte's sign is a subacute effect from transient demyelination. Right for: a subacute effect.\nC: Myelosuppression is subacute, after high volume pelvic marrow radiation. Right for: a subacute effect.\nD: Radiation pneumonitis is subacute, within 6 to 12 weeks. Right for: a subacute effect, treated with steroids.\nRed herring: L'Hermitte's sign and pneumonitis both appear after radiation, which makes them tempting. They are subacute. Hypothyroidism is a late effect.\nTakeaway: Late effects: hypothyroidism, zoster, infertility, secondary cancers.",
    "l": [
     "W12 12.3"
    ]
@@ -311,7 +311,7 @@
     "Reactive"
    ],
    "a": 2,
-   "e": "Correct: C. Two separate anatomic areas are involved. More than one area is generalized, which raises concern for malignancy or another systemic condition.\nA: Isolated means a single node.\nB: Localized means one anatomic area.\nD: Reactive is a cause, not a description of extent.\nRed herring: The viral illness tempts \"reactive\", but that describes a cause, not the distribution. Two separate areas is generalized.\nTakeaway: Isolated is one node, localized is one area, generalized is more than one area.",
+   "e": "Correct: C. Two separate anatomic areas are involved. More than one area is generalized, which raises concern for malignancy or another systemic condition.\nA: Isolated means a single node. Right for: one enlarged node.\nB: Localized means one anatomic area. Right for: nodes in one area, such as the neck only.\nD: Reactive is a cause, not a description of extent. Right for: the likely cause, not the classification asked for.\nRed herring: The viral illness tempts \"reactive\", but that describes a cause, not the distribution. Two separate areas is generalized.\nTakeaway: Isolated is one node, localized is one area, generalized is more than one area.",
    "l": [
     "W12 2.2"
    ]
@@ -327,7 +327,7 @@
     "Nodular sclerosis Hodgkin lymphoma"
    ],
    "a": 4,
-   "e": "Correct: E. A young adult with a mediastinal mass, RS and lacunar cells, collagen bands, and a CD15 and CD30 positive, CD20 negative stain has nodular sclerosis HL, 70% of all HL.\nA: Thymoma is a tumour of adults over 40 and is resected without a biopsy.\nB: Lymphoblastic lymphoma comes on over days and shows immature blasts.\nC: NLPHL shows popcorn cells that are CD20 positive and CD15 and CD30 negative, and rarely a mediastinal mass.\nD: DLBCL has no Reed-Sternberg cells or inflammatory background.\nRed herring: Her sister's myasthenia tempts thymoma, which is linked to myasthenia in the patient, not a relative. The past mono tempts EBV. Lacunar cells with collagen bands and CD15 and CD30 positivity mean nodular sclerosis HL.\nTakeaway: Nodular sclerosis: mostly stage I to II, with a very good to excellent prognosis.",
+   "e": "Correct: E. A young adult with a mediastinal mass, RS and lacunar cells, collagen bands, and a CD15 and CD30 positive, CD20 negative stain has nodular sclerosis HL, 70% of all HL.\nA: Thymoma is a tumour of adults over 40 and is resected without a biopsy. Right for: an anterior mass in an older adult with myasthenia gravis.\nB: Lymphoblastic lymphoma comes on over days and shows immature blasts. Right for: a mediastinal mass that grows over days.\nC: NLPHL shows CD20 positive popcorn cells and rarely a mediastinal mass. Right for: early-stage nodal HL with popcorn cells.\nD: DLBCL has no Reed-Sternberg cells or inflammatory background. Right for: a rapidly enlarging mass of large B cells.\nRed herring: Her sister's myasthenia tempts thymoma, which is linked to myasthenia in the patient, not a relative. The past mono tempts EBV. Lacunar cells with collagen bands and CD15 and CD30 positivity mean nodular sclerosis HL.\nTakeaway: Nodular sclerosis: mostly stage I to II, with a very good to excellent prognosis.",
    "l": [
     "W12 4.2",
     "W12 5.4"
@@ -343,7 +343,7 @@
     "Neurogenic tumour"
    ],
    "a": 3,
-   "e": "Correct: D. The posterior paravertebral compartment holds the sympathetic trunk and nerves. Its differential is neurogenic tumours, meningoceles and spine lesions.\nA: Bronchogenic cysts are middle compartment lesions.\nB: Thymoma is an anterior compartment lesion.\nC: Teratoma is an anterior compartment lesion.\nRed herring: The old pericardial cyst and myasthenia tempt middle and anterior compartment lesions. The posterior paravertebral compartment holds nerves, so neurogenic tumours lead its differential.\nTakeaway: Anterior 5Ts, middle nodes and cysts, posterior nerves.",
+   "e": "Correct: D. The posterior paravertebral compartment holds the sympathetic trunk and nerves. Its differential is neurogenic tumours, meningoceles and spine lesions.\nA: Bronchogenic cysts are middle compartment lesions. Right for: a middle mediastinal mass.\nB: Thymoma is an anterior compartment lesion. Right for: an anterior mass in an adult over 40.\nC: Teratoma is an anterior compartment lesion. Right for: an anterior mass in a child or young man.\nRed herring: The old pericardial cyst and myasthenia tempt middle and anterior compartment lesions. The posterior paravertebral compartment holds nerves, so neurogenic tumours lead its differential.\nTakeaway: Anterior 5Ts, middle nodes and cysts, posterior nerves.",
    "l": [
     "W12 6.1"
    ]
@@ -377,7 +377,7 @@
     "Cat-scratch disease"
    ],
    "a": 4,
-   "e": "Correct: E. A single tender, mobile axillary node draining a recent kitten scratch, with a normal CBC and film, fits cat-scratch disease, a listed cause of axillary nodes.\nA: She takes no new drugs.\nB: Hodgkin lymphoma gives painless nodes that spread in order.\nC: Breast cancer nodes are usually fixed and painless, and she has a clear infectious source.\nD: Mono causes sore throat, neck nodes and atypical lymphocytes.\nRed herring: Her mother's breast cancer, the new antiepileptic and the sore throat all point elsewhere. A single tender node draining a recent kitten scratch with a papule fits cat-scratch disease.\nTakeaway: Look at the area the node drains.",
+   "e": "Correct: E. A single tender, mobile axillary node draining a recent kitten scratch, with a normal CBC and film, fits cat-scratch disease, a listed cause of axillary nodes.\nA: She takes no new drugs that explain a single tender node. Right for: nodes after phenytoin, carbamazepine, sulfonamides or similar drugs.\nB: Hodgkin lymphoma gives painless nodes that spread in order. Right for: a young adult with painless neck or mediastinal nodes and B symptoms.\nC: Breast cancer nodes are usually fixed and painless, and she has a clear infectious source. Right for: a fixed axillary node with a breast mass.\nD: Mono causes sore throat, neck nodes and atypical lymphocytes. Right for: a young adult with tender neck nodes and a positive Monospot.\nRed herring: Her mother's breast cancer, the new antiepileptic and the sore throat all point elsewhere. A single tender node draining a recent kitten scratch with a papule fits cat-scratch disease.\nTakeaway: Look at the area the node drains.",
    "l": [
     "W12 2.1",
     "W12 2.2"
@@ -393,7 +393,7 @@
     "It is usually performed by a surgeon in the operating room"
    ],
    "a": 0,
-   "e": "Correct: A. Core biopsy works best with 16 to 18 gauge needles and a flow cytometry study.\nB: Always representative with no false negatives describes excisional biopsy.\nC: A limited core sample may be insufficient for cytogenetics and molecular studies.\nD: Core biopsy is mostly performed by radiologists.\nRed herring: \"Always representative, no false negatives\" sounds reassuring, but that describes excisional biopsy. Core biopsy works best with 16 to 18 gauge needles plus flow cytometry.\nTakeaway: Core biopsy is the middle option between FNA and excision.",
+   "e": "Correct: A. Core biopsy works best with 16 to 18 gauge needles and a flow cytometry study.\nB: Always representative with no false negatives describes excisional biopsy. Right for: excisional biopsy.\nC: A small core may be too little for cytogenetics and molecular work. Right for: excisional biopsy, which gives ample tissue.\nD: Core biopsy is mostly done by radiologists. Right for: excisional biopsy, done by a surgeon in the OR.\nRed herring: \"Always representative, no false negatives\" sounds reassuring, but that describes excisional biopsy. Core biopsy works best with 16 to 18 gauge needles plus flow cytometry.\nTakeaway: Core biopsy is the middle option between FNA and excision.",
    "l": [
     "W12 4.5"
    ]
@@ -408,7 +408,7 @@
     "All of the above"
    ],
    "a": 1,
-   "e": "Correct: B. Bone pain, infections and hypercalcemia are explained as listed in the notes.\nA: This leaves out infections, which come from neutropenia and weak immunity.\nC: Fatigue has several causes, so iv) is wrong.\nD: Statement iv) is wrong. Fatigue comes from anemia, psychological factors, drugs and infections.\nRed herring: High calcium does cause fatigue, which makes iv) tempting. The word \"only\" makes it wrong.\nTakeaway: CRAB features each have a mechanism you should be able to explain.",
+   "e": "Correct: B. Bone pain, infections and hypercalcemia are explained as listed in the notes.\nA: This leaves out infections, which come from neutropenia and weak immunity. Right for: no case.\nC: Fatigue has several causes, so iv) is wrong. Right for: no case.\nD: Statement iv) is wrong. Fatigue comes from anemia, psychological factors, drugs and infections. Right for: no case.\nRed herring: High calcium does cause fatigue, which makes iv) tempting. The word \"only\" makes it wrong.\nTakeaway: CRAB features each have a mechanism you should be able to explain.",
    "l": [
     "W12 8.3"
    ]
@@ -424,7 +424,7 @@
     "POEMS syndrome"
    ],
    "a": 4,
-   "e": "Correct: E. Polyneuropathy, organomegaly, endocrinopathy, an M protein and skin changes spell POEMS syndrome.\nA: Smoldering myeloma has no organ involvement.\nB: AL amyloidosis deposits in organs such as the heart and kidneys, without this endocrine and skin pattern.\nC: Myeloma needs CRAB organ damage, and his calcium, creatinine and Hb are normal.\nD: MGUS has no organ involvement.\nRed herring: Diabetes explains neuropathy, alcohol explains a large liver, and the holiday explains dark skin. Together with an M protein and low testosterone they spell POEMS.\nTakeaway: POEMS may be primary or secondary to myeloma.",
+   "e": "Correct: E. Polyneuropathy, organomegaly, endocrinopathy, an M protein and skin changes spell POEMS syndrome.\nA: Smoldering myeloma has no organ involvement. Right for: 10% or more marrow plasma cells with no CRAB features.\nB: AL amyloidosis deposits in the heart and kidneys, without this endocrine and skin pattern. Right for: an M-protein with heart or kidney infiltration.\nC: Myeloma needs CRAB organ damage, and his calcium, creatinine and Hb are normal. Right for: an M-protein with hypercalcemia, renal failure, anemia or lytic lesions.\nD: MGUS has no organ involvement. Right for: a small M-protein with under 10% marrow plasma cells and no symptoms.\nRed herring: Diabetes explains neuropathy, alcohol explains a large liver, and the holiday explains dark skin. Together with an M protein and low testosterone they spell POEMS.\nTakeaway: POEMS may be primary or secondary to myeloma.",
    "l": [
     "W12 8.1"
    ]
@@ -439,7 +439,7 @@
     "All of the above"
    ],
    "a": 2,
-   "e": "Correct: C. Follicular is t(14;18), MALT is t(11;18) and mantle cell is t(11;14). These three pairs are correct.\nA: t(2;5) is anaplastic large cell lymphoma, not Burkitt.\nB: This leaves out the correct MALT pairing.\nD: Statement iii) is wrong. Burkitt is t(8;14).\nRed herring: Burkitt is the famous translocation lymphoma, which tempts iii). Burkitt is t(8;14). t(2;5) with ALK belongs to anaplastic large cell lymphoma.\nTakeaway: Know all five translocations in the notes table.",
+   "e": "Correct: C. Follicular is t(14;18), MALT is t(11;18) and mantle cell is t(11;14). These three pairs are correct.\nA: t(2;5) is anaplastic large cell lymphoma, not Burkitt. Right for: no case.\nB: This leaves out the correct MALT pairing. Right for: no case.\nD: Statement iii) is wrong. Burkitt is t(8;14). Right for: no case.\nRed herring: Burkitt is the famous translocation lymphoma, which tempts iii). Burkitt is t(8;14). t(2;5) with ALK belongs to anaplastic large cell lymphoma.\nTakeaway: Know all five translocations in the notes table.",
    "l": [
     "W12 4.6"
    ]
@@ -454,7 +454,7 @@
     "Reoxygenation"
    ],
    "a": 3,
-   "e": "Correct: D. Reoxygenation of hypoxic cells makes them more sensitive to radiation.\nA: Repopulation is regrowth of cells between fractions.\nB: Redistribution moves cells into radiosensitive phases of the cell cycle.\nC: Repair is the fixing of sublethal damage between fractions.\nRed herring: All four Rs happen between fractions, which makes them easy to swap. Regaining oxygen is reoxygenation.\nTakeaway: Repair, repopulation, redistribution, reoxygenation.",
+   "e": "Correct: D. Reoxygenation of hypoxic cells makes them more sensitive to radiation.\nA: Repopulation is regrowth of cells between fractions. Right for: cells regrowing between fractions.\nB: Redistribution moves cells into sensitive phases of the cycle. Right for: cells moving into radiosensitive phases.\nC: Repair is the fixing of sublethal damage between fractions. Right for: normal cells fixing DNA damage.\nRed herring: All four Rs happen between fractions, which makes them easy to swap. Regaining oxygen is reoxygenation.\nTakeaway: Repair, repopulation, redistribution, reoxygenation.",
    "l": [
     "W12 12.1"
    ]
@@ -469,7 +469,7 @@
     "A planned outpatient vertebroplasty"
    ],
    "a": 0,
-   "e": "Correct: A. New leg weakness and urinary symptoms with back pain suggest cord compression. It is a medical emergency treated with urgent surgery and or radiation.\nB: Hydration and bisphosphonates treat hypercalcemia.\nC: Hemodialysis is for renal dysfunction.\nD: Vertebroplasty is for bone pain and fractures, not cord compression.\nRed herring: His high calcium and rising creatinine need treatment too, and the old fracture tempts a planned vertebroplasty. New leg weakness and urinary symptoms mean cord compression, an emergency.\nTakeaway: Myeloma emergencies: cord compression, renal dysfunction, plasma cell leukemia.",
+   "e": "Correct: A. New leg weakness and urinary symptoms with back pain suggest cord compression. It is a medical emergency treated with urgent surgery and or radiation.\nB: Hydration and bisphosphonates treat hypercalcemia, which is not the emergency here. Right for: myeloma hypercalcemia.\nC: Hemodialysis is for renal dysfunction. Right for: myeloma kidney failure that does not respond to treatment.\nD: Vertebroplasty is for bone pain and fractures, not cord compression. Right for: a painful stable vertebral fracture.\nRed herring: His high calcium and rising creatinine need treatment too, and the old fracture tempts a planned vertebroplasty. New leg weakness and urinary symptoms mean cord compression, an emergency.\nTakeaway: Myeloma emergencies: cord compression, renal dysfunction, plasma cell leukemia.",
    "l": [
     "W12 8.6"
    ]
@@ -484,7 +484,7 @@
     "Nodular lymphocyte predominant Hodgkin lymphoma"
    ],
    "a": 2,
-   "e": "Correct: C. A monoclonal pattern on flow cytometry is a feature of non-Hodgkin lymphoma.\nA: A reactive node gives a polyclonal population.\nB: Hodgkin lymphoma shows no monoclonal pattern on flow cytometry.\nD: This subtype shows no light chain restriction.\nRed herring: The viral illness tempts reactive nodes, and the inflammatory background tempts Hodgkin. A monoclonal B-cell population on flow supports non-Hodgkin lymphoma.\nTakeaway: Monoclonal means one clone. Polyclonal means a reactive mix.",
+   "e": "Correct: C. A monoclonal pattern on flow cytometry is a feature of non-Hodgkin lymphoma.\nA: A reactive node gives a polyclonal population. Right for: polyclonal lymphocytes after an infection.\nB: Hodgkin lymphoma shows no monoclonal pattern on flow cytometry. Right for: RS cells in an inflammatory background with normal or polyclonal flow.\nD: This subtype shows no light chain restriction. Right for: CD20 positive popcorn cells in early-stage nodes.\nRed herring: The viral illness tempts reactive nodes, and the inflammatory background tempts Hodgkin. A monoclonal B-cell population on flow supports non-Hodgkin lymphoma.\nTakeaway: Monoclonal means one clone. Polyclonal means a reactive mix.",
    "l": [
     "W12 4.1"
    ]
@@ -500,7 +500,7 @@
     "Non-seminomatous germ cell tumour"
    ],
    "a": 3,
-   "e": "Correct: D. An adult over 40 with a slowly growing anterior mass and myasthenia gravis, a paraneoplastic syndrome, has a thymoma. It is resected without a biopsy first.\nA: Neurogenic tumours sit in the posterior mediastinum.\nB: Lymphoblastic lymphoma comes on over days.\nC: Hodgkin lymphoma affects younger adults and brings nodes and B symptoms.\nE: Germ cell tumours present quickly in young men.\nRed herring: The past migraine tempts a neurological cause, and her nephew tempts Hodgkin lymphoma. Fatigable weakness with a slow-growing anterior mass and no nodes points to thymoma with myasthenia gravis.\nTakeaway: Mediastinal masses: rapid onset suggests lymphoma or germ cell tumour, slow onset suggests thymoma or teratoma.",
+   "e": "Correct: D. An adult over 40 with a slowly growing anterior mass and myasthenia gravis, a paraneoplastic syndrome, has a thymoma. It is resected without a biopsy first.\nA: Neurogenic tumours sit in the posterior mediastinum. Right for: a paravertebral mass.\nB: Lymphoblastic lymphoma comes on over days. Right for: an anterior mass that grows over days.\nC: Hodgkin lymphoma affects younger adults and brings nodes and B symptoms. Right for: a young adult with a mediastinal mass and RS cells.\nE: Germ cell tumours present quickly in young men. Right for: a young man with a fast-growing mass and high AFP or beta-HCG.\nRed herring: The past migraine tempts a neurological cause, and her nephew tempts Hodgkin lymphoma. Fatigable weakness with a slow-growing anterior mass and no nodes points to thymoma with myasthenia gravis.\nTakeaway: Mediastinal masses: rapid onset suggests lymphoma or germ cell tumour, slow onset suggests thymoma or teratoma.",
    "l": [
     "W12 6.2",
     "W12 6.5"
@@ -516,7 +516,7 @@
     "Not widened, since every film uses a 10 cm cutoff"
    ],
    "a": 0,
-   "e": "Correct: A. A widened mediastinum is over 6 cm on an upright PA film or over 8 cm on a supine AP film. At 7 cm on a supine AP film, it is not widened.\nB: The 6 cm cutoff applies to upright PA films.\nC: This swaps the PA and AP cutoffs.\nD: No 10 cm cutoff is used.\nRed herring: The 6 cm cutoff is for upright PA films. A supine AP film magnifies the mediastinum, so the cutoff is 8 cm. At 7 cm, it is not widened.\nTakeaway: 6 cm upright PA, 8 cm supine AP.",
+   "e": "Correct: A. A widened mediastinum is over 6 cm on an upright PA film or over 8 cm on a supine AP film. At 7 cm on a supine AP film, it is not widened.\nB: The 6 cm cutoff applies to upright PA films. Right for: a 7 cm mediastinum on an upright PA film.\nC: This swaps the PA and AP cutoffs. Right for: no case.\nD: No 10 cm cutoff is used. Right for: no case.\nRed herring: The 6 cm cutoff is for upright PA films. A supine AP film magnifies the mediastinum, so the cutoff is 8 cm. At 7 cm, it is not widened.\nTakeaway: 6 cm upright PA, 8 cm supine AP.",
    "l": [
     "W12 6.3"
    ]
@@ -531,7 +531,7 @@
     "Oral cavity, teeth and the upper airway"
    ],
    "a": 1,
-   "e": "Correct: B. A node above the clavicle is supraclavicular. It drains the GI tract, GU tract and lungs, so abdominal and thoracic cancers are on the differential.\nA: Breast, upper limb and chest wall drain to the axillary nodes.\nC: Scalp and skin drain to the preauricular and posterior cervical nodes.\nD: The oral cavity drains to the submandibular nodes.\nRed herring: The sore tooth and scalp cyst point to regions drained by other node groups. Supraclavicular nodes drain the GI tract, GU tract and lungs.\nTakeaway: Supraclavicular nodes are a red flag for malignancy.",
+   "e": "Correct: B. A node above the clavicle is supraclavicular. It drains the GI tract, GU tract and lungs, so abdominal and thoracic cancers are on the differential.\nA: Breast, upper limb and chest wall drain to the axillary nodes. Right for: axillary nodes.\nC: Scalp and skin drain to the preauricular and posterior cervical nodes. Right for: preauricular nodes.\nD: The oral cavity drains to the submandibular nodes. Right for: submandibular nodes.\nRed herring: The sore tooth and scalp cyst point to regions drained by other node groups. Supraclavicular nodes drain the GI tract, GU tract and lungs.\nTakeaway: Supraclavicular nodes are a red flag for malignancy.",
    "l": [
     "W12 2.2"
    ]
@@ -546,7 +546,7 @@
     "Splitting the dose waits until cells leave the sensitive G2-M phase"
    ],
    "a": 2,
-   "e": "Correct: C. Fractionation takes advantage of the different repair abilities of normal and malignant tissue. Cancer cells do not repair as well as normal cells.\nA: This reverses the repair difference.\nB: Fast-growing tumours are more radiosensitive and respond more quickly.\nD: Cells are most susceptible in G2-M, not least.\nRed herring: His friend has it backwards. Normal cells repair damage between fractions better than cancer cells do.\nTakeaway: Fractionation exploits the four Rs.",
+   "e": "Correct: C. Fractionation takes advantage of the different repair abilities of normal and malignant tissue. Cancer cells do not repair as well as normal cells.\nA: This reverses the repair difference. Right for: no case.\nB: Fast-growing tumours are more radiosensitive and respond faster. Right for: no case.\nD: Cells are most susceptible in G2-M, not least. Right for: no case.\nRed herring: His friend has it backwards. Normal cells repair damage between fractions better than cancer cells do.\nTakeaway: Fractionation exploits the four Rs.",
    "l": [
     "W12 12.1"
    ]
@@ -561,7 +561,7 @@
     "CD20 and CD45"
    ],
    "a": 0,
-   "e": "Correct: A. Clusters of differentiation identify cell types. T cells carry CD3, CD5 and CD7.\nB: CD15 and CD30 mark the Reed-Sternberg cells of classical Hodgkin lymphoma.\nC: CD19, CD20 and CD79a mark B cells.\nD: CD20 and CD45 are positive in nodular lymphocyte predominant Hodgkin lymphoma.\nRed herring: CD15 and CD30 identify Hodgkin cells, and CD19, CD20 and CD79a identify B cells. T cells carry CD3, CD5 and CD7.\nTakeaway: B cells CD19, CD20, CD79a. T cells CD3, CD5, CD7.",
+   "e": "Correct: A. Clusters of differentiation identify cell types. T cells carry CD3, CD5 and CD7.\nB: CD15 and CD30 mark the Reed-Sternberg cells. Right for: classical Hodgkin lymphoma.\nC: CD19, CD20 and CD79a mark B cells. Right for: a B cell lymphoma.\nD: CD20 and CD45 are positive in a different lymphoma. Right for: nodular lymphocyte predominant Hodgkin lymphoma.\nRed herring: CD15 and CD30 identify Hodgkin cells, and CD19, CD20 and CD79a identify B cells. T cells carry CD3, CD5 and CD7.\nTakeaway: B cells CD19, CD20, CD79a. T cells CD3, CD5, CD7.",
    "l": [
     "W12 1.5"
    ]
@@ -576,7 +576,7 @@
     "All of the above"
    ],
    "a": 1,
-   "e": "Correct: B. Hoarseness, Horner syndrome and hypotension from tamponade physiology are all listed effects of a mediastinal mass.\nA: This leaves out Horner syndrome.\nC: Horner syndrome gives miosis and ptosis, not mydriasis and eyelid retraction.\nD: Statement iv) reverses the Horner findings.\nRed herring: Statement iv) mentions the sympathetic chain, which sounds right, but it describes the opposite of Horner syndrome.\nTakeaway: Horner syndrome is not specific to a mediastinal mass. A Pancoast tumour can cause it.",
+   "e": "Correct: B. Hoarseness, Horner syndrome and hypotension from tamponade physiology are all listed effects of a mediastinal mass.\nA: This leaves out Horner syndrome. Right for: no case.\nC: Horner syndrome gives miosis and ptosis, not mydriasis and eyelid retraction. Right for: no case.\nD: Statement iv) reverses the Horner findings. Right for: no case.\nRed herring: Statement iv) mentions the sympathetic chain, which sounds right, but it describes the opposite of Horner syndrome.\nTakeaway: Horner syndrome is not specific to a mediastinal mass. A Pancoast tumour can cause it.",
    "l": [
     "W12 6.4"
    ]
@@ -609,7 +609,7 @@
     "All of the above"
    ],
    "a": 1,
-   "e": "Correct: B. Smear for rouleaux, protein electrophoresis of blood and urine, and the serum free light chain assay are all listed myeloma investigations.\nA: This leaves out the smear, which shows rouleaux.\nC: t(9;22) is not a myeloma FISH target. FISH looks for t(4;14), t(14;16) and del(17p).\nD: Statement iv) is wrong for myeloma.\nRed herring: FISH is used in myeloma, which makes iv) tempting, but t(9;22) is the CML translocation.\nTakeaway: Myeloma FISH: t(4;14), t(14;16), del(17p).",
+   "e": "Correct: B. Smear for rouleaux, protein electrophoresis of blood and urine, and the serum free light chain assay are all listed myeloma investigations.\nA: This leaves out the smear, which shows rouleaux. Right for: no case.\nC: t(9;22) is not a myeloma FISH target. FISH looks for t(4;14), t(14;16) and del(17p). Right for: no case.\nD: Statement iv) is wrong for myeloma. Right for: no case.\nRed herring: FISH is used in myeloma, which makes iv) tempting, but t(9;22) is the CML translocation.\nTakeaway: Myeloma FISH: t(4;14), t(14;16), del(17p).",
    "l": [
     "W12 8.4"
    ]
@@ -625,7 +625,7 @@
     "Diffuse large B-cell lymphoma"
    ],
    "a": 4,
-   "e": "Correct: E. A painless, rapidly enlarging mass with B symptoms, advanced disease, and large monoclonal B cells that erase the node structure fit DLBCL, the most common NHL.\nA: Burkitt shows a starry-sky pattern and is mostly seen in children.\nB: Follicular lymphoma is indolent, with a follicular pattern.\nC: SLL is indolent, with small cells and smudge cells.\nD: Hodgkin lymphoma shows Reed-Sternberg cells and is not monoclonal on flow.\nRed herring: Her sister's follicular lymphoma tempts the same diagnosis, but follicular lymphoma is slow. HRT explains some sweats, and the abscess tempts reactive nodes. Rapid growth with large cells that erase the node structure means DLBCL.\nTakeaway: DLBCL: CHOP-R, 3 cycles for stage I to II and 6 for stage III to IV.",
+   "e": "Correct: E. A painless, rapidly enlarging mass with B symptoms, advanced disease, and large monoclonal B cells that erase the node structure fit DLBCL, the most common NHL.\nA: Burkitt shows a starry-sky pattern and is mostly seen in children. Right for: a child with a fast-growing abdominal mass and t(8;14).\nB: Follicular lymphoma is indolent, with a follicular pattern. Right for: waxing and waning nodes with t(14;18).\nC: SLL is indolent, with small cells and smudge cells. Right for: an older adult with nodes and lymphocytosis.\nD: Hodgkin lymphoma shows RS cells and is not monoclonal on flow. Right for: a young adult with RS cells and contiguous spread.\nRed herring: Her sister's follicular lymphoma tempts the same diagnosis, but follicular lymphoma is slow. HRT explains some sweats, and the abscess tempts reactive nodes. Rapid growth with large cells that erase the node structure means DLBCL.\nTakeaway: DLBCL: CHOP-R, 3 cycles for stage I to II and 6 for stage III to IV.",
    "l": [
     "W12 4.2",
     "W12 5.5"
