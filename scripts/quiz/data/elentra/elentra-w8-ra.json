@@ -20,7 +20,33 @@
    "a": 2,
    "e": "Correct: C. The correct answer is C – there would be more drug absorbed as most of the drug dose enters circulation through the vascular beds in the oral cavity without seeing the liver first. The fraction of the dose that is swallowed will be subjected to first pass metabolism.\nA: Sublingual absorption skips the liver, so more drug, not less, reaches the blood. Right for: oral dosing of a drug with high first-pass metabolism.\nB: Skipping first-pass metabolism changes the amount absorbed. Right for: a drug with no first-pass metabolism.\nD: The oral mucosa absorbs the drug well. Right for: no case.\nE: The effect is predictable. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Sublingual drug enters the blood through the mouth's vessels and skips the liver.",
+      "Only the swallowed part faces first-pass metabolism, so more drug gets in."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Routes and when they fit",
+      "t": [
+       "|Route|Strength",
+       "|Oral|Convenient, cheap, safe. First-pass effect, slower",
+       "|IV|Fast, complete bioavailability. Needs a professional, infection risk",
+       "|IM or subcutaneous|Depot and poorly soluble drugs. Painful, invasive",
+       "|Sublingual|Straight to the heart, as for angina",
+       "|Transdermal|Prolonged release",
+       "|Rectal|Unconscious or vomiting. Part bypasses the liver",
+       "|Pulmonary|Local action, low systemic exposure"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Pharmacogenetics",
@@ -35,7 +61,44 @@
    "a": 3,
    "e": "Correct: D. The correct answer is D – More effective pain relief but with the risk of serious side effects including respiratory depression and potentially death. A single dose may not produce any appreciable effects but over time the increased metabolism will result in more morphine and the risk of morphine side effects.\nA: More morphine is made over several days. Right for: a single dose, which may show no clear effect.\nB: Ultrarapid metabolism makes more morphine, so pain relief improves. Right for: no case.\nC: Less relief and fewer side effects fit a poor metabolizer. Right for: a CYP2D6 poor metabolizer.\nE: More morphine brings more side effects, not fewer. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Ultrarapid metabolizers turn more codeine into morphine.",
+      "Pain relief is stronger, but so is the risk of serious side effects."
+     ]
+    },
+    "flow": {
+     "h": "Codeine needs CYP2D6",
+     "s": [
+      "Codeine is a prodrug with little activity",
+      "CYP2D6 demethylates it to morphine",
+      "Poor metabolizer or CYP2D6 inhibitor :: little morphine, little pain relief",
+      "Ultrarapid metabolizer :: extra morphine, more relief and serious toxicity"
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "CYP2D6 phenotypes",
+      "t": [
+       "CYP2D6 activity shows poor, intermediate, normal and ultrarapid metabolizers.",
+       "Paroxetine and fluoxetine inhibit CYP2D6, which mimics a poor metabolizer.",
+       "Morphine needs no activation, so CYP2D6 does not change it."
+      ]
+     },
+     {
+      "h": "Ultrarapid codeine risk",
+      "t": [
+       "Too much morphine causes sedation and respiratory depression, which can be fatal."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Pharmacokinetics",
@@ -49,7 +112,25 @@
    "a": 0,
    "e": "Correct: A. Half-life (t1/2) is the time for the blood concentration of a drug to decline by one-half. A dose is usually removed after 3 to 5 half-lives (Nicole's Notes, Clinical Pharmacology).\nB: A loading dose is a larger first dose. Right for: reaching therapeutic levels faster.\nC: The therapeutic window is a range of concentrations. Right for: levels above the minimum effective but below toxic.\nD: Steady state is a concentration, not a time or a dose. Right for: input rate equal to elimination rate.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Half-life is the time for blood level to fall by half."
+     ]
+    },
+    "more": [
+     {
+      "h": "Half-life and steady state",
+      "t": [
+       "Half-life is the time for blood level to fall by half. A dose is mostly gone after 3 to 5 half-lives.",
+       "Larger volume of distribution means longer half-life. Higher clearance means shorter.",
+       "Steady state is reached when input equals elimination, after 3 to 5 half-lives.",
+       "A loading dose reaches therapeutic levels faster than maintenance dosing alone."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Pharmacokinetics",
@@ -63,7 +144,25 @@
    "a": 3,
    "e": "Correct: D. Steady-state concentration is reached when the rate of drug input equals the rate of elimination.\nA: Half-life is the time for blood levels to fall by half. Right for: how long a drug takes to clear, about 3 to 5 half-lives.\nB: A loading dose is a larger first dose. Right for: reaching therapeutic levels faster.\nC: The therapeutic window is a range of concentrations. Right for: levels above the minimum effective but below toxic.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Steady state is the level where drug input equals elimination."
+     ]
+    },
+    "more": [
+     {
+      "h": "Half-life and steady state",
+      "t": [
+       "Half-life is the time for blood level to fall by half. A dose is mostly gone after 3 to 5 half-lives.",
+       "Larger volume of distribution means longer half-life. Higher clearance means shorter.",
+       "Steady state is reached when input equals elimination, after 3 to 5 half-lives.",
+       "A loading dose reaches therapeutic levels faster than maintenance dosing alone."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Pharmacokinetics",
@@ -77,7 +176,25 @@
    "a": 2,
    "e": "Correct: C. The therapeutic window is the range between the minimum effective concentration and the toxic concentration.\nA: Half-life is the time for blood levels to fall by half. Right for: how long a drug takes to clear, about 3 to 5 half-lives.\nB: A loading dose is a larger first dose. Right for: reaching therapeutic levels faster.\nD: Steady state is a concentration, not a time or a dose. Right for: input rate equal to elimination rate.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The therapeutic window lies between the minimum effective and toxic levels."
+     ]
+    },
+    "more": [
+     {
+      "h": "Therapeutic window",
+      "t": [
+       "- The range between the minimum effective and minimum toxic dose",
+       "- Wide window: start at the ED50",
+       "- Narrow window: titrate and monitor",
+       "- Warfarin has a narrow window and 16-fold variation in dose"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Pharmacokinetics",
@@ -91,7 +208,25 @@
    "a": 1,
    "e": "Correct: B. A loading dose is larger than the maintenance dose and reaches therapeutic concentrations more rapidly (Nicole's Notes, Clinical Pharmacology).\nA: Half-life is the time for blood levels to fall by half. Right for: how long a drug takes to clear, about 3 to 5 half-lives.\nC: The therapeutic window is a range of concentrations. Right for: levels above the minimum effective but below toxic.\nD: Steady state is a concentration, not a time or a dose. Right for: input rate equal to elimination rate.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "A loading dose reaches therapeutic levels faster than maintenance dosing alone."
+     ]
+    },
+    "more": [
+     {
+      "h": "Half-life and steady state",
+      "t": [
+       "Half-life is the time for blood level to fall by half. A dose is mostly gone after 3 to 5 half-lives.",
+       "Larger volume of distribution means longer half-life. Higher clearance means shorter.",
+       "Steady state is reached when input equals elimination, after 3 to 5 half-lives.",
+       "A loading dose reaches therapeutic levels faster than maintenance dosing alone."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Agonists and antagonists",
@@ -109,7 +244,40 @@
    "l": [],
    "img": [
     "../elentra/elentra-w8-ra-q7-11.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Naloxone shifts the morphine curve right, and morphine still reaches Emax.",
+      "Lower potency with the same efficacy means a competitive antagonist."
+     ]
+    },
+    "flow": {
+     "h": "Reading a shifted dose-response curve",
+     "s": [
+      "Does the curve's top fall? :: efficacy (Emax) lost, non-competitive",
+      "Does the curve slide right with the same top? :: potency lost, competitive",
+      "More agonist overcomes a competitive block :: not a non-competitive one"
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Agonists and antagonists",
+      "t": [
+       "|Drug|What it does",
+       "|Full agonist|Complete activation",
+       "|Partial agonist|Less than full effect. Acts as an agonist alone, as an antagonist beside a full agonist",
+       "|Inverse agonist|Lowers the number of active receptors",
+       "|Competitive antagonist|Lowers potency (EC50 shifts right), Emax unchanged",
+       "|Non-competitive antagonist|Lowers efficacy (Emax falls), EC50 unchanged",
+       "|Positive allosteric modulator|Helps the agonist bind"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Variable drug response",
@@ -127,7 +295,27 @@
    "l": [],
    "img": [
     "../elentra/elentra-w8-ra-q8-12.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Patient B responds at lower warfarin doses, so Patient B is more sensitive.",
+      "Genetic variants change warfarin sensitivity."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Why warfarin doses vary",
+      "t": [
+       "Warfarin dose varies 16-fold and its therapeutic window is narrow.",
+       "Variants in VKORC1 and CYP2C9 explain much of the spread."
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {}
