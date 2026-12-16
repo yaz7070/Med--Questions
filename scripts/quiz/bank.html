@@ -278,6 +278,7 @@ h2.ph{font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:-
 .obj{font-size:13.5px;color:var(--faint);line-height:1.5}
 .obj b{color:var(--muted)}
 .xby{font-size:13px;color:var(--faint)}
+/*__XP_CSS__*/
 .fbtools{display:flex;justify-content:flex-end}
 .offrow{display:flex}
 .offbtn{font-size:13.5px;color:var(--faint);background:none;border:0;padding:2px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
@@ -1410,6 +1411,7 @@ function fmtLine(t){
   return `<p>${esc(t)}</p>`;
 }
 function coreFirst(e){ const ls=String(e||"").split("\n"), c=x=>/^Core concept:/i.test(x); return ls.filter(c).concat(ls.filter(x=>!c(x))); }
+/*__XP_JS__*/
 function renderSes(){
   if(ses.results) return renderResults();
   const q = sq(), a = picked(q.id), done = isDone(q.id), tm = testing(), st = ses.strikes[q.id]||[], N = ses.ids.length, last = ses.cur===N-1;
@@ -1424,6 +1426,8 @@ function renderSes(){
     const sb = done ? `<span class="strike gone" aria-hidden="true"></span>` : `<button class="strike" data-s="${i}" aria-pressed="${struck}" aria-label="${struck?"Restore":"Strike out"} option ${L[i]}" title="${struck?"Restore":"Strike out"} option">${struck?"↺":"✕"}</button>`;
     return `<div class="optrow ${struck?"struck":""}"><button class="opt ${c}" data-i="${i}" ${done?"disabled":""}><span class="k">${L[i]}</span><span>${esc(o)}</span></button>${sb}</div>`;
   }).join("");
+  /* Load the set's deeper explanations while you read the question, and redraw if they arrive after you answer. */
+  if(q.xp && !XP[q.set.slug]) xpLoad(q.set.slug, ()=>{ if(view==="ses" && ses && !ses.results && sq()===q && isDone(q.id)) renderSes(); });
   let fb = "";
   if(done){
     const ok=right(q,a);
@@ -1432,7 +1436,11 @@ function renderSes(){
     const topic = q.c && !/^Week \d+$/.test(q.c) ? q.c : "";
     const study = `<div class="study"><span class="sl">Study this</span><span><b>Week ${q.w}</b>: ${esc(D.weeks[q.w]||"")}</span>${q.m&&q.m.length?`<span><b>Module</b>: ${q.m.map(([w,m])=>esc(m)+(w!==q.w?` (Week ${w})`:"")).join("; ")}</span>`:topic?`<span><b>Topic</b>: ${esc(topic)}</span>`:""}</div>`;
     const xby = (q.src==="elentra" ? (q.x==="nexus" ? `<p class="xby">Explanation written by Nexus</p>` : /^[A-K]:/m.test(q.e||"") ? `<p class="xby">Rationale from Elentra. Notes on the other options written by Nexus.</p>` : "") : "") + (q.sa ? `<p class="xby">Short answer in Elentra. Options built from Elentra's key.</p>` : "");
-    fb = `<div class="fb" role="status"><div class="verdict ${ok?"ok":"bad"}">${ok?"Correct.":(multi(q)?partial(q,a)+" ":"Incorrect. ")+"The answer is "+keyOf(q).map(i=>L[i]).join(", ")+"."}</div>${coreFirst(q.e).map(fmtLine).join("")}${imgs(q.eimg)}${study}${objs}${xby}${ses.mode==="test"?"":`<div class="fbtools"><button class="btn ghost" id="redo">Reset and redo this question</button></div>`}</div>`;
+    /* A deeper explanation replaces the classic lines once its set's file has loaded. Until then the classic lines show. */
+    const xx = q.xp ? xpOf(q.set.slug, q.n) : null;
+    const xout = xx && [xx.how, xx.flow].concat(xx.more||[]).some(p=>p && p.out);
+    const xpb = xx ? xpHtml(q.id, q.e, xx, Array.isArray(a) ? a : a===null||a===undefined ? [] : [a], keyOf(q)) + `<p class="xby">How it works${xx.more&&xx.more.length?" and Good to know":""} written by Nexus from Nicole's Notes.${xout?" Parts tagged Beyond course notes come from outside the notes.":""}</p>` : "";
+    fb = `<div class="fb" role="status"><div class="verdict ${ok?"ok":"bad"}">${ok?"Correct.":(multi(q)?partial(q,a)+" ":"Incorrect. ")+"The answer is "+keyOf(q).map(i=>L[i]).join(", ")+"."}</div>${xpb||coreFirst(q.e).map(fmtLine).join("")}${imgs(q.eimg)}${study}${objs}${xby}${ses.mode==="test"?"":`<div class="fbtools"><button class="btn ghost" id="redo">Reset and redo this question</button></div>`}</div>`;
   }
   else if(tm && a!==null) fb = `<div class="pending">Answer saved. You can change it until you submit the test.</div>`;
   const srcTag = q.src==="elentra" ? `<span class="tag src el">${esc(q.set.label)}</span>` : q.src==="test" ? "" : `<span class="tag src">Nexus</span>`;
@@ -1451,6 +1459,7 @@ function renderSes(){
     ${keys}</div></div>
   </article>`;
   justAns=null;
+  xpWire($("#app"));
   wireHead();
   document.querySelectorAll(".opt").forEach(b=>{
     b.onclick=()=>choose(+b.dataset.i);

@@ -98,6 +98,8 @@ details[open] .s{display:block;-webkit-line-clamp:unset;color:var(--ink);white-s
 .ex .take{border-left:3px solid var(--accent);padding-left:10px}
 .obj{font-size:13.5px;color:var(--faint)}
 .obj b{color:var(--muted)}
+.ex .xby{font-size:13px;color:var(--faint)}
+/*__XP_CSS__*/
 
 /* Empty */
 .empty{background:var(--paper);border:1px dashed var(--line);border-radius:8px;padding:22px;display:flex;flex-direction:column;gap:8px;color:var(--muted)}
@@ -283,9 +285,20 @@ function fmtLine(t){
 function optsHtml(c, reveal){
   return `<ol class="olist">${c.o.map((o,i)=>`<li class="${reveal && keyOf(c).includes(i) ? "right" : ""}"><span class="k">${L[i]}</span><span>${esc(o)}</span></li>`).join("")}</ol>`;
 }
-function backHtml(c){
+/*__XP_JS__*/
+/* Sets that have deeper explanations (xp/index.json). A card's set file loads once, then the page redraws. */
+let XP_SETS = null;
+function xpPrep(){
+  if(XP_SETS===null){ XP_SETS = []; fetch("xp/index.json",{cache:"no-cache"}).then(r=>r.ok?r.json():[]).then(d=>{ XP_SETS = Array.isArray(d)?d:[]; xpPrep(); }).catch(()=>{}); return; }
+  new Set(cards.map(c=>c.slug)).forEach(sl=>{ if(XP_SETS.includes(sl) && !XP[sl] && !xpAsk[sl]) xpLoad(sl, ()=>render()); });
+}
+function backHtml(c, pick){
   const objs=(c.l||[]).map((id,k)=>`<div class="obj"><b>Objective ${esc(id)}</b> ${esc((c.obj||[])[k]||"")}</div>`).join("");
-  return `<div class="ex">${String(c.e||"").split("\n").map(fmtLine).join("")}${imgs(c.eimg)}${objs}</div>`;
+  const x = xpOf(c.slug, c.n), pk = Array.isArray(pick) ? pick : pick===null||pick===undefined ? [] : [pick];
+  const xout = x && [x.how, x.flow].concat(x.more||[]).some(p=>p && p.out);
+  const body = x ? xpHtml(c.id, c.e, x, pk, keyOf(c)) + `<p class="xby">How it works${x.more&&x.more.length?" and Good to know":""} written by Nexus from Nicole's Notes.${xout?" Parts tagged Beyond course notes come from outside the notes.":""}</p>`
+    : String(c.e||"").split("\n").map(fmtLine).join("");
+  return `<div class="ex">${body}${imgs(c.eimg)}${objs}</div>`;
 }
 
 /* ---------- header ---------- */
@@ -370,7 +383,7 @@ function renderReview(){
       return `<button class="ropt ${cls}" data-i="${i}" ${done?"disabled":""} ${isMulti(c)&&!done?`aria-pressed="${dr.includes(i)}"`:""}><span class="k">${L[i]}</span><span>${esc(o)}</span></button>`;
     }).join("")}</div>
     ${isMulti(c) && !done ? `<div><button class="btn" id="check" ${(review.draft[c.id]||[]).length?"":"disabled"}>Check answer</button></div>` : ""}
-    ${done ? `<p class="verdict ${isRight(c,pick)?"ok":"bad"}">${isRight(c,pick) ? "Correct." : (isMulti(c) ? partial(c,pick)+" " : "Not quite. ")+"The answer is "+keyOf(c).map(i=>L[i]).join(", ")+"."}</p>${backHtml(c)}` : ""}
+    ${done ? `<p class="verdict ${isRight(c,pick)?"ok":"bad"}">${isRight(c,pick) ? "Correct." : (isMulti(c) ? partial(c,pick)+" " : "Not quite. ")+"The answer is "+keyOf(c).map(i=>L[i]).join(", ")+"."}</p>${backHtml(c, pick)}` : ""}
     <div class="rowbtns">
       <button class="btn ghost" id="end">End</button>
       <span class="rowbtns">${done && !WRONG ? `<button class="linkbtn" id="rmc">Remove flag</button>` : ""}
@@ -500,7 +513,7 @@ function flagToggle(id){
   if(cs.some(x=>x.id===id)) cs=cs.filter(x=>x.id!==id); else { const c=cards.find(x=>x.id===id); if(c) cs.push(Object.assign({}, c, {last:undefined, at:new Date().toISOString()})); }
   try{ localStorage.setItem(KEY, JSON.stringify({v:1, cards:cs})); }catch(e){}
 }
-function render(){ renderTop(); review ? renderReview() : renderList(); renderOff(); }
+function render(){ renderTop(); review ? renderReview() : renderList(); renderOff(); xpWire(document.getElementById("main")); xpPrep(); }
 addEventListener("storage", e=>{
   if(WRONG){ if(e.key && e.key.startsWith("differential-") && !review){ load(); render(); } return; }
   if(e.key===KEY){ load(); if(!review) render(); else renderTop(); } if(e.key===OFF_KEY) renderOff(); });
