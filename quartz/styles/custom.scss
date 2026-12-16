@@ -66,10 +66,10 @@
   --f-flow: #a6d266;
 }
 
-[data-b="1"], body[data-slug^="fom/block-1"] { --bc: var(--b1); }
-[data-b="2"], body[data-slug^="fom/block-2"] { --bc: var(--b2); }
-[data-b="3"], body[data-slug^="fom/block-3"] { --bc: var(--b3); }
-[data-b="4"], body[data-slug^="fom/block-4"] { --bc: var(--b4); }
+[data-b="1"], body[data-slug^="fom/block-1"], body[data-slug^="pom/block-1"] { --bc: var(--b1); }
+[data-b="2"], body[data-slug^="fom/block-2"], body[data-slug^="pom/block-2"] { --bc: var(--b2); }
+[data-b="3"], body[data-slug^="fom/block-3"], body[data-slug^="pom/block-3"] { --bc: var(--b3); }
+[data-b="4"], body[data-slug^="fom/block-4"], body[data-slug^="pom/block-4"] { --bc: var(--b4); }
 
 // ---------- Page frame ----------
 
@@ -127,9 +127,18 @@ article {
   margin: 2rem 0 0.5rem;
 }
 body[data-slug="index"],
+body[data-slug="fom/index"],
+body[data-slug="pom/index"],
+body[data-slug^="fom/practice-tests/"],
+body[data-slug^="pom/practice-tests/"],
+body[data-slug^="fom/flowcharts/"],
+body[data-slug^="pom/flowcharts/"],
+body[data-slug^="fom/block-"],
+body[data-slug^="pom/block-"],
+body[data-slug^="fom/flagged/"],
+body[data-slug^="pom/flagged/"],
 body[data-slug^="practice-tests/"],
 body[data-slug^="flowcharts/"],
-body[data-slug^="fom/block-"],
 body[data-slug^="flagged/"] {
   & .article-title {
     display: none;
@@ -820,12 +829,14 @@ a.card.done .set-go {
 
 // ---------- Wrapper pages: one slim bar, then the embedded page ----------
 
-body[data-slug^="flagged/"],
-body[data-slug^="progress/"],
-body[data-slug^="question-bank/"],
+// The course tab pages (fom/practice-tests/index, fom/flowcharts/index) keep their footer.
+body[data-slug^="fom/flagged/"],
+body[data-slug^="pom/flagged/"],
+body[data-slug^="fom/progress/"],
+body[data-slug^="pom/progress/"],
 body[data-slug*="/question-bank/"],
-body[data-slug*="/practice-tests/"],
-body[data-slug*="/flowcharts/"],
+body[data-slug*="/practice-tests/"]:not([data-slug$="m/practice-tests/index"]),
+body[data-slug*="/flowcharts/"]:not([data-slug$="m/flowcharts/index"]),
 body[data-slug*="/summaries/"],
 body[data-slug*="/lecture-notes/"] {
   & .article-title,
@@ -1941,5 +1952,120 @@ a.feat {
   animation: nexus-page-in 0.32s cubic-bezier(0.2, 0.7, 0.2, 1) both;
   @media (prefers-reduced-motion: reduce) {
     animation: none;
+  }
+}
+
+// ---------- Courses ----------
+// One small button beside the site name says which course you are in and opens a short
+// list: Foundations of Medicine, Principles of Medicine and the course list on the home page.
+header .course-pick {
+  position: relative;
+  flex: none;
+  margin: 0;
+  & > summary {
+    list-style: none;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    height: 2.3rem;
+    padding: 0 0.7rem;
+    border-radius: 10px;
+    border: 1px solid var(--lightgray);
+    background: var(--paper);
+    color: var(--dark);
+    font-size: 0.9rem;
+    font-weight: 700;
+    white-space: nowrap;
+    &::-webkit-details-marker {
+      display: none;
+    }
+    &::after {
+      content: "";
+      width: 0.4rem;
+      height: 0.4rem;
+      margin-top: -0.2rem;
+      border-right: 2px solid var(--darkgray);
+      border-bottom: 2px solid var(--darkgray);
+      transform: rotate(45deg);
+    }
+    &:hover {
+      background: var(--soft);
+    }
+    &:focus-visible {
+      outline: 2px solid var(--pri);
+      outline-offset: 2px;
+    }
+  }
+  & .cp-short {
+    display: none;
+  }
+  & .cp-menu {
+    position: absolute;
+    top: calc(100% + 0.35rem);
+    left: 0;
+    z-index: 30;
+    min-width: 15rem;
+    list-style: none;
+    margin: 0;
+    padding: 0.35rem;
+    border-radius: 12px;
+    border: 1px solid var(--lightgray);
+    background: var(--paper);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+    & li {
+      margin: 0;
+    }
+    & a {
+      display: block;
+      padding: 0.5rem 0.65rem;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--dark) !important;
+      background: transparent !important;
+      text-decoration: none;
+      &:hover {
+        background: var(--soft) !important;
+      }
+      &.on {
+        font-weight: 700;
+        background: color-mix(in srgb, var(--pri) 12%, var(--paper)) !important;
+      }
+    }
+    & .cp-all {
+      margin-top: 0.25rem;
+      padding-top: 0.25rem;
+      border-top: 1px solid var(--lightgray);
+      & a {
+        font-weight: 500;
+        color: var(--darkgray) !important;
+      }
+    }
+  }
+}
+@media (max-width: 1140px) {
+  header .course-pick {
+    & .cp-long {
+      display: none;
+    }
+    & .cp-short {
+      display: inline;
+    }
+  }
+}
+
+// Course list on the site's front page.
+.cards.courses {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  max-width: 760px;
+}
+
+// A course with nothing in it yet.
+.cards.tiles > li.tiles-empty {
+  grid-column: 1 / -1;
+  & .empty-note {
+    margin: 0;
+    color: var(--darkgray);
   }
 }
