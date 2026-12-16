@@ -102,7 +102,7 @@ h1, h2, h3, h4,
 .page[data-frame="differential"] > #quartz-body {
   display: block;
   & .center.differential {
-    max-width: 1120px !important;
+    max-width: 1480px !important; // wide on big screens, at the student's request (was 1120px)
     width: 100%;
     margin: 0 auto;
   }
