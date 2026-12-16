@@ -18,7 +18,7 @@
     "specimen type"
    ],
    "a": 1,
-   "e": "Correct: B. The diagnosis line gives the overall summary of the most important findings in the specimen which will ultimately influence patient management. The microscopic description includes pathology language and is useful to pathologists to communicate their findings to each other, but has little impact on clinical outcome. Clinical information, specimen type and pathologist's signature are also essential in the report but are not the most important components.",
+   "e": "Correct: B. The diagnosis line gives the overall summary of the most important findings in the specimen which will ultimately influence patient management. The microscopic description includes pathology language and is useful to pathologists to communicate their findings to each other, but has little impact on clinical outcome. Clinical information, specimen type and pathologist's signature are also essential in the report but are not the most important components.\nA: Clinical information comes from the requisition and does not summarize findings. Right for: the history sent by the clinician.\nC: The microscopic description is mainly for pathologists. Right for: detailed findings under the microscope.\nD: The signature authenticates the report but adds no findings. Right for: no case.\nE: Specimen type names what was sent. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -33,7 +33,7 @@
     "type"
    ],
    "a": 3,
-   "e": "Correct: D. Stage ultimately trumps all other factors in predicting cancer's behaviour. Grade and type are still important, but are not the most important critical predictor. Size is often incorporated into the stage for some cancers.",
+   "e": "Correct: D. Stage ultimately trumps all other factors in predicting cancer's behaviour. Grade and type are still important, but are not the most important critical predictor. Size is often incorporated into the stage for some cancers.\nA: Grade matters but stage predicts behaviour best. Right for: how the cells look.\nB: Location matters less than stage. Right for: no case.\nC: Size is part of stage for some cancers. Right for: the T in TNM.\nE: Type matters but stage predicts behaviour best. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -48,7 +48,7 @@
     "will have an aggressive course"
    ],
    "a": 2,
-   "e": "Correct: C. Given the N0M0 status, the cancer is not in the lymph nodes (N0) and has not spread to the body (M0).The low T stage indicates the cancer is confined to its site of origin and does not equate with an aggressive course. Low grade does not equate with rapid proliferation or an aggressive course.",
+   "e": "Correct: C. Given the N0M0 status, the cancer is not in the lymph nodes (N0) and has not spread to the body (M0).The low T stage indicates the cancer is confined to its site of origin and does not equate with an aggressive course. Low grade does not equate with rapid proliferation or an aggressive course.\nA: Low grade does not mean rapid proliferation. Right for: a high grade cancer.\nB: N0 means no node involvement. Right for: N1 or higher.\nD: M0 means no distant spread. Right for: M1.\nE: Low grade and low stage do not mean an aggressive course. Right for: a high grade, high stage cancer.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -63,7 +63,7 @@
     "summarizes the most important information about her cancer"
    ],
    "a": 4,
-   "e": "Correct: E. The gross description describes the external appearance of the tissue removed, while the microscopic description includes all of the nitty gritty microscopic findings. THE clinical and operative findings are not part of the synoptic report. The synoptic report summarizes the critical and most important information about her cancer, but does not outline management options.",
+   "e": "Correct: E. The gross description describes the external appearance of the tissue removed, while the microscopic description includes all of the nitty gritty microscopic findings. THE clinical and operative findings are not part of the synoptic report. The synoptic report summarizes the critical and most important information about her cancer, but does not outline management options.\nA: The gross description covers external appearance. Right for: the gross description.\nB: Clinical and operative findings are not in the synoptic report. Right for: the clinical information section.\nC: The microscopic description holds all the detailed findings. Right for: the microscopic description.\nD: The synoptic report does not give treatment options. Right for: the oncology consult note.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -78,7 +78,7 @@
     "technologist"
    ],
    "a": 1,
-   "e": "Correct: B. A synoptic report is part of a pathology report and is prepared by a physician who specializes in pathology (pathologist).",
+   "e": "Correct: B. A synoptic report is part of a pathology report and is prepared by a physician who specializes in pathology (pathologist).\nA: Oncologists use the report but do not write it. Right for: planning systemic therapy.\nC: Radiologists write imaging reports. Right for: an imaging report.\nD: Surgeons remove the specimen. Right for: the operative note.\nE: Technologists prepare slides but do not diagnose. Right for: processing the tissue.",
    "explainedBy": "elentra",
    "l": []
   }

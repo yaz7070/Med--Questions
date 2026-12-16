@@ -18,7 +18,7 @@
     "Soft, pulsatile"
    ],
    "a": 0,
-   "e": "Correct: A. Carcinomas are infiltrative lesions that invade the tissue around them. For this reason, they often feel firm and fixed to the surrounding tissue. They are not usually tender to touch unless there is an associated inflammatory component. A pulsatile mass suggests a vascular lesion.",
+   "e": "Correct: A. Carcinomas are infiltrative lesions that invade the tissue around them. For this reason, they often feel firm and fixed to the surrounding tissue. They are not usually tender to touch unless there is an associated inflammatory component. A pulsatile mass suggests a vascular lesion.\nB: A pulsatile mass suggests a vascular lesion. Right for: an aneurysm or vascular malformation.\nC: A mobile, tender mass suggests a benign or inflammatory lesion. Right for: a fibroadenoma or an infected cyst.\nD: Carcinoma is firm, not soft, and rarely tender. Right for: no case.\nE: A soft, pulsatile mass suggests a vascular lesion. Right for: a vascular lesion.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -33,7 +33,7 @@
     "Refer for surgical excisional biopsy"
    ],
    "a": 1,
-   "e": "Correct: B. Axillary lymphadenopathy raises a red flag for malignancy, although it’s important to remember that lymph nodes may also be enlarged in infectious / inflammatory conditions. A broad infectious work up is not indicated for her presenting complaint; there is no useful circulating tumour marker for breast cancer; a core needle biopsy is the appropriate diagnostic test so that the appropriate surgical procedure can be performed once the diagnosis is known, or so that no surgery is performed depending on the result; you would not refer to an oncologist without a confirmed diagnosis of cancer.",
+   "e": "Correct: B. Axillary lymphadenopathy raises a red flag for malignancy, although it’s important to remember that lymph nodes may also be enlarged in infectious / inflammatory conditions. A broad infectious work up is not indicated for her presenting complaint; there is no useful circulating tumour marker for breast cancer; a core needle biopsy is the appropriate diagnostic test so that the appropriate surgical procedure can be performed once the diagnosis is known, or so that no surgery is performed depending on the result; you would not refer to an oncologist without a confirmed diagnosis of cancer.\nA: A core needle biopsy is the right sample, not a punch biopsy. Right for: a skin lesion.\nC: Nothing points to infection. Right for: a hot, red, tender lump with fever.\nD: There is no useful circulating tumour marker for breast cancer. Right for: no case.\nE: Excision comes later if needed. Right for: removing a mass after core biopsy.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -48,7 +48,7 @@
     "Watchful waiting"
    ],
    "a": 0,
-   "e": "Correct: A. Ultrasound is the usual first line radiologic test for a breast mass (depends on age) and allows a targeted core needle biopsy to be performed. CT scan is used for staging purposes when a malignancy has been diagnosed.",
+   "e": "Correct: A. Ultrasound is the usual first line radiologic test for a breast mass (depends on age) and allows a targeted core needle biopsy to be performed. CT scan is used for staging purposes when a malignancy has been diagnosed.\nB: CT is for staging once cancer is diagnosed. Right for: staging a confirmed cancer.\nC: A nipple swab does not sample a mass. Right for: nipple discharge with suspected infection.\nD: She has no signs of infection. Right for: a febrile patient with suspected sepsis.\nE: A new 2.5 cm mass needs imaging and biopsy. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -63,7 +63,7 @@
     "Normal pregnancy changes"
    ],
    "a": 2,
-   "e": "Correct: C. The most likely diagnosis in a patient of this young age is still a benign neoplasm, even though we have to remain suspicious about the possibility of a malignancy and imaging features are used to determine if the appearance is enough to warrant tissue biopsy.",
+   "e": "Correct: C. The most likely diagnosis in a patient of this young age is still a benign neoplasm, even though we have to remain suspicious about the possibility of a malignancy and imaging features are used to determine if the appearance is enough to warrant tissue biopsy.\nA: She has no fever, redness or pain. Right for: a red, hot, tender lump while breastfeeding.\nB: The mass is in the breast, not the axilla. Right for: a lump in the axilla.\nD: Cancer is possible but less likely at her age. Right for: a firm, fixed mass in an older woman.\nE: A discrete 2.5 cm mass is not a normal change. Right for: diffuse breast changes in lactation.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -78,7 +78,7 @@
     "Physical examination"
    ],
    "a": 3,
-   "e": "Correct: D. An MRI scan is useful for local imaging of the breasts in this scenario, but not a whole body MRI scan which is not appropriate testing using Choosing Wisely in this scenario.",
+   "e": "Correct: D. An MRI scan is useful for local imaging of the breasts in this scenario, but not a whole body MRI scan which is not appropriate testing using Choosing Wisely in this scenario.\nA: A chest X-ray helps look for lung spread. Right for: a useful staging test.\nB: A mammogram of the other breast looks for a second cancer. Right for: a useful staging test.\nC: The pathology report gives size and node status. Right for: a key staging source.\nE: Exam finds nodes and local spread. Right for: a useful staging step.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -93,7 +93,7 @@
     "All of the above are true statements"
    ],
    "a": 4,
-   "e": "Correct: E. As outlined in the macro to micro lecture, the # 1 cause of cancer death in Canada is lung cancer. Burden of cervical cancer is higher in the developing world, but remains an issue in Canada despite the availability of vaccination and screening programs.  1 in 2 Canadians will be diagnosed with cancer, while 1 in 4 will die from it. High income countries diagnose cancer more likely related to the medical system, screening, access to care; while there is reduced mortality as well due to the medical system of care compared to low income countries. The other reason is that in low income countries many people do not reach an age where cancer manifests, since they die from infection, trauma, or other causes.",
+   "e": "Correct: E. As outlined in the macro to micro lecture, the # 1 cause of cancer death in Canada is lung cancer. Burden of cervical cancer is higher in the developing world, but remains an issue in Canada despite the availability of vaccination and screening programs.  1 in 2 Canadians will be diagnosed with cancer, while 1 in 4 will die from it. High income countries diagnose cancer more likely related to the medical system, screening, access to care; while there is reduced mortality as well due to the medical system of care compared to low income countries. The other reason is that in low income countries many people do not reach an age where cancer manifests, since they die from infection, trauma, or other causes.\nA: All four are true. Right for: no case.\nB: All four are true. Right for: no case.\nC: All four are true. Right for: no case.\nD: Statement iv) is also true. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -107,7 +107,7 @@
     "Radiation exposure during radiation therapy may lead to another cancer"
    ],
    "a": 3,
-   "e": "Correct: D. Age and sex are non-modifiable risk factors. There are many smoking related cancers in addition to lung cancer, including squamous cell carcinoma of the head & neck, cervical cancer, and urothelial carcinoma of the bladder. Human papillomavirus is a cause of some lower anogenital tract cancers , not human herpes virus. Radiation exposure during radiation therapy may lead to another cancer years later, and patients must be informed of this risk.",
+   "e": "Correct: D. Age and sex are non-modifiable risk factors. There are many smoking related cancers in addition to lung cancer, including squamous cell carcinoma of the head & neck, cervical cancer, and urothelial carcinoma of the bladder. Human papillomavirus is a cause of some lower anogenital tract cancers , not human herpes virus. Radiation exposure during radiation therapy may lead to another cancer years later, and patients must be informed of this risk.\nA: Age and sex are non-modifiable. Right for: no case.\nB: Smoking also causes head and neck, cervical and bladder cancers. Right for: no case.\nC: HPV, not a herpes virus, causes lower anogenital cancers. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -119,7 +119,7 @@
     "False"
    ],
    "a": 0,
-   "e": "Correct: A. There is increased likelihood of development of cancer if a person has a mutated allele of a suppressor gene (germ line mutation) and then has the usual population’s risk of a somatic tissue mutation to get the second allele mutated.",
+   "e": "Correct: A. There is increased likelihood of development of cancer if a person has a mutated allele of a suppressor gene (germ line mutation) and then has the usual population’s risk of a somatic tissue mutation to get the second allele mutated.\nB: The statement is true. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -134,7 +134,7 @@
     "Tumour stage"
    ],
    "a": 3,
-   "e": "Correct: D. The grade (differentiation) of a cancer helps give information about how it will behave. Remember grade is separate from stage, and not part of the staging system, but is included in the pathology report. Answers a-c and e are staging parameters and not related to grade in this question.",
+   "e": "Correct: D. The grade (differentiation) of a cancer helps give information about how it will behave. Remember grade is separate from stage, and not part of the staging system, but is included in the pathology report. Answers a-c and e are staging parameters and not related to grade in this question.\nA: Degree of spread is stage. Right for: stage.\nB: Lymph node status is part of stage. Right for: the N in TNM.\nC: Metastasis is part of stage. Right for: the M in TNM.\nE: Stage is separate from grade. Right for: TNM stage.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -149,7 +149,7 @@
     "All of the above"
    ],
    "a": 4,
-   "e": "Correct: E. A tumour becomes more aggressive with higher grade and with more molecular abnormalities (becomes less like normal tissue). Some histological subtypes are more aggressive than others, which is why the pathologist reports specific subtypes. The higher a tumour’s invasive potential, the more aggressively it will behave.",
+   "e": "Correct: E. A tumour becomes more aggressive with higher grade and with more molecular abnormalities (becomes less like normal tissue). Some histological subtypes are more aggressive than others, which is why the pathologist reports specific subtypes. The higher a tumour’s invasive potential, the more aggressively it will behave.\nA: True, but only part of the answer. Right for: one factor in aggressiveness.\nB: True, but only part of the answer. Right for: one factor in aggressiveness.\nC: True, but only part of the answer. Right for: one factor in aggressiveness.\nD: True, but only part of the answer. Right for: one factor in aggressiveness.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -164,7 +164,7 @@
     "The amino acid change results in a substitution of xanthine."
    ],
    "a": 1,
-   "e": "Correct: B. p.L458X means leucine 458 is replaced by a stop codon (X), so translation ends early. That is a nonsense mutation. Lynch syndrome (MSH2) is autosomal dominant. Her sister can be offered predictive testing now that the family variant is known. (Outside the notes: variant nomenclature.)",
+   "e": "Correct: B. p.L458X means leucine 458 is replaced by a stop codon (X), so translation ends early. That is a nonsense mutation. Lynch syndrome (MSH2) is autosomal dominant. Her sister can be offered predictive testing now that the family variant is known. (Outside the notes: variant nomenclature.)\nA: Anticipation is worsening over generations in triplet repeat disorders. Right for: Huntington disease.\nC: Lynch syndrome is autosomal dominant. Right for: a recessive disorder such as cystic fibrosis.\nD: Her sister can be offered predictive testing once the family variant is known. Right for: no case.\nE: X means a stop codon, not xanthine. Right for: no case.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -179,7 +179,7 @@
     "Reassure her that she is not at risk since the cancer only affects males in her family."
    ],
    "a": 1,
-   "e": "Correct: B. The accepted approach is to have the relative who is still alive, and most recently diagnosed with the cancer to be tested, given that he has already developed cancer and is likely to display the genetic abnormality. The 30 year old woman can then make an informed decision about testing depending on whether or not a recognized abnormality is present in her family.",
+   "e": "Correct: B. The accepted approach is to have the relative who is still alive, and most recently diagnosed with the cancer to be tested, given that he has already developed cancer and is likely to display the genetic abnormality. The 30 year old woman can then make an informed decision about testing depending on whether or not a recognized abnormality is present in her family.\nA: Testing an unaffected person first may miss a variant. Right for: a family where no affected relative can be tested.\nC: Deferring loses the chance for early screening. Right for: no case.\nD: Her family history matters at any age. Right for: no case.\nE: Colon cancer syndromes affect both sexes. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -200,7 +200,7 @@
     "Social worker"
    ],
    "a": 4,
-   "e": "Correct: E. The obstetrician gynecologist specializes in fertility treatment & management, as well as pregnancy related decisions and is able to deal with more complex issues than the primary care physician.\nThe primary care physician cares for patients with cancer regarding relief of symptoms, palliation and counselling. As well, they play a role in cancer screening.",
+   "e": "Correct: E. The obstetrician gynecologist specializes in fertility treatment & management, as well as pregnancy related decisions and is able to deal with more complex issues than the primary care physician.\nA: A clinical geneticist assesses hereditary cancer risk and testing. Right for: arranging genetic testing for a family syndrome.\nB: A general surgeon removes tumours and does biopsies. Right for: surgical resection.\nC: An Indigenous Health Navigator helps Indigenous patients through the system. Right for: culturally safe navigation for an Indigenous patient.\nD: A medical oncologist gives chemotherapy and systemic therapy. Right for: planning chemotherapy.\nF: A palliative care physician focuses on comfort in advanced disease. Right for: symptom control in incurable cancer.\nG: A pathologist diagnoses tissue and writes the pathology report. Right for: diagnosing the biopsy.\nH: The primary care physician handles screening, symptom relief, counselling and palliation. Right for: general care, screening and counselling.\nI: A radiation oncologist plans radiation therapy. Right for: radiation treatment.\nJ: A radiologist reads imaging and guides biopsies. Right for: imaging and image-guided biopsy.\nK: A social worker helps with practical, financial and emotional needs. Right for: support with money, housing or coping.\nThe primary care physician cares for patients with cancer regarding relief of symptoms, palliation and counselling. As well, they play a role in cancer screening.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -221,7 +221,7 @@
     "Social worker"
    ],
    "a": 7,
-   "e": "Correct: H. The obstetrician gynecologist specializes in fertility treatment & management, as well as pregnancy related decisions and is able to deal with more complex issues than the primary care physician.\nThe primary care physician cares for patients with cancer regarding relief of symptoms, palliation and counselling. As well, they play a role in cancer screening.",
+   "e": "Correct: H. The obstetrician gynecologist specializes in fertility treatment & management, as well as pregnancy related decisions and is able to deal with more complex issues than the primary care physician.\nA: A clinical geneticist assesses hereditary cancer risk and testing. Right for: arranging genetic testing for a family syndrome.\nB: A general surgeon removes tumours and does biopsies. Right for: surgical resection.\nC: An Indigenous Health Navigator helps Indigenous patients through the system. Right for: culturally safe navigation for an Indigenous patient.\nD: A medical oncologist gives chemotherapy and systemic therapy. Right for: planning chemotherapy.\nE: The obstetrician-gynecologist handles fertility and pregnancy decisions. Right for: fertility and pregnancy options.\nF: A palliative care physician focuses on comfort in advanced disease. Right for: symptom control in incurable cancer.\nG: A pathologist diagnoses tissue and writes the pathology report. Right for: diagnosing the biopsy.\nI: A radiation oncologist plans radiation therapy. Right for: radiation treatment.\nJ: A radiologist reads imaging and guides biopsies. Right for: imaging and image-guided biopsy.\nK: A social worker helps with practical, financial and emotional needs. Right for: support with money, housing or coping.\nThe primary care physician cares for patients with cancer regarding relief of symptoms, palliation and counselling. As well, they play a role in cancer screening.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -239,7 +239,7 @@
     "Surgical resection"
    ],
    "a": 6,
-   "e": "Correct: G. If a cancer is reduced in size by non-surgical means, then it is called neoadjuvant intent. Remember that adjuvant intent happens after surgery. For low stage breast cancer, treatment approach is for cure, not palliation (this would be for advanced stage / incurable cancer).",
+   "e": "Correct: G. If a cancer is reduced in size by non-surgical means, then it is called neoadjuvant intent. Remember that adjuvant intent happens after surgery. For low stage breast cancer, treatment approach is for cure, not palliation (this would be for advanced stage / incurable cancer).\nA: Radiation treats a local area. Right for: local control after breast-conserving surgery.\nB: Chemotherapy is systemic and treats spread to the body. Right for: lowering spread when nodes are involved.\nC: Hormonal therapy treats hormone receptor positive cancer. Right for: an ER-positive breast cancer.\nD: Curative intent is the goal of cure. Right for: the overall aim in early-stage disease.\nE: Adjuvant intent is treatment after surgery. Right for: therapy after surgery for micrometastases.\nF: Palliative intent is for advanced, incurable cancer. Right for: comfort-focused treatment.\nH: Surgical resection removes the tumour. Right for: removing the cancer.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -257,7 +257,7 @@
     "Surgical resection"
    ],
    "a": 1,
-   "e": "Correct: B. If a cancer is reduced in size by non-surgical means, then it is called neoadjuvant intent. Remember that adjuvant intent happens after surgery. For low stage breast cancer, treatment approach is for cure, not palliation (this would be for advanced stage / incurable cancer).",
+   "e": "Correct: B. If a cancer is reduced in size by non-surgical means, then it is called neoadjuvant intent. Remember that adjuvant intent happens after surgery. For low stage breast cancer, treatment approach is for cure, not palliation (this would be for advanced stage / incurable cancer).\nA: Radiation treats a local area. Right for: local control after breast-conserving surgery.\nC: Hormonal therapy treats hormone receptor positive cancer. Right for: an ER-positive breast cancer.\nD: Curative intent is the goal of cure. Right for: the overall aim in early-stage disease.\nE: Adjuvant intent is treatment after surgery. Right for: therapy after surgery for micrometastases.\nF: Palliative intent is for advanced, incurable cancer. Right for: comfort-focused treatment.\nG: Neoadjuvant intent shrinks a tumour before surgery. Right for: treatment before surgery.\nH: Surgical resection removes the tumour. Right for: removing the cancer.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -272,7 +272,7 @@
     "None of the above; the information provided on the requisition should be limited so as not to bias the pathologist"
    ],
    "a": 0,
-   "e": "Correct: A. All relevant clinical information including any previous cancers (no matter how remote) should be included on the pathology report. The pathologist may not be able to access all the clinical information depending on where they practise, and failure to be provided with clinical details is a recognised source of error in pathology. Depending on the clinical history and clinical differential diagnosis, the pathologist may order additional tests on the specimen that they would not otherwise order. Pathologic diagnoses are usually a result of clinicopathologic correlation; please provide all relevant information on the requisition and don’t hesitate to call the pathologist if the case is unusual or if the report doesn’t seem to fit with the clinical scenario.",
+   "e": "Correct: A. All relevant clinical information including any previous cancers (no matter how remote) should be included on the pathology report. The pathologist may not be able to access all the clinical information depending on where they practise, and failure to be provided with clinical details is a recognised source of error in pathology. Depending on the clinical history and clinical differential diagnosis, the pathologist may order additional tests on the specimen that they would not otherwise order. Pathologic diagnoses are usually a result of clinicopathologic correlation; please provide all relevant information on the requisition and don’t hesitate to call the pathologist if the case is unusual or if the report doesn’t seem to fit with the clinical scenario.\nB: Remote cancers still belong on the requisition. Right for: no case.\nC: This leaves out the differential diagnosis. Right for: no case.\nD: This leaves out smoking and past cancers. Right for: no case.\nE: Missing clinical details cause pathology errors. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -288,7 +288,7 @@
     "6"
    ],
    "a": 0,
-   "e": "Correct: A. SPIKES order: Setting, Perception, Invitation, Knowledge, Emotions (empathy), Strategy and summary (Nicole's Notes, Communicating Bad News – SPIKES). Setting up the interview is step 1.",
+   "e": "Correct: A. SPIKES order: Setting, Perception, Invitation, Knowledge, Emotions (empathy), Strategy and summary (Nicole's Notes, Communicating Bad News – SPIKES). Setting up the interview is step 1.\nB: Step 2 is assessing perception. Right for: assessing perception.\nC: Step 3 is obtaining the invitation. Right for: obtaining the invitation.\nD: Step 4 is giving knowledge. Right for: giving knowledge.\nE: Step 5 is addressing emotions. Right for: addressing emotions.\nF: Step 6 is strategy and summary. Right for: strategy and summary.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -304,7 +304,7 @@
     "6"
    ],
    "a": 1,
-   "e": "Correct: B. SPIKES order: Setting, Perception, Invitation, Knowledge, Emotions, Strategy and summary. Assessing the patient's perception (before you tell, ask) is step 2.",
+   "e": "Correct: B. SPIKES order: Setting, Perception, Invitation, Knowledge, Emotions, Strategy and summary. Assessing the patient's perception (before you tell, ask) is step 2.\nA: Step 1 is setting up the interview. Right for: setting up the interview.\nC: Step 3 is obtaining the invitation. Right for: obtaining the invitation.\nD: Step 4 is giving knowledge. Right for: giving knowledge.\nE: Step 5 is addressing emotions. Right for: addressing emotions.\nF: Step 6 is strategy and summary. Right for: strategy and summary.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -320,7 +320,7 @@
     "6"
    ],
    "a": 2,
-   "e": "Correct: C. SPIKES order: Setting, Perception, Invitation, Knowledge, Emotions, Strategy and summary. Obtaining the patient's invitation (permission to share) is step 3.",
+   "e": "Correct: C. SPIKES order: Setting, Perception, Invitation, Knowledge, Emotions, Strategy and summary. Obtaining the patient's invitation (permission to share) is step 3.\nA: Step 1 is setting up the interview. Right for: setting up the interview.\nB: Step 2 is assessing perception. Right for: assessing perception.\nD: Step 4 is giving knowledge. Right for: giving knowledge.\nE: Step 5 is addressing emotions. Right for: addressing emotions.\nF: Step 6 is strategy and summary. Right for: strategy and summary.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -336,7 +336,7 @@
     "6"
    ],
    "a": 3,
-   "e": "Correct: D. SPIKES order: Setting, Perception, Invitation, Knowledge, Emotions, Strategy and summary. Giving knowledge and information is step 4.",
+   "e": "Correct: D. SPIKES order: Setting, Perception, Invitation, Knowledge, Emotions, Strategy and summary. Giving knowledge and information is step 4.\nA: Step 1 is setting up the interview. Right for: setting up the interview.\nB: Step 2 is assessing perception. Right for: assessing perception.\nC: Step 3 is obtaining the invitation. Right for: obtaining the invitation.\nE: Step 5 is addressing emotions. Right for: addressing emotions.\nF: Step 6 is strategy and summary. Right for: strategy and summary.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -352,7 +352,7 @@
     "6"
    ],
    "a": 4,
-   "e": "Correct: E. SPIKES order: Setting, Perception, Invitation, Knowledge, Emotions, Strategy and summary. Addressing emotions with empathic responses is step 5.",
+   "e": "Correct: E. SPIKES order: Setting, Perception, Invitation, Knowledge, Emotions, Strategy and summary. Addressing emotions with empathic responses is step 5.\nA: Step 1 is setting up the interview. Right for: setting up the interview.\nB: Step 2 is assessing perception. Right for: assessing perception.\nC: Step 3 is obtaining the invitation. Right for: obtaining the invitation.\nD: Step 4 is giving knowledge. Right for: giving knowledge.\nF: Step 6 is strategy and summary. Right for: strategy and summary.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -368,7 +368,7 @@
     "6"
    ],
    "a": 5,
-   "e": "Correct: F. SPIKES order: Setting, Perception, Invitation, Knowledge, Emotions, Strategy and summary. Strategy and summary closes the conversation at step 6.",
+   "e": "Correct: F. SPIKES order: Setting, Perception, Invitation, Knowledge, Emotions, Strategy and summary. Strategy and summary closes the conversation at step 6.\nA: Step 1 is setting up the interview. Right for: setting up the interview.\nB: Step 2 is assessing perception. Right for: assessing perception.\nC: Step 3 is obtaining the invitation. Right for: obtaining the invitation.\nD: Step 4 is giving knowledge. Right for: giving knowledge.\nE: Step 5 is addressing emotions. Right for: addressing emotions.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -384,7 +384,7 @@
     "6"
    ],
    "a": 3,
-   "e": "Correct: D. Serious Illness Conversation order: 1 set up the conversation, 2 assess illness understanding and information preferences, 3 share the prognosis, 4 explore key topics, 5 close the conversation, 6 document and communicate with key clinicians. Explore key topics is step 4. (Outside the notes: Serious Illness Conversation Guide.)",
+   "e": "Correct: D. Serious Illness Conversation order: 1 set up the conversation, 2 assess illness understanding and information preferences, 3 share the prognosis, 4 explore key topics, 5 close the conversation, 6 document and communicate with key clinicians. Explore key topics is step 4. (Outside the notes: Serious Illness Conversation Guide.)\nA: Step 1 is set up the conversation. Right for: set up the conversation.\nB: Step 2 is assess understanding and preferences. Right for: assess understanding and preferences.\nC: Step 3 is share the prognosis. Right for: share the prognosis.\nE: Step 5 is close the conversation. Right for: close the conversation.\nF: Step 6 is document and communicate. Right for: document and communicate.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -400,7 +400,7 @@
     "6"
    ],
    "a": 1,
-   "e": "Correct: B. Serious Illness Conversation order: set up, assess understanding and preferences, share prognosis, explore key topics, close, document. Assessing understanding and preferences is step 2. (Outside the notes.)",
+   "e": "Correct: B. Serious Illness Conversation order: set up, assess understanding and preferences, share prognosis, explore key topics, close, document. Assessing understanding and preferences is step 2. (Outside the notes.)\nA: Step 1 is set up the conversation. Right for: set up the conversation.\nC: Step 3 is share the prognosis. Right for: share the prognosis.\nD: Step 4 is explore key topics. Right for: explore key topics.\nE: Step 5 is close the conversation. Right for: close the conversation.\nF: Step 6 is document and communicate. Right for: document and communicate.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -416,7 +416,7 @@
     "6"
    ],
    "a": 0,
-   "e": "Correct: A. Serious Illness Conversation order: set up, assess understanding and preferences, share prognosis, explore key topics, close, document. Setting up the conversation is step 1. (Outside the notes.)",
+   "e": "Correct: A. Serious Illness Conversation order: set up, assess understanding and preferences, share prognosis, explore key topics, close, document. Setting up the conversation is step 1. (Outside the notes.)\nB: Step 2 is assess understanding and preferences. Right for: assess understanding and preferences.\nC: Step 3 is share the prognosis. Right for: share the prognosis.\nD: Step 4 is explore key topics. Right for: explore key topics.\nE: Step 5 is close the conversation. Right for: close the conversation.\nF: Step 6 is document and communicate. Right for: document and communicate.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -432,7 +432,7 @@
     "6"
    ],
    "a": 5,
-   "e": "Correct: F. Serious Illness Conversation order: set up, assess understanding and preferences, share prognosis, explore key topics, close, document. Documenting and communicating with key clinicians is the last step, 6. (Outside the notes.)",
+   "e": "Correct: F. Serious Illness Conversation order: set up, assess understanding and preferences, share prognosis, explore key topics, close, document. Documenting and communicating with key clinicians is the last step, 6. (Outside the notes.)\nA: Step 1 is set up the conversation. Right for: set up the conversation.\nB: Step 2 is assess understanding and preferences. Right for: assess understanding and preferences.\nC: Step 3 is share the prognosis. Right for: share the prognosis.\nD: Step 4 is explore key topics. Right for: explore key topics.\nE: Step 5 is close the conversation. Right for: close the conversation.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -448,7 +448,7 @@
     "6"
    ],
    "a": 2,
-   "e": "Correct: C. Serious Illness Conversation order: set up, assess understanding and preferences, share prognosis, explore key topics, close, document. Sharing the prognosis is step 3. (Outside the notes.)",
+   "e": "Correct: C. Serious Illness Conversation order: set up, assess understanding and preferences, share prognosis, explore key topics, close, document. Sharing the prognosis is step 3. (Outside the notes.)\nA: Step 1 is set up the conversation. Right for: set up the conversation.\nB: Step 2 is assess understanding and preferences. Right for: assess understanding and preferences.\nD: Step 4 is explore key topics. Right for: explore key topics.\nE: Step 5 is close the conversation. Right for: close the conversation.\nF: Step 6 is document and communicate. Right for: document and communicate.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -464,7 +464,7 @@
     "6"
    ],
    "a": 4,
-   "e": "Correct: E. Serious Illness Conversation order: set up, assess understanding and preferences, share prognosis, explore key topics, close, document. Closing the conversation is step 5. (Outside the notes.)",
+   "e": "Correct: E. Serious Illness Conversation order: set up, assess understanding and preferences, share prognosis, explore key topics, close, document. Closing the conversation is step 5. (Outside the notes.)\nA: Step 1 is set up the conversation. Right for: set up the conversation.\nB: Step 2 is assess understanding and preferences. Right for: assess understanding and preferences.\nC: Step 3 is share the prognosis. Right for: share the prognosis.\nD: Step 4 is explore key topics. Right for: explore key topics.\nF: Step 6 is document and communicate. Right for: document and communicate.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -479,7 +479,7 @@
     "All of the above"
    ],
    "a": 4,
-   "e": "Correct: E. Statistics show that patients who have low health literacy have a lower likelihood of pursuing screening & preventative care, and treatment of cancer. Stereotyping & discrimination are related to bias and system related issues which do influence access to screening, prevention & treatment. Service inequity, also known as health inequity is the difference in health status or distribution of health resources between different population groups, arising from the social conditions in which people are born, grow, live, work and age.",
+   "e": "Correct: E. Statistics show that patients who have low health literacy have a lower likelihood of pursuing screening & preventative care, and treatment of cancer. Stereotyping & discrimination are related to bias and system related issues which do influence access to screening, prevention & treatment. Service inequity, also known as health inequity is the difference in health status or distribution of health resources between different population groups, arising from the social conditions in which people are born, grow, live, work and age.\nA: True, but only part of the answer. Right for: one barrier.\nB: True, but only part of the answer. Right for: one barrier.\nC: True, but only part of the answer. Right for: one barrier.\nD: True, but only part of the answer. Right for: one barrier.",
    "explainedBy": "elentra",
    "l": []
   }

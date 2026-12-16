@@ -17,7 +17,7 @@
     "Necrosis"
    ],
    "a": 0,
-   "e": "Correct: A. Adaptation describes the different mechanisms cells can use to respond to stress / injury. The adaptive mechanisms are hyperplasia, hypertrophy, atrophy and metaplasia. Apoptosis is controlled / programmed cell death and necrosis is uncontrolled cell death, both of which may occur in response to irreversible cell injury. CDK inhibition is a mechanism of cell cycle inhibition whereby the cell cycle is delayed at certain checkpoints to check for DNA damage.",
+   "e": "Correct: A. Adaptation describes the different mechanisms cells can use to respond to stress / injury. The adaptive mechanisms are hyperplasia, hypertrophy, atrophy and metaplasia. Apoptosis is controlled / programmed cell death and necrosis is uncontrolled cell death, both of which may occur in response to irreversible cell injury. CDK inhibition is a mechanism of cell cycle inhibition whereby the cell cycle is delayed at certain checkpoints to check for DNA damage.\nB: Apoptosis is controlled cell death. Right for: programmed death without inflammation.\nC: CDK inhibition controls the cell cycle. Right for: stopping cell division.\nD: Necrosis is uncontrolled cell death. Right for: death after irreversible injury.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -44,7 +44,7 @@
     "Stem cells and blood vessels"
    ],
    "a": 0,
-   "e": "Correct: A. The immediate host inflammatory response involves dilation and opening of capillary beds, increased permeability of blood vessels, increased expression of endothelial adhesion molecules to attract and stop leukocytes, and contraction of endothelial cells in response to histamine to allow leukocytes to pass through interendothelial spaces into the surrounding tissues. Once recruited and activated, leukocytes become able to ingest microbes, dead cells and foreign material.",
+   "e": "Correct: A. The immediate host inflammatory response involves dilation and opening of capillary beds, increased permeability of blood vessels, increased expression of endothelial adhesion molecules to attract and stop leukocytes, and contraction of endothelial cells in response to histamine to allow leukocytes to pass through interendothelial spaces into the surrounding tissues. Once recruited and activated, leukocytes become able to ingest microbes, dead cells and foreign material.\nB: Cyclins and CDK inhibitors control the cell cycle. Right for: cell division.\nC: Stem cells repair tissue later. Right for: regeneration.\nD: Stem cells are part of repair, not the immediate response. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -58,7 +58,7 @@
     "Tumor"
    ],
    "a": 3,
-   "e": "Correct: D. Calor = heat, Dolor = pain, Rubor = red discolouration, Tumor = swelling / mass",
+   "e": "Correct: D. Calor = heat, Dolor = pain, Rubor = red discolouration, Tumor = swelling / mass\nA: Calor is heat from more blood flow. Right for: heat.\nB: Dolor is pain. Right for: pain.\nC: Rubor is redness from more blood flow. Right for: redness.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -70,7 +70,7 @@
     "Repair"
    ],
    "a": 1,
-   "e": "Correct: B. Even in tissues with regenerative capacity, if an injury is severe / large, healing is primarily by repair with scar formation, although some regeneration may also occur.",
+   "e": "Correct: B. Even in tissues with regenerative capacity, if an injury is severe / large, healing is primarily by repair with scar formation, although some regeneration may also occur.\nA: Regeneration needs a mild injury with intact framework. Right for: a mild injury in labile tissue.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -84,7 +84,7 @@
     "Neither regeneration nor repair"
    ],
    "a": 1,
-   "e": "Correct: B. Permanent cells have very limited regenerative capacity. Tissues composed of permanent cells must therefore heal predominantly by repair, resulting in formation of a fibrous scar.",
+   "e": "Correct: B. Permanent cells have very limited regenerative capacity. Tissues composed of permanent cells must therefore heal predominantly by repair, resulting in formation of a fibrous scar.\nA: Permanent cells barely regenerate. Right for: labile tissue.\nC: Repair dominates in permanent tissue. Right for: stable tissue with a moderate injury.\nD: Tissue does heal, by scarring. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -98,7 +98,7 @@
     "Metaplasia"
    ],
    "a": 1,
-   "e": "Correct: B. Hyperplasia is an increase in cell number. It is common in the endometrium, for example under excess estrogen (Nicole's Notes, Adaptation).",
+   "e": "Correct: B. Hyperplasia is an increase in cell number. It is common in the endometrium, for example under excess estrogen (Nicole's Notes, Adaptation).\nA: Atrophy is a decrease in cell size and number. Right for: brain shrinking from reduced blood flow.\nC: Hypertrophy is an increase in cell size. Right for: muscle growing with weight training.\nD: Metaplasia is a change from one cell type to another. Right for: Barrett esophagus.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -112,7 +112,7 @@
     "Metaplasia"
    ],
    "a": 3,
-   "e": "Correct: D. Metaplasia is a change from one specialized cell type to another. Barrett esophagus, where squamous lining becomes intestinal-type in response to acid, is the classic example (Nicole's Notes, Adaptation).",
+   "e": "Correct: D. Metaplasia is a change from one specialized cell type to another. Barrett esophagus, where squamous lining becomes intestinal-type in response to acid, is the classic example (Nicole's Notes, Adaptation).\nA: Atrophy is a decrease in cell size and number. Right for: brain shrinking from reduced blood flow.\nB: Hyperplasia is an increase in cell number. Right for: endometrial glands growing under estrogen.\nC: Hypertrophy is an increase in cell size. Right for: muscle growing with weight training.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -126,7 +126,7 @@
     "Metaplasia"
    ],
    "a": 0,
-   "e": "Correct: A. Atrophy is a decrease in cell size and number. Reduced blood supply to the aging brain shrinks brain volume.",
+   "e": "Correct: A. Atrophy is a decrease in cell size and number. Reduced blood supply to the aging brain shrinks brain volume.\nB: Hyperplasia is an increase in cell number. Right for: endometrial glands growing under estrogen.\nC: Hypertrophy is an increase in cell size. Right for: muscle growing with weight training.\nD: Metaplasia is a change from one cell type to another. Right for: Barrett esophagus.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -140,7 +140,7 @@
     "Metaplasia"
    ],
    "a": 2,
-   "e": "Correct: C. Hypertrophy is an increase in cell size. Skeletal muscle fibres are permanent cells, so they grow by hypertrophy with weight training rather than by dividing.",
+   "e": "Correct: C. Hypertrophy is an increase in cell size. Skeletal muscle fibres are permanent cells, so they grow by hypertrophy with weight training rather than by dividing.\nA: Atrophy is a decrease in cell size and number. Right for: brain shrinking from reduced blood flow.\nB: Hyperplasia is an increase in cell number. Right for: endometrial glands growing under estrogen.\nD: Metaplasia is a change from one cell type to another. Right for: Barrett esophagus.",
    "explainedBy": "nexus",
    "l": []
   }
