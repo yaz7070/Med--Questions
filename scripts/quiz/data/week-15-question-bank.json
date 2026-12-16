@@ -17,7 +17,53 @@
    "l": [
     "W15 O4",
     "W15 M2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Eight minutes after a vaccine she has hives and swollen lips plus a wheeze and a BP of 84/50.",
+      "Skin or mucosal signs with breathing trouble or low BP meet the criteria for anaphylaxis.",
+      "IM epinephrine comes first. At 52 kg, 0.01 mg/kg would be 0.52 mg, so she gets the 0.3 mg maximum.",
+      "Cetirizine, salbutamol and steroids come after epinephrine. None of them can stop anaphylaxis alone."
+     ]
+    },
+    "flow": {
+     "h": "Anaphylaxis: the first minutes",
+     "s": [
+      "Remove the trigger, call for help, check ABCs",
+      "IM epinephrine :: 0.01 mg/kg of 1:1000, max 0.3 mg, mid-outer thigh",
+      "Repeat every 5 to 15 minutes :: if symptoms persist",
+      "Then the rest :: oxygen, fluids, antihistamine, salbutamol, steroids"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "When anaphylaxis is highly likely",
+      "t": [
+       "Any one of these three is enough:",
+       "- Skin or mucosal signs plus sudden breathing trouble or low BP",
+       "- Two or more of skin, breathing, low BP or GI signs after a likely trigger",
+       "- Low BP after a known allergen. In adults, SBP under 90 or a drop of more than 30% from baseline",
+       "Mean time to cardiorespiratory arrest is about 5 minutes for iatrogenic causes, 15 for stings and 30 for food."
+      ]
+     },
+     {
+      "h": "Vasovagal syncope or anaphylaxis",
+      "t": [
+       "|Feature|Vasovagal|Anaphylaxis",
+       "|Onset|Seconds to a minute around the needle|Minutes to within 1 hour",
+       "|Skin|Pale, cool, clammy|Hives, flushing, swelling",
+       "|Heart rate|Slow|Fast",
+       "|Breathing|Normal|Wheeze, stridor, throat tightness",
+       "|Lying flat|Recovers quickly|Does not fix it"
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Vaccine reactions",
@@ -34,7 +80,45 @@
    "l": [
     "W15 O2",
     "W15 O3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "He collapsed about a minute after the needle, with pale, clammy skin and a HR of 52.",
+      "He recovered within minutes of lying flat, and his BP returned to normal.",
+      "He has no hives, no swelling and no breathing trouble, so the criteria for anaphylaxis are not met.",
+      "Syncope is an AEFI caused by the vaccine process, here anxiety, not by the vaccine itself."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Vasovagal syncope or anaphylaxis",
+      "t": [
+       "|Feature|Vasovagal|Anaphylaxis",
+       "|Onset|Seconds to a minute around the needle|Minutes to within 1 hour",
+       "|Skin|Pale, cool, clammy|Hives, flushing, swelling",
+       "|Heart rate|Slow|Fast",
+       "|Breathing|Normal|Wheeze, stridor, throat tightness",
+       "|Lying flat|Recovers quickly|Does not fix it"
+      ],
+      "out": 1
+     },
+     {
+      "h": "Adverse events following immunization",
+      "t": [
+       "|Cause|Example",
+       "|Vaccine component allergy|Anaphylaxis to Pfizer in a patient with PEG hypersensitivity",
+       "|Defective component|Paralysis after oral polio vaccine that was not fully inactivated",
+       "|Vaccine process, error or anxiety|Abscess from a contaminated vial, syncope, hyperventilation",
+       "|Unrelated to the vaccine|A broken radius, a UTI",
+       "An AEFI is any unwanted or unexpected health effect within 6 weeks of a vaccine. The vaccine may or may not have caused it."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Vaccine reactions",
@@ -52,7 +136,46 @@
     "W15 O1",
     "W15 O3",
     "W15 O5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Nine days after her first MMRV dose she has fever, a faint rash and a short generalized seizure.",
+      "MMR and MMRV often cause fever or rash about a week later. The first MMRV dose carries a small rise in febrile seizure risk 7 to 10 days after.",
+      "She is back to playing in 30 minutes with no neck stiffness, which fits a febrile seizure.",
+      "Assess her first, then consider reporting. A report needs a time link, not proof that the vaccine caused it."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Known vaccine adverse events",
+      "t": [
+       "|Vaccine|Event|Frequency",
+       "|Rotavirus (live)|Intussusception|1 to 2 per 100,000",
+       "|MMR (live)|Febrile seizures|3 to 9 per 10,000",
+       "|MMR (live)|Thrombocytopenia|2 to 3 per 100,000",
+       "|MMR (live)|Anaphylaxis|3 to 10 per million",
+       "|Tetanus (toxoid)|Anaphylaxis|1 per million",
+       "|Hepatitis B (subunit)|Anaphylaxis|1 per million",
+       "|Acellular pertussis|Swollen limb at the injection site|2 to 6 per 100"
+      ]
+     },
+     {
+      "h": "Who reports an AEFI",
+      "t": [
+       "- In Ontario, providers who give vaccines are required by law to report AEFIs",
+       "- Patients and the public can report too, on the same form",
+       "- Proof that the vaccine caused the event is not needed",
+       "- Serious or unexpected events with a time link and no clear other cause get reported",
+       "- Routine mild expected effects, such as a sore arm, generally do not",
+       "- Vaccine makers report all serious adverse events to Health Canada"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Vaccine reactions",
@@ -69,7 +192,52 @@
    "l": [
     "W15 O2",
     "W15 O5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Three days after his second mRNA dose he has positional chest pain, palpitations, diffuse ST elevation and a raised troponin.",
+      "Myocarditis after mRNA vaccines is most common in young males within 2 weeks of dose 2.",
+      "His chest wall is not tender, so the weightlifting strain does not explain an abnormal ECG and troponin.",
+      "A serious event with a time link and no clear other cause is assessed and reported to public health."
+     ]
+    },
+    "flow": {
+     "h": "Where an AEFI report goes",
+     "s": [
+      "AEFI form :: sent to the local public health unit",
+      "Local :: medical officer or public health nurse reviews it and advises on future vaccines",
+      "Provincial :: the provincial public health hub reviews all local reports",
+      "National :: Canadian AEFI Surveillance System at PHAC",
+      "Global :: WHO International Drug Monitoring program"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "COVID-19 vaccine safety signals",
+      "t": [
+       "|Platform|Rare adverse effects",
+       "|Adenoviral vector (AstraZeneca, J&J)|Allergy, clots and TTS, capillary leak syndrome, Guillain-Barre syndrome",
+       "|mRNA (Pfizer, Moderna)|Allergy, myocarditis and pericarditis, Bell's palsy",
+       "Myocarditis was seen most in males under 25, within 2 weeks after dose 2. Most cases resolved on their own."
+      ]
+     },
+     {
+      "h": "Who reports an AEFI",
+      "t": [
+       "- In Ontario, providers who give vaccines are required by law to report AEFIs",
+       "- Patients and the public can report too, on the same form",
+       "- Proof that the vaccine caused the event is not needed",
+       "- Serious or unexpected events with a time link and no clear other cause get reported",
+       "- Routine mild expected effects, such as a sore arm, generally do not",
+       "- Vaccine makers report all serious adverse events to Health Canada"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Vaccine reactions",
@@ -86,7 +254,46 @@
    "l": [
     "W15 O1",
     "W15 O3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Five days after his oral rotavirus vaccine he has bouts of screaming, vomiting and blood with mucus in his stool.",
+      "A sausage-shaped mass and pallor between episodes point to intussusception.",
+      "Intussusception is the known adverse event of the live rotavirus vaccine, at about 1 to 2 per 100,000.",
+      "His cousin's stomach bug does not explain a mass in the abdomen."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Known vaccine adverse events",
+      "t": [
+       "|Vaccine|Event|Frequency",
+       "|Rotavirus (live)|Intussusception|1 to 2 per 100,000",
+       "|MMR (live)|Febrile seizures|3 to 9 per 10,000",
+       "|MMR (live)|Thrombocytopenia|2 to 3 per 100,000",
+       "|MMR (live)|Anaphylaxis|3 to 10 per million",
+       "|Tetanus (toxoid)|Anaphylaxis|1 per million",
+       "|Hepatitis B (subunit)|Anaphylaxis|1 per million",
+       "|Acellular pertussis|Swollen limb at the injection site|2 to 6 per 100"
+      ]
+     },
+     {
+      "h": "Adverse events following immunization",
+      "t": [
+       "|Cause|Example",
+       "|Vaccine component allergy|Anaphylaxis to Pfizer in a patient with PEG hypersensitivity",
+       "|Defective component|Paralysis after oral polio vaccine that was not fully inactivated",
+       "|Vaccine process, error or anxiety|Abscess from a contaminated vial, syncope, hyperventilation",
+       "|Unrelated to the vaccine|A broken radius, a UTI",
+       "An AEFI is any unwanted or unexpected health effect within 6 weeks of a vaccine. The vaccine may or may not have caused it."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Vaccine hesitancy",
@@ -103,7 +310,43 @@
    "l": [
     "W15 O6",
     "W15 O7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Amara came despite losing a day of pay. That is hesitancy, not refusal.",
+      "She speaks French with limited English, so an interpreter comes first.",
+      "Then let her name all her worries: the video, the belief that past COVID protects Grace, and fear of the wrong choice.",
+      "Answer her concerns once you know them, in simple, clear language. Leading with trial data or telling her she is wrong closes the conversation."
+     ]
+    },
+    "flow": {
+     "h": "Counselling a hesitant family",
+     "s": [
+      "Prepare :: vaccine history, comorbidities, language barriers, trust issues",
+      "Organize supports :: interpreter, cultural competence, handouts, statistics",
+      "Listen first :: presumptive and motivational interviewing to find their specific concerns",
+      "Respond plainly :: disease risks and vaccine benefits and risks, fairly and accurately",
+      "Keep the door open :: never dismiss a refuser from your practice"
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Why people hesitate",
+      "t": [
+       "|Factor|Example",
+       "|Distrust|Bad past experience, mixed messages, historical harms such as Tuskegee",
+       "|Fear of harm|Made too fast, myths on social media, needle fear",
+       "|Low perceived risk|Belief that their age or health protects them",
+       "|Denial|Belief that COVID-19 is just the flu",
+       "Most hesitant parents under-immunize rather than refuse. Only about 3% of parents refuse outright."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Allergic rhinitis",
@@ -120,7 +363,46 @@
    "l": [
     "W15 3.2",
     "W15 3.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "His symptoms come every late spring and June, worse outdoors, with a positive test to grass only.",
+      "Itchy eyes with pale, swollen turbinates fit allergic rhinitis.",
+      "His blocked nose got worse on a decongestant spray. Those sprays cause dependence and should stop.",
+      "A daily nasal steroid is the foundation, with a non-sedating antihistamine. The cat test is negative, so the cat can stay."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Treating allergic rhinitis",
+      "t": [
+       "- Avoid the allergen",
+       "- Second-generation antihistamines daily or as needed: Claritin, Reactine (cetirizine), Aerius",
+       "- Avoid first-generation antihistamines such as Benadryl",
+       "- Nasal steroids daily, such as mometasone",
+       "- Eye drops such as Patanol",
+       "- Immunotherapy, subcutaneous or sublingual",
+       "- Avoid decongestant nose sprays, which cause dependence"
+      ]
+     },
+     {
+      "h": "Types of rhinitis",
+      "t": [
+       "|Type|Clue",
+       "|Allergic|Itching and conjunctivitis",
+       "|Non-allergic or vasomotor|Congestion and rhinorrhea",
+       "|Nasal polyps|Loss of smell",
+       "|Infectious|Fever, sore throat",
+       "Intermittent symptoms under 6 weeks point to pollen or mold. Persistent symptoms point to dust mites or pets.",
+       "Prevention follows the trigger. Pollen and mold: A/C and closed windows. Dust mites: wash sheets weekly in hot water. Pets: remove from the home or bathe regularly."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Food allergy",
@@ -137,7 +419,52 @@
    "l": [
     "W15 M3",
     "W15 3.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Hives, vomiting, cough and wheeze minutes after his first yogurt is a convincing story of anaphylaxis.",
+      "The history is the best allergy test. It sets the pre-test probability near 95%.",
+      "A negative test with an LR of about 0.2 only pulls that down to about 75%.",
+      "So milk allergy is still likely. Keep avoiding milk and do serum specific IgE next."
+     ]
+    },
+    "flow": {
+     "h": "Reading a negative test",
+     "s": [
+      "Start with the history :: anaphylaxis gives a pre-test probability near 95%",
+      "Negative LR = (1 - Sn) / Sp :: (1 - 0.85) / 0.63, about 0.2",
+      "Apply the LR :: with odds or a nomogram",
+      "Post-test probability :: still about 75%, so allergy stays likely"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Skin prick or intradermal test",
+      "t": [
+       "|Feature|Skin prick|Intradermal",
+       "|Used for|Foods, environmental allergens, penicillin|Drugs, venom after anaphylaxis",
+       "|Sensitivity|57 to 97%|60 to 95%",
+       "|Specificity|70 to 94%|32 to 89%",
+       "|Positive|Wheal at least 3 mm above the negative control|Wheal at least 3 mm above the negative control",
+       "Histamine is the positive control and saline the negative control. RAST measures specific IgE in the blood. Oral challenge is the gold standard."
+      ]
+     },
+     {
+      "h": "Allergy, intolerance or aversion",
+      "t": [
+       "|Term|Meaning",
+       "|Allergy|An immune mechanism explains the symptoms",
+       "|Intolerance|A known mechanism explains symptoms from that food, such as lactose intolerance",
+       "|Aversion|No mechanism, and not reproducible when blinded",
+       "Immediate food allergy starts within 1 hour. Non-immediate reactions take hours, with vomiting or diarrhea."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Food allergy",
@@ -154,7 +481,50 @@
    "l": [
     "W15 3.3",
     "W15 3.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Hives within minutes of his first egg, with eczema and a brother with peanut allergy, suggest egg allergy.",
+      "The pharmacist advises and points the family to their doctor. The family physician makes a presumptive diagnosis and refers.",
+      "Avoid egg, carry an epinephrine autoinjector and keep eating tolerated foods, including common allergens.",
+      "Tolerance develops when foods are eaten. Stopping all new foods works against that."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Who does what in allergy care",
+      "t": [
+       "|Provider|Role",
+       "|Pharmacist|Often first contact for mild reactions. Advises on antihistamines, avoidance and follow-up. Does not diagnose",
+       "|Family physician|Presumptive diagnosis, treatment plan, referral to an allergist",
+       "|Allergist|Confirms the allergy, educates, builds the long-term plan"
+      ]
+     },
+     {
+      "h": "Managing food allergy",
+      "t": [
+       "- Avoid the food",
+       "- Epinephrine autoinjector is the standard of care. Blue to the sky, orange to the thigh",
+       "- Oral immunotherapy: small increasing doses so an accidental exposure causes no reaction",
+       "- Extensively baked milk and egg",
+       "- Children will likely outgrow milk and egg allergies, but are unlikely to outgrow others"
+      ]
+     },
+     {
+      "h": "Preventing food allergy",
+      "t": [
+       "- Dual antigen hypothesis: sensitization happens through the skin, tolerance happens when the food is eaten",
+       "- Introduce allergenic foods early, at 4 to 6 months (LEAP and EAT studies)",
+       "- Do not rub food proteins on the skin, such as coconut oil on eczema",
+       "- Hygiene hypothesis: fewer early infections may explain rising allergy. Th1 protects against allergy and Th2 promotes it"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Venom allergy",
@@ -172,7 +542,53 @@
     "W15 M2",
     "W15 3.2",
     "W15 3.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "He hit a nest in the ground while mowing. That points to yellow jackets.",
+      "Hives with shortness of breath is a systemic extracutaneous reaction, not a large local one.",
+      "After anaphylaxis, venom is tested with intradermal tests. Venom immunotherapy then lowers the risk of a systemic reaction to under 5%.",
+      "He takes metoprolol. Beta blockers raise venom risk and can interfere with treatment of the reaction."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Types of sting reaction",
+      "t": [
+       "|Reaction|Features",
+       "|Normal local|Pain, itch, redness, swelling for a few hours",
+       "|Large local|Swelling over 10 cm for 1 to 2 days",
+       "|Systemic cutaneous (children)|Flushing, itch, hives not next to the sting",
+       "|Systemic extracutaneous|Several organs: bronchospasm, airway swelling, low BP, GI, arrhythmia",
+       "EpiPen and venom immunotherapy are for systemic extracutaneous reactions only."
+      ]
+     },
+     {
+      "h": "Stinging insects",
+      "t": [
+       "|Family|Insects",
+       "|Apidae|Honeybee (barbed stinger), bumblebee",
+       "|Vespidae|Yellow jacket, hornets",
+       "|Polistinae|Paper wasp",
+       "|Formicidae|Fire ant, jumper ant, harvester ant",
+       "Avoid stings: watch for nests in bushes or the ground when mowing, cover trash, do not go barefoot outdoors."
+      ]
+     },
+     {
+      "h": "Venom allergy facts",
+      "t": [
+       "- Risk factors: beta blockers, ACE inhibitors, older age, frequent stings, mast cell disorders",
+       "- Venom immunotherapy lowers the risk of a systemic reaction to under 5% and reduces death from a sting",
+       "- Many lose sensitivity: after 7 years, 70% who tested positive did not react to a sting",
+       "- Beta blockers can interfere with treatment of an allergic reaction"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Drug allergy",
@@ -189,7 +605,41 @@
    "l": [
     "W15 3.3",
     "W15 M1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Her label rests on a rash at age 5 during an ear infection with a fever, which she does not remember.",
+      "A rash during treatment most often comes from the infection itself.",
+      "Over 90% of people with a penicillin label are not allergic, and immediate allergy wanes over 10 years.",
+      "She had no blistering, mucosal or organ involvement. That makes her a candidate for penicillin skin testing."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Penicillin allergy labels",
+      "t": [
+       "- Over 90% of people labelled allergic are not allergic on testing",
+       "- Immediate allergy wanes: 80% are not allergic after 10 years of avoidance",
+       "- Delayed reactions persist throughout life",
+       "- Skin prick testing is the most reliable drug test, with over 95% NPV",
+       "- An oral drug challenge can be single step, or two step with 10% then 90% of the dose",
+       "- Risk rises with high molecular weight drugs, topical over IV or IM over oral, and frequent or prolonged dosing"
+      ]
+     },
+     {
+      "h": "Adverse drug reactions",
+      "t": [
+       "|Type|Meaning|Examples",
+       "|A|Predictable|Overdose, side effects, drug interactions",
+       "|B|Unpredictable|Intolerance, idiosyncrasy, immune drug allergy, pseudoallergy"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Hypersensitivity",
@@ -205,7 +655,41 @@
    "e": "Correct: B. Rash, fever and joint pain while on amoxicillin, starting days into the course, fit a serum sickness-like reaction. This is a type III immune complex reaction, where complexes deposit in vessel basement membranes.\nA: Type IV reactions include contact dermatitis, morbilliform eruptions and SJS/TEN, not arthritis with fever. Right for: contact dermatitis, morbilliform eruptions and SJS/TEN.\nC: Rheumatic fever follows untreated strep by 1 to 5 weeks. He is on treatment, and the rash is urticarial. Right for: arthritis 1 to 5 weeks after untreated strep.\nD: Type I reactions are immediate, with hives, wheeze or low BP within minutes of a dose. Right for: hives, wheeze or low BP within minutes.\nE: Type II reactions destroy cells, as in drug-induced cytopenia or hemolytic anemia. Right for: drug-induced cytopenia or hemolytic anemia.\nRed herring: His strep throat tempts rheumatic fever, his cousin's arthritis tempts a rheumatologic disease, and the bee sting tempts IgE allergy. The drug timing with fever, rash and joint pain fits serum sickness.\nTakeaway: Do not give the drug again after these reactions without an allergist or clinical pharmacologist.",
    "l": [
     "W15 M1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "On day 8 of amoxicillin he has fever, an urticarial rash and swollen knees and ankles.",
+      "Rash, fever and joint pain days into a drug course is a serum sickness-like reaction.",
+      "Drug and antibody form immune complexes that deposit in vessel walls. That is type III.",
+      "Type I would start within minutes to an hour, not on day 8 with arthritis."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Serum sickness-like reaction",
+      "t": [
+       "- Rash, fever and joint pain that start days into a drug course",
+       "- Type III: immune complexes of antigen with IgM or IgG deposit in vessel basement membranes",
+       "- Complement and Fc receptors recruit and activate leukocytes",
+       "- Immune complex disease is common in autoimmunity"
+      ]
+     },
+     {
+      "h": "Gell and Coombs reactions",
+      "t": [
+       "|Type|Mechanism|Example",
+       "|I|IgE, mast cells, eosinophils|Allergic rhinitis, food allergy, anaphylaxis",
+       "|II|IgG or IgM against cell surfaces|Drug-induced cytopenia, hemolytic anemia",
+       "|III|Immune complexes in vessel walls|Serum sickness",
+       "|IV|T cells, delayed|SJS/TEN, contact dermatitis"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Autoimmunity",
@@ -222,7 +706,54 @@
    "l": [
     "W15 M4",
     "W15 M5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She has symmetric small joint arthritis of the hands, with long morning stiffness, a positive ACPA and the shared epitope.",
+      "The HLA-DRB1 shared epitope binds citrullinated self-proteins strongly.",
+      "Smoking and her periodontal disease (P. gingivalis) promote citrullination.",
+      "T and B cells activate, B cells make ACPA, and the joints are destroyed."
+     ]
+    },
+    "flow": {
+     "h": "How RA develops",
+     "s": [
+      "HLA-DRB1 shared epitope :: encodes MHC II-SE",
+      "Smoking and gum disease :: citrullinate self-proteins",
+      "MHC-SE binds citrullinated self-proteins strongly",
+      "T and B cells activate :: pro-inflammatory cytokines",
+      "B cells make ACPA :: joint destruction"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "How tolerance breaks",
+      "t": [
+       "|Mechanism|Example",
+       "|Defective deletion (Fas, Fas ligand)|MS, RA, lupus",
+       "|Superantigens|Link the TCR to MHC II and activate T cells nonspecifically",
+       "|Molecular mimicry|P. gingivalis antigen resembles alpha enolase in RA",
+       "|Release of sequestered antigen|Uveitis after eye injury, often transient",
+       "|Modified self-antigen|Citrullinated alpha enolase in RA",
+       "|Defective regulation|CD28 signals beat CTLA-4, weak Tregs, more Th1 than Th2"
+      ]
+     },
+     {
+      "h": "Autoimmune disease by mechanism",
+      "t": [
+       "|Mechanism|Disease and target",
+       "|Antibody|Graves (TSH receptor), myasthenia gravis (ACh receptor), SLE (dsDNA), autoimmune hemolytic anemia (RBCs)",
+       "|T cell|MS (myelin), type 1 diabetes (beta cells)",
+       "|Mixed|Rheumatoid arthritis",
+       "About 1 in 30 people have an autoimmune disease, more often women. MHC II genes (HLA) have the strongest link."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "HIV",
@@ -240,7 +771,42 @@
     "W15 O9",
     "W15 O10",
     "W15 1.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "He has untreated HIV with a CD4 of 90, thrush and weight loss.",
+      "Under 200, PJP is the classic risk. He has dyspnea, hypoxemia that worsens on walking and a high LDH.",
+      "An interstitial pattern on CXR with ground glass on CT completes the picture.",
+      "TMP-SMX is first line. Steroids are added if the disease is severe."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Pneumocystis pneumonia (PJP)",
+      "t": [
+       "- Risk: HIV with CD4 under 200, transplant, cancer, long-term steroids",
+       "- Fever, dyspnea, cough, hypoxemia",
+       "- High LDH in HIV, interstitial pattern on CXR, ground glass on CT",
+       "- Bronchoscopy stains: calcofluor, Gomori methenamine silver",
+       "- TMP-SMX first, clindamycin-primaquine second line, adjunctive steroids if severe"
+      ]
+     },
+     {
+      "h": "HIV infections by CD4 count",
+      "t": [
+       "|CD4|What to expect",
+       "|Over 500|The same infections as people without HIV, including TB",
+       "|Under 200|PJP",
+       "|Under 100|CMV",
+       "|Under 50|Disseminated MAC, CMV retinitis, lymphomas"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Opportunistic infection",
@@ -257,7 +823,50 @@
    "l": [
     "W15 O10",
     "W15 O11"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "He has HIV off treatment with a CD4 of 40, two weeks of headache and fever, and confusion.",
+      "His LP shows a high opening pressure and his CrAg is positive. Umbilicated papules on his face fit too.",
+      "He keeps pigeons. C. neoformans is linked to bird excreta.",
+      "Induction is amphotericin B plus flucytosine. Fluconazole comes after for consolidation and maintenance."
+     ]
+    },
+    "flow": {
+     "h": "Treating cryptococcal meningitis",
+     "s": [
+      "Induction :: amphotericin B plus flucytosine",
+      "Consolidation :: fluconazole",
+      "Maintenance :: fluconazole",
+      "Serial lumbar punctures :: track raised pressure and culture clearance"
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Cryptococcus",
+      "t": [
+       "- C. neoformans: worldwide, bird excreta and some trees. Meningitis and lung nodules",
+       "- C. gattii: tropics and the Pacific Northwest, with an outbreak in coastal BC from 1999 to 2010",
+       "- Headache, fever and fatigue like meningitis, plus umbilicated papules",
+       "- Test for cryptococcal antigen (CrAg) in serum or CSF"
+      ]
+     },
+     {
+      "h": "HIV infections by CD4 count",
+      "t": [
+       "|CD4|What to expect",
+       "|Over 500|The same infections as people without HIV, including TB",
+       "|Under 200|PJP",
+       "|Under 100|CMV",
+       "|Under 50|Disseminated MAC, CMV retinitis, lymphomas"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Opportunistic infection",
@@ -274,7 +883,45 @@
    "l": [
     "W15 O9",
     "W15 O10"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Seven weeks after a kidney transplant she has fever, leukopenia, low platelets and a mild rise in ALT.",
+      "That is CMV syndrome. A CMV positive donor into a CMV negative recipient raises the risk.",
+      "Blood cultures and urine are clear and her graft is not tender.",
+      "Monitor with CMV PCR and treat with ganciclovir or valganciclovir."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "CMV in the immunocompromised",
+      "t": [
+       "- 40 to 50% of people are infected. Spread by saliva, genital fluids, urine, pregnancy and birth",
+       "- Risk: HIV with CD4 under 100, organ or stem cell transplant, immunosuppressive drugs",
+       "- Reactivation: pneumonia, colitis, retinitis, meningoencephalitis, transverse myelitis",
+       "- CMV syndrome: fever, thrombocytopenia, leukopenia, mild hepatitis",
+       "- Monitor with CMV PCR. Treat with ganciclovir or valganciclovir. Letermovir is prophylaxis for transplant patients"
+      ]
+     },
+     {
+      "h": "Herpesviruses to know",
+      "t": [
+       "|Virus|Disease",
+       "|HSV-1, HSV-2|Cold sores, genital herpes, keratitis, encephalitis. Latent in the dorsal root ganglion",
+       "|VZV|Chickenpox, then shingles on reactivation",
+       "|CMV|Mono-like illness, congenital disease, disease in transplant patients",
+       "|EBV|Mononucleosis, lymphoma. Latent in B cells",
+       "|HHV-6|Roseola",
+       "|HHV-8|Kaposi sarcoma",
+       "All are double-stranded DNA viruses that stay latent and can reactivate."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Fungi",
@@ -291,7 +938,41 @@
    "l": [
     "W15 O9",
     "W15 O11"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "He is in DKA with a glucose of 28 and a pH of 7.18.",
+      "He has eye swelling, double vision and a black necrotic patch in his nose. That is rhinocerebral infection.",
+      "Wide, ribbon-like hyphae with few septations and 90 degree branching are Mucor or Rhizopus.",
+      "Treat with amphotericin B and urgent surgical debridement. Voriconazole is for Aspergillus."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Molds in the high-risk host",
+      "t": [
+       "|Mold|Setting|Clue|Treatment",
+       "|Aspergillus|Prolonged neutropenia, transplant, high-dose steroids, CGD|Galactomannan, CT chest|Voriconazole for 6 to 12 weeks",
+       "|Mucor, Rhizopus|Diabetes with high glucose and acidosis, transplant, cancer|Wide ribbon-like hyphae, few septations, 90 degree branching|Amphotericin B for 6+ weeks, surgery",
+       "Mucor thrives in a hyperglycemic, acidotic state. The rhinocerebral form involves the eyes, nose and sinuses."
+      ]
+     },
+     {
+      "h": "Antifungal classes",
+      "t": [
+       "|Class|Target|Examples",
+       "|Azoles|Lanosterol 14-alpha-demethylase, so no ergosterol|Fluconazole, voriconazole, posaconazole",
+       "|Echinocandins|Beta-1,3-D-glucan synthesis in the wall|Caspofungin, micafungin, anidulafungin",
+       "|Polyenes|Ergosterol in the membrane|Amphotericin B",
+       "Azoles inhibit human CYP450 too, so watch for drug interactions. Amphotericin B is nephrotoxic."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Fungi",
@@ -309,7 +990,41 @@
     "W15 O9",
     "W15 O10",
     "W15 O11"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "He has AML with 18 days of neutropenia and fever despite broad antibiotics.",
+      "Prolonged neutropenia and AML are high-risk settings for invasive mold.",
+      "New hemoptysis, lung nodules on CT and a positive galactomannan point to Aspergillus.",
+      "He got this while already on fluconazole prophylaxis. Treat with voriconazole for 6 to 12 weeks."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Molds in the high-risk host",
+      "t": [
+       "|Mold|Setting|Clue|Treatment",
+       "|Aspergillus|Prolonged neutropenia, transplant, high-dose steroids, CGD|Galactomannan, CT chest|Voriconazole for 6 to 12 weeks",
+       "|Mucor, Rhizopus|Diabetes with high glucose and acidosis, transplant, cancer|Wide ribbon-like hyphae, few septations, 90 degree branching|Amphotericin B for 6+ weeks, surgery",
+       "Mucor thrives in a hyperglycemic, acidotic state. The rhinocerebral form involves the eyes, nose and sinuses."
+      ]
+     },
+     {
+      "h": "Fever in the immunocompromised host",
+      "t": [
+       "- The same differential, plus opportunistic infections, plus context",
+       "- Presentations often differ from healthy people",
+       "- Cytokine-blocking drugs can hide fever",
+       "- High mold risk: CGD, allogeneic stem cell transplant, lung or heart transplant, AML or MDS",
+       "- Prophylaxis covers infections with no vaccine"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Antifungals",
@@ -324,7 +1039,48 @@
    "e": "Correct: A. Azoles inhibit fungal lanosterol 14-α-demethylase, a CYP450 enzyme, to stop ergosterol synthesis. They also inhibit human CYP450 enzymes, so drug interactions are a caution.\nB: Glucan synthesis inhibition is how echinocandins work, and they have few drug interactions. Right for: echinocandins.\nC: Fluconazole does need renal dose adjustment, and dose rules do not explain an interaction. Right for: no case.\nD: Membrane insertion is how amphotericin B works. Right for: amphotericin B.\nRed herring: Daily grapefruit tempts a food cause. The timing with fluconazole points to the drug.\nTakeaway: Azoles: QT prolongation and hepatotoxicity are also adverse effects.",
    "l": [
     "W15 O11"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "His INR rose and his muscles ache two weeks after starting fluconazole.",
+      "Azoles kill fungi by blocking a CYP450 enzyme that makes ergosterol.",
+      "They also inhibit human CYP450 enzymes, so other drugs build up.",
+      "His grapefruit habit has not changed in years, so it does not explain a new change."
+     ]
+    },
+    "flow": {
+     "h": "Why fluconazole changes other drugs",
+     "s": [
+      "Fluconazole blocks lanosterol 14-alpha-demethylase :: a CYP450 enzyme",
+      "The fungus cannot make ergosterol :: membrane leaks",
+      "Azoles also inhibit human CYP450 enzymes",
+      "Drugs cleared by CYP450 build up :: here warfarin and simvastatin"
+     ]
+    },
+    "more": [
+     {
+      "h": "Antifungal classes",
+      "t": [
+       "|Class|Target|Examples",
+       "|Azoles|Lanosterol 14-alpha-demethylase, so no ergosterol|Fluconazole, voriconazole, posaconazole",
+       "|Echinocandins|Beta-1,3-D-glucan synthesis in the wall|Caspofungin, micafungin, anidulafungin",
+       "|Polyenes|Ergosterol in the membrane|Amphotericin B",
+       "Azoles inhibit human CYP450 too, so watch for drug interactions. Amphotericin B is nephrotoxic."
+      ]
+     },
+     {
+      "h": "Antifungal side effects",
+      "t": [
+       "|Drug|Route|Adverse effects",
+       "|Fluconazole|Oral, IV|Headache, GI upset, QT prolongation, hepatotoxicity",
+       "|Voriconazole|Oral, IV|Raised creatinine, GI upset, QT prolongation, hepatotoxicity",
+       "|Echinocandins|IV|GI upset, rash, raised liver enzymes. Few drug interactions",
+       "|Amphotericin B|IV|Infusion reactions, nephrotoxicity"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Antifungals",
@@ -339,7 +1095,42 @@
    "e": "Correct: C. Amphotericin B is a polyene that inserts into the fungal cytoplasmic membrane, altering permeability and causing cell death. Its adverse effects include infusion reactions and nephrotoxicity.\nA: Fluconazole inhibits ergosterol synthesis through 14-α-demethylase. Right for: an azole that blocks 14-α-demethylase.\nB: Caspofungin inhibits glucan synthesis and does not insert into the membrane. Right for: an echinocandin.\nD: Voriconazole also works through 14-α-demethylase. Right for: an azole that blocks 14-α-demethylase.\nRed herring: The contrast tempts contrast nephropathy. The mechanism in the stem names a polyene.\nTakeaway: Cryptococcal meningitis induction: amphotericin B plus flucytosine.",
    "l": [
     "W15 O11"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The drug inserts into the fungal membrane and kills the cell. That is a polyene, amphotericin B.",
+      "Chills and fever during each infusion are its infusion reactions.",
+      "Nephrotoxicity is its other main adverse effect, so the doubled creatinine fits.",
+      "Voriconazole can raise creatinine too, but it blocks ergosterol synthesis rather than inserting into the membrane."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Antifungal side effects",
+      "t": [
+       "|Drug|Route|Adverse effects",
+       "|Fluconazole|Oral, IV|Headache, GI upset, QT prolongation, hepatotoxicity",
+       "|Voriconazole|Oral, IV|Raised creatinine, GI upset, QT prolongation, hepatotoxicity",
+       "|Echinocandins|IV|GI upset, rash, raised liver enzymes. Few drug interactions",
+       "|Amphotericin B|IV|Infusion reactions, nephrotoxicity"
+      ]
+     },
+     {
+      "h": "Antifungal classes",
+      "t": [
+       "|Class|Target|Examples",
+       "|Azoles|Lanosterol 14-alpha-demethylase, so no ergosterol|Fluconazole, voriconazole, posaconazole",
+       "|Echinocandins|Beta-1,3-D-glucan synthesis in the wall|Caspofungin, micafungin, anidulafungin",
+       "|Polyenes|Ergosterol in the membrane|Amphotericin B",
+       "Azoles inhibit human CYP450 too, so watch for drug interactions. Amphotericin B is nephrotoxic."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Hypersensitivity",
@@ -354,7 +1145,32 @@
    "e": "Correct: D. Type II reactions use IgM or IgG against cell surface agents, leading to destruction of cells. Drug-induced cytopenia is the classic example.\nA: Type III deposits immune complexes in vessels, as in serum sickness. Right for: serum sickness.\nB: Type IV is cell-mediated, as in SJS/TEN or contact dermatitis. Right for: SJS/TEN or contact dermatitis.\nC: Type I is IgE-mediated, as in anaphylaxis or allergic rhinitis. Right for: anaphylaxis or allergic rhinitis.\nRed herring: The heparin flushes tempt a heparin cause. The antibody binds only with penicillin.\nTakeaway: Type II penicillin reactions: hemolytic anemia, thrombocytopenia, interstitial nephritis.",
    "l": [
     "W15 M1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "His platelets fall on day 10 of penicillin, and IgG binds his platelets only when penicillin is there.",
+      "IgG or IgM against a cell surface that leads to cell destruction is type II.",
+      "Drug-induced cytopenia is the classic example.",
+      "Type III complexes deposit in vessel walls instead of coating one cell type."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Gell and Coombs reactions",
+      "t": [
+       "|Type|Mechanism|Example",
+       "|I|IgE, mast cells, eosinophils|Allergic rhinitis, food allergy, anaphylaxis",
+       "|II|IgG or IgM against cell surfaces|Drug-induced cytopenia, hemolytic anemia",
+       "|III|Immune complexes in vessel walls|Serum sickness",
+       "|IV|T cells, delayed|SJS/TEN, contact dermatitis"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Allergy",
@@ -386,7 +1202,41 @@
    "l": [
     "W15 3.1",
     "W15 3.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The dual antigen hypothesis says food on broken skin sensitizes, and food eaten builds tolerance.",
+      "So introduce allergenic foods early, at 4 to 6 months.",
+      "Rubbing coconut oil on eczema is skin exposure to a food protein, which is the wrong route.",
+      "Delaying peanut or waiting for the eczema to clear keeps the gut from building tolerance."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Preventing food allergy",
+      "t": [
+       "- Dual antigen hypothesis: sensitization happens through the skin, tolerance happens when the food is eaten",
+       "- Introduce allergenic foods early, at 4 to 6 months (LEAP and EAT studies)",
+       "- Do not rub food proteins on the skin, such as coconut oil on eczema",
+       "- Hygiene hypothesis: fewer early infections may explain rising allergy. Th1 protects against allergy and Th2 promotes it"
+      ]
+     },
+     {
+      "h": "Managing food allergy",
+      "t": [
+       "- Avoid the food",
+       "- Epinephrine autoinjector is the standard of care. Blue to the sky, orange to the thigh",
+       "- Oral immunotherapy: small increasing doses so an accidental exposure causes no reaction",
+       "- Extensively baked milk and egg",
+       "- Children will likely outgrow milk and egg allergies, but are unlikely to outgrow others"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Allergy testing",
@@ -401,7 +1251,40 @@
    "e": "Correct: B. A positive skin prick test is a wheal at least 3 mm larger than the negative control. Saline is 1 mm, so a positive needs 4 mm or more. Grass at 5 mm is positive. Ragweed at 3 mm is not.\nA: Ragweed does not meet the cutoff and grass does. Right for: no case.\nC: Ragweed at 3 mm is only 2 mm above the saline control. Right for: no case.\nD: Grass is 4 mm above the saline control, which meets the cutoff. Right for: no case.\nRed herring: The 3 mm ragweed wheal tempts you to use 3 mm as an absolute size. The cutoff is relative to the negative control.\nTakeaway: Positive control is histamine. Negative control is saline.",
    "l": [
     "W15 M3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A positive wheal is at least 3 mm larger than the negative control.",
+      "Saline gave 1 mm, so a positive needs 4 mm or more.",
+      "Grass at 5 mm is positive. Ragweed at 3 mm is not.",
+      "Her histamine control at 6 mm shows her skin can react, so the negatives are believable."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Skin prick or intradermal test",
+      "t": [
+       "|Feature|Skin prick|Intradermal",
+       "|Used for|Foods, environmental allergens, penicillin|Drugs, venom after anaphylaxis",
+       "|Sensitivity|57 to 97%|60 to 95%",
+       "|Specificity|70 to 94%|32 to 89%",
+       "|Positive|Wheal at least 3 mm above the negative control|Wheal at least 3 mm above the negative control",
+       "Histamine is the positive control and saline the negative control. RAST measures specific IgE in the blood. Oral challenge is the gold standard."
+      ]
+     },
+     {
+      "h": "Antihistamines and skin tests",
+      "t": [
+       "Antihistamines blunt the wheal to both histamine and allergens, so they are stopped for several days before skin testing. A good histamine wheal shows the skin can still react."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Tolerance",
@@ -416,7 +1299,52 @@
    "e": "Correct: A. In the periphery, CTLA-4 (CD152) binds CD80 and blocks signal 2, causing anergy. Blocking CTLA-4 lets co-stimulation through CD28 win, so self-reactive T cells activate.\nB: Sequestered antigen release follows tissue injury, as in uveitis. Right for: autoimmunity after tissue injury, as in uveitis.\nC: B cell negative selection happens in the bone marrow during development. Right for: B cell tolerance during development.\nD: Central deletion happens in the thymus during development, not after a drug in adulthood. Right for: T cell tolerance during development.\nRed herring: The tumour response tempts an anti-cancer mechanism. The autoimmune effects point to lost peripheral tolerance.\nTakeaway: Defective immune responses: activation (CD28:CD80) outweighs inhibition (CTLA-4:CD80).",
    "l": [
     "W15 M4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "CTLA-4 (CD152) binds CD80 and blocks signal 2. That causes anergy in the periphery.",
+      "Blocking CTLA-4 lets CD28 win. Self-reactive T cells that were held back now activate.",
+      "Her tumour shrinks, and her thyroid and colon come under attack too.",
+      "Central deletion happens in the thymus before T cells leave. The drug acts on mature T cells."
+     ]
+    },
+    "flow": {
+     "h": "Signal 2 and CTLA-4",
+     "s": [
+      "T cell sees self-antigen on MHC :: signal 1",
+      "CD28 binds CD80 :: signal 2, the T cell activates",
+      "CTLA-4 (CD152) binds CD80 instead :: no signal 2, anergy",
+      "Drug blocks CTLA-4 :: CD28 wins, self-reactive T cells activate"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "How tolerance works",
+      "t": [
+       "|Level|Where|How",
+       "|Central|Bone marrow and thymus|Immature self-reactive lymphocytes are deleted",
+       "|Peripheral|Spleen and lymph nodes|Ignorance, anergy, deletion by Fas ligand, suppression by Tregs (IL-10, TGF-beta)",
+       "Anergy works by blocking CD28 from binding CD80. CTLA-4 is the brake that does this."
+      ]
+     },
+     {
+      "h": "How tolerance breaks",
+      "t": [
+       "|Mechanism|Example",
+       "|Defective deletion (Fas, Fas ligand)|MS, RA, lupus",
+       "|Superantigens|Link the TCR to MHC II and activate T cells nonspecifically",
+       "|Molecular mimicry|P. gingivalis antigen resembles alpha enolase in RA",
+       "|Release of sequestered antigen|Uveitis after eye injury, often transient",
+       "|Modified self-antigen|Citrullinated alpha enolase in RA",
+       "|Defective regulation|CD28 signals beat CTLA-4, weak Tregs, more Th1 than Th2"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Autoimmunity",
@@ -431,7 +1359,34 @@
    "e": "Correct: C. Molecular mimicry occurs when self-antigens look like foreign antigens. Coxsackie B shares antigens with myocardium, causing myocarditis.\nA: Citrullination is the self-antigen modification in RA. Right for: RA.\nB: Superantigens cause polyclonal T cell activation, as in Kawasaki disease. Right for: Kawasaki disease.\nD: HLA-B27 is linked to ankylosing spondylitis. Right for: ankylosing spondylitis.\nRed herring: His sister's diabetes tempts a genetic answer. The viral trigger with myocarditis points to mimicry.\nTakeaway: Infection triggers autoimmunity through superantigens, molecular mimicry and self-antigen release.",
    "l": [
     "W15 M4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "He has myocarditis 2 weeks after a Coxsackie B illness.",
+      "Molecular mimicry happens when self-antigens look like foreign antigens.",
+      "Coxsackie B shares antigens with heart muscle. Antibodies and T cells made against the virus also hit the myocardium.",
+      "His sister's type 1 diabetes is a red herring for this question."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "How tolerance breaks",
+      "t": [
+       "|Mechanism|Example",
+       "|Defective deletion (Fas, Fas ligand)|MS, RA, lupus",
+       "|Superantigens|Link the TCR to MHC II and activate T cells nonspecifically",
+       "|Molecular mimicry|P. gingivalis antigen resembles alpha enolase in RA",
+       "|Release of sequestered antigen|Uveitis after eye injury, often transient",
+       "|Modified self-antigen|Citrullinated alpha enolase in RA",
+       "|Defective regulation|CD28 signals beat CTLA-4, weak Tregs, more Th1 than Th2"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Autoimmunity",
@@ -446,7 +1401,32 @@
    "e": "Correct: B. Graves' disease is an organ-specific, antibody-mediated autoimmune disease targeting the thyroid-stimulating hormone receptor.\nA: Citrullinated proteins are the target in RA, a mixed disease. Right for: RA.\nC: Double-stranded DNA is the target in SLE, her aunt's disease. Right for: SLE.\nD: T cell-mediated diseases include type 1 diabetes and multiple sclerosis. Right for: type 1 diabetes and multiple sclerosis.\nRed herring: Her aunt's lupus tempts dsDNA. The thyroid picture points to Graves'.\nTakeaway: Graves' disease is associated with HLA-DR3 and is 4 to 5 times more common in women.",
    "l": [
     "W15 M5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Weight loss, tremor, heat intolerance, bulging eyes, a suppressed TSH and a diffuse goitre fit Graves' disease.",
+      "Graves is organ-specific and antibody-mediated.",
+      "The antibodies target the TSH receptor.",
+      "Anti-dsDNA belongs to SLE, which her aunt has, not to her."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Autoimmune disease by mechanism",
+      "t": [
+       "|Mechanism|Disease and target",
+       "|Antibody|Graves (TSH receptor), myasthenia gravis (ACh receptor), SLE (dsDNA), autoimmune hemolytic anemia (RBCs)",
+       "|T cell|MS (myelin), type 1 diabetes (beta cells)",
+       "|Mixed|Rheumatoid arthritis",
+       "About 1 in 30 people have an autoimmune disease, more often women. MHC II genes (HLA) have the strongest link."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Vaccine reporting",
@@ -461,7 +1441,56 @@
    "e": "Correct: B. Report serious or unexpected events with a temporal link and no clear alternative cause. Proof of causation is not required. In Ontario, clinicians report AEFIs to the local public health unit. Routine mild expected effects generally do not need reporting.\nA: Waiting for proof misses the purpose of reporting. Right for: no case.\nC: Proof of causation is not required to report. Right for: no case.\nD: Mild expected effects such as a sore arm and low fever generally need no report. Right for: no case.\nRed herring: The word expected tempts you to skip the seizure, but it is serious with a temporal link.\nTakeaway: Assess and treat the patient before deciding whether to report.",
    "l": [
     "W15 O5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Hives within minutes needing epinephrine is serious, so she reports it.",
+      "A febrile seizure 9 days after MMRV with no other cause is serious with a time link, so she reports it too.",
+      "Proof that the vaccine caused it is not required to report.",
+      "A sore arm and low fever are mild expected effects and generally need no report."
+     ]
+    },
+    "flow": {
+     "h": "Where an AEFI report goes",
+     "s": [
+      "AEFI form :: sent to the local public health unit",
+      "Local :: medical officer or public health nurse reviews it and advises on future vaccines",
+      "Provincial :: the provincial public health hub reviews all local reports",
+      "National :: Canadian AEFI Surveillance System at PHAC",
+      "Global :: WHO International Drug Monitoring program"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Who reports an AEFI",
+      "t": [
+       "- In Ontario, providers who give vaccines are required by law to report AEFIs",
+       "- Patients and the public can report too, on the same form",
+       "- Proof that the vaccine caused the event is not needed",
+       "- Serious or unexpected events with a time link and no clear other cause get reported",
+       "- Routine mild expected effects, such as a sore arm, generally do not",
+       "- Vaccine makers report all serious adverse events to Health Canada"
+      ]
+     },
+     {
+      "h": "Known vaccine adverse events",
+      "t": [
+       "|Vaccine|Event|Frequency",
+       "|Rotavirus (live)|Intussusception|1 to 2 per 100,000",
+       "|MMR (live)|Febrile seizures|3 to 9 per 10,000",
+       "|MMR (live)|Thrombocytopenia|2 to 3 per 100,000",
+       "|MMR (live)|Anaphylaxis|3 to 10 per million",
+       "|Tetanus (toxoid)|Anaphylaxis|1 per million",
+       "|Hepatitis B (subunit)|Anaphylaxis|1 per million",
+       "|Acellular pertussis|Swollen limb at the injection site|2 to 6 per 100"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Food reactions",
@@ -476,7 +1505,32 @@
    "e": "Correct: C. An intolerance has a known mechanism that explains symptoms from a particular food, such as lactose intolerance.\nA: Immediate food allergy occurs within minutes to 1 hour, with skin, respiratory or cardiac signs. Right for: skin, breathing or heart signs within an hour.\nB: Food pollen syndrome is an immediate oral reaction, with oral pruritis. Right for: oral itch from raw fruit in a pollen-allergic patient.\nD: An aversion has no mechanism and is not reproducible when the food is blinded. Right for: a dislike with no mechanism.\nRed herring: Her brother's peanut allergy tempts a family allergy label. The GI timing and lactose pattern fit intolerance.\nTakeaway: Over 20% of people change their diet because they believe they have an allergy.",
    "l": [
     "W15 3.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She gets bloating, cramps and diarrhea 2 hours after milk every time, but not after hard cheese.",
+      "She has no hives, lip swelling or wheeze.",
+      "A known mechanism, lactose intolerance, explains the symptoms. That is an intolerance.",
+      "Immediate food allergy would start within an hour with skin, breathing or heart signs."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Allergy, intolerance or aversion",
+      "t": [
+       "|Term|Meaning",
+       "|Allergy|An immune mechanism explains the symptoms",
+       "|Intolerance|A known mechanism explains symptoms from that food, such as lactose intolerance",
+       "|Aversion|No mechanism, and not reproducible when blinded",
+       "Immediate food allergy starts within 1 hour. Non-immediate reactions take hours, with vomiting or diarrhea."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Anaphylaxis",
@@ -491,7 +1545,41 @@
    "e": "Correct: A. EpiPen Jr gives 0.15 mg for patients up to 30 kg. Switch at 25 kg, since children keep growing and the higher dose is safe. EpiPen gives 0.3 mg.\nB: Switch at 25 kg, not 40 kg. Right for: no case.\nC: Antihistamines do not replace epinephrine. Epinephrine is the only treatment proven for an acute reaction. Right for: no case.\nD: At 23 kg he is still in the EpiPen Jr range. Right for: a child 25 kg or more.\nRed herring: His brother's autoinjector tempts the adult dose. Weight decides.\nTakeaway: Blue to the sky, orange to the thigh.",
    "l": [
     "W15 M2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "He weighs 23 kg. EpiPen Jr gives 0.15 mg and covers up to 30 kg.",
+      "Switch to the 0.3 mg EpiPen at about 25 kg, since children keep growing and the higher dose is safe.",
+      "EpiPen Jr only covers up to 30 kg, so waiting until 40 kg goes past its range.",
+      "His brother's adult device does not apply. Weight decides."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Epinephrine autoinjectors",
+      "t": [
+       "|Device|Dose|Use",
+       "|EpiPen Jr|0.15 mg|Up to 30 kg, switching at about 25 kg",
+       "|EpiPen|0.3 mg|25 kg and up",
+       "Children keep growing and the higher dose is safe, so switch early. Antihistamines never replace epinephrine."
+      ]
+     },
+     {
+      "h": "Managing food allergy",
+      "t": [
+       "- Avoid the food",
+       "- Epinephrine autoinjector is the standard of care. Blue to the sky, orange to the thigh",
+       "- Oral immunotherapy: small increasing doses so an accidental exposure causes no reaction",
+       "- Extensively baked milk and egg",
+       "- Children will likely outgrow milk and egg allergies, but are unlikely to outgrow others"
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {
