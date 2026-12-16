@@ -858,14 +858,17 @@ function savePrefs(){ cue=false; put(PREF_KEY, prefs); }
 
 function renderBuild(){
   document.documentElement.removeAttribute("data-b");
-  const srcN = s => Q.filter(q=>q.k===s).length;
+  /* Source counts follow the ticked weeks and Narrow down, like the week counts. srcAll only decides
+     whether a source has any questions yet. */
+  const srcAll = s => Q.filter(q=>q.k===s).length;
+  const srcN = s => Q.filter(q=>q.k===s && prefs.weeks.includes(q.w) && narrow(q)).length;
   const inSrc = Q.filter(q=>prefs.src[q.k] && narrow(q));
   const wN = w => inSrc.filter(q=>q.w===w).length;
   const wDone = w => { const qs=inSrc.filter(q=>q.w===w); return qs.length ? qs.filter(q=>state(q)!=="new").length/qs.length : 0; };
   const blocks = Object.keys(D.blocks).map(Number);
   const weeksOf = b => Object.keys(D.weeks).map(Number).filter(w=>WEEK_BLOCK(w)===b);
   /* Sources sit in one row above the weeks: Nexus, then Elentra with its two kinds nested in one group. */
-  const srcBtn = (k, name, desc, n) => `<button class="sch" data-src="${k}" aria-pressed="${!!prefs.src[k] && n>0}" ${n?"":"disabled"} title="${desc}"><span class="bx" aria-hidden="true"></span><b>${name}</b><span class="cnt">${n||"Soon"}</span></button>`;
+  const srcBtn = (k, name, desc, n) => `<button class="sch" data-src="${k}" aria-pressed="${!!prefs.src[k] && srcAll(k)>0}" ${srcAll(k)?"":"disabled"} title="${desc}"><span class="bx" aria-hidden="true"></span><b>${name}</b><span class="cnt">${srcAll(k)?n:"Soon"}</span></button>`;
   const elOn = ["ra","sa"].filter(k=>prefs.src[k]).length, elN = srcN("ra")+srcN("sa");
   const sub = (k, name, desc) => `<button class="sch sub2" data-sub="${k}" role="checkbox" aria-checked="${!!prefs.src[k]}" title="${desc}"><span class="bx" aria-hidden="true"></span>${name}<span class="cnt">${srcN(k)}</span></button>`;
   const elBox = `<span class="sgrp ${elOn?"on":""}" role="group" aria-label="Elentra"><button class="sch" data-el role="checkbox" aria-checked="${elOn===2?"true":elOn?"mixed":"false"}" title="Readiness assessments and weekly self-assessments from the course"><span class="bx" aria-hidden="true"></span><b>Elentra</b><span class="cnt">${elN}</span></button>${sub("ra","Readiness","Readiness assessments")}${sub("sa","Self-assessments","Weekly self-assessments")}</span>`;
