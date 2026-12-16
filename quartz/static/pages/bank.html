@@ -732,7 +732,7 @@ let cue = false;
 /* Narrow down and (on phones) the session settings fold away. They stay as you left them while the page is open. */
 let narOpen = false, setsOpenPhone = false;
 const wide = () => matchMedia("(min-width: 861px)").matches;
-const setsOpen = () => setsOpenPhone;   // Settings start folded at every width (the summary line shows them) and stay as you leave them
+const setsOpen = () => wide() || setsOpenPhone;   // open on wide screens, folded into one Settings line on phones
 /* Mode and timer, kept for each tab: Build your own, Practice test, Final exam. */
 const MODE0 = {custom:"tutor", test:"test", exam:"test"}, TIMER0 = {custom:false, test:true, exam:true};
 const PER_Q = 90;   // seconds a question when the timer is on, about exam pace
@@ -961,7 +961,7 @@ function renderBuild(){
   document.querySelectorAll("[data-md]").forEach(b=>b.onclick=()=>{ prefs.modes[prefs.kind]=b.dataset.md; savePrefs(); renderBuild(); focusSel(`[data-md="${b.dataset.md}"]`); });
   document.querySelectorAll("[data-tm]").forEach(b=>b.onclick=()=>{ prefs.timer[prefs.kind]=b.dataset.tm==="1"; savePrefs(); renderBuild(); focusSel(`[data-tm="${b.dataset.tm}"]`); });
   wireNarrow(); wireData(); wireYou();
-  const se=$("#sets"); if(se) se.ontoggle=()=>{ setsOpenPhone=se.open; };
+  const se=$("#sets"); if(se) se.ontoggle=()=>{ if(!wide()) setsOpenPhone=se.open; };
   const nr=$("#nar"); if(nr) nr.ontoggle=()=>{ narOpen=nr.open; };
   const cr=$("#cuereset"); if(cr) cr.onclick=()=>{ prefs=Object.assign(defaultPrefs(), {clock:prefs.clock}); savePrefs(); renderBuild(); focusSel("[data-kind]"); };
   const cx=$("#cueok"); if(cx) cx.onclick=()=>{ cue=false; renderBuild(); };
