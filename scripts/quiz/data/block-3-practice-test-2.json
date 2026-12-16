@@ -13,7 +13,7 @@
     "Acute lymphoblastic leukemia"
    ],
    "a": 0,
-   "e": "Correct: A. Only the red cell line is low, with severe reticulocytopenia, normochromic cells and no splenomegaly. That fits pure red cell aplasia, and Diamond Blackfan anemia is a listed cause in young children.\nB: Myelophthisis gives a leukoerythroblastic film with teardrop cells.\nC: Aplastic anemia causes pancytopenia.\nD: Hereditary spherocytosis has a high reticulocyte count and spherocytes.\nE: ALL lowers other cell lines and shows blasts.\nRed herring: A litre of milk a day and a picky diet tempt iron deficiency, but his MCV and ferritin are normal. The recent cold tempts a transient viral suppression, but his WBC and platelets are normal. Only the red cell line is low, with very low retics: pure red cell aplasia.\nTakeaway: Low retics mean low production. High retics mean loss or destruction.",
+   "e": "Correct: A. Only the red cell line is low, with severe reticulocytopenia, normochromic cells and no splenomegaly. That fits pure red cell aplasia, and Diamond Blackfan anemia is a listed cause in young children.\nB: Myelophthisis gives a leukoerythroblastic film with teardrop cells. Right for: marrow infiltration by cancer or fibrosis.\nC: Aplastic anemia causes pancytopenia. Right for: low red cells, white cells and platelets with a fatty, empty marrow.\nD: Hereditary spherocytosis has a high reticulocyte count and spherocytes. Right for: a hemolytic anemia with spherocytes, a negative DAT and a family history.\nE: ALL lowers other cell lines and shows blasts. Right for: a child with pancytopenia, bone pain and lymphoblasts.\nRed herring: A litre of milk a day and a picky diet tempt iron deficiency, but his MCV and ferritin are normal. The recent cold tempts a transient viral suppression, but his WBC and platelets are normal. Only the red cell line is low, with very low retics: pure red cell aplasia.\nTakeaway: Low retics mean low production. High retics mean loss or destruction.",
    "l": [
     "W9 3.4",
     "W9 3.1"
@@ -29,7 +29,7 @@
     "Severe neutropenia from a drug"
    ],
    "a": 3,
-   "e": "Correct: D. An ANC below 0.5 is severe. Antithyroid drugs are listed toxins that cause acquired neutropenia.\nA: Her neutropenia began after a new drug, which points to an acquired cause.\nB: Moderate is 0.5 to 0.99, and nothing points to B12 deficiency.\nC: Mild is 1 to 1.5, and her ANC is 0.4.\nRed herring: The sore throat and her sister's glandular fever tempt a viral cause, and the vegetarian diet tempts B12 deficiency. The timing after a listed antithyroid drug and an ANC under 0.5 make it severe drug-induced neutropenia.\nTakeaway: Neutropenia: ANC below 1.5. Severe below 0.5.",
+   "e": "Correct: D. An ANC below 0.5 is severe. Antithyroid drugs are listed toxins that cause acquired neutropenia.\nA: Her neutropenia began after a new drug, which points to an acquired cause. Right for: a newborn or infant with severe neutropenia and repeated infections.\nB: Moderate is 0.5 to 0.99, and nothing points to B12 deficiency. Right for: an ANC of 0.5 to 0.99 with macrocytosis and a low B12.\nC: Mild is 1 to 1.5, and her ANC is 0.4. Right for: an ANC of 1 to 1.5 after a recent viral illness.\nRed herring: The sore throat and her sister's glandular fever tempt a viral cause, and the vegetarian diet tempts B12 deficiency. The timing after a listed antithyroid drug and an ANC under 0.5 make it severe drug-induced neutropenia.\nTakeaway: Neutropenia: ANC below 1.5. Severe below 0.5.",
    "l": [
     "W11 2.2",
     "W11 2.1"
@@ -46,7 +46,7 @@
     "Infectious mononucleosis from EBV"
    ],
    "a": 4,
-   "e": "Correct: E. A young adult with sore throat, fever, tender nodes, a tender spleen and atypical lymphocytes surrounding red cells has EBV mononucleosis. Confirm with a Monospot test.\nA: A bacterial infection raises neutrophils, not lymphocytes.\nB: CLL affects older adults and shows smudge cells.\nC: Hodgkin lymphoma does not cause atypical lymphocytes in the blood.\nD: ALL shows blasts.\nRed herring: Her roommate's strep throat and the tonsillar exudate tempt bacterial tonsillitis, but a bacterial infection raises neutrophils, not lymphocytes. The rash after amoxicillin and atypical lymphocytes fit EBV mononucleosis.\nTakeaway: Do flow cytometry only if the lymphocytosis lasts more than 4 to 6 weeks.",
+   "e": "Correct: E. A young adult with sore throat, fever, tender nodes, a tender spleen and atypical lymphocytes surrounding red cells has EBV mononucleosis. Confirm with a Monospot test.\nA: A bacterial infection raises neutrophils, not lymphocytes. Right for: tonsillar exudate with a neutrophilia and a left shift.\nB: CLL affects older adults and shows smudge cells. Right for: an older adult with a high count of mature lymphocytes and smudge cells.\nC: Hodgkin lymphoma does not cause atypical lymphocytes in the blood. Right for: a young adult with painless nodes and Reed-Sternberg cells on biopsy.\nD: ALL shows blasts. Right for: a child with marrow failure and lymphoblasts on the film.\nRed herring: Her roommate's strep throat and the tonsillar exudate tempt bacterial tonsillitis, but a bacterial infection raises neutrophils, not lymphocytes. The rash after amoxicillin and atypical lymphocytes fit EBV mononucleosis.\nTakeaway: Do flow cytometry only if the lymphocytosis lasts more than 4 to 6 weeks.",
    "l": [
     "W11 1.5",
     "W11 1.1"
@@ -63,7 +63,7 @@
     "Rivaroxaban"
    ],
    "a": 1,
-   "e": "Correct: B. Warfarin inhibits vitamin K epoxide reductase (VKORC1), which lowers the vitamin K dependent factors.\nA: Dabigatran targets the active site of thrombin.\nC: Fondaparinux is a synthetic pentasaccharide that works through antithrombin.\nD: Argatroban targets the active site of thrombin.\nE: Rivaroxaban is a direct Xa inhibitor.\nRed herring: The spinach is a clue to dietary vitamin K interfering with the drug, not a separate problem. The question asks for the mechanism: warfarin inhibits VKORC1.\nTakeaway: Indirect drugs need antithrombin. Direct drugs do not.",
+   "e": "Correct: B. Warfarin inhibits vitamin K epoxide reductase (VKORC1), which lowers the vitamin K dependent factors.\nA: Dabigatran targets the active site of thrombin. Right for: an oral direct thrombin inhibitor.\nC: Fondaparinux is a synthetic pentasaccharide that works through antithrombin. Right for: an indirect Xa inhibitor with no effect on thrombin.\nD: Argatroban targets the active site of thrombin. Right for: an IV direct thrombin inhibitor, used in HIT.\nE: Rivaroxaban is a direct Xa inhibitor. Right for: an oral drug that blocks factor Xa directly.\nRed herring: The spinach is a clue to dietary vitamin K interfering with the drug, not a separate problem. The question asks for the mechanism: warfarin inhibits VKORC1.\nTakeaway: Indirect drugs need antithrombin. Direct drugs do not.",
    "l": [
     "W10 7.1"
    ]
@@ -79,7 +79,7 @@
     "Myelodysplastic syndrome"
    ],
    "a": 2,
-   "e": "Correct: C. A platelet count of 450 or more, erythromelalgia and ocular migraines, a megakaryocyte-rich marrow, JAK2 positivity and no reactive cause fit essential thrombocythemia.\nA: A reactive cause is ruled out by normal iron, CRP and history.\nB: CML gives a high WBC with basophilia.\nD: PV needs erythrocytosis, and his Hb is normal.\nE: MDS gives cytopenias and dysplasia.\nRed herring: Recent surgery and rheumatoid arthritis are classic causes of reactive thrombocytosis. A normal CRP, normal ferritin, quiet joints, JAK2 positivity and a megakaryocyte-rich marrow point to essential thrombocythemia.\nTakeaway: ET carries a risk of both thrombosis and bleeding.",
+   "e": "Correct: C. A platelet count of 450 or more, erythromelalgia and ocular migraines, a megakaryocyte-rich marrow, JAK2 positivity and no reactive cause fit essential thrombocythemia.\nA: A reactive cause is ruled out by normal iron, CRP and history. Right for: high platelets with iron deficiency, infection, inflammation or after splenectomy.\nB: CML gives a high WBC with basophilia. Right for: a very high WBC with basophils and t(9;22).\nD: PV needs erythrocytosis, and his Hb is normal. Right for: a high Hb with a low EPO and JAK2 positivity.\nE: MDS gives cytopenias and dysplasia. Right for: an older adult with cytopenias and dysplastic cells in the marrow.\nRed herring: Recent surgery and rheumatoid arthritis are classic causes of reactive thrombocytosis. A normal CRP, normal ferritin, quiet joints, JAK2 positivity and a megakaryocyte-rich marrow point to essential thrombocythemia.\nTakeaway: ET carries a risk of both thrombosis and bleeding.",
    "l": [
     "W11 6.2",
     "W11 6.3"
@@ -95,7 +95,7 @@
     "7-10 days"
    ],
    "a": 1,
-   "e": "Correct: B. A major transient risk factor such as surgery needs a minimum of 3 months.\nA: A minimum of 6 months is for clots linked to cancer.\nC: Staying on long term applies to idiopathic clots in men.\nD: 7 to 10 days is the minimum length of prophylaxis after surgery.\nRed herring: His brother's PE tempts you toward long-term treatment, but this clot has a major transient trigger, surgery, which sets a minimum of 3 months.\nTakeaway: Duration follows the cause: cancer 6 months, transient risk 3 months, idiopathic often long term.",
+   "e": "Correct: B. A major transient risk factor such as surgery needs a minimum of 3 months.\nA: A minimum of 6 months is for clots linked to cancer. Right for: a DVT in a patient with active cancer.\nC: Staying on long term applies to idiopathic clots in men. Right for: an unprovoked clot in a man with no transient trigger.\nD: 7 to 10 days is the minimum length of prophylaxis after surgery. Right for: clot prevention after surgery, not treatment of a clot.\nRed herring: His brother's PE tempts you toward long-term treatment, but this clot has a major transient trigger, surgery, which sets a minimum of 3 months.\nTakeaway: Duration follows the cause: cancer 6 months, transient risk 3 months, idiopathic often long term.",
    "l": [
     "W10 6.4"
    ]
@@ -111,7 +111,7 @@
     "Thrombotic thrombocytopenic purpura"
    ],
    "a": 4,
-   "e": "Correct: E. A very sick patient with neurological signs, severe thrombocytopenia, hemolytic anemia with schistocytes, normal clotting tests and a low ADAMTS-13 has TTP. Without ADAMTS-13, ultra-large vWF multimers build up and cause clotting.\nA: HUS follows a diarrheal illness and mainly injures the kidneys, with a normal ADAMTS-13.\nB: ITP has no hemolysis or schistocytes.\nC: HIT needs heparin exposure and causes thrombosis.\nD: DIC prolongs the INR and lowers fibrinogen.\nRed herring: Fever with confusion tempts meningitis or sepsis with DIC, but her INR and fibrinogen are normal. The mildly high creatinine tempts HUS, but there was no diarrhea and ADAMTS-13 is low. Neurological signs, schistocytes and severe thrombocytopenia mean TTP.\nTakeaway: TTP: plasma exchange, steroids and rituximab. Avoid platelet transfusions.",
+   "e": "Correct: E. A very sick patient with neurological signs, severe thrombocytopenia, hemolytic anemia with schistocytes, normal clotting tests and a low ADAMTS-13 has TTP. Without ADAMTS-13, ultra-large vWF multimers build up and cause clotting.\nA: HUS follows a diarrheal illness and mainly injures the kidneys, with a normal ADAMTS-13. Right for: a child with bloody diarrhea, then schistocytes and kidney failure.\nB: ITP has no hemolysis or schistocytes. Right for: isolated low platelets in a well patient.\nC: HIT needs heparin exposure and causes thrombosis. Right for: a platelet fall 5 to 10 days into heparin with a new clot.\nD: DIC prolongs the INR and lowers fibrinogen. Right for: sepsis or trauma with low platelets, a high INR and low fibrinogen.\nRed herring: Fever with confusion tempts meningitis or sepsis with DIC, but her INR and fibrinogen are normal. The mildly high creatinine tempts HUS, but there was no diarrhea and ADAMTS-13 is low. Neurological signs, schistocytes and severe thrombocytopenia mean TTP.\nTakeaway: TTP: plasma exchange, steroids and rituximab. Avoid platelet transfusions.",
    "l": [
     "W10 3.4",
     "W10 3.5"
@@ -131,7 +131,7 @@
     "β-thalassemia minor"
    ],
    "a": 3,
-   "e": "Correct: D. A Southeast Asian woman with a microcytic hemolytic anemia, splenomegaly, a normal HbA2 and a positive HbH inclusion body test has HbH disease, a form of α-thalassemia.\nA: Hereditary spherocytosis is not microcytic.\nB: Iron deficiency has a low ferritin.\nC: α-thalassemia trait gives only a mild anemia, without hemolysis or splenomegaly.\nE: β-thalassemia minor raises HbA2 and is common in Mediterraneans.\nRed herring: The heavy period tempts iron deficiency, but her ferritin is normal and iron never helped. A normal HbA2 rules out β-thalassemia minor. Hemolysis, a large spleen and a positive HbH test mean HbH disease, more than a simple α trait.\nTakeaway: α-thalassemia: silent carrier, trait, HbH disease, hydrops fetalis.",
+   "e": "Correct: D. A Southeast Asian woman with a microcytic hemolytic anemia, splenomegaly, a normal HbA2 and a positive HbH inclusion body test has HbH disease, a form of α-thalassemia.\nA: Hereditary spherocytosis is not microcytic. Right for: a hemolytic anemia with spherocytes and a negative DAT.\nB: Iron deficiency has a low ferritin. Right for: a microcytic anemia with low ferritin and a low RBC count.\nC: α-thalassemia trait gives only a mild anemia, without hemolysis or splenomegaly. Right for: mild microcytosis with a normal HbA2 and normal ferritin.\nE: β-thalassemia minor raises HbA2 and is common in Mediterraneans. Right for: mild microcytosis with a high HbA2.\nRed herring: The heavy period tempts iron deficiency, but her ferritin is normal and iron never helped. A normal HbA2 rules out β-thalassemia minor. Hemolysis, a large spleen and a positive HbH test mean HbH disease, more than a simple α trait.\nTakeaway: α-thalassemia: silent carrier, trait, HbH disease, hydrops fetalis.",
    "l": [
     "W9 2.2",
     "W9 2.1"
@@ -147,7 +147,7 @@
     "Stereotactic ablative radiation (SABR)"
    ],
    "a": 2,
-   "e": "Correct: C. IMRT maximizes the therapeutic ratio by sparing normal uninvolved tissues from high doses. Targeted radiation has improved the ability to spare the major salivary glands.\nA: High dose rate implants are also brachytherapy.\nB: Brachytherapy places radioactive isotopes near gynecologic and GU tumours.\nD: SABR gives extremely high doses in 1 to 5 highly focused treatments.\nRed herring: His fear of side effects tempts a brachytherapy implant, but brachytherapy is for gynecologic and GU tumours. Sparing nearby normal tissue from high doses is the goal of IMRT.\nTakeaway: Every tissue has a dose limit. Spinal cord, bowel, kidney and lungs often limit treatment.",
+   "e": "Correct: C. IMRT maximizes the therapeutic ratio by sparing normal uninvolved tissues from high doses. Targeted radiation has improved the ability to spare the major salivary glands.\nA: High dose rate implants are also brachytherapy. Right for: a short, intense internal dose to a gynecologic or GU tumour.\nB: Brachytherapy places radioactive isotopes near gynecologic and GU tumours. Right for: implant treatment of cervical or prostate cancer.\nD: SABR gives extremely high doses in 1 to 5 highly focused treatments. Right for: a small, well-defined tumour such as an early lung cancer.\nRed herring: His fear of side effects tempts a brachytherapy implant, but brachytherapy is for gynecologic and GU tumours. Sparing nearby normal tissue from high doses is the goal of IMRT.\nTakeaway: Every tissue has a dose limit. Spinal cord, bowel, kidney and lungs often limit treatment.",
    "l": [
     "W12 12.2",
     "W12 12.1"
@@ -164,7 +164,7 @@
     "Reactive neutrophilia"
    ],
    "a": 0,
-   "e": "Correct: A. An older adult with marrow failure, sternal tenderness, gum infiltration and large blasts with an Auer rod has AML, 80% of acute adult leukemias.\nB: CLL raises mature lymphocytes, with smudge cells.\nC: CML shows mature myeloid cells with basophilia, not blasts.\nD: ALL blasts have no granules or Auer rods, and ALL is mostly a childhood leukemia.\nE: A reactive neutrophilia shows mature cells and no blasts.\nRed herring: The dentist's gum disease, his wife's viral illness and the fever tempt an infection with a reactive neutrophilia. A reactive picture shows mature cells, not blasts. Large blasts with an Auer rod in an older adult mean AML. The benzene exposure is a risk factor, not a different diagnosis.\nTakeaway: AML: 7+3 induction over 4 to 6 months.",
+   "e": "Correct: A. An older adult with marrow failure, sternal tenderness, gum infiltration and large blasts with an Auer rod has AML, 80% of acute adult leukemias.\nB: CLL raises mature lymphocytes, with smudge cells. Right for: an older adult with lymphocytosis and smudge cells.\nC: CML shows mature myeloid cells with basophilia, not blasts. Right for: a very high WBC with myelocytes, basophils and t(9;22).\nD: ALL blasts have no granules or Auer rods, and ALL is mostly a childhood leukemia. Right for: a child with lymphoblasts and bone pain.\nE: A reactive neutrophilia shows mature cells and no blasts. Right for: infection with mature neutrophils and toxic granules.\nRed herring: The dentist's gum disease, his wife's viral illness and the fever tempt an infection with a reactive neutrophilia. A reactive picture shows mature cells, not blasts. Large blasts with an Auer rod in an older adult mean AML. The benzene exposure is a risk factor, not a different diagnosis.\nTakeaway: AML: 7+3 induction over 4 to 6 months.",
    "l": [
     "W11 4.1",
     "W11 4.2"
@@ -180,7 +180,7 @@
     "All of the above"
    ],
    "a": 2,
-   "e": "Correct: C. Mechanical valves cause intravascular hemolysis from high shear stress, and PNH is also intravascular.\nA: Both are extravascular.\nB: Hereditary spherocytosis is extravascular.\nD: Statements iii) and iv) are extravascular.\nRed herring: Spherocytes appear in both iii) and iv), and both destroy red cells, which tempts you to call them intravascular. They are removed in the spleen, so they are extravascular.\nTakeaway: Mechanical valve hemolysis shows schistocytes.",
+   "e": "Correct: C. Mechanical valves cause intravascular hemolysis from high shear stress, and PNH is also intravascular.\nA: Both are extravascular. Right for: no case.\nB: Hereditary spherocytosis is extravascular. Right for: no case.\nD: Statements iii) and iv) are extravascular. Right for: no case.\nRed herring: Spherocytes appear in both iii) and iv), and both destroy red cells, which tempts you to call them intravascular. They are removed in the spleen, so they are extravascular.\nTakeaway: Mechanical valve hemolysis shows schistocytes.",
    "l": [
     "W9 6.1",
     "W9 6.4"
@@ -196,7 +196,7 @@
     "Power equals the type I error rate"
    ],
    "a": 1,
-   "e": "Correct: B. A one-sided test is used when a difference is suspected in one direction only, and it needs a smaller sample size.\nA: Type II error is the false negative rate.\nC: A two-sided test is used when the direction of the difference is unknown.\nD: Power is 1 minus beta, the type II error rate.\nRed herring: The 80% power and 0.05 alpha are real numbers in the plan, but none of the wrong options use them correctly. The one-direction expectation is the clue to the one-sided test.\nTakeaway: Type I is a false positive. Type II is a false negative.",
+   "e": "Correct: B. A one-sided test is used when a difference is suspected in one direction only, and it needs a smaller sample size.\nA: Type II error is the false negative rate. Right for: a statement about type I error, the false positive rate.\nC: A two-sided test is used when the direction of the difference is unknown. Right for: a statement about a one-sided test.\nD: Power is 1 minus beta, the type II error rate. Right for: a statement about alpha, the type I error rate.\nRed herring: The 80% power and 0.05 alpha are real numbers in the plan, but none of the wrong options use them correctly. The one-direction expectation is the clue to the one-sided test.\nTakeaway: Type I is a false positive. Type II is a false negative.",
    "l": [
     "W11 11.2"
    ]
@@ -211,7 +211,7 @@
     "DDAVP with tranexamic acid"
    ],
    "a": 3,
-   "e": "Correct: D. DDAVP raises FVIII in mild hemophilia A, and tranexamic acid treats mucosal bleeding. Care is coordinated with the hemophilia centre.\nA: Platelets treat platelet disorders and thrombocytopenia.\nB: Vitamin K reverses warfarin.\nC: Cryoprecipitate replaces fibrinogen.\nRed herring: His cousin's factor concentrate tempts you to copy that plan. Severe hemophilia needs factor replacement, but mild hemophilia A responds to DDAVP, and tranexamic acid covers mucosal bleeding.\nTakeaway: Severe hemophilia needs factor replacement. Mild can use DDAVP.",
+   "e": "Correct: D. DDAVP raises FVIII in mild hemophilia A, and tranexamic acid treats mucosal bleeding. Care is coordinated with the hemophilia centre.\nA: Platelets treat platelet disorders and thrombocytopenia. Right for: bleeding with a low platelet count or a platelet function defect.\nB: Vitamin K reverses warfarin. Right for: a high INR on warfarin or from vitamin K deficiency.\nC: Cryoprecipitate replaces fibrinogen. Right for: bleeding with a fibrinogen below 1.5 g/L.\nRed herring: His cousin's factor concentrate tempts you to copy that plan. Severe hemophilia needs factor replacement, but mild hemophilia A responds to DDAVP, and tranexamic acid covers mucosal bleeding.\nTakeaway: Severe hemophilia needs factor replacement. Mild can use DDAVP.",
    "l": [
     "W10 5.4"
    ]
@@ -226,7 +226,7 @@
     "All of the above"
    ],
    "a": 0,
-   "e": "Correct: A. Liver disease, reticulocytosis, pseudo-macrocytosis and hypothyroidism are the non-megaloblastic causes of macrocytosis.\nB: This leaves out reticulocytosis.\nC: B12 deficiency is megaloblastic, a failure of DNA synthesis.\nD: Statement iv) is megaloblastic.\nRed herring: B12 deficiency is the classic macrocytic cause, so it tempts you to include iv). It is megaloblastic, from failed DNA synthesis. Bernard's normal B12 is another hint.\nTakeaway: Megaloblastic: B12 and folate deficiency.",
+   "e": "Correct: A. Liver disease, reticulocytosis, pseudo-macrocytosis and hypothyroidism are the non-megaloblastic causes of macrocytosis.\nB: This leaves out reticulocytosis. Right for: no case.\nC: B12 deficiency is megaloblastic, a failure of DNA synthesis. Right for: no case.\nD: Statement iv) is megaloblastic. Right for: no case.\nRed herring: B12 deficiency is the classic macrocytic cause, so it tempts you to include iv). It is megaloblastic, from failed DNA synthesis. Bernard's normal B12 is another hint.\nTakeaway: Megaloblastic: B12 and folate deficiency.",
    "l": [
     "W9 4.3",
     "W9 4.4"
@@ -242,7 +242,7 @@
     "Fibrinogen concentrate"
    ],
    "a": 2,
-   "e": "Correct: C. One unit of cryoprecipitate is 10 mL and holds factor VIII, factor XIII, von Willebrand factor and 150 mg of fibrinogen. It is stored frozen for up to 1 year.\nA: PCC holds the vitamin K dependent factors.\nB: Plasma holds all coagulation factors, but one unit is 250 to 300 mL.\nD: Fibrinogen concentrate is concentrated fibrinogen alone.\nRed herring: His INR of 1.7 tempts more plasma, but the team wants small volume and the product must hold factor VIII, XIII and vWF. Fibrinogen concentrate has fibrinogen alone. That leaves cryoprecipitate.\nTakeaway: 10 units of cryoprecipitate give about 4 g of fibrinogen.",
+   "e": "Correct: C. One unit of cryoprecipitate is 10 mL and holds factor VIII, factor XIII, von Willebrand factor and 150 mg of fibrinogen. It is stored frozen for up to 1 year.\nA: PCC holds the vitamin K dependent factors. Right for: urgent warfarin reversal in a bleeding patient.\nB: Plasma holds all coagulation factors, but one unit is 250 to 300 mL. Right for: bleeding with a high INR when volume is not a worry.\nD: Fibrinogen concentrate is concentrated fibrinogen alone. Right for: low fibrinogen alone, when the other factors are not needed.\nRed herring: His INR of 1.7 tempts more plasma, but the team wants small volume and the product must hold factor VIII, XIII and vWF. Fibrinogen concentrate has fibrinogen alone. That leaves cryoprecipitate.\nTakeaway: 10 units of cryoprecipitate give about 4 g of fibrinogen.",
    "l": [
     "W10 9.6"
    ]
@@ -258,7 +258,7 @@
     "Hemophilia A"
    ],
    "a": 4,
-   "e": "Correct: E. A boy with a joint bleed after minor trauma, an affected maternal uncle, a prolonged aPTT with a normal INR, and low FVIII activity has hemophilia A. It is X-linked, so males are mainly affected.\nA: Type 1 VWD causes mucosal bleeding, and FVIII is reduced only in proportion to vWF.\nB: Hemophilia B has low factor IX, not VIII.\nC: Factor VII deficiency prolongs the INR.\nD: Factor XII deficiency prolongs the aPTT without bleeding.\nRed herring: The low-grade fever and recent viral rash tempt septic or reactive arthritis, and the mother's heavy periods tempt VWD. His vWF is normal, his factor IX is normal, and a joint bleed with low factor VIII and an affected maternal uncle means hemophilia A.\nTakeaway: Factor replacement: 1 unit of FVIII raises the level by 2%.",
+   "e": "Correct: E. A boy with a joint bleed after minor trauma, an affected maternal uncle, a prolonged aPTT with a normal INR, and low FVIII activity has hemophilia A. It is X-linked, so males are mainly affected.\nA: Type 1 VWD causes mucosal bleeding, and FVIII is reduced only in proportion to vWF. Right for: nosebleeds and heavy periods with a low vWF antigen.\nB: Hemophilia B has low factor IX, not VIII. Right for: a boy with joint bleeds and low factor IX.\nC: Factor VII deficiency prolongs the INR. Right for: a high INR with a normal aPTT.\nD: Factor XII deficiency prolongs the aPTT without bleeding. Right for: a long aPTT found before surgery in someone who never bleeds.\nRed herring: The low-grade fever and recent viral rash tempt septic or reactive arthritis, and the mother's heavy periods tempt VWD. His vWF is normal, his factor IX is normal, and a joint bleed with low factor VIII and an affected maternal uncle means hemophilia A.\nTakeaway: Factor replacement: 1 unit of FVIII raises the level by 2%.",
    "l": [
     "W10 5.2",
     "W10 11.3"
@@ -274,7 +274,7 @@
     "BCR-ABL"
    ],
    "a": 0,
-   "e": "Correct: A. SF3B1 mutations are often seen in MDS with ring sideroblasts, as in your Week 11 Jeopardy deck.\nB: PML/RARα is the fusion gene of APL.\nC: JAK2 V617F drives most PV and many ET and PMF cases.\nD: BCR-ABL comes from t(9;22) in CML.\nRed herring: The wine tempts alcohol as the cause of his macrocytosis, but dysplasia with ring sideroblasts is MDS. The absent 5q deletion rules out the lenalidomide-responsive subtype. Ring sideroblasts link to SF3B1.\nTakeaway: MDS with del(5q) is treated with lenalidomide.",
+   "e": "Correct: A. SF3B1 mutations are often seen in MDS with ring sideroblasts, as in your Week 11 Jeopardy deck.\nB: PML/RARα is the fusion gene of APL. Right for: t(15;17) acute promyelocytic leukemia.\nC: JAK2 V617F drives most PV and many ET and PMF cases. Right for: a myeloproliferative neoplasm.\nD: BCR-ABL comes from t(9;22) in CML. Right for: chronic myeloid leukemia.\nRed herring: The wine tempts alcohol as the cause of his macrocytosis, but dysplasia with ring sideroblasts is MDS. The absent 5q deletion rules out the lenalidomide-responsive subtype. Ring sideroblasts link to SF3B1.\nTakeaway: MDS with del(5q) is treated with lenalidomide.",
    "l": [
     "W11 9.6"
    ]
@@ -290,7 +290,7 @@
     "Splenic sequestration"
    ],
    "a": 3,
-   "e": "Correct: D. Pancytopenia with a hypocellular, fatty marrow and no cause found fits idiopathic aplastic anemia, the most common form. It is not a cancer.\nA: MDS is far more common in the elderly and shows dysplasia.\nB: ALL shows blasts in the blood or marrow.\nC: Myelofibrosis shows teardrop cells and marrow fibrosis.\nE: Sequestration needs an enlarged spleen and has a normal marrow.\nRed herring: Her cousin's leukemia tempts ALL, but there are no blasts in the blood or marrow. The earlier sore throat hints at a viral trigger, and her normal height and thumbs argue against Fanconi anemia. A fatty, hypocellular marrow with pancytopenia and no cause found is aplastic anemia.\nTakeaway: Fanconi anemia brings physical features such as short stature and triphalangeal thumbs.",
+   "e": "Correct: D. Pancytopenia with a hypocellular, fatty marrow and no cause found fits idiopathic aplastic anemia, the most common form. It is not a cancer.\nA: MDS is far more common in the elderly and shows dysplasia. Right for: an older adult with cytopenias and a dysplastic marrow.\nB: ALL shows blasts in the blood or marrow. Right for: a child with pancytopenia and lymphoblasts.\nC: Myelofibrosis shows teardrop cells and marrow fibrosis. Right for: a huge spleen with a leukoerythroblastic film and a dry tap.\nE: Sequestration needs an enlarged spleen and has a normal marrow. Right for: cytopenias with a large spleen pooling the cells.\nRed herring: Her cousin's leukemia tempts ALL, but there are no blasts in the blood or marrow. The earlier sore throat hints at a viral trigger, and her normal height and thumbs argue against Fanconi anemia. A fatty, hypocellular marrow with pancytopenia and no cause found is aplastic anemia.\nTakeaway: Fanconi anemia brings physical features such as short stature and triphalangeal thumbs.",
    "l": [
     "W11 9.1",
     "W11 9.4"
@@ -306,7 +306,7 @@
     "Desferoxamine"
    ],
    "a": 1,
-   "e": "Correct: B. Checkpoint inhibitors such as pembrolizumab bind PD1 or PDL1 and take the brakes off the immune system. Their toxicities, including colitis, are treated with glucocorticoids.\nA: Leukapheresis treats leukostasis.\nC: Rasburicase treats tumour lysis syndrome.\nD: Desferoxamine is an iron chelator.\nRed herring: The recent antibiotics tempt C. difficile, but colonoscopy confirms immune-mediated colitis from the checkpoint inhibitor, which is treated with glucocorticoids.\nTakeaway: Checkpoint toxicities: colitis, pneumonitis, rash, hepatitis, hypophysitis, nephritis.",
+   "e": "Correct: B. Checkpoint inhibitors such as pembrolizumab bind PD1 or PDL1 and take the brakes off the immune system. Their toxicities, including colitis, are treated with glucocorticoids.\nA: Leukapheresis treats leukostasis. Right for: a very high blast count with breathing or neurological symptoms.\nC: Rasburicase treats tumour lysis syndrome. Right for: high uric acid, potassium and phosphate after starting chemotherapy.\nD: Desferoxamine is an iron chelator. Right for: iron overload after many transfusions.\nRed herring: The recent antibiotics tempt C. difficile, but colonoscopy confirms immune-mediated colitis from the checkpoint inhibitor, which is treated with glucocorticoids.\nTakeaway: Checkpoint toxicities: colitis, pneumonitis, rash, hepatitis, hypophysitis, nephritis.",
    "l": [
     "W11 8.6"
    ]
@@ -321,7 +321,7 @@
     "Idarucizumab"
    ],
    "a": 3,
-   "e": "Correct: D. Dabigatran is a direct thrombin inhibitor. Idarucizumab, a monoclonal antibody, is its emergency reversal.\nA: Vitamin K and PCC reverse warfarin.\nB: Protamine reverses heparin.\nC: Andexanet alpha is for the direct Xa inhibitors.\nRed herring: The vitamin K supplement is a distractor. Vitamin K and PCC reverse warfarin. Dabigatran is a direct thrombin inhibitor, reversed by idarucizumab.\nTakeaway: Match the antidote to the drug class.",
+   "e": "Correct: D. Dabigatran is a direct thrombin inhibitor. Idarucizumab, a monoclonal antibody, is its emergency reversal.\nA: Vitamin K and PCC reverse warfarin. Right for: a major bleed on warfarin.\nB: Protamine reverses heparin. Right for: bleeding on unfractionated heparin.\nC: Andexanet alpha is for the direct Xa inhibitors. Right for: a major bleed on rivaroxaban, apixaban or edoxaban.\nRed herring: The vitamin K supplement is a distractor. Vitamin K and PCC reverse warfarin. Dabigatran is a direct thrombin inhibitor, reversed by idarucizumab.\nTakeaway: Match the antidote to the drug class.",
    "l": [
     "W10 7.3"
    ]
@@ -336,7 +336,7 @@
     "A bradykinin-mediated hypotension, B minor allergic"
    ],
    "a": 1,
-   "e": "Correct: B. Urticaria with stable vitals is a minor allergic reaction. Isolated hypotension is listed as bradykinin-mediated hypotension.\nA: Anaphylaxis brings more than hives, and an acute hemolytic reaction shows hemolysis or fever.\nC: FNHTR needs a fever, and TRALI presents with dyspnea.\nD: This reverses the pair.\nRed herring: Patient A's allergy history and Patient B's sudden drop both tempt anaphylaxis. Hives with stable vitals is a minor allergic reaction. Isolated hypotension with no other features is listed as bradykinin-mediated.\nTakeaway: Hives: allergic or anaphylaxis. Hypotension alone: bradykinin.",
+   "e": "Correct: B. Urticaria with stable vitals is a minor allergic reaction. Isolated hypotension is listed as bradykinin-mediated hypotension.\nA: Anaphylaxis brings more than hives, and an acute hemolytic reaction shows hemolysis or fever. Right for: A with hypotension and wheeze, and B with fever, back pain and red urine.\nC: FNHTR needs a fever, and TRALI presents with dyspnea. Right for: A with fever alone, and B with sudden dyspnea and hypoxia.\nD: This reverses the pair. Right for: no case.\nRed herring: Patient A's allergy history and Patient B's sudden drop both tempt anaphylaxis. Hives with stable vitals is a minor allergic reaction. Isolated hypotension with no other features is listed as bradykinin-mediated.\nTakeaway: Hives: allergic or anaphylaxis. Hypotension alone: bradykinin.",
    "l": [
     "W10 9.5"
    ]
@@ -352,7 +352,7 @@
     "Chronic lymphocytic leukemia"
    ],
    "a": 4,
-   "e": "Correct: E. An older man with a high count of mature lymphocytes, smudge cells and clonal B cells that are CD5, CD19, dim CD20 and CD23 positive has CLL. Early-stage, asymptomatic CLL is not treated.\nA: ALL shows blasts.\nB: Mononucleosis shows atypical lymphocytes in a young person and is not clonal.\nC: CML raises myeloid cells with basophilia.\nD: DLBCL is a rapidly enlarging mass with B symptoms.\nRed herring: His fatigue has an innocent explanation, and shingles tempts a recent infection with reactive lymphocytes. A slowly rising WBC, smudge cells and clonal CD5 and CD23 positive B cells mean CLL.\nTakeaway: CLL can bring autoimmune hemolytic anemia and ITP.",
+   "e": "Correct: E. An older man with a high count of mature lymphocytes, smudge cells and clonal B cells that are CD5, CD19, dim CD20 and CD23 positive has CLL. Early-stage, asymptomatic CLL is not treated.\nA: ALL shows blasts. Right for: a child with marrow failure and lymphoblasts.\nB: Mononucleosis shows atypical lymphocytes in a young person and is not clonal. Right for: a young adult with sore throat, fever, nodes and atypical lymphocytes.\nC: CML raises myeloid cells with basophilia. Right for: a very high WBC with myelocytes and t(9;22).\nD: DLBCL is a rapidly enlarging mass with B symptoms. Right for: a fast-growing node with large cells on biopsy.\nRed herring: His fatigue has an innocent explanation, and shingles tempts a recent infection with reactive lymphocytes. A slowly rising WBC, smudge cells and clonal CD5 and CD23 positive B cells mean CLL.\nTakeaway: CLL can bring autoimmune hemolytic anemia and ITP.",
    "l": [
     "W12 4.1",
     "W11 4.3"
@@ -368,7 +368,7 @@
     "ADAMTS-13 level"
    ],
    "a": 0,
-   "e": "Correct: A. Generalized lymphadenopathy is concerning for malignancy or another systemic condition. Initial bloodwork includes CBC, LDH, calcium, albumin, liver and kidney function, HBV, HCV and HIV.\nB: Free light chains are a myeloma test.\nC: Anti-AChR is the tumour marker for thymoma.\nD: ADAMTS-13 is tested in TTP.\nRed herring: The cat scratches and travel are real exposures to ask about, but cat scratch disease usually gives local nodes near the scratch. Generalized nodes call for the standard bloodwork, which includes HIV testing.\nTakeaway: Isolated is one node, localized is one area, generalized is more than one area.",
+   "e": "Correct: A. Generalized lymphadenopathy is concerning for malignancy or another systemic condition. Initial bloodwork includes CBC, LDH, calcium, albumin, liver and kidney function, HBV, HCV and HIV.\nB: Free light chains are a myeloma test. Right for: bone pain, anemia and a high calcium with a suspected M protein.\nC: Anti-AChR is the tumour marker for thymoma. Right for: an anterior mediastinal mass with muscle weakness.\nD: ADAMTS-13 is tested in TTP. Right for: schistocytes, low platelets and neurological signs.\nRed herring: The cat scratches and travel are real exposures to ask about, but cat scratch disease usually gives local nodes near the scratch. Generalized nodes call for the standard bloodwork, which includes HIV testing.\nTakeaway: Isolated is one node, localized is one area, generalized is more than one area.",
    "l": [
     "W12 2.3",
     "W12 2.2"
@@ -385,7 +385,7 @@
     "Immune thrombocytopenia"
    ],
    "a": 4,
-   "e": "Correct: E. Isolated severe thrombocytopenia with mucocutaneous bleeding, other cell lines normal, normal clotting tests and a clean film fits ITP, a diagnosis of exclusion. In adults it is often relapsing-remitting.\nA: DIC prolongs the INR and lowers fibrinogen.\nB: Aplastic anemia lowers all three cell lines.\nC: TTP brings hemolytic anemia, schistocytes and neurological signs.\nD: Pseudothrombocytopenia shows platelet clumps and no bleeding.\nRed herring: The herbal supplement suggests a drug cause, and her heavy periods suggest VWD. Isolated severe thrombocytopenia with a clean film, normal clotting tests and normal other cell lines fits ITP, a diagnosis of exclusion. The recent cold is a common trigger.\nTakeaway: ITP: steroids or IVIg first. Avoid routine platelet transfusions.",
+   "e": "Correct: E. Isolated severe thrombocytopenia with mucocutaneous bleeding, other cell lines normal, normal clotting tests and a clean film fits ITP, a diagnosis of exclusion. In adults it is often relapsing-remitting.\nA: DIC prolongs the INR and lowers fibrinogen. Right for: sepsis or trauma with low platelets, a high INR and low fibrinogen.\nB: Aplastic anemia lowers all three cell lines. Right for: pancytopenia with a fatty, empty marrow.\nC: TTP brings hemolytic anemia, schistocytes and neurological signs. Right for: schistocytes, low platelets and a low ADAMTS-13.\nD: Pseudothrombocytopenia shows platelet clumps and no bleeding. Right for: a low count in EDTA that is normal in a citrate tube.\nRed herring: The herbal supplement suggests a drug cause, and her heavy periods suggest VWD. Isolated severe thrombocytopenia with a clean film, normal clotting tests and normal other cell lines fits ITP, a diagnosis of exclusion. The recent cold is a common trigger.\nTakeaway: ITP: steroids or IVIg first. Avoid routine platelet transfusions.",
    "l": [
     "W10 3.4",
     "W10 3.2"
@@ -401,7 +401,7 @@
     "Blood group"
    ],
    "a": 2,
-   "e": "Correct: C. The antibody screen tests whether the patient's plasma holds antibodies against red cell antigens. These form from past transfusion or pregnancy and cause acute or delayed hemolysis.\nA: A mixing study looks for a clotting factor inhibitor.\nB: The crossmatch checks that her plasma does not agglutinate a specific donor unit.\nD: The blood group gives ABO and RhD type, which is already known.\nRed herring: Her blood group is already on file, so repeating it adds nothing. The crossmatch tests her plasma against one donor unit. The antibody screen looks for antibodies formed from pregnancy or transfusion.\nTakeaway: Blood bank tests in order: blood group, antibody screen, crossmatch.",
+   "e": "Correct: C. The antibody screen tests whether the patient's plasma holds antibodies against red cell antigens. These form from past transfusion or pregnancy and cause acute or delayed hemolysis.\nA: A mixing study looks for a clotting factor inhibitor. Right for: a prolonged aPTT or INR, to tell a factor deficiency from an inhibitor.\nB: The crossmatch checks that her plasma does not agglutinate a specific donor unit. Right for: the last check before a chosen unit is issued.\nD: The blood group gives ABO and RhD type, which is already known. Right for: a new patient with no group on file.\nRed herring: Her blood group is already on file, so repeating it adds nothing. The crossmatch tests her plasma against one donor unit. The antibody screen looks for antibodies formed from pregnancy or transfusion.\nTakeaway: Blood bank tests in order: blood group, antibody screen, crossmatch.",
    "l": [
     "W10 9.1"
    ]
@@ -416,7 +416,7 @@
     "All of the above"
    ],
    "a": 2,
-   "e": "Correct: C. Indications include idiopathic DVT or PE, age under 55, recurrent events, family history and unusual sites such as the mesentery.\nA: Statement i) is an older patient with a clear surgical cause.\nB: This leaves out family history, which is an indication.\nD: Statement i) does not meet the criteria.\nRed herring: Patient i)'s father had a stroke, which sounds like family history. A stroke is not a VTE, and patient i) is older with a clear surgical trigger.\nTakeaway: Hip fracture and joint arthroplasty carry the highest VTE risk.",
+   "e": "Correct: C. Indications include idiopathic DVT or PE, age under 55, recurrent events, family history and unusual sites such as the mesentery.\nA: Statement i) is an older patient with a clear surgical cause. Right for: no case.\nB: This leaves out family history, which is an indication. Right for: no case.\nD: Statement i) does not meet the criteria. Right for: no case.\nRed herring: Patient i)'s father had a stroke, which sounds like family history. A stroke is not a VTE, and patient i) is older with a clear surgical trigger.\nTakeaway: Hip fracture and joint arthroplasty carry the highest VTE risk.",
    "l": [
     "W10 6.1"
    ]
@@ -431,7 +431,7 @@
     "Colitis and pneumonitis"
    ],
    "a": 0,
-   "e": "Correct: A. Imatinib toxicities include muscle cramping, edema, diarrhea, cytopenias and effusions.\nB: Bruising and atrial fibrillation are ibrutinib toxicities.\nC: Alopecia and mucositis are shared by the classic chemotherapies.\nD: Colitis and pneumonitis are immune checkpoint inhibitor toxicities.\nRed herring: The bruising tempts ibrutinib toxicity, but he takes imatinib for CML, and the fish oil is the likelier reason for bruises. Imatinib causes muscle cramps and edema.\nTakeaway: Classic chemotherapy: myelosuppression, alopecia, mucositis.",
+   "e": "Correct: A. Imatinib toxicities include muscle cramping, edema, diarrhea, cytopenias and effusions.\nB: Bruising and atrial fibrillation are ibrutinib toxicities. Right for: a patient on ibrutinib for CLL.\nC: Alopecia and mucositis are shared by the classic chemotherapies. Right for: a patient on cytotoxic chemotherapy.\nD: Colitis and pneumonitis are immune checkpoint inhibitor toxicities. Right for: a patient on pembrolizumab or nivolumab.\nRed herring: The bruising tempts ibrutinib toxicity, but he takes imatinib for CML, and the fish oil is the likelier reason for bruises. Imatinib causes muscle cramps and edema.\nTakeaway: Classic chemotherapy: myelosuppression, alopecia, mucositis.",
    "l": [
     "W11 7.7"
    ]
@@ -446,7 +446,7 @@
     "Post-transfusion purpura"
    ],
    "a": 3,
-   "e": "Correct: D. New cytopenias after a transfusion point to TA-GvHD, post-transfusion purpura or alloimmune cytopenias. An isolated platelet drop fits post-transfusion purpura.\nA: TACO presents with dyspnea.\nB: FNHTR presents with fever.\nC: TRALI presents with dyspnea.\nRed herring: The fever during the transfusion tempts FNHTR, but that was a minor event during the infusion. A severe isolated platelet drop a week later points to post-transfusion purpura. Her past pregnancies are a risk factor for sensitization.\nTakeaway: Sort transfusion reactions by the main sign: fever, dyspnea, hives, hypotension, hemolysis or cytopenias.",
+   "e": "Correct: D. New cytopenias after a transfusion point to TA-GvHD, post-transfusion purpura or alloimmune cytopenias. An isolated platelet drop fits post-transfusion purpura.\nA: TACO presents with dyspnea. Right for: shortness of breath, high BP and fluid overload during a transfusion.\nB: FNHTR presents with fever. Right for: a fever during a transfusion with no other signs.\nC: TRALI presents with dyspnea. Right for: sudden hypoxia and lung infiltrates within 6 hours of plasma-rich products.\nRed herring: The fever during the transfusion tempts FNHTR, but that was a minor event during the infusion. A severe isolated platelet drop a week later points to post-transfusion purpura. Her past pregnancies are a risk factor for sensitization.\nTakeaway: Sort transfusion reactions by the main sign: fever, dyspnea, hives, hypotension, hemolysis or cytopenias.",
    "l": [
     "W10 9.5"
    ]
@@ -461,7 +461,7 @@
     "A loss of plasma cells from the bone marrow"
    ],
    "a": 1,
-   "e": "Correct: B. Each plasma cell makes one type of Ig. A monoclonal spike with one heavy and one light chain means a single clone is making one antibody, the M protein.\nA: Many clones would give a polyclonal rise, not a single spike.\nC: A normal pattern has no monoclonal spike.\nD: A spike comes from plasma cells making excess protein, not from their loss.\nRed herring: The low albumin is a distractor. The narrow spike with one heavy and one light chain is the key finding: a single plasma cell clone making one antibody.\nTakeaway: Myeloma: production and build-up of a non-functional monoclonal antibody.",
+   "e": "Correct: B. Each plasma cell makes one type of Ig. A monoclonal spike with one heavy and one light chain means a single clone is making one antibody, the M protein.\nA: Many clones would give a polyclonal rise, not a single spike. Right for: a broad gamma rise in chronic infection or inflammation.\nC: A normal pattern has no monoclonal spike. Right for: an electrophoresis with no spike.\nD: A spike comes from plasma cells making excess protein, not from their loss. Right for: low antibodies in an immunodeficiency.\nRed herring: The low albumin is a distractor. The narrow spike with one heavy and one light chain is the key finding: a single plasma cell clone making one antibody.\nTakeaway: Myeloma: production and build-up of a non-functional monoclonal antibody.",
    "l": [
     "W12 7.1"
    ]
@@ -495,7 +495,7 @@
     "Primary myelofibrosis"
    ],
    "a": 1,
-   "e": "Correct: B. A high platelet count with iron deficiency from heavy periods, no MPN symptoms, and negative JAK2, CALR and MPL fits secondary thrombocytosis, which is more common than primary. Iron-deficiency anemia is a listed cause.\nA: PV raises the Hb, and hers is low.\nC: ET needs reactive causes ruled out and is usually JAK2, CALR or MPL positive.\nD: CML gives a high WBC with basophils.\nE: Myelofibrosis shows teardrop cells and cytopenias.\nRed herring: Her mother's ET tempts a primary cause, and recent surgery is another reactive cause. Negative JAK2, CALR and MPL, no MPN symptoms and a low ferritin from heavy periods fit reactive thrombocytosis from iron deficiency.\nTakeaway: Treat the underlying cause of a secondary thrombocytosis.",
+   "e": "Correct: B. A high platelet count with iron deficiency from heavy periods, no MPN symptoms, and negative JAK2, CALR and MPL fits secondary thrombocytosis, which is more common than primary. Iron-deficiency anemia is a listed cause.\nA: PV raises the Hb, and hers is low. Right for: a high Hb with a low EPO and JAK2 positivity.\nC: ET needs reactive causes ruled out and is usually JAK2, CALR or MPL positive. Right for: high platelets with a driver mutation and no reactive cause.\nD: CML gives a high WBC with basophils. Right for: a very high WBC with t(9;22).\nE: Myelofibrosis shows teardrop cells and cytopenias. Right for: a huge spleen with a leukoerythroblastic film.\nRed herring: Her mother's ET tempts a primary cause, and recent surgery is another reactive cause. Negative JAK2, CALR and MPL, no MPN symptoms and a low ferritin from heavy periods fit reactive thrombocytosis from iron deficiency.\nTakeaway: Treat the underlying cause of a secondary thrombocytosis.",
    "l": [
     "W11 5.2",
     "W11 5.3"
@@ -511,7 +511,7 @@
     "A follicular, aggressive. B DLBCL, indolent"
    ],
    "a": 2,
-   "e": "Correct: C. Loss of node structure with large nuclei, visible nucleoli and high mitotic activity is DLBCL, which is aggressive. A follicular pattern is follicular lymphoma, which is indolent.\nA: This keeps the lymphomas but swaps their behaviour.\nB: Burkitt has a starry-sky pattern, and neither node is described that way.\nD: This swaps the two lymphomas.\nRed herring: Many students link a fast-growing mass with \"incurable\". Aggressive lymphomas like DLBCL grow fast but are often curable, while indolent ones like follicular lymphoma are slow but often not curable.\nTakeaway: Aggressive lymphomas are often curable. Indolent ones are often not.",
+   "e": "Correct: C. Loss of node structure with large nuclei, visible nucleoli and high mitotic activity is DLBCL, which is aggressive. A follicular pattern is follicular lymphoma, which is indolent.\nA: This keeps the lymphomas but swaps their behaviour. Right for: no case.\nB: Burkitt has a starry-sky pattern, and neither node is described that way. Right for: no case, since Burkitt is aggressive and mantle cell is not described here.\nD: This swaps the two lymphomas. Right for: no case.\nRed herring: Many students link a fast-growing mass with \"incurable\". Aggressive lymphomas like DLBCL grow fast but are often curable, while indolent ones like follicular lymphoma are slow but often not curable.\nTakeaway: Aggressive lymphomas are often curable. Indolent ones are often not.",
    "l": [
     "W12 1.2",
     "W12 4.2"
@@ -527,7 +527,7 @@
     "Solitary plasmacytoma"
    ],
    "a": 0,
-   "e": "Correct: A. In AL amyloidosis, M proteins become insoluble and deposit in organs such as the heart and kidneys.\nB: Smoldering myeloma causes no organ damage.\nC: POEMS is polyneuropathy, organomegaly, endocrinopathy, M protein and skin changes.\nD: A plasmacytoma is a solid myeloma tumour.\nRed herring: The marrow plasma cells and M protein tempt smoldering myeloma, but smoldering myeloma causes no organ damage. Abnormal protein deposits in heart and kidney mean AL amyloidosis.\nTakeaway: AL amyloidosis can be primary or secondary to myeloma.",
+   "e": "Correct: A. In AL amyloidosis, M proteins become insoluble and deposit in organs such as the heart and kidneys.\nB: Smoldering myeloma causes no organ damage. Right for: an M protein and 10% or more marrow plasma cells without CRAB features.\nC: POEMS is polyneuropathy, organomegaly, endocrinopathy, M protein and skin changes. Right for: an M protein with a polyneuropathy.\nD: A plasmacytoma is a solid myeloma tumour. Right for: one plasma cell mass in bone or soft tissue.\nRed herring: The marrow plasma cells and M protein tempt smoldering myeloma, but smoldering myeloma causes no organ damage. Abnormal protein deposits in heart and kidney mean AL amyloidosis.\nTakeaway: AL amyloidosis can be primary or secondary to myeloma.",
    "l": [
     "W12 8.1"
    ]
@@ -543,7 +543,7 @@
     "E"
    ],
    "a": 2,
-   "e": "Correct: C. Box C is Factor VII, the only factor that the PT/INR tests and the aPTT does not. A long PT/INR with a normal aPTT points to the extrinsic pathway. The notes list Factor VII as the cause, usually a single factor deficiency. The PT corrects on mixing, so it is a deficiency, not an inhibitor.\nA: Box A is Factor XII, a contact factor. A low XII prolongs the aPTT only and causes no bleeding.\nB: Box B is Factor IX. A low IX (hemophilia B) prolongs the aPTT only.\nD: Box D is Factor X, in the common pathway. A low X prolongs both the PT/INR and the aPTT.\nE: Box E is prothrombin (Factor II), also in the common pathway. A low II prolongs both.\nRed herring: An INR of 2.0 looks like warfarin or vitamin K deficiency. He takes no drugs, eats normally and has normal liver tests, and his sister has the same result.\nDiagram drawn for Nexus from Nicole's Notes.\nTakeaway: Isolated long PT/INR: extrinsic pathway, Factor VII. Isolated long aPTT: intrinsic pathway, VIII, IX, XI or contact factors. Both long: common pathway, X, V, II or fibrinogen.",
+   "e": "Correct: C. Box C is Factor VII, the only factor that the PT/INR tests and the aPTT does not. A long PT/INR with a normal aPTT points to the extrinsic pathway. The notes list Factor VII as the cause, usually a single factor deficiency. The PT corrects on mixing, so it is a deficiency, not an inhibitor.\nA: Box A is Factor XII, a contact factor. A low XII prolongs the aPTT only and causes no bleeding. Right for: a long aPTT with a normal INR in someone who never bleeds.\nB: Box B is Factor IX. A low IX (hemophilia B) prolongs the aPTT only. Right for: a boy with joint bleeds and a long aPTT.\nD: Box D is Factor X, in the common pathway. A low X prolongs both the PT/INR and the aPTT. Right for: both tests long, correcting on mixing.\nE: Box E is prothrombin (Factor II), also in the common pathway. A low II prolongs both. Right for: both tests long with a normal fibrinogen.\nRed herring: An INR of 2.0 looks like warfarin or vitamin K deficiency. He takes no drugs, eats normally and has normal liver tests, and his sister has the same result.\nDiagram drawn for Nexus from Nicole's Notes.\nTakeaway: Isolated long PT/INR: extrinsic pathway, Factor VII. Isolated long aPTT: intrinsic pathway, VIII, IX, XI or contact factors. Both long: common pathway, X, V, II or fibrinogen.",
    "l": [
     "W10 4.2.2",
     "W10 4.2"
@@ -563,7 +563,7 @@
     "Folic acid 0.4 mg daily"
    ],
    "a": 2,
-   "e": "Correct: C. Folate deficiency from alcoholism and old age is treated with oral folate 1 to 5 mg.\nA: Folate deficiency causes a macrocytic anemia, not iron deficiency.\nB: IM cobalamin treats B12 deficiency.\nD: 0.4 mg is the pregnancy dose.\nRed herring: The low ferritin tempts oral iron, which he may also need, but the question asks for folate deficiency treatment. A normal MMA with a high homocysteine confirms folate rather than B12. 0.4 mg is the pregnancy dose.\nTakeaway: Folate stores last months. B12 stores last years.",
+   "e": "Correct: C. Folate deficiency from alcoholism and old age is treated with oral folate 1 to 5 mg.\nA: Folate deficiency causes a macrocytic anemia, not iron deficiency. Right for: iron deficiency anemia with a low ferritin.\nB: IM cobalamin treats B12 deficiency. Right for: macrocytosis with a low B12 and a high MMA.\nD: 0.4 mg is the pregnancy dose. Right for: neural tube defect prevention before and during pregnancy.\nRed herring: The low ferritin tempts oral iron, which he may also need, but the question asks for folate deficiency treatment. A normal MMA with a high homocysteine confirms folate rather than B12. 0.4 mg is the pregnancy dose.\nTakeaway: Folate stores last months. B12 stores last years.",
    "l": [
     "W9 7.6",
     "W9 8.3"
@@ -579,7 +579,7 @@
     "Fibrinogen concentrate"
    ],
    "a": 1,
-   "e": "Correct: B. Plasma holds all coagulation factors and is indicated for bleeding in liver disease with an INR of 1.8 or more.\nA: Platelets treat a low platelet count, not a high INR.\nC: Cryoprecipitate replaces fibrinogen, not the full set of factors.\nD: Fibrinogen concentrate is for congenital fibrinogen deficiency.\nRed herring: His low platelets and fibrinogen tempt platelets or cryoprecipitate, but the question asks about the INR. Plasma holds all the coagulation factors his liver is not making.\nTakeaway: Liver disease raises the INR because the liver makes the clotting factors.",
+   "e": "Correct: B. Plasma holds all coagulation factors and is indicated for bleeding in liver disease with an INR of 1.8 or more.\nA: Platelets treat a low platelet count, not a high INR. Right for: bleeding with a platelet count below 50.\nC: Cryoprecipitate replaces fibrinogen, not the full set of factors. Right for: bleeding with a fibrinogen below 1.5 g/L.\nD: Fibrinogen concentrate is for congenital fibrinogen deficiency. Right for: a patient born with low fibrinogen.\nRed herring: His low platelets and fibrinogen tempt platelets or cryoprecipitate, but the question asks about the INR. Plasma holds all the coagulation factors his liver is not making.\nTakeaway: Liver disease raises the INR because the liver makes the clotting factors.",
    "l": [
     "W10 9.4",
     "W10 4.2.3"
@@ -595,7 +595,7 @@
     "It is inherited in an X-linked recessive pattern"
    ],
    "a": 0,
-   "e": "Correct: A. Sickle cell disease is autosomal recessive, and the heterozygous phenotype increases malaria resistance. Sickle trait is monitored if there is hematuria, glaucoma, severe dehydration or medullary renal carcinoma.\nB: Penicillin and hydroxyurea are for sickle cell disease.\nC: Veno-occlusive crises are a feature of sickle cell disease.\nD: Sickle cell disease is autosomal recessive.\nRed herring: His girlfriend's cousin with sickle cell disease tempts you toward disease treatments. Sickle trait is heterozygous, does not cause frequent crises, and confers some malaria resistance.\nTakeaway: Sickle cell disease care: folate, hydroxyurea, penicillin to age 5, stem cell transplant, as in your Week 9 quiz.",
+   "e": "Correct: A. Sickle cell disease is autosomal recessive, and the heterozygous phenotype increases malaria resistance. Sickle trait is monitored if there is hematuria, glaucoma, severe dehydration or medullary renal carcinoma.\nB: Penicillin and hydroxyurea are for sickle cell disease. Right for: a child with HbSS.\nC: Veno-occlusive crises are a feature of sickle cell disease. Right for: a patient with HbSS and pain crises.\nD: Sickle cell disease is autosomal recessive. Right for: a disorder such as G6PD deficiency or hemophilia.\nRed herring: His girlfriend's cousin with sickle cell disease tempts you toward disease treatments. Sickle trait is heterozygous, does not cause frequent crises, and confers some malaria resistance.\nTakeaway: Sickle cell disease care: folate, hydroxyurea, penicillin to age 5, stem cell transplant, as in your Week 9 quiz.",
    "l": [
     "W9 2.1"
    ]
@@ -610,7 +610,7 @@
     "Stage IIA"
    ],
    "a": 3,
-   "e": "Correct: D. Stage II covers two or more node regions, or an extralymphatic site with one or more node regions, on the same side of the diaphragm. No B symptoms gives A.\nA: Stage IV is diffuse extralymphatic involvement, such as marrow.\nB: Stage III needs nodes on both sides of the diaphragm.\nC: B needs B symptoms.\nRed herring: Itch and a 2 kg weight loss tempt the B suffix, but B symptoms need fever, drenching night sweats or weight loss over 10% of body weight. An extralymphatic site next to nodes on one side of the diaphragm is stage IIE, which fits stage II.\nTakeaway: The spleen counts toward stage III, as in your Week 12 quiz.",
+   "e": "Correct: D. Stage II covers two or more node regions, or an extralymphatic site with one or more node regions, on the same side of the diaphragm. No B symptoms gives A.\nA: Stage IV is diffuse extralymphatic involvement, such as marrow. Right for: lymphoma in the marrow or spread through the liver or lung.\nB: Stage III needs nodes on both sides of the diaphragm. Right for: neck nodes plus abdominal nodes or the spleen.\nC: B needs B symptoms. Right for: the same spread with fever, drenching night sweats or weight loss over 10%.\nRed herring: Itch and a 2 kg weight loss tempt the B suffix, but B symptoms need fever, drenching night sweats or weight loss over 10% of body weight. An extralymphatic site next to nodes on one side of the diaphragm is stage IIE, which fits stage II.\nTakeaway: The spleen counts toward stage III, as in your Week 12 quiz.",
    "l": [
     "W12 5.3"
    ]
@@ -625,7 +625,7 @@
     "Reticulocyte count"
    ],
    "a": 2,
-   "e": "Correct: C. Serum ferritin reflects body iron stores. The anemia corrects by about 3 months, but stores take 3 to 6 months to refill.\nA: Hb normalizes before the stores refill.\nB: Serum iron and transferrin reflect iron delivery to the marrow.\nD: Reticulocytes rise in the first week of treatment.\nRed herring: A normal Hb and her improved energy tempt you to stop now. Hb corrects before the stores refill, and only ferritin reflects the stores.\nTakeaway: Iron response: retics at 1 week, Hb at 2 to 4 weeks, anemia corrected by 3 months, stores by 3 to 6 months.",
+   "e": "Correct: C. Serum ferritin reflects body iron stores. The anemia corrects by about 3 months, but stores take 3 to 6 months to refill.\nA: Hb normalizes before the stores refill. Right for: checking that the anemia has corrected, at about 3 months.\nB: Serum iron and transferrin reflect iron delivery to the marrow. Right for: a measure of the iron supply in transit.\nD: Reticulocytes rise in the first week of treatment. Right for: an early check that the marrow responds to iron.\nRed herring: A normal Hb and her improved energy tempt you to stop now. Hb corrects before the stores refill, and only ferritin reflects the stores.\nTakeaway: Iron response: retics at 1 week, Hb at 2 to 4 weeks, anemia corrected by 3 months, stores by 3 to 6 months.",
    "l": [
     "W9 7.2",
     "W9 1.4"
@@ -641,7 +641,7 @@
     "Primary myelofibrosis"
    ],
    "a": 3,
-   "e": "Correct: D. Primary myelofibrosis gives pancytopenia from marrow fibrosis, with teardrop cells and immature cells in a leukoerythroblastic picture.\nA: CLL shows smudge cells.\nB: PV mainly causes erythrocytosis.\nC: ET mainly causes thrombocytosis.\nOn the film: teardrop cells. Image: Elentra.\nRed herring: His old TB is a listed cause of marrow infiltration, but the leading primary marrow disorder with teardrop cells and a huge spleen is primary myelofibrosis.\nTakeaway: Teardrop cells: myelofibrosis or marrow infiltration.",
+   "e": "Correct: D. Primary myelofibrosis gives pancytopenia from marrow fibrosis, with teardrop cells and immature cells in a leukoerythroblastic picture.\nA: CLL shows smudge cells. Right for: an older adult with lymphocytosis and smudge cells.\nB: PV mainly causes erythrocytosis. Right for: a high Hb with a low EPO.\nC: ET mainly causes thrombocytosis. Right for: a platelet count over 450 with a megakaryocyte-rich marrow.\nOn the film: teardrop cells. Image: Elentra.\nRed herring: His old TB is a listed cause of marrow infiltration, but the leading primary marrow disorder with teardrop cells and a huge spleen is primary myelofibrosis.\nTakeaway: Teardrop cells: myelofibrosis or marrow infiltration.",
    "l": [
     "W11 6.3",
     "W11 9.1"
@@ -660,7 +660,7 @@
     "Children with AML do better than with ALL"
    ],
    "a": 1,
-   "e": "Correct: B. About 90% of children with ALL are cured. In AML, about 70% of children reach remission and 40% are alive 5 years later.\nA: The 90% cure rate belongs to ALL.\nC: ALL treatment lasts 2 to 3 years. 4 to 6 months is the AML timeline.\nD: Children with ALL do better.\nRed herring: Child B is older, which tempts you to say she should do better. The type of leukemia matters more: about 90% of children with ALL are cured, which is better than AML.\nTakeaway: ALL is 80% of childhood leukemias.",
+   "e": "Correct: B. About 90% of children with ALL are cured. In AML, about 70% of children reach remission and 40% are alive 5 years later.\nA: The 90% cure rate belongs to ALL. Right for: a statement about childhood ALL.\nC: ALL treatment lasts 2 to 3 years. 4 to 6 months is the AML timeline. Right for: a statement about AML treatment.\nD: Children with ALL do better. Right for: no case.\nRed herring: Child B is older, which tempts you to say she should do better. The type of leukemia matters more: about 90% of children with ALL are cured, which is better than AML.\nTakeaway: ALL is 80% of childhood leukemias.",
    "l": [
     "W11 4.5"
    ]
@@ -675,7 +675,7 @@
     "L'Hermitte's sign"
    ],
    "a": 0,
-   "e": "Correct: A. Infertility is a late effect when the testicles or ovaries are in the radiation field. As in your Week 12 quiz, it is not expected from mediastinal radiation.\nB: Hypothyroidism follows radiation that includes the thyroid.\nC: Pneumonitis follows mediastinal radiation.\nD: L'Hermitte's sign follows radiation near the spinal cord in the neck.\nRed herring: His past neck radiation is a reason to watch his thyroid, but the question asks about this field. The testes in the pelvic field put him at risk of infertility.\nTakeaway: Late effects: hypothyroidism, zoster, infertility, second cancers.",
+   "e": "Correct: A. Infertility is a late effect when the testicles or ovaries are in the radiation field. As in your Week 12 quiz, it is not expected from mediastinal radiation.\nB: Hypothyroidism follows radiation that includes the thyroid. Right for: a neck or upper mediastinal field.\nC: Pneumonitis follows mediastinal radiation. Right for: a chest field.\nD: L'Hermitte's sign follows radiation near the spinal cord in the neck. Right for: a neck field.\nRed herring: His past neck radiation is a reason to watch his thyroid, but the question asks about this field. The testes in the pelvic field put him at risk of infertility.\nTakeaway: Late effects: hypothyroidism, zoster, infertility, second cancers.",
    "l": [
     "W12 12.3"
    ]
@@ -690,7 +690,7 @@
     "All of the above"
    ],
    "a": 2,
-   "e": "Correct: C. Bleeding with a normal INR and PTT points to a platelet disorder, VWD with normal FVIII activity, FXIII deficiency, hyperfibrinolysis, abnormal vessels, or a very mild factor deficiency.\nA: Hemophilia A usually prolongs the aPTT.\nB: This leaves out VWD with normal FVIII activity.\nD: Statement iv) prolongs the aPTT.\nRed herring: Hemophilia A is the famous bleeding disorder, so it tempts you to include iv). It usually prolongs the aPTT.\nTakeaway: Normal clotting tests do not rule out a bleeding disorder.",
+   "e": "Correct: C. Bleeding with a normal INR and PTT points to a platelet disorder, VWD with normal FVIII activity, FXIII deficiency, hyperfibrinolysis, abnormal vessels, or a very mild factor deficiency.\nA: Hemophilia A usually prolongs the aPTT. Right for: no case.\nB: This leaves out VWD with normal FVIII activity. Right for: no case.\nD: Statement iv) prolongs the aPTT. Right for: no case.\nRed herring: Hemophilia A is the famous bleeding disorder, so it tempts you to include iv). It usually prolongs the aPTT.\nTakeaway: Normal clotting tests do not rule out a bleeding disorder.",
    "l": [
     "W10 4.1",
     "W10 5.1"
@@ -706,7 +706,7 @@
     "It is an inherited germline mutation"
    ],
    "a": 0,
-   "e": "Correct: A. Wild-type JAK2 needs EPO to bind before it activates. JAK2 V617F is an acquired somatic mutation that leaves the receptor constitutively active without EPO.\nB: The mutated receptor no longer needs EPO, which is why EPO is low in PV.\nC: BCR-ABL from t(9;22) is the Philadelphia chromosome of CML.\nD: JAK2 is an acquired somatic mutation.\nRed herring: Her worry about inheritance is a distractor. JAK2 V617F is acquired, and the low EPO is the result of red cell production that no longer needs EPO.\nTakeaway: JAK2 sits in 90-95% of PV and 50-60% of ET and PMF.",
+   "e": "Correct: A. Wild-type JAK2 needs EPO to bind before it activates. JAK2 V617F is an acquired somatic mutation that leaves the receptor constitutively active without EPO.\nB: The mutated receptor no longer needs EPO, which is why EPO is low in PV. Right for: no case.\nC: BCR-ABL from t(9;22) is the Philadelphia chromosome of CML. Right for: how CML arises.\nD: JAK2 is an acquired somatic mutation. Right for: a familial disorder passed down in the germline.\nRed herring: Her worry about inheritance is a distractor. JAK2 V617F is acquired, and the low EPO is the result of red cell production that no longer needs EPO.\nTakeaway: JAK2 sits in 90-95% of PV and 50-60% of ET and PMF.",
    "l": [
     "W11 6.1",
     "W11 6.5"
@@ -723,7 +723,7 @@
     "Membrane is lost, so the cell becomes a small sphere"
    ],
    "a": 0,
-   "e": "Correct: A. The marked cells are acanthocytes: no central pallor and irregular spiky projections. Liver disease raises the lipid content of the membrane, and the excess membrane projects out. Causes: liver disease and hyposplenism.\nB: This is how bite cells form, in G6PD deficiency or oxidant drugs.\nC: This is how schistocytes form, in DIC, TTP and HUS.\nD: This is how teardrop cells form, in myelofibrosis or marrow infiltration.\nE: This is how spherocytes form, in hereditary spherocytosis and warm AIHA.\nRed herring: His brother's G6PD deficiency tempts the bite cell answer. Victor's cells have spikes all around, not a single bite, and he has severe liver disease.\nImage: Nicole's Notes.\nTakeaway: Acanthocytes: liver disease and hyposplenism, from extra membrane lipid.",
+   "e": "Correct: A. The marked cells are acanthocytes: no central pallor and irregular spiky projections. Liver disease raises the lipid content of the membrane, and the excess membrane projects out. Causes: liver disease and hyposplenism.\nB: This is how bite cells form, in G6PD deficiency or oxidant drugs. Right for: bite cells.\nC: This is how schistocytes form, in DIC, TTP and HUS. Right for: schistocytes.\nD: This is how teardrop cells form, in myelofibrosis or marrow infiltration. Right for: teardrop cells.\nE: This is how spherocytes form, in hereditary spherocytosis and warm AIHA. Right for: spherocytes.\nRed herring: His brother's G6PD deficiency tempts the bite cell answer. Victor's cells have spikes all around, not a single bite, and he has severe liver disease.\nImage: Nicole's Notes.\nTakeaway: Acanthocytes: liver disease and hyposplenism, from extra membrane lipid.",
    "l": [
     "W9 9.3",
     "W9 6.4"
@@ -746,7 +746,7 @@
     "Prophylactic antibiotics, G-CSF and IgG"
    ],
    "a": 3,
-   "e": "Correct: D. For neutropenia in myeloma, use antibiotic prophylaxis, SC G-CSF and IV or SC polyclonal IgG. Infections come from neutropenia and a weakened immune system.\nA: Vertebroplasty and kyphoplasty treat bone pain and fractures.\nB: Red cells and EPO treat anemia.\nC: Bisphosphonates and hydration treat hypercalcemia.\nRed herring: Her anemia and fracture are real problems with their own supportive treatments. The question asks about infections from neutropenia and a weak immune system.\nTakeaway: Match each myeloma complication to its supportive therapy.",
+   "e": "Correct: D. For neutropenia in myeloma, use antibiotic prophylaxis, SC G-CSF and IV or SC polyclonal IgG. Infections come from neutropenia and a weakened immune system.\nA: Vertebroplasty and kyphoplasty treat bone pain and fractures. Right for: a painful vertebral fracture in myeloma.\nB: Red cells and EPO treat anemia. Right for: symptomatic anemia in myeloma.\nC: Bisphosphonates and hydration treat hypercalcemia. Right for: a high calcium in myeloma.\nRed herring: Her anemia and fracture are real problems with their own supportive treatments. The question asks about infections from neutropenia and a weak immune system.\nTakeaway: Match each myeloma complication to its supportive therapy.",
    "l": [
     "W12 8.6",
     "W12 8.3"
@@ -763,7 +763,7 @@
     "G6PD deficiency"
    ],
    "a": 4,
-   "e": "Correct: E. Hemolysis after a sulfonamide, a past episode with fava beans, a negative DAT, and bite cells with Heinz bodies fit G6PD deficiency. It is X-linked recessive and common in Mediterraneans.\nA: Hereditary spherocytosis shows spherocytes and splenomegaly.\nB: Warm AIHA has a positive DAT.\nC: Sickle cell disease shows sickle cells.\nD: PNH is a clonal PIGA disorder with no link to oxidant drugs.\nOn the film: bite cells, with a bite taken out of the outer membrane. Image: Nicole's Notes.\nRed herring: His brother's splenectomy tempts hereditary spherocytosis, but it was for trauma. Dark urine tempts PNH. A drug trigger, a fava bean history, a negative DAT and bite cells with Heinz bodies mean G6PD deficiency.\nTakeaway: G6PD: avoid precipitants and give folate.",
+   "e": "Correct: E. Hemolysis after a sulfonamide, a past episode with fava beans, a negative DAT, and bite cells with Heinz bodies fit G6PD deficiency. It is X-linked recessive and common in Mediterraneans.\nA: Hereditary spherocytosis shows spherocytes and splenomegaly. Right for: chronic hemolysis with spherocytes and a negative DAT.\nB: Warm AIHA has a positive DAT. Right for: spherocytes with an IgG-positive DAT.\nC: Sickle cell disease shows sickle cells. Right for: HbSS with pain crises.\nD: PNH is a clonal PIGA disorder with no link to oxidant drugs. Right for: intravascular hemolysis, clots and cytopenias with a negative DAT.\nOn the film: bite cells, with a bite taken out of the outer membrane. Image: Nicole's Notes.\nRed herring: His brother's splenectomy tempts hereditary spherocytosis, but it was for trauma. Dark urine tempts PNH. A drug trigger, a fava bean history, a negative DAT and bite cells with Heinz bodies mean G6PD deficiency.\nTakeaway: G6PD: avoid precipitants and give folate.",
    "l": [
     "W9 6.3",
     "W9 6.1"
@@ -782,7 +782,7 @@
     "ISS 3, median survival of 43 months"
    ],
    "a": 1,
-   "e": "Correct: B. Albumin of 35 or more with beta-2 microglobulin below 3.5, standard risk FISH and a normal LDH is ISS 1, with over 80% survival at 72 months.\nA: ISS 2 is for patients who are neither ISS 1 nor ISS 3.\nC: Durie-Salmon staging is no longer used.\nD: ISS 3 needs beta-2 microglobulin of 5.5 or more.\nRed herring: The lytic lesion, high calcium and 40% plasma cells sound high-risk, but ISS uses only albumin, beta-2 microglobulin, LDH and FISH.\nTakeaway: ISS uses albumin and beta-2 microglobulin.",
+   "e": "Correct: B. Albumin of 35 or more with beta-2 microglobulin below 3.5, standard risk FISH and a normal LDH is ISS 1, with over 80% survival at 72 months.\nA: ISS 2 is for patients who are neither ISS 1 nor ISS 3. Right for: a patient who fits neither group.\nC: Durie-Salmon staging is no longer used. Right for: no case.\nD: ISS 3 needs beta-2 microglobulin of 5.5 or more. Right for: a beta-2 microglobulin of 5.5 or more.\nRed herring: The lytic lesion, high calcium and 40% plasma cells sound high-risk, but ISS uses only albumin, beta-2 microglobulin, LDH and FISH.\nTakeaway: ISS uses albumin and beta-2 microglobulin.",
    "l": [
     "W12 8.5"
    ]
@@ -797,7 +797,7 @@
     "Iron deficiency anemia"
    ],
    "a": 0,
-   "e": "Correct: A. Sideroblastic anemia shows hypochromic cells with basophilic stippling and Pappenheimer bodies. Iron is present but can't be built into hemoglobin.\nB: Hereditary spherocytosis shows spherocytes.\nC: Anemia of chronic inflammation shows hypochromic cells without these inclusions.\nD: Iron deficiency shows anisocytosis, poikilocytosis, target cells and elliptocytes.\nRed herring: A hypochromic film tempts iron deficiency, but her ferritin is normal. Isoniazid and alcohol are causes of sideroblastic anemia, which shows Pappenheimer bodies.\nTakeaway: Sideroblastic anemia: iron deposits form a ring around the nucleus of red cell precursors.",
+   "e": "Correct: A. Sideroblastic anemia shows hypochromic cells with basophilic stippling and Pappenheimer bodies. Iron is present but can't be built into hemoglobin.\nB: Hereditary spherocytosis shows spherocytes. Right for: chronic hemolysis with spherocytes.\nC: Anemia of chronic inflammation shows hypochromic cells without these inclusions. Right for: a chronic disease with a normal or high ferritin.\nD: Iron deficiency shows anisocytosis, poikilocytosis, target cells and elliptocytes. Right for: a microcytic anemia with a low ferritin.\nRed herring: A hypochromic film tempts iron deficiency, but her ferritin is normal. Isoniazid and alcohol are causes of sideroblastic anemia, which shows Pappenheimer bodies.\nTakeaway: Sideroblastic anemia: iron deposits form a ring around the nucleus of red cell precursors.",
    "l": [
     "W9 1.5",
     "W9 1.1"
@@ -813,7 +813,7 @@
     "All of the above"
    ],
    "a": 1,
-   "e": "Correct: B. Rituximab targets CD20 on B-cell lymphomas, imatinib is a TKI for CML and ATRA is a differentiating molecule for APL.\nA: This leaves out imatinib for CML.\nC: Bortezomib is a proteosome inhibitor for multiple myeloma.\nD: Statement iv) is wrong. Bortezomib is for myeloma.\nRed herring: CLL is a B-cell disease, so a B-cell-looking drug name sounds plausible. Bortezomib is a proteasome inhibitor for myeloma.\nTakeaway: Daratumumab (CD38) and bortezomib are myeloma drugs.",
+   "e": "Correct: B. Rituximab targets CD20 on B-cell lymphomas, imatinib is a TKI for CML and ATRA is a differentiating molecule for APL.\nA: This leaves out imatinib for CML. Right for: no case.\nC: Bortezomib is a proteosome inhibitor for multiple myeloma. Right for: no case.\nD: Statement iv) is wrong. Bortezomib is for myeloma. Right for: no case.\nRed herring: CLL is a B-cell disease, so a B-cell-looking drug name sounds plausible. Bortezomib is a proteasome inhibitor for myeloma.\nTakeaway: Daratumumab (CD38) and bortezomib are myeloma drugs.",
    "l": [
     "W11 8.5",
     "W11 8.4"
