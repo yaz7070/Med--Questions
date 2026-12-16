@@ -1,8 +1,7 @@
 ---
-title: "Wrong answers"
-description: "Every question you got wrong the last time you answered it. Redo them until they are right."
+title: "Moved"
 ---
 
-<div class="embed-bar"><span class="here-wrap"><span class="kind">Your review list</span><span class="here">Wrong answers</span></span><a class="full" href="/static/pages/flagged.html#wrong" target="_blank" rel="noopener" title="Open in a new tab without the site bar">Open in new tab</a></div>
+<p class="moved">This page moved. <a href="/fom/wrong-answers/">Go to wrong answers</a>.</p>
 
-<iframe class="embed-page" src="/static/pages/flagged.html#wrong" title="Wrong answers"></iframe>
+<script>(function(){var a=document.querySelector(".moved a");if(a)location.replace(a.href+location.hash);})();</script>

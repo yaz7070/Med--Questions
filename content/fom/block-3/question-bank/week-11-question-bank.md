@@ -3,7 +3,7 @@ title: "Week 11 questions: Myeloid disorders"
 description: "Every Week 11 question in the bank: Myeloid disorders."
 ---
 
-<p class="moved">This page moved. <a href="/question-bank/#w11">Go to Week 11 in the question bank</a>.</p>
+<p class="moved">This page moved. <a href="/fom/question-bank/#w11">Go to Week 11 in the question bank</a>.</p>
 
 <script>(function(){var a=document.querySelector(".moved a");if(a)location.replace(a.href);})();</script>
 

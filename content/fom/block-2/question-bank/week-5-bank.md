@@ -3,7 +3,7 @@ title: "Week 5 questions: Adult screening"
 description: "Every Week 5 question in the bank: Adult screening."
 ---
 
-<p class="moved">This page moved. <a href="/question-bank/#w5">Go to Week 5 in the question bank</a>.</p>
+<p class="moved">This page moved. <a href="/fom/question-bank/#w5">Go to Week 5 in the question bank</a>.</p>
 
 <script>(function(){var a=document.querySelector(".moved a");if(a)location.replace(a.href);})();</script>
 

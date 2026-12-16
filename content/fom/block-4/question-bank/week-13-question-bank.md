@@ -3,7 +3,7 @@ title: "Week 13 questions: Microbes and antimicrobials"
 description: "Every Week 13 question in the bank: Microbes and antimicrobials."
 ---
 
-<p class="moved">This page moved. <a href="/question-bank/#w13">Go to Week 13 in the question bank</a>.</p>
+<p class="moved">This page moved. <a href="/fom/question-bank/#w13">Go to Week 13 in the question bank</a>.</p>
 
 <script>(function(){var a=document.querySelector(".moved a");if(a)location.replace(a.href);})();</script>
 

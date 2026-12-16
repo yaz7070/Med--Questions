@@ -3,7 +3,7 @@ title: "Week 2 questions: The human body"
 description: "Every Week 2 question in the bank: The human body."
 ---
 
-<p class="moved">This page moved. <a href="/question-bank/#w2">Go to Week 2 in the question bank</a>.</p>
+<p class="moved">This page moved. <a href="/fom/question-bank/#w2">Go to Week 2 in the question bank</a>.</p>
 
 <script>(function(){var a=document.querySelector(".moved a");if(a)location.replace(a.href);})();</script>
 

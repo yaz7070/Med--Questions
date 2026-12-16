@@ -8,6 +8,11 @@ The central question bank (quartz/static/pages/bank.html, source scripts/quiz/ba
 bank-data.json, written here from every weekly bank in items.py (source "nexus") and every file in
 scripts/quiz/data/elentra/ (source "elentra"). Practice tests and the exam are listed as their own sets
 (source "test", kind "test" or "exam"), run whole from the bank's Practice test and Final exam tabs.
+
+Courses (scripts/catalog.py COURSES): each course gets its own copy of the bank, Progress and Flagged pages
+and its own data file. Foundations keeps the plain names (bank.html, bank-data.json), so old links and saved
+progress work unchanged. Principles gets pom-bank.html, pom-bank-data.json and so on. A set belongs to a course
+by its slug ("pom-" slugs are Principles). The pages read their course from the line `const COURSE = "fom";`.
 """
 import html, json, pathlib, sys
 
@@ -17,14 +22,14 @@ OUT = ROOT / "quartz" / "static" / "pages"
 TEMPLATE = (QDIR / "template.html").read_text()
 sys.path.insert(0, str(ROOT / "scripts"))
 from items import ITEMS  # noqa: E402
-from catalog import BLOCKS, WEEKS, WEEK_BLOCK  # noqa: E402
+from catalog import COURSES, course_of, week_block  # noqa: E402
 import re  # noqa: E402
 sys.path.insert(0, str(QDIR))
 from modules import module, module_at, STUDY  # noqa: E402
 BLOCK = {it[1]: it[0] for it in ITEMS}  # slug -> block number, sets the quiz colour
 FOLDER = {"quiz": "question-bank", "test": "practice-tests"}
-HREF = {it[1]: f"fom/block-{it[0]}/{FOLDER[it[5]]}/{it[1]}" for it in ITEMS if it[5] in FOLDER}  # wrapper page, root-relative
-HREF.update({it[1]: f"question-bank/#t-{it[1]}" for it in ITEMS if it[5] == "test"})  # tests open in the bank
+HREF = {it[1]: f"{course_of(it[1])}/block-{it[0]}/{FOLDER[it[5]]}/{it[1]}" for it in ITEMS if it[5] in FOLDER}  # wrapper page, root-relative
+HREF.update({it[1]: f"{course_of(it[1])}/question-bank/#t-{it[1]}" for it in ITEMS if it[5] == "test"})  # tests open in the bank
 
 
 def js(v):
@@ -83,9 +88,22 @@ def check(d, name):
         assert keys and all(0 <= k < len(q["o"]) for k in keys), f"{name} q{n} bad answer index"
 
 
-def build_bank():
-    """One data file for the bank page. Each question keeps its set slug and number, so saved answers
+def prefix(cid):
+    """File name prefix of a course's pages: none for Foundations, "pom-" for Principles."""
+    return "" if cid == "fom" else cid + "-"
+
+
+def course_page(name, cid):
+    """A course's copy of a hand-written page (bank, progress, flagged), with its course set."""
+    src = (QDIR / name).read_text()
+    assert src.count('const COURSE = "fom";') == 1, f"{name} needs one COURSE line"
+    return src.replace('const COURSE = "fom";', f'const COURSE = "{cid}";')
+
+
+def build_bank(cid="fom"):
+    """One data file for a course's bank page. Each question keeps its set slug and number, so saved answers
     ("differential-<slug>") and flags ("<slug>#<n>") are shared with the old weekly pages."""
+    C = COURSES[cid]
     sets, qs, obj = [], [], {}
 
     def add(slug, d, src, label, b, w, href, kind="nexus"):
@@ -121,11 +139,13 @@ def build_bank():
             qs.append(row)
 
     for b, slug, title, _a, _u, kind, _blurb in ITEMS:
-        if kind != "quiz":
+        if kind != "quiz" or course_of(slug) != cid:
             continue
         w = int(re.search(r"week-(\d+)", slug).group(1))
-        add(slug, json.loads((QDIR / "data" / f"{slug}.json").read_text()), "nexus", "Nexus", b, w, f"question-bank/#w{w}")
+        add(slug, json.loads((QDIR / "data" / f"{slug}.json").read_text()), "nexus", "Nexus", b, w, f"{cid}/question-bank/#w{w}")
     for f in sorted((QDIR / "data" / "elentra").glob("*.json")):
+        if course_of(f.stem) != cid:
+            continue
         d = json.loads(f.read_text())
         w = int(d["week"])
         # Elentra has two kinds of set: readiness assessments (ra) and weekly quizzes, shown as self-assessments (sa).
@@ -133,20 +153,22 @@ def build_bank():
         label = "Elentra readiness assessment" if kind == "ra" else "Elentra self-assessment"
         title = re.sub(r"\bQuiz$", "Self-assessment", d["title"])
         d = dict(d, title="Elentra " + title)
-        add(f.stem, d, "elentra", label, int(d.get("block", WEEK_BLOCK[w])), w, f"question-bank/#w{w}", kind)
+        add(f.stem, d, "elentra", label, int(d.get("block", week_block(cid, w))), w, f"{cid}/question-bank/#w{w}", kind)
     # Practice tests and the summative exam ride along as their own sets (src "test"). They never join the
     # weekly pool. The bank runs them whole, in their published order, and saves to the same keys as their pages.
     for b, slug, title, _a, _u, kind, _blurb in ITEMS:
-        if kind != "test":
+        if kind != "test" or course_of(slug) != cid:
             continue
         d = json.loads((QDIR / "data" / f"{slug}.json").read_text())
         k = "exam" if "exam" in slug else "test"
         add(slug, dict(d, title=title), "test", "Final exam" if k == "exam" else "Practice test", b, 0,
             HREF.get(slug, ""), k)
-    data = {"blocks": {b: v[0] for b, v in BLOCKS.items()}, "weeks": WEEKS,
-            "sets": sets, "questions": qs, "objectives": obj}
-    (OUT / "bank-data.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
-    (OUT / "bank.html").write_text((QDIR / "bank.html").read_text())
+    # "wb" maps each week to its block, so the pages need no course's week ranges built in.
+    data = {"course": cid, "name": C["name"], "blocks": {b: v[0] for b, v in C["blocks"].items()}, "weeks": C["weeks"],
+            "wb": {w: week_block(cid, w) for w in C["weeks"]}, "sets": sets, "questions": qs, "objectives": obj}
+    (OUT / f"{prefix(cid)}bank-data.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
+    for name in ("bank.html", "progress.html", "flagged.html"):
+        (OUT / f"{prefix(cid)}{name}").write_text(course_page(name, cid))
     return len(qs)
 
 
@@ -154,13 +176,11 @@ if __name__ == "__main__":
     files = [QDIR / "data" / f"{a}.json" for a in sys.argv[1:]] or sorted((QDIR / "data").glob("*.json"))
     for f in files:
         print(f.stem, build(f))
-    # The Flagged tab is a hand-written page that sits beside the quizzes.
-    (OUT / "flagged.html").write_text((QDIR / "flagged.html").read_text())
-    # The Progress tab reads the same saved answers and sessions as the bank.
-    (OUT / "progress.html").write_text((QDIR / "progress.html").read_text())
+    # The Flagged and Progress tabs are hand-written pages that sit beside the quizzes. build_bank writes one
+    # copy of each, with the bank, for every course.
     # Old address from when the tab was called Anki.
     (OUT / "anki.html").write_text('<!doctype html><meta charset="utf-8"><title>Moved</title>'
         '<script>location.replace("flagged.html"+location.search+location.hash)</script>'
         '<p>This page moved. <a href="flagged.html">Go to Flagged</a>.</p>')
-    print("flagged")
-    print("bank", build_bank())
+    for cid in COURSES:
+        print(cid, "bank", build_bank(cid))
