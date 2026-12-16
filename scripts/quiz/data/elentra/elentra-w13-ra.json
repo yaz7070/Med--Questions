@@ -32,7 +32,26 @@
    "format": "converted-short-answer",
    "l": [],
    "multi": true,
-   "rv": 1
+   "rv": 1,
+   "xp": {
+    "how": {
+     "t": [
+      "KEEPS covers it: Klebsiella, E. coli, enterococcus, Proteus, S. saprophyticus.",
+      "S. pneumoniae and H. influenzae cause respiratory infections. N. meningitidis causes meningitis."
+     ]
+    },
+    "more": [
+     {
+      "h": "UTI organisms: KEEPS",
+      "t": [
+       "Klebsiella, E. coli, enterococcus, Proteus, S. saprophyticus.",
+       "- A positive urine culture is not the same as a UTI",
+       "- Do not do a urinalysis in patients over 65",
+       "- Treat asymptomatic bacteriuria only in pregnancy, before bleeding urologic procedures, and in children with reflux"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Fever differential",
@@ -61,7 +80,26 @@
    "format": "converted-short-answer",
    "l": [],
    "multi": true,
-   "rv": 1
+   "rv": 1,
+   "xp": {
+    "how": {
+     "t": [
+      "Non-infectious fever comes from malignancy, inflammatory or autoimmune disease, drugs, thrombosis, endocrine disease and hematoma.",
+      "Viruses, fungi and parasites are infections."
+     ]
+    },
+    "more": [
+     {
+      "h": "Sorting a fever",
+      "t": [
+       "|Group|Examples",
+       "|Infectious|Typical and atypical bacteria, viruses, mycobacteria, fungi, parasites",
+       "|Non-infectious|Malignancy, inflammatory or autoimmune disease, drugs, thrombosis, endocrine disease, hematoma",
+       "Sort infections by site from the symptoms, then by organism."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Fever differential",
@@ -77,7 +115,26 @@
    "explainedBy": "elentra",
    "format": "converted-short-answer",
    "l": [],
-   "rv": 1
+   "rv": 1,
+   "xp": {
+    "how": {
+     "t": [
+      "Split fever into infectious and non-infectious causes first.",
+      "Then sort infections by site from the symptoms, and by organism: typical and atypical bacteria, viruses, mycobacteria, fungi, parasites."
+     ]
+    },
+    "more": [
+     {
+      "h": "Sorting a fever",
+      "t": [
+       "|Group|Examples",
+       "|Infectious|Typical and atypical bacteria, viruses, mycobacteria, fungi, parasites",
+       "|Non-infectious|Malignancy, inflammatory or autoimmune disease, drugs, thrombosis, endocrine disease, hematoma",
+       "Sort infections by site from the symptoms, then by organism."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cytokines",
@@ -101,7 +158,36 @@
    "format": "converted-short-answer",
    "l": [],
    "multi": true,
-   "rv": 1
+   "rv": 1,
+   "xp": {
+    "how": {
+     "t": [
+      "IL-1, IL-6 and TNF-alpha are the pyrogens that drive the systemic response.",
+      "They raise PGE2, which resets the hypothalamus higher."
+     ]
+    },
+    "flow": {
+     "h": "How a fever starts",
+     "s": [
+      "Exogenous pyrogen :: LPS with Lipid A",
+      "Endogenous pyrogens :: IL-1, IL-6, TNF-alpha, IFN-gamma",
+      "PGE2 made :: raises the hypothalamic set point",
+      "Heat-seeking behaviour :: noradrenaline, acetylcholine, thyroid hormones",
+      "Antipyretics block COX :: less PGE2"
+     ]
+    },
+    "more": [
+     {
+      "h": "Cytokines behind fever",
+      "t": [
+       "- Endogenous pyrogens: IL-1, IL-6, TNF-alpha, IFN-gamma",
+       "- They raise PGE2, which resets the hypothalamic set point",
+       "- IL-10 and TGF-beta from regulatory T cells damp inflammation",
+       "- IL-4 and IL-5 are Th2 cytokines for allergy and antibodies"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "B-cell activation",
@@ -113,7 +199,26 @@
    "a": 1,
    "e": "Correct: B. Some B-cell responses, such polysaccharide antigens do not require T-cell stimulation\nA: Polysaccharide antigens activate B cells without T cell help. Right for: protein antigens, which need T cell help.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Protein antigens need T cell help, but some, such as polysaccharides, can activate B cells alone.",
+      "So the statement is false."
+     ]
+    },
+    "more": [
+     {
+      "h": "How B cells get switched on",
+      "t": [
+       "- B cells recognize native antigen, unlike T cells",
+       "- For protein antigens, the B cell shows peptide on MHC II to a helper T cell, which sends IL-4",
+       "- Some antigens, such as polysaccharides, activate B cells without T cell help",
+       "- Activated B cells become plasma cells and memory B cells"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Fever and rash",
@@ -142,7 +247,37 @@
    "format": "converted-short-answer",
    "l": [],
    "multi": true,
-   "rv": 1
+   "rv": 1,
+   "xp": {
+    "how": {
+     "t": [
+      "In vaccinated children: parvovirus B19 (fifth disease), HHV-6 (roseola), Coxsackie (hand, foot and mouth).",
+      "In unvaccinated children add measles, rubella and varicella."
+     ]
+    },
+    "more": [
+     {
+      "h": "Roseola",
+      "t": [
+       "- HHV-6, spread in secretions",
+       "- Children under 2",
+       "- High fever for 3 to 5 days, then a rash on the neck and trunk",
+       "- The rash comes as the fever goes, and resolves in 1 to 2 days"
+      ]
+     },
+     {
+      "h": "Childhood rashes by timing",
+      "t": [
+       "|Illness|Rash timing",
+       "|Roseola|Rash appears as the fever breaks",
+       "|Measles|Rash spreads from the face down while fever is high",
+       "|Parvovirus B19|Slapped cheeks, then a lacy body rash",
+       "|Hand-foot-and-mouth|Mouth sores with a rash on hands and feet"
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Staphylococci",
@@ -167,7 +302,38 @@
    "format": "converted-short-answer",
    "l": [],
    "multi": true,
-   "rv": 1
+   "rv": 1,
+   "xp": {
+    "how": {
+     "t": [
+      "S. aureus is coagulase positive. S. epidermidis and S. saprophyticus are coagulase negative.",
+      "Coagulase activates prothrombin and makes clots. It does not break them down."
+     ]
+    },
+    "more": [
+     {
+      "h": "The coagulase test",
+      "t": [
+       "- Staphylococci are catalase-positive cocci in clusters",
+       "- S. aureus is coagulase positive",
+       "- S. epidermidis, S. saprophyticus and the other CoNS are coagulase negative",
+       "- Coagulase binds and activates prothrombin, so clots form",
+       "- Streptococci are catalase negative and are not tested with coagulase"
+      ]
+     },
+     {
+      "h": "How S. aureus dodges the immune system",
+      "t": [
+       "|Factor|What it does",
+       "|Protein A|Binds IgG in an orientation that blocks phagocytosis",
+       "|CHIPS|Binds chemotaxis receptors so neutrophils are not drawn in",
+       "|Coagulase|Binds and activates prothrombin",
+       "|Clumping factors A and B|Bind fibrinogen and clump the cells",
+       "M-protein, which also binds IgG, belongs to S. pyogenes."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Blood cultures",
@@ -181,7 +347,31 @@
    "a": 1,
    "e": "Correct: B. The following organisms are part of the normal flora and may represent contamination if isolated from one of several blood cultures: Bacillus spp. (not anthracis), Corynebacterium spp., Propionibacterium acnes, or coagulase-negative staphylococci.\nA: S. aureus in any blood culture is usually a true pathogen. Right for: a blood isolate that is almost never a contaminant.\nC: E. coli in blood is usually a true pathogen. Right for: Gram-negative bacteremia from a urinary or abdominal source.\nD: Enterococcus in blood is usually clinically significant. Right for: bacteremia from a urinary or abdominal source.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "CoNS are skin flora and can contaminate a single culture set.",
+      "Bacillus, Corynebacterium and Propionibacterium acnes are other usual contaminants."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Contaminant or true bacteremia",
+      "t": [
+       "|Points to a contaminant|Points to true infection",
+       "|Skin flora: CoNS, Corynebacterium, Bacillus|S. aureus, streptococci, Gram-negative bacilli",
+       "|Growth in 1 of several sets|Growth in more than one set",
+       "|Slow time to positivity|Fast time to positivity",
+       "|Patient improving|Patient getting sicker",
+       "This is why the notes say to always send 2 sets."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Diagnostic methods",
@@ -198,7 +388,26 @@
    "l": [],
    "img": [
     "../elentra/elentra-w13-ra-q9.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The report shows SARS-CoV-2 RNA found by PCR, which detects nucleic acid.",
+      "That makes it a molecular test."
+     ]
+    },
+    "more": [
+     {
+      "h": "What each test detects",
+      "t": [
+       "|Test|Detects",
+       "|Molecular, such as PCR|Organism DNA or RNA",
+       "|Antigen|Organism proteins",
+       "|Serology|The patient's antibodies"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Gram stain",
@@ -215,7 +424,30 @@
    "l": [],
    "img": [
     "../elentra/elentra-w13-ra-q10.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Purple cells are Gram positive. Clusters of cocci point to staphylococci."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Stains to know",
+      "t": [
+       "|Stain|Positive looks|Used for",
+       "|Gram|Positive purple, negative pink|Bacteria",
+       "|Ziehl-Neelsen acid-fast|Acid-fast red, others blue|Mycobacteria",
+       "|Auramine-rhodamine|Fluorescent|Acid-fast bacilli",
+       "|Calcofluor white, KOH|Fluorescent or visible hyphae|Fungi",
+       "|Giemsa|Stained parasites|Parasites"
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {}

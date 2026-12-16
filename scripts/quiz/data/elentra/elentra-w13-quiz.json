@@ -19,7 +19,31 @@
    "a": 1,
    "e": "Correct: B. Coagulase-negative staphylococci are common skin flora and may contaminate a blood culture during collection, especially when only one of several sets is positive. By contrast, S. aureus, E. coli, and Enterococcus species are more often clinically significant when recovered from blood. Interpretation must still consider the patient's symptoms, intravascular devices, and the number and timing of positive cultures.\nA: S. aureus in any blood culture is usually a true pathogen. Right for: a blood isolate that is almost never a contaminant.\nC: E. coli in blood is usually a true pathogen. Right for: Gram-negative bacteremia from a urinary or abdominal source.\nD: Enterococcus in blood is usually clinically significant. Right for: bacteremia from a urinary or abdominal source.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "CoNS are common skin flora. A needle can carry them into one bottle during collection.",
+      "Growth in only 1 of several sets points to a contaminant. S. aureus, E. coli and enterococcus in blood are usually real."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Contaminant or true bacteremia",
+      "t": [
+       "|Points to a contaminant|Points to true infection",
+       "|Skin flora: CoNS, Corynebacterium, Bacillus|S. aureus, streptococci, Gram-negative bacilli",
+       "|Growth in 1 of several sets|Growth in more than one set",
+       "|Slow time to positivity|Fast time to positivity",
+       "|Patient improving|Patient getting sicker",
+       "This is why the notes say to always send 2 sets."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "T-helper cytokines",
@@ -34,7 +58,29 @@
    "a": 1,
    "e": "Correct: B. Interleukin-4 promotes Th2 differentiation and supports antibody-mediated responses. Interferon-gamma, interleukin-2, and lymphotoxin are associated with Th1 activity. Interleukin-12 is produced mainly by antigen-presenting cells and promotes differentiation toward a Th1 response.\nA: IFN-gamma is a Th1 cytokine. Right for: Th1 activation of macrophages.\nC: Lymphotoxin is linked to Th1 activity. Right for: a Th1 response.\nD: IL-2 is linked to Th1 activity. Right for: T cell growth and Th1 responses.\nE: IL-12 comes from APCs and drives Th1. Right for: pushing naive T cells toward Th1.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "IL-4 induces Th2 cells, and Th2 cells secrete IL-4, IL-5 and IL-6 to drive antibody and IgE responses.",
+      "IFN-gamma, IL-2 and lymphotoxin are Th1 products. IL-12 comes from APCs and pushes cells toward Th1."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Th1 or Th2",
+      "t": [
+       "|Subset|Induced by|Secretes|Drives",
+       "|Th1|IL-12, IFN-gamma|IL-2, IFN-gamma, TNF-beta (lymphotoxin)|Cell-mediated immunity",
+       "|Th2|IL-4|IL-4, IL-5, IL-6|IgE and eosinophils, humoral immunity",
+       "IL-4 alone turns a B cell into a plasma cell that makes IgE."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Antigen presentation",
@@ -49,7 +95,30 @@
    "a": 0,
    "e": "Correct: A. Extracellular antigens taken up by phagocytosis are processed in endosomal or lysosomal compartments and are presented on HLA class II molecules to CD4-positive T cells. HLA class I presentation typically involves cytosolic proteins processed by proteasomes and transported into the endoplasmic reticulum by TAP.\nB: Class I shows cytosolic proteins to CD8 T cells. Right for: viral proteins made inside the cell.\nC: Cytosolic proteases cut proteins for class I. Right for: the class I pathway.\nD: The ER loads peptides onto class I. Right for: the class I pathway.\nE: TAP moves cytosolic peptides into the ER for class I. Right for: the class I pathway.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Mycoplasma proteins eaten by a macrophage are broken down in vesicles and loaded onto HLA class II.",
+      "Class II shows them to CD4 helper T cells. Class I, proteasomes and TAP handle proteins made inside the cell."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "MHC class I or class II",
+      "t": [
+       "|Feature|Class I|Class II",
+       "|Found on|All cells except RBCs|Antigen presenting cells only",
+       "|Shows to|CD8 cytotoxic T cells|CD4 helper T cells",
+       "|Antigen source|Proteins made inside the cell|Antigens taken in and broken down in vesicles",
+       "MHC proteins in humans are called HLA."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Pharyngitis",
@@ -64,7 +133,35 @@
    "a": 4,
    "e": "Correct: E. Viruses cause most episodes of acute pharyngitis. Group A streptococcal pharyngitis can be followed by acute rheumatic fever, and timely antibiotic therapy reduces this risk. Throat culture is a standard laboratory method for confirming S. pyogenes, although rapid antigen tests and nucleic acid amplification tests may also be used depending on local practice.\nA: True, but only part of the answer. Right for: the cause of most sore throats.\nB: True, but only part of the answer. Right for: the late complication of GAS pharyngitis.\nC: True, but only part of the answer. Right for: why we treat GAS pharyngitis.\nD: True, but only part of the answer. Right for: the standard test for GAS.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Viruses cause most sore throats, but GAS pharyngitis can lead to rheumatic fever.",
+      "Timely antibiotics lower that risk. A throat culture confirms S. pyogenes, so every statement is true."
+     ]
+    },
+    "flow": {
+     "h": "How strep throat leads to rheumatic fever",
+     "s": [
+      "GAS pharyngitis",
+      "Antibodies against M-protein",
+      "Antibodies cross-react with heart tropomyosin",
+      "Autoimmune carditis and arthritis"
+     ]
+    },
+    "more": [
+     {
+      "h": "Testing for strep throat",
+      "t": [
+       "|Test|Sensitivity|Specificity",
+       "|Rapid antigen test|About 70%|About 95%",
+       "|Throat culture|90 to 95%|",
+       "A positive RADT can be trusted. A negative one in a child needs a culture."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Gram-negative rods",
@@ -79,7 +176,26 @@
    "a": 4,
    "e": "Correct: E. Pseudomonas aeruginosa is a motile, oxidase-positive, non-fermenting Gram-negative rod. Pyocyanin production, a grape-like odor, hospital-associated infection, and substantial intrinsic or acquired antimicrobial resistance are classic clues.\nA: E. coli ferments lactose and is oxidase negative. Right for: UTI and Gram-negative sepsis from the gut.\nB: Y. pestis is not a hospital non-fermenter. Right for: plague.\nC: S. Typhi is oxidase negative. Right for: typhoid fever.\nD: Shigella is non-motile and oxidase negative. Right for: bloody dysentery.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "A motile, oxidase-positive, non-fermenting Gram-negative rod with blue-green pyocyanin and a grape-like odour is Pseudomonas.",
+      "It causes hospital pneumonia and sepsis and carries much intrinsic resistance."
+     ]
+    },
+    "more": [
+     {
+      "h": "Pseudomonas aeruginosa",
+      "t": [
+       "- Motile, oxidase-positive, non-fermenting Gram-negative rod",
+       "- Blue-green pyocyanin and a grape-like odour",
+       "- Resists through beta-lactamases, outer membrane changes and efflux pumps",
+       "- Piperacillin-tazobactam and ciprofloxacin cover it. Levofloxacin does not"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "T-cell co-stimulation",
@@ -94,7 +210,38 @@
    "a": 2,
    "e": "Correct: C. Co-stimulatory signaling, such as CD28 binding to B7 molecules, supports T-cell survival, interleukin-2 production, proliferation, and increased cellular metabolism. Inadequate co-stimulation can instead result in anergy.\nA: Co-stimulation does not load antigen onto MHC. Right for: no case.\nB: Anergy follows a lack of co-stimulation. Right for: signal 1 without signal 2.\nD: Co-stimulation raises IL-2, not lowers it. Right for: no case.\nE: Co-stimulation raises metabolism. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Signal 2 is CD28 on the T cell binding B7 on the APC.",
+      "It supports survival proteins such as Bcl-xL, IL-2 production, growth and higher metabolism. Without it the cell becomes anergic."
+     ]
+    },
+    "flow": {
+     "h": "Activating a naive T cell",
+     "s": [
+      "Signal 1 :: TCR binds peptide on MHC",
+      "Signal 2 :: B7 (CD80/86) on the APC binds CD28",
+      "T cell makes IL-2 and IL-2 receptors",
+      "Clonal growth :: effector cells"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Signal 2 missing",
+      "t": [
+       "- Immature dendritic cells show little B7",
+       "- Innate recognition of microbes or danger turns on B7",
+       "- Signal 1 alone gives no response or tolerance",
+       "- This keeps T cells from attacking self peptides shown without danger"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "UTI and STI testing",
@@ -109,7 +256,29 @@
    "a": 3,
    "e": "Correct: D. Urinalysis can support a diagnosis of cystitis, and urine culture can identify the organism and its antimicrobial susceptibility pattern. Because a new sexual partner raises the possibility of urethritis, nucleic acid amplification testing for N. gonorrhoeae and C. trachomatis should also be considered. In routine practice, urine culture is not required for every uncomplicated cystitis case, so testing should be adapted to the clinical context and local guidelines.\nA: Urinalysis alone misses the organism and STIs. Right for: supporting a diagnosis of cystitis.\nB: Culture alone misses urethritis from an STI. Right for: finding the organism and its susceptibility.\nC: NAAT alone misses cystitis. Right for: urethritis from gonorrhea or chlamydia.\nE: A new partner means STIs need testing. Right for: simple cystitis with no STI risk.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Her dysuria and frequency fit cystitis, so a urinalysis and culture with susceptibilities help.",
+      "A new partner raises urethritis, so add a NAAT for gonorrhea and chlamydia."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "UTI organisms: KEEPS",
+      "t": [
+       "Klebsiella, E. coli, enterococcus, Proteus, S. saprophyticus.",
+       "- A positive urine culture is not the same as a UTI",
+       "- Do not do a urinalysis in patients over 65",
+       "- Treat asymptomatic bacteriuria only in pregnancy, before bleeding urologic procedures, and in children with reflux"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Innate immunity",
@@ -124,7 +293,38 @@
    "a": 3,
    "e": "Correct: D. Pattern-recognition receptors detect conserved microbial structures such as mannans, lipopolysaccharide, viral nucleic acids, and peptidoglycan. Pertussis toxin is a secreted virulence protein rather than one of the classic conserved structural patterns recognized by these receptors.\nA: Mannans are a classic PAMP. Right for: a fungal PAMP.\nB: LPS is a classic PAMP, seen by TLR4. Right for: a Gram-negative PAMP.\nC: Viral RNA is a classic PAMP. Right for: a viral PAMP.\nE: Peptidoglycan is a classic PAMP. Right for: a bacterial PAMP.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Pattern recognition receptors detect conserved microbial structures: mannans, LPS, viral RNA, peptidoglycan.",
+      "Pertussis toxin is a secreted virulence protein, not one of those conserved patterns."
+     ]
+    },
+    "more": [
+     {
+      "h": "Innate pattern recognition",
+      "t": [
+       "- Mast cells and macrophages recognize molecules by their pattern",
+       "- Pattern recognition receptors include the toll-like receptors",
+       "- PAMPs: conserved microbial parts such as bacterial LPS and CpG motifs",
+       "- DAMPs: molecules released by damaged tissue",
+       "- Activated macrophages release TNF, IL-1 and chemokines such as IL-8"
+      ]
+     },
+     {
+      "h": "Gram-positive or Gram-negative wall",
+      "t": [
+       "|Feature|Gram-positive|Gram-negative",
+       "|Peptidoglycan|Thick, on the surface|Thin, between two membranes",
+       "|Membranes|One|Inner and outer",
+       "|Endotoxin|Lipoteichoic acid|Lipopolysaccharide",
+       "|Receptor|TLR2|TLR4",
+       "Lipid A in LPS induces fever."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Staphylococci",
@@ -139,7 +339,27 @@
    "a": 1,
    "e": "Correct: B. Staphylococcus aureus is typically coagulase positive, whereas Staphylococcus epidermidis and most other coagulase-negative staphylococci are coagulase negative. The test is therefore used after identifying a Gram-positive, catalase-positive coccus as a staphylococcus.\nA: Catalase separates staphylococci from streptococci first. Right for: the catalase test.\nC: Neither organism is a staphylococcus. Right for: no case.\nD: Gram stain separates these two. Right for: the Gram stain.\nE: Catalase separates these two. Right for: the catalase test.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Once a Gram-positive, catalase-positive coccus is called a staphylococcus, coagulase splits it.",
+      "S. aureus is coagulase positive. S. epidermidis is coagulase negative."
+     ]
+    },
+    "more": [
+     {
+      "h": "The coagulase test",
+      "t": [
+       "- Staphylococci are catalase-positive cocci in clusters",
+       "- S. aureus is coagulase positive",
+       "- S. epidermidis, S. saprophyticus and the other CoNS are coagulase negative",
+       "- Coagulase binds and activates prothrombin, so clots form",
+       "- Streptococci are catalase negative and are not tested with coagulase"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Thermoregulation",
@@ -153,7 +373,41 @@
    "a": 2,
    "e": "Correct: C. Thermoreceptors are sensors, whereas sweat glands, skeletal muscles, and cutaneous blood vessels act as effectors. Brown adipose tissue generates heat in response to cold, not heat. The hypothalamus serves as the integrating control centre and coordinates responses such as sweating, shivering, vasodilation, and vasoconstriction.\nA: Thermoreceptors are sensors, not effectors. Right for: no case.\nB: Brown fat makes heat in the cold. Right for: the response to cold.\nD: Arterioles are effectors and do not sense temperature. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Body temperature runs on a feedback loop: sensors, an integrator and effectors.",
+      "Thermoreceptors sense, the hypothalamus integrates, and vessels, sweat glands and muscle respond. Brown fat burns in the cold, not the heat."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "The temperature control loop",
+      "t": [
+       "|Part|Role",
+       "|Sensors|Thermoreceptors in skin, spinal cord, abdominal viscera, brain",
+       "|Integrator|Hypothalamus: anterior for heat, posterior for cold",
+       "|Effectors|Skin vessels, sweat glands, shivering muscle, brown fat",
+       "Brown fat makes heat in the cold, driven by thyroid hormones."
+      ]
+     },
+     {
+      "h": "How the body sheds heat",
+      "t": [
+       "|Effector|Making heat|Losing heat",
+       "|Skin blood flow|Vasoconstriction|Vasodilation",
+       "|Sweat glands|Inhibited|Sweating",
+       "|Shivering|On|Off",
+       "|Behaviour|Heat-seeking, less exposed skin|Cool-seeking, more exposed skin",
+       "In hyperthermia these losses cannot keep up. Once sweating stops, heat builds fast."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Diagnostic methods",
@@ -167,7 +421,36 @@
    "a": 0,
    "e": "Correct: A. Real-time reverse-transcription PCR detects viral RNA, so it is a molecular test. Antigen tests detect viral proteins, whereas serologic tests detect antibodies produced by the patient.\nB: Antigen tests detect viral proteins. Right for: a rapid antigen test.\nC: Serology detects the patient's antibodies. Right for: past infection or immunity.\nD: PCR for RNA is a molecular test. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Real-time PCR detects viral RNA, so it is a molecular test.",
+      "Antigen tests detect viral proteins. Serology detects the patient's antibodies."
+     ]
+    },
+    "more": [
+     {
+      "h": "What each test detects",
+      "t": [
+       "|Test|Detects",
+       "|Molecular, such as PCR|Organism DNA or RNA",
+       "|Antigen|Organism proteins",
+       "|Serology|The patient's antibodies"
+      ]
+     },
+     {
+      "h": "Molecular tests: pros and cons",
+      "t": [
+       "|Pros|Cons",
+       "|Detect organisms that are dead, unculturable or slow to grow|Detect only what the primers target",
+       "|Measure how much organism is present|Give no live isolate for susceptibility testing",
+       "|Find previously unknown organisms|Can be falsely negative",
+       "||Cannot separate colonization from infection"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Gram stain",
@@ -184,7 +467,31 @@
    "l": [],
    "img": [
     "../elentra/elentra-w13-quiz-q12.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Purple means Gram positive. Round cells in grape-like clusters are staphylococci.",
+      "Streptococci form chains instead."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Stains to know",
+      "t": [
+       "|Stain|Positive looks|Used for",
+       "|Gram|Positive purple, negative pink|Bacteria",
+       "|Ziehl-Neelsen acid-fast|Acid-fast red, others blue|Mycobacteria",
+       "|Auramine-rhodamine|Fluorescent|Acid-fast bacilli",
+       "|Calcofluor white, KOH|Fluorescent or visible hyphae|Fungi",
+       "|Giemsa|Stained parasites|Parasites"
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {}
