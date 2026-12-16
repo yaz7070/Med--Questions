@@ -17,7 +17,37 @@
    "l": [
     "W6 2.4",
     "W6 2.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A single firm, mobile, well-circumscribed solid nodule in a young woman fits a fibroadenoma.",
+      "Ultrasound shows it is solid, so it is not a cyst."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Benign breast lumps",
+      "t": [
+       "|Lesion|Clues",
+       "|Fibroadenoma|Single, firm, mobile, well circumscribed, benign neoplasm",
+       "|Cyst|Fluid-filled, smooth margins, collapses when drained",
+       "|Fibrocystic change|Lumpy, tender breasts that vary with the cycle",
+       "|Abscess|Pus, acute inflammation, usually bacterial",
+       "|Fat necrosis|After trauma"
+      ]
+     },
+     {
+      "h": "Age and breast masses",
+      "t": [
+       "Cancer becomes more likely with age. Breast masses in younger patients are more likely benign."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Breast imaging",
@@ -34,7 +64,45 @@
    "l": [
     "W6 3.2",
     "W6 1.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A palpable lump gets diagnostic ultrasound and mammography, then a guided biopsy.",
+      "No blood test identifies a breast mass, and CT is only for staging after biopsy."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Imaging a breast lump",
+      "t": [
+       "|Test|Role",
+       "|Ultrasound|First for a palpable lump, and for women under 30",
+       "|Mammography|Screening and diagnosis",
+       "|MRI|High-risk screening, local staging",
+       "|CT|Staging after biopsy, never for workup or screening",
+       "|Blood tests|No role in diagnosing a breast mass"
+      ]
+     },
+     {
+      "h": "Needle sampling",
+      "t": [
+       "FNAP uses a 22 G or finer needle for superficial palpable lesions, or deep ones with imaging.",
+       "Needle core biopsy uses 21 G or larger for deeper lesions."
+      ]
+     },
+     {
+      "h": "Who gets high-risk breast screening",
+      "t": [
+       "Known mutation carrier or a first-degree relative of one, lifetime risk 25% or more, or chest radiation before 30 at least 8 years ago.",
+       "They get annual MRI plus mammogram from 30."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Hereditary cancer",
@@ -51,7 +119,48 @@
    "l": [
     "W6 6.3",
     "W6 7.11"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Her family has early-onset, bilateral and breast plus ovarian cancer, with Ashkenazi background.",
+      "Her mother's BRCA1 variant is known, so she gets counselling and testing for that variant."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Red flags for hereditary cancer",
+      "t": [
+       "- Early onset: breast under 50, ovarian under 60",
+       "- Multiple primaries in one person, such as bilateral breast, or breast and ovarian",
+       "- Several relatives over generations on one side",
+       "- A typical pattern of cancer types",
+       "- Ethnic background, such as BRCA1/2 in Ashkenazi Jewish families"
+      ]
+     },
+     {
+      "h": "Genetic testing in practice",
+      "t": [
+       "Test an affected relative first, then test others for the known variant.",
+       "Refer when results would change management and the patient wants to know.",
+       "Avoid testing children for adult-onset conditions."
+      ]
+     },
+     {
+      "h": "BRCA risk management",
+      "t": [
+       "|Who|Plan",
+       "|Women|Annual mammogram from 30, MRI 30 to 69",
+       "|Ovaries|Surgery at 35 for BRCA1, 40 for BRCA2",
+       "|Men|Breast exam every 6 to 12 months, DRE and PSA yearly from 45",
+       "Oral contraceptives from age 20 lower ovarian risk."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Staging and grading",
@@ -68,7 +177,36 @@
    "l": [
     "W6 4.2",
     "W6 6.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Cancer in nodes without distant spread is stage III. Stage IV needs distant organ spread.",
+      "Abnormal, fast-dividing cells are high grade. Stage and grade measure different things."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Stage versus grade",
+      "t": [
+       "|Term|Describes|Scale",
+       "|Stage|Size and spread|0 in situ, I small, II grown, III nodes or nearby tissue, IV distant organs",
+       "|Grade|How cells look|I well differentiated, III poorly differentiated and aggressive"
+      ]
+     },
+     {
+      "h": "TNM",
+      "t": [
+       "T: size and extent of the primary tumour, from Tis to T4.",
+       "N: regional lymph node involvement, N0 to N3.",
+       "M: distant metastasis, M0 or M1."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Neoplasia terms",
@@ -85,7 +223,36 @@
    "l": [
     "W6 4.3",
     "W6 4.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Dysplastic cells fill the full epithelium but have not crossed the basement membrane.",
+      "That is carcinoma in situ, which is pre-malignant."
+     ]
+    },
+    "flow": {
+     "h": "From normal cell to metastasis",
+     "s": [
+      "Dysplasia :: abnormal growth and nuclei, seen only under a microscope",
+      "Carcinoma in situ :: full epithelial thickness, basement membrane intact",
+      "Malignant neoplasm :: cells break through the basement membrane",
+      "Metastasis :: cells spread to and invade other tissues"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Cervical precursors and prevention",
+      "t": [
+       "HPV vaccination prevents infection, and the Pap test screens for cervical pre-cancer.",
+       "Pap tests run from 25 to 70, every 3 years."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Carcinogens",
@@ -101,7 +268,39 @@
    "e": "Correct: B. The Southeast Asian liver fluke, Opisthorchis viverrini, causes cholangiocarcinoma, a bile duct cancer. Raw freshwater fish is the clue in his history.\nA: HCV causes hepatocellular carcinoma, and he tested negative. Right for: liver cancer in a patient with chronic HCV.\nC: H. pylori causes gastric cancer. Right for: stomach cancer.\nD: Schistosoma causes bladder cancer. Right for: bladder cancer.\nE: HBV causes hepatocellular carcinoma, and he tested negative. Right for: liver cancer in a patient with chronic HBV.\nRed herring: His brother's hepatitis B and his past H. pylori tempt the wrong carcinogen. The bile duct site and raw fish point to the liver fluke.\nTakeaway: EBV links to nasopharyngeal cancer, Burkitt and Hodgkin lymphoma.",
    "l": [
     "W6 7.7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The Southeast Asian liver fluke causes cholangiocarcinoma.",
+      "Eating raw freshwater fish is the clue. His hepatitis tests were negative."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Infections that cause cancer",
+      "t": [
+       "|Agent|Cancer",
+       "|Southeast Asian liver fluke|Cholangiocarcinoma",
+       "|Schistosoma|Bladder",
+       "|H. pylori|Gastric",
+       "|HBV, HCV|Hepatocellular carcinoma",
+       "|HPV|Cervical, anal, oropharyngeal",
+       "|EBV|Nasopharyngeal, Burkitt, Hodgkin"
+      ]
+     },
+     {
+      "h": "How the liver fluke spreads",
+      "t": [
+       "Opisthorchis viverrini is caught by eating raw or undercooked freshwater fish. Chronic infection of the bile ducts drives the cancer."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Colorectal screening",
@@ -118,7 +317,37 @@
    "l": [
     "W6 7.11",
     "W6 3.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "He is 58, average risk and asymptomatic. FIT every 2 years fits, and he can do it at home.",
+      "An uncle with colon cancer at 80 is not a first-degree relative."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Average-risk cancer screening",
+      "t": [
+       "|Cancer|Who|How",
+       "|Colorectal|50 to 74|FIT every 2 years, or scope every 10 years",
+       "|Breast|Women 50 to 74|Mammogram every 2 years",
+       "|Cervical|Women 25 to 70|Pap every 3 years",
+       "|Lung|55 to 74, heavy smokers|Low-dose CT yearly",
+       "|Prostate|Controversial|PSA every 2 to 4 years, 55 to 69"
+      ]
+     },
+     {
+      "h": "Who is out of CRC FIT screening",
+      "t": [
+       "Past CRC or adenomatous polyps, IBD, symptoms such as anemia or bowel change, a first-degree relative with CRC, or a hereditary syndrome."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cervical screening",
@@ -135,7 +364,31 @@
    "l": [
     "W6 7.11",
     "W6 8.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Cervical screening stops after 70 with 3 or more negative tests in the past 10 years.",
+      "She had negative tests at 63, 66 and 69."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Average-risk cancer screening",
+      "t": [
+       "|Cancer|Who|How",
+       "|Colorectal|50 to 74|FIT every 2 years, or scope every 10 years",
+       "|Breast|Women 50 to 74|Mammogram every 2 years",
+       "|Cervical|Women 25 to 70|Pap every 3 years",
+       "|Lung|55 to 74, heavy smokers|Low-dose CT yearly",
+       "|Prostate|Controversial|PSA every 2 to 4 years, 55 to 69"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Breaking bad news",
@@ -151,7 +404,29 @@
    "e": "Correct: A. Empathy means listening for and identifying emotions, finding their source and acknowledging them as they arise. Mr. Grant is crying, so Dr. Lee should respond to the emotion.\nB: More information now ignores his distress. Right for: after emotions settle, when he wants the facts.\nC: Invitation was already done. Right for: asking how much he wants to know.\nD: Strategy comes after emotions are addressed. Right for: the end of the visit.\nE: Perception was already done. Right for: the start, finding what he already knows.\nRed herring: Mr. Grant's earlier denial tempts a return to perception. The emotion in front of Dr. Lee calls for empathy.\nTakeaway: If a patient is in denial, do not confront it at the first interview.",
    "l": [
     "W6 5.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Dr. Lee has done setting, perception, invitation and knowledge. Mr. Grant is now crying.",
+      "Empathy comes next: identify the emotion and acknowledge it."
+     ]
+    },
+    "flow": {
+     "h": "SPIKES",
+     "s": [
+      "Setting :: privacy, sit down, no interruptions",
+      "Perception :: ask what they understand first",
+      "Invitation :: ask how much they want to know",
+      "Knowledge :: warn, plain words, small pieces",
+      "Empathy :: identify and acknowledge emotion",
+      "Strategy and summary :: concerns, then a clear plan"
+     ]
+    },
+    "near": [
+     3
+    ]
+   }
   },
   {
    "c": "Pathology communication",
@@ -168,7 +443,37 @@
    "l": [
     "W6 3.6",
     "W6 3.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Highly suspicious imaging with an indeterminate biopsy is non-concordance.",
+      "The requisition also lacked the imaging findings, so Dr. Patel calls the pathologist."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "When to call the pathologist",
+      "t": [
+       "- Unusual or ambiguous result",
+       "- Clinical-pathological non-concordance",
+       "- Missing information on the requisition",
+       "- Rare diagnosis",
+       "- Urgent result needed"
+      ]
+     },
+     {
+      "h": "Narrative report categories",
+      "t": [
+       "Positive, suspicious, atypia and cannot exclude malignancy, atypia favouring reactive, or negative.",
+       "\"Cannot exclude malignancy\" does not mean benign."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cancer therapy",
@@ -185,7 +490,30 @@
    "l": [
     "W6 6.2",
     "W6 12.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Chemotherapy before surgery to shrink the tumour is neoadjuvant.",
+      "Her neighbour's chemotherapy after surgery was adjuvant."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Timing of cancer treatment",
+      "t": [
+       "|Term|Meaning",
+       "|Neoadjuvant|Before surgery, to shrink the tumour",
+       "|Adjuvant|After surgery, for micrometastatic disease",
+       "|Palliative|Relieve suffering and improve quality of life",
+       "|Supportive|Symptom care, counselling, navigation"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Targeted therapy",
@@ -220,7 +548,36 @@
    "l": [
     "W6 9.1",
     "W6 9.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Under autonomy, Sarah chooses who knows her result.",
+      "Children are not tested for adult-onset conditions like BRCA2."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Ethics of genetic testing",
+      "t": [
+       "|Principle|Application",
+       "|Autonomy|Each person chooses testing and who knows the result",
+       "|Beneficence|Find who is at risk so they can choose surveillance or surgery",
+       "|Non-maleficence|Counselling so results are read correctly",
+       "|Justice|Everyone eligible is offered testing"
+      ]
+     },
+     {
+      "h": "Why not test children for adult-onset disease",
+      "t": [
+       "Testing risks stigma, anxiety and \"vulnerable child\" parenting, and nothing changes until adulthood."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cancer emergencies",
@@ -236,7 +593,41 @@
    "e": "Correct: A. Back pain with new leg weakness, a sensory level and urinary retention in a patient with spinal metastases fits spinal cord compression, a cancer emergency.\nB: Hypercalcemia causes confusion and constipation but not a sensory level. Right for: confusion, thirst and constipation in metastatic cancer.\nC: SVC obstruction causes face and arm swelling. Right for: face and arm swelling with a mediastinal mass.\nD: Febrile neutropenia needs fever. Right for: fever with a low neutrophil count after chemotherapy.\nE: A brain lesion would not give a sensory level at the umbilicus. Right for: headache, seizures or one-sided weakness.\nRed herring: Her opioid and constipation tempt hypercalcemia or drug effect, and the fall tempts trauma. The sensory level and retention point to cord compression.\nTakeaway: Life-threatening breast cancer spread includes metastases compressing the spinal cord or major vessels.",
    "l": [
     "W6 1.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Spinal metastases, worse back pain, leg weakness, a sensory level and urinary retention mean cord compression."
+     ]
+    },
+    "flow": {
+     "h": "Spinal metastasis to cord compression",
+     "s": [
+      "Cancer spreads to the vertebrae",
+      "Tumour presses on the cord :: severe back pain",
+      "UMN leg weakness and a sensory level",
+      "Urinary retention :: an emergency"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Cancer emergencies",
+      "t": [
+       "Febrile neutropenia, hypercalcemia, DIC, spinal cord compression, SVC obstruction, tumour lysis syndrome, brain metastasis with edema, VTE, leukostasis, hyponatremia, cardiac tamponade, carcinoid syndrome."
+      ]
+     },
+     {
+      "h": "Treating cord compression",
+      "t": [
+       "Suspected cord compression needs urgent MRI of the whole spine and steroids. Delay risks permanent paralysis."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Hallmarks of cancer",
@@ -253,7 +644,45 @@
    "l": [
     "W6 7.8",
     "W6 7.9"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The gene slows the cell cycle and causes tumours only when both copies are lost.",
+      "That is a tumour suppressor gene with loss of function. Rb is the example."
+     ]
+    },
+    "flow": {
+     "h": "Two-hit hypothesis",
+     "s": [
+      "First hit :: inherited, or a rare event",
+      "Cell still has one working copy",
+      "Second hit damages the other copy",
+      "Loss of function :: cancer"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Oncogenes and tumour suppressors",
+      "t": [
+       "|Feature|Proto-oncogene|Tumour suppressor",
+       "|Change|Gain of function|Loss of function",
+       "|Hits|One allele|Both alleles",
+       "|Examples|Ras, Her2, RET, c-myc|p53, Rb, PTEN, BRCA1/2"
+      ]
+     },
+     {
+      "h": "Retinoblastoma",
+      "t": [
+       "Inherited RB1 mutations cause childhood retinoblastoma and later osteosarcoma."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Prostate screening",
@@ -270,7 +699,25 @@
    "l": [
     "W6 7.11",
     "W6 8.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "PSA screening is controversial. Of 1000 men tested, 102 have cancer, 10 may benefit and 1 escapes death.",
+      "Sex the night before a test can raise PSA without cancer, which is why false positives lead to needless biopsies."
+     ]
+    },
+    "more": [
+     {
+      "h": "PSA screening",
+      "t": [
+       "Considered for men 55 to 69, those with a family history, and Black patients. Not for men 70+ or under 15 years' life expectancy.",
+       "Of 1000 men tested, 102 have prostate cancer, 10 may benefit and 1 escapes death.",
+       "PSA also rises with infection, trauma, sexual activity and a DRE."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cancer types",
@@ -285,7 +732,30 @@
    "e": "Correct: C. Sarcoma arises from connective tissue, nerves and muscles.\nA: Carcinoma arises from epithelial cells, as in his mother's breast cancer. Right for: cancer of an epithelium.\nB: Melanoma arises from melanocytic cells. Right for: a pigmented skin cancer.\nD: Lymphoma arises from immune and blood cells. Right for: a cancer of lymph nodes.\nRed herring: His mother's carcinoma tempts B.",
    "l": [
     "W6 4.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Cancer from connective tissue, nerve or muscle is a sarcoma.",
+      "Carcinoma comes from epithelium."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Cancer types by cell of origin",
+      "t": [
+       "|Type|Origin",
+       "|Carcinoma|Epithelium",
+       "|Sarcoma|Connective tissue, nerve, muscle",
+       "|Lymphoma, leukemia|Immune and blood cells",
+       "|Melanoma|Melanocytes"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Carcinogenesis",
@@ -317,7 +787,31 @@
    "e": "Correct: C. Cancer cells produce telomerase, which lengthens telomeres to overcome the Hayflick limit of 60 to 70 divisions.\nA: p53 mutations help cells avoid apoptosis. Right for: evasion of apoptosis.\nB: Angiogenesis builds new vessels. Right for: a tumour growing its own blood supply.\nD: Growth signal self-sufficiency means making their own growth factors. Right for: a tumour making its own growth signals.\nRed herring: The student's guess tempts B.",
    "l": [
     "W6 7.8"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Telomerase lengthens telomeres so cells pass the Hayflick limit of 60 to 70 divisions.",
+      "That is limitless replicative potential."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Hallmarks of cancer",
+      "t": [
+       "- Self-sufficient growth signals",
+       "- Insensitivity to anti-growth signals",
+       "- Evasion of apoptosis, often p53",
+       "- Limitless replication through telomerase",
+       "- Sustained angiogenesis",
+       "- Tissue invasion and metastasis"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Metastasis",
@@ -332,7 +826,27 @@
    "e": "Correct: C. The seed and soil hypothesis says metastatic sites are not chance but an interplay between the cancer cell and the host environment.\nA: Clonality means one cell gives rise to many malignant cells. Right for: a tumour from one cell.\nB: Anaplasia means poorly coordinated differentiation. Right for: cells that look nothing like their tissue.\nD: The two-hit hypothesis concerns tumour suppressor genes. Right for: Rb in retinoblastoma.\nRed herring: Random spread is the student's error.",
    "l": [
     "W6 7.10"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Seed and soil says metastatic sites depend on how cancer cells interact with each organ."
+     ]
+    },
+    "more": [
+     {
+      "h": "Hallmarks of cancer",
+      "t": [
+       "- Self-sufficient growth signals",
+       "- Insensitivity to anti-growth signals",
+       "- Evasion of apoptosis, often p53",
+       "- Limitless replication through telomerase",
+       "- Sustained angiogenesis",
+       "- Tissue invasion and metastasis"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cancer epidemiology",
@@ -347,7 +861,31 @@
    "e": "Correct: B. Canadian cancer mortality ranks lung, colorectum, pancreas, breast, then prostate.\nA: Prostate is fifth. Right for: fifth place.\nC: Breast is fourth overall. Right for: fourth place.\nD: Pancreas is third. Right for: third place.\nRed herring: Breast cancer's high incidence tempts B.",
    "l": [
     "W6 7.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Canadian cancer mortality is lung, colorectum, pancreas, breast, then prostate."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Cancer in Canada",
+      "t": [
+       "|Rank|Incidence|Mortality",
+       "|1|Lung|Lung",
+       "|2|Breast|Colorectum",
+       "|3|Colorectum|Pancreas",
+       "|4|Prostate|Breast",
+       "|5|Bladder|Prostate",
+       "1 in 2 Canadians develop cancer and 1 in 4 die of it."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cancer genetics",
@@ -362,7 +900,29 @@
    "e": "Correct: D. Sporadic cancer arises from mutations in a single somatic cell, is not transmitted, and makes up 70 to 85% of cancers.\nA: Hereditary cancer has a mutation in every cell. Right for: no case, it is 5 to 10% but inherited.\nB: Hereditary cancer is 5 to 10%. Right for: no case.\nC: Familial cancer reflects shared genes and environment. Right for: cancer clustering in a family without a single gene.\nRed herring: Her friend's claim tempts familial or hereditary.",
    "l": [
     "W6 7.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A mutation in one somatic cell that is not passed on is sporadic.",
+      "Sporadic cancer is 70 to 85% of all cancers."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "How cancers arise in families",
+      "t": [
+       "|Type|Share|Feature",
+       "|Sporadic|70 to 85%|Somatic mutation, not passed on",
+       "|Familial|10 to 20%|2 to 3x risk in first-degree relatives",
+       "|Hereditary|5 to 10%|Germline mutation in every cell, Mendelian"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Breast MRI",
@@ -377,7 +937,27 @@
    "e": "Correct: B. Radiation to the chest under 30, at least 8 years ago, puts her in the high-risk group for MRI screening. High-risk women get annual MRI plus mammogram from 30.\nA: Ultrasound is an alternative to MRI in high risk, but not every 5 years. Right for: no case.\nC: Average-risk screening does not apply to her. Right for: an average-risk woman.\nD: She is high risk and needs earlier screening. Right for: no case.\nRed herring: Her negative family history tempts average-risk screening.",
    "l": [
     "W6 7.11"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Chest radiation before 30, at least 8 years ago, makes her high risk.",
+      "High-risk women get annual MRI plus mammogram from 30."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Who gets high-risk breast screening",
+      "t": [
+       "Known mutation carrier or a first-degree relative of one, lifetime risk 25% or more, or chest radiation before 30 at least 8 years ago.",
+       "They get annual MRI plus mammogram from 30."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Immunotherapy",
@@ -392,7 +972,30 @@
    "e": "Correct: C. PD-L1 binds PD-1 and inhibits T-cell killing. PD-L1 inhibitors are immune checkpoint inhibitors, a type of immunotherapy.\nA: Cytotoxic chemotherapy kills dividing cells broadly. Right for: classic chemotherapy.\nB: Endocrine therapy targets hormone-driven cancers. Right for: hormone receptor positive breast or prostate cancer.\nD: Tyrosine kinase inhibitors such as imatinib target BCR-ABL1. Right for: CML treated with imatinib.\nRed herring: The student's label tempts B.",
    "l": [
     "W6 6.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "PD-L1 binds PD-1 and stops T cells killing the tumour.",
+      "Blocking it is an immune checkpoint inhibitor, a kind of immunotherapy."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Systemic cancer therapy",
+      "t": [
+       "|Type|How it works",
+       "|Cytotoxic chemo|Kills dividing cells",
+       "|Endocrine|Blocks hormone-driven growth",
+       "|Targeted|Hits a gene or protein, such as imatinib for BCR-ABL1",
+       "|Immunotherapy|Checkpoint inhibitors free T cells to kill tumour"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "GGRAPES",
@@ -407,7 +1010,22 @@
    "e": "Correct: A. The P in GGRAPES is precursor lesions or preneoplastic conditions, such as ulcerative colitis and colon cancer.\nB: Sex refers to slight male excess and sex-specific cancers. Right for: a cancer that occurs in one sex.\nC: Reproductive history covers breastfeeding, menarche and menopause. Right for: early menarche and breast cancer risk.\nD: Geography refers to environmental factors. Right for: a cancer common in one region.\nRed herring: Her healthy habits point away from modifiable factors.",
    "l": [
     "W6 8.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Ulcerative colitis is a preneoplastic condition for colon cancer. That is the P in GGRAPES."
+     ]
+    },
+    "more": [
+     {
+      "h": "GGRAPES non-modifiable risks",
+      "t": [
+       "Geography, genetic susceptibility, reproductive history, age, precursor lesions, ethnicity, sex."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "BRCA management",
@@ -422,7 +1040,29 @@
    "e": "Correct: D. Prophylactic surgery is advised at 35 for BRCA1 and 40 for BRCA2.\nA: 45 is when annual DRE and PSA begin for BRCA-positive men. Right for: prostate screening in BRCA-positive men.\nB: 30 is when annual mammogram and MRI begin. Right for: starting breast screening in a carrier.\nC: 40 is the age for BRCA2, as her cousin was told. Right for: her cousin with BRCA2.\nRed herring: Her cousin's advice tempts 40.",
    "l": [
     "W6 6.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Prophylactic surgery is advised at 35 for BRCA1 and 40 for BRCA2."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "BRCA risk management",
+      "t": [
+       "|Who|Plan",
+       "|Women|Annual mammogram from 30, MRI 30 to 69",
+       "|Ovaries|Surgery at 35 for BRCA1, 40 for BRCA2",
+       "|Men|Breast exam every 6 to 12 months, DRE and PSA yearly from 45",
+       "Oral contraceptives from age 20 lower ovarian risk."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Biopsy",
@@ -437,7 +1077,27 @@
    "e": "Correct: D. Needle core biopsy (21 G or less) samples deeper lesions.\nA: FNAP (22 G or more) suits superficial palpable lesions, or deep ones with imaging, but takes cells. Right for: sampling cells from a palpable node.\nB: Excisional biopsy removes the lesion. Right for: removing a whole lesion to diagnose and treat.\nC: Punch biopsy samples shallow skin lesions. Right for: a skin lesion.\nRed herring: The student's suggestion tempts FNAP.",
    "l": [
     "W6 3.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Needle core biopsy uses 21 G or larger to sample deeper lesions.",
+      "FNA uses a 22 G or finer needle."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Needle sampling",
+      "t": [
+       "FNAP uses a 22 G or finer needle for superficial palpable lesions, or deep ones with imaging.",
+       "Needle core biopsy uses 21 G or larger for deeper lesions."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Pathology report",
@@ -452,7 +1112,30 @@
    "e": "Correct: A. The synoptic report is a concise cancer summary or checklist of the most important findings. It covers specimen, tumour, margins, lymph nodes, stage classification and additional findings.\nB: Clinical information comes from the requisition. Right for: the history the surgeon sent.\nC: The gross description covers the specimen, main findings, ink code and section code. Right for: what the specimen looks like by eye.\nD: The microscopic description gives the detailed findings under the microscope. Right for: the detailed cell findings.\nRed herring: Margins sound like a gross finding, which tempts B.\nTakeaway: A pathologist prepares the synoptic report.",
    "l": [
     "W6 6.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The synoptic report is the concise checklist of the key cancer findings.",
+      "It lists specimen, tumour, margins, nodes and stage."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Parts of a pathology report",
+      "t": [
+       "|Section|What it holds",
+       "|Gross description|What the specimen looks like by eye",
+       "|Microscopic|Includes the synoptic report and biomarkers",
+       "|Synoptic report|Checklist: tumour, margins, nodes, stage",
+       "|Diagnosis|Overall summary that guides management"
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {
