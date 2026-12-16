@@ -15,7 +15,31 @@
    "e": "Correct: D. Higher-risk management aims to alter the course and slow progression with hypomethylating agents such as azacitidine or decitabine, high-dose chemotherapy or stem cell transplant.\nA: Higher-risk disease is treated, not observed until AML. Right for: no MDS plan in the notes. Both risk groups get active care.\nB: No MDS drug cures every subtype, and lenalidomide is for one subtype only. Right for: MDS with del(5q), which gives a macrocytic anemia with thrombocytosis.\nC: Quality of life with growth factors is the lower-risk aim. Right for: lower-risk MDS, managed with transfusions under 70 g/L, iron overload care and EPO or G-CSF.\nRed herring: His wish to feel better tempts the quality-of-life approach, which is the lower-risk strategy. Higher-risk MDS is treated to slow progression.\nTakeaway: Lower risk: support. Higher risk: change the course.",
    "l": [
     "W9 10.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "MDS treatment depends on risk. Lower-risk care aims at quality of life with transfusions and growth factors.",
+      "His IPSS is high risk, with 15% blasts and a complex karyotype. Then the aim changes to altering the course and slowing progression toward AML.",
+      "Hypomethylating agents such as azacitidine or decitabine do that. High-dose chemotherapy and stem cell transplant are other options."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "MDS",
+      "t": [
+       "Clonal stem cell cancers with ineffective blood production, low counts and a risk of AML. Median age 65 to 70.",
+       "- IPSS: marrow blasts, chromosome changes, number of low cell lines",
+       "- Lower risk: quality of life, transfusions below 70, manage iron overload, EPO and G-CSF",
+       "- Higher risk: slow progression with azacitidine or decitabine, chemotherapy, stem cell transplant",
+       "- Del(5q): macrocytic anemia with high platelets, treated with lenalidomide"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Hemoglobinopathy",
@@ -31,7 +55,39 @@
    "l": [
     "W9 2.3",
     "W9 1.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She gets red cells every few weeks. Each unit brings iron, but the body loses only 1 to 2 mg a day, so iron builds up.",
+      "Ferritin reflects body iron stores. Above 1000, chelation is used, and desferoxamine is the chelator listed for thalassemia.",
+      "More iron by mouth would add to the overload."
+     ]
+    },
+    "flow": {
+     "h": "From transfusions to chelation",
+     "s": [
+      "Transfusion every 3 to 4 weeks :: iron in every unit",
+      "Body loses only 1 to 2 mg a day :: overload",
+      "Ferritin 1400 :: above 1000",
+      "Chelate :: desferoxamine"
+     ]
+    },
+    "more": [
+     {
+      "h": "Thalassemias",
+      "t": [
+       "|Type|Features",
+       "|Alpha trait|Mild anemia. Southeast Asia, Africa",
+       "|HbH disease|Hemolytic anemia, splenomegaly",
+       "|Bart's|Hydrops fetalis, stillbirth",
+       "|Beta minor|Heterozygous, high HbA2. Mediterranean",
+       "|Beta major|Homozygous, high HbF, transfusions",
+       "Treatment: transfusion by severity, chelation with desferoxamine, genetic counselling."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Normocytic",
@@ -48,7 +104,53 @@
    "l": [
     "W9 3.1",
     "W9 3.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She had breast cancer and now has bone pain, weight loss and low counts in all three lines.",
+      "The film is leukoerythroblastic: nucleated red cells and immature myeloid cells in the blood. Teardrop cells form when cells are squeezed out of a crowded marrow.",
+      "Cancer filling the marrow is myelophthisis. Retics are low because the marrow cannot make cells."
+     ]
+    },
+    "flow": {
+     "h": "Reading her film",
+     "s": [
+      "Past breast cancer, bone pain, weight loss :: possible metastases",
+      "All three counts low, retics low :: marrow not producing",
+      "Nucleated red cells, immature myeloid cells :: leukoerythroblastic",
+      "Teardrop cells :: squeezed out of the marrow",
+      "Myelophthisis"
+     ]
+    },
+    "near": [
+     0,
+     4
+    ],
+    "more": [
+     {
+      "h": "Normocytic anemia: ABCD",
+      "t": [
+       "Start with the reticulocyte count.",
+       "- Low or normal retics: production problem. Aplastic anemia, pure red cell aplasia, myelophthisis, chronic inflammation",
+       "- High retics: turnover problem. Hemolysis or blood loss"
+      ]
+     },
+     {
+      "h": "Red cell shapes and their causes",
+      "t": [
+       "|Cell|Causes|Why",
+       "|Target|Liver disease, hyposplenism, thalassemia|Extra membrane bulges in the centre",
+       "|Spherocyte|HS, AIHA|Membrane removed, cell rounds up",
+       "|Bite|G6PD, dapsone|Spleen removes denatured Hb",
+       "|Schistocyte|DIC, TTP, HUS, valves|Cells cut on microthrombi",
+       "|Teardrop|Myelofibrosis, marrow infiltration|Squeezed out of the marrow",
+       "|Rouleaux|Myeloma, inflammation|Proteins cancel the charges",
+       "|Agglutination|Cold AIHA|IgM bridges cells"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Macrocytic",
@@ -63,7 +165,30 @@
    "e": "Correct: A. Folate stores last about 3 to 6 months, so four months without folate can cause deficiency. B12 stores last 3 to 4 years, so Patient A is not yet deficient.\nB: Folate stores last months, not years. Right for: B12 alone, whose stores last 3 to 4 years.\nC: Only folate stores run out on this timescale. Right for: folate alone.\nD: B12 stores last years, not months. Right for: folate, whose stores last 3 to 6 months.\nRed herring: Patient A looks sicker and has the more dramatic surgery, which tempts you to pick him. B12 stores last years, so he is not yet deficient. Folate stores last only months.\nTakeaway: Folate runs out in months. B12 lasts years.",
    "l": [
     "W9 4.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The liver holds years of B12 but only months of folate.",
+      "Four months without B12 barely dents the stores, so Patient A is not deficient yet.",
+      "Four months without folate can use the stores up, so Patient B is likely deficient now. Alcohol and poor intake add to it."
+     ]
+    },
+    "more": [
+     {
+      "h": "B12 or folate",
+      "t": [
+       "|Feature|B12|Folate",
+       "|Stores last|3 to 4 years|3 to 6 months",
+       "|Methylmalonic acid|High|Normal",
+       "|Homocysteine|High|High",
+       "|Neurological signs|Yes|No",
+       "|Absorbed|Ileum, with intrinsic factor|Jejunum",
+       "B12 is the cofactor for methylmalonyl CoA mutase, so only B12 deficiency raises MMA. Both vitamins feed methionine synthase, so both raise homocysteine."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Hemolytic",
@@ -83,7 +208,48 @@
    ],
    "img": [
     "../figs/film-01.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She has had hemolysis for years: jaundice, pigment gallstones, a big spleen and high retics.",
+      "Her mother needed a splenectomy, which fits autosomal dominant inheritance.",
+      "The DAT is negative, so antibodies are not the cause. Defects in membrane proteins such as spectrin or ankyrin make cells lose membrane and become spheres. The spleen removes them."
+     ]
+    },
+    "flow": {
+     "h": "Lifelong hemolysis in a family",
+     "s": [
+      "Spectrin or ankyrin defect :: weak membrane",
+      "Cell loses membrane :: spherocyte",
+      "Spleen traps spheres :: splenomegaly",
+      "Hemolysis :: jaundice, high bilirubin",
+      "Pigment gallstones"
+     ]
+    },
+    "near": [
+     2,
+     3
+    ],
+    "more": [
+     {
+      "h": "Hemolytic anemias",
+      "t": [
+       "|Disease|Defect|Film|DAT",
+       "|G6PD deficiency|Oxidants not cleared|Bite cells, Heinz bodies|Negative",
+       "|Hereditary spherocytosis|Membrane proteins|Spherocytes|Negative",
+       "|Warm AIHA|IgG at 37°C|Spherocytes|Positive, IgG",
+       "|Cold AIHA|IgM at 4 to 30°C|Agglutination|Positive, C3"
+      ]
+     },
+     {
+      "h": "Treating hereditary spherocytosis",
+      "t": [
+       "Folate supplementation, and splenectomy in severe cases. After splenectomy: vaccines for encapsulated bacteria and oral penicillin prophylaxis."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Hemolytic",
@@ -102,7 +268,44 @@
    ],
    "img": [
     "../figs/film-02.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Glutathione normally inactivates oxidants in red cells. G6PD keeps glutathione working.",
+      "Without enough G6PD, an oxidant such as fava beans denatures hemoglobin. The clumped hemoglobin forms Heinz bodies.",
+      "The spleen tears off the damaged part, leaving bite cells."
+     ]
+    },
+    "flow": {
+     "h": "Fava beans to dark urine",
+     "s": [
+      "Fava beans :: oxidant load",
+      "Low G6PD :: glutathione cannot keep up",
+      "Hemoglobin denatures :: Heinz bodies",
+      "Spleen removes the damaged part :: bite cells",
+      "Hemolysis :: dark urine, pallor"
+     ]
+    },
+    "more": [
+     {
+      "h": "Hemolytic anemias",
+      "t": [
+       "|Disease|Defect|Film|DAT",
+       "|G6PD deficiency|Oxidants not cleared|Bite cells, Heinz bodies|Negative",
+       "|Hereditary spherocytosis|Membrane proteins|Spherocytes|Negative",
+       "|Warm AIHA|IgG at 37°C|Spherocytes|Positive, IgG",
+       "|Cold AIHA|IgM at 4 to 30°C|Agglutination|Positive, C3"
+      ]
+     },
+     {
+      "h": "G6PD deficiency",
+      "t": [
+       "X-linked recessive, seen in African, Asian and Mediterranean people. Triggers are infections, drugs (antimalarials, sulfonamides, ASA) and fava beans. Avoid the triggers and give folate."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "MDS",
@@ -117,7 +320,31 @@
    "e": "Correct: D. MDS with del(5q) gives a macrocytic anemia with thrombocytosis and is treated with lenalidomide (Revlimid).\nA: Hypomethylating agents are for higher-risk MDS. Right for: higher-risk MDS, to slow progression.\nB: Hydroxyurea is not an MDS drug in the notes. Right for: sickle cell disease, where it raises fetal hemoglobin.\nC: Imatinib is a tyrosine kinase inhibitor. Right for: CML and GIST.\nRed herring: The high platelets tempt a myeloproliferative label and hydroxyurea. Macrocytic anemia with thrombocytosis is the del(5q) picture, treated with lenalidomide.\nTakeaway: del(5q) MDS means lenalidomide.",
    "l": [
     "W9 10.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "MDS with del(5q) is under 10% of MDS. It gives a macrocytic anemia with a high platelet count.",
+      "It is treated with lenalidomide (Revlimid).",
+      "Azacitidine and decitabine are for higher-risk MDS in general."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "MDS",
+      "t": [
+       "Clonal stem cell cancers with ineffective blood production, low counts and a risk of AML. Median age 65 to 70.",
+       "- IPSS: marrow blasts, chromosome changes, number of low cell lines",
+       "- Lower risk: quality of life, transfusions below 70, manage iron overload, EPO and G-CSF",
+       "- Higher risk: slow progression with azacitidine or decitabine, chemotherapy, stem cell transplant",
+       "- Del(5q): macrocytic anemia with high platelets, treated with lenalidomide"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Macrocytic",
@@ -132,7 +359,37 @@
    "e": "Correct: C. Loss of proprioception, optic atrophy, anosmia and loss of taste are listed neurological features of B12 deficiency.\nA: Cold intolerance and weight gain point to hypothyroidism, and this choice drops loss of proprioception. Right for: no case. It mixes in a hypothyroid sign.\nB: This misses anosmia and loss of taste, which are also B12 features. Right for: no case. It is incomplete.\nD: Cold intolerance and weight gain belong to hypothyroidism, not B12 deficiency. Right for: no case. Item iii) fits hypothyroidism, a non-megaloblastic cause.\nRed herring: Cold intolerance and weight gain are real findings in a macrocytic patient, but they point to hypothyroidism, a non-megaloblastic cause.\nTakeaway: Neurological signs set B12 deficiency apart from other macrocytic causes.",
    "l": [
     "W9 4.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "B12 is needed by nerves as well as marrow, so its deficiency causes neurological signs. Folate deficiency does not.",
+      "Loss of proprioception, optic atrophy and anosmia with loss of taste are all listed B12 features.",
+      "Cold intolerance with weight gain points to hypothyroidism, another cause of macrocytosis."
+     ]
+    },
+    "more": [
+     {
+      "h": "Neurological signs of B12 deficiency",
+      "t": [
+       "- Loss of proprioception and peripheral neuropathy",
+       "- Optic atrophy",
+       "- Anosmia and loss of taste",
+       "- Cognitive changes, mood and irritability",
+       "- In children: developmental delay, feeding problems, irritability"
+      ]
+     },
+     {
+      "h": "Macrocytic anemia: ABCDEF",
+      "t": [
+       "Alcohol and liver disease, B12 deficiency, compensatory reticulocytosis, drugs and dysplasia, endocrine (hypothyroidism), folate deficiency and fetus (pregnancy).",
+       "|Type|Cause|Film",
+       "|Megaloblastic|B12 or folate, DNA synthesis fails|Oval macrocytes, hypersegmented neutrophils",
+       "|Non-megaloblastic|Liver disease, hypothyroidism, retics|Large round cells, normal neutrophils"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Blood film",
@@ -150,7 +407,34 @@
    ],
    "img": [
     "../figs/film-03.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Red cells carry negative charges on their surface, so they normally push each other apart.",
+      "In myeloma, the paraprotein neutralizes those charges. The cells then stack like coins: rouleaux.",
+      "The old C3 DAT points to cold agglutinins after Mycoplasma. Agglutination is a cluster, not a stack."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Red cell shapes and their causes",
+      "t": [
+       "|Cell|Causes|Why",
+       "|Target|Liver disease, hyposplenism, thalassemia|Extra membrane bulges in the centre",
+       "|Spherocyte|HS, AIHA|Membrane removed, cell rounds up",
+       "|Bite|G6PD, dapsone|Spleen removes denatured Hb",
+       "|Schistocyte|DIC, TTP, HUS, valves|Cells cut on microthrombi",
+       "|Teardrop|Myelofibrosis, marrow infiltration|Squeezed out of the marrow",
+       "|Rouleaux|Myeloma, inflammation|Proteins cancel the charges",
+       "|Agglutination|Cold AIHA|IgM bridges cells"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "MDS",
@@ -165,7 +449,27 @@
    "e": "Correct: A. The IPSS score uses the number of blasts in the marrow, chromosomal abnormalities and the number of cell lines involved.\nB: Ferritin is checked for iron overload, not used in the IPSS. Right for: deciding when MDS needs iron overload care.\nC: Age, LDH and spleen size are not IPSS inputs in the notes. Right for: no MDS score in the notes.\nD: Albumin and beta-2 microglobulin make up a different score. Right for: the ISS in multiple myeloma.\nRed herring: Her ferritin, LDH and spleen are real findings, but none of them enter the IPSS.\nTakeaway: IPSS: blasts, cytogenetics, number of cytopenias.",
    "l": [
     "W9 10.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The IPSS scores three marrow features: the percent of blasts, the chromosome abnormalities and the number of cell lines involved.",
+      "Ferritin, LDH and spleen size do not enter it."
+     ]
+    },
+    "more": [
+     {
+      "h": "MDS",
+      "t": [
+       "Clonal stem cell cancers with ineffective blood production, low counts and a risk of AML. Median age 65 to 70.",
+       "- IPSS: marrow blasts, chromosome changes, number of low cell lines",
+       "- Lower risk: quality of life, transfusions below 70, manage iron overload, EPO and G-CSF",
+       "- Higher risk: slow progression with azacitidine or decitabine, chemotherapy, stem cell transplant",
+       "- Del(5q): macrocytic anemia with high platelets, treated with lenalidomide"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Macrocytic",
@@ -181,7 +485,43 @@
    "l": [
     "W9 4.4",
     "W9 7.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "B12 is absorbed with intrinsic factor in the terminal ileum. Removing 100 cm of it blocks absorption. Stores last years, so deficiency shows up later, as it did here.",
+      "B12 is a cofactor for two enzymes. Without it, methylmalonic acid and homocysteine both build up.",
+      "Folate deficiency raises only homocysteine."
+     ]
+    },
+    "flow": {
+     "h": "How B12 gets absorbed",
+     "s": [
+      "Free B12 binds intrinsic factor :: in the duodenum",
+      "IF-B12 travels down the gut",
+      "Complex absorbed in the ileum",
+      "No IF :: pernicious anemia",
+      "No ileum :: resection or Crohn's"
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "B12 or folate",
+      "t": [
+       "|Feature|B12|Folate",
+       "|Stores last|3 to 4 years|3 to 6 months",
+       "|Methylmalonic acid|High|Normal",
+       "|Homocysteine|High|High",
+       "|Neurological signs|Yes|No",
+       "|Absorbed|Ileum, with intrinsic factor|Jejunum",
+       "B12 is the cofactor for methylmalonyl CoA mutase, so only B12 deficiency raises MMA. Both vitamins feed methionine synthase, so both raise homocysteine."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Hemolytic",
@@ -196,7 +536,27 @@
    "e": "Correct: D. PNH is an acquired clonal disorder from a somatic PIGA mutation and is not immune mediated. So this statement is false.\nA: True. Marathon running and bongo drumming are listed traumatic causes. Right for: a true cause of acquired hemolysis.\nB: True. High shear stress from mechanical valves gives intravascular hemolysis with schistocytes. Right for: a true cause of acquired hemolysis.\nC: True. Merozoites lyse the red cell to escape. Right for: a true cause of acquired hemolysis.\nRed herring: PNH is acquired and causes hemolysis, which makes it sound immune mediated. It is clonal, from a somatic PIGA mutation.\nTakeaway: PNH is clonal and non-immune. Valves and trauma are mechanical.",
    "l": [
     "W9 6.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "PNH comes from a somatic mutation in PIGA, an acquired clonal disorder. It is not immune mediated, so that statement is false.",
+      "The others are true. Marathon running and mechanical valves damage cells physically. Malaria merozoites lyse the red cell to escape."
+     ]
+    },
+    "more": [
+     {
+      "h": "Other acquired hemolysis",
+      "t": [
+       "|Cause|Type|Example",
+       "|Infection|Extravascular|Malaria, clostridial sepsis",
+       "|Mechanical|Intravascular|Valves, marathon running, MAHA",
+       "|Thermal injury|Microspherocytes|Burns",
+       "|PNH|Intravascular|PIGA mutation, not immune"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Hemolytic",
@@ -213,7 +573,55 @@
    "l": [
     "W9 6.4",
     "W9 6.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "His leaking mechanical valve creates high shear stress. Red cells are torn apart in the blood, which leaves schistocytes.",
+      "That is intravascular hemolysis: high LDH, low haptoglobin and dark urine.",
+      "His platelets are normal, which argues against TTP. A negative DAT argues against warm AIHA."
+     ]
+    },
+    "flow": {
+     "h": "From a leaking valve to dark urine",
+     "s": [
+      "Paravalvular leak :: high shear",
+      "Red cells torn in the blood :: schistocytes",
+      "Hemoglobin released into plasma :: haptoglobin used up",
+      "Hemoglobin filtered :: dark urine",
+      "Platelets normal :: not TTP"
+     ]
+    },
+    "near": [
+     1,
+     2
+    ],
+    "more": [
+     {
+      "h": "Markers of hemolysis",
+      "t": [
+       "|Marker|Change|Why",
+       "|Indirect bilirubin|High|Heme breaks down to bilirubin",
+       "|LDH|High|Released from broken cells",
+       "|Haptoglobin|Low|Binds free hemoglobin and is cleared",
+       "|Reticulocytes|High|Marrow replaces lost cells"
+      ]
+     },
+     {
+      "h": "Red cell shapes and their causes",
+      "t": [
+       "|Cell|Causes|Why",
+       "|Target|Liver disease, hyposplenism, thalassemia|Extra membrane bulges in the centre",
+       "|Spherocyte|HS, AIHA|Membrane removed, cell rounds up",
+       "|Bite|G6PD, dapsone|Spleen removes denatured Hb",
+       "|Schistocyte|DIC, TTP, HUS, valves|Cells cut on microthrombi",
+       "|Teardrop|Myelofibrosis, marrow infiltration|Squeezed out of the marrow",
+       "|Rouleaux|Myeloma, inflammation|Proteins cancel the charges",
+       "|Agglutination|Cold AIHA|IgM bridges cells"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Microcytic",
@@ -246,7 +654,39 @@
    "e": "Correct: C. Pica, restless legs and koilonychia point to iron deficiency anemia. Esophageal webs causing difficulty swallowing are listed with it.\nA: Bone deformities from an overproductive marrow are a thalassemia feature. Right for: thalassemia intermedia or major.\nB: Onset in early childhood suggests thalassemia. Right for: thalassemia.\nD: Splenomegaly, jaundice and short stature are thalassemia features. Right for: thalassemia major.\nRed herring: Her sister's thalassemia trait tempts thalassemia features such as bone deformities or splenomegaly. Pica, koilonychia and restless legs form the iron deficiency set, with esophageal webs.\nTakeaway: Pica, koilonychia, restless legs and esophageal webs are the iron deficiency set.",
    "l": [
     "W9 1.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Pica, restless legs and spoon nails are classic iron deficiency features.",
+      "Esophageal webs, causing trouble swallowing, are also listed with it.",
+      "Bone deformities, early childhood onset and splenomegaly with short stature belong to thalassemia."
+     ]
+    },
+    "more": [
+     {
+      "h": "Iron deficiency features",
+      "t": [
+       "- Pica, brittle and spoon nails, restless legs",
+       "- Esophageal webs, glossitis",
+       "- Fatigue, dyspnea, pallor",
+       "- Tachycardia, murmurs, heart failure if severe"
+      ]
+     },
+     {
+      "h": "Microcytic anemia: TAILS",
+      "t": [
+       "Small, pale cells form because precursor nuclei divide faster than hemoglobin is made.",
+       "|Cause|Problem|Key clue",
+       "|Iron deficiency|Not enough heme|Low ferritin, high transferrin, high RDW",
+       "|Chronic inflammation|Iron trapped by hepcidin|High ferritin, low serum iron, low transferrin",
+       "|Sideroblastic|Iron cannot enter heme|Ring sideroblasts, Pappenheimer bodies",
+       "|Thalassemia|Not enough globin|Normal RDW, high RBC, target cells",
+       "|Lead poisoning|Not enough heme|Basophilic stippling"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Macrocytic",
@@ -263,7 +703,52 @@
    "l": [
     "W9 4.4",
     "W9 4.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "His film is megaloblastic: oval macrocytes and hypersegmented neutrophils. So it is B12 or folate, not liver disease or hypothyroidism.",
+      "Homocysteine is high but MMA is normal, and B12 is normal. That pattern is folate.",
+      "Alcohol and a diet of toast and tea fit. Folate stores run out within months."
+     ]
+    },
+    "flow": {
+     "h": "Separating B12 from folate",
+     "s": [
+      "Oval macrocytes, hypersegmented neutrophils :: megaloblastic",
+      "Homocysteine high :: B12 or folate",
+      "MMA normal :: not B12",
+      "No neurological signs :: fits folate",
+      "Alcohol, toast and tea :: folate deficiency"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "B12 or folate",
+      "t": [
+       "|Feature|B12|Folate",
+       "|Stores last|3 to 4 years|3 to 6 months",
+       "|Methylmalonic acid|High|Normal",
+       "|Homocysteine|High|High",
+       "|Neurological signs|Yes|No",
+       "|Absorbed|Ileum, with intrinsic factor|Jejunum",
+       "B12 is the cofactor for methylmalonyl CoA mutase, so only B12 deficiency raises MMA. Both vitamins feed methionine synthase, so both raise homocysteine."
+      ]
+     },
+     {
+      "h": "Macrocytic anemia: ABCDEF",
+      "t": [
+       "Alcohol and liver disease, B12 deficiency, compensatory reticulocytosis, drugs and dysplasia, endocrine (hypothyroidism), folate deficiency and fetus (pregnancy).",
+       "|Type|Cause|Film",
+       "|Megaloblastic|B12 or folate, DNA synthesis fails|Oval macrocytes, hypersegmented neutrophils",
+       "|Non-megaloblastic|Liver disease, hypothyroidism, retics|Large round cells, normal neutrophils"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Hemolytic",
@@ -282,7 +767,28 @@
    ],
    "img": [
     "../figs/film-13.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Warm AIHA is IgG that binds at body temperature and does not fix complement. It is linked to CLL and lymphoma. So Patient A is IgG at 37°C.",
+      "Cold AIHA is IgM that binds at 4 to 30°C and fixes complement, so the DAT shows C3. Mycoplasma is a classic trigger. So Patient B is IgM at 4 to 30°C.",
+      "His white fingers and her flushed face are distractors."
+     ]
+    },
+    "more": [
+     {
+      "h": "Warm or cold AIHA",
+      "t": [
+       "|Feature|Warm (70%)|Cold (30%)",
+       "|Antibody|IgG, no complement|IgM, fixes complement",
+       "|Binds at|37°C|4 to 30°C",
+       "|Causes|Idiopathic, CLL, lymphoma, SLE, drugs|Mycoplasma, mono, LPD, hepatitis",
+       "|Treatment|Steroids, splenectomy, immunosuppression|Treat cause, avoid the cold"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Normocytic",
@@ -297,7 +803,30 @@
    "e": "Correct: C. Short stature, triphalangeal thumb, skin pigmentation and heart defects are the listed features of Fanconi anemia, a hereditary cause of aplastic anemia.\nA: Diamond Blackfan anemia causes pure red cell aplasia, not pancytopenia. Right for: a child with anemia and severe reticulocytopenia, but normal white cells and platelets.\nB: Sickle cell disease is a hemolytic beta chain disorder, not marrow failure. Right for: a child with pain crises, dactylitis and sickle cells.\nD: Dyskeratosis congenita has other features. Right for: marrow failure with oral leukoplakia, nail dystrophy and lacy pigmentation on the neck and back.\nRed herring: His sister's Diamond Blackfan anemia tempts that diagnosis, but DBA causes pure red cell aplasia, not pancytopenia.\nTakeaway: Thumb and heart defects with short stature point to Fanconi anemia.",
    "l": [
     "W9 3.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Fanconi anemia is a hereditary cause of aplastic anemia, so it gives pancytopenia.",
+      "Its listed features are short stature, a triphalangeal thumb, skin pigmentation, and heart and kidney defects.",
+      "Diamond Blackfan affects red cells only, so it does not give pancytopenia."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Hereditary marrow failure",
+      "t": [
+       "|Syndrome|Features",
+       "|Fanconi anemia|Short stature, triphalangeal thumb, skin pigmentation, heart and kidney defects",
+       "|Dyskeratosis congenita|Oral leukoplakia, nail dystrophy, lacy pigmentation on neck and back",
+       "|Diamond Blackfan|Pure red cell aplasia, red cells only"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Normocytic",
@@ -330,7 +859,28 @@
    "e": "Correct: D. In quality improvement, outliers are a source of hypotheses. In research they are eliminated.\nA: In QI, context matters and is examined to find root causes. Right for: conventional research, which excludes context to generalize.\nB: QI uses just enough data, in small amounts over time. Right for: conventional research, which collects maximum data at a few points.\nC: QI uses many sequential interventions. Right for: conventional research, which tests one fixed intervention.\nRed herring: A rigorous trial design sounds better, but QI works differently: many small changes, just enough data over time, and outliers studied for ideas.\nTakeaway: Research creates new knowledge. QI applies existing knowledge to reach a target.",
    "l": [
     "W9 13.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Research removes outliers to keep results clean. QI looks at them as clues to why a process fails.",
+      "QI also differs in the other ways the resident suggested. It uses small amounts of data over time and many interventions tried in sequence. It keeps context, because the goal is to improve this ward, not to generalize."
+     ]
+    },
+    "more": [
+     {
+      "h": "QI or research",
+      "t": [
+       "|Feature|Research|QI",
+       "|Goal|New knowledge|Apply known knowledge",
+       "|Context|Excluded|Important",
+       "|Data|Large amounts at a few points|Small amounts over time",
+       "|Outliers|Removed|Source of hypotheses",
+       "|Interventions|One fixed|Many in sequence"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Microcytic",
@@ -345,7 +895,39 @@
    "e": "Correct: A. Chronic inflammation with high ferritin and low serum iron fits anemia of chronic inflammation. Hepcidin inhibits ferroportin, so iron stays trapped in stores. This is a functional iron deficiency.\nB: Mitochondrial iron rings define a different anemia. Right for: sideroblastic anemia.\nC: Low intake causes true iron deficiency, with a low ferritin. Right for: iron deficiency anemia, as in a vegan diet.\nD: Globin chain defects do not trap iron in stores. Right for: thalassemia.\nRed herring: A low serum iron tempts depleted stores, but his ferritin is high. Hepcidin traps iron in stores, a functional iron deficiency.\nTakeaway: Anemia of chronic inflammation is a functional iron deficiency driven by hepcidin.",
    "l": [
     "W9 1.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Inflammation makes the liver produce more hepcidin.",
+      "Hepcidin blocks ferroportin, the channel that lets iron out of cells. So iron stays locked in stores and ferritin stays high.",
+      "Little iron reaches the blood, so serum iron falls. This is a functional iron deficiency."
+     ]
+    },
+    "flow": {
+     "h": "Why iron gets trapped",
+     "s": [
+      "Chronic inflammation :: cytokines rise",
+      "Liver makes more hepcidin",
+      "Hepcidin blocks ferroportin :: iron cannot leave cells",
+      "Ferritin stays high :: serum iron falls",
+      "Functional iron deficiency :: mild microcytic anemia"
+     ]
+    },
+    "more": [
+     {
+      "h": "Iron studies side by side",
+      "t": [
+       "|Test|Iron deficiency|Chronic inflammation",
+       "|Ferritin|Low|High",
+       "|Serum iron|Low|Low",
+       "|Transferrin|High|Low",
+       "|Transferrin saturation|Low|Low",
+       "|RDW|High|Normal"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Iron and vitamins",
@@ -360,7 +942,27 @@
    "e": "Correct: D. Iron deficiency from blood loss is treated with iron and by finding the cause. It is not a listed EPO indication.\nA: True. Anemia in AIDS on antivirals is a listed EPO indication. Right for: a true EPO indication.\nB: True. EPO is listed in MDS to reduce transfusions. Right for: a true EPO indication.\nC: True. Chronic renal failure is a listed EPO indication. Right for: a true EPO indication.\nRed herring: Every patient is anemic, which makes all four seem eligible. Iron deficiency is treated with iron and by finding the source, not with EPO.\nTakeaway: EPO indications: renal failure, AIDS on antivirals, chemotherapy, pre-op, MDS.",
    "l": [
     "W9 7.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "EPO raises Hb when the body lacks the signal or the marrow needs a push. Its listed uses are renal failure, AIDS on antivirals, chemotherapy anemia, before surgery and MDS.",
+      "Iron deficiency is a lack of raw material. More EPO cannot make red cells without iron, so the treatment is iron and finding the cause."
+     ]
+    },
+    "more": [
+     {
+      "h": "When EPO is used",
+      "t": [
+       "- Chronic renal failure",
+       "- AIDS on antivirals",
+       "- Anemia from chemotherapy",
+       "- Before surgery to avoid transfusion",
+       "- MDS, to reduce transfusions"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Quality improvement",
@@ -376,7 +978,28 @@
    "l": [
     "W9 13.1",
     "W9 13.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Cutting tests could cause harm: true deficiencies might be missed. A measure that watches for unintended harm is a balancing measure.",
+      "Repeat tests per month is the outcome. Staff following the ordering rule is a process measure."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Family of measures",
+      "t": [
+       "- Outcome: the result you care about",
+       "- Process: the steps meant to get you there",
+       "- Balancing: harms you did not intend"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Hemoglobinopathy",
@@ -392,7 +1015,42 @@
    "l": [
     "W9 2.1",
     "W9 9.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "HbS comes from valine replacing glutamate at the 6th amino acid of beta globin.",
+      "HbC is a different change at the same spot: lysine replaces glutamate. So his friend is wrong.",
+      "Sickling happens when HbS is deoxygenated. It is autosomal recessive."
+     ]
+    },
+    "flow": {
+     "h": "How a sickle crisis happens",
+     "s": [
+      "Valine replaces glutamate :: 6th amino acid of beta globin",
+      "HbS loses oxygen :: polymerizes",
+      "Polymers stretch the cell :: sickle shape",
+      "Sickle cells block small vessels :: pain, dactylitis",
+      "Spleen damaged over time :: infection risk"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Sickle cell care",
+      "t": [
+       "- Folate supplementation",
+       "- Hydroxyurea",
+       "- Penicillin prophylaxis up to age 5",
+       "- Stem cell transplant",
+       "- Crisis: oxygen, IV fluids, opiates or NSAIDs, treat the cause",
+       "Complications include dactylitis, acute chest syndrome, stroke and neuropathy."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Iron and vitamins",
@@ -408,7 +1066,34 @@
    "l": [
     "W9 7.6",
     "W9 4.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "He cannot absorb B12 from the gut because his ileum is gone. So the listed first treatment is IM cobalamin 100 mcg daily for 1 to 2 weeks.",
+      "Oral B12 1 mg is the other listed option.",
+      "Folate alone does not fix B12 deficiency."
+     ]
+    },
+    "more": [
+     {
+      "h": "Replacing vitamins",
+      "t": [
+       "|Vitamin|Treatment",
+       "|B12|IM cobalamin 100 mcg daily for 1 to 2 weeks, or oral 1 mg",
+       "|Folate|Oral 1 to 5 mg. 0.4 mg in pregnancy",
+       "Prevention: B12 after bowel resection, folic acid in pregnancy, both in active hemolysis."
+      ]
+     },
+     {
+      "h": "Why folate alone is risky",
+      "t": [
+       "Folate can improve the blood count in B12 deficiency while the nerve damage continues."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Hemoglobinopathy",
@@ -425,7 +1110,43 @@
    "l": [
     "W9 2.2",
     "W9 2.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Both parents have small red cells with no symptoms, so both are likely carriers. Two carrier parents can have a homozygous child.",
+      "He has a severe microcytic anemia in early childhood, a big liver and spleen, and bone changes in the face from an overactive marrow.",
+      "A very high HbF and Greek descent fit beta thalassemia major. It shows after HbF switches to HbA at 3 to 6 months, when beta chains are needed."
+     ]
+    },
+    "flow": {
+     "h": "Why he became sick at around 1 year",
+     "s": [
+      "Two carrier parents :: homozygous beta thalassemia",
+      "HbF switches to HbA at 3 to 6 months :: beta chains needed",
+      "Too little beta globin :: severe microcytic anemia",
+      "Marrow works overtime :: bone changes",
+      "Cells destroyed :: big spleen and liver"
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Thalassemias",
+      "t": [
+       "|Type|Features",
+       "|Alpha trait|Mild anemia. Southeast Asia, Africa",
+       "|HbH disease|Hemolytic anemia, splenomegaly",
+       "|Bart's|Hydrops fetalis, stillbirth",
+       "|Beta minor|Heterozygous, high HbA2. Mediterranean",
+       "|Beta major|Homozygous, high HbF, transfusions",
+       "Treatment: transfusion by severity, chelation with desferoxamine, genetic counselling."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Macrocytic",
@@ -442,7 +1163,52 @@
    "l": [
     "W9 4.1",
     "W9 4.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She has a megaloblastic anemia with neurological signs, a low B12 and a high MMA. That is B12 deficiency.",
+      "She eats meat daily and had no surgery, so diet and absorption in the ileum are not the cause.",
+      "Vitiligo and hypothyroidism suggest autoimmunity. In pernicious anemia, autoimmunity in the stomach removes intrinsic factor, so B12 cannot be absorbed."
+     ]
+    },
+    "flow": {
+     "h": "How B12 gets absorbed",
+     "s": [
+      "Free B12 binds intrinsic factor :: in the duodenum",
+      "IF-B12 travels down the gut",
+      "Complex absorbed in the ileum",
+      "No IF :: pernicious anemia",
+      "No ileum :: resection or Crohn's"
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "B12 or folate",
+      "t": [
+       "|Feature|B12|Folate",
+       "|Stores last|3 to 4 years|3 to 6 months",
+       "|Methylmalonic acid|High|Normal",
+       "|Homocysteine|High|High",
+       "|Neurological signs|Yes|No",
+       "|Absorbed|Ileum, with intrinsic factor|Jejunum",
+       "B12 is the cofactor for methylmalonyl CoA mutase, so only B12 deficiency raises MMA. Both vitamins feed methionine synthase, so both raise homocysteine."
+      ]
+     },
+     {
+      "h": "Causes of B12 deficiency",
+      "t": [
+       "- Diet: vegan, vegetarian, malnutrition",
+       "- Stomach: pernicious anemia, gastrectomy, mucosal atrophy",
+       "- Intestine: Crohn's, ileal resection, fish tapeworm",
+       "- Genetic: intrinsic factor receptor defect"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Blood film",
@@ -463,7 +1229,31 @@
    ],
    "eimg": [
     "../figs/chart-01.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Target cells have too much membrane for their volume, so it bulges in the centre.",
+      "Liver disease, hyposplenism and thalassemia all cause them.",
+      "Hereditary spherocytosis does the opposite. Cells lose membrane and become spheres."
+     ]
+    },
+    "more": [
+     {
+      "h": "Red cell shapes and their causes",
+      "t": [
+       "|Cell|Causes|Why",
+       "|Target|Liver disease, hyposplenism, thalassemia|Extra membrane bulges in the centre",
+       "|Spherocyte|HS, AIHA|Membrane removed, cell rounds up",
+       "|Bite|G6PD, dapsone|Spleen removes denatured Hb",
+       "|Schistocyte|DIC, TTP, HUS, valves|Cells cut on microthrombi",
+       "|Teardrop|Myelofibrosis, marrow infiltration|Squeezed out of the marrow",
+       "|Rouleaux|Myeloma, inflammation|Proteins cancel the charges",
+       "|Agglutination|Cold AIHA|IgM bridges cells"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Macrocytic",
@@ -478,7 +1268,27 @@
    "e": "Correct: D. Large round red cells with normal neutrophils are non-megaloblastic, as in liver disease. Oval macrocytes with hypersegmented neutrophils are megaloblastic, as in B12 deficiency from a vegan diet.\nA: Patient B has hypersegmented neutrophils, the megaloblastic sign. Right for: no case. Only Patient A is non-megaloblastic.\nB: Patient A has round cells and normal neutrophils, which is not megaloblastic. Right for: no case. Only Patient B is megaloblastic.\nC: This reverses the two film patterns. Right for: no case.\nRed herring: Patient A's poor diet tempts you to call his anemia megaloblastic. His film decides: large round cells with normal neutrophils are non-megaloblastic.\nTakeaway: Hypersegmented neutrophils and oval macrocytes mean a DNA synthesis failure.",
    "l": [
     "W9 4.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Look at the neutrophils and the shape of the cells.",
+      "Patient A has large round cells with normal neutrophils. That is non-megaloblastic, from abnormal membrane cholesterol in liver disease.",
+      "Patient B has oval macrocytes with hypersegmented neutrophils. That is megaloblastic. A vegan diet with no B12 explains it."
+     ]
+    },
+    "more": [
+     {
+      "h": "Macrocytic anemia: ABCDEF",
+      "t": [
+       "Alcohol and liver disease, B12 deficiency, compensatory reticulocytosis, drugs and dysplasia, endocrine (hypothyroidism), folate deficiency and fetus (pregnancy).",
+       "|Type|Cause|Film",
+       "|Megaloblastic|B12 or folate, DNA synthesis fails|Oval macrocytes, hypersegmented neutrophils",
+       "|Non-megaloblastic|Liver disease, hypothyroidism, retics|Large round cells, normal neutrophils"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Hemoglobinopathy",
@@ -493,7 +1303,29 @@
    "e": "Correct: B. Listed sickle cell care includes folate supplementation, hydroxyurea and penicillin prophylaxis up to age 5.\nA: Sickle cell disease is hemolytic, not iron deficient, and her ferritin is normal. Right for: a child with iron deficiency anemia.\nC: Chelation is for iron overload, not a routine step at diagnosis. Right for: transfused thalassemia with a ferritin over 1000.\nD: Splenectomy is not listed for sickle cell disease. Right for: severe hereditary spherocytosis or severe G6PD deficiency.\nRed herring: Her aunt's splenectomy tempts splenectomy, which is listed for severe spherocytosis. The low Hb tempts iron, but her ferritin is normal and the anemia is hemolytic.\nTakeaway: Sickle cell in a young child: penicillin to age 5, folate and hydroxyurea.",
    "l": [
     "W9 2.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Children with sickle cell disease lose spleen function early, which raises the risk of serious infection.",
+      "So routine care includes penicillin prophylaxis up to age 5 and folate, because ongoing hemolysis uses folate fast.",
+      "Her ferritin is normal, so she needs no iron or chelation."
+     ]
+    },
+    "more": [
+     {
+      "h": "Sickle cell care",
+      "t": [
+       "- Folate supplementation",
+       "- Hydroxyurea",
+       "- Penicillin prophylaxis up to age 5",
+       "- Stem cell transplant",
+       "- Crisis: oxygen, IV fluids, opiates or NSAIDs, treat the cause",
+       "Complications include dactylitis, acute chest syndrome, stroke and neuropathy."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Microcytic",
@@ -510,7 +1342,51 @@
    "l": [
     "W9 1.2",
     "W9 1.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Low ferritin, high transferrin and a high RDW confirm iron deficiency.",
+      "Next, find the cause. She eats red meat, has light periods and no bleeding, so intake and loss do not explain it.",
+      "Bloating and greasy stools point to malabsorption. Type 1 diabetes and a family history of autoimmunity fit celiac disease, a listed cause of poor iron absorption."
+     ]
+    },
+    "flow": {
+     "h": "Finding why she is iron deficient",
+     "s": [
+      "Low ferritin, high transferrin :: iron deficiency",
+      "Eats red meat :: not low intake",
+      "Light periods, no GI bleeding :: not loss",
+      "Greasy stools, bloating :: malabsorption",
+      "Type 1 diabetes :: celiac disease"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Causes of iron deficiency",
+      "t": [
+       "- Low intake: vegan diet",
+       "- Poor absorption: celiac, atrophic gastritis, H. pylori, gastric bypass",
+       "- More demand: pregnancy",
+       "- Loss: GI bleeding, heavy periods, fibroids, marathon running, blood donation"
+      ]
+     },
+     {
+      "h": "Iron studies side by side",
+      "t": [
+       "|Test|Iron deficiency|Chronic inflammation",
+       "|Ferritin|Low|High",
+       "|Serum iron|Low|Low",
+       "|Transferrin|High|Low",
+       "|Transferrin saturation|Low|Low",
+       "|RDW|High|Normal"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "MDS",
@@ -548,7 +1424,42 @@
    ],
    "img": [
     "../figs/film-06.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Painful swollen hands and feet in a young child are dactylitis, a sickle crisis in small bones.",
+      "He has hemolysis with high retics, bilirubin and LDH, and sickle cells on his film.",
+      "Trait (one copy) is usually silent. He needs two copies to have disease, as his newborn screen hinted."
+     ]
+    },
+    "flow": {
+     "h": "How a sickle crisis happens",
+     "s": [
+      "Valine replaces glutamate :: 6th amino acid of beta globin",
+      "HbS loses oxygen :: polymerizes",
+      "Polymers stretch the cell :: sickle shape",
+      "Sickle cells block small vessels :: pain, dactylitis",
+      "Spleen damaged over time :: infection risk"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Sickle cell care",
+      "t": [
+       "- Folate supplementation",
+       "- Hydroxyurea",
+       "- Penicillin prophylaxis up to age 5",
+       "- Stem cell transplant",
+       "- Crisis: oxygen, IV fluids, opiates or NSAIDs, treat the cause",
+       "Complications include dactylitis, acute chest syndrome, stroke and neuropathy."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Macrocytic",
@@ -563,7 +1474,40 @@
    "e": "Correct: D. A meat eater with no surgery and an autoimmune history fits pernicious anemia. A lack of intrinsic factor in the gastric mucosa impairs B12 uptake.\nA: Hemolysis raises folate demand, not B12 loss. Right for: folate deficiency in active hemolysis.\nB: Jejunal resection causes folate malabsorption, and she has had no surgery. Right for: folate deficiency after jejunal resection.\nC: Fish tapeworm is a listed cause, but her autoimmune history makes pernicious anemia far more likely. Right for: B12 deficiency in someone with a tapeworm and no autoimmune features.\nRed herring: Eating lake fish tempts fish tapeworm, a listed intestinal cause. Her autoimmune background makes a lack of intrinsic factor, pernicious anemia, much more likely.\nTakeaway: Pernicious anemia is the gastric cause of B12 deficiency.",
    "l": [
     "W9 4.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She eats meat and has had no surgery, so intake and ileal absorption are not the problem.",
+      "Her vitiligo and Hashimoto thyroiditis point to autoimmunity. Pernicious anemia is autoimmune loss of intrinsic factor from the gastric mucosa.",
+      "A fish tapeworm can steal B12, but her autoimmune history makes pernicious anemia more likely."
+     ]
+    },
+    "flow": {
+     "h": "How B12 gets absorbed",
+     "s": [
+      "Free B12 binds intrinsic factor :: in the duodenum",
+      "IF-B12 travels down the gut",
+      "Complex absorbed in the ileum",
+      "No IF :: pernicious anemia",
+      "No ileum :: resection or Crohn's"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Causes of B12 deficiency",
+      "t": [
+       "- Diet: vegan, vegetarian, malnutrition",
+       "- Stomach: pernicious anemia, gastrectomy, mucosal atrophy",
+       "- Intestine: Crohn's, ileal resection, fish tapeworm",
+       "- Genetic: intrinsic factor receptor defect"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Microcytic",
@@ -578,7 +1522,27 @@
    "e": "Correct: C. Vegan diet lowers intake, celiac disease lowers absorption and marathon running increases loss. All three are listed causes of iron deficiency.\nA: This drops the vegan diet and adds hypothyroidism, a macrocytic cause. Right for: no case.\nB: This leaves out marathon running, a listed source of iron loss. Right for: no case. It is incomplete.\nD: Hypothyroidism causes macrocytic anemia, not iron deficiency. Right for: no case.\nRed herring: Fatigue in the hypothyroid patient sounds like iron deficiency, but hypothyroidism is a cause of macrocytic anemia, not an iron deficiency risk.\nTakeaway: Think intake, absorption, demand and loss when screening for iron deficiency risk.",
    "l": [
     "W9 1.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Iron deficiency comes from low intake, poor absorption, more demand or more loss.",
+      "A vegan diet lowers intake. Celiac disease lowers absorption. Marathon running increases loss.",
+      "Hypothyroidism is a cause of macrocytosis, not a listed cause of iron deficiency."
+     ]
+    },
+    "more": [
+     {
+      "h": "Causes of iron deficiency",
+      "t": [
+       "- Low intake: vegan diet",
+       "- Poor absorption: celiac, atrophic gastritis, H. pylori, gastric bypass",
+       "- More demand: pregnancy",
+       "- Loss: GI bleeding, heavy periods, fibroids, marathon running, blood donation"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Blood film",
@@ -596,7 +1560,30 @@
    ],
    "eimg": [
     "../figs/chart-01.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Pappenheimer bodies are siderotic granules of iron, as in sideroblastic anemia.",
+      "The other pairs are mixed up. Basophilic stippling is RNA. Howell-Jolly bodies are DNA remnants. Heinz bodies are denatured hemoglobin."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Red cell inclusions",
+      "t": [
+       "|Inclusion|Content",
+       "|Howell-Jolly bodies|DNA remnants",
+       "|Heinz bodies|Denatured, precipitated Hb",
+       "|Pappenheimer bodies|Iron granules",
+       "|Basophilic stippling|RNA precipitates"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Hemolytic",
@@ -611,7 +1598,27 @@
    "e": "Correct: A. Red cell destruction raises indirect bilirubin, LDH and reticulocytes and lowers haptoglobin.\nB: Indirect bilirubin rises and haptoglobin falls in hemolysis. Right for: no hemolysis. This is the reverse pattern.\nC: Reticulocytes rise and haptoglobin falls in hemolysis. Right for: no case. A low reticulocyte count means decreased production.\nD: LDH rises and haptoglobin falls in hemolysis. Right for: no case.\nRed herring: Heavy drinking tempts liver disease as the cause of jaundice. A low haptoglobin with high LDH and indirect bilirubin points to red cell destruction.\nTakeaway: Hemolysis labs: LDH up, bilirubin up, retics up, haptoglobin down.",
    "l": [
     "W9 6.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "When red cells break, heme becomes indirect bilirubin and LDH leaks out. Haptoglobin binds the free hemoglobin and is cleared, so it falls.",
+      "The marrow tries to replace the cells, so retics rise."
+     ]
+    },
+    "more": [
+     {
+      "h": "Markers of hemolysis",
+      "t": [
+       "|Marker|Change|Why",
+       "|Indirect bilirubin|High|Heme breaks down to bilirubin",
+       "|LDH|High|Released from broken cells",
+       "|Haptoglobin|Low|Binds free hemoglobin and is cleared",
+       "|Reticulocytes|High|Marrow replaces lost cells"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Microcytic",
@@ -626,7 +1633,39 @@
    "e": "Correct: B. Ring iron in precursors after alcohol and anti-TB drugs fits sideroblastic anemia. Iron is present in normal amounts but cannot be incorporated into hemoglobin.\nA: Depleted stores with a low ferritin describe a different anemia. Right for: iron deficiency anemia.\nC: A raised HbA2 marks thalassemia, not a heme defect. Right for: β-thalassemia minor.\nD: Hepcidin trapping describes a different functional iron deficiency. Right for: anemia of chronic inflammation.\nRed herring: The bleed tempts depleted stores and his sister tempts thalassemia. In sideroblastic anemia iron is present but cannot be built into hemoglobin.\nTakeaway: Sideroblastic anemia is a heme defect with normal iron that cannot be used.",
    "l": [
     "W9 1.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "In sideroblastic anemia, iron is there in normal amounts but cannot be built into heme.",
+      "It builds up in mitochondria and forms a ring around the nucleus of red cell precursors: ring sideroblasts.",
+      "Alcohol and anti-TB drugs such as isoniazid are listed acquired causes."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Microcytic anemia: TAILS",
+      "t": [
+       "Small, pale cells form because precursor nuclei divide faster than hemoglobin is made.",
+       "|Cause|Problem|Key clue",
+       "|Iron deficiency|Not enough heme|Low ferritin, high transferrin, high RDW",
+       "|Chronic inflammation|Iron trapped by hepcidin|High ferritin, low serum iron, low transferrin",
+       "|Sideroblastic|Iron cannot enter heme|Ring sideroblasts, Pappenheimer bodies",
+       "|Thalassemia|Not enough globin|Normal RDW, high RBC, target cells",
+       "|Lead poisoning|Not enough heme|Basophilic stippling"
+      ]
+     },
+     {
+      "h": "Treating sideroblastic anemia",
+      "t": [
+       "Remove the toxin, transfuse if needed, and sometimes pyridoxine. Bone marrow transplant in rare patients."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Iron and vitamins",
@@ -641,7 +1680,32 @@
    "e": "Correct: D. The listed order is reticulocytes at 1 week, Hb rising at 2 to 4 weeks, anemia corrected by 3 months and stores replenished by 3 to 6 months.\nA: Reticulocytes rise before the Hb, not after. Right for: no case.\nB: The anemia takes about 3 months to correct, and stores 3 to 6 months. Right for: no case. Only the 1 week reticulocyte rise is right.\nC: Reticulocytes respond within a week, and stores refill by 3 to 6 months. Right for: no case.\nRed herring: Her eagerness to stop tempts a short timeline. Retics rise first at 1 week, Hb by 2 to 4 weeks, the anemia corrects by 3 months, and stores refill by 3 to 6 months.\nTakeaway: Retics first, then Hb, then stores.",
    "l": [
     "W9 7.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The marrow responds first: reticulocytes rise within 1 week.",
+      "Hb rises over 2 to 4 weeks, and the anemia is corrected by 3 months.",
+      "Stores take longer, 3 to 6 months, so she keeps taking iron after her Hb is normal."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Oral iron response",
+      "t": [
+       "|Time|Change",
+       "|1 week|Reticulocytes rise",
+       "|2 to 4 weeks|Hb rises",
+       "|3 months|Anemia corrected",
+       "|3 to 6 months|Stores replenished",
+       "IV iron is for poor absorption or fast blood loss."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Microcytic",
@@ -658,7 +1722,42 @@
    "l": [
     "W9 1.1",
     "W9 1.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "His MCV is just under 80 with long active RA.",
+      "Ferritin is high and transferrin is low, which rules out iron deficiency. In iron deficiency ferritin is low and transferrin high.",
+      "Iron is in stores but cannot get out because hepcidin blocks ferroportin. That is anemia of chronic inflammation."
+     ]
+    },
+    "flow": {
+     "h": "Why iron gets trapped",
+     "s": [
+      "Chronic inflammation :: cytokines rise",
+      "Liver makes more hepcidin",
+      "Hepcidin blocks ferroportin :: iron cannot leave cells",
+      "Ferritin stays high :: serum iron falls",
+      "Functional iron deficiency :: mild microcytic anemia"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Iron studies side by side",
+      "t": [
+       "|Test|Iron deficiency|Chronic inflammation",
+       "|Ferritin|Low|High",
+       "|Serum iron|Low|Low",
+       "|Transferrin|High|Low",
+       "|Transferrin saturation|Low|Low",
+       "|RDW|High|Normal"
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {

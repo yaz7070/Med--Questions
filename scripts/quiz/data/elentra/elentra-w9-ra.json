@@ -19,7 +19,32 @@
    "a": 0,
    "e": "Correct: A. Both B12 and folate deficiency raise homocysteine and cause hypersegmented neutrophils and megaloblasts. Only B12 deficiency raises methylmalonic acid, because B12 is the cofactor that converts methylmalonyl-CoA. (Outside the notes: MMA as the distinguishing test.)\nB: Homocysteine rises in both B12 and folate deficiency, so it cannot tell them apart. Right for: folate deficiency, where homocysteine is the only one raised.\nC: Hypersegmented neutrophils show up in both megaloblastic anemias. Right for: a megaloblastic anemia from B12 or folate deficiency, as opposed to liver disease, where neutrophils are normal.\nD: Megaloblasts reflect failed DNA synthesis, which both deficiencies cause. Right for: telling a megaloblastic anemia (B12 or folate) from a non-megaloblastic one (liver disease, hypothyroidism).",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "B12 and folate both feed methionine synthase, so both raise homocysteine. Both also cause hypersegmented neutrophils and megaloblasts.",
+      "Only B12 is a cofactor for methylmalonyl CoA mutase. So a high MMA points to B12."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "B12 or folate",
+      "t": [
+       "|Feature|B12|Folate",
+       "|Stores last|3 to 4 years|3 to 6 months",
+       "|Methylmalonic acid|High|Normal",
+       "|Homocysteine|High|High",
+       "|Neurological signs|Yes|No",
+       "|Absorbed|Ileum, with intrinsic factor|Jejunum",
+       "B12 is the cofactor for methylmalonyl CoA mutase, so only B12 deficiency raises MMA. Both vitamins feed methionine synthase, so both raise homocysteine."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Thalassemia",
@@ -41,7 +66,30 @@
    "e": "Correct: A, D and F. Thalassemia major causes severe ineffective erythropoiesis and hemolysis: short stature and growth delay, splenomegaly (extramedullary hematopoiesis and RBC destruction) and jaundice. Koilonychia, esophageal webs and cheilitis are features of iron deficiency. (Outside the notes.)\nB: Koilonychia does not come from thalassemia. Right for: iron deficiency anemia (brittle, spoon-shaped nails).\nC: Esophageal webs do not come from thalassemia. Right for: iron deficiency anemia, where webs cause difficulty swallowing.\nE: Cheilitis is not a thalassemia feature. Right for: iron deficiency, per Elentra's rationale. The notes list glossitis instead.\nG: Thalassemia does not cause hyperthyroidism. Right for: no anemia in the notes. Hypothyroidism, the opposite, causes a macrocytic anemia.",
    "explainedBy": "nexus",
    "l": [],
-   "multi": true
+   "multi": true,
+   "xp": {
+    "how": {
+     "t": [
+      "In thalassemia major, the marrow works hard but makes poor cells, and many are destroyed.",
+      "That gives short stature, splenomegaly and jaundice.",
+      "Koilonychia, esophageal webs and cheilitis belong to iron deficiency."
+     ]
+    },
+    "more": [
+     {
+      "h": "Thalassemias",
+      "t": [
+       "|Type|Features",
+       "|Alpha trait|Mild anemia. Southeast Asia, Africa",
+       "|HbH disease|Hemolytic anemia, splenomegaly",
+       "|Bart's|Hydrops fetalis, stillbirth",
+       "|Beta minor|Heterozygous, high HbA2. Mediterranean",
+       "|Beta major|Homozygous, high HbF, transfusions",
+       "Treatment: transfusion by severity, chelation with desferoxamine, genetic counselling."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Hemolytic anemia",
@@ -63,7 +111,28 @@
    "e": "Correct: A, C and D. Hemolysis raises LDH and free hemoglobin as red cells break down, and the blood film may show spherocytes (Nicole's Notes, Hemolytic Anemia: spherocytes in hereditary spherocytosis and AIHA). Serum iron, folate and B12 are not markers of hemolysis.\nB: Serum iron is not a marker of hemolysis. Right for: iron overload, as in thalassemia or years of transfusions, where stores rise.\nE: Hemolysis lowers red cells, not platelets. Right for: pancytopenia from marrow failure, or MAHA/TMA, where red cells and platelets are both low.\nF: Folate is not raised by hemolysis. Hemolysis raises folate demand, so folate is given as a supplement. Right for: no anemia. Low folate fits folate deficiency.\nG: B12 is not raised by hemolysis. Right for: no anemia. Low B12 fits B12 deficiency, a megaloblastic anemia.",
    "explainedBy": "nexus",
    "l": [],
-   "multi": true
+   "multi": true,
+   "xp": {
+    "how": {
+     "t": [
+      "When red cells break, LDH rises and hemoglobin is released into the plasma.",
+      "The film may show spherocytes, as in hereditary spherocytosis or AIHA.",
+      "Iron, folate and B12 levels are not markers of hemolysis."
+     ]
+    },
+    "more": [
+     {
+      "h": "Markers of hemolysis",
+      "t": [
+       "|Marker|Change|Why",
+       "|Indirect bilirubin|High|Heme breaks down to bilirubin",
+       "|LDH|High|Released from broken cells",
+       "|Haptoglobin|Low|Binds free hemoglobin and is cleared",
+       "|Reticulocytes|High|Marrow replaces lost cells"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Macrocytic anemia",
@@ -85,7 +154,37 @@
    "e": "Correct: C, D and E. This is a macrocytic anemia with pancytopenia. Myelodysplastic syndrome, folate or B12 deficiency, and terminal ileum disease (B12 malabsorption, for example Crohn) all fit (Nicole's Notes, Macrocytic Anemia and Cobalamin Metabolism: intestinal absorption, Crohn's, ileum). Iron deficiency is microcytic.\nA: Hyperthyroidism is not on the macrocytic list, and a thyroid cause would not explain the low platelets and white cells. Right for: nothing here. Hypothyroidism, not hyperthyroidism, is the endocrine cause of macrocytic anemia.\nB: Iron deficiency is microcytic, and his MCV is 115. Right for: an MCV under 80 with a high RDW and low ferritin.\nF: Myeloproliferative neoplasms raise counts rather than lowering them. Right for: erythrocytosis, thrombocytosis or leukocytosis, as in polycythemia vera.\nG: Marrow metastases (myelophthisis) give a normocytic anemia, not an MCV of 115. Right for: a normocytic anemia with teardrop cells and a leukoerythroblastic film.",
    "explainedBy": "nexus",
    "l": [],
-   "multi": true
+   "multi": true,
+   "xp": {
+    "how": {
+     "t": [
+      "His MCV is 115 with low counts in all three lines and a normal neuro exam.",
+      "MDS, B12 or folate deficiency, and terminal ileum disease that blocks B12 absorption all give a macrocytic pancytopenia.",
+      "Iron deficiency is microcytic. Hyperthyroidism is not a listed cause. Marrow metastases usually give a normocytic picture."
+     ]
+    },
+    "more": [
+     {
+      "h": "Macrocytic anemia: ABCDEF",
+      "t": [
+       "Alcohol and liver disease, B12 deficiency, compensatory reticulocytosis, drugs and dysplasia, endocrine (hypothyroidism), folate deficiency and fetus (pregnancy).",
+       "|Type|Cause|Film",
+       "|Megaloblastic|B12 or folate, DNA synthesis fails|Oval macrocytes, hypersegmented neutrophils",
+       "|Non-megaloblastic|Liver disease, hypothyroidism, retics|Large round cells, normal neutrophils"
+      ]
+     },
+     {
+      "h": "MDS",
+      "t": [
+       "Clonal stem cell cancers with ineffective blood production, low counts and a risk of AML. Median age 65 to 70.",
+       "- IPSS: marrow blasts, chromosome changes, number of low cell lines",
+       "- Lower risk: quality of life, transfusions below 70, manage iron overload, EPO and G-CSF",
+       "- Higher risk: slow progression with azacitidine or decitabine, chemotherapy, stem cell transplant",
+       "- Del(5q): macrocytic anemia with high platelets, treated with lenalidomide"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Blood film",
@@ -99,7 +198,28 @@
    "a": 0,
    "e": "Correct: A. Polychromasia (blue-tinged red cells) reflects reticulocytes, so it means more reticulocytes are in the blood (Nicole's Notes, CBC: polychromic = blue; reticulocytes).\nB: Nucleated red cells are not what polychromasia means. Right for: a leukoerythroblastic picture from marrow infiltration (myelophthisis).\nC: Polychromasia describes red cells, not white cell granules. Right for: toxic granulation in neutrophils during severe infection.\nD: Polychromasia does not count white cells. Right for: allergic reactions and parasites, which raise eosinophils, and allergic responses, which raise basophils.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Reticulocytes still have RNA, which stains blue. Blue-tinged red cells on the film are polychromasia.",
+      "So polychromasia means more reticulocytes in the blood."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Red cell colour",
+      "t": [
+       "- Hypochromic: less Hb",
+       "- Normochromic: normal",
+       "- Polychromic: blue, reticulocytes"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "CBC",
@@ -113,7 +233,28 @@
    "a": 1,
    "e": "Correct: B. Hematocrit is the volume of blood occupied by red cells, so it is total RBC volume over total blood volume (Nicole's Notes, CBC).\nA: Hemoglobin over blood volume is a concentration, not a volume fraction. Right for: the hemoglobin level (g/L).\nC: Hemoglobin per red cell is a different index. Right for: the MCHC, the average hemoglobin in red cells.\nD: This ratio is not a CBC index. Right for: nothing on a CBC. It flips the MCHC idea upside down.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Hematocrit is the percent of blood volume taken up by red cells: total RBC volume over total blood volume."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Red cell indices",
+      "t": [
+       "- HCT: share of blood volume that is red cells",
+       "- MCV: average size",
+       "- MCHC: average Hb in a cell",
+       "- RDW: how much the sizes vary"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Transfusion iron overload",
@@ -127,7 +268,27 @@
    "a": 2,
    "e": "Correct: C. Repeated red cell transfusion over years leads to iron overload. Nicole's Notes lists managing iron overload as part of lower-risk MDS care (Myelodysplastic Syndromes).\nA: Sepsis is a risk in MDS, but the 50 units of blood point to iron. Right for: MDS with neutropenia (40% at diagnosis), or after chemotherapy.\nB: Bleeding is a risk in MDS, but the stem stresses transfusions, not platelets. Right for: MDS with thrombocytopenia (30% at diagnosis).\nD: Thrombosis is not a concern listed for MDS. Right for: VTE, HIT or thrombophilia (Week 10).",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Each red cell unit adds iron, but the body loses only 1 to 2 mg a day. After 50 units over 5 years, iron overload is the main concern.",
+      "Managing iron overload is part of lower-risk MDS care."
+     ]
+    },
+    "more": [
+     {
+      "h": "MDS",
+      "t": [
+       "Clonal stem cell cancers with ineffective blood production, low counts and a risk of AML. Median age 65 to 70.",
+       "- IPSS: marrow blasts, chromosome changes, number of low cell lines",
+       "- Lower risk: quality of life, transfusions below 70, manage iron overload, EPO and G-CSF",
+       "- Higher risk: slow progression with azacitidine or decitabine, chemotherapy, stem cell transplant",
+       "- Del(5q): macrocytic anemia with high platelets, treated with lenalidomide"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Reticulocytes",
@@ -141,7 +302,25 @@
    "a": 2,
    "e": "Correct: C. A low reticulocyte count means decreased production. A high count means increased turnover, as in hemolysis, hypersplenism or response to iron (Nicole's Notes, Anemia: decreased production = normal/low reticulocyte count).\nA: Immune destruction is increased turnover, which raises the reticulocyte count. Right for: a high reticulocyte count with hemolysis (positive DAT).\nB: Hypersplenism destroys red cells faster, which raises reticulocytes. Right for: a high reticulocyte count.\nD: Starting iron makes the marrow respond, so reticulocytes rise. Right for: a high reticulocyte count about 1 week after iron starts.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Retics show how fast the marrow is making red cells.",
+      "Low retics mean low production. High retics mean the marrow is replacing lost cells, as in hemolysis, hypersplenism or a response to iron."
+     ]
+    },
+    "more": [
+     {
+      "h": "Normocytic anemia: ABCD",
+      "t": [
+       "Start with the reticulocyte count.",
+       "- Low or normal retics: production problem. Aplastic anemia, pure red cell aplasia, myelophthisis, chronic inflammation",
+       "- High retics: turnover problem. Hemolysis or blood loss"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Thalassemia",
@@ -155,7 +334,33 @@
    "a": 0,
    "e": "Correct: A. Microcytosis with normal RDW, uniform microcytes, target cells and basophilic stippling points to thalassemia. Iron deficiency usually has a high RDW (Nicole's Notes, Microcytic Anemia: high RDW in iron deficiency).\nB: Iron deficiency usually has a high RDW, and her RDW is normal with uniform microcytes. Right for: a microcytic anemia with a high RDW, low ferritin and elliptocytes.\nC: Hypothyroidism gives a macrocytic anemia. Right for: a macrocytic anemia with cold intolerance, weight gain and constipation.\nD: Low EPO from kidney disease is a production problem without microcytosis or target cells. Right for: a normocytic anemia with a low reticulocyte count, treated with EPO.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "In thalassemia, every cell is short of globin in the same way, so the cells are uniformly small and the RDW is normal.",
+      "Target cells and basophilic stippling fit thalassemia.",
+      "Iron deficiency makes cells of mixed sizes, so its RDW is high."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Microcytic anemia: TAILS",
+      "t": [
+       "Small, pale cells form because precursor nuclei divide faster than hemoglobin is made.",
+       "|Cause|Problem|Key clue",
+       "|Iron deficiency|Not enough heme|Low ferritin, high transferrin, high RDW",
+       "|Chronic inflammation|Iron trapped by hepcidin|High ferritin, low serum iron, low transferrin",
+       "|Sideroblastic|Iron cannot enter heme|Ring sideroblasts, Pappenheimer bodies",
+       "|Thalassemia|Not enough globin|Normal RDW, high RBC, target cells",
+       "|Lead poisoning|Not enough heme|Basophilic stippling"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Macrocytic anemia",
@@ -169,7 +374,43 @@
    "a": 3,
    "e": "Correct: D. Macrocytosis with target cells suggests liver disease or alcohol (Nicole's Notes, blood film: target cells, liver disease, alcohol). Iron deficiency and thalassemia are microcytic.\nA: Iron deficiency is microcytic, and his anemia is macrocytic. Right for: a microcytic anemia with a high RDW. Target cells are rare there.\nB: Thalassemia has target cells too, but it is microcytic. Right for: a microcytic anemia with a normal RDW, target cells and basophilic stippling.\nC: MDS can be macrocytic, but target cells point to the liver. Right for: an older patient with macrocytic anemia plus other cytopenias, confirmed on marrow.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Target cells come from extra membrane. Liver disease and alcohol change membrane cholesterol, which adds membrane.",
+      "With a macrocytic anemia, alcohol or liver disease fits best.",
+      "Thalassemia also gives target cells but is microcytic."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Macrocytic anemia: ABCDEF",
+      "t": [
+       "Alcohol and liver disease, B12 deficiency, compensatory reticulocytosis, drugs and dysplasia, endocrine (hypothyroidism), folate deficiency and fetus (pregnancy).",
+       "|Type|Cause|Film",
+       "|Megaloblastic|B12 or folate, DNA synthesis fails|Oval macrocytes, hypersegmented neutrophils",
+       "|Non-megaloblastic|Liver disease, hypothyroidism, retics|Large round cells, normal neutrophils"
+      ]
+     },
+     {
+      "h": "Red cell shapes and their causes",
+      "t": [
+       "|Cell|Causes|Why",
+       "|Target|Liver disease, hyposplenism, thalassemia|Extra membrane bulges in the centre",
+       "|Spherocyte|HS, AIHA|Membrane removed, cell rounds up",
+       "|Bite|G6PD, dapsone|Spleen removes denatured Hb",
+       "|Schistocyte|DIC, TTP, HUS, valves|Cells cut on microthrombi",
+       "|Teardrop|Myelofibrosis, marrow infiltration|Squeezed out of the marrow",
+       "|Rouleaux|Myeloma, inflammation|Proteins cancel the charges",
+       "|Agglutination|Cold AIHA|IgM bridges cells"
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {}
