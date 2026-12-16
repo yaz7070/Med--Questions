@@ -36,6 +36,15 @@
   --r: 14px;
   --bc: var(--dark); // current block colour, set by data-b or the page address
   --title: "Inter Tight", "Atkinson Hyperlegible Next", system-ui, sans-serif;
+  // Feature colours (What's in Nexus on home, quick starts in the bank). Kept apart from the
+  // block colours and from blue, which stays for the main button.
+  --f-adapt: #6d3fd8; // Adaptive practice: violet
+  --f-heat: #b7791f; // Heat map: ochre (its icon shows the four heat steps)
+  --f-wrong: #b42318; // Wrong answers: the red used for a wrong pick
+  --f-flag: #9a6d00; // Flagged: gold
+  --f-mode: #0a7a93; // Tutor or Test mode: cyan
+  --f-test: #3d4f7a; // Practice tests and the final exam: slate navy
+  --f-flow: #557a12; // Flowcharts: olive
 }
 :root[saved-theme="dark"] {
   --b1: #3ed6a6;
@@ -48,6 +57,13 @@
   --pri-ink: #0f1217;
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 6px 18px rgba(0, 0, 0, 0.25);
   --shadow-pri: 0 1px 2px rgba(0, 0, 0, 0.3), 0 6px 18px -4px color-mix(in srgb, var(--pri) 35%, transparent);
+  --f-adapt: #b49bff;
+  --f-heat: #f2b84b;
+  --f-wrong: #ff8a80;
+  --f-flag: #f0c454;
+  --f-mode: #5ccbe3;
+  --f-test: #a8b8e0;
+  --f-flow: #a6d266;
 }
 
 [data-b="1"], body[data-slug^="fom/block-1"] { --bc: var(--b1); }
@@ -398,7 +414,7 @@ header .site-nav {
 
 // ---------- Links and tables in ordinary pages ----------
 
-a.internal:not(.card):not(.btn):not(.chip):not(.crumb-link):not(.back):not(.sib):not(.bp):not(.wk):not(.stretch):not(.trow):not(.fr-main):not(.fr-pdf):not(.tile-go):not(.qlink) {
+a.internal:not(.card):not(.btn):not(.chip):not(.crumb-link):not(.back):not(.sib):not(.bp):not(.wk):not(.stretch):not(.trow):not(.fr-main):not(.fr-pdf):not(.tile-go):not(.qlink):not(.feat) {
   background: transparent;
   color: var(--secondary);
   font-weight: 700;
@@ -1742,5 +1758,147 @@ a.qlink {
   & svg {
     color: var(--darkgray);
     flex: none;
+  }
+}
+
+// ---------- What's in Nexus (home) ----------
+// One compact tile per feature: a coloured icon chip, the name and one line on what it does.
+// Each feature keeps its colour (--f-*) wherever it shows up, so a new visitor learns it once.
+[data-f="adapt"] { --fc: var(--f-adapt); }
+[data-f="heat"] { --fc: var(--f-heat); }
+[data-f="wrong"] { --fc: var(--f-wrong); }
+[data-f="flag"] { --fc: var(--f-flag); }
+[data-f="mode"] { --fc: var(--f-mode); }
+[data-f="test"],
+[data-f="exam"] { --fc: var(--f-test); }
+[data-f="flow"] { --fc: var(--f-flow); }
+#features .section-title {
+  margin-top: 1.6rem !important;
+  @media #{$mobile} {
+    margin-top: 1.4rem !important;
+  }
+}
+ul.feats {
+  list-style: none;
+  padding: 0;
+  margin: 0.7rem 0 0.5rem;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.6rem;
+  @media (max-width: 1000px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  @media (max-width: 520px) {
+    gap: 0.45rem;
+  }
+  & > li {
+    margin: 0;
+    padding: 0;
+    &::before,
+    &::marker {
+      content: none;
+    }
+  }
+}
+a.feat {
+  display: grid;
+  grid-template-columns: 2.15rem minmax(0, 1fr);
+  column-gap: 0.7rem;
+  row-gap: 0.1rem;
+  align-items: start;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 0.7rem 0.85rem 0.75rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 12px;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--fc) 9%, var(--paper)), var(--paper) 65%) !important;
+  color: var(--dark) !important;
+  text-decoration: none !important;
+  transition: border-color 0.15s, transform 0.15s, box-shadow 0.15s;
+  &:hover {
+    border-color: color-mix(in srgb, var(--fc) 60%, var(--lightgray));
+    transform: translateY(-1px);
+    box-shadow: 0 1px 2px color-mix(in srgb, var(--fc) 18%, transparent), 0 6px 16px -6px color-mix(in srgb, var(--fc) 40%, transparent);
+  }
+  &:focus-visible {
+    outline: 2px solid var(--fc);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+    &:hover {
+      transform: none;
+    }
+  }
+  @media (max-width: 520px) {
+    grid-template-columns: 1.9rem minmax(0, 1fr);
+    column-gap: 0.55rem;
+    padding: 0.6rem 0.65rem 0.65rem;
+  }
+}
+.feat-ico {
+  grid-row: 1 / 3;
+  display: grid;
+  place-items: center;
+  width: 2.15rem;
+  height: 2.15rem;
+  border-radius: 9px;
+  color: var(--fc);
+  background: color-mix(in srgb, var(--fc) 15%, var(--paper));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--fc) 22%, transparent);
+  & svg {
+    width: 18px;
+    height: 18px;
+  }
+  @media (max-width: 520px) {
+    width: 1.9rem;
+    height: 1.9rem;
+    & svg {
+      width: 16px;
+      height: 16px;
+    }
+  }
+}
+// The heat map's icon shows its four accuracy steps.
+[data-f="heat"] .feat-ico svg rect {
+  stroke: none;
+  &:nth-of-type(1) { fill: #d6452f; }
+  &:nth-of-type(2) { fill: #e9a23b; }
+  &:nth-of-type(3) { fill: #9cc95a; }
+  &:nth-of-type(4) { fill: #2f9a5c; }
+}
+.feat-t {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem 0.45rem;
+  font-family: var(--title);
+  font-weight: 800;
+  font-size: 0.98rem;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+  & em {
+    font-style: normal;
+    font-family: var(--bodyFont);
+    font-weight: 700;
+    font-size: 0.75rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    line-height: 1;
+    padding: 0.2rem 0.45rem;
+    border-radius: 999px;
+    color: var(--paper);
+    background: var(--fc);
+  }
+  @media (max-width: 520px) {
+    font-size: 0.92rem;
+  }
+}
+.feat-d {
+  font-size: 0.85rem;
+  line-height: 1.35;
+  color: var(--darkgray);
+  @media (max-width: 520px) {
+    font-size: 0.78rem;
   }
 }
