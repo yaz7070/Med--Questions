@@ -18,12 +18,15 @@
   --display:"Inter Tight","Atkinson Hyperlegible Next","Segoe UI",system-ui,-apple-system,sans-serif;
   --body:"Atkinson Hyperlegible Next","Segoe UI",system-ui,-apple-system,sans-serif;
   --r:12px;--shadow:0 1px 2px rgba(32,30,25,.04),0 4px 14px rgba(32,30,25,.05);
+  /* Feature colours, the same as "What's in Nexus" on the home page (--f-* in custom.scss). */
+  --f-adapt:#6d3fd8;--f-heat:#b7791f;--f-wrong:#b42318;--f-flag:#9a6d00;--f-mode:#0a7a93;--f-new:#615d54;
 }
 :root[data-theme="dark"]{
   --bg:#0f1217;--paper:#171b23;--ink:#eceef3;--muted:#a4acbc;--faint:#848c9c;--line:#2c3241;--soft:#1f2430;
   --ok:#5ccf8f;--okw:#13301f;--bad:#f2877c;--badw:#3a1c1a;--tick:#30353e;
   --b1:#3ed6a6;--b2:#a49df6;--b3:#f08fc4;--b4:#ff9a5c;--pri:#5b8bff;--pri-ink:#0f1217;
-  --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25);color-scheme:dark}
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25);color-scheme:dark;
+  --f-adapt:#b49bff;--f-heat:#f2b84b;--f-wrong:#ff8a80;--f-flag:#f0c454;--f-mode:#5ccbe3;--f-new:#a4acbc}
 [data-b="1"]{--accent:var(--b1)}[data-b="2"]{--accent:var(--b2)}[data-b="3"]{--accent:var(--b3)}[data-b="4"]{--accent:var(--b4)}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
@@ -609,6 +612,37 @@ table.lab tr.f-crit{background:color-mix(in srgb,var(--bad) 10%,transparent)}
 table.lab tr.f-crit .lv,table.lab tr.f-crit th{color:var(--bad)}
 table.lab tr.f-crit .lf{color:var(--paper,#fff);background:var(--bad)}
 @media (max-width:620px){table.lab{font-size:14px}table.lab th,table.lab td{padding:4px 6px}}
+
+/* Feature colours on the quick starts and the Tutor or Test switch (see "What's in Nexus" on home). */
+[data-f="adapt"]{--fc:var(--f-adapt)}[data-f="wrong"]{--fc:var(--f-wrong)}[data-f="new"]{--fc:var(--f-new)}[data-f="weak"]{--fc:var(--f-heat)}
+.qs[data-f]{--accent:var(--fc);flex-direction:row;align-items:flex-start;gap:10px;background:linear-gradient(135deg,color-mix(in srgb,var(--fc) 8%,var(--paper)),var(--paper) 65%)}
+.qs[data-f]:hover:not(:disabled){border-color:color-mix(in srgb,var(--fc) 65%,var(--line))}
+.qs .qi{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:8px;color:var(--fc);background:color-mix(in srgb,var(--fc) 15%,var(--paper));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--fc) 22%,transparent)}
+.qs .qx{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.qs .qx small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.qs .nb{font-style:normal;font-family:var(--body);font-weight:700;font-size:12px;letter-spacing:.03em;text-transform:uppercase;line-height:1;padding:3px 6px;border-radius:999px;color:var(--paper);background:var(--fc)}
+.qs.lock{opacity:1;border-style:dashed;background:var(--paper)}
+.qs.lock .qi{filter:saturate(.55);opacity:.8}
+.qs.lock b{color:var(--muted)}
+.qs.lock b::after{content:"Locked";font-family:var(--body);font-size:12px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--faint)}
+.qs.pulse{animation:qpulse 1.2s ease-out 2}
+@keyframes qpulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--fc) 55%,transparent)}100%{box-shadow:0 0 0 12px transparent}}
+@media (prefers-reduced-motion:reduce){.qs.pulse{animation:none;outline:2px solid var(--fc);outline-offset:2px}}
+.accd>summary{display:flex;align-items:center;gap:0}
+.accd .hico{flex:none;margin-right:8px}
+.accd.lock{display:flex;align-items:flex-start;gap:8px;margin:0;font-size:14px;color:var(--muted);line-height:1.4}
+.accd.lock .hico{margin:2px 0 0;opacity:.85}
+.accd.lock b{color:var(--ink)}
+#modeseg button[aria-pressed="true"]{border-color:var(--f-mode);background:color-mix(in srgb,var(--f-mode) 10%,var(--paper))}
+@media (min-width:861px){
+  .you .quick{grid-column:1/-1;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+  .you .qs small{display:-webkit-box}
+}
+@media (max-width:620px){
+  .you .qs{width:232px}
+  .you .qs small{display:-webkit-box}
+  .qs.lock:disabled{display:flex}
+}
 </style>
 <script>
 /* Same light or dark choice as the site's toggle. */
@@ -739,10 +773,12 @@ function applyHash(){
   else if(m && m[1]==="b"){ prefs.weeks = Object.keys(D.weeks).map(Number).filter(w=>WEEK_BLOCK(w)===+m[2]); prefs.kind="custom"; view="build"; }
   else if(ts){ prefs.kind=ts.k; prefs.pick[ts.k]=ts.slug; view="build"; }
   else if(h==="resume"){ const x=allSes().find(y=>!y.fin && !y.done); if(x){ ses=x; view="ses"; } }
+  else if(h==="adapt"){ prefs.kind="custom"; view="build"; }
   if(h && h!=="backup" && h!=="heat") cue=false;   // a link chose what to show, so there is nothing to point out
   render();
-  if(h==="heat"){ accOpen=true; accBy="heat"; render(); const el=$("#acc"); if(el){ el.open=true; el.scrollIntoView({block:"start"}); } }
+  if(h==="heat"){ accOpen=true; accBy="heat"; render(); const el=$("#acc")||$("#acc0"); if(el){ el.open=true; el.scrollIntoView({block:"start"}); } }
   if(h==="backup"){ const el=$("#data"); if(el){ el.open=true; el.scrollIntoView({block:"start"}); } }
+  if(h==="adapt"){ const el=document.querySelector('.qs[data-f="adapt"]'); if(el){ el.scrollIntoView({block:"center"}); el.classList.add("pulse"); if(!el.disabled) el.focus({preventScroll:true}); setTimeout(()=>el.classList.remove("pulse"),2600); } }
 }
 
 /* Saved answer for one question, read from its set ("differential-<slug>"). */
@@ -854,7 +890,7 @@ function renderBuild(){
           <div class="tlist" role="radiogroup" aria-labelledby="h-t">${tlist(prefs.kind)}</div>
         </section>`;
   const kindBtn = (k,t) => `<button data-kind="${k}" aria-pressed="${prefs.kind===k}">${t}</button>`;
-  const modeHelp = curMode()==="test" ? "Answers show after you submit." : "Answers show as you go.";
+  const modeHelp = curMode()==="test" ? "Answers show after you submit, like the exam." : "Answers show as you go, with why each option is right or wrong.";
   $("#app").className = "wrap";
   $("#app").innerHTML = `<header class="bh">
       <h1>Question bank</h1>
@@ -954,23 +990,36 @@ function poolStats(){
 function youPanel(){
   const st=poolStats(), dd=studyDays(), pc=st.a?Math.round(100*st.r/st.a):0;
   const fresh=pool().filter(q=>state(q)==="new").length;
-  const qs=(k,title,sub,on,b)=>on?`<button class="qs" data-qs="${k}" ${b?`data-b="${b}"`:""}><b>${title}</b><small>${sub}</small></button>`:"";
+  /* Quick starts: each has its feature colour and icon, a name and one line on what it does.
+     Adaptive practice stays on show, locked, until the first miss, so a new visitor learns it exists. */
+  const qs=(k,f,title,sub,on,lock,b)=>on||lock?`<button class="qs ${on?"":"lock"}" ${on?`data-qs="${k}"`:"disabled"} data-f="${f}" ${b?`data-b="${b}" style="--fc:var(--b${b})"`:""} ${on?"":`title="${esc(lock)}"`}>${fico(f)}<span class="qx"><b>${title}</b><small>${on?sub:esc(lock)}</small></span></button>`:"";
   const head = st.a
     ? `<div class="yh"><b>Your progress</b><div class="ystats"><span><b>${st.a}</b> of ${st.n} answered</span><span><b>${pc}%</b> right</span>${dd.run>=2?`<span><b>${dd.run}</b> days in a row</span>`:""}${dd.today?`<span><b>${dd.today}</b> today</span>`:""}${st.bad.length?`<a class="wrongl" href="${ROOT}wrong-answers/" target="_top">See wrong answers</a>`:""}</div></div>`
-    : `<div class="yh"><b>Start anywhere</b><div class="ystats"><span>Answers save in this browser.</span></div></div>`;
+    : `<div class="yh"><b>Start anywhere</b><div class="ystats"><span>Answers save in this browser. The tools below fill in as you answer.</span></div></div>`;
   const wk=st.weak, ad=adaptiveTopics().slice(0,3);
   const adSub = ad.length ? "Weakest: "+ad.map(t=>topicName(t.k)).join(", ") : "";
   return `<section class="panel you" aria-label="Your progress">
     <div class="ring" style="--p:${st.n?100*st.a/st.n:0}"><span><b>${pct(st.a,st.n)}</b><small>done</small></span></div>${head}
-    <div class="quick">
-      ${ad.length?`<button class="qs" data-qs="adapt" title="${esc(AD_N+" questions from your weakest topics. "+adSub+".")}"><b>Adaptive practice</b><small>${AD_N} from your weakest topics. ${esc(adSub)}</small></button>`:""}
-      ${qs("new", `${Math.min(10,fresh)||10} new questions`, fresh?`Unanswered, from ${prefs.weeks.length===Object.keys(D.weeks).length?"all weeks":weekLabel(prefs.weeks.slice().sort((x,y)=>x-y))}`:"None left in the weeks you picked", fresh>0)}
-      ${qs("bad", `Redo mistakes${st.bad.length?` (${st.bad.length})`:""}`, st.bad.length?`Up to 20 you got wrong, any week`:"Nothing to redo yet", st.bad.length>0)}
-      ${qs("weak", wk?`Weakest: Week ${wk.w}`:"Weakest week", wk?`${esc(D.weeks[wk.w]||"")}, ${Math.round(100*wk.pc)}% right so far`:"Shows up after 5 answers in a week", !!wk, wk?WEEK_BLOCK(wk.w):0)}
+    <div class="quick" id="quick-starts">
+      ${qs("adapt","adapt",`Adaptive practice<em class="nb">New</em>`, `${AD_N} from your weakest topics. ${esc(adSub)}`, ad.length>0, `${AD_N} questions from your weakest topics. Unlocks after your first wrong answer.`)}
+      ${qs("new","new", `${Math.min(10,fresh)||10} new questions`, fresh?`Unanswered, from ${prefs.weeks.length===Object.keys(D.weeks).length?"all weeks":weekLabel(prefs.weeks.slice().sort((x,y)=>x-y))}`:"None left in the weeks you picked", fresh>0)}
+      ${qs("bad","wrong", `Redo mistakes${st.bad.length?` (${st.bad.length})`:""}`, st.bad.length?`Up to 20 you got wrong, any week`:"Nothing to redo yet", st.bad.length>0)}
+      ${qs("weak","weak", wk?`Weakest: Week ${wk.w}`:"Weakest week", wk?`${esc(D.weeks[wk.w]||"")}, ${Math.round(100*wk.pc)}% right so far`:"Shows up after 5 answers in a week", !!wk, "", wk?WEEK_BLOCK(wk.w):0)}
     </div>
-    ${st.a?`<details class="accd" id="acc" ${accOpen?"open":""}><summary>Heat map and accuracy by week, topic and objective</summary><div id="accbody"></div></details>`:""}
+    ${st.a?`<details class="accd" id="acc" ${accOpen?"open":""}><summary>${heatIco()}Heat map and accuracy by week, topic and objective</summary><div id="accbody"></div></details>`
+      :`<p class="accd lock" id="acc0">${heatIco()}<span><b>Heat map</b> colours every week and module by how often you get it right. It fills in as you answer.</span></p>`}
   </section>`;
 }
+/* Feature icons, the same drawings as on the home page. */
+const FI={
+  adapt:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M12 12l7-7M16 5h3v3"/>',
+  wrong:'<circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/>',
+  new:'<path d="M12 5v14M5 12h14"/>',
+  weak:'<path d="M3 7l6 6 4-4 8 8"/><path d="M21 11v6h-6"/>'
+};
+const fico=k=>`<span class="qi" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${FI[k]||""}</svg></span>`;
+/* The heat map's icon: its four accuracy steps. */
+const heatIco=()=>`<svg class="hico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5" fill="#d6452f"/><rect x="13" y="4" width="7" height="7" rx="1.5" fill="#e9a23b"/><rect x="4" y="13" width="7" height="7" rx="1.5" fill="#9cc95a"/><rect x="13" y="13" width="7" height="7" rx="1.5" fill="#2f9a5c"/></svg>`;
 /* One tap starts a session in the chosen mode. It leaves your builder choices as they are. */
 function quickStart(k){
   const st=poolStats();
