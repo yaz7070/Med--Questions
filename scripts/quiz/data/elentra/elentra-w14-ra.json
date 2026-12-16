@@ -27,7 +27,7 @@
     5,
     7
    ],
-   "e": "Correct: B, C, F and H. Elentra's short-answer key: MMR, Yellow Fever, Varicella, Typhoid (oral). Hepatitis B, HPV and pneumococcal conjugate are subunit vaccines, tetanus is a toxoid and IPV is inactivated.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "e": "Correct: B, C, F and H. Elentra's short-answer key: MMR, Yellow Fever, Varicella, Typhoid (oral). Hepatitis B, HPV and pneumococcal conjugate are subunit vaccines, tetanus is a toxoid and IPV is inactivated.\nA: Hepatitis B is a subunit vaccine. Right for: a non-live vaccine.\nD: Tetanus is a toxoid vaccine. Right for: a toxoid vaccine.\nE: IPV is inactivated. Right for: an inactivated vaccine.\nG: HPV is a subunit vaccine. Right for: a non-live vaccine.\nI: Pneumococcal conjugate is a subunit vaccine. Right for: a conjugate vaccine.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
    "explainedBy": "elentra",
    "format": "converted-short-answer",
    "l": [],
@@ -53,7 +53,7 @@
     4,
     6
    ],
-   "e": "Correct: A, C, E and G. Elentra's short-answer key: a) Answer: Penicillins, Cephalosporins, Carbapenems, Monobactam; b) They are bactericidal antibiotics. They act on cell wall synthesis by inhibiting linking of peptidoglycan. Macrolides, aminoglycosides and tetracyclines block the ribosome. Fluoroquinolones block DNA gyrase.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "e": "Correct: A, C, E and G. Elentra's short-answer key: a) Answer: Penicillins, Cephalosporins, Carbapenems, Monobactam; b) They are bactericidal antibiotics. They act on cell wall synthesis by inhibiting linking of peptidoglycan. Macrolides, aminoglycosides and tetracyclines block the ribosome. Fluoroquinolones block DNA gyrase.\nB: Macrolides bind the 50S ribosome. Right for: protein synthesis inhibitors.\nD: Fluoroquinolones inhibit DNA gyrase. Right for: DNA synthesis inhibitors.\nF: Aminoglycosides bind the 30S ribosome. Right for: protein synthesis inhibitors.\nH: Tetracyclines bind the 30S ribosome. Right for: protein synthesis inhibitors.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
    "explainedBy": "elentra",
    "format": "converted-short-answer",
    "l": [],
@@ -77,7 +77,7 @@
     3,
     5
    ],
-   "e": "Correct: B, D and F. Elentra's short-answer key: RR>22, Reduced level of consciousness, sBP <100. Heart rate, temperature and white cell count are SIRS criteria. Lactate is part of the definition of septic shock.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "e": "Correct: B, D and F. Elentra's short-answer key: RR>22, Reduced level of consciousness, sBP <100. Heart rate, temperature and white cell count are SIRS criteria. Lactate is part of the definition of septic shock.\nA: Heart rate above 90 is a SIRS criterion. Right for: SIRS.\nC: Temperature is a SIRS criterion. Right for: SIRS.\nE: Lactate above 2 is part of septic shock. Right for: septic shock.\nG: White count is a SIRS criterion. Right for: SIRS.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
    "explainedBy": "elentra",
    "format": "converted-short-answer",
    "l": [],
@@ -94,7 +94,7 @@
     "An increase in cases above what is normally expected in an area and time"
    ],
    "a": 3,
-   "e": "Correct: D. Elentra's short-answer key: An increase in the normal number of cases of a disease more than expected in a specific area and time period.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "e": "Correct: D. Elentra's short-answer key: An increase in the normal number of cases of a disease more than expected in a specific area and time period.\nA: A single reportable case is not an outbreak. Right for: a reportable disease.\nB: A steady level is endemic. Right for: endemic disease.\nC: Spread across continents is a pandemic. Right for: a pandemic.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
    "explainedBy": "elentra",
    "format": "converted-short-answer",
    "l": [],
@@ -110,7 +110,7 @@
     "Negative pressure rooms for all admissions"
    ],
    "a": 1,
-   "e": "Correct: B. Elentra's short-answer key: Handwashing\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "e": "Correct: B. Elentra's short-answer key: Handwashing\nA: Contact precautions are for specific organisms. Right for: C. difficile and MRSA.\nC: Routine prophylaxis drives resistance. Right for: no case.\nD: Negative pressure is for airborne infections. Right for: measles, varicella and TB.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
    "explainedBy": "elentra",
    "format": "converted-short-answer",
    "l": []
@@ -125,7 +125,7 @@
     "Cytokine generated by host upon infection of the host"
    ],
    "a": 2,
-   "e": "Correct: C. Pre-exposure prophylaxis such as a vaccine aims to make neutralizing antibodies against a viral surface protein that the virus needs to attach to or enter host cells. Blocking that protein stops infection before it starts. Targeting host transcription factors or receptors risks disrupting normal host function, and a cytokine made after infection cannot prevent exposure.",
+   "e": "Correct: C. Pre-exposure prophylaxis such as a vaccine aims to make neutralizing antibodies against a viral surface protein that the virus needs to attach to or enter host cells. Blocking that protein stops infection before it starts. Targeting host transcription factors or receptors risks disrupting normal host function, and a cytokine made after infection cannot prevent exposure.\nA: Targeting host proteins disrupts normal host function. Right for: no case.\nB: Targeting a host receptor disrupts normal host function. Right for: no case.\nD: A host cytokine comes after infection starts. Right for: no case.",
    "explainedBy": "nexus",
    "l": []
   },
@@ -149,7 +149,7 @@
     5,
     7
    ],
-   "e": "Correct: A, B, D, F and H. Elentra's short-answer key: Routine: UTI; Contact: C. difficle; Droplet/Contact: Influenza; Airborne: Measles, Primary Varicella.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "e": "Correct: A, B, D, F and H. Elentra's short-answer key: Routine: UTI; Contact: C. difficle; Droplet/Contact: Influenza; Airborne: Measles, Primary Varicella.\nC: A UTI needs only routine precautions. Right for: no case.\nE: Measles is airborne. Right for: no case.\nG: C. difficile needs contact precautions. Right for: no case.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
    "explainedBy": "elentra",
    "format": "converted-short-answer",
    "l": [],

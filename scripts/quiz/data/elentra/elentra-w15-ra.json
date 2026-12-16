@@ -17,7 +17,7 @@
     "Antibody production to an antigen without any help from T cells"
    ],
    "a": 2,
-   "e": "Correct: C. Elentra's short-answer key: A state of unresponsiveness of the immune system to an antigen that normally has the capacity to elicit an immune response.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "e": "Correct: C. Elentra's short-answer key: A state of unresponsiveness of the immune system to an antigen that normally has the capacity to elicit an immune response.\nA: An exaggerated response to a harmless antigen is allergy. Right for: hypersensitivity.\nB: Loss of immune function after therapy is immunodeficiency. Right for: secondary immunodeficiency.\nD: Antibody without T cell help is a T-independent response. Right for: polysaccharide antigens.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
    "explainedBy": "elentra",
    "format": "converted-short-answer",
    "l": [],
@@ -38,7 +38,7 @@
     1,
     3
    ],
-   "e": "Correct: B and D. Elentra's short-answer key: i. Central Tolerance, ii. Peripheral Tolerance.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "e": "Correct: B and D. Elentra's short-answer key: i. Central Tolerance, ii. Peripheral Tolerance.\nA: Active is a type of immunity, not tolerance. Right for: active immunity.\nC: Innate is a branch of immunity. Right for: innate immunity.\nE: Passive is a type of immunity, not tolerance. Right for: passive immunity.\nF: Humoral is a type of immune response. Right for: antibody responses.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
    "explainedBy": "elentra",
    "format": "converted-short-answer",
    "l": [],
@@ -66,7 +66,7 @@
     6,
     8
    ],
-   "e": "Correct: A, C, E, G and I. Elentra's short-answer key: a. Immunosuppression – Transplant, Chemotherapy, b. Infection – HIV, CMV, c. Splenectomy. X-linked agammaglobulinemia, DiGeorge syndrome, SCID and chronic granulomatous disease are primary immunodeficiencies.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "e": "Correct: A, C, E, G and I. Elentra's short-answer key: a. Immunosuppression – Transplant, Chemotherapy, b. Infection – HIV, CMV, c. Splenectomy. X-linked agammaglobulinemia, DiGeorge syndrome, SCID and chronic granulomatous disease are primary immunodeficiencies.\nB: XLA is a primary immunodeficiency. Right for: primary antibody deficiency.\nD: DiGeorge syndrome is a primary immunodeficiency. Right for: primary T cell deficiency.\nF: SCID is a primary immunodeficiency. Right for: combined primary immunodeficiency.\nH: CGD is a primary immunodeficiency. Right for: primary phagocyte defect.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
    "explainedBy": "elentra",
    "format": "converted-short-answer",
    "l": [],
@@ -83,7 +83,7 @@
     "Is converted to 5-fluorouracil and blocks fungal DNA synthesis"
    ],
    "a": 1,
-   "e": "Correct: B. Elentra's short-answer key: Inhibits Ergosterol synthesis (It blocks 14- demethylase, a cytochrome P-450 enzyme, which converts lanosterol to ergosterol). This inhibits cell wall synthesis.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "e": "Correct: B. Elentra's short-answer key: Inhibits Ergosterol synthesis (It blocks 14- demethylase, a cytochrome P-450 enzyme, which converts lanosterol to ergosterol). This inhibits cell wall synthesis.\nA: Pores in the membrane are the polyene mechanism. Right for: amphotericin B.\nC: Glucan synthase inhibition is the echinocandin mechanism. Right for: caspofungin and micafungin.\nD: Conversion to 5-FU is flucytosine. Right for: flucytosine.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
    "explainedBy": "elentra",
    "format": "converted-short-answer",
    "l": [],
@@ -99,7 +99,7 @@
     "A viral exanthem with fever that spreads from the face to the trunk"
    ],
    "a": 0,
-   "e": "Correct: A. Elentra's short-answer key: A life-threatening allergic reaction involving the release of mast cells, basophils and a recruitment of immune cells. The common symptoms include angioedema, urticarial rash, hypotension, nausea and vomiting, and bronchospasm.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
+   "e": "Correct: A. Elentra's short-answer key: A life-threatening allergic reaction involving the release of mast cells, basophils and a recruitment of immune cells. The common symptoms include angioedema, urticarial rash, hypotension, nausea and vomiting, and bronchospasm.\nB: A delayed T cell rash is type IV. Right for: a morbilliform drug eruption.\nC: Swelling limited to the sting site is a large local reaction. Right for: a large local reaction.\nD: Fever with a descending rash is measles. Right for: measles.\n\nElentra asked this as a short-answer question. Nexus wrote the answer choices from Elentra's key.",
    "explainedBy": "elentra",
    "format": "converted-short-answer",
    "l": [],

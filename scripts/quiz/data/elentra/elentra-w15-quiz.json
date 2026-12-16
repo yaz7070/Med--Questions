@@ -17,7 +17,7 @@
     "Allergen immunotherapy"
    ],
    "a": 1,
-   "e": "Correct: B. Beta-2 agonists function as vasodilators to promote dilation of bronchial passages. This type of drug would be effective for asthma but would not alleviate symptoms of allergic rhinitis (sneezing, itchy nose, runny nose, watery eyes).",
+   "e": "Correct: B. Beta-2 agonists function as vasodilators to promote dilation of bronchial passages. This type of drug would be effective for asthma but would not alleviate symptoms of allergic rhinitis (sneezing, itchy nose, runny nose, watery eyes).\nA: True. Environmental control is in both plans.\nC: True. Corticosteroids are in both plans.\nD: True. Allergen immunotherapy is in both plans.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -32,7 +32,7 @@
     "An immune response directed against self-molecules"
    ],
    "a": 4,
-   "e": "Correct: E. Autoimmunity is thought to result from loss of mechanisms that would normally eliminate auto-reactive immune cells or restrict their amplification. The first four answers are inconsistent with this explanation, and Option E is the only valid choice.",
+   "e": "Correct: E. Autoimmunity is thought to result from loss of mechanisms that would normally eliminate auto-reactive immune cells or restrict their amplification. The first four answers are inconsistent with this explanation, and Option E is the only valid choice.\nA: Tolerance to foreign antigens is not autoimmunity. Right for: no case.\nB: Tolerance to foreign antigens is not autoimmunity. Right for: no case.\nC: Stronger responses to microbes are normal immunity. Right for: a normal B cell response.\nD: Stronger responses to microbes are normal immunity. Right for: a normal T cell response.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -46,7 +46,7 @@
     "Type-IV"
    ],
    "a": 1,
-   "e": "Correct: B. An antigen is a molecule which is the target of an immune response. An immunogen is an antigen that can elicit an immune (antibody and/or T cell) response. A hapten is a small molecule (antigen) which when combined with a larger carrier molecule such as a protein, can illicit an immune response (immunogen). Penicilin, when injected or ingested, reacts chemically with proteins (hapten) on red blood cells to form a hapten-carrier complex that can now illicit an antibody response. Once the antibody is bound to red cells (hapten and/or carrier), it can cause hemolysis by fixing complement or via phagocytosis by macrophages. All immunogens are antigen but not all antigens are immunogens. Some antigens are too small to stimulate an immune response and",
+   "e": "Correct: B. An antigen is a molecule which is the target of an immune response. An immunogen is an antigen that can elicit an immune (antibody and/or T cell) response. A hapten is a small molecule (antigen) which when combined with a larger carrier molecule such as a protein, can illicit an immune response (immunogen). Penicilin, when injected or ingested, reacts chemically with proteins (hapten) on red blood cells to form a hapten-carrier complex that can now illicit an antibody response. Once the antibody is bound to red cells (hapten and/or carrier), it can cause hemolysis by fixing complement or via phagocytosis by macrophages. All immunogens are antigen but not all antigens are immunogens. Some antigens are too small to stimulate an immune response and\nA: Type I is IgE mediated. Right for: hives or anaphylaxis to penicillin.\nC: Type III is immune complex deposition. Right for: serum sickness.\nD: Type IV is T cell mediated. Right for: a delayed rash such as SJS/TEN.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -61,7 +61,7 @@
     "It usually causes symptomatic disease following perinatal infection."
    ],
    "a": 3,
-   "e": "Correct: D. EBV is strongly associated with post-transplant lymphoproliferative disease, particularly in immunosuppressed transplant recipients. It does not cause recurrent genital blisters, is diagnosed using serology or molecular testing rather than blood culture, and no routinely available vaccine prevents EBV infection.",
+   "e": "Correct: D. EBV is strongly associated with post-transplant lymphoproliferative disease, particularly in immunosuppressed transplant recipients. It does not cause recurrent genital blisters, is diagnosed using serology or molecular testing rather than blood culture, and no routinely available vaccine prevents EBV infection.\nA: Recurrent genital blisters come from HSV. Right for: herpes simplex.\nB: EBV is diagnosed by serology or molecular tests. Right for: no case.\nC: There is no routine EBV vaccine. Right for: VZV, which has a vaccine.\nE: Perinatal EBV infection is usually silent. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -76,7 +76,7 @@
     "It is caused by a CD40 mutation."
    ],
    "a": 2,
-   "e": "Correct: C. Bare lymphocyte syndrome type II is an autosomal recessive immunodeficiency caused by defects in transcription factors, such as RFX or CIITA, that regulate MHC class II expression. The absence of MHC class II impairs CD4+ T-cell development and activation, leading to susceptibility to multiple types of infection and reduced T-cell-dependent antibody production.",
+   "e": "Correct: C. Bare lymphocyte syndrome type II is an autosomal recessive immunodeficiency caused by defects in transcription factors, such as RFX or CIITA, that regulate MHC class II expression. The absence of MHC class II impairs CD4+ T-cell development and activation, leading to susceptibility to multiple types of infection and reduced T-cell-dependent antibody production.\nA: The defect is in the genes that regulate class II, not class II itself. Right for: no case.\nB: Bare lymphocyte syndrome is autosomal recessive. Right for: X-linked agammaglobulinemia or X-linked hyper-IgM.\nD: Absent class II mainly cuts CD4 T cells. Right for: a class I defect.\nE: A CD40 defect leaves class II normal. Right for: hyper-IgM syndrome.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -91,7 +91,7 @@
     "Inability of macrophages and dendritic cells to phagocytose microbes"
    ],
    "a": 1,
-   "e": "Correct: B. MHC class II is required for antigen presentation to CD4+ T cells. Without effective CD4+ T-cell help, B cells cannot mount normal T-cell-dependent antibody responses or undergo effective isotype switching, resulting in reduced IgG and IgA levels.",
+   "e": "Correct: B. MHC class II is required for antigen presentation to CD4+ T cells. Without effective CD4+ T-cell help, B cells cannot mount normal T-cell-dependent antibody responses or undergo effective isotype switching, resulting in reduced IgG and IgA levels.\nA: Plasma cells can secrete antibody but lack T cell help. Right for: no case.\nC: CD40-CD40L is intact here. Right for: hyper-IgM syndrome.\nD: B cells mature normally, and their numbers are normal. Right for: X-linked agammaglobulinemia.\nE: Phagocytosis is normal. Right for: chronic granulomatous disease and other phagocyte defects.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -106,7 +106,7 @@
     "Pre-existing anti-ABO antibodies"
    ],
    "a": 4,
-   "e": "Correct: E. This is hyperacute rejection caused by pre-existing anti-A antibodies in the group O recipient. These antibodies bind to donor vascular antigens, activate complement, and rapidly cause endothelial injury and graft thrombosis. Hyperacute rejection develops within minutes to hours after transplantation.",
+   "e": "Correct: E. This is hyperacute rejection caused by pre-existing anti-A antibodies in the group O recipient. These antibodies bind to donor vascular antigens, activate complement, and rapidly cause endothelial injury and graft thrombosis. Hyperacute rejection develops within minutes to hours after transplantation.\nA: The kidney is HLA identical, so anti-HLA antibodies do not explain it. Right for: hyperacute rejection of an HLA-mismatched graft.\nB: CMV does not cause immediate graft failure. Right for: infection weeks to months after transplant.\nC: EBV does not cause immediate graft failure. Right for: post-transplant lymphoproliferative disease.\nD: Cellular rejection takes days to weeks. Right for: rejection days to weeks after transplant.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -121,7 +121,7 @@
     "The insect that stung Albert was all black."
    ],
    "a": 1,
-   "e": "Correct: B. Yellow jackets have their nests underground. The lawn mover went over the nest. This suggests that a yellow jacket stung him. Large nest in a tree is a hornet and they are not particularly aggressive and will not sting if you walk by their nest. Seeing a venomous insect is nonspecific, the color of clothing is not relevant, and yellow jackets are yellow and black.",
+   "e": "Correct: B. Yellow jackets have their nests underground. The lawn mover went over the nest. This suggests that a yellow jacket stung him. Large nest in a tree is a hornet and they are not particularly aggressive and will not sting if you walk by their nest. Seeing a venomous insect is nonspecific, the color of clothing is not relevant, and yellow jackets are yellow and black.\nA: A large nest in a tree belongs to hornets, which rarely sting unprovoked. Right for: a hornet nest.\nC: Seeing venomous insects is nonspecific. Right for: no case.\nD: Shirt colour is not relevant. Right for: no case.\nE: Yellow jackets are yellow and black. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -136,7 +136,7 @@
     "Four or more new ear infections within one year"
    ],
    "a": 4,
-   "e": "Correct: E. The commonly used warning signs differ for children and adults. Four or more new ear infections within one year is a pediatric threshold, whereas two or more new ear infections within one year is used as an adult warning sign. The patient's age must therefore be considered when applying these screening criteria.",
+   "e": "Correct: E. The commonly used warning signs differ for children and adults. Four or more new ear infections within one year is a pediatric threshold, whereas two or more new ear infections within one year is used as an adult warning sign. The patient's age must therefore be considered when applying these screening criteria.\nA: Two new ear infections in a year is the adult threshold. Right for: the adult warning sign.\nB: Chronic diarrhea with weight loss is an adult warning sign. Right for: the adult warning sign.\nC: One pneumonia a year for more than a year is an adult warning sign. Right for: the adult warning sign.\nD: Family history is a warning sign at any age. Right for: both lists.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -151,7 +151,7 @@
     "She has acid reflux"
    ],
    "a": 0,
-   "e": "Correct: A. Asthma is commonly associated with patient with environmental allergies (40%). Cat is a persistent allergen trigger and her symptoms started since the cat has been in the home. It is not uncommon for respiratory symptoms to start a few months after the cat comes into the home.",
+   "e": "Correct: A. Asthma is commonly associated with patient with environmental allergies (40%). Cat is a persistent allergen trigger and her symptoms started since the cat has been in the home. It is not uncommon for respiratory symptoms to start a few months after the cat comes into the home.\nB: Her symptoms began after the cat arrived, so the cat is the trigger. Right for: asthma with no clear trigger.\nC: Three months of symptoms do not fit a viral infection. Right for: a short illness with fever.\nD: Nothing points to a habit cough. Right for: no case.\nE: Nothing points to reflux. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -166,7 +166,7 @@
     "It disrupts fungal microtubules and inhibits mitosis."
    ],
    "a": 2,
-   "e": "Correct: C. Fluconazole is an azole antifungal that inhibits the fungal cytochrome P450 enzyme 14-alpha-demethylase. This blocks conversion of lanosterol to ergosterol, an essential component of the fungal cell membrane.",
+   "e": "Correct: C. Fluconazole is an azole antifungal that inhibits the fungal cytochrome P450 enzyme 14-alpha-demethylase. This blocks conversion of lanosterol to ergosterol, an essential component of the fungal cell membrane.\nA: Binding ergosterol to form pores is the polyene mechanism. Right for: amphotericin B.\nB: Glucan synthase inhibition is the echinocandin mechanism. Right for: caspofungin and micafungin.\nD: Squalene epoxidase inhibition is the allylamine mechanism. Right for: terbinafine.\nE: Microtubule disruption is griseofulvin's mechanism. Right for: griseofulvin.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -181,7 +181,7 @@
     "Pneumocystis and Rhizopus"
    ],
    "a": 0,
-   "e": "Correct: A. Candida and Cryptococcus are medically important yeasts. Candida species commonly cause mucosal and invasive infections, while Cryptococcus species can cause pulmonary infection and meningitis, particularly in immunocompromised patients.",
+   "e": "Correct: A. Candida and Cryptococcus are medically important yeasts. Candida species commonly cause mucosal and invasive infections, while Cryptococcus species can cause pulmonary infection and meningitis, particularly in immunocompromised patients.\nB: Aspergillus and Mucor are moulds. Right for: moulds.\nC: Histoplasma and Coccidioides are dimorphic fungi. Right for: thermally dimorphic fungi.\nD: Microsporum and Trichophyton are dermatophytes. Right for: skin, hair and nail infections.\nE: Rhizopus is a mould and Pneumocystis is atypical. Right for: no case.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -195,7 +195,7 @@
     "Horse"
    ],
    "a": 0,
-   "e": "Correct: A. The patient has persistent symptoms throughout the entire year. Dust mite is the only persistent allergen trigger listed. Other persistent allergen triggers can be cat or dog if they are in the home.",
+   "e": "Correct: A. The patient has persistent symptoms throughout the entire year. Dust mite is the only persistent allergen trigger listed. Other persistent allergen triggers can be cat or dog if they are in the home.\nB: Tree pollen is seasonal, in spring. Right for: spring symptoms.\nC: Grass pollen is seasonal, in summer. Right for: summer symptoms.\nD: Horse allergy needs regular exposure. Right for: symptoms around horses.",
    "explainedBy": "elentra",
    "l": []
   }
