@@ -13,7 +13,7 @@
     "Adjustment to parental separation"
    ],
    "a": 2,
-   "e": "Correct: C. He has 6 or more inattentive and 6 or more hyperactive-impulsive symptoms for over 6 months, starting before age 12, in two or more settings, with clear harm to school and friendships. That meets the criteria for ADHD with both symptom groups.\nA: Symptoms are inconsistent with developmental level and impair function.\nB: A specific learning disability needs a significant academic deficit of 2 grades below expectations and does not explain the hyperactivity.\nD: His hearing and vision screen was normal.\nE: The symptoms started in kindergarten, years before the separation.\nRed herring: The recent separation tempts an adjustment problem, and his father's school trouble tempts a learning disability. The early onset, two settings and both symptom groups point to ADHD.\nTakeaway: ADHD criteria: 6 or more symptoms, 6 months, before age 12, 2 or more settings, functional impact, not better explained by another disorder.",
+   "e": "Correct: C. He has 6 or more inattentive and 6 or more hyperactive-impulsive symptoms for over 6 months, starting before age 12, in two or more settings, with clear harm to school and friendships. That meets the criteria for ADHD with both symptom groups.\nA: Symptoms are inconsistent with developmental level and impair function. Right for: an active child whose behaviour fits his age and causes no harm.\nB: A specific learning disability needs a significant academic deficit of 2 grades below expectations and does not explain the hyperactivity. Right for: a child 2 grades behind in one subject.\nD: His hearing and vision screen was normal. Right for: inattention with an abnormal hearing screen.\nE: The symptoms started in kindergarten, years before the separation. Right for: new behaviour that began after a family stress.\nRed herring: The recent separation tempts an adjustment problem, and his father's school trouble tempts a learning disability. The early onset, two settings and both symptom groups point to ADHD.\nTakeaway: ADHD criteria: 6 or more symptoms, 6 months, before age 12, 2 or more settings, functional impact, not better explained by another disorder.",
    "l": [
     "W4 7.2",
     "W4 7.3"
@@ -48,7 +48,7 @@
     "Sexuality"
    ],
    "a": 1,
-   "e": "Correct: B. Low mood for two months, a passive wish to not wake up and healed forearm marks point to the suicide and depression domain. Early detection and intervention in emerging mental health disorders matter.\nA: She reports a stable home.\nC: Her grades and job are going well.\nD: She tried vaping once and did not like it.\nE: She has a boyfriend and is not sexually active.\nRed herring: The vaping and the boyfriend draw attention, and her good grades and sport reassure. The passive death wish and forearm marks need follow-up now.\nTakeaway: HEADSS: home, education, activities, drugs, sexuality, suicide or depression. Interview without parents when safe.",
+   "e": "Correct: B. Low mood for two months, a passive wish to not wake up and healed forearm marks point to the suicide and depression domain. Early detection and intervention in emerging mental health disorders matter.\nA: She reports a stable home. Right for: a teen with conflict or unsafe conditions at home.\nC: Her grades and job are going well. Right for: falling grades or school refusal.\nD: She tried vaping once and did not like it. Right for: a teen with regular substance use.\nE: She has a boyfriend and is not sexually active. Right for: a teen with sexual health risks.\nRed herring: The vaping and the boyfriend draw attention, and her good grades and sport reassure. The passive death wish and forearm marks need follow-up now.\nTakeaway: HEADSS: home, education, activities, drugs, sexuality, suicide or depression. Interview without parents when safe.",
    "l": [
     "W4 3.1",
     "W4 3.4"
@@ -65,7 +65,7 @@
     "Meningococcal C"
    ],
    "a": 0,
-   "e": "Correct: A. Varicella is a live attenuated vaccine. Live vaccines are contraindicated in immunocompromised people because they risk vaccine-strain disease.\nB: Hepatitis B is a protein subunit vaccine.\nC: Pneumococcal conjugate is non-live and safe in immunocompromise.\nD: IPV is an inactivated whole cell vaccine and cannot cause the disease.\nE: Meningococcal C conjugate is non-live.\nRed herring: His mother's pregnancy tempts a pregnancy contraindication, but she is not the one being vaccinated. The aunt's autism claim is a distractor. His own chemotherapy is the contraindication to a live vaccine.\nTakeaway: Live vaccine contraindications: immunocompromised, pregnant women, neonates. MMR is also live and should also wait.",
+   "e": "Correct: A. Varicella is a live attenuated vaccine. Live vaccines are contraindicated in immunocompromised people because they risk vaccine-strain disease.\nB: Hepatitis B is a protein subunit vaccine. Right for: no case, it is safe in immunocompromise.\nC: Pneumococcal conjugate is non-live and safe in immunocompromise. Right for: no case, it is safe here.\nD: IPV is an inactivated whole cell vaccine and cannot cause the disease. Right for: no case, it is safe here.\nE: Meningococcal C conjugate is non-live. Right for: no case, it is safe here.\nRed herring: His mother's pregnancy tempts a pregnancy contraindication, but she is not the one being vaccinated. The aunt's autism claim is a distractor. His own chemotherapy is the contraindication to a live vaccine.\nTakeaway: Live vaccine contraindications: immunocompromised, pregnant women, neonates. MMR is also live and should also wait.",
    "l": [
     "W4 11.3",
     "W4 11.1"
@@ -82,7 +82,7 @@
     "None of them, since 72 hours have passed"
    ],
    "a": 2,
-   "e": "Correct: C. Measles PEP with IG within 4 to 6 days is for immunocompromised people, pregnant women and infants under 6 months. Maria is pregnant with no immunity. Kai, under 6 months, would also qualify.\nA: Ben is not an IG group in the notes.\nB: Ben is immunocompetent and over 6 months. Vaccine within 72 hours is his PEP, and IG is not the listed option for him.\nD: A healthy child older than 6 months is a vaccine candidate, not IG.\nE: IG works within 4 to 6 days, so the 72-hour vaccine window does not close the IG window.\nRed herring: The 72-hour vaccine window tempts saying it is too late for everyone. IG has a 4 to 6 day window for pregnant women and infants under 6 months.\nTakeaway: Measles vaccine PEP within 72 hours is for immunocompetent people over 6 months.",
+   "e": "Correct: C. Measles PEP with IG within 4 to 6 days is for immunocompromised people, pregnant women and infants under 6 months. Maria is pregnant with no immunity. Kai, under 6 months, would also qualify.\nA: Ben is not an IG group in the notes. Right for: no case.\nB: Ben is immunocompetent and over 6 months. Vaccine within 72 hours is his PEP, and IG is not the listed option for him. Right for: MMR vaccine within 72 hours of exposure.\nD: A healthy child older than 6 months is a vaccine candidate, not IG. Right for: a second MMR dose.\nE: IG works within 4 to 6 days, so the 72-hour vaccine window does not close the IG window. Right for: no case.\nRed herring: The 72-hour vaccine window tempts saying it is too late for everyone. IG has a 4 to 6 day window for pregnant women and infants under 6 months.\nTakeaway: Measles vaccine PEP within 72 hours is for immunocompetent people over 6 months.",
    "l": [
     "W4 11.1",
     "W4 11.4"
@@ -116,7 +116,7 @@
     "Tetanus has a higher R0 than measles, so the same coverage protects better"
    ],
    "a": 2,
-   "e": "Correct: C. The proportion immune needed for herd immunity depends on transmissibility. Highly infectious diseases with a high R0, such as measles, need higher coverage.\nA: Herd immunity applies to any specific infectious disease.\nB: The 97% figure is efficacy in controlled studies, which is high.\nD: Herd immunity depends on the percentage immune and the chance susceptible people meet an infected person.\nE: Measles is the notes' example of a high R0 disease.\nRed herring: The broken fridge points to vaccine effectiveness, which is real but small here. The main reason is the high R0 of measles.\nTakeaway: Efficacy: controlled studies. Effectiveness: real world.",
+   "e": "Correct: C. The proportion immune needed for herd immunity depends on transmissibility. Highly infectious diseases with a high R0, such as measles, need higher coverage.\nA: Herd immunity applies to any specific infectious disease. Right for: no case.\nB: The 97% figure is efficacy in controlled studies, which is high. Right for: no case.\nD: Herd immunity depends on the percentage immune and the chance susceptible people meet an infected person. Right for: no case.\nE: Measles is the notes' example of a high R0 disease. Right for: no case, tetanus does not spread person to person.\nRed herring: The broken fridge points to vaccine effectiveness, which is real but small here. The main reason is the high R0 of measles.\nTakeaway: Efficacy: controlled studies. Effectiveness: real world.",
    "l": [
     "W4 11.1",
     "W4 11.4"
@@ -133,7 +133,7 @@
     "Fc receptors through opsonization"
    ],
    "a": 1,
-   "e": "Correct: B. MHC class I is on all nucleated cells, binds CD8 cytotoxic T cells and presents peptides from cytosolic proteins through the endogenous pathway, including intracellular pathogens.\nA: MHC class II presents external proteins to CD4 T cells, as the dendritic cell does.\nC: Class I uses the endogenous pathway, not the exogenous one.\nD: Class II uses the exogenous pathway.\nE: Fc receptors bind antibody-coated targets for phagocytosis.\nRed herring: The dendritic cell's role tempts class II, and the classmate's claim repeats it. The airway cell made the protein in its own cytoplasm and spoke to a CD8 cell, so it used class I.\nTakeaway: Class I gene products: HLA-A, HLA-B, HLA-C. Class II: DP, DQ, DR.",
+   "e": "Correct: B. MHC class I is on all nucleated cells, binds CD8 cytotoxic T cells and presents peptides from cytosolic proteins through the endogenous pathway, including intracellular pathogens.\nA: MHC class II presents external proteins to CD4 T cells, as the dendritic cell does. Right for: a dendritic cell showing engulfed virus to a CD4 T cell.\nC: Class I uses the endogenous pathway, not the exogenous one. Right for: no case.\nD: Class II uses the exogenous pathway. Right for: no case.\nE: Fc receptors bind antibody-coated targets for phagocytosis. Right for: a phagocyte eating an opsonized bacterium.\nRed herring: The dendritic cell's role tempts class II, and the classmate's claim repeats it. The airway cell made the protein in its own cytoplasm and spoke to a CD8 cell, so it used class I.\nTakeaway: Class I gene products: HLA-A, HLA-B, HLA-C. Class II: DP, DQ, DR.",
    "l": [
     "W4 11.6",
     "W4 11.7"
@@ -150,7 +150,7 @@
     "Antibodies made after past vaccines"
    ],
    "a": 1,
-   "e": "Correct: B. Innate immunity acts immediately or within hours and recognizes general evidence of infection, PAMPs, through pattern recognition receptors such as Toll-like receptors.\nA: TCRs are antigen-specific and adaptive.\nC: BCRs are antigen-specific and part of adaptive immunity, which develops over time.\nD: MHC class I presents antigen to CD8 T cells and is not how phagocytes first detect bacteria.\nE: Her vaccines target other pathogens, and antibodies appeared later.\nRed herring: The father's claim tempts an antigen-specific receptor, and her vaccines tempt prior antibody. The response within hours is innate, using PRRs.\nTakeaway: Signs of inflammation: swelling, redness, heat, pain, loss of function.",
+   "e": "Correct: B. Innate immunity acts immediately or within hours and recognizes general evidence of infection, PAMPs, through pattern recognition receptors such as Toll-like receptors.\nA: TCRs are antigen-specific and adaptive. Right for: a T cell seeing one antigen on MHC days later.\nC: BCRs are antigen-specific and part of adaptive immunity, which develops over time. Right for: a B cell response over days to weeks.\nD: MHC class I presents antigen to CD8 T cells and is not how phagocytes first detect bacteria. Right for: a virus-infected cell showing peptide to a CD8 T cell.\nE: Her vaccines target other pathogens, and antibodies appeared later. Right for: a vaccinated child meeting the same pathogen.\nRed herring: The father's claim tempts an antigen-specific receptor, and her vaccines tempt prior antibody. The response within hours is innate, using PRRs.\nTakeaway: Signs of inflammation: swelling, redness, heat, pain, loss of function.",
    "l": [
     "W4 11.5",
     "W4 11.6"
@@ -203,7 +203,7 @@
     "Reassure that this is normal and teach parent behaviour management strategies"
    ],
    "a": 4,
-   "e": "Correct: E. Temper tantrums at 18 to 36 months are part of normal assertion of independence, brief under 5 minutes, improve with age and sometimes include breath-holding. Management is careful evaluation and parent behaviour management strategies.\nA: He has no loss of consciousness or jerking, and the DDx was considered.\nB: Stimulants treat ADHD in older children.\nC: He uses two-word phrases and plays with his cousin.\nD: There is no sign of abuse or family violence.\nRed herring: The uncle's epilepsy and the breath-holding tempt a seizure workup. Brief tantrums with breath-holding and a normal exam fit typical behaviour.\nTakeaway: Typical behaviour gets anticipatory guidance. Atypical behaviour gets further assessment.",
+   "e": "Correct: E. Temper tantrums at 18 to 36 months are part of normal assertion of independence, brief under 5 minutes, improve with age and sometimes include breath-holding. Management is careful evaluation and parent behaviour management strategies.\nA: He has no loss of consciousness or jerking, and the DDx was considered. Right for: episodes with loss of consciousness and jerking.\nB: Stimulants treat ADHD in older children. Right for: a school-age child who meets ADHD criteria.\nC: He uses two-word phrases and plays with his cousin. Right for: a child with delayed speech and poor social interaction.\nD: There is no sign of abuse or family violence. Right for: a child with signs of abuse.\nRed herring: The uncle's epilepsy and the breath-holding tempt a seizure workup. Brief tantrums with breath-holding and a normal exam fit typical behaviour.\nTakeaway: Typical behaviour gets anticipatory guidance. Atypical behaviour gets further assessment.",
    "l": [
     "W4 5.5",
     "W4 C"
@@ -220,7 +220,7 @@
     "Ava has precocious puberty from early breast budding"
    ],
    "a": 3,
-   "e": "Correct: D. Girls start their growth spurt at 10.5 years with peak velocity at 12. Boys start at 12.5 with peak velocity at 14. Ava is in her spurt and Max has not started.\nA: Max is growing normally for a boy before his spurt.\nB: Boys reach peak velocity at 14, not 12.\nC: Testicular enlargement starts between 9 and 14 years.\nE: Breast development at 10 is within the normal onset of 8 to 13 years.\nRed herring: The grandmother's growth hormone concern and the twin comparison tempt a disorder. The father's late growth and normal pubertal timing fit normal sex differences.\nTakeaway: Girls gain fat and hip size. Boys lose fat, gain more muscle and shoulder size.",
+   "e": "Correct: D. Girls start their growth spurt at 10.5 years with peak velocity at 12. Boys start at 12.5 with peak velocity at 14. Ava is in her spurt and Max has not started.\nA: Max is growing normally for a boy before his spurt. Right for: a boy falling off his growth curve.\nB: Boys reach peak velocity at 14, not 12. Right for: no case, 12 is the peak for girls.\nC: Testicular enlargement starts between 9 and 14 years. Right for: no case.\nE: Breast development at 10 is within the normal onset of 8 to 13 years. Right for: a girl with breast development before age 8.\nRed herring: The grandmother's growth hormone concern and the twin comparison tempt a disorder. The father's late growth and normal pubertal timing fit normal sex differences.\nTakeaway: Girls gain fat and hip size. Boys lose fat, gain more muscle and shoulder size.",
    "l": [
     "W4 4.5",
     "W4 4.7"
@@ -255,7 +255,7 @@
     "Latency"
    ],
    "a": 1,
-   "e": "Correct: B. Pathways describe a sequence where one stage of life influences the probability of later exposures. Early adversity set off a path toward more adversity.\nA: Accumulation is multiple exposures combining over time. That is the second student's idea.\nC: The prevention paradox concerns population prevention.\nD: A critical period refers to brain development, such as vision.\nE: Latency is one exposure affecting health decades later despite intervening experiences. That is the first student's idea.\nRed herring: Both students' ideas are valid life course concepts, which tempts latency or accumulation. The question asks about each problem leading to the next, which is pathways.\nTakeaway: Childhood toxic stress alters brain development and causes negative coping skills.",
+   "e": "Correct: B. Pathways describe a sequence where one stage of life influences the probability of later exposures. Early adversity set off a path toward more adversity.\nA: Accumulation is multiple exposures combining over time. That is the second student's idea. Right for: many separate exposures adding up over life.\nC: The prevention paradox concerns population prevention. Right for: a measure that helps the population but each person little.\nD: A critical period refers to brain development, such as vision. Right for: a window where a missed stimulus causes a permanent deficit.\nE: Latency is one exposure affecting health decades later despite intervening experiences. That is the first student's idea. Right for: one early exposure with an effect decades later.\nRed herring: Both students' ideas are valid life course concepts, which tempts latency or accumulation. The question asks about each problem leading to the next, which is pathways.\nTakeaway: Childhood toxic stress alters brain development and causes negative coping skills.",
    "l": [
     "W4 7.3"
    ]
@@ -271,7 +271,7 @@
     "Wait several months until Ruby is older and the picture is clearer"
    ],
    "a": 0,
-   "e": "Correct: A. The informing interview works best when the provider is familiar to the parents, both parents are present, the diagnosis is given in a timely manner and time is available later to review it.\nB: The provider should be familiar to the parents.\nC: Both parents should be present, and a phone call loses the in-person setting.\nD: Both parents should be present.\nE: The diagnosis should be given in a timely manner.\nRed herring: The mother's anxiety and the resident's suggestion tempt a quick phone call. Waiting a short time for both parents meets the principles while staying timely.\nTakeaway: Giving news: introduce self, sit down, warning phrase, get to the point, allow time, be comfortable with silence.",
+   "e": "Correct: A. The informing interview works best when the provider is familiar to the parents, both parents are present, the diagnosis is given in a timely manner and time is available later to review it.\nB: The provider should be familiar to the parents. Right for: no case.\nC: Both parents should be present, and a phone call loses the in-person setting. Right for: no case.\nD: Both parents should be present. Right for: no case.\nE: The diagnosis should be given in a timely manner. Right for: no case.\nRed herring: The mother's anxiety and the resident's suggestion tempt a quick phone call. Waiting a short time for both parents meets the principles while staying timely.\nTakeaway: Giving news: introduce self, sit down, warning phrase, get to the point, allow time, be comfortable with silence.",
    "l": [
     "W4 8.8"
    ]
@@ -287,7 +287,7 @@
     "Working with the city to repair mould in rental buildings"
    ],
    "a": 4,
-   "e": "Correct: E. Midstream interventions reduce exposure to hazards by improving material living conditions at a regional or local level. Mould repair changes the causes.\nA: Inhalers treat the effect of the cause at the individual level, which is downstream.\nB: Reforming national structures that distribute wealth and power is upstream.\nC: Helping individual families access services is downstream, at the service level.\nD: The mould repair project is midstream.\nRed herring: The social worker tempts midstream because it involves social needs, but it works at the family level. The local housing repair is midstream.\nTakeaway: Upstream: causes-of-the-causes. Midstream: the causes. Downstream: effects of the causes.",
+   "e": "Correct: E. Midstream interventions reduce exposure to hazards by improving material living conditions at a regional or local level. Mould repair changes the causes.\nA: Inhalers treat the effect of the cause at the individual level, which is downstream. Right for: a downstream intervention.\nB: Reforming national structures that distribute wealth and power is upstream. Right for: an upstream intervention.\nC: Helping individual families access services is downstream, at the service level. Right for: a downstream intervention.\nD: The mould repair project is midstream. Right for: no case.\nRed herring: The social worker tempts midstream because it involves social needs, but it works at the family level. The local housing repair is midstream.\nTakeaway: Upstream: causes-of-the-causes. Midstream: the causes. Downstream: effects of the causes.",
    "l": [
     "W4 5.5",
     "W4 7.5"
@@ -321,7 +321,7 @@
     "Complement activation"
    ],
    "a": 1,
-   "e": "Correct: B. Neutralization blocks the biological activity of the antigen by binding to its surface.\nA: ADCC is NK cell killing of antibody-coated cells.\nC: Opsonization helps phagocytosis, which is the student's idea.\nD: Complement activation attracts immune cells and aids phagocytosis.\nRed herring: The student's phagocyte idea tempts opsonization.",
+   "e": "Correct: B. Neutralization blocks the biological activity of the antigen by binding to its surface.\nA: ADCC is NK cell killing of antibody-coated cells. Right for: NK cells killing a coated infected cell.\nC: Opsonization helps phagocytosis, which is the student's idea. Right for: antibody coating a bacterium so phagocytes eat it.\nD: Complement activation attracts immune cells and aids phagocytosis. Right for: antibody starting the classical complement cascade.\nRed herring: The student's phagocyte idea tempts opsonization.",
    "l": [
     "W4 11.7"
    ]
@@ -368,7 +368,7 @@
     "No oral vaccines are on the routine Canadian schedule"
    ],
    "a": 1,
-   "e": "Correct: B. The only oral vaccine on a routine schedule in Canada is rotavirus. Oral polio is not routine.\nA: Only rotavirus is routine and oral.\nC: Oral polio is not routine in Canada.\nD: Rotavirus is routine and oral.\nRed herring: The friend's claim tempts including oral polio.",
+   "e": "Correct: B. The only oral vaccine on a routine schedule in Canada is rotavirus. Oral polio is not routine.\nA: Only rotavirus is routine and oral. Right for: no case.\nC: Oral polio is not routine in Canada. Right for: no case.\nD: Rotavirus is routine and oral. Right for: no case.\nRed herring: The friend's claim tempts including oral polio.",
    "l": [
     "W4 11.3",
     "W4 11.4"
@@ -384,7 +384,7 @@
     "NK cell"
    ],
    "a": 3,
-   "e": "Correct: D. NK cells kill with perforin, granzyme and FasL, recognizing evidence of cell stress, as part of innate immunity.\nA: CD8 T cells need a specific antigen on MHC class I.\nB: CD4 T cells produce cytokines.\nC: B cells make antibodies.\nRed herring: Shared perforin and granzyme tempt CD8 T cells.",
+   "e": "Correct: D. NK cells kill with perforin, granzyme and FasL, recognizing evidence of cell stress, as part of innate immunity.\nA: CD8 T cells need a specific antigen on MHC class I. Right for: killing a virus-infected cell that shows viral peptide on MHC I.\nB: CD4 T cells produce cytokines. Right for: helping B cells and macrophages with cytokines.\nC: B cells make antibodies. Right for: making antibody to a specific antigen.\nRed herring: Shared perforin and granzyme tempt CD8 T cells.",
    "l": [
     "W4 11.7"
    ]
@@ -399,7 +399,7 @@
     "Genital"
    ],
    "a": 1,
-   "e": "Correct: B. The latency stage runs from 6 years to puberty, when children interact mostly with same-sex peers.\nA: Anal is 2 to 3 years, with potty training.\nC: Phallic is 3 to 6 years, with attachment to the opposite-sex parent.\nD: Genital is beyond puberty.\nRed herring: His age near 6 tempts phallic.",
+   "e": "Correct: B. The latency stage runs from 6 years to puberty, when children interact mostly with same-sex peers.\nA: Anal is 2 to 3 years, with potty training. Right for: a toddler during toilet training.\nC: Phallic is 3 to 6 years, with attachment to the opposite-sex parent. Right for: a preschooler attached to the opposite-sex parent.\nD: Genital is beyond puberty. Right for: an adolescent after puberty.\nRed herring: His age near 6 tempts phallic.",
    "l": [
     "W4 4.7"
    ]
@@ -431,7 +431,7 @@
     "Add rice cereal to the night bottle to keep him full"
    ],
    "a": 2,
-   "e": "Correct: C. Night waking is managed with sleep hygiene, appropriate limit setting, eliminating the bottle at 12 months, and reassurance.\nA: Medication is not in the management plan.\nB: Bottles and sippy cups are discouraged after 12 months.\nD: Cereal in the bottle keeps the bottle habit.\nRed herring: The neighbour's advice tempts a feeding fix.",
+   "e": "Correct: C. Night waking is managed with sleep hygiene, appropriate limit setting, eliminating the bottle at 12 months, and reassurance.\nA: Medication is not in the management plan. Right for: no case.\nB: Bottles and sippy cups are discouraged after 12 months. Right for: no case.\nD: Cereal in the bottle keeps the bottle habit. Right for: no case.\nRed herring: The neighbour's advice tempts a feeding fix.",
    "l": [
     "W4 5.5"
    ]
@@ -446,7 +446,7 @@
     "Yes, any deficit of 1 grade below expectations qualifies"
    ],
    "a": 0,
-   "e": "Correct: A. A specific learning disability needs a significant academic deficit of 2 grades below expectations. He is 1 grade behind.\nB: Normal math does not make a reading delay qualify.\nC: Learning problems often become evident during the school years.\nD: One grade does not meet the threshold.\nRed herring: His hard work and normal math are distractors.",
+   "e": "Correct: A. A specific learning disability needs a significant academic deficit of 2 grades below expectations. He is 1 grade behind.\nB: Normal math does not make a reading delay qualify. Right for: no case.\nC: Learning problems often become evident during the school years. Right for: no case.\nD: One grade does not meet the threshold. Right for: no case.\nRed herring: His hard work and normal math are distractors.",
    "l": [
     "W4 5.3",
     "W4 8.1"
@@ -462,7 +462,7 @@
     "Parents, pain, periods and pills"
    ],
    "a": 0,
-   "e": "Correct: A. The 7Ps are partners, practices, protection from STIs, past history of STIs, pregnancy, permission and personal identity.\nB: Partners and practices were already asked.\nC: Puberty, pressure and pain are not in the 7Ps.\nD: Parents, pain and periods are not in the 7Ps.\nRed herring: The birth control question tempts pills.",
+   "e": "Correct: A. The 7Ps are partners, practices, protection from STIs, past history of STIs, pregnancy, permission and personal identity.\nB: Partners and practices were already asked. Right for: no case.\nC: Puberty, pressure and pain are not in the 7Ps. Right for: no case.\nD: Parents, pain and periods are not in the 7Ps. Right for: no case.\nRed herring: The birth control question tempts pills.",
    "l": [
     "W4 3.1"
    ]
@@ -477,7 +477,7 @@
     "Strict cold chain storage at every step"
    ],
    "a": 2,
-   "e": "Correct: C. An ideal vaccine gives lifelong protection after a single dose given at birth, and is stable during shipment and storage.\nA: The ideal is a single dose.\nB: The ideal is easy to administer.\nD: The ideal is stable during shipment and storage.\nRed herring: The colleague's comment tempts accepting multiple doses.",
+   "e": "Correct: C. An ideal vaccine gives lifelong protection after a single dose given at birth, and is stable during shipment and storage.\nA: The ideal is a single dose. Right for: no case.\nB: The ideal is easy to administer. Right for: no case.\nD: The ideal is stable during shipment and storage. Right for: no case.\nRed herring: The colleague's comment tempts accepting multiple doses.",
    "l": [
     "W4 11.1"
    ]
@@ -492,7 +492,7 @@
     "A shift from M1 to M2 macrophages"
    ],
    "a": 3,
-   "e": "Correct: D. Resolution involves shifts in cytokines and M1 to M2 macrophages.\nA: The direction is reversed.\nB: Remodelling with loss of function is chronic inflammation.\nC: Neutrophils arrive in acute inflammation.\nRed herring: The student's reversed order tempts M2 to M1.",
+   "e": "Correct: D. Resolution involves shifts in cytokines and M1 to M2 macrophages.\nA: The direction is reversed. Right for: no case, M1 cells drive early inflammation.\nB: Remodelling with loss of function is chronic inflammation. Right for: chronic inflammation.\nC: Neutrophils arrive in acute inflammation. Right for: the first hours of acute inflammation.\nRed herring: The student's reversed order tempts M2 to M1.",
    "l": [
     "W4 11.2"
    ]
