@@ -13,7 +13,7 @@
     "Grapefruit juice induces CYP3A4, so simvastatin clearance rises and causes myopathy"
    ],
    "a": 0,
-   "e": "Correct: A. A constituent of grapefruit destroys CYP3A4 and inhibits the clearance of some statins. Higher statin levels lead to statin-induced myopathy. Enzyme inhibition gives higher drug levels.\nB: Ramipril has not changed in five years, and the notes give no interaction between the two.\nC: He has no rash or hives. His brother's history does not explain a raised drug level.\nD: Myopathy from a raised statin level is predictable, not idiosyncratic. The timing matches the new juice.\nE: Grapefruit inhibits, not induces, CYP3A4. Induction would lower statin levels.\nRed herring: The new workouts offer an innocent cause, and his brother's allergy tempts E. The timing with daily grapefruit settles it.\nTakeaway: Grapefruit effects last up to for 3 days after the last serving.",
+   "e": "Correct: A. A constituent of grapefruit destroys CYP3A4 and inhibits the clearance of some statins. Higher statin levels lead to statin-induced myopathy. Enzyme inhibition gives higher drug levels.\nB: Ramipril has not changed in five years, and the notes give no interaction between the two. Right for: no case.\nC: He has no rash or hives. His brother's history does not explain a raised drug level. Right for: hives or swelling after a drug.\nD: Myopathy from a raised statin level is predictable, not idiosyncratic. The timing matches the new juice. Right for: an unpredictable reaction from a genetic enzyme defect.\nE: Grapefruit inhibits, not induces, CYP3A4. Induction would lower statin levels. Right for: no case.\nRed herring: The new workouts offer an innocent cause, and his brother's allergy tempts E. The timing with daily grapefruit settles it.\nTakeaway: Grapefruit effects last up to for 3 days after the last serving.",
    "l": [
     "W8 O45",
     "W8 O46"
@@ -30,7 +30,7 @@
     "Predictable non-immunologic ADR from a drug-drug interaction"
    ],
    "a": 4,
-   "e": "Correct: E. Ciprofloxacin is a potent CYP1A2 inhibitor. Inhibiting metabolism decreases clearance of other drugs and makes them more potent and potentially more toxic. DDIs are predictable non-immunologic ADRs, as with seizure from theophylline while taking erythromycin.\nA: Idiosyncratic ADRs, like hemolysis in G6PD deficiency after primaquine, are unpredictable. Her raised level has a clear cause.\nB: Pseudoallergic reactions are anaphylactoid, as after radiocontrast media.\nC: Intolerance is a reaction to a single small dose, like tinnitus after aspirin. Her level is above range.\nD: She has no allergic features, and the toxicity follows a raised level.\nRed herring: Her sister's epilepsy and poor sleep tempt a primary seizure. The high theophylline level after starting ciprofloxacin decides it.\nTakeaway: Alteration in drug elimination is the most common cause of adverse drug interaction.",
+   "e": "Correct: E. Ciprofloxacin is a potent CYP1A2 inhibitor. Inhibiting metabolism decreases clearance of other drugs and makes them more potent and potentially more toxic. DDIs are predictable non-immunologic ADRs, as with seizure from theophylline while taking erythromycin.\nA: Idiosyncratic ADRs, like hemolysis in G6PD deficiency after primaquine, are unpredictable. Her raised level has a clear cause. Right for: hemolysis in G6PD deficiency after primaquine.\nB: Pseudoallergic reactions are anaphylactoid, as after radiocontrast media. Right for: flushing and hives right after IV contrast.\nC: Intolerance is a reaction to a single small dose, like tinnitus after aspirin. Her level is above range. Right for: tinnitus after one small dose of aspirin.\nD: She has no allergic features, and the toxicity follows a raised level. Right for: hives or anaphylaxis after the drug.\nRed herring: Her sister's epilepsy and poor sleep tempt a primary seizure. The high theophylline level after starting ciprofloxacin decides it.\nTakeaway: Alteration in drug elimination is the most common cause of adverse drug interaction.",
    "l": [
     "W8 O43",
     "W8 O45"
@@ -47,7 +47,7 @@
     "A drug-food interaction from the daily banana he has eaten for decades"
    ],
    "a": 1,
-   "e": "Correct: B. K+-sparing diuretics combined with ACE inhibitors carry a risk of hyperkalemia. PD interactions involve drugs with complementary or antagonistic effects.\nA: The notes give viral infection, not heart failure, as the drug-disease interaction that inhibits metabolism.\nC: Nothing points to altered drug disposition. The two drugs add their effects on potassium.\nD: Hyperkalemia here is predictable from the drug pair, not idiosyncratic.\nE: His banana habit is decades old and stable. The change was the new diuretic.\nRed herring: The salt substitute and the daily banana tempt a dietary cause. The timing with spironolactone points to the drug pair.\nTakeaway: PK interactions change drug disposition. PD interactions combine drug effects.",
+   "e": "Correct: B. K+-sparing diuretics combined with ACE inhibitors carry a risk of hyperkalemia. PD interactions involve drugs with complementary or antagonistic effects.\nA: The notes give viral infection, not heart failure, as the drug-disease interaction that inhibits metabolism. Right for: a viral infection slowing drug metabolism.\nC: Nothing points to altered drug disposition. The two drugs add their effects on potassium. Right for: one drug raising the level of another.\nD: Hyperkalemia here is predictable from the drug pair, not idiosyncratic. Right for: an unpredictable reaction from a genetic variant.\nE: His banana habit is decades old and stable. The change was the new diuretic. Right for: no case.\nRed herring: The salt substitute and the daily banana tempt a dietary cause. The timing with spironolactone points to the drug pair.\nTakeaway: PK interactions change drug disposition. PD interactions combine drug effects.",
    "l": [
     "W8 O46",
     "W8 O45"
@@ -64,7 +64,7 @@
     "Unpredictable pseudoallergic reaction"
    ],
    "a": 4,
-   "e": "Correct: E. An anaphylactoid reaction after radiocontrast media is the notes' example of an unpredictable pseudoallergic ADR. The right drug, dose and route were used, so it is an ADR, not an error.\nA: An error requires a mistake. The technologist confirmed correct agent, dose and route.\nB: Idiosyncratic means hemolysis in G6PD deficiency after primaquine.\nC: A predictable side effect is an expected drug effect, like dry mouth from antihistamines.\nD: Intolerance means a reaction to a single small dose, like tinnitus after aspirin.\nRed herring: The shellfish dinner and her mother's penicillin allergy tempt a food or inherited allergy. The reaction came minutes after contrast.\nTakeaway: An ADR happens even with the right drug, right dose and right route.",
+   "e": "Correct: E. An anaphylactoid reaction after radiocontrast media is the notes' example of an unpredictable pseudoallergic ADR. The right drug, dose and route were used, so it is an ADR, not an error.\nA: An error requires a mistake. The technologist confirmed correct agent, dose and route. Right for: a wrong drug, dose or route that caused harm.\nB: Idiosyncratic means hemolysis in G6PD deficiency after primaquine. Right for: hemolysis in G6PD deficiency.\nC: A predictable side effect is an expected drug effect, like dry mouth from antihistamines. Right for: dry mouth from an antihistamine.\nD: Intolerance means a reaction to a single small dose, like tinnitus after aspirin. Right for: tinnitus after a small aspirin dose.\nRed herring: The shellfish dinner and her mother's penicillin allergy tempt a food or inherited allergy. The reaction came minutes after contrast.\nTakeaway: An ADR happens even with the right drug, right dose and right route.",
    "l": [
     "W8 O43",
     "W8 O41"
@@ -81,7 +81,7 @@
     "Adverse drug reaction"
    ],
    "a": 1,
-   "e": "Correct: B. A near miss is when something bad almost happened. The pharmacist caught the error before the drug reached the patient.\nA: Idiosyncratic reactions are unpredictable reactions, like hemolysis in G6PD deficiency.\nC: A preventable adverse event needs harm that happened and was avoidable. No wrong dose reached him.\nD: A side effect is an expected drug effect at normal doses.\nE: An ADR needs a noxious effect at normal doses with the right drug, dose and route.\nRed herring: The bruise tempts calling it harm, but it came from the blood draw. The wrong dose never reached him.\nTakeaway: An error is something bad that happens because someone or something made a mistake.",
+   "e": "Correct: B. A near miss is when something bad almost happened. The pharmacist caught the error before the drug reached the patient.\nA: Idiosyncratic reactions are unpredictable reactions, like hemolysis in G6PD deficiency. Right for: hemolysis in G6PD deficiency.\nC: A preventable adverse event needs harm that happened and was avoidable. No wrong dose reached him. Right for: the wrong dose given and causing a bleed.\nD: A side effect is an expected drug effect at normal doses. Right for: a known effect at a normal dose.\nE: An ADR needs a noxious effect at normal doses with the right drug, dose and route. Right for: harm from a correct dose.\nRed herring: The bruise tempts calling it harm, but it came from the blood draw. The wrong dose never reached him.\nTakeaway: An error is something bad that happens because someone or something made a mistake.",
    "l": [
     "W8 O41"
    ]
@@ -97,7 +97,7 @@
     "A smaller volume of distribution with age, shortening the half-life"
    ],
    "a": 1,
-   "e": "Correct: B. Diazepam's half-life increases with age from lower clearance and a larger volume of distribution. Older adults also have increased sensitivity to benzodiazepine sedation and psychomotor impairment.\nA: Sensitivity to benzodiazepines increases with age.\nC: The notes give no interaction between amlodipine and diazepam.\nD: Liver function and metabolism decrease with age.\nE: A larger volume of distribution lengthens the half-life. Diazepam's volume rises with age.\nRed herring: The new pharmacy and her neighbour who tolerates the drug distract from age-related PK and PD change.\nTakeaway: Doses should be reduced in the elderly.",
+   "e": "Correct: B. Diazepam's half-life increases with age from lower clearance and a larger volume of distribution. Older adults also have increased sensitivity to benzodiazepine sedation and psychomotor impairment.\nA: Sensitivity to benzodiazepines increases with age. Right for: no case.\nC: The notes give no interaction between amlodipine and diazepam. Right for: no case.\nD: Liver function and metabolism decrease with age. Right for: no case.\nE: A larger volume of distribution lengthens the half-life. Diazepam's volume rises with age. Right for: no case.\nRed herring: The new pharmacy and her neighbour who tolerates the drug distract from age-related PK and PD change.\nTakeaway: Doses should be reduced in the elderly.",
    "l": [
     "W8 O37",
     "W8 O38"
@@ -132,7 +132,7 @@
     "Low glucuronidation at birth, so chloramphenicol builds up"
    ],
    "a": 4,
-   "e": "Correct: E. Phase II glucuronidation is reduced at birth, and chloramphenicol is a UGT2B7 substrate. It builds up and causes grey baby syndrome.\nA: He has had no penicillin, and the picture fits a known chloramphenicol toxicity.\nB: Chloramphenicol was given systemically, not on the skin.\nC: CYP450 activity is low at birth, not high.\nD: Gentamicin has decreased nephrotoxicity in children, and his urine output is adequate.\nRed herring: The father's allergy and the gentamicin distract. The grey colour after chloramphenicol is the clue.\nTakeaway: Phase I CYP activity is low at birth and exceeds adult values at 3-6 years.",
+   "e": "Correct: E. Phase II glucuronidation is reduced at birth, and chloramphenicol is a UGT2B7 substrate. It builds up and causes grey baby syndrome.\nA: He has had no penicillin, and the picture fits a known chloramphenicol toxicity. Right for: no case.\nB: Chloramphenicol was given systemically, not on the skin. Right for: toxicity from a cream on newborn skin.\nC: CYP450 activity is low at birth, not high. Right for: no case.\nD: Gentamicin has decreased nephrotoxicity in children, and his urine output is adequate. Right for: no case.\nRed herring: The father's allergy and the gentamicin distract. The grey colour after chloramphenicol is the clue.\nTakeaway: Phase I CYP activity is low at birth and exceeds adult values at 3-6 years.",
    "l": [
     "W8 O37",
     "W8 O38"
@@ -149,7 +149,7 @@
     "Lower stomach acid production in infants increased cream absorption"
    ],
    "a": 3,
-   "e": "Correct: D. Infants have increased percutaneous absorption of corticosteroids. Their body surface area to weight is larger, so systemic exposure in mg/kg rises.\nA: CYP activity is low at birth, not high.\nB: The notes give no interaction between steroids and cereal.\nC: GFR is low in infancy and reaches adult values at 6-12 months.\nE: Stomach acid affects oral drugs, not a cream on the skin.\nRed herring: The new cereal and his sister's safe use distract. Infant skin and body surface area explain the difference.\nTakeaway: Children lack age-appropriate formulations, which complicates dosing.",
+   "e": "Correct: D. Infants have increased percutaneous absorption of corticosteroids. Their body surface area to weight is larger, so systemic exposure in mg/kg rises.\nA: CYP activity is low at birth, not high. Right for: no case.\nB: The notes give no interaction between steroids and cereal. Right for: no case.\nC: GFR is low in infancy and reaches adult values at 6-12 months. Right for: no case.\nE: Stomach acid affects oral drugs, not a cream on the skin. Right for: an oral drug whose absorption depends on acid.\nRed herring: The new cereal and his sister's safe use distract. Infant skin and body surface area explain the difference.\nTakeaway: Children lack age-appropriate formulations, which complicates dosing.",
    "l": [
     "W8 O37",
     "W8 O39"
@@ -184,7 +184,7 @@
     "Start Drug W at the ED50, and titrate Drug Y with monitoring"
    ],
    "a": 1,
-   "e": "Correct: B. Use the ED50 as a starting dose when there is a wide therapeutic window. Titrate the dose when there is a narrow therapeutic window.\nA: A narrow window drug needs titration and monitoring, not a fixed start.\nC: A wide window drug starts at the ED50 without slow titration.\nD: A narrow window calls for care in dosing, not avoidance.\nE: This reverses the rule.\nRed herring: The second resident's cautious plan sounds safe but adds needless testing for Drug Y. The window sets the approach.\nTakeaway: Dosing intervals should be convenient to promote patient compliance.",
+   "e": "Correct: B. Use the ED50 as a starting dose when there is a wide therapeutic window. Titrate the dose when there is a narrow therapeutic window.\nA: A narrow window drug needs titration and monitoring, not a fixed start. Right for: no case.\nC: A wide window drug starts at the ED50 without slow titration. Right for: no case.\nD: A narrow window calls for care in dosing, not avoidance. Right for: no case.\nE: This reverses the rule. Right for: no case.\nRed herring: The second resident's cautious plan sounds safe but adds needless testing for Drug Y. The window sets the approach.\nTakeaway: Dosing intervals should be convenient to promote patient compliance.",
    "l": [
     "W8 O30",
     "W8 O31"
@@ -201,7 +201,7 @@
     "Inverse agonist"
    ],
    "a": 3,
-   "e": "Correct: D. Non-competitive antagonists decrease the efficacy (Emax) of agonists but do not change the potency (EC50).\nA: Competitive antagonists decrease potency but do not change efficacy. Emax would be restored with more agonist.\nB: A partial agonist has intrinsic activity. Drug X alone produces no response.\nC: A positive allosteric modulator enhances agonist binding and would not lower Emax.\nE: An inverse agonist decreases the number of activated receptors on its own.\nRed herring: The first student's 'blocks the receptor' tempts B. The unchanged EC50 with a lower Emax marks non-competitive.\nTakeaway: Lower EC50 means a more potent drug.",
+   "e": "Correct: D. Non-competitive antagonists decrease the efficacy (Emax) of agonists but do not change the potency (EC50).\nA: Competitive antagonists decrease potency but do not change efficacy. Emax would be restored with more agonist. Right for: a curve shifted right with the same Emax.\nB: A partial agonist has intrinsic activity. Drug X alone produces no response. Right for: a drug that gives a submaximal response alone.\nC: A positive allosteric modulator enhances agonist binding and would not lower Emax. Right for: a curve shifted left.\nE: An inverse agonist decreases the number of activated receptors on its own. Right for: a drug that lowers baseline activity.\nRed herring: The first student's 'blocks the receptor' tempts B. The unchanged EC50 with a lower Emax marks non-competitive.\nTakeaway: Lower EC50 means a more potent drug.",
    "l": [
     "W8 O4",
     "W8 O6"
@@ -218,7 +218,7 @@
     "Drug P acts as an antagonist when the full agonist is present"
    ],
    "a": 4,
-   "e": "Correct: E. In the presence of a full agonist, a partial agonist acts as an antagonist. It produces less than the full effect and displaces the full agonist.\nA: Non-competitive antagonists change efficacy, not potency, and Drug P is an agonist.\nB: An inverse agonist decreases the number of activated receptors.\nC: A partial agonist produces less than the full effect.\nD: Nothing in the case points to enzyme induction. The effect came within a day at the receptor.\nRed herring: Shovelling snow and a bad batch offer innocent causes. The timing with Drug P points to the receptor effect.\nTakeaway: In the absence of a full agonist, a partial agonist acts as an agonist.",
+   "e": "Correct: E. In the presence of a full agonist, a partial agonist acts as an antagonist. It produces less than the full effect and displaces the full agonist.\nA: Non-competitive antagonists change efficacy, not potency, and Drug P is an agonist. Right for: a drug that lowers Emax.\nB: An inverse agonist decreases the number of activated receptors. Right for: a drug that lowers baseline receptor activity.\nC: A partial agonist produces less than the full effect. Right for: a second full agonist.\nD: Nothing in the case points to enzyme induction. The effect came within a day at the receptor. Right for: a drug that lowers another's levels over weeks.\nRed herring: Shovelling snow and a bad batch offer innocent causes. The timing with Drug P points to the receptor effect.\nTakeaway: In the absence of a full agonist, a partial agonist acts as an agonist.",
    "l": [
     "W8 O4",
     "W8 O33"
@@ -235,7 +235,7 @@
     "Oral"
    ],
    "a": 0,
-   "e": "Correct: A. The rectal route is useful when patients are unconscious or vomiting. A good fraction of the drug bypasses the portal circulation and liver.\nB: Pulmonary is best for local actions and decreasing systemic exposure.\nC: IM is painful, invasive and requires a specialized care skillset.\nD: IV needs a health professional to give it, carries infection risk, and she had a past line infection.\nE: She is vomiting and cannot swallow.\nRed herring: The cousin's hospital IV tempts B. A daughter without training at home and frequent vomiting point to rectal.\nTakeaway: Route matters for children, unconscious or vomiting patients, mobility issues and when compliance is life-threatening.",
+   "e": "Correct: A. The rectal route is useful when patients are unconscious or vomiting. A good fraction of the drug bypasses the portal circulation and liver.\nB: Pulmonary is best for local actions and decreasing systemic exposure. Right for: an inhaled drug for asthma.\nC: IM is painful, invasive and requires a specialized care skillset. Right for: a vaccine.\nD: IV needs a health professional to give it, carries infection risk, and she had a past line infection. Right for: a hospital patient who needs rapid full dosing.\nE: She is vomiting and cannot swallow. Right for: a patient who can swallow.\nRed herring: The cousin's hospital IV tempts B. A daughter without training at home and frequent vomiting point to rectal.\nTakeaway: Route matters for children, unconscious or vomiting patients, mobility issues and when compliance is life-threatening.",
    "l": [
     "W8 O9"
    ]
@@ -251,7 +251,7 @@
     "Step 6, monitor or stop treatment"
    ],
    "a": 0,
-   "e": "Correct: A. Step 3b covers other medications, medication history, PMHx, kidney and liver disease, cost, access and whether the patient agrees with the plan.\nB: Step 5 comes after starting treatment and covers initiation, side effects and warnings.\nC: Step 2 was the goal of reducing stroke risk.\nD: Step 3a was choosing the ACE inhibitor from the guideline.\nE: Step 6 is follow-up and stopping treatment.\nRed herring: His wish to start tonight tempts step 4 or 5. The checks on kidneys, other drugs and cost are step 3b.\nTakeaway: Step 1 is defining the patient's problem.",
+   "e": "Correct: A. Step 3b covers other medications, medication history, PMHx, kidney and liver disease, cost, access and whether the patient agrees with the plan.\nB: Step 5 comes after starting treatment and covers initiation, side effects and warnings. Right for: telling him how to take the drug.\nC: Step 2 was the goal of reducing stroke risk. Right for: setting the goal.\nD: Step 3a was choosing the ACE inhibitor from the guideline. Right for: choosing the standard drug.\nE: Step 6 is follow-up and stopping treatment. Right for: the follow-up visit.\nRed herring: His wish to start tonight tempts step 4 or 5. The checks on kidneys, other drugs and cost are step 3b.\nTakeaway: Step 1 is defining the patient's problem.",
    "l": [
     "W8 O10",
     "W8 O14"
@@ -268,7 +268,7 @@
     "Higher renal blood flow in women, clearing zolpidem too quickly"
    ],
    "a": 2,
-   "e": "Correct: C. Women have an increased risk of excessive daytime sedation and impaired driving with zolpidem, from lower rates of drug metabolism.\nA: The notes give no caffeine interaction with zolpidem.\nB: Nothing in the case points to CYP2D6 variation.\nD: Higher CYP3A4 activity in women does not explain zolpidem sedation in the notes.\nE: Men, not women, have higher renal blood flow and GFR.\nRed herring: Job stress and her wish for a stronger brand distract. Her sex and the same dose as her husband explain it.\nTakeaway: Women have increased sensitivity to opioid analgesic effects.",
+   "e": "Correct: C. Women have an increased risk of excessive daytime sedation and impaired driving with zolpidem, from lower rates of drug metabolism.\nA: The notes give no caffeine interaction with zolpidem. Right for: no case.\nB: Nothing in the case points to CYP2D6 variation. Right for: a drug that fails or overshoots in a CYP2D6 ultrarapid metabolizer.\nD: Higher CYP3A4 activity in women does not explain zolpidem sedation in the notes. Right for: no case.\nE: Men, not women, have higher renal blood flow and GFR. Right for: no case.\nRed herring: Job stress and her wish for a stronger brand distract. Her sex and the same dose as her husband explain it.\nTakeaway: Women have increased sensitivity to opioid analgesic effects.",
    "l": [
     "W8 O39",
     "W8 O35"
@@ -285,7 +285,7 @@
     "Race has no effect on statin levels, so use his friend's dose"
    ],
    "a": 1,
-   "e": "Correct: B. Asians have 2x higher rosuvastatin plasma concentrations than Caucasians with the same dose, with a risk of rhabdomyolysis.\nA: The notes give the reverse: higher levels, not a higher dose need.\nC: The grapefruit interaction applies to some statins through CYP3A4. Monthly juice does not rule out a statin.\nD: His cramps came after a hike, before any statin.\nE: Race is considered in prescribing for rosuvastatin.\nRed herring: His friend's dose, the monthly grapefruit and the hike cramps distract. Race sets the starting dose.\nTakeaway: Tacrolimus needs 2x the dose in African Americans from CYP3A5 variation.",
+   "e": "Correct: B. Asians have 2x higher rosuvastatin plasma concentrations than Caucasians with the same dose, with a risk of rhabdomyolysis.\nA: The notes give the reverse: higher levels, not a higher dose need. Right for: no case.\nC: The grapefruit interaction applies to some statins through CYP3A4. Monthly juice does not rule out a statin. Right for: daily grapefruit juice with simvastatin.\nD: His cramps came after a hike, before any statin. Right for: muscle pain that starts on a statin.\nE: Race is considered in prescribing for rosuvastatin. Right for: no case.\nRed herring: His friend's dose, the monthly grapefruit and the hike cramps distract. Race sets the starting dose.\nTakeaway: Tacrolimus needs 2x the dose in African Americans from CYP3A5 variation.",
    "l": [
     "W8 O36",
     "W8 O35"
@@ -302,7 +302,7 @@
     "Normal aging, so no change to her medication list is needed"
    ],
    "a": 0,
-   "e": "Correct: A. Amlodipine caused swelling, treated with furosemide, which caused frequency, treated with a bladder pill. This is a prescribing cascade. Her 11 drugs meet the definition of polypharmacy, and review should eliminate unnecessary medications.\nB: She already uses a dosette. The problem is the drugs, not adherence.\nC: Nothing points to a food interaction.\nD: Adding drugs to treat drug effects worsens the cascade.\nE: Her symptoms follow each new drug, not aging.\nRed herring: Her son's push for more pills tempts B. Each new symptom followed a new drug.\nTakeaway: Review medications at least annually and ask: are you treating effects of another drug?",
+   "e": "Correct: A. Amlodipine caused swelling, treated with furosemide, which caused frequency, treated with a bladder pill. This is a prescribing cascade. Her 11 drugs meet the definition of polypharmacy, and review should eliminate unnecessary medications.\nB: She already uses a dosette. The problem is the drugs, not adherence. Right for: a patient who misses doses.\nC: Nothing points to a food interaction. Right for: a new food that changes a drug level.\nD: Adding drugs to treat drug effects worsens the cascade. Right for: no case.\nE: Her symptoms follow each new drug, not aging. Right for: no case.\nRed herring: Her son's push for more pills tempts B. Each new symptom followed a new drug.\nTakeaway: Review medications at least annually and ask: are you treating effects of another drug?",
    "l": [
     "W8 O40",
     "W8 O50"
@@ -318,7 +318,7 @@
     "Patented Medicine Prices Review Board"
    ],
    "a": 3,
-   "e": "Correct: D. The Patented Medicine Prices Review Board, a federal body, sets price ceilings for patented drugs.\nA: The Health Products and Food Branch of Health Canada approves drugs for sale.\nB: The pCPA negotiates the drug price with the company.\nC: CADTH evaluates value for money.\nRed herring: Approval by Health Canada tempts D, but approval is about quality, safety and efficacy, not price.",
+   "e": "Correct: D. The Patented Medicine Prices Review Board, a federal body, sets price ceilings for patented drugs.\nA: The Health Products and Food Branch of Health Canada approves drugs for sale. Right for: drug approval.\nB: The pCPA negotiates the drug price with the company. Right for: price negotiation for public plans.\nC: CADTH evaluates value for money. Right for: judging cost-effectiveness.\nRed herring: Approval by Health Canada tempts D, but approval is about quality, safety and efficacy, not price.",
    "l": [
     "W8 O21"
    ]
@@ -333,7 +333,7 @@
     "Phase III"
    ],
    "a": 1,
-   "e": "Correct: B. Phase IV is post-market surveillance, after the drug is sold.\nA: Phase II is the first study in patients.\nC: Phase I is typically 20 male volunteers aged 21-30.\nD: Phase III is the head-to-head comparison with standard of care, before sale.\nRed herring: The mention of head-to-head trials tempts Phase III.\nTakeaway: Report new drugs or unusual adverse events to Health Canada.",
+   "e": "Correct: B. Phase IV is post-market surveillance, after the drug is sold.\nA: Phase II is the first study in patients. Right for: first testing in patients with the disease.\nC: Phase I is typically 20 male volunteers aged 21-30. Right for: first-in-human safety testing.\nD: Phase III is the head-to-head comparison with standard of care, before sale. Right for: large trials against standard care.\nRed herring: The mention of head-to-head trials tempts Phase III.\nTakeaway: Report new drugs or unusual adverse events to Health Canada.",
    "l": [
     "W8 O47",
     "W8 O48"
@@ -349,7 +349,7 @@
     "One drop in the left eye twice a day"
    ],
    "a": 3,
-   "e": "Correct: D. q.t.t. means drop, O.S. means in the left eye, and b.i.d. means twice a day. The mismatch with her right eye needs a call to the prescriber.\nA: The right eye is O.D.\nB: Every other day is q.o.d.\nC: Both eyes is O.U., and once a day is q.d.\nRed herring: The patient's report about her right eye tempts B.",
+   "e": "Correct: D. q.t.t. means drop, O.S. means in the left eye, and b.i.d. means twice a day. The mismatch with her right eye needs a call to the prescriber.\nA: The right eye is O.D. Right for: an order that reads O.D.\nB: Every other day is q.o.d. Right for: an order that reads q.o.d.\nC: Both eyes is O.U., and once a day is q.d. Right for: an order that reads O.U. q.d.\nRed herring: The patient's report about her right eye tempts B.",
    "l": [
     "W8 O28"
    ]
@@ -364,7 +364,7 @@
     "Enzyme-linked receptor"
    ],
    "a": 2,
-   "e": "Correct: C. Transport proteins are a class of target, with the SGLT2 transporter and Na+/K+ ATPase as examples.\nA: Ligand-gated ion channels include cholinergic nicotinic receptors.\nB: Endogenous molecules include HCl, RANKL and nucleic acids.\nD: Enzyme-linked receptors include insulin and tyrosine kinase receptors.\nRed herring: The classmate's claim and the insulin link tempt B.",
+   "e": "Correct: C. Transport proteins are a class of target, with the SGLT2 transporter and Na+/K+ ATPase as examples.\nA: Ligand-gated ion channels include cholinergic nicotinic receptors. Right for: the nicotinic receptor.\nB: Endogenous molecules include HCl, RANKL and nucleic acids. Right for: a drug that binds RANKL.\nD: Enzyme-linked receptors include insulin and tyrosine kinase receptors. Right for: the insulin receptor.\nRed herring: The classmate's claim and the insulin link tempt B.",
    "l": [
     "W8 O1",
     "W8 O3"
@@ -380,7 +380,7 @@
     "Intracellular receptor that alters gene expression"
    ],
    "a": 3,
-   "e": "Correct: D. Intracellular receptors give a slow response through protein phosphorylation and altered gene expression. Thyroid hormones target them.\nA: Enzyme-linked receptors include insulin and tyrosine kinase receptors.\nB: Ligand-gated ion channels give a fast response.\nC: GPCRs include alpha and beta adrenoceptors targeted by antidepressants and antihistamines.\nRed herring: The student's nicotinic example tempts B.",
+   "e": "Correct: D. Intracellular receptors give a slow response through protein phosphorylation and altered gene expression. Thyroid hormones target them.\nA: Enzyme-linked receptors include insulin and tyrosine kinase receptors. Right for: insulin.\nB: Ligand-gated ion channels give a fast response. Right for: the nicotinic receptor.\nC: GPCRs include alpha and beta adrenoceptors targeted by antidepressants and antihistamines. Right for: a beta-blocker.\nRed herring: The student's nicotinic example tempts B.",
    "l": [
     "W8 O3"
    ]
@@ -395,7 +395,7 @@
     "A large volume of distribution"
    ],
    "a": 0,
-   "e": "Correct: A. Bioavailability is the proportion of parent drug reaching the circulation unaltered. Oral drugs face the first-pass metabolism effect. IV drugs have complete bioavailability.\nB: Enterohepatic recycling reabsorbs drug from bile and prolongs its stay.\nC: He takes the drug as prescribed.\nD: Volume of distribution affects half-life, not the fraction absorbed.\nRed herring: Good gut absorption rules out an absorption problem.",
+   "e": "Correct: A. Bioavailability is the proportion of parent drug reaching the circulation unaltered. Oral drugs face the first-pass metabolism effect. IV drugs have complete bioavailability.\nB: Enterohepatic recycling reabsorbs drug from bile and prolongs its stay. Right for: a drug whose effect lasts longer than expected.\nC: He takes the drug as prescribed. Right for: a patient who misses doses.\nD: Volume of distribution affects half-life, not the fraction absorbed. Right for: a drug with a long half-life from tissue storage.\nRed herring: Good gut absorption rules out an absorption problem.",
    "l": [
     "W8 O7",
     "W8 O9"
@@ -411,7 +411,7 @@
     "Phase II conjugation"
    ],
    "a": 0,
-   "e": "Correct: A. Drug excreted in bile is deconjugated and reabsorbed through the hepatic portal vein. This is enterohepatic recycling.\nB: First-pass metabolism reduces oral drug before it reaches the circulation.\nC: Active tubular secretion is a step of renal excretion.\nD: Phase II conjugation adds hydrophilic groups. The process here reverses it.\nRed herring: The word conjugated tempts D.",
+   "e": "Correct: A. Drug excreted in bile is deconjugated and reabsorbed through the hepatic portal vein. This is enterohepatic recycling.\nB: First-pass metabolism reduces oral drug before it reaches the circulation. Right for: low oral bioavailability.\nC: Active tubular secretion is a step of renal excretion. Right for: a drug pumped into urine by the tubule.\nD: Phase II conjugation adds hydrophilic groups. The process here reverses it. Right for: glucuronidation in the liver.\nRed herring: The word conjugated tempts D.",
    "l": [
     "W8 O7",
     "W8 O8"
@@ -427,7 +427,7 @@
     "Effectiveness"
    ],
    "a": 2,
-   "e": "Correct: C. Price means clarifying medical insurance coverage and choosing affordable medications, such as generics over brand names.\nA: Simplicity is making the regimen simple, such as q.d. versus b.i.d.\nB: Tolerability is the patient's tolerance and quality of life.\nD: Effectiveness asks whether evidence shows the drug helps her live longer.\nRed herring: Once-daily dosing tempts B, but the problem she raised was cost.",
+   "e": "Correct: C. Price means clarifying medical insurance coverage and choosing affordable medications, such as generics over brand names.\nA: Simplicity is making the regimen simple, such as q.d. versus b.i.d. Right for: switching to once-daily dosing.\nB: Tolerability is the patient's tolerance and quality of life. Right for: switching for side effects.\nD: Effectiveness asks whether evidence shows the drug helps her live longer. Right for: choosing a drug with outcome evidence.\nRed herring: Once-daily dosing tempts B, but the problem she raised was cost.",
    "l": [
     "W8 O58",
     "W8 O15"
@@ -443,7 +443,7 @@
     "Increased orthostatic hypotension"
    ],
    "a": 3,
-   "e": "Correct: D. Older adults have increased orthostatic hypotension with alpha1 blockers.\nA: Sensitivity to benzodiazepine sedation increases with age.\nB: Increased cardiac sensitivity is the change with digoxin.\nC: Decreased heart rate response is the aging change with beta-blockers.\nRed herring: The son's good experience at 50 tempts ignoring age.",
+   "e": "Correct: D. Older adults have increased orthostatic hypotension with alpha1 blockers.\nA: Sensitivity to benzodiazepine sedation increases with age. Right for: no case.\nB: Increased cardiac sensitivity is the change with digoxin. Right for: digoxin.\nC: Decreased heart rate response is the aging change with beta-blockers. Right for: beta-blockers.\nRed herring: The son's good experience at 50 tempts ignoring age.",
    "l": [
     "W8 O37"
    ]
@@ -458,7 +458,7 @@
     "Healthy adults on one drug"
    ],
    "a": 2,
-   "e": "Correct: C. Target populations for deprescribing are changes to clinical practice guidelines, new comorbidities, polypharmacy and palliative care.\nA: Vaccines are not in the target list.\nB: A new antibiotic course is not a deprescribing target.\nD: Healthy adults on one drug lack polypharmacy.\nRed herring: The nurse's ease argument tempts B.",
+   "e": "Correct: C. Target populations for deprescribing are changes to clinical practice guidelines, new comorbidities, polypharmacy and palliative care.\nA: Vaccines are not in the target list. Right for: no case.\nB: A new antibiotic course is not a deprescribing target. Right for: no case.\nD: Healthy adults on one drug lack polypharmacy. Right for: no case.\nRed herring: The nurse's ease argument tempts B.",
    "l": [
     "W8 O52"
    ]
@@ -473,7 +473,7 @@
     "50% public, 25% private plans, 25% individuals"
    ],
    "a": 3,
-   "e": "Correct: D. 50% of drug costs are paid by public expenditure, 25% by private drug plans and 25% by individuals.\nA: This swaps the public and private shares.\nB: Drugs are paid by patients, private plans and governments.\nC: 85% is the share of drug spending on prescription drugs, not the public share.\nRed herring: Universal coverage for doctor visits tempts the student's view.",
+   "e": "Correct: D. 50% of drug costs are paid by public expenditure, 25% by private drug plans and 25% by individuals.\nA: This swaps the public and private shares. Right for: no case.\nB: Drugs are paid by patients, private plans and governments. Right for: no case.\nC: 85% is the share of drug spending on prescription drugs, not the public share. Right for: no case.\nRed herring: Universal coverage for doctor visits tempts the student's view.",
    "l": [
     "W8 O18",
     "W8 O16"

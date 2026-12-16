@@ -13,7 +13,7 @@
     "Cannot classify without an oral glucose test"
    ],
    "a": 2,
-   "e": "Correct: C. FPG of 6.1 to 6.9 mmol/L and A1C of 6.0 to 6.4% fall in the prediabetes range. Both his values sit there.\nA: Normal is FPG under 5.6 mmol/L and A1C under 5.5%.\nB: Diabetes is FPG 7.0 mmol/L or more or A1C 6.5% or more.\nD: At risk is FPG 5.6 to 6.0 mmol/L and A1C 5.5 to 5.9%.\nE: FPG and A1C are the screening tests in the notes, and both classify him.\nRed herring: His uncle on insulin tempts a diabetes label, and his friend's yearly panel tempts more testing. His values fall below the diabetes cutoffs.\nTakeaway: Screen adults 40 or older every 3 years, or every 6 to 12 months with risk factors.",
+   "e": "Correct: C. FPG of 6.1 to 6.9 mmol/L and A1C of 6.0 to 6.4% fall in the prediabetes range. Both his values sit there.\nA: Normal is FPG under 5.6 mmol/L and A1C under 5.5%. Right for: FPG under 5.6 and A1C under 5.5%.\nB: Diabetes is FPG 7.0 mmol/L or more or A1C 6.5% or more. Right for: FPG 7.0 or more or A1C 6.5% or more.\nD: At risk is FPG 5.6 to 6.0 mmol/L and A1C 5.5 to 5.9%. Right for: FPG 5.6 to 6.0 and A1C 5.5 to 5.9%.\nE: FPG and A1C are the screening tests in the notes, and both classify him. Right for: no case.\nRed herring: His uncle on insulin tempts a diabetes label, and his friend's yearly panel tempts more testing. His values fall below the diabetes cutoffs.\nTakeaway: Screen adults 40 or older every 3 years, or every 6 to 12 months with risk factors.",
    "l": [
     "W5 6.5",
     "W5 8.1"
@@ -30,7 +30,7 @@
     "Repeat the lipid panel fasting before deciding"
    ],
    "a": 2,
-   "e": "Correct: C. A Framingham risk of 10 to 19% is medium risk. The plan is lifestyle interventions and a moderate-potency statin.\nA: The notes base treatment on risk category, not an LDL cutoff.\nB: Lifestyle alone with a 5-year retest is for low risk under 10%.\nD: A high-potency statin and aspirin are for high risk of 20% or more.\nE: The lipid panel is non-fasting in the notes.\nRed herring: Her sister's statin and her mother's stroke tempt the high-risk plan. Her calculated risk of 14% places her in the medium band.\nTakeaway: Screen lipids in men 40 or older and women 50 or older or postmenopausal, every 5 years.",
+   "e": "Correct: C. A Framingham risk of 10 to 19% is medium risk. The plan is lifestyle interventions and a moderate-potency statin.\nA: The notes base treatment on risk category, not an LDL cutoff. Right for: no case.\nB: Lifestyle alone with a 5-year retest is for low risk under 10%. Right for: a Framingham risk under 10%.\nD: A high-potency statin and aspirin are for high risk of 20% or more. Right for: a Framingham risk of 20% or more.\nE: The lipid panel is non-fasting in the notes. Right for: no case.\nRed herring: Her sister's statin and her mother's stroke tempt the high-risk plan. Her calculated risk of 14% places her in the medium band.\nTakeaway: Screen lipids in men 40 or older and women 50 or older or postmenopausal, every 5 years.",
    "l": [
     "W5 6.5",
     "W5 11.1"
@@ -47,7 +47,7 @@
     "Moderate depression, managed by considering pharmacotherapy or CBT"
    ],
    "a": 3,
-   "e": "Correct: D. A PHQ9 of 15 to 19 is moderately severe depression, managed with pharmacotherapy and CBT. His score is 17.\nA: Mild is 5 to 9, managed with watchful waiting.\nB: Minimal is 0 to 4.\nC: Severe is 20 to 27, which adds a psychiatrist referral.\nE: Moderate is 10 to 14.\nRed herring: The breakup tempts calling this a normal reaction, and his GAD7 of 7 tempts an anxiety focus. Five weeks of symptoms with impaired function and a score of 17 point to moderately severe depression. His passive death wish also needs a risk assessment.\nTakeaway: Depression needs sustained symptoms usually 2 weeks. Anxiety needs about 6 months.",
+   "e": "Correct: D. A PHQ9 of 15 to 19 is moderately severe depression, managed with pharmacotherapy and CBT. His score is 17.\nA: Mild is 5 to 9, managed with watchful waiting. Right for: a PHQ9 of 5 to 9.\nB: Minimal is 0 to 4. Right for: a PHQ9 of 0 to 4.\nC: Severe is 20 to 27, which adds a psychiatrist referral. Right for: a PHQ9 of 20 to 27.\nE: Moderate is 10 to 14. Right for: a PHQ9 of 10 to 14.\nRed herring: The breakup tempts calling this a normal reaction, and his GAD7 of 7 tempts an anxiety focus. Five weeks of symptoms with impaired function and a score of 17 point to moderately severe depression. His passive death wish also needs a risk assessment.\nTakeaway: Depression needs sustained symptoms usually 2 weeks. Anxiety needs about 6 months.",
    "l": [
     "W5 3.2",
     "W5 3.1"
@@ -64,7 +64,7 @@
     "Low risk of problem drinking on CAGE, high risk on AUDIT"
    ],
    "a": 1,
-   "e": "Correct: B. A CAGE of 2 to 3 indicates high suspicion for alcoholism. An AUDIT of 8 to 15 is medium risk, with advice to cut down or stop.\nA: An AUDIT of 20 or more is addiction likely. His score is 14.\nC: A CAGE of 0 to 1 is low risk, and an AUDIT under 8 is low risk.\nD: A CAGE of 4 is virtually diagnostic, and an AUDIT of 20 or more means addiction likely.\nE: His CAGE of 2 is not low risk, and an AUDIT of 16 to 19 is high risk.\nRed herring: His father's liver disease and palm redness tempt the most severe category. His scores sit in the middle bands.\nTakeaway: DAST-10 screens non-alcohol drug use over the last 12 months.",
+   "e": "Correct: B. A CAGE of 2 to 3 indicates high suspicion for alcoholism. An AUDIT of 8 to 15 is medium risk, with advice to cut down or stop.\nA: An AUDIT of 20 or more is addiction likely. His score is 14. Right for: a CAGE of 2 to 3 with an AUDIT of 20 or more.\nC: A CAGE of 0 to 1 is low risk, and an AUDIT under 8 is low risk. Right for: a CAGE of 0 to 1 and an AUDIT under 8.\nD: A CAGE of 4 is virtually diagnostic, and an AUDIT of 20 or more means addiction likely. Right for: a CAGE of 4 and an AUDIT of 20 or more.\nE: His CAGE of 2 is not low risk, and an AUDIT of 16 to 19 is high risk. Right for: a CAGE of 0 to 1 with an AUDIT of 16 to 19.\nRed herring: His father's liver disease and palm redness tempt the most severe category. His scores sit in the middle bands.\nTakeaway: DAST-10 screens non-alcohol drug use over the last 12 months.",
    "l": [
     "W5 3.2",
     "W5 2.3"
@@ -81,7 +81,7 @@
     "Consider pre-analytical explanations"
    ],
    "a": 4,
-   "e": "Correct: E. Step 2 after understanding the issue is to consider pre-analytical explanations: sample collection, transport and processing. Hemolysis, a hard-shaken tube and heat during transport are pre-analytical errors.\nA: Considering that the result is correct is the last step, step 7.\nB: The result does not fit her presentation or previous values, so act on the likely error first.\nC: Analytical explanations are step 3, after pre-analytical causes.\nD: Post-analytical errors are transcription or reporting errors, step 4.\nRed herring: Her daughter's point about ramipril tempts treatment, and ramipril is a real cause. The hemolyzed, overheated sample and normal ECG make a pre-analytical error the first thing to address.\nTakeaway: Lab errors include hemolysis, under-filled tubes, poor mixing, extreme temperatures and delayed transport.",
+   "e": "Correct: E. Step 2 after understanding the issue is to consider pre-analytical explanations: sample collection, transport and processing. Hemolysis, a hard-shaken tube and heat during transport are pre-analytical errors.\nA: Considering that the result is correct is the last step, step 7. Right for: the final step once errors are ruled out.\nB: The result does not fit her presentation or previous values, so act on the likely error first. Right for: a confirmed high potassium.\nC: Analytical explanations are step 3, after pre-analytical causes. Right for: step 3.\nD: Post-analytical errors are transcription or reporting errors, step 4. Right for: step 4.\nRed herring: Her daughter's point about ramipril tempts treatment, and ramipril is a real cause. The hemolyzed, overheated sample and normal ECG make a pre-analytical error the first thing to address.\nTakeaway: Lab errors include hemolysis, under-filled tubes, poor mixing, extreme temperatures and delayed transport.",
    "l": [
     "W5 7.3",
     "W5 7.4"
@@ -98,7 +98,7 @@
     "About 16%"
    ],
    "a": 4,
-   "e": "Correct: E. PPV is TP divided by TP plus FP. That is 95 divided by 590, about 16%. Low prevalence lowers PPV even with a good test.\nA: 5% is the false negative rate among those with cancer.\nB: 99.9% is the NPV, 9,405 of 9,410.\nC: 95% is the sensitivity and the specificity, not the PPV.\nD: 84% is the false share of positives, 495 of 590.\nRed herring: The costs and the 95% figures are distractors. Prevalence of 1% drives the low PPV.\nTakeaway: Predictive value changes with disease prevalence. Higher pretest probability gives higher PPV.",
+   "e": "Correct: E. PPV is TP divided by TP plus FP. That is 95 divided by 590, about 16%. Low prevalence lowers PPV even with a good test.\nA: 5% is the false negative rate among those with cancer. Right for: the false negative rate.\nB: 99.9% is the NPV, 9,405 of 9,410. Right for: the negative predictive value.\nC: 95% is the sensitivity and the specificity, not the PPV. Right for: the sensitivity or specificity.\nD: 84% is the false share of positives, 495 of 590. Right for: the share of positives that are false.\nRed herring: The costs and the 95% figures are distractors. Prevalence of 1% drives the low PPV.\nTakeaway: Predictive value changes with disease prevalence. Higher pretest probability gives higher PPV.",
    "l": [
     "W5 7.1",
     "W5 6.3"
@@ -115,7 +115,7 @@
     "Higher sensitivity and higher specificity, followed by no further test"
    ],
    "a": 1,
-   "e": "Correct: B. Lowering a screening cut-point increases sensitivity but lowers specificity. Use a highly sensitive test for an asymptomatic population and follow it with a highly specific test for diagnosis.\nA: The cut-point change does alter sensitivity.\nC: This reverses the effect and the order.\nD: Lowering the cut-point raises sensitivity.\nE: Sensitivity and specificity move in opposite directions with a cut-point change.\nRed herring: The ROC curve comment is true but separate. Moving the cut-point trades specificity for sensitivity.\nTakeaway: SPIN SNOUT. A larger ROC area means a more effective test.",
+   "e": "Correct: B. Lowering a screening cut-point increases sensitivity but lowers specificity. Use a highly sensitive test for an asymptomatic population and follow it with a highly specific test for diagnosis.\nA: The cut-point change does alter sensitivity. Right for: no case.\nC: This reverses the effect and the order. Right for: raising the cut-point.\nD: Lowering the cut-point raises sensitivity. Right for: no case.\nE: Sensitivity and specificity move in opposite directions with a cut-point change. Right for: no case.\nRed herring: The ROC curve comment is true but separate. Moving the cut-point trades specificity for sensitivity.\nTakeaway: SPIN SNOUT. A larger ROC area means a more effective test.",
    "l": [
     "W5 7.1",
     "W5 6.4"
@@ -132,7 +132,7 @@
     "Verification needs more than 120 patients per partition"
    ],
    "a": 3,
-   "e": "Correct: D. Verifying a reference interval needs more than 20 patients per partition. Establishing a new one needs more than 120.\nA: Pregnant and older patients are challenging populations that still need care.\nB: Reference intervals cover the central 95%, excluding 2.5% at each tail.\nC: The lab should determine whether the source population is appropriate for its patients.\nE: More than 120 per partition is for establishing an interval.\nRed herring: The technologist's 120 figure tempts B, and the large manufacturer study tempts skipping verification. Verification needs over 20 per partition.\nTakeaway: Limitations include demographics, tail exclusion, errors, sampling time, sample type and method.",
+   "e": "Correct: D. Verifying a reference interval needs more than 20 patients per partition. Establishing a new one needs more than 120.\nA: Pregnant and older patients are challenging populations that still need care. Right for: no case.\nB: Reference intervals cover the central 95%, excluding 2.5% at each tail. Right for: no case.\nC: The lab should determine whether the source population is appropriate for its patients. Right for: no case.\nE: More than 120 per partition is for establishing an interval. Right for: establishing a new reference interval.\nRed herring: The technologist's 120 figure tempts B, and the large manufacturer study tempts skipping verification. Verification needs over 20 per partition.\nTakeaway: Limitations include demographics, tail exclusion, errors, sampling time, sample type and method.",
    "l": [
     "W5 7.2.1",
     "W5 7.2.3"
@@ -149,7 +149,7 @@
     "Sympathetic activity raising HR, stroke volume and arteriolar constriction"
    ],
    "a": 4,
-   "e": "Correct: E. The autonomic nervous system gives a short-term, rapid response. The SNS raises HR and contractility to increase CO and constricts arterioles to increase TPR, which raises MAP.\nA: β2-receptor vasodilation occurs in skeletal muscle, cardiac muscle and liver.\nB: Hormonal mechanisms such as aldosterone are long-term and slow.\nC: ANP is a vasodilator released when atria stretch, which lowers MAP.\nD: The PNS does not innervate blood vessels.\nRed herring: Her missed beta-blocker and the beer are distractors. The students' ideas mix up slow hormonal control and the PNS.\nTakeaway: MAP = CO × TPR. CO = HR × SV.",
+   "e": "Correct: E. The autonomic nervous system gives a short-term, rapid response. The SNS raises HR and contractility to increase CO and constricts arterioles to increase TPR, which raises MAP.\nA: β2-receptor vasodilation occurs in skeletal muscle, cardiac muscle and liver. Right for: blood flow to muscle during exercise.\nB: Hormonal mechanisms such as aldosterone are long-term and slow. Right for: slow volume restoration over hours to days.\nC: ANP is a vasodilator released when atria stretch, which lowers MAP. Right for: volume overload.\nD: The PNS does not innervate blood vessels. Right for: no case.\nRed herring: Her missed beta-blocker and the beer are distractors. The students' ideas mix up slow hormonal control and the PNS.\nTakeaway: MAP = CO × TPR. CO = HR × SV.",
    "l": [
     "W5 9.3",
     "W5 9.2"
@@ -166,7 +166,7 @@
     "87.5 mmHg"
    ],
    "a": 0,
-   "e": "Correct: A. MAP = DP + 1/3(SP minus DP). That is 65 + 1/3 of 45 = 65 + 15 = 80 mmHg.\nB: 45 is the pulse pressure, SP minus DP.\nC: 65 is the diastolic pressure alone.\nD: 93 is the MAP for a BP of 120/80.\nE: 87.5 is the simple average of systolic and diastolic, the student's error.\nRed herring: The student's simple average and the textbook value of 93 are traps.\nTakeaway: MAP = CO × TPR.",
+   "e": "Correct: A. MAP = DP + 1/3(SP minus DP). That is 65 + 1/3 of 45 = 65 + 15 = 80 mmHg.\nB: 45 is the pulse pressure, SP minus DP. Right for: the pulse pressure.\nC: 65 is the diastolic pressure alone. Right for: the diastolic pressure.\nD: 93 is the MAP for a BP of 120/80. Right for: a BP of 120/80.\nE: 87.5 is the simple average of systolic and diastolic, the student's error. Right for: no case.\nRed herring: The student's simple average and the textbook value of 93 are traps.\nTakeaway: MAP = CO × TPR.",
    "l": [
     "W5 9.3"
    ]
@@ -182,7 +182,7 @@
     "The parasympathetic system raises his heart rate and output"
    ],
    "a": 2,
-   "e": "Correct: C. The first step in dehydration is to restore osmolality. The hypothalamus increases osmoreceptor activity, decreases stretch receptor activity and releases ADH.\nA: Kidneys decrease urine output to conserve fluid.\nB: Increased ECF K+ activates RAAS, not suppresses it.\nD: ANP is released when atria stretch, which happens with volume excess.\nE: The PNS lowers heart rate.\nRed herring: The sports drink and the coffee are distractors. Rising Na+ triggers osmoreceptors and ADH.\nTakeaway: Plasma osmolality takes priority over regulation of ECF volume.",
+   "e": "Correct: C. The first step in dehydration is to restore osmolality. The hypothalamus increases osmoreceptor activity, decreases stretch receptor activity and releases ADH.\nA: Kidneys decrease urine output to conserve fluid. Right for: no case.\nB: Increased ECF K+ activates RAAS, not suppresses it. Right for: no case.\nD: ANP is released when atria stretch, which happens with volume excess. Right for: volume overload.\nE: The PNS lowers heart rate. Right for: no case.\nRed herring: The sports drink and the coffee are distractors. Rising Na+ triggers osmoreceptors and ADH.\nTakeaway: Plasma osmolality takes priority over regulation of ECF volume.",
    "l": [
     "W5 9.4",
     "W5 9.3"
@@ -217,7 +217,7 @@
     "Regeneration"
    ],
    "a": 3,
-   "e": "Correct: D. Necrosis is pathologic, with loss of membrane integrity, leakage of contents, enzymatic digestion and inflammation in surrounding tissue.\nA: Metaplasia is a change in cell type.\nB: Atrophy is a reduction in cell size or number.\nC: Apoptosis is controlled, with fragments devoured before leaking and no inflammation, as in the gut lining.\nE: Cardiac myocytes cannot regenerate and heal by scarring.\nRed herring: The gut comparison tempts apoptosis, and the fever tempts infection. Membrane rupture with inflammation is necrosis.\nTakeaway: Hypoxia is a cause of cell injury.",
+   "e": "Correct: D. Necrosis is pathologic, with loss of membrane integrity, leakage of contents, enzymatic digestion and inflammation in surrounding tissue.\nA: Metaplasia is a change in cell type. Right for: one adult cell type replaced by another, as in a smoker's airway.\nB: Atrophy is a reduction in cell size or number. Right for: a muscle shrinking after disuse.\nC: Apoptosis is controlled, with fragments devoured before leaking and no inflammation, as in the gut lining. Right for: programmed cell death without inflammation.\nE: Cardiac myocytes cannot regenerate and heal by scarring. Right for: labile tissue such as skin.\nRed herring: The gut comparison tempts apoptosis, and the fever tempts infection. Membrane rupture with inflammation is necrosis.\nTakeaway: Hypoxia is a cause of cell injury.",
    "l": [
     "W5 9.8"
    ]
@@ -233,7 +233,7 @@
     "Cardiac myocytes are labile cells that regenerate, but his blood supply was too poor"
    ],
    "a": 0,
-   "e": "Correct: A. Regeneration occurs constantly in epithelia of skin and restores normal function. Permanent cells such as cardiac myocytes cannot regenerate and always heal by scarring.\nB: Diabetes influences repair but did not stop her healing.\nC: Permanent cells never regenerate.\nD: Mild skin injury regenerates.\nE: Cardiac myocytes are permanent cells.\nRed herring: Her diabetes tempts poor healing, and the son's hope tempts regeneration. The cell type decides the outcome.\nTakeaway: Permanent cells: cardiac myocytes, neurons, skeletal muscle cells, RBCs.",
+   "e": "Correct: A. Regeneration occurs constantly in epithelia of skin and restores normal function. Permanent cells such as cardiac myocytes cannot regenerate and always heal by scarring.\nB: Diabetes influences repair but did not stop her healing. Right for: no case.\nC: Permanent cells never regenerate. Right for: no case.\nD: Mild skin injury regenerates. Right for: no case.\nE: Cardiac myocytes are permanent cells. Right for: no case.\nRed herring: Her diabetes tempts poor healing, and the son's hope tempts regeneration. The cell type decides the outcome.\nTakeaway: Permanent cells: cardiac myocytes, neurons, skeletal muscle cells, RBCs.",
    "l": [
     "W5 9.11",
     "W5 9.12"
@@ -250,7 +250,7 @@
     "The pain comes from direct irritation of the skin and muscle of the abdominal wall"
    ],
    "a": 1,
-   "e": "Correct: B. Referred pain occurs because the brain is used to receiving general sensory information from the body wall, so it misinterprets visceral afferent pain as body wall pain at those spinal levels. It is diffuse and achy.\nA: Visceral pain above the pelvic pain line follows sympathetic fibres to T1-L3.\nC: Somatic afferents carry body wall sensation, not visceral pain.\nD: Visceral pain is diffuse and non-specific.\nE: The skin is not irritated.\nRed herring: The recent UTI and her roommate's food poisoning are distractors. The diffuse umbilical pain is referred visceral pain.\nTakeaway: Below the pelvic pain line, pain follows parasympathetics to S2-4.",
+   "e": "Correct: B. Referred pain occurs because the brain is used to receiving general sensory information from the body wall, so it misinterprets visceral afferent pain as body wall pain at those spinal levels. It is diffuse and achy.\nA: Visceral pain above the pelvic pain line follows sympathetic fibres to T1-L3. Right for: pain from organs below the pelvic pain line.\nC: Somatic afferents carry body wall sensation, not visceral pain. Right for: the later sharp right lower pain once the body wall is irritated.\nD: Visceral pain is diffuse and non-specific. Right for: no case.\nE: The skin is not irritated. Right for: no case.\nRed herring: The recent UTI and her roommate's food poisoning are distractors. The diffuse umbilical pain is referred visceral pain.\nTakeaway: Below the pelvic pain line, pain follows parasympathetics to S2-4.",
    "l": [
     "W5 9.5",
     "W5 9.7"
@@ -267,7 +267,7 @@
     "Confounding"
    ],
    "a": 2,
-   "e": "Correct: C. Lead-time bias occurs when screening detects disease earlier than clinical appearance, and the asymptomatic time lag is counted as survival. Age at death is unchanged.\nA: Length bias overestimates survival because screening finds slow-progressing cases. That is the second reviewer's concern.\nB: Screening finds slow-growing cases, not fast-growing ones.\nD: Publication bias concerns which studies get published.\nE: Confounding involves an extra variable distorting a relationship.\nRed herring: The second reviewer's concern is length bias, which tempts B. The first reviewer's point is earlier detection with no change in death.\nTakeaway: Benefits of screening are judged by reduction in disease-specific mortality.",
+   "e": "Correct: C. Lead-time bias occurs when screening detects disease earlier than clinical appearance, and the asymptomatic time lag is counted as survival. Age at death is unchanged.\nA: Length bias overestimates survival because screening finds slow-progressing cases. That is the second reviewer's concern. Right for: the second reviewer.\nB: Screening finds slow-growing cases, not fast-growing ones. Right for: no case.\nD: Publication bias concerns which studies get published. Right for: only positive studies reaching print.\nE: Confounding involves an extra variable distorting a relationship. Right for: a third factor tied to both groups.\nRed herring: The second reviewer's concern is length bias, which tempts B. The first reviewer's point is earlier detection with no change in death.\nTakeaway: Benefits of screening are judged by reduction in disease-specific mortality.",
    "l": [
     "W5 6.4",
     "W5 8.2"
@@ -284,7 +284,7 @@
     "Only underutilization of tests causes harm, so the concern is missing a hidden cancer"
    ],
    "a": 2,
-   "e": "Correct: C. Inappropriate utilization of tests causes unnecessary medical procedures and treatment, which lead to inappropriate care or patient harm, and increases cost to the health care system. Her friend's cyst workup shows this.\nA: Patient pressure, Dr. Google and the idea that more is better drive overuse.\nB: Unnecessary tests trigger more testing and procedures, which causes harm.\nD: More is not always better.\nE: Appropriate use balances under- and overutilization.\nRed herring: Her friend's harmless cyst tempts the idea that tests are harmless. The three extra tests show the downstream harm.\nTakeaway: Choosing Wisely has 348 evidence-based recommendations.",
+   "e": "Correct: C. Inappropriate utilization of tests causes unnecessary medical procedures and treatment, which lead to inappropriate care or patient harm, and increases cost to the health care system. Her friend's cyst workup shows this.\nA: Patient pressure, Dr. Google and the idea that more is better drive overuse. Right for: no case.\nB: Unnecessary tests trigger more testing and procedures, which causes harm. Right for: no case.\nD: More is not always better. Right for: no case.\nE: Appropriate use balances under- and overutilization. Right for: no case.\nRed herring: Her friend's harmless cyst tempts the idea that tests are harmless. The three extra tests show the downstream harm.\nTakeaway: Choosing Wisely has 348 evidence-based recommendations.",
    "l": [
     "W5 6.8",
     "W5 6.7"
@@ -301,7 +301,7 @@
     "Length bias"
    ],
    "a": 0,
-   "e": "Correct: A. Vertical equity means unequal treatment for those who are unequal in relevant respects. The poorer neighbourhood faces barriers that justify extra support.\nB: Horizontal equity means equal treatment of equals, which is Plan A.\nC: Equal treatment for everyone ignores unequal barriers.\nD: The prevention paradox concerns population prevention benefits.\nE: Length bias concerns screening survival estimates.\nRed herring: The board member's fairness argument tempts horizontal equity.\nTakeaway: The poorest fifth use cancer screening less and have more avoidable deaths.",
+   "e": "Correct: A. Vertical equity means unequal treatment for those who are unequal in relevant respects. The poorer neighbourhood faces barriers that justify extra support.\nB: Horizontal equity means equal treatment of equals, which is Plan A. Right for: Plan A.\nC: Equal treatment for everyone ignores unequal barriers. Right for: Plan A.\nD: The prevention paradox concerns population prevention benefits. Right for: a population program where each person gains little.\nE: Length bias concerns screening survival estimates. Right for: screening that finds slow-growing cases.\nRed herring: The board member's fairness argument tempts horizontal equity.\nTakeaway: The poorest fifth use cancer screening less and have more avoidable deaths.",
    "l": [
     "W5 4.1",
     "W5 4.3"
@@ -317,7 +317,7 @@
     "The results are neither precise nor accurate"
    ],
    "a": 2,
-   "e": "Correct: C. Precision is how close data are to each other. Accuracy is how well data match the true value. Tight but biased results are precise and inaccurate.\nA: They do not match the true value, so they are not accurate.\nB: They are 20% off, so they are not accurate.\nD: They agree closely, so they are precise.\nRed herring: The supervisor's comment about agreement tempts calling them accurate.",
+   "e": "Correct: C. Precision is how close data are to each other. Accuracy is how well data match the true value. Tight but biased results are precise and inaccurate.\nA: They do not match the true value, so they are not accurate. Right for: results spread around the true value.\nB: They are 20% off, so they are not accurate. Right for: tight results at the true value.\nD: They agree closely, so they are precise. Right for: scattered results away from the true value.\nRed herring: The supervisor's comment about agreement tempts calling them accurate.",
    "l": [
     "W5 7.1"
    ]
@@ -332,7 +332,7 @@
     "High risk"
    ],
    "a": 0,
-   "e": "Correct: A. Medium risk is 121-139/80-89. Her reading of 134/86 falls in that band.\nB: Low risk is 120/80.\nC: The notes give risk bands, not age-specific normals.\nD: High risk is 140 or more over 90.\nRed herring: Her father's stroke tempts the high-risk band.",
+   "e": "Correct: A. Medium risk is 121-139/80-89. Her reading of 134/86 falls in that band.\nB: Low risk is 120/80. Right for: a BP of 120/80 or lower.\nC: The notes give risk bands, not age-specific normals. Right for: no case.\nD: High risk is 140 or more over 90. Right for: a BP of 140/90 or more.\nRed herring: Her father's stroke tempts the high-risk band.",
    "l": [
     "W5 2.1"
    ]
@@ -347,7 +347,7 @@
     "Assist with the quit attempt"
    ],
    "a": 3,
-   "e": "Correct: D. The sequence is ask, advise, assess readiness, assist with the quit attempt, then arrange follow-up. He is ready, so assist comes next.\nA: Arrange follow-up comes after assisting.\nB: Advise was already done.\nC: Ask was already done.\nRed herring: Follow-up sounds like the natural next step after a plan, which tempts C.",
+   "e": "Correct: D. The sequence is ask, advise, assess readiness, assist with the quit attempt, then arrange follow-up. He is ready, so assist comes next.\nA: Arrange follow-up comes after assisting. Right for: the last step.\nB: Advise was already done. Right for: the second step.\nC: Ask was already done. Right for: the first step.\nRed herring: Follow-up sounds like the natural next step after a plan, which tempts C.",
    "l": [
     "W5 11.2"
    ]
@@ -362,7 +362,7 @@
     "Major depressive disorder, since her crying lasts beyond 2 weeks"
    ],
    "a": 0,
-   "e": "Correct: A. An expectable or culturally approved response to a common stressor or loss is not a mental disorder. Her function is preserved.\nB: She has no excess worry.\nC: Duration matters, but so does interference with function.\nD: She keeps her function and interest, so criteria are not met.\nRed herring: The 3-week duration tempts depression.",
+   "e": "Correct: A. An expectable or culturally approved response to a common stressor or loss is not a mental disorder. Her function is preserved.\nB: She has no excess worry. Right for: months of excess worry that harms function.\nC: Duration matters, but so does interference with function. Right for: no case.\nD: She keeps her function and interest, so criteria are not met. Right for: low mood with loss of interest and function for 2 weeks or more.\nRed herring: The 3-week duration tempts depression.",
    "l": [
     "W5 3.1"
    ]
@@ -377,7 +377,7 @@
     "Moderate anxiety, further evaluation recommended"
    ],
    "a": 3,
-   "e": "Correct: D. A GAD7 of 11 to 15 is moderate anxiety, and further evaluation is recommended.\nA: Minimal is 0 to 5.\nB: Severe is 16 to 21.\nC: Mild is 6 to 10.\nRed herring: Her palpitations and impaired work tempt severe.",
+   "e": "Correct: D. A GAD7 of 11 to 15 is moderate anxiety, and further evaluation is recommended.\nA: Minimal is 0 to 5. Right for: a GAD7 of 0 to 5.\nB: Severe is 16 to 21. Right for: a GAD7 of 16 to 21.\nC: Mild is 6 to 10. Right for: a GAD7 of 6 to 10.\nRed herring: Her palpitations and impaired work tempt severe.",
    "l": [
     "W5 3.1",
     "W5 3.2"
@@ -393,7 +393,7 @@
     "Feedback and counselling"
    ],
    "a": 3,
-   "e": "Correct: D. A DAST-10 of 3 to 5 is a moderate level of problems, managed with feedback and counselling.\nA: 6 to 8 is substantial, with intensive assessment and referral.\nB: 0 means no problems, with encouragement and education.\nC: 1 to 2 is a low level, with feedback and advice.\nRed herring: His claim of only social use tempts a lower band.",
+   "e": "Correct: D. A DAST-10 of 3 to 5 is a moderate level of problems, managed with feedback and counselling.\nA: 6 to 8 is substantial, with intensive assessment and referral. Right for: a DAST-10 of 6 to 8.\nB: 0 means no problems, with encouragement and education. Right for: a DAST-10 of 0.\nC: 1 to 2 is a low level, with feedback and advice. Right for: a DAST-10 of 1 to 2.\nRed herring: His claim of only social use tempts a lower band.",
    "l": [
     "W5 3.2"
    ]
@@ -408,7 +408,7 @@
     "Removal"
    ],
    "a": 1,
-   "e": "Correct: B. Regulation is when the reaction is controlled and terminated.\nA: Resolution is when damaged tissue is repaired.\nC: Recruitment brings leukocytes from the circulation.\nD: Removal is when leukocytes destroy the offending agent.\nRed herring: Resolution sounds like an ending, which tempts B.",
+   "e": "Correct: B. Regulation is when the reaction is controlled and terminated.\nA: Resolution is when damaged tissue is repaired. Right for: the repair step.\nC: Recruitment brings leukocytes from the circulation. Right for: white cells leaving the vessels.\nD: Removal is when leukocytes destroy the offending agent. Right for: white cells killing the bacteria.\nRed herring: Resolution sounds like an ending, which tempts B.",
    "l": [
     "W5 9.10"
    ]
@@ -423,7 +423,7 @@
     "Proliferating smooth muscle cells"
    ],
    "a": 0,
-   "e": "Correct: A. Monocytes adhere to the endothelium, migrate into the intima and transform into macrophages and foam cells.\nB: Platelets adhere to the endothelium but do not come from monocytes.\nC: T-cells are recruited later.\nD: Smooth muscle cells are recruited and proliferate separately.\nRed herring: Smooth muscle proliferation is another step in the sequence.",
+   "e": "Correct: A. Monocytes adhere to the endothelium, migrate into the intima and transform into macrophages and foam cells.\nB: Platelets adhere to the endothelium but do not come from monocytes. Right for: platelets sticking to damaged endothelium.\nC: T-cells are recruited later. Right for: a later stage of the plaque.\nD: Smooth muscle cells are recruited and proliferate separately. Right for: the fibrous cap of the plaque.\nRed herring: Smooth muscle proliferation is another step in the sequence.",
    "l": [
     "W5 9.8",
     "W5 9.14"
@@ -439,7 +439,7 @@
     "In a ganglion outside the sympathetic chain, after passing through it without synapsing"
    ],
    "a": 3,
-   "e": "Correct: D. Abdominopelvic presynaptic fibres pass through the chain with no synapse, travel in splanchnic nerves (T5-L2/3) and synapse in a ganglion outside the chain.\nA: The DRG holds sensory cell bodies.\nB: Trunk fibres synapse in the chain at the same level, not abdominopelvic ones.\nC: Vagal fibres are parasympathetic.\nRed herring: The usual chain synapse tempts B.",
+   "e": "Correct: D. Abdominopelvic presynaptic fibres pass through the chain with no synapse, travel in splanchnic nerves (T5-L2/3) and synapse in a ganglion outside the chain.\nA: The DRG holds sensory cell bodies. Right for: sensory neuron cell bodies.\nB: Trunk fibres synapse in the chain at the same level, not abdominopelvic ones. Right for: sympathetic fibres to the body wall.\nC: Vagal fibres are parasympathetic. Right for: parasympathetic fibres to the gut.\nRed herring: The usual chain synapse tempts B.",
    "l": [
     "W5 9.7"
    ]
@@ -454,7 +454,7 @@
     "The cisterna chyli"
    ],
    "a": 1,
-   "e": "Correct: B. The right lymphatic duct drains the right upper quadrant: right head, neck, thorax and upper limb.\nA: The left subclavian vein receives the thoracic duct.\nC: The thoracic duct drains three quarters of the body, including the legs and left side.\nD: The cisterna chyli drains the lower body.\nRed herring: The thoracic duct is the best-known vessel, which tempts B.",
+   "e": "Correct: B. The right lymphatic duct drains the right upper quadrant: right head, neck, thorax and upper limb.\nA: The left subclavian vein receives the thoracic duct. Right for: where the thoracic duct drains.\nC: The thoracic duct drains three quarters of the body, including the legs and left side. Right for: swelling of both legs and the left side.\nD: The cisterna chyli drains the lower body. Right for: swelling of the legs.\nRed herring: The thoracic duct is the best-known vessel, which tempts B.",
    "l": [
     "W5 9.1"
    ]
@@ -469,7 +469,7 @@
     "PICO"
    ],
    "a": 0,
-   "e": "Correct: A. QUADAS-2 assesses previously published studies in systematic reviews across patient selection, index test, reference standard, and flow and timing.\nB: STARD is a 30-item reporting checklist for authors.\nC: AGREE II appraises practice guidelines.\nD: PICO frames a clinical question.\nRed herring: STARD is also about diagnostic accuracy, which tempts B.",
+   "e": "Correct: A. QUADAS-2 assesses previously published studies in systematic reviews across patient selection, index test, reference standard, and flow and timing.\nB: STARD is a 30-item reporting checklist for authors. Right for: writing up a diagnostic accuracy study.\nC: AGREE II appraises practice guidelines. Right for: rating a clinical guideline.\nD: PICO frames a clinical question. Right for: building a search question.\nRed herring: STARD is also about diagnostic accuracy, which tempts B.",
    "l": [
     "W5 7.4"
    ]
@@ -484,7 +484,7 @@
     "Permanent cells that never divide"
    ],
    "a": 0,
-   "e": "Correct: A. Embryonic stem cells are totipotent and present in the inner cell mass of the blastocyst.\nB: Tissue stem cells only generate cells of their own tissue.\nC: Labile cells divide continuously but are not totipotent.\nD: Permanent cells cannot divide.\nRed herring: The skin comparison describes tissue stem cells.",
+   "e": "Correct: A. Embryonic stem cells are totipotent and present in the inner cell mass of the blastocyst.\nB: Tissue stem cells only generate cells of their own tissue. Right for: adult skin stem cells.\nC: Labile cells divide continuously but are not totipotent. Right for: skin and gut lining cells.\nD: Permanent cells cannot divide. Right for: neurons and cardiac myocytes.\nRed herring: The skin comparison describes tissue stem cells.",
    "l": [
     "W5 9.8"
    ]

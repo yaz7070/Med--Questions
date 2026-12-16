@@ -13,7 +13,7 @@
     "Dementia"
    ],
    "a": 1,
-   "e": "Correct: B. An acute change over hours to days, a fluctuating course and level of consciousness, and poor attention (cannot list months backwards) define delirium. Morphine, constipation and missing hearing aids are triggers.\nA: Normal aging gives slight decreases in processing speed and attention, not hallucinations or disorientation.\nC: Depression has an insidious onset over weeks to months with normal consciousness. Grief does not explain a fluctuating level of alertness.\nD: MCI is a stable subjective and objective change with preserved function. It does not fluctuate within a day.\nE: Dementia has an insidious onset over months to years with normal consciousness until later stages. He was independent with a normal MoCA a year ago.\nRed herring: His wife's Alzheimer disease points to dementia, and his tearfulness points to depression. The acute onset, the swings in alertness and the clear triggers point to delirium.\nTakeaway: Delirium is acute, fluctuating and reversible. Dementia is insidious and irreversible.",
+   "e": "Correct: B. An acute change over hours to days, a fluctuating course and level of consciousness, and poor attention (cannot list months backwards) define delirium. Morphine, constipation and missing hearing aids are triggers.\nA: Normal aging gives slight decreases in processing speed and attention, not hallucinations or disorientation. Right for: mild slowing with intact function.\nC: Depression has an insidious onset over weeks to months with normal consciousness. Grief does not explain a fluctuating level of alertness. Right for: low mood, withdrawal and somatic complaints over weeks.\nD: MCI is a stable subjective and objective change with preserved function. It does not fluctuate within a day. Right for: a low MoCA with full independence.\nE: Dementia has an insidious onset over months to years with normal consciousness until later stages. He was independent with a normal MoCA a year ago. Right for: slow decline over years with lost IADLs.\nRed herring: His wife's Alzheimer disease points to dementia, and his tearfulness points to depression. The acute onset, the swings in alertness and the clear triggers point to delirium.\nTakeaway: Delirium is acute, fluctuating and reversible. Dementia is insidious and irreversible.",
    "l": [
     "W7 8.1",
     "W7 8.2"
@@ -30,7 +30,7 @@
     "4, which indicates possible delirium"
    ],
    "a": 3,
-   "e": "Correct: D. Alertness normal = 0. AMT4 with two mistakes (hospital, year) = 2. Attention with fewer than 7 months listed = 1. An acute change or fluctuation over the last 2 weeks that is still present = 4. The total is 7, and 4 or more indicates possible delirium.\nA: 2 counts only the AMT4 mistakes.\nB: 6 scores the months backwards item as 0. She listed only 5 months, which scores 1.\nC: 3 leaves out the 4 points for acute change or fluctuating course.\nE: 4 counts the fluctuation alone and drops the AMT4 and attention points.\nRed herring: Her normal alertness and her daily crossword tempt a low score. The acute fluctuating confusion over four days scores 4 on its own.\nTakeaway: On the 4-AT, a score of 4+ indicates possible delirium and 1-3 indicates possible cognitive impairment.",
+   "e": "Correct: D. Alertness normal = 0. AMT4 with two mistakes (hospital, year) = 2. Attention with fewer than 7 months listed = 1. An acute change or fluctuation over the last 2 weeks that is still present = 4. The total is 7, and 4 or more indicates possible delirium.\nA: 2 counts only the AMT4 mistakes. Right for: no case.\nB: 6 scores the months backwards item as 0. She listed only 5 months, which scores 1. Right for: no case.\nC: 3 leaves out the 4 points for acute change or fluctuating course. Right for: a patient with no acute change.\nE: 4 counts the fluctuation alone and drops the AMT4 and attention points. Right for: no case.\nRed herring: Her normal alertness and her daily crossword tempt a low score. The acute fluctuating confusion over four days scores 4 on its own.\nTakeaway: On the 4-AT, a score of 4+ indicates possible delirium and 1-3 indicates possible cognitive impairment.",
    "l": [
     "W7 8.3"
    ]
@@ -64,7 +64,7 @@
     "Dementia"
    ],
    "a": 4,
-   "e": "Correct: E. A slow, insidious decline over years, an objective change (MoCA 17), and loss of independence in IADLs (bills, cooking, driving, medications) define dementia. Theft is the common delusion.\nA: Normal aging does not cause loss of daily function or a MoCA of 17.\nB: Delirium has an acute onset and a fluctuating level of consciousness. She is alert and attentive, and her decline spans two years.\nC: MCI keeps independence in functional abilities. She has lost several IADLs.\nD: Depression brings cognitive change too, but she reports feeling fine and her decline is in function and memory, not mood.\nRed herring: Her past UTI tempts delirium, and her husband's death tempts depression. The insidious course, normal labs and lost IADLs point to dementia.\nTakeaway: Dementia: subjective change, objective change and a change in daily functioning.",
+   "e": "Correct: E. A slow, insidious decline over years, an objective change (MoCA 17), and loss of independence in IADLs (bills, cooking, driving, medications) define dementia. Theft is the common delusion.\nA: Normal aging does not cause loss of daily function or a MoCA of 17. Right for: mild slowing with intact function.\nB: Delirium has an acute onset and a fluctuating level of consciousness. She is alert and attentive, and her decline spans two years. Right for: an acute, fluctuating change with poor attention.\nC: MCI keeps independence in functional abilities. She has lost several IADLs. Right for: a low MoCA with full independence.\nD: Depression brings cognitive change too, but she reports feeling fine and her decline is in function and memory, not mood. Right for: low mood, withdrawal and somatic complaints.\nRed herring: Her past UTI tempts delirium, and her husband's death tempts depression. The insidious course, normal labs and lost IADLs point to dementia.\nTakeaway: Dementia: subjective change, objective change and a change in daily functioning.",
    "l": [
     "W7 7.3",
     "W7 8.1"
@@ -81,7 +81,7 @@
     "Dementia"
    ],
    "a": 3,
-   "e": "Correct: D. Somatic complaints, denial of sadness, social withdrawal, weight loss, low energy and a PHQ-2 at or above the cutoff of 3 fit late-life depression. Recent bereavement, living alone, alcohol and chronic pain are risk factors.\nA: MCI is a cognitive change with an objective deficit on testing. His complaints are mood and somatic.\nB: Delirium has an acute, fluctuating course with poor attention. His attention is intact.\nC: Uncomplicated grief does not give a PHQ-2 of 4 with weight loss and withdrawal eight months on.\nE: Dementia needs objective cognitive decline that interferes with function. His orientation and attention are intact.\nRed herring: His brother's memory loss and misplaced glasses tempt dementia. His denial of sadness tempts normal aging or grief. Older adults often deny depressed mood and present with somatic complaints.\nTakeaway: Screen everyone over 60 for depression. PHQ-2 cut off = 3.",
+   "e": "Correct: D. Somatic complaints, denial of sadness, social withdrawal, weight loss, low energy and a PHQ-2 at or above the cutoff of 3 fit late-life depression. Recent bereavement, living alone, alcohol and chronic pain are risk factors.\nA: MCI is a cognitive change with an objective deficit on testing. His complaints are mood and somatic. Right for: a low MoCA with full independence.\nB: Delirium has an acute, fluctuating course with poor attention. His attention is intact. Right for: an acute, fluctuating change with poor attention.\nC: Uncomplicated grief does not give a PHQ-2 of 4 with weight loss and withdrawal eight months on. Right for: sadness after a loss with preserved function.\nE: Dementia needs objective cognitive decline that interferes with function. His orientation and attention are intact. Right for: slow cognitive decline with lost function.\nRed herring: His brother's memory loss and misplaced glasses tempt dementia. His denial of sadness tempts normal aging or grief. Older adults often deny depressed mood and present with somatic complaints.\nTakeaway: Screen everyone over 60 for depression. PHQ-2 cut off = 3.",
    "l": [
     "W7 5.4",
     "W7 5.2"
@@ -98,7 +98,7 @@
     "Harold, with severe psychotic depression, living alone after a recent loss"
    ],
    "a": 4,
-   "e": "Correct: E. Harold has many risk factors from the notes: white male over 65, living alone, recent bereavement, prior attempt, psychotic features, alcoholism and chronic pain. Severity of depression is the strongest predictor of the course of suicidal ideation, and his is severe.\nA: Margaret has mild depression and strong supports.\nB: Ken has mild depression, lives with his wife and has a short-term disability that is improving.\nC: A positive screen does not make risk equal. Severity and risk factors differ.\nD: Luisa has moderate depression, lives with family and has no prior attempt.\nRed herring: Ken's physical disability and Luisa's insomnia are minor risk features. Harold stacks the major ones.\nTakeaway: Suicide is almost twice as frequent in older adults as in the general population and more lethal.",
+   "e": "Correct: E. Harold has many risk factors from the notes: white male over 65, living alone, recent bereavement, prior attempt, psychotic features, alcoholism and chronic pain. Severity of depression is the strongest predictor of the course of suicidal ideation, and his is severe.\nA: Margaret has mild depression and strong supports. Right for: no case.\nB: Ken has mild depression, lives with his wife and has a short-term disability that is improving. Right for: no case.\nC: A positive screen does not make risk equal. Severity and risk factors differ. Right for: no case.\nD: Luisa has moderate depression, lives with family and has no prior attempt. Right for: no case.\nRed herring: Ken's physical disability and Luisa's insomnia are minor risk features. Harold stacks the major ones.\nTakeaway: Suicide is almost twice as frequent in older adults as in the general population and more lethal.",
    "l": [
     "W7 5.2"
    ]
@@ -114,7 +114,7 @@
     "MMSE repeated in Somali, since a score below 24 suggests cognitive impairment"
    ],
    "a": 2,
-   "e": "Correct: C. The RUDAS is based on life skills and is less affected by cultural and linguistic factors. She has limited schooling, low literacy and a language barrier.\nA: The MoCA is influenced by age and education. Her four years of school and low literacy bias the score.\nB: The 4-AT screens for delirium. She has no acute or fluctuating change.\nD: The Mini-Cog clock draw still depends on literacy and schooling, and it is only a quick screen.\nE: The MMSE is also influenced by age and education, and her past MMSE result was unreliable for that reason.\nRed herring: The daughter asks for the cube and clock test, and the old MMSE score tempts a repeat. Both tests are influenced by education.\nTakeaway: RUDAS: 20-25 mild, 10-19 moderate, 0-9 severe impairment.",
+   "e": "Correct: C. The RUDAS is based on life skills and is less affected by cultural and linguistic factors. She has limited schooling, low literacy and a language barrier.\nA: The MoCA is influenced by age and education. Her four years of school and low literacy bias the score. Right for: a patient with more schooling, to detect MCI.\nB: The 4-AT screens for delirium. She has no acute or fluctuating change. Right for: an acute, fluctuating change.\nD: The Mini-Cog clock draw still depends on literacy and schooling, and it is only a quick screen. Right for: a quick screen in a literate patient.\nE: The MMSE is also influenced by age and education, and her past MMSE result was unreliable for that reason. Right for: no case.\nRed herring: The daughter asks for the cube and clock test, and the old MMSE score tempts a repeat. Both tests are influenced by education.\nTakeaway: RUDAS: 20-25 mild, 10-19 moderate, 0-9 severe impairment.",
    "l": [
     "W7 4.1"
    ]
@@ -130,7 +130,7 @@
     "20"
    ],
    "a": 1,
-   "e": "Correct: B. Trail 1, cube 1, clock 2 (contour and numbers), naming 2, digits 1 (forward only), tapping 0 (two errors), serial 7s 3, repetition 1, fluency 0 (fewer than 11 words), abstraction 2, delayed recall 3 (cued word scores 0) and orientation 5. The total is 21.\nA: 23 counts the cued word in delayed recall and gives a point for fluency.\nC: 24 scores tapping, fluency and the cued word as passed.\nD: 22 gives a point for the tapping task. Two errors score 0.\nE: 20 drops a point from serial 7s. Five correct subtractions score 3.\nRed herring: Poor sleep and his engineering background tempt you to adjust the score. The MoCA scores what he did.\nTakeaway: Delayed recall scores only words recalled freely without cues.",
+   "e": "Correct: B. Trail 1, cube 1, clock 2 (contour and numbers), naming 2, digits 1 (forward only), tapping 0 (two errors), serial 7s 3, repetition 1, fluency 0 (fewer than 11 words), abstraction 2, delayed recall 3 (cued word scores 0) and orientation 5. The total is 21.\nA: 23 counts the cued word in delayed recall and gives a point for fluency. Right for: no case.\nC: 24 scores tapping, fluency and the cued word as passed. Right for: no case.\nD: 22 gives a point for the tapping task. Two errors score 0. Right for: no case.\nE: 20 drops a point from serial 7s. Five correct subtractions score 3. Right for: no case.\nRed herring: Poor sleep and his engineering background tempt you to adjust the score. The MoCA scores what he did.\nTakeaway: Delayed recall scores only words recalled freely without cues.",
    "l": [
     "W7 4.2"
    ]
@@ -146,7 +146,7 @@
     "His MoCA of 22, which falls below the cutoff for cognitive impairment"
    ],
    "a": 0,
-   "e": "Correct: A. Under BRAIN, gait disturbance and urinary incontinence point to normal pressure hydrocephalus, an indication for neuroimaging. CT is done first.\nB: Family history is a dementia risk factor, not an imaging indication.\nC: Bleeding risk means head trauma or anticoagulation or a bleeding disorder.\nD: An abnormal presentation is age under 60, not over 70.\nE: A low MoCA confirms impairment but is not itself a BRAIN indication.\nRed herring: His prostate offers an innocent reason for the leaks, and his father's Alzheimer disease tempts B. Gait change plus incontinence together raise NPH.\nTakeaway: MRI is the best test to identify vascular changes, but CT is done first.",
+   "e": "Correct: A. Under BRAIN, gait disturbance and urinary incontinence point to normal pressure hydrocephalus, an indication for neuroimaging. CT is done first.\nB: Family history is a dementia risk factor, not an imaging indication. Right for: no case.\nC: Bleeding risk means head trauma or anticoagulation or a bleeding disorder. Right for: a patient on warfarin or after a fall.\nD: An abnormal presentation is age under 60, not over 70. Right for: dementia that starts before 60.\nE: A low MoCA confirms impairment but is not itself a BRAIN indication. Right for: no case.\nRed herring: His prostate offers an innocent reason for the leaks, and his father's Alzheimer disease tempts B. Gait change plus incontinence together raise NPH.\nTakeaway: MRI is the best test to identify vascular changes, but CT is done first.",
    "l": [
     "W7 7.5"
    ]
@@ -162,7 +162,7 @@
     "Pee, from urinary retention or a UTI"
    ],
    "a": 1,
-   "e": "Correct: B. She has a new anticholinergic (dimenhydrinate) still being given. Infection, metabolic, pee and poo causes are ruled out by her vitals, labs, bladder scan, urinalysis and bowel history.\nA: Staff report daily normal bowel movements.\nC: Her nausea resolved, she has no fever, and she is eating and drinking well.\nD: Her sodium, calcium and glucose are normal.\nE: Her urinalysis is negative and her bladder scan shows a small residual.\nRed herring: The stomach bug tempts infection or fluid loss. The normal labs rule those out, and the forgotten Gravol remains.\nTakeaway: DIMESPPP: drugs, infection, metabolic, environmental, structural, pee, poo, pain.",
+   "e": "Correct: B. She has a new anticholinergic (dimenhydrinate) still being given. Infection, metabolic, pee and poo causes are ruled out by her vitals, labs, bladder scan, urinalysis and bowel history.\nA: Staff report daily normal bowel movements. Right for: delirium with days of constipation.\nC: Her nausea resolved, she has no fever, and she is eating and drinking well. Right for: delirium with fever or a source.\nD: Her sodium, calcium and glucose are normal. Right for: delirium with abnormal sodium, calcium or glucose.\nE: Her urinalysis is negative and her bladder scan shows a small residual. Right for: delirium with retention or a UTI.\nRed herring: The stomach bug tempts infection or fluid loss. The normal labs rule those out, and the forgotten Gravol remains.\nTakeaway: DIMESPPP: drugs, infection, metabolic, environmental, structural, pee, poo, pain.",
    "l": [
     "W7 8.2"
    ]
@@ -178,7 +178,7 @@
     "Rapid atrial fibrillation"
    ],
    "a": 4,
-   "e": "Correct: E. Rapid atrial fibrillation in an older adult presents atypically with anorexia, fatigue and falls instead of palpitations and chest pain. Her pulse and ECG confirm it.\nA: Atypical MI presents with abdominal pain, nausea, acute functional decline or delirium. She has none of these and the ECG shows AF.\nB: Atypical appendicitis gives diffuse abdominal pain, dysuria and tachypnea. Her abdomen is soft.\nC: Depression gives appetite and sleep changes but not an irregular pulse of 138.\nD: Hyperthyroidism also presents with new atrial fibrillation, but her TSH is normal.\nRed herring: The granddaughter's move tempts depression and the flu shot offers an innocent reason for fatigue. The irregular pulse and normal TSH decide it.\nTakeaway: Geriatric syndromes include weakness, falls, delirium, incontinence, functional decline and weight loss.",
+   "e": "Correct: E. Rapid atrial fibrillation in an older adult presents atypically with anorexia, fatigue and falls instead of palpitations and chest pain. Her pulse and ECG confirm it.\nA: Atypical MI presents with abdominal pain, nausea, acute functional decline or delirium. She has none of these and the ECG shows AF. Right for: an ECG with ischemic changes and a raised troponin.\nB: Atypical appendicitis gives diffuse abdominal pain, dysuria and tachypnea. Her abdomen is soft. Right for: an older adult with vague abdominal pain and tenderness.\nC: Depression gives appetite and sleep changes but not an irregular pulse of 138. Right for: low mood with appetite and sleep changes and a normal pulse.\nD: Hyperthyroidism also presents with new atrial fibrillation, but her TSH is normal. Right for: new AF with a low TSH.\nRed herring: The granddaughter's move tempts depression and the flu shot offers an innocent reason for fatigue. The irregular pulse and normal TSH decide it.\nTakeaway: Geriatric syndromes include weakness, falls, delirium, incontinence, functional decline and weight loss.",
    "l": [
     "W7 9.6"
    ]
@@ -212,7 +212,7 @@
     "They are mechanical falls, since each one began with a trip on the rug"
    ],
    "a": 2,
-   "e": "Correct: C. Falls are almost always multifactorial. Her intrinsic causes are poor vision, weakness and poor balance. Her extrinsic causes are lorazepam, atenolol, alcohol, the rug, poor lighting, stairs and her pet.\nA: The dog is one extrinsic cause among several.\nB: Vision is one intrinsic cause among several.\nD: Falls are associated with injury, disability and death and need assessment, not acceptance as aging.\nE: Never call a fall mechanical. Calling it a trip ignores the other causes.\nRed herring: Her son's insurance request and her own story of a trip both push the label mechanical fall. Her drugs, postural drop and vision all add to the risk.\nTakeaway: Benzodiazepines and beta-blockers are high-risk drug classes for falls in older adults.",
+   "e": "Correct: C. Falls are almost always multifactorial. Her intrinsic causes are poor vision, weakness and poor balance. Her extrinsic causes are lorazepam, atenolol, alcohol, the rug, poor lighting, stairs and her pet.\nA: The dog is one extrinsic cause among several. Right for: no case.\nB: Vision is one intrinsic cause among several. Right for: no case.\nD: Falls are associated with injury, disability and death and need assessment, not acceptance as aging. Right for: no case.\nE: Never call a fall mechanical. Calling it a trip ignores the other causes. Right for: no case.\nRed herring: Her son's insurance request and her own story of a trip both push the label mechanical fall. Her drugs, postural drop and vision all add to the risk.\nTakeaway: Benzodiazepines and beta-blockers are high-risk drug classes for falls in older adults.",
    "l": [
     "W7 9.7",
     "W7 9.8"
@@ -229,7 +229,7 @@
     "Cervical spinal cord"
    ],
    "a": 3,
-   "e": "Correct: D. Paraparesis with UMN signs (spasticity, brisk reflexes, Babinski) and normal arms localizes to the thoracic spinal cord. Bladder symptoms and a sensory level support a cord lesion.\nA: Lumbar roots also cause paraparesis, but with LMN signs: reduced reflexes and flexor or absent plantars.\nB: The NMJ affects the eyes and swallowing and gives LMN findings.\nC: A brain lesion gives hemibody, face or cranial nerve signs.\nE: A cervical cord lesion gives quadriparesis. Her arms are normal.\nRed herring: Her back injury points to the lumbar roots and her sister's MS points to the brain. The UMN signs in both legs only and normal arms place it in the thoracic cord.\nTakeaway: Paraparesis: thoracic spinal cord (UMN) or lumbar roots (LMN).",
+   "e": "Correct: D. Paraparesis with UMN signs (spasticity, brisk reflexes, Babinski) and normal arms localizes to the thoracic spinal cord. Bladder symptoms and a sensory level support a cord lesion.\nA: Lumbar roots also cause paraparesis, but with LMN signs: reduced reflexes and flexor or absent plantars. Right for: leg weakness with low reflexes.\nB: The NMJ affects the eyes and swallowing and gives LMN findings. Right for: fatigable ptosis and weakness.\nC: A brain lesion gives hemibody, face or cranial nerve signs. Right for: weakness of one side of the body and face.\nE: A cervical cord lesion gives quadriparesis. Her arms are normal. Right for: UMN weakness in all four limbs.\nRed herring: Her back injury points to the lumbar roots and her sister's MS points to the brain. The UMN signs in both legs only and normal arms place it in the thoracic cord.\nTakeaway: Paraparesis: thoracic spinal cord (UMN) or lumbar roots (LMN).",
    "l": [
     "W7 6.4",
     "W7 6.3"
@@ -246,7 +246,7 @@
     "Tumour, a subacute cause over days to weeks"
    ],
    "a": 4,
-   "e": "Correct: E. Weakness that worsens over days to weeks is subacute. The subacute DDx is inflammation, infection, tumour or toxic. Her cancer history and night pain point to tumour, and she has no fever or toxic exposure.\nA: Hereditary causes are chronic, and no one in her family is affected.\nB: Migraine aura is hyperacute and resolves over minutes.\nC: Degenerative causes are chronic, over many months to years.\nD: Stroke is hyperacute, over seconds to minutes. Her course is three weeks.\nRed herring: Her father's stroke tempts B and her sister's MS tempts inflammation. The subacute course with a cancer history points to tumour.\nTakeaway: Time course drives the DDx: hyperacute, acute, subacute, chronic.",
+   "e": "Correct: E. Weakness that worsens over days to weeks is subacute. The subacute DDx is inflammation, infection, tumour or toxic. Her cancer history and night pain point to tumour, and she has no fever or toxic exposure.\nA: Hereditary causes are chronic, and no one in her family is affected. Right for: slow decline over years with an affected relative.\nB: Migraine aura is hyperacute and resolves over minutes. Right for: a deficit that comes and goes over minutes.\nC: Degenerative causes are chronic, over many months to years. Right for: slow decline over months to years.\nD: Stroke is hyperacute, over seconds to minutes. Her course is three weeks. Right for: a sudden deficit.\nRed herring: Her father's stroke tempts B and her sister's MS tempts inflammation. The subacute course with a cancer history points to tumour.\nTakeaway: Time course drives the DDx: hyperacute, acute, subacute, chronic.",
    "l": [
     "W7 6.5"
    ]
@@ -262,7 +262,7 @@
     "Occupational therapist, to assess her function, mobility and home safety"
    ],
    "a": 0,
-   "e": "Correct: A. The pharmacist reviews medications for indications, renal dosing and interactions, and helps with medication aids such as a dosette or blister packing.\nB: The social worker helps with living options and caregiver burden, the daughter's later concern.\nC: The physiotherapist addresses falls and gait aids, not medication errors.\nD: The dietitian addresses her weight loss, not the medication errors.\nE: The OT assesses function, mobility, cognition and safety at home.\nRed herring: The daughter's wish for one person tempts the social worker, and the weight loss tempts the dietitian. The double dosing calls for the pharmacist.\nTakeaway: OT is also a source of knowledge on community resources.",
+   "e": "Correct: A. The pharmacist reviews medications for indications, renal dosing and interactions, and helps with medication aids such as a dosette or blister packing.\nB: The social worker helps with living options and caregiver burden, the daughter's later concern. Right for: the daughter's caregiver burden.\nC: The physiotherapist addresses falls and gait aids, not medication errors. Right for: her fall risk and walker.\nD: The dietitian addresses her weight loss, not the medication errors. Right for: her weight loss.\nE: The OT assesses function, mobility, cognition and safety at home. Right for: a home safety assessment.\nRed herring: The daughter's wish for one person tempts the social worker, and the weight loss tempts the dietitian. The double dosing calls for the pharmacist.\nTakeaway: OT is also a source of knowledge on community resources.",
    "l": [
     "W7 10.1",
     "W7 10.2"
@@ -279,7 +279,7 @@
     "Alzheimer Society First Link, for education series and support groups"
    ],
    "a": 2,
-   "e": "Correct: C. DriveAble serves senior drivers with cognitive change, with the DCAT cognitive tool and the DORE on-road evaluation.\nA: Home and Community Care provides in-home services, not driving assessment.\nB: DARP is for ages 16+ with physical, medical or vision changes affecting driving. His issue is cognitive.\nD: McCormick is a dementia day program in London, not a driving assessment.\nE: First Link gives education and support groups, his wife's need, not a driving assessment.\nRed herring: The neighbour's suggestion tempts DARP. His problem is cognitive change, not a physical or vision change.\nTakeaway: Barriers to the Parkwood program are cost and geography.",
+   "e": "Correct: C. DriveAble serves senior drivers with cognitive change, with the DCAT cognitive tool and the DORE on-road evaluation.\nA: Home and Community Care provides in-home services, not driving assessment. Right for: nursing, OT and PT at home.\nB: DARP is for ages 16+ with physical, medical or vision changes affecting driving. His issue is cognitive. Right for: a driver with a physical or vision change.\nD: McCormick is a dementia day program in London, not a driving assessment. Right for: a day program for a person with dementia.\nE: First Link gives education and support groups, his wife's need, not a driving assessment. Right for: his wife.\nRed herring: The neighbour's suggestion tempts DARP. His problem is cognitive change, not a physical or vision change.\nTakeaway: Barriers to the Parkwood program are cost and geography.",
    "l": [
     "W7 10.3"
    ]
@@ -295,7 +295,7 @@
     "Start citalopram, since an SSRI is the drug choice for BPSD"
    ],
    "a": 0,
-   "e": "Correct: A. After describing the symptoms, DICE moves to investigate causes. His five days without a bowel movement and tender abdomen point to constipation, a trigger to treat first.\nB: Benzodiazepines are not first choice for agitation in older adults.\nC: Antipsychotics are a last resort and not first choice for BPSD.\nD: Feeding tubes are not recommended in advanced dementia.\nE: An SSRI is the drug option, but triggers are looked for first.\nRed herring: The nurse's past success with an antipsychotic and the lorazepam suggestion tempt drug treatment. His firm abdomen is the trigger to find.\nTakeaway: Non-pharmacologic management first: distraction and looking for triggers.",
+   "e": "Correct: A. After describing the symptoms, DICE moves to investigate causes. His five days without a bowel movement and tender abdomen point to constipation, a trigger to treat first.\nB: Benzodiazepines are not first choice for agitation in older adults. Right for: no case.\nC: Antipsychotics are a last resort and not first choice for BPSD. Right for: severe, dangerous agitation after other steps fail.\nD: Feeding tubes are not recommended in advanced dementia. Right for: no case.\nE: An SSRI is the drug option, but triggers are looked for first. Right for: BPSD that persists once triggers are treated.\nRed herring: The nurse's past success with an antipsychotic and the lorazepam suggestion tempt drug treatment. His firm abdomen is the trigger to find.\nTakeaway: Non-pharmacologic management first: distraction and looking for triggers.",
    "l": [
     "W7 7.6"
    ]
@@ -310,7 +310,7 @@
     "Annual low-dose CT scan for lung cancer"
    ],
    "a": 2,
-   "e": "Correct: C. Men 65-80 get a one-time ultrasound screen for abdominal aortic aneurysm.\nA: ECG and CXR are not ordered for routine screening.\nB: PSA screening for prostate cancer is not recommended.\nD: Lung cancer screening needs a 30 pack-year history and age 55-74. He has 25 pack-years.\nRed herring: His brother's prostate cancer tempts C, and his smoking tempts B. He falls short of 30 pack-years.\nTakeaway: Lung cancer screening: annual low-dose CT, up to 3 consecutive times.",
+   "e": "Correct: C. Men 65-80 get a one-time ultrasound screen for abdominal aortic aneurysm.\nA: ECG and CXR are not ordered for routine screening. Right for: no case.\nB: PSA screening for prostate cancer is not recommended. Right for: no case.\nD: Lung cancer screening needs a 30 pack-year history and age 55-74. He has 25 pack-years. Right for: a 55 to 74 year old with 30 or more pack-years.\nRed herring: His brother's prostate cancer tempts C, and his smoking tempts B. He falls short of 30 pack-years.\nTakeaway: Lung cancer screening: annual low-dose CT, up to 3 consecutive times.",
    "l": [
     "W7 2.3",
     "W7 2.2"
@@ -326,7 +326,7 @@
     "1 injection at age 65 and none after"
    ],
    "a": 0,
-   "e": "Correct: A. Shingrix is 2 injections, 2-6 months apart, for adults 65-70.\nB: A booster every 10 years is the tetanus schedule.\nC: The interval is months, not weeks.\nD: One injection at 65 is the Pneumovax pattern for adults 65+.\nRed herring: Her friend's one-shot claim tempts C. Tetanus every 10 years tempts B.",
+   "e": "Correct: A. Shingrix is 2 injections, 2-6 months apart, for adults 65-70.\nB: A booster every 10 years is the tetanus schedule. Right for: tetanus.\nC: The interval is months, not weeks. Right for: no case.\nD: One injection at 65 is the Pneumovax pattern for adults 65+. Right for: Pneumovax.\nRed herring: Her friend's one-shot claim tempts C. Tetanus every 10 years tempts B.",
    "l": [
     "W7 2.6"
    ]
@@ -341,7 +341,7 @@
     "Healthy aging"
    ],
    "a": 0,
-   "e": "Correct: A. Life span is the maximum obtainable age for a species, defined by the oldest living individual, 122 years for humans.\nB: A super-centenarian is a person who has lived to or past their 110th birthday.\nC: Life expectancy is the average number of years a person expects to live based on year of birth and given age.\nD: Healthy aging is a lifelong process of optimizing opportunities for health.\nRed herring: The reader's claim confuses life span with life expectancy.",
+   "e": "Correct: A. Life span is the maximum obtainable age for a species, defined by the oldest living individual, 122 years for humans.\nB: A super-centenarian is a person who has lived to or past their 110th birthday. Right for: anyone aged 110 or more.\nC: Life expectancy is the average number of years a person expects to live based on year of birth and given age. Right for: the average lifetime of Canadians born today.\nD: Healthy aging is a lifelong process of optimizing opportunities for health. Right for: staying well with age.\nRed herring: The reader's claim confuses life span with life expectancy.",
    "l": [
     "W7 1.3"
    ]
@@ -356,7 +356,7 @@
     "Found in only some individuals"
    ],
    "a": 3,
-   "e": "Correct: D. Normal aging is cumulative, progressive, universal, intrinsic and deleterious. A change found in only some individuals is not universal, which marks it as disease-related.\nA: Cumulative over time is a criterion.\nB: Progressive in nature is a criterion.\nC: Intrinsic and deleterious are both criteria.\nRed herring: Getting older tempts calling any change aging. Universality separates aging from disease.\nTakeaway: Disease-related changes occur in an individual due to disease and are not universal.",
+   "e": "Correct: D. Normal aging is cumulative, progressive, universal, intrinsic and deleterious. A change found in only some individuals is not universal, which marks it as disease-related.\nA: True. Cumulative over time is a criterion. Right for: a criterion of normal aging.\nB: True. Progressive in nature is a criterion. Right for: a criterion of normal aging.\nC: True. Intrinsic and deleterious are both criteria. Right for: a criterion of normal aging.\nRed herring: Getting older tempts calling any change aging. Universality separates aging from disease.\nTakeaway: Disease-related changes occur in an individual due to disease and are not universal.",
    "l": [
     "W7 1.4",
     "W7 1.5"
@@ -372,7 +372,7 @@
     "100 beats per minute"
    ],
    "a": 2,
-   "e": "Correct: C. Maximal heart rate declines with age as 200 minus age. 200 minus 80 is 120.\nA: 140 uses 220 minus age, which is not the rule in the notes.\nB: 160 is the value for a 40-year-old, his age as a marathoner.\nD: 100 subtracts 100 from his age-adjusted value.\nRed herring: His marathon history tempts using his younger age.\nTakeaway: Aging also stiffens the ventricles, giving diastolic dysfunction.",
+   "e": "Correct: C. Maximal heart rate declines with age as 200 minus age. 200 minus 80 is 120.\nA: 140 uses 220 minus age, which is not the rule in the notes. Right for: no case in the notes.\nB: 160 is the value for a 40-year-old, his age as a marathoner. Right for: a 40-year-old.\nD: 100 is too low. Right for: a 100-year-old.\nRed herring: His marathon history tempts using his younger age.\nTakeaway: Aging also stiffens the ventricles, giving diastolic dysfunction.",
    "l": [
     "W7 1.6"
    ]
@@ -387,7 +387,7 @@
     "An IADL, food preparation"
    ],
    "a": 1,
-   "e": "Correct: B. Accounting is an IADL in SHAFT: shopping, housework, accounting, food preparation, telephone.\nA: Hygiene is an ADL in DEATH, and she bathes herself.\nC: Dressing is an ADL, and she dresses herself.\nD: Food preparation is an IADL, but she still cooks.\nRed herring: Her son's help tempts calling it an ADL loss. Paying bills falls under accounting.",
+   "e": "Correct: B. Accounting is an IADL in SHAFT: shopping, housework, accounting, food preparation, telephone.\nA: Hygiene is an ADL in DEATH, and she bathes herself. Right for: a patient who cannot wash herself.\nC: Dressing is an ADL, and she dresses herself. Right for: a patient who cannot dress herself.\nD: Food preparation is an IADL, but she still cooks. Right for: a patient who can no longer cook.\nRed herring: Her son's help tempts calling it an ADL loss. Paying bills falls under accounting.",
    "l": [
     "W7 3.1"
    ]
@@ -402,7 +402,7 @@
     "Antimicrobials only if she is over 85 years old"
    ],
    "a": 1,
-   "e": "Correct: B. Don't use antimicrobials to treat bacteriuria in older adults unless specific urinary tract symptoms are present.\nA: A repeat culture does not change the rule. Symptoms decide.\nC: Treating bacteriuria without symptoms goes against the recommendation.\nD: Age does not change the recommendation.\nRed herring: The family's request to be safe tempts treatment.",
+   "e": "Correct: B. Don't use antimicrobials to treat bacteriuria in older adults unless specific urinary tract symptoms are present.\nA: A repeat culture does not change the rule. Symptoms decide. Right for: no case.\nC: Treating bacteriuria without symptoms goes against the recommendation. Right for: no case.\nD: Age does not change the recommendation. Right for: no case.\nRed herring: The family's request to be safe tempts treatment.",
    "l": [
     "W7 2.6"
    ]
@@ -417,7 +417,7 @@
     "Activity limitation, impairment, participation restriction"
    ],
    "a": 0,
-   "e": "Correct: A. Paralysis is an impairment of body function. Difficulty eating is an activity limitation. Discrimination in employment is a participation restriction.\nB: The order is reversed.\nC: Eating difficulty is an activity limitation, and the job refusal is a participation restriction.\nD: Paralysis is an impairment, not an activity limitation.\nRed herring: All three problems stem from the stroke, which tempts lumping them together.",
+   "e": "Correct: A. Paralysis is an impairment of body function. Difficulty eating is an activity limitation. Discrimination in employment is a participation restriction.\nB: The order is reversed. Right for: no case.\nC: Eating difficulty is an activity limitation, and the job refusal is a participation restriction. Right for: no case.\nD: Paralysis is an impairment, not an activity limitation. Right for: no case.\nRed herring: All three problems stem from the stroke, which tempts lumping them together.",
    "l": [
     "W7 9.3"
    ]
@@ -432,7 +432,7 @@
     "Right leg loses vibration, left leg loses pain and temperature"
    ],
    "a": 3,
-   "e": "Correct: D. The dorsal column carries vibration and proprioception ipsilateral in the cord and crosses in the medulla. The spinothalamic tract crosses at entry to the cord and runs contralateral.\nA: A right-sided lesion spares the left dorsal column.\nB: The tracts are reversed.\nC: The spinothalamic fibres from the left leg run in the right cord and are lost.\nRed herring: The single-sided wound tempts a single-sided sensory loss.",
+   "e": "Correct: D. The dorsal column carries vibration and proprioception ipsilateral in the cord and crosses in the medulla. The spinothalamic tract crosses at entry to the cord and runs contralateral.\nA: A right-sided lesion spares the left dorsal column. Right for: a lesion of both dorsal columns.\nB: The tracts are reversed. Right for: a left-sided cord lesion.\nC: The spinothalamic fibres from the left leg run in the right cord and are lost. Right for: a right peripheral nerve or root lesion.\nRed herring: The single-sided wound tempts a single-sided sensory loss.",
    "l": [
     "W7 6.2"
    ]
@@ -447,7 +447,7 @@
     "Cerebellum"
    ],
    "a": 3,
-   "e": "Correct: D. Cerebellar lesions do not cause weakness but cause difficulties with coordination of speech, swallowing, limbs and gait.\nA: An anterior horn cell lesion causes LMN weakness.\nB: The internal capsule carries descending motor axons, and a lesion causes weakness.\nC: A motor cortex lesion causes contralateral weakness.\nRed herring: His wife's belief that he is weak tempts a motor tract lesion. His strength is normal.\nTakeaway: Basal ganglia dysfunction also spares strength but causes slow or excessive movement.",
+   "e": "Correct: D. Cerebellar lesions do not cause weakness but cause difficulties with coordination of speech, swallowing, limbs and gait.\nA: An anterior horn cell lesion causes LMN weakness. Right for: weakness with wasting and fasciculations.\nB: The internal capsule carries descending motor axons, and a lesion causes weakness. Right for: weakness of one side of the body.\nC: A motor cortex lesion causes contralateral weakness. Right for: weakness of the opposite side.\nRed herring: His wife's belief that he is weak tempts a motor tract lesion. His strength is normal.\nTakeaway: Basal ganglia dysfunction also spares strength but causes slow or excessive movement.",
    "l": [
     "W7 6.1",
     "W7 6.2"
@@ -463,7 +463,7 @@
     "Less education"
    ],
    "a": 0,
-   "e": "Correct: A. Mid-life risk factors are hearing loss, traumatic brain injury, hypertension, alcohol over 21 units per week and obesity.\nB: Family history is not listed as a modifiable stage factor.\nC: Social isolation is a later-life risk factor.\nD: Less education is the early-life risk factor.\nRed herring: His mother's Alzheimer disease tempts D, but it is not modifiable.\nTakeaway: About 40% of dementia risk is potentially modifiable.",
+   "e": "Correct: A. Mid-life risk factors are hearing loss, traumatic brain injury, hypertension, alcohol over 21 units per week and obesity.\nB: Family history is not listed as a modifiable stage factor. Right for: no case.\nC: Social isolation is a later-life risk factor. Right for: a later-life risk factor.\nD: Less education is the early-life risk factor. Right for: the early-life risk factor.\nRed herring: His mother's Alzheimer disease tempts D, but it is not modifiable.\nTakeaway: About 40% of dementia risk is potentially modifiable.",
    "l": [
     "W7 7.2"
    ]
@@ -478,7 +478,7 @@
     "Anticholinergics"
    ],
    "a": 3,
-   "e": "Correct: D. Anticholinergics cause falls, drowsiness and dizziness. Examples are dimenhydrinate and amitriptyline.\nA: Antipsychotics include risperidone, haloperidol and quetiapine.\nB: Opioids include morphine, Tylenol 3 and oxycodone.\nC: Benzodiazepines include lorazepam and diazepam.\nRed herring: Her new glasses offer an innocent reason for the fall.",
+   "e": "Correct: D. Anticholinergics cause falls, drowsiness and dizziness. Examples are dimenhydrinate and amitriptyline.\nA: Antipsychotics include risperidone, haloperidol and quetiapine. Right for: risperidone, haloperidol or quetiapine.\nB: Opioids include morphine, Tylenol 3 and oxycodone. Right for: morphine or oxycodone.\nC: Benzodiazepines include lorazepam and diazepam. Right for: lorazepam or diazepam.\nRed herring: Her new glasses offer an innocent reason for the fall.",
    "l": [
     "W7 2.5"
    ]

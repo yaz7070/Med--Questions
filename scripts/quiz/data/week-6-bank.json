@@ -13,7 +13,7 @@
     "Simple cyst"
    ],
    "a": 1,
-   "e": "Correct: B. A single firm, mobile, well-demarcated, well-circumscribed solid nodule in a young woman fits a fibroadenoma, a benign neoplasm of the breast.\nA: Fat necrosis falls under trauma in VITAMIN C&D, but her mass is a smooth, mobile solid nodule and the bump was minor.\nC: An abscess is a collection of pus with acute inflammation. She has no fever, redness or warmth.\nD: Fibrocystic change gives lumpy, nodular breasts with pain that varies through the cycle.\nE: A cyst is a fluid-filled sac that collapses when fluid is removed. Her mass is solid on ultrasound.\nRed herring: The cupboard injury tempts fat necrosis, her roommate's abscess tempts infection, and her aunt tempts cancer. A single smooth, mobile, solid mass in a young woman fits a fibroadenoma.\nTakeaway: Ultrasound is the first modality for a palpable lump in women under 30.",
+   "e": "Correct: B. A single firm, mobile, well-demarcated, well-circumscribed solid nodule in a young woman fits a fibroadenoma, a benign neoplasm of the breast.\nA: Fat necrosis falls under trauma in VITAMIN C&D, but her mass is a smooth, mobile solid nodule and the bump was minor. Right for: a firm, irregular lump after real breast trauma.\nC: An abscess is a collection of pus with acute inflammation. She has no fever, redness or warmth. Right for: a hot, red, tender lump with fever, often while breastfeeding.\nD: Fibrocystic change gives lumpy, nodular breasts with pain that varies through the cycle. Right for: lumpy, tender breasts that change with the cycle.\nE: A cyst is a fluid-filled sac that collapses when fluid is removed. Her mass is solid on ultrasound. Right for: a fluid-filled lump on ultrasound.\nRed herring: The cupboard injury tempts fat necrosis, her roommate's abscess tempts infection, and her aunt tempts cancer. A single smooth, mobile, solid mass in a young woman fits a fibroadenoma.\nTakeaway: Ultrasound is the first modality for a palpable lump in women under 30.",
    "l": [
     "W6 2.4",
     "W6 2.3"
@@ -30,7 +30,7 @@
     "Breast MRI screening, since her mother had breast cancer at 70, which places her in the high-risk group"
    ],
    "a": 3,
-   "e": "Correct: D. Ultrasound is primarily diagnostic for a palpable lump, and mammography serves diagnostics too. Biopsy is ultrasound or mammography guided. No blood or urine test helps identify the type of breast mass.\nA: Lab tests have no role in diagnosing a breast mass.\nB: A palpable mass needs diagnostic imaging now, whatever her age.\nC: Full body CT is done after biopsy for staging, not for workup or screening.\nE: MRI screening is for high-risk groups, such as a first degree relative carrier of a gene mutation or 25% or more lifetime risk.\nRed herring: Her friend's tumour marker advice and her request for CT are traps. Her mother's cancer at 70 does not make her high risk for MRI screening.\nTakeaway: CT is used for staging after biopsy. MRI is used for high-risk screening and local staging.",
+   "e": "Correct: D. Ultrasound is primarily diagnostic for a palpable lump, and mammography serves diagnostics too. Biopsy is ultrasound or mammography guided. No blood or urine test helps identify the type of breast mass.\nA: Lab tests have no role in diagnosing a breast mass. Right for: no case.\nB: A palpable mass needs diagnostic imaging now, whatever her age. Right for: an average-risk woman with no symptoms under 50.\nC: Full body CT is done after biopsy for staging, not for workup or screening. Right for: staging after a cancer diagnosis.\nE: MRI screening is for high-risk groups, such as a first degree relative carrier of a gene mutation or 25% or more lifetime risk. Right for: a woman at high risk with no lump.\nRed herring: Her friend's tumour marker advice and her request for CT are traps. Her mother's cancer at 70 does not make her high risk for MRI screening.\nTakeaway: CT is used for staging after biopsy. MRI is used for high-risk screening and local staging.",
    "l": [
     "W6 3.2",
     "W6 1.3"
@@ -47,7 +47,7 @@
     "Refer for genetic counselling and testing for her mother's known variant"
    ],
    "a": 4,
-   "e": "Correct: E. She has early-onset breast cancer, breast and ovarian cancer in one person, bilateral breast cancer and Ashkenazi background on one side. Her mother's mutation is confirmed, so testing Rebecca for the known variant after counselling fits. Results would change her management.\nA: Hereditary cancer genes pass through either parent in a Mendelian pattern.\nB: Patients having genetic testing should have genetic counselling to interpret the results, under non-maleficence.\nC: HBOC carriers start annual mammogram and MRI at 30, so she would need much earlier screening if positive.\nD: Avoid testing children for adult-onset conditions.\nRed herring: Her partner's worry and her friends' screening age tempt doing nothing special. Her family pattern and her mother's confirmed BRCA1 variant support counselling and testing.\nTakeaway: Confirm a mutation in an affected relative first before testing an unaffected relative.",
+   "e": "Correct: E. She has early-onset breast cancer, breast and ovarian cancer in one person, bilateral breast cancer and Ashkenazi background on one side. Her mother's mutation is confirmed, so testing Rebecca for the known variant after counselling fits. Results would change her management.\nA: Hereditary cancer genes pass through either parent in a Mendelian pattern. Right for: no case.\nB: Patients having genetic testing should have genetic counselling to interpret the results, under non-maleficence. Right for: no case.\nC: HBOC carriers start annual mammogram and MRI at 30, so she would need much earlier screening if positive. Right for: an average-risk woman.\nD: Avoid testing children for adult-onset conditions. Right for: no case.\nRed herring: Her partner's worry and her friends' screening age tempt doing nothing special. Her family pattern and her mother's confirmed BRCA1 variant support counselling and testing.\nTakeaway: Confirm a mutation in an affected relative first before testing an unaffected relative.",
    "l": [
     "W6 6.3",
     "W6 7.11"
@@ -64,7 +64,7 @@
     "It is stage IV because cancer was found in the lymph nodes, and it is high grade"
    ],
    "a": 0,
-   "e": "Correct: A. Stage III cancer is larger and has possibly spread to surrounding tissues or lymph nodes. M0 means no distant metastasis, so it is not stage IV. Poorly differentiated, highly proliferative cells are high grade and aggressive.\nB: Low grade cells resemble normal cells. His are poorly differentiated.\nC: Stage describes size and spread. Grade describes how the cells look.\nD: Stage 0 is in situ. His tumour invades the muscle and nodes.\nE: Stage IV means spread to at least one other organ. M0 rules that out.\nRed herring: His wife's fear and the mention of nodes tempt stage IV, and his brother's history tempts stage 0. N1 with M0 is stage III.\nTakeaway: T is local growth, N is lymphatic spread, M is hematogenous spread.",
+   "e": "Correct: A. Stage III cancer is larger and has possibly spread to surrounding tissues or lymph nodes. M0 means no distant metastasis, so it is not stage IV. Poorly differentiated, highly proliferative cells are high grade and aggressive.\nB: Low grade cells resemble normal cells. His are poorly differentiated. Right for: a cancer limited to the bowel wall with well differentiated cells.\nC: Stage describes size and spread. Grade describes how the cells look. Right for: no case.\nD: Stage 0 is in situ. His tumour invades the muscle and nodes. Right for: carcinoma in situ.\nE: Stage IV means spread to at least one other organ. M0 rules that out. Right for: a cancer with distant metastasis (M1).\nRed herring: His wife's fear and the mention of nodes tempt stage IV, and his brother's history tempts stage 0. N1 with M0 is stage III.\nTakeaway: T is local growth, N is lymphatic spread, M is hematogenous spread.",
    "l": [
     "W6 4.2",
     "W6 6.4"
@@ -81,7 +81,7 @@
     "Benign neoplasm with no risk of progression"
    ],
    "a": 0,
-   "e": "Correct: A. Carcinoma in situ, or high grade dysplasia, is pre-malignant. Dysplastic cells involve the entire epithelial thickness and push against an intact basement membrane.\nB: A malignant neoplasm has broken past the basement membrane.\nC: Her dysplasia involves the full thickness, not only part.\nD: Metastasis is spread to other tissues.\nE: Dysplasia is a pre-malignant change, not a benign neoplasm.\nRed herring: Her sister's spread cancer and her own fear tempt malignant or metastatic labels. The intact basement membrane keeps it pre-malignant.\nTakeaway: Pap tests screen for cervical pre-cancer, and HPV vaccination prevents HPV infection.",
+   "e": "Correct: A. Carcinoma in situ, or high grade dysplasia, is pre-malignant. Dysplastic cells involve the entire epithelial thickness and push against an intact basement membrane.\nB: A malignant neoplasm has broken past the basement membrane. Right for: invasive cancer.\nC: Her dysplasia involves the full thickness, not only part. Right for: dysplasia limited to the lower layers.\nD: Metastasis is spread to other tissues. Right for: cancer found far from its origin.\nE: Dysplasia is a pre-malignant change, not a benign neoplasm. Right for: a fibroadenoma or lipoma.\nRed herring: Her sister's spread cancer and her own fear tempt malignant or metastatic labels. The intact basement membrane keeps it pre-malignant.\nTakeaway: Pap tests screen for cervical pre-cancer, and HPV vaccination prevents HPV infection.",
    "l": [
     "W6 4.3",
     "W6 4.1"
@@ -98,7 +98,7 @@
     "Hepatitis B virus from his brother"
    ],
    "a": 1,
-   "e": "Correct: B. The Southeast Asian liver fluke, Opisthorchis viverrini, causes cholangiocarcinoma, a bile duct cancer. Raw freshwater fish is the clue in his history.\nA: HCV causes hepatocellular carcinoma, and he tested negative.\nC: H. pylori causes gastric cancer.\nD: Schistosoma causes bladder cancer.\nE: HBV causes hepatocellular carcinoma, and he tested negative.\nRed herring: His brother's hepatitis B and his past H. pylori tempt the wrong carcinogen. The bile duct site and raw fish point to the liver fluke.\nTakeaway: EBV links to nasopharyngeal cancer, Burkitt and Hodgkin lymphoma.",
+   "e": "Correct: B. The Southeast Asian liver fluke, Opisthorchis viverrini, causes cholangiocarcinoma, a bile duct cancer. Raw freshwater fish is the clue in his history.\nA: HCV causes hepatocellular carcinoma, and he tested negative. Right for: liver cancer in a patient with chronic HCV.\nC: H. pylori causes gastric cancer. Right for: stomach cancer.\nD: Schistosoma causes bladder cancer. Right for: bladder cancer.\nE: HBV causes hepatocellular carcinoma, and he tested negative. Right for: liver cancer in a patient with chronic HBV.\nRed herring: His brother's hepatitis B and his past H. pylori tempt the wrong carcinogen. The bile duct site and raw fish point to the liver fluke.\nTakeaway: EBV links to nasopharyngeal cancer, Burkitt and Hodgkin lymphoma.",
    "l": [
     "W6 7.7"
    ]
@@ -114,7 +114,7 @@
     "FIT every 2 years"
    ],
    "a": 4,
-   "e": "Correct: E. Asymptomatic adults 50 to 74 who are not high risk screen with FIT every 2 years, or flexible sigmoidoscopy or colonoscopy every 10 years. FIT is the simpler option he wants.\nA: High risk means a first degree relative with CRC. An uncle at 80 is not first degree.\nB: PSA is not part of colorectal screening and is controversial.\nC: Colonoscopy for screening is every 10 years, not yearly.\nD: Screening is for asymptomatic people.\nRed herring: His uncle's colon cancer tempts the high-risk path, and his friend's advice tempts yearly colonoscopy. An uncle is not a first degree relative.\nTakeaway: FIT detects human heme, with a sensitivity of 92.3%.",
+   "e": "Correct: E. Asymptomatic adults 50 to 74 who are not high risk screen with FIT every 2 years, or flexible sigmoidoscopy or colonoscopy every 10 years. FIT is the simpler option he wants.\nA: High risk means a first degree relative with CRC. An uncle at 80 is not first degree. Right for: a patient whose parent or sibling had colorectal cancer.\nB: PSA is not part of colorectal screening and is controversial. Right for: no case.\nC: Colonoscopy for screening is every 10 years, not yearly. Right for: no case.\nD: Screening is for asymptomatic people. Right for: no case.\nRed herring: His uncle's colon cancer tempts the high-risk path, and his friend's advice tempts yearly colonoscopy. An uncle is not a first degree relative.\nTakeaway: FIT detects human heme, with a sensitivity of 92.3%.",
    "l": [
     "W6 7.11",
     "W6 3.3"
@@ -131,7 +131,7 @@
     "Continue Pap tests every 3 years for the rest of her life, since cervical cancer risk never ends"
    ],
    "a": 3,
-   "e": "Correct: D. Cervical screening runs from 25 to 70 every 3 years. Women over 70 with 3 or more successive negative tests in the last 10 years are out.\nA: Being widowed does not restart screening.\nB: The interval is every 3 years, and she qualifies to stop.\nC: Ultrasound is not a cervical screening test.\nE: Screening stops at 70 for women with adequate negative results.\nRed herring: Her friend's ongoing Pap tests and the shingles question are distractors. Her health literacy matters for counselling but does not change the rule.\nTakeaway: Shingrix is publicly funded for ages 65 to 70.",
+   "e": "Correct: D. Cervical screening runs from 25 to 70 every 3 years. Women over 70 with 3 or more successive negative tests in the last 10 years are out.\nA: Being widowed does not restart screening. Right for: no case.\nB: The interval is every 3 years, and she qualifies to stop. Right for: no case.\nC: Ultrasound is not a cervical screening test. Right for: no case.\nE: Screening stops at 70 for women with adequate negative results. Right for: no case.\nRed herring: Her friend's ongoing Pap tests and the shingles question are distractors. Her health literacy matters for counselling but does not change the rule.\nTakeaway: Shingrix is publicly funded for ages 65 to 70.",
    "l": [
     "W6 7.11",
     "W6 8.2"
@@ -148,7 +148,7 @@
     "Perception, by asking again what he now understands"
    ],
    "a": 0,
-   "e": "Correct: A. Empathy means listening for and identifying emotions, finding their source and acknowledging them as they arise. Mr. Grant is crying, so Dr. Lee should respond to the emotion.\nB: More information now ignores his distress.\nC: Invitation was already done.\nD: Strategy comes after emotions are addressed.\nE: Perception was already done.\nRed herring: Mr. Grant's earlier denial tempts a return to perception. The emotion in front of Dr. Lee calls for empathy.\nTakeaway: If a patient is in denial, do not confront it at the first interview.",
+   "e": "Correct: A. Empathy means listening for and identifying emotions, finding their source and acknowledging them as they arise. Mr. Grant is crying, so Dr. Lee should respond to the emotion.\nB: More information now ignores his distress. Right for: after emotions settle, when he wants the facts.\nC: Invitation was already done. Right for: asking how much he wants to know.\nD: Strategy comes after emotions are addressed. Right for: the end of the visit.\nE: Perception was already done. Right for: the start, finding what he already knows.\nRed herring: Mr. Grant's earlier denial tempts a return to perception. The emotion in front of Dr. Lee calls for empathy.\nTakeaway: If a patient is in denial, do not confront it at the first interview.",
    "l": [
     "W6 5.5"
    ]
@@ -164,7 +164,7 @@
     "Tell Jenna the result is benign, since the report does not use the word cancer"
    ],
    "a": 2,
-   "e": "Correct: C. Communication beyond the requisition is needed for clinical-pathological non-concordance, missing information and ambiguous results. Highly suspicious imaging with an indeterminate biopsy and a sparse requisition calls for a direct conversation.\nA: Blood tests have no role in breast mass diagnosis.\nB: Delay with a non-concordant result risks a missed cancer.\nD: The requisition was missing clinical information, which needs correcting.\nE: Atypia that cannot exclude malignancy is not benign.\nRed herring: The sister's reassurance and the assistant's follow-up idea tempt a benign reading. Non-concordance between imaging and pathology needs direct talk with the pathologist.\nTakeaway: Narrative categories: positive, suspicious, atypia cannot exclude malignancy, atypia favour reactive, negative.",
+   "e": "Correct: C. Communication beyond the requisition is needed for clinical-pathological non-concordance, missing information and ambiguous results. Highly suspicious imaging with an indeterminate biopsy and a sparse requisition calls for a direct conversation.\nA: Blood tests have no role in breast mass diagnosis. Right for: no case.\nB: Delay with a non-concordant result risks a missed cancer. Right for: a benign, concordant result.\nD: The requisition was missing clinical information, which needs correcting. Right for: no case.\nE: Atypia that cannot exclude malignancy is not benign. Right for: no case.\nRed herring: The sister's reassurance and the assistant's follow-up idea tempt a benign reading. Non-concordance between imaging and pathology needs direct talk with the pathologist.\nTakeaway: Narrative categories: positive, suspicious, atypia cannot exclude malignancy, atypia favour reactive, negative.",
    "l": [
     "W6 3.6",
     "W6 3.5"
@@ -181,7 +181,7 @@
     "Adjuvant"
    ],
    "a": 2,
-   "e": "Correct: C. Neoadjuvant therapy is given before surgery to shrink tumours.\nA: Palliative care relieves suffering and improves quality of life.\nB: Preventative approaches include prophylactic surgery.\nD: Supportive care includes symptom relief, counselling and social work.\nE: Adjuvant therapy is after surgery for micro-metastatic disease, as her neighbour had.\nRed herring: The neighbour's treatment tempts adjuvant, and the daughter's fear tempts palliative. Chemotherapy before surgery to shrink the tumour is neoadjuvant.\nTakeaway: Medical oncologists give systemic therapy. Radiation oncologists reduce local recurrence.",
+   "e": "Correct: C. Neoadjuvant therapy is given before surgery to shrink tumours.\nA: Palliative care relieves suffering and improves quality of life. Right for: treatment aimed at comfort in incurable disease.\nB: Preventative approaches include prophylactic surgery. Right for: a BRCA carrier having prophylactic surgery.\nD: Supportive care includes symptom relief, counselling and social work. Right for: help with symptoms during treatment.\nE: Adjuvant therapy is after surgery for micro-metastatic disease, as her neighbour had. Right for: chemotherapy given after surgery.\nRed herring: The neighbour's treatment tempts adjuvant, and the daughter's fear tempts palliative. Chemotherapy before surgery to shrink the tumour is neoadjuvant.\nTakeaway: Medical oncologists give systemic therapy. Radiation oncologists reduce local recurrence.",
    "l": [
     "W6 6.2",
     "W6 12.1"
@@ -216,7 +216,7 @@
     "Give the result to her sister-in-law, since family members have a right to know"
    ],
    "a": 2,
-   "e": "Correct: C. Under autonomy, each patient chooses whether to be tested and who knows the results. Testing children for adult-onset conditions is avoided because of stigma, anxiety and vulnerable child parenting.\nA: Autonomy gives Sarah the right to choose who knows her result.\nB: Testing children for adult-onset conditions is avoided.\nD: Beneficence supports offering testing to relatives when the patient agrees, so discussion is still useful.\nE: Family members do not have a right to her result without her consent.\nRed herring: The husband's wish and the sister-in-law's call tempt disclosure or child testing. Autonomy and the rule against testing children decide this.\nTakeaway: Justice: everyone eligible should be offered genetic counselling and testing.",
+   "e": "Correct: C. Under autonomy, each patient chooses whether to be tested and who knows the results. Testing children for adult-onset conditions is avoided because of stigma, anxiety and vulnerable child parenting.\nA: Autonomy gives Sarah the right to choose who knows her result. Right for: no case.\nB: Testing children for adult-onset conditions is avoided. Right for: no case.\nD: Beneficence supports offering testing to relatives when the patient agrees, so discussion is still useful. Right for: no case.\nE: Family members do not have a right to her result without her consent. Right for: no case.\nRed herring: The husband's wish and the sister-in-law's call tempt disclosure or child testing. Autonomy and the rule against testing children decide this.\nTakeaway: Justice: everyone eligible should be offered genetic counselling and testing.",
    "l": [
     "W6 9.1",
     "W6 9.2"
@@ -233,7 +233,7 @@
     "Brain metastasis with edema"
    ],
    "a": 0,
-   "e": "Correct: A. Back pain with new leg weakness, a sensory level and urinary retention in a patient with spinal metastases fits spinal cord compression, a cancer emergency.\nB: Hypercalcemia causes confusion and constipation but not a sensory level.\nC: SVC obstruction causes face and arm swelling.\nD: Febrile neutropenia needs fever.\nE: A brain lesion would not give a sensory level at the umbilicus.\nRed herring: Her opioid and constipation tempt hypercalcemia or drug effect, and the fall tempts trauma. The sensory level and retention point to cord compression.\nTakeaway: Life-threatening breast cancer spread includes metastases compressing the spinal cord or major vessels.",
+   "e": "Correct: A. Back pain with new leg weakness, a sensory level and urinary retention in a patient with spinal metastases fits spinal cord compression, a cancer emergency.\nB: Hypercalcemia causes confusion and constipation but not a sensory level. Right for: confusion, thirst and constipation in metastatic cancer.\nC: SVC obstruction causes face and arm swelling. Right for: face and arm swelling with a mediastinal mass.\nD: Febrile neutropenia needs fever. Right for: fever with a low neutrophil count after chemotherapy.\nE: A brain lesion would not give a sensory level at the umbilicus. Right for: headache, seizures or one-sided weakness.\nRed herring: Her opioid and constipation tempt hypercalcemia or drug effect, and the fall tempts trauma. The sensory level and retention point to cord compression.\nTakeaway: Life-threatening breast cancer spread includes metastases compressing the spinal cord or major vessels.",
    "l": [
     "W6 1.6"
    ]
@@ -249,7 +249,7 @@
     "Angiogenesis gene with gain of function, two hits"
    ],
    "a": 0,
-   "e": "Correct: A. Tumour suppressor genes normally inhibit the cell cycle. They need two hits, both alleles, with loss of function, and carry a family predisposition. Rb is an example.\nB: Proto-oncogenes need a single hit with gain of function, as RET does.\nC: Telomerase lets cells exceed the Hayflick limit and is not the inherited two-hit gene here.\nD: Oncogenes come from gain of function, not loss.\nE: Angiogenesis is a hallmark but not this gene's role.\nRed herring: The RET example tempts the single-hit proto-oncogene answer. The need for a second hit and the cell cycle brake point to a tumour suppressor.\nTakeaway: Two-hit hypothesis: 1st hit hereditary or rare event, 2nd hit gives cancer.",
+   "e": "Correct: A. Tumour suppressor genes normally inhibit the cell cycle. They need two hits, both alleles, with loss of function, and carry a family predisposition. Rb is an example.\nB: Proto-oncogenes need a single hit with gain of function, as RET does. Right for: RET in MEN2.\nC: Telomerase lets cells exceed the Hayflick limit and is not the inherited two-hit gene here. Right for: cells that divide past 60 to 70 times.\nD: Oncogenes come from gain of function, not loss. Right for: no case.\nE: Angiogenesis is a hallmark but not this gene's role. Right for: no case.\nRed herring: The RET example tempts the single-hit proto-oncogene answer. The need for a second hit and the cell cycle brake point to a tumour suppressor.\nTakeaway: Two-hit hypothesis: 1st hit hereditary or rare event, 2nd hit gives cancer.",
    "l": [
     "W6 7.8",
     "W6 7.9"
@@ -266,7 +266,7 @@
     "PSA screening is recommended every year for life, starting at 40 for Black men with a family history"
    ],
    "a": 2,
-   "e": "Correct: C. PSA screening is controversial. Men 55 to 69, with a family history or who are Black, are the groups considered. Of 1000 men tested, 102 will have prostate cancer, 10 might benefit and 1 will escape death.\nA: Infection, trauma, sexual activity and DRE also raise PSA, as with his friend and his own test.\nB: A family history places him in the group considered for screening.\nD: PSA screening is controversial in the notes.\nE: Screening is every 2 to 4 years, from 55 to 69.\nRed herring: His friend's false alarm and his own sex the night before point to other causes of high PSA. They do not change the overall numbers.\nTakeaway: Men 70 or older, or with under 15 years life expectancy, are out.",
+   "e": "Correct: C. PSA screening is controversial. Men 55 to 69, with a family history or who are Black, are the groups considered. Of 1000 men tested, 102 will have prostate cancer, 10 might benefit and 1 will escape death.\nA: Infection, trauma, sexual activity and DRE also raise PSA, as with his friend and his own test. Right for: no case.\nB: A family history places him in the group considered for screening. Right for: no case.\nD: PSA screening is controversial in the notes. Right for: no case.\nE: Screening is every 2 to 4 years, from 55 to 69. Right for: no case.\nRed herring: His friend's false alarm and his own sex the night before point to other causes of high PSA. They do not change the overall numbers.\nTakeaway: Men 70 or older, or with under 15 years life expectancy, are out.",
    "l": [
     "W6 7.11",
     "W6 8.2"
@@ -282,7 +282,7 @@
     "Lymphoma"
    ],
    "a": 2,
-   "e": "Correct: C. Sarcoma arises from connective tissue, nerves and muscles.\nA: Carcinoma arises from epithelial cells, as in his mother's breast cancer.\nB: Melanoma arises from melanocytic cells.\nD: Lymphoma arises from immune and blood cells.\nRed herring: His mother's carcinoma tempts B.",
+   "e": "Correct: C. Sarcoma arises from connective tissue, nerves and muscles.\nA: Carcinoma arises from epithelial cells, as in his mother's breast cancer. Right for: cancer of an epithelium.\nB: Melanoma arises from melanocytic cells. Right for: a pigmented skin cancer.\nD: Lymphoma arises from immune and blood cells. Right for: a cancer of lymph nodes.\nRed herring: His mother's carcinoma tempts B.",
    "l": [
     "W6 4.2"
    ]
@@ -314,7 +314,7 @@
     "Self-sufficiency in growth signals and receptors"
    ],
    "a": 2,
-   "e": "Correct: C. Cancer cells produce telomerase, which lengthens telomeres to overcome the Hayflick limit of 60 to 70 divisions.\nA: p53 mutations help cells avoid apoptosis.\nB: Angiogenesis builds new vessels.\nD: Growth signal self-sufficiency means making their own growth factors.\nRed herring: The student's guess tempts B.",
+   "e": "Correct: C. Cancer cells produce telomerase, which lengthens telomeres to overcome the Hayflick limit of 60 to 70 divisions.\nA: p53 mutations help cells avoid apoptosis. Right for: evasion of apoptosis.\nB: Angiogenesis builds new vessels. Right for: a tumour growing its own blood supply.\nD: Growth signal self-sufficiency means making their own growth factors. Right for: a tumour making its own growth signals.\nRed herring: The student's guess tempts B.",
    "l": [
     "W6 7.8"
    ]
@@ -329,7 +329,7 @@
     "Two-hit hypothesis"
    ],
    "a": 2,
-   "e": "Correct: C. The seed and soil hypothesis says metastatic sites are not chance but an interplay between the cancer cell and the host environment.\nA: Clonality means one cell gives rise to many malignant cells.\nB: Anaplasia means poorly coordinated differentiation.\nD: The two-hit hypothesis concerns tumour suppressor genes.\nRed herring: Random spread is the student's error.",
+   "e": "Correct: C. The seed and soil hypothesis says metastatic sites are not chance but an interplay between the cancer cell and the host environment.\nA: Clonality means one cell gives rise to many malignant cells. Right for: a tumour from one cell.\nB: Anaplasia means poorly coordinated differentiation. Right for: cells that look nothing like their tissue.\nD: The two-hit hypothesis concerns tumour suppressor genes. Right for: Rb in retinoblastoma.\nRed herring: Random spread is the student's error.",
    "l": [
     "W6 7.10"
    ]
@@ -344,7 +344,7 @@
     "Pancreatic"
    ],
    "a": 1,
-   "e": "Correct: B. Canadian cancer mortality ranks lung, colorectum, pancreas, breast, then prostate.\nA: Prostate is fifth.\nC: Breast is fourth overall.\nD: Pancreas is third.\nRed herring: Breast cancer's high incidence tempts B.",
+   "e": "Correct: B. Canadian cancer mortality ranks lung, colorectum, pancreas, breast, then prostate.\nA: Prostate is fifth. Right for: fifth place.\nC: Breast is fourth overall. Right for: fourth place.\nD: Pancreas is third. Right for: third place.\nRed herring: Breast cancer's high incidence tempts B.",
    "l": [
     "W6 7.1"
    ]
@@ -359,7 +359,7 @@
     "Sporadic, 70-85% of cancers"
    ],
    "a": 3,
-   "e": "Correct: D. Sporadic cancer arises from mutations in a single somatic cell, is not transmitted, and makes up 70 to 85% of cancers.\nA: Hereditary cancer has a mutation in every cell.\nB: Hereditary cancer is 5 to 10%.\nC: Familial cancer reflects shared genes and environment.\nRed herring: Her friend's claim tempts familial or hereditary.",
+   "e": "Correct: D. Sporadic cancer arises from mutations in a single somatic cell, is not transmitted, and makes up 70 to 85% of cancers.\nA: Hereditary cancer has a mutation in every cell. Right for: no case, it is 5 to 10% but inherited.\nB: Hereditary cancer is 5 to 10%. Right for: no case.\nC: Familial cancer reflects shared genes and environment. Right for: cancer clustering in a family without a single gene.\nRed herring: Her friend's claim tempts familial or hereditary.",
    "l": [
     "W6 7.5"
    ]
@@ -374,7 +374,7 @@
     "No breast screening until age 50"
    ],
    "a": 1,
-   "e": "Correct: B. Radiation to the chest under 30, at least 8 years ago, puts her in the high-risk group for MRI screening. High-risk women get annual MRI plus mammogram from 30.\nA: Ultrasound is an alternative to MRI in high risk, but not every 5 years.\nC: Average-risk screening does not apply to her.\nD: She is high risk and needs earlier screening.\nRed herring: Her negative family history tempts average-risk screening.",
+   "e": "Correct: B. Radiation to the chest under 30, at least 8 years ago, puts her in the high-risk group for MRI screening. High-risk women get annual MRI plus mammogram from 30.\nA: Ultrasound is an alternative to MRI in high risk, but not every 5 years. Right for: no case.\nC: Average-risk screening does not apply to her. Right for: an average-risk woman.\nD: She is high risk and needs earlier screening. Right for: no case.\nRed herring: Her negative family history tempts average-risk screening.",
    "l": [
     "W6 7.11"
    ]
@@ -389,7 +389,7 @@
     "Tyrosine kinase inhibitor"
    ],
    "a": 2,
-   "e": "Correct: C. PD-L1 binds PD-1 and inhibits T-cell killing. PD-L1 inhibitors are immune checkpoint inhibitors, a type of immunotherapy.\nA: Cytotoxic chemotherapy kills dividing cells broadly.\nB: Endocrine therapy targets hormone-driven cancers.\nD: Tyrosine kinase inhibitors such as imatinib target BCR-ABL1.\nRed herring: The student's label tempts B.",
+   "e": "Correct: C. PD-L1 binds PD-1 and inhibits T-cell killing. PD-L1 inhibitors are immune checkpoint inhibitors, a type of immunotherapy.\nA: Cytotoxic chemotherapy kills dividing cells broadly. Right for: classic chemotherapy.\nB: Endocrine therapy targets hormone-driven cancers. Right for: hormone receptor positive breast or prostate cancer.\nD: Tyrosine kinase inhibitors such as imatinib target BCR-ABL1. Right for: CML treated with imatinib.\nRed herring: The student's label tempts B.",
    "l": [
     "W6 6.1"
    ]
@@ -404,7 +404,7 @@
     "Geography and environmental factors"
    ],
    "a": 0,
-   "e": "Correct: A. The P in GGRAPES is precursor lesions or preneoplastic conditions, such as ulcerative colitis and colon cancer.\nB: Sex refers to slight male excess and sex-specific cancers.\nC: Reproductive history covers breastfeeding, menarche and menopause.\nD: Geography refers to environmental factors.\nRed herring: Her healthy habits point away from modifiable factors.",
+   "e": "Correct: A. The P in GGRAPES is precursor lesions or preneoplastic conditions, such as ulcerative colitis and colon cancer.\nB: Sex refers to slight male excess and sex-specific cancers. Right for: a cancer that occurs in one sex.\nC: Reproductive history covers breastfeeding, menarche and menopause. Right for: early menarche and breast cancer risk.\nD: Geography refers to environmental factors. Right for: a cancer common in one region.\nRed herring: Her healthy habits point away from modifiable factors.",
    "l": [
     "W6 8.3"
    ]
@@ -419,7 +419,7 @@
     "35"
    ],
    "a": 3,
-   "e": "Correct: D. Prophylactic surgery is advised at 35 for BRCA1 and 40 for BRCA2.\nA: 45 is when annual DRE and PSA begin for BRCA-positive men.\nB: 30 is when annual mammogram and MRI begin.\nC: 40 is the age for BRCA2, as her cousin was told.\nRed herring: Her cousin's advice tempts 40.",
+   "e": "Correct: D. Prophylactic surgery is advised at 35 for BRCA1 and 40 for BRCA2.\nA: 45 is when annual DRE and PSA begin for BRCA-positive men. Right for: prostate screening in BRCA-positive men.\nB: 30 is when annual mammogram and MRI begin. Right for: starting breast screening in a carrier.\nC: 40 is the age for BRCA2, as her cousin was told. Right for: her cousin with BRCA2.\nRed herring: Her cousin's advice tempts 40.",
    "l": [
     "W6 6.3"
    ]
@@ -434,7 +434,7 @@
     "Needle core biopsy"
    ],
    "a": 3,
-   "e": "Correct: D. Needle core biopsy (21 G or less) samples deeper lesions.\nA: FNAP (22 G or more) suits superficial palpable lesions, or deep ones with imaging, but takes cells.\nB: Excisional biopsy removes the lesion.\nC: Punch biopsy samples shallow skin lesions.\nRed herring: The student's suggestion tempts FNAP.",
+   "e": "Correct: D. Needle core biopsy (21 G or less) samples deeper lesions.\nA: FNAP (22 G or more) suits superficial palpable lesions, or deep ones with imaging, but takes cells. Right for: sampling cells from a palpable node.\nB: Excisional biopsy removes the lesion. Right for: removing a whole lesion to diagnose and treat.\nC: Punch biopsy samples shallow skin lesions. Right for: a skin lesion.\nRed herring: The student's suggestion tempts FNAP.",
    "l": [
     "W6 3.1"
    ]
@@ -449,7 +449,7 @@
     "Microscopic description"
    ],
    "a": 0,
-   "e": "Correct: A. The synoptic report is a concise cancer summary or checklist of the most important findings. It covers specimen, tumour, margins, lymph nodes, stage classification and additional findings.\nB: Clinical information comes from the requisition.\nC: The gross description covers the specimen, main findings, ink code and section code.\nD: The microscopic description gives the detailed findings under the microscope.\nRed herring: Margins sound like a gross finding, which tempts B.\nTakeaway: A pathologist prepares the synoptic report.",
+   "e": "Correct: A. The synoptic report is a concise cancer summary or checklist of the most important findings. It covers specimen, tumour, margins, lymph nodes, stage classification and additional findings.\nB: Clinical information comes from the requisition. Right for: the history the surgeon sent.\nC: The gross description covers the specimen, main findings, ink code and section code. Right for: what the specimen looks like by eye.\nD: The microscopic description gives the detailed findings under the microscope. Right for: the detailed cell findings.\nRed herring: Margins sound like a gross finding, which tempts B.\nTakeaway: A pathologist prepares the synoptic report.",
    "l": [
     "W6 6.4"
    ]
