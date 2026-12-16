@@ -394,18 +394,6 @@ html,body{overflow-x:clip}
 /* Restored choices */
 .cue{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:space-between;background:color-mix(in srgb,var(--pri) 8%,var(--paper));border:1.5px solid color-mix(in srgb,var(--pri) 35%,var(--line));border-radius:12px;padding:10px 14px;font-size:14.5px}
 .cue-b{display:flex;gap:16px}
-/* Accuracy */
-.accd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:10px}
-.accd>summary{cursor:pointer;color:var(--pri);font-weight:700;font-size:14.5px;list-style:none}
-.accd>summary::-webkit-details-marker{display:none}
-.accd>summary::before{content:"▸";display:inline-block;margin-right:8px;transition:transform .15s ease}
-.accd[open]>summary::before{transform:rotate(90deg)}
-#accbody{display:flex;flex-direction:column;gap:8px;margin-top:10px}
-.acc td{font-size:14.5px;line-height:1.4}
-.acc .meter i.hi{background:var(--ok)}.acc .meter i.mid{background:var(--b4)}.acc .meter i.lo{background:var(--bad)}
-.acc tr.sep td{font-size:12.5px;font-weight:700;color:var(--faint);text-transform:uppercase;letter-spacing:.03em;padding-top:14px}
-.acc td b{margin-right:0}
-.acc td small{display:block;color:var(--muted);font-size:13px}
 .wrongl{grid-column:1/-1}
 .wrongl a{color:var(--pri);font-weight:700}
 /* Your data */
@@ -446,7 +434,6 @@ html,body{overflow-x:clip}
 .qs{padding:8px 12px}
 .qs b{font-size:15px}
 .wrongl{color:var(--pri);font-weight:700}
-.accd{padding-top:8px}
 /* Sources: one row of checkboxes, Elentra's two kinds nested in one box */
 .srow3{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding-bottom:10px;border-bottom:1px solid var(--line)}
 .srow3 .lbl{margin-right:2px}
@@ -563,7 +550,6 @@ table.lab tr.f-crit .lf{color:var(--paper,#fff);background:var(--bad)}
 .you.slim .qs b{font-size:14.5px}
 .you.slim .qs b::after{margin-left:6px}
 .you.slim .qs.lock{display:flex;opacity:.6}
-.you.slim .accd{border-top:0;padding-top:2px}
 .qs[data-f]{--accent:var(--fc);flex-direction:row;align-items:flex-start;gap:10px;background:linear-gradient(135deg,color-mix(in srgb,var(--fc) 8%,var(--paper)),var(--paper) 65%)}
 .qs[data-f]:hover:not(:disabled){border-color:color-mix(in srgb,var(--fc) 65%,var(--line))}
 .qs .qi{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:8px;color:var(--fc);background:color-mix(in srgb,var(--fc) 15%,var(--paper));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--fc) 22%,transparent)}
@@ -577,9 +563,6 @@ table.lab tr.f-crit .lf{color:var(--paper,#fff);background:var(--bad)}
 .qs.pulse{animation:qpulse 1.2s ease-out 2}
 @keyframes qpulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--fc) 55%,transparent)}100%{box-shadow:0 0 0 12px transparent}}
 @media (prefers-reduced-motion:reduce){.qs.pulse{animation:none;outline:2px solid var(--fc);outline-offset:2px}}
-.accd>summary{display:flex;align-items:center;gap:0}
-.accd.lock{display:flex;align-items:flex-start;gap:8px;margin:0;font-size:14px;color:var(--muted);line-height:1.4}
-.accd.lock b{color:var(--ink)}
 #modeseg button[aria-pressed="true"]{border-color:var(--f-mode);background:color-mix(in srgb,var(--f-mode) 10%,var(--paper))}
 @media (min-width:861px){
   .you .quick{grid-column:1/-1;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
@@ -887,7 +870,7 @@ function renderBuild(){
   document.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{ prefs.pick[prefs.kind]=b.dataset.t; savePrefs(); renderBuild(); focusSel(`[data-t="${b.dataset.t}"]`); });
   document.querySelectorAll("[data-md]").forEach(b=>b.onclick=()=>{ prefs.modes[prefs.kind]=b.dataset.md; savePrefs(); renderBuild(); focusSel(`[data-md="${b.dataset.md}"]`); });
   document.querySelectorAll("[data-tm]").forEach(b=>b.onclick=()=>{ prefs.timer[prefs.kind]=b.dataset.tm==="1"; savePrefs(); renderBuild(); focusSel(`[data-tm="${b.dataset.tm}"]`); });
-  wireData(); wireYou();
+  wireData();
   const se=$("#sets"); if(se) se.ontoggle=()=>{ if(!wide()) setsOpenPhone=se.open; };
   const cr=$("#cuereset"); if(cr) cr.onclick=()=>{ prefs=Object.assign(defaultPrefs(), {clock:prefs.clock}); savePrefs(); renderBuild(); focusSel("[data-kind]"); };
   const cx=$("#cueok"); if(cx) cx.onclick=()=>{ cue=false; renderBuild(); };
@@ -936,7 +919,6 @@ function youPanel(){
       ${qs("bad","wrong", `Redo mistakes${st.bad.length?` (${st.bad.length})`:""}`, st.bad.length?`Up to 20 you got wrong, any week`:"Nothing to redo yet", st.bad.length>0)}
       ${qs("weak","weak", wk?`Weakest: Week ${wk.w}`:"Weakest week", wk?`${D.weeks[wk.w]||""}, ${Math.round(100*wk.pc)}% right so far`:"Shows up after 5 answers in a week", !!wk, "", wk?WEEK_BLOCK(wk.w):0)}
     </div>
-    ${st.a?`<details class="accd" id="acc" ${accOpen?"open":""}><summary>Accuracy</summary><div id="accbody"></div></details>`:""}
   </section>`;
 }
 /* Feature icons, the same drawings as on the home page. */
@@ -1047,47 +1029,6 @@ function cueBanner(){
   return `<div class="cue" role="status"><span><b>Picked up where you left off:</b> ${esc(list)}.</span><span class="cue-b"><button class="linkbtn" id="cuereset">Start fresh</button><button class="linkbtn" id="cueok">Keep</button></span></div>`;
 }
 
-
-/* ---------- accuracy by source, topic and objective ---------- */
-let accBy="src", accOpen=false;
-function accRows(){
-  const g={};
-  Q.forEach(q=>{ const s=state(q); if(s==="new") return;
-    const keys = accBy==="src" ? [q.src==="test" ? (q.set.k==="exam"?"Final exam":"Practice tests") : q.src==="elentra" ? q.set.label.replace(/^Elentra /,"Elentra ") : "Nexus"]
-      : accBy==="topic" ? (q.m&&q.m.length ? q.m.map(([w,m])=>"W"+w+"|"+m) : ["W"+q.w+"|"+(D.weeks[q.w]||"")+" (no module listed)"])
-      : (q.l&&q.l.length ? q.l : []);
-    keys.forEach(k=>{ const v=g[k]=g[k]||{a:0,r:0,ids:[]}; v.a++; if(s==="ok") v.r++; v.ids.push(q.id); });
-  });
-  return Object.entries(g).map(([k,v])=>Object.assign({k, pc:v.r/v.a},v));
-}
-function accHtml(){
-  const rows=accRows(), enough=rows.filter(r=>r.a>=3).sort((x,y)=>x.pc-y.pc||y.a-x.a), few=rows.filter(r=>r.a<3).sort((x,y)=>y.a-x.a);
-  const name = k => accBy==="topic" ? `<b>Week ${esc(k.split("|")[0].slice(1))}</b>: ${esc(k.split("|").slice(1).join("|"))}` : accBy==="obj" ? `<b>${esc(k)}</b> ${esc(D.objectives[k]||"")}` : `<b>${esc(k)}</b>`;
-  const row = r => { const pc=Math.round(100*r.pc), cls=pc>=70?"hi":pc>=50?"mid":"lo", pr=accBy!=="src";
-    return `<tr><td>${name(r.k)}<span class="meter"><i class="${cls}" style="width:${pc}%"></i></span></td><td><span class="pc ${cls}">${pc}%</span><small>${r.r} / ${r.a}</small></td><td>${pr?`<button class="linkbtn" data-acc="${esc(r.k)}">Practise</button>`:""}</td></tr>`; };
-  return `${accSeg()}
-    ${rows.length?`<p class="hint">${accBy==="src"?"Every question you have answered, weekly and test.":"Weakest first. Rows need 3 answers to be ranked. Practise starts up to 20 weekly questions there, missed and new first."}</p>
-    <table class="past acc"><tbody>${enough.map(row).join("")}${few.length?`<tr class="sep"><td colspan="3">Fewer than 3 answered</td></tr>`+few.map(row).join(""):""}</tbody></table>`:`<p class="hint">Answer a few questions and your accuracy shows up here.</p>`}`;
-}
-function accSeg(){
-  const tb=(k,t)=>`<button data-accby="${k}" aria-pressed="${accBy===k}">${t}</button>`;
-  return `<div class="seg">${tb("src","By source")}${tb("topic","By topic")}${tb("obj","By objective")}</div>`;
-}
-function wireYou(){
-  const d=$("#acc"); if(!d) return;
-  const fill=()=>{ $("#accbody").innerHTML=accHtml();
-    document.querySelectorAll("[data-accby]").forEach(b=>b.onclick=()=>{ accBy=b.dataset.accby; fill(); focusSel(`[data-accby="${accBy}"]`); });
-    document.querySelectorAll("[data-acc]").forEach(b=>b.onclick=()=>{
-      const k=b.dataset.acc, inK = accBy==="topic" ? q=>(q.m||[]).some(([w,m])=>"W"+w+"|"+m===k) : q=>(q.l||[]).includes(k);
-      const all=Q.filter(q=>q.src!=="test" && inK(q));
-      const l=shuffle(all.filter(q=>state(q)!=="ok")).concat(shuffle(all.filter(q=>state(q)==="ok"))).slice(0,20);
-      if(!l.length) return;
-      newSession(shuffle(l).map(q=>q.id), accBy==="topic" ? "Topic: "+k.split("|").slice(1).join("|") : "Objective "+k);
-    });
-  };
-  d.ontoggle=()=>{ accOpen=d.open; if(d.open) fill(); };
-  if(d.open) fill();
-}
 
 /* ---------- your data: backup, restore and reset ---------- */
 const BACKUP_AT="differential-backup-at";
