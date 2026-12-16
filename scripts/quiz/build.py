@@ -156,6 +156,8 @@ if __name__ == "__main__":
         print(f.stem, build(f))
     # The Flagged tab is a hand-written page that sits beside the quizzes.
     (OUT / "flagged.html").write_text((QDIR / "flagged.html").read_text())
+    # The Progress tab reads the same saved answers and sessions as the bank.
+    (OUT / "progress.html").write_text((QDIR / "progress.html").read_text())
     # Old address from when the tab was called Anki.
     (OUT / "anki.html").write_text('<!doctype html><meta charset="utf-8"><title>Moved</title>'
         '<script>location.replace("flagged.html"+location.search+location.hash)</script>'

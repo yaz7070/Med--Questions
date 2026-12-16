@@ -364,6 +364,18 @@ header .site-nav {
     }
   }
 }
+// Narrow laptops and tablets: six tabs fit only with the short labels (Bank, Tests, Maps).
+@media (min-width: 801px) and (max-width: 1140px) {
+  header .site-nav li a {
+    padding: 0.42rem 0.55rem;
+    & .nav-long {
+      display: none;
+    }
+    & .nav-short {
+      display: inline;
+    }
+  }
+}
 // Room for the bottom tab bar on phones.
 @media #{$mobile} {
   .page[data-frame="differential"] > #quartz-body .center.differential {
@@ -568,6 +580,15 @@ a.btn {
   max-width: 520px;
   color: var(--darkgray);
   font-size: 0.95rem;
+}
+// "See your progress" after the home progress bar, a quiet link to the Progress tab.
+.progress-line .see-prog {
+  font-weight: 700;
+  color: var(--pri) !important;
+  background: none !important;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
 }
 
 // ---------- Section jump bar (block pages) ----------
@@ -800,6 +821,7 @@ a.card.done .set-go {
 // ---------- Wrapper pages: one slim bar, then the embedded page ----------
 
 body[data-slug^="flagged/"],
+body[data-slug^="progress/"],
 body[data-slug^="question-bank/"],
 body[data-slug*="/question-bank/"],
 body[data-slug*="/practice-tests/"],

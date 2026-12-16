@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Progress</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Inter+Tight:wght@600;700;800&display=swap" media="print" onload="this.media='all'">
+<style>
+/* Nexus Progress page. Source: scripts/quiz/progress.html (build.py copies it to quartz/static/pages/).
+   Reads only what this browser saved: each set's answers ("differential-<slug>", with every try's time),
+   the session list ("differential-bank-sessions") and the open session. It writes nothing.
+   Links go to the question bank by hash: #s-<id> opens one session, #quick starts 20 mixed questions,
+   #w<n> ticks one week, #b<n> one block, #heat opens the heat map.
+   Same tokens as the bank. Accuracy uses the heat map's four steps. */
+:root{
+  --bg:#faf9f6;--paper:#ffffff;--ink:#201e19;--muted:#615d54;--faint:#6f6b62;--line:#e5e1d6;--soft:#f3f1eb;--tick:#e4e2dc;
+  --ok:#1d7a46;--bad:#b42318;
+  --b1:#0b8f6a;--b2:#4f46c8;--b3:#b02a72;--b4:#c2560c;--pri:#2f62d6;--pri-ink:#fff;
+  --h0:#d6452f;--h1:#e9a23b;--h2:#9cc95a;--h3:#2f9a5c;
+  --accent:var(--pri);
+  --display:"Inter Tight","Atkinson Hyperlegible Next","Segoe UI",system-ui,-apple-system,sans-serif;
+  --body:"Atkinson Hyperlegible Next","Segoe UI",system-ui,-apple-system,sans-serif;
+  --shadow:0 1px 2px rgba(32,30,25,.04),0 4px 14px rgba(32,30,25,.05);
+}
+:root[data-theme="dark"]{
+  --bg:#0f1217;--paper:#171b23;--ink:#eceef3;--muted:#a4acbc;--faint:#848c9c;--line:#2c3241;--soft:#1f2430;--tick:#30353e;
+  --ok:#5ccf8f;--bad:#f2877c;
+  --b1:#3ed6a6;--b2:#a49df6;--b3:#f08fc4;--b4:#ff9a5c;--pri:#5b8bff;--pri-ink:#0f1217;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25);color-scheme:dark}
+[data-b="1"]{--accent:var(--b1)}[data-b="2"]{--accent:var(--b2)}[data-b="3"]{--accent:var(--b3)}[data-b="4"]{--accent:var(--b4)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+a{color:inherit}
+.wrap{max-width:1480px;margin:0 auto;padding:26px max(16px,env(safe-area-inset-right)) 64px max(16px,env(safe-area-inset-left));display:flex;flex-direction:column;gap:18px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:where(a,button,summary):focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* Header: title, one line, the one main button */
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:14px 24px;flex-wrap:wrap}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(26px,3.4vw,32px);line-height:1.05;letter-spacing:-.025em}
+.lede{color:var(--muted);margin-top:4px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--display);font-weight:700;font-size:15px;padding:10px 18px;border:1.5px solid var(--accent);border-radius:9px;background:var(--accent);color:var(--paper);text-decoration:none;white-space:nowrap;cursor:pointer;box-shadow:0 1px 2px color-mix(in srgb,var(--accent) 25%,transparent),0 4px 12px -4px color-mix(in srgb,var(--accent) 40%,transparent);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.pri{--accent:var(--pri);color:var(--pri-ink)}
+.btn.ghost{background:var(--paper);color:var(--ink);border-color:var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--faint)}
+.btn.sm{padding:6px 12px;font-size:14px}
+.btn small{font-family:var(--body);font-weight:400;opacity:.85}
+
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:16px 18px 18px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.ph-row{display:flex;justify-content:space-between;align-items:baseline;gap:6px 12px;flex-wrap:wrap}
+.ph{font-family:var(--display);font-weight:800;font-size:17px;letter-spacing:-.01em}
+.note{font-size:14px;color:var(--faint)}
+.linkbtn{background:none;border:0;padding:0;font:inherit;font-size:14px;font-weight:700;color:var(--pri);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+
+/* Four numbers */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:14px 16px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.stat .k{font-size:12.5px;font-weight:700;color:var(--faint);text-transform:uppercase;letter-spacing:.05em}
+.stat .v{font-family:var(--display);font-weight:800;font-size:30px;letter-spacing:-.03em;line-height:1.15}
+.stat .v small{font-size:15px;font-weight:700;color:var(--muted);letter-spacing:0;margin-left:3px}
+.stat .d{font-size:13.5px;color:var(--muted)}
+.stat .d .up{color:var(--ok);font-weight:700}
+.stat .d .dn{color:var(--muted);font-weight:700}
+.meter{height:6px;border-radius:3px;background:var(--tick);overflow:hidden;margin-top:6px}
+.meter i{display:block;height:100%;border-radius:3px;background:var(--pri);width:0;transition:width .6s cubic-bezier(.2,.7,.2,1)}
+
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+
+/* Activity: one square a day for the last 12 weeks, Monday at the top */
+.cal{display:grid;grid-template-rows:repeat(7,auto);grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;max-width:440px}
+.cal i{aspect-ratio:1;border-radius:4px;background:var(--tick);min-width:9px}
+.cal i.l1{background:color-mix(in srgb,var(--ink) 22%,var(--paper))}
+.cal i.l2{background:color-mix(in srgb,var(--ink) 42%,var(--paper))}
+.cal i.l3{background:color-mix(in srgb,var(--ink) 64%,var(--paper))}
+.cal i.l4{background:var(--ink)}
+.cal i.today{box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--pri)}
+.cal i.fut{background:transparent}
+.calwrap{display:flex;gap:6px}
+.days{display:grid;grid-template-rows:repeat(7,minmax(0,1fr));gap:4px;font-size:11.5px;color:var(--faint);line-height:1}
+.days span{display:flex;align-items:center}
+.legend{display:flex;align-items:center;gap:4px;font-size:12.5px;color:var(--faint)}
+.legend i{width:11px;height:11px;border-radius:3px;background:var(--tick)}
+
+/* Accuracy by week: one bar a week, coloured by the heat map's steps */
+.bars{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;align-items:end;height:150px;padding-top:18px}
+.bar{position:relative;display:flex;flex-direction:column;justify-content:flex-end;height:100%;min-width:0}
+.bar span{display:block;border-radius:6px 6px 3px 3px;background:var(--c,var(--tick));min-height:4px;transition:height .6s cubic-bezier(.2,.7,.2,1)}
+.bar b{position:absolute;left:0;right:0;text-align:center;font-family:var(--display);font-size:12.5px;font-weight:800;color:var(--ink);transform:translateY(-18px)}
+.bar.none span{background:var(--tick);min-height:4px}
+.bar.none b{display:none}
+.blab{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;font-size:11.5px;color:var(--faint);text-align:center;margin-top:-4px}
+.blab span{overflow:hidden;white-space:nowrap;text-overflow:clip}
+.c0{--c:var(--h0)}.c1{--c:var(--h1)}.c2{--c:var(--h2)}.c3{--c:var(--h3)}
+
+/* Blocks */
+.blist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.blist li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px}
+.blist .t{display:flex;flex-direction:column;min-width:0}
+.blist .t b{font-family:var(--display);font-size:15px}
+.blist .t small{font-size:13.5px;color:var(--muted)}
+.blist .meter{grid-column:1 / -1;margin:0}
+.blist .meter i{background:var(--accent)}
+.blist .btn{--accent:inherit}
+
+/* Focus next */
+.focus{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.focus li{display:flex;align-items:center;gap:12px;padding:9px 12px;border-radius:10px;background:var(--soft)}
+.focus .pc{flex:none;width:52px;font-family:var(--display);font-weight:800;font-size:18px;color:var(--c)}
+.focus .t{flex:1;min-width:0;display:flex;flex-direction:column}
+.focus .t b{font-size:15px}
+.focus .t small{font-size:13.5px;color:var(--muted)}
+.more{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}
+.more a{font-weight:700;color:var(--pri);text-underline-offset:3px}
+
+/* Sessions */
+.slist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.slist li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px 14px;align-items:center;padding:11px 2px;border-top:1px solid var(--line)}
+.slist li:first-child{border-top:0}
+.slist .t{display:flex;flex-direction:column;min-width:0}
+.slist .t b{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.slist .t small{font-size:13.5px;color:var(--muted)}
+.slist .sc{font-family:var(--display);font-weight:800;font-size:17px;text-align:right;min-width:54px}
+.slist .sc small{display:block;font-family:var(--body);font-size:12.5px;font-weight:400;color:var(--faint)}
+.slist .sc.open{color:var(--pri)}
+.tag{display:inline-block;margin-left:6px;font-size:12px;font-weight:700;color:var(--muted);background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:0 6px;vertical-align:1px}
+.tag.go{color:var(--pri);border-color:color-mix(in srgb,var(--pri) 35%,var(--line));background:color-mix(in srgb,var(--pri) 8%,var(--paper))}
+
+.empty{background:var(--paper);border:1.5px dashed var(--line);border-radius:16px;padding:28px 24px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.empty h2{font-family:var(--display);font-weight:800;font-size:20px}
+.empty p{color:var(--muted);max-width:60ch}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:100%}
+.steps li{background:var(--soft);border-radius:12px;padding:12px 14px;font-size:14.5px;color:var(--muted)}
+.steps li b{display:block;color:var(--ink);font-family:var(--display);font-size:15px}
+.foot{font-size:14px;color:var(--faint)}
+.foot a{color:var(--pri);font-weight:700}
+.hint{font-size:14px;color:var(--muted)}
+
+/* Panels rise in one after another when the page opens. */
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.in>*{animation:rise .45s cubic-bezier(.2,.7,.2,1) both}
+.in>*:nth-child(2){animation-delay:.05s}.in>*:nth-child(3){animation-delay:.1s}.in>*:nth-child(4){animation-delay:.15s}.in>*:nth-child(5){animation-delay:.2s}.in>*:nth-child(6){animation-delay:.25s}
+@media (prefers-reduced-motion:reduce){.in>*{animation:none}.meter i,.bar span{transition:none}.btn:hover{transform:none}}
+
+@media (max-width:860px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:620px){
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .stat .v{font-size:26px}
+  .steps{grid-template-columns:minmax(0,1fr)}
+  .top .acts{width:100%}
+  .top .acts .btn.pri{flex:1;justify-content:center}
+  .slist li{grid-template-columns:minmax(0,1fr) auto}
+  .slist .sc{grid-row:1 / span 2;grid-column:2}
+  .slist .btn{grid-column:1;justify-self:start}
+}
+</style>
+<script>
+/* Same light or dark choice as the site's toggle. */
+(function(){
+  const r=document.documentElement;
+  function theme(){ let t=null; try{ t=localStorage.getItem("theme"); }catch(e){}
+    r.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); }
+  theme(); addEventListener("storage",theme);
+})();
+</script>
+</head><body>
+<div class="wrap" id="app" aria-busy="true"><p class="hint">Loading your progress…</p></div>
+<script>
+const ROOT = "../../";                       // this page is served at static/pages/progress.html
+const BANK = ROOT + "question-bank/";
+const ALL_KEY = "differential-bank-sessions", SES_KEY = "differential-bank-session";
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+const get = k => { try{ return JSON.parse(localStorage.getItem(k)||"null"); }catch(e){ return null; } };
+const WEEK_BLOCK = w => w<=4?1:w<=8?2:w<=12?3:4;
+const keyOf = q => Array.isArray(q.a) ? q.a : [q.a];
+function right(q, pick){ if(pick===null||pick===undefined) return false; const k=keyOf(q), p=Array.isArray(pick)?pick:[pick]; return p.length===k.length && k.every(x=>p.includes(x)); }
+/* Percent that never rounds a start down to 0: 3 of 1,188 shows "<1%". */
+function pct(a,n){ if(!n||!a) return "0%"; const p=100*a/n; return p<1 ? "<1%" : p>99 && a<n ? ">99%" : Math.round(p)+"%"; }
+/* The heat map's four steps: under 50, 50 to 69, 70 to 84, 85 and up. */
+const step = p => p<.5 ? 0 : p<.7 ? 1 : p<.85 ? 2 : 3;
+const DAY = 864e5;
+const dkey = d => d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();
+const midnight = d => { const x=new Date(d); x.setHours(0,0,0,0); return x; };
+const monday = d => { const x=midnight(d); x.setDate(x.getDate()-((x.getDay()+6)%7)); return x; };
+const n0 = n => n.toLocaleString();
+function when(t){ const d=new Date(t); if(isNaN(d)) return ""; const days=Math.floor((midnight(new Date())-midnight(d))/DAY);
+  return days<1 ? "Today" : days<2 ? "Yesterday" : days<7 ? d.toLocaleDateString(undefined,{weekday:"long"}) : d.toLocaleDateString(undefined,{month:"short",day:"numeric"}); }
+
+let D=null, Q=[], BYID={};
+async function boot(){
+  try{ const r=await fetch("bank-data.json",{cache:"no-cache"}); D=await r.json(); }
+  catch(e){ $("#app").innerHTML=`<p class="hint">Could not load your progress. Check your connection and reload.</p>`; return; }
+  Q = D.questions.map(q=>{ const s=D.sets[q.s], w=q.w||s.w; const x=Object.assign({},q,{set:s,w,id:s.slug+"#"+q.n}); BYID[x.id]=x; return x; });
+  render();
+  addEventListener("storage", render);
+  addEventListener("pageshow", e=>{ if(e.persisted) render(); });
+}
+
+/* Everything this page shows, worked out from what this browser saved. */
+function collect(){
+  const sets={}; D.sets.forEach(s=>sets[s.slug]=get("differential-"+s.slug));
+  let A=0, R=0;
+  const blk={}, wk={}, day={}, wkAcc={};
+  Q.forEach(q=>{
+    const d=sets[q.set.slug], r=d&&d.answers&&d.answers["q"+q.n];
+    const st = (!r || r.pick===null || r.pick===undefined || (r.rv||0)!==(q.rv||0)) ? "new" : right(q,r.pick) ? "ok" : "bad";
+    /* Blocks: the weekly questions and that block's practice tests. The final exam counts toward the total only, as on the home page. */
+    const b = q.set.k==="exam" ? 0 : (q.set.b || WEEK_BLOCK(q.w));
+    if(b){ const v=blk[b]=blk[b]||{n:0,a:0,r:0}; v.n++; if(st!=="new"){ v.a++; if(st==="ok") v.r++; } }
+    if(st!=="new"){ A++; if(st==="ok") R++;
+      if(q.w){ const v=wk[q.w]=wk[q.w]||{a:0,r:0}; v.a++; if(st==="ok") v.r++; } }
+    /* Every try has its time, so days and weeks count what you did then, redos included. */
+    (r && Array.isArray(r.tries) && (r.rv||0)===(q.rv||0) ? r.tries : []).forEach(t=>{
+      const at=new Date(t && t.at); if(isNaN(at)) return;
+      const k=dkey(at); day[k]=(day[k]||0)+1;
+      const m=+monday(at), v=wkAcc[m]=wkAcc[m]||{a:0,r:0}; v.a++; if(t.ok) v.r++;
+    });
+  });
+  /* Streak: days in a row with at least one answer, counting today if you have started. */
+  let run=0; const c=new Date(); if(!day[dkey(c)]) c.setDate(c.getDate()-1);
+  while(day[dkey(c)]){ run++; c.setDate(c.getDate()-1); }
+  let best=0, cur=0; const keys=Object.keys(day).map(k=>{ const [y,m,d]=k.split("-").map(Number); return +new Date(y,m-1,d); }).sort((a,b)=>a-b);
+  keys.forEach((t,i)=>{ cur = i && Math.round((t-keys[i-1])/DAY)===1 ? cur+1 : 1; best=Math.max(best,cur); });
+  const sum = (from,to) => { let n=0; for(let t=+midnight(from); t<=+midnight(to); t+=DAY){ const x=new Date(t); n+=day[dkey(x)]||0; } return n; };
+  const now=new Date(), wkAgo=new Date(now-6*DAY), w2=new Date(now-13*DAY), w2e=new Date(now-7*DAY);
+  return {N:Q.length, A, R, blk, wk, day, wkAcc, run, best, last7:sum(wkAgo,now), prev7:sum(w2,w2e), days:keys.length};
+}
+/* Saved sessions, newest first. A session that holds a question since removed keeps the rest. */
+function sessions(){
+  const d=get(ALL_KEY);
+  return (d && Array.isArray(d.list) ? d.list : []).map(x=>{
+    if(!x || !x.id || !Array.isArray(x.ids)) return null;
+    const ids=x.ids.filter(id=>BYID[id]); if(!ids.length) return null;
+    let a=0, r=0; ids.forEach(id=>{ const p=x.picks&&x.picks[id]; if(p===null||p===undefined) return; a++; if(right(BYID[id],p)) r++; });
+    return Object.assign({}, x, {n:ids.length, a, r, scored: x.mode!=="test" || !!x.submitted, open: !x.fin && !x.done});
+  }).filter(Boolean).sort((a,b)=>String(b.u||b.at).localeCompare(String(a.u||a.at)));
+}
+
+let showAll=false;
+function render(){
+  const S=collect(), L=sessions(), open=L.filter(x=>x.open);
+  const app=$("#app"); app.removeAttribute("aria-busy");
+  const go = open[0];
+  const main = go
+    ? `<a class="btn pri" href="${BANK}#s-${esc(go.id)}" target="_top">Continue <small>${esc(go.label)}, ${go.a} of ${go.n}</small></a>`
+    : `<a class="btn pri" href="${BANK}#quick" target="_top">Start 20 questions</a>`;
+  const head = `<header class="top"><div><h1>Progress</h1><p class="lede">${S.A?"How you are doing, saved in this browser.":"Your streak, accuracy and sessions show up here as you answer."}</p></div>
+    <div class="acts">${main}<a class="btn ghost" href="${BANK}" target="_top">Choose weeks</a></div></header>`;
+
+  if(!S.A && !L.length){
+    app.className="wrap in";
+    app.innerHTML = head + `<section class="empty"><h2>Nothing here yet</h2><p>Answer your first question and this page fills in. Nexus keeps everything in this browser, with no account.</p>
+      <ol class="steps"><li><b>1. Start</b>Tap Start 20 questions for a mixed set, or Choose weeks to pick your own.</li><li><b>2. Answer</b>Tutor mode explains every option as you go.</li><li><b>3. Track</b>Come back here for your streak, accuracy by week and every session.</li></ol></section>`;
+    return;
+  }
+
+  /* Four numbers */
+  const pc = S.A ? Math.round(100*S.R/S.A) : 0, diff = S.last7-S.prev7;
+  const stats = `<section class="stats" aria-label="Summary">
+    <div class="stat"><span class="k">Answered</span><span class="v">${n0(S.A)}<small>of ${n0(S.N)}</small></span><div class="meter" aria-hidden="true"><i style="width:${100*S.A/S.N}%"></i></div><span class="d">${pct(S.A,S.N)} of every question in Nexus</span></div>
+    <div class="stat"><span class="k">Right</span><span class="v" style="color:var(--h${step(S.R/(S.A||1))})">${S.A?pc+"%":"–"}</span><span class="d">${n0(S.R)} right, ${n0(S.A-S.R)} wrong</span></div>
+    <div class="stat"><span class="k">Streak</span><span class="v">${S.run}<small>${S.run===1?"day":"days"}</small></span><span class="d">${S.best>S.run?`Best ${S.best} days`:S.run?"Your best yet":"Answer one today to start"}</span></div>
+    <div class="stat"><span class="k">Last 7 days</span><span class="v">${n0(S.last7)}<small>answers</small></span><span class="d">${S.prev7||S.last7?(diff>0?`<span class="up">${n0(diff)} more</span> than the week before`:diff<0?`<span class="dn">${n0(-diff)} fewer</span> than the week before`:"Same as the week before"):"Redos count too"}</span></div>
+  </section>`;
+
+  /* Activity: 12 weeks of days, Monday first, ending this week */
+  const today=midnight(new Date()), first=new Date(+monday(today)-11*7*DAY);
+  const cells=[]; let active=0;
+  for(let i=0;i<84;i++){
+    const d=new Date(first); d.setDate(first.getDate()+i);
+    const n=S.day[dkey(d)]||0, fut=d>today; if(n && !fut) active++;
+    const lv = fut ? "fut" : !n ? "" : n<5 ? "l1" : n<15 ? "l2" : n<30 ? "l3" : "l4";
+    const lab = fut ? "" : d.toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric"})+": "+(n?n+(n===1?" answer":" answers"):"nothing");
+    cells.push(`<i class="${lv}${+d===+today?" today":""}" ${lab?`title="${esc(lab)}"`:`aria-hidden="true"`}></i>`);
+  }
+  const act = `<section class="panel" aria-labelledby="h-act"><div class="ph-row"><h2 class="ph" id="h-act">Activity</h2><span class="note">${active} ${active===1?"day":"days"} with answers in 12 weeks</span></div>
+    <div class="calwrap"><div class="days" aria-hidden="true"><span>M</span><span></span><span>W</span><span></span><span>F</span><span></span><span></span></div><div class="cal" role="img" aria-label="Answers each day for the last 12 weeks. You studied on ${active} days.">${cells.join("")}</div></div>
+    <div class="ph-row"><span class="legend" aria-hidden="true">Less <i></i><i class="l1" style="background:color-mix(in srgb,var(--ink) 22%,var(--paper))"></i><i style="background:color-mix(in srgb,var(--ink) 42%,var(--paper))"></i><i style="background:color-mix(in srgb,var(--ink) 64%,var(--paper))"></i><i style="background:var(--ink)"></i> More</span><span class="note">${S.days} study ${S.days===1?"day":"days"} in all</span></div>
+  </section>`;
+
+  /* Accuracy by week: the last 8 weeks, Monday to Sunday */
+  const wks=[]; for(let i=7;i>=0;i--) wks.push(+monday(today)-i*7*DAY);
+  const shown=wks.filter(m=>S.wkAcc[m]).length;
+  const bars = wks.map(m=>{ const v=S.wkAcc[m];
+    if(!v) return `<div class="bar none" title="No answers"><span></span></div>`;
+    const p=v.r/v.a; return `<div class="bar c${step(p)}" title="${Math.round(100*p)}% right of ${v.a} answers"><b>${Math.round(100*p)}%</b><span style="height:${Math.max(4,100*p)}%"></span></div>`; }).join("");
+  const blab = wks.map((m,i)=>`<span>${i===7?"This wk":new Date(m).toLocaleDateString(undefined,{month:"short",day:"numeric"})}</span>`).join("");
+  const accP = `<section class="panel" aria-labelledby="h-acc"><div class="ph-row"><h2 class="ph" id="h-acc">Accuracy by week</h2><span class="note">Every try, redos included</span></div>
+    ${shown?`<div class="bars" role="img" aria-label="Percent right each week for the last 8 weeks">${bars}</div><div class="blab" aria-hidden="true">${blab}</div>`:`<p class="hint">No answers in the last 8 weeks.</p>`}
+  </section>`;
+
+  /* Blocks */
+  const blocks = Object.keys(D.blocks).map(Number).map(b=>{ const v=S.blk[b]||{n:0,a:0,r:0};
+    return `<li data-b="${b}"><span class="t"><b>Block ${b}: ${esc(D.blocks[b])}</b><small>${v.a?`${n0(v.a)} of ${n0(v.n)} answered, ${Math.round(100*v.r/v.a)}% right`:`${n0(v.n)} questions, none answered yet`}</small></span>
+      <a class="btn sm" href="${BANK}#b${b}" target="_top">Practise</a><div class="meter" aria-hidden="true"><i style="width:${v.n?100*v.a/v.n:0}%"></i></div></li>`; }).join("");
+  const blkP = `<section class="panel" aria-labelledby="h-blk"><div class="ph-row"><h2 class="ph" id="h-blk">Blocks</h2><span class="note">Weekly questions and block tests</span></div><ul class="blist">${blocks}</ul></section>`;
+
+  /* Focus next: up to three weeks with the lowest share right (5 answers or more, under 85%) */
+  const weak = Object.keys(S.wk).map(Number).map(w=>({w, a:S.wk[w].a, p:S.wk[w].r/S.wk[w].a})).filter(x=>x.a>=5 && x.p<.85).sort((x,y)=>x.p-y.p||y.a-x.a).slice(0,3);
+  const bad = S.A - S.R;
+  const focus = `<section class="panel" aria-labelledby="h-foc"><div class="ph-row"><h2 class="ph" id="h-foc">Focus next</h2><span class="note">Your weakest weeks</span></div>
+    ${weak.length?`<ul class="focus">${weak.map(x=>`<li data-b="${WEEK_BLOCK(x.w)}" class="c${step(x.p)}"><span class="pc">${Math.round(100*x.p)}%</span><span class="t"><b>Week ${x.w}: ${esc(D.weeks[x.w]||"")}</b><small>${x.a} answered</small></span><a class="btn sm" href="${BANK}#w${x.w}" target="_top">Practise</a></li>`).join("")}</ul>`
+      :`<p class="hint">${S.A?"No weak week yet. A week shows here once you have 5 answers in it and get under 85% right.":"Answer a few questions to see your weakest weeks."}</p>`}
+    <div class="more"><a href="${BANK}#heat" target="_top">Open the heat map</a>${bad?`<a href="${ROOT}wrong-answers/" target="_top">Redo ${n0(bad)} wrong ${bad===1?"answer":"answers"}</a>`:""}<a href="${BANK}#adapt" target="_top">Adaptive practice</a></div>
+  </section>`;
+
+  /* Sessions: every one you started, the open ones first */
+  const list = open.concat(L.filter(x=>!x.open)), cut = showAll ? list : list.slice(0,6);
+  const row = x => {
+    const tag = `<span class="tag ${x.open?"go":""}">${x.mode==="test"?"Test":"Tutor"}</span>`;
+    const sc = x.open ? `<span class="sc open">${Math.round(100*x.a/x.n)}%<small>done</small></span>`
+      : x.scored ? `<span class="sc c${step(x.r/x.n)}" style="color:var(--c)">${Math.round(100*x.r/x.n)}%<small>${x.r} of ${x.n}</small></span>` : `<span class="sc">–</span>`;
+    return `<li><span class="t"><b title="${esc(x.label)}">${esc(x.label)}${tag}</b><small>${x.open?`${x.a} of ${x.n} answered`:"Finished"} &middot; ${when(x.u||x.at)}</small></span>${sc}
+      <a class="btn sm ${x.open?"pri":"ghost"}" href="${BANK}#s-${esc(x.id)}" target="_top">${x.open?"Resume":"Review"}</a></li>`; };
+  const sesP = L.length ? `<section class="panel" aria-labelledby="h-ses"><div class="ph-row"><h2 class="ph" id="h-ses">Sessions</h2><span class="note">${open.length?`${open.length} open, `:""}${L.length-open.length} finished</span></div>
+    <ul class="slist">${cut.map(row).join("")}</ul>${list.length>6?`<p><button class="linkbtn" id="all">${showAll?"Show fewer":`Show all ${list.length}`}</button></p>`:""}</section>` : "";
+
+  app.className = "wrap" + (render.once ? "" : " in"); render.once = true;
+  app.innerHTML = head + stats + `<div class="grid">${act}${accP}</div><div class="grid">${blkP}${focus}</div>` + sesP
+    + `<p class="foot">Progress saves only in this browser. <a href="${BANK}#backup" target="_top">Back it up</a> so a cleared browser does not wipe it.</p>`;
+  const b=$("#all"); if(b) b.onclick=()=>{ showAll=!showAll; render(); };
+}
+boot();
+</script>
+</body></html>

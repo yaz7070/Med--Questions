@@ -4,7 +4,7 @@ import { pathToRoot } from "../../util/path"
 
 const Header = HeaderConstructor()
 
-// Top navigation: four tabs. Paths are relative to the site root, so links work at any
+// Top navigation: six tabs. Paths are relative to the site root, so links work at any
 // address (GitHub Pages subpath, a custom domain, or localhost). Blocks are reached from Home.
 const ICONS: Record<string, string> = {
   home: "M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z",
@@ -12,6 +12,7 @@ const ICONS: Record<string, string> = {
   tests: "M7 4h10a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM9 4V3h6v1M9 10h6M9 14h6M9 18h3",
   flagged: "M5 21V4M5 4h11l-2 4 2 4H5",
   flow: "M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4",
+  prog: "M3 20h18M6 20v-6M11 20V8M16 20v-9M20 4l-5 5-4-3-5 5",
 }
 const NAV: [string, string, string, string][] = [
   ["home", "Home", "", "Home: blocks, flowcharts and your progress"],
@@ -19,6 +20,7 @@ const NAV: [string, string, string, string][] = [
   ["tests", "Practice tests", "practice-tests/", "Exam-style practice tests for each block"],
   ["flow", "Flowcharts", "flowcharts/", "Every workup map, with zoom, print and PDF"],
   ["flagged", "Flagged", "flagged/", "Questions you flagged to review"],
+  ["prog", "Progress", "progress/", "Your streak, accuracy and every session"],
 ]
 
 // The Flagged tab shows how many questions are flagged. Quizzes write the list to
@@ -32,6 +34,7 @@ const ANKI_COUNT = `(function(){
 // The tab for the page you are on. Block pages and their flowcharts and notes sit under Home.
 function activeTab(slug: string): string {
   if (slug.startsWith("flagged/")) return "flagged"
+  if (slug.startsWith("progress/")) return "prog"
   if (slug.startsWith("question-bank/") || /^fom\/block-\d+\/question-bank\//.test(slug)) return "bank"
   if (slug.startsWith("practice-tests/") || slug.includes("/practice-tests/")) return "tests"
   if (slug.startsWith("flowcharts/") || slug.includes("/flowcharts/")) return "flow"

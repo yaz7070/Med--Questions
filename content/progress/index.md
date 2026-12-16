@@ -1,7 +1,6 @@
 ---
-title: "Moved"
+title: "Progress"
+description: "Your streak, accuracy by week, blocks and every session you started."
 ---
 
-<p class="moved">This page moved. <a href="/">Go to the home page</a>.</p>
-
-<script>(function(){var a=document.querySelector(".moved a");if(a)location.replace(a.href);})();</script>
+<iframe class="embed-page bank" src="/static/pages/progress.html" title="Progress"></iframe>
