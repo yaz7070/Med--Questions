@@ -170,6 +170,29 @@ mark{background:color-mix(in srgb,#ffd84d 55%,transparent);color:inherit;padding
 html,body{overflow-x:clip}
 .btn{box-shadow:0 1px 2px color-mix(in srgb,var(--accent) 25%,transparent),0 4px 12px -4px color-mix(in srgb,var(--accent) 40%,transparent)}
 .btn.ghost,.btn:disabled{box-shadow:none}
+/* Lab tables in a stem (stemHtml). Lines in the data that start with "|" form a table. Flagged results get a marker and a tinted row. */
+.stem .stx+.labs,.stem .labs+.stx,.stem .labs+.labs{margin-top:12px}
+.labs{white-space:normal;overflow-x:auto}
+/* A long table is cut in two halves. Stacked they read as one table. With room (720px) they sit side by side. */
+.labs.split{container-type:inline-size}
+.lsp>table+table thead{display:none}
+.lsp table.lab{table-layout:fixed}
+.lsp table.lab :is(th,td):nth-child(1){width:34%}.lsp table.lab :is(th,td):nth-child(2){width:37%}.lsp table.lab :is(th,td):nth-child(3){width:29%}
+.lsp table.lab td:last-child,.lsp table.lab .lv{white-space:normal}
+@container (min-width:720px){.lsp{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;align-items:start}.lsp>table+table thead{display:table-header-group}}
+table.lab{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.35;font-variant-numeric:tabular-nums}
+table.lab th,table.lab td{text-align:left;padding:4px 8px;border-bottom:1px solid var(--line);vertical-align:baseline;font-size:inherit}
+table.lab thead th{font-size:12.5px;font-weight:700;color:var(--faint);text-transform:uppercase;letter-spacing:.03em;border-bottom:1.5px solid var(--line);padding-top:0}
+table.lab tbody th{font-weight:400;color:var(--muted)}
+table.lab td:last-child{color:var(--faint);font-size:13.5px;white-space:nowrap}
+table.lab .lv{font-weight:700;margin-right:6px;white-space:nowrap}
+table.lab .lf{display:inline-block;font-size:12px;font-weight:700;line-height:1.5;padding:0 7px;border-radius:999px;white-space:nowrap}
+table.lab tr.f-hi,table.lab tr.f-lo{background:color-mix(in srgb,var(--b4,#c2560c) 9%,transparent)}
+table.lab tr.f-hi .lf,table.lab tr.f-lo .lf{color:var(--b4,#c2560c);background:color-mix(in srgb,var(--b4,#c2560c) 14%,transparent)}
+table.lab tr.f-crit{background:color-mix(in srgb,var(--bad) 10%,transparent)}
+table.lab tr.f-crit .lv,table.lab tr.f-crit th{color:var(--bad)}
+table.lab tr.f-crit .lf{color:var(--paper,#fff);background:var(--bad)}
+@media (max-width:620px){table.lab{font-size:14px}table.lab th,table.lab td{padding:4px 6px}}
 </style>
 
 <script>
@@ -207,6 +230,35 @@ const MAP=document.getElementById("map"); if(MAP && QUESTIONS.length<=60) MAP.op
 const LS_KEY = "differential-week-4-bank";
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+/* Lab tables in a stem. In the data, lines that start with "|" form a table: cells split on "|", the first line is the header.
+   A result that starts with a lab flag (CH, CL, H, L) shows a marker and tints its row. Everything else stays plain text.
+   inline=true gives inline styles, for the Anki export. stemPlain gives one line per row, for short previews. */
+const LABFLAG={CH:["crit","↑ Critical"],CL:["crit","↓ Critical"],H:["hi","↑ High"],L:["lo","↓ Low"]};
+function labCells(r){ return r.trim().replace(/^\|/,"").replace(/\|$/,"").split("|").map(s=>s.trim()); }
+function labTable(rows,inline){
+  const head=labCells(rows[0]), body=rows.slice(1).map(labCells);
+  const S=inline?{t:' style="border-collapse:collapse;font-size:90%"',c:' style="border-bottom:1px solid #ddd;padding:2px 8px;text-align:left"',f:' style="background:#fdebe9"',h:' style="background:#fdf1e6"'}:{t:' class="lab"',c:"",f:"",h:""};
+  const cell=(t,i)=>{
+    if(i===0) return {h:`<th scope="row"${S.c}>${esc(t)}</th>`};
+    const m=/^(CH|CL|H|L)\s+(\S.*)$/.exec(t), f=m&&i===1?LABFLAG[m[1]]:null;
+    if(!f) return {h:`<td${S.c}>${esc(t)}</td>`};
+    return {f:f[0], h:`<td${S.c}><b class="lv">${esc(m[2])}</b>${inline?" ("+f[1]+")":`<span class="lf">${f[1]}</span>`}</td>`};
+  };
+  const tr=r=>{ let fl=""; const tds=r.map((c,i)=>{ const x=cell(c,i); if(x.f) fl=x.f; return x.h; }).join("");
+    return `<tr${fl?(inline?(fl==="crit"?S.f:S.h):` class="f-${fl}"`):""}>${tds}</tr>`; };
+  const tbl=part=>`<table${S.t}><thead><tr>${head.map(h=>`<th scope="col"${S.c}>${esc(h)}</th>`).join("")}</tr></thead><tbody>${part.map(tr).join("")}</tbody></table>`;
+  if(!inline && body.length>12){ const k=Math.ceil(body.length/2); return `<div class="labs split"><div class="lsp">${tbl(body.slice(0,k))}${tbl(body.slice(k))}</div></div>`; }
+  return inline?tbl(body):`<div class="labs">${tbl(body)}</div>`;
+}
+function stemHtml(p,inline){
+  const out=[]; let txt=[], tab=[];
+  const flushT=()=>{ const s=txt.join("\n").replace(/^\n+|\n+$/g,""); if(s) out.push(inline?esc(s).replace(/\n/g,"<br>"):`<div class="stx">${esc(s)}</div>`); txt=[]; };
+  const flushR=()=>{ if(tab.length>1) out.push(labTable(tab,inline)); else if(tab.length) txt.push(tab[0]); tab=[]; };
+  String(p).split("\n").forEach(l=>{ if(/^\s*\|/.test(l)){ flushT(); tab.push(l); } else { flushR(); txt.push(l); } });
+  flushR(); flushT();
+  return out.join(inline?"<br>":"");
+}
+function stemPlain(p){ return String(p).split("\n").map(l=>/^\s*\|/.test(l)?labCells(l).join(" · "):l).join("\n"); }
 
 function score(){ return ans.reduce((n,a,i)=>n+(a!==null&&a===QUESTIONS[i].a?1:0),0); }
 function answered(){ return ans.filter(a=>a!==null).length; }
@@ -271,7 +323,7 @@ function renderQ(){
   const last = cur===N-1;
   $("#main").innerHTML = `<article class="card">
     <div class="chead"><span>${done?`<span class="tag">${esc(q.c)}</span>`:""}</span><span class="chead-r">${ankiButton(cur)}<span class="qn">${cur+1} of ${N}</span></span></div>
-    <div class="qgrid"><div class="qstem"><p class="stem">${esc(q.p)}</p></div>
+    <div class="qgrid"><div class="qstem"><div class="stem">${stemHtml(q.p)}</div></div>
     <div class="qside">${pre}
     <div class="opts">${opts}</div>
     <div class="offrow">${offButton(cur)}</div>${fb}
