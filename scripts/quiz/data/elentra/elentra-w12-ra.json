@@ -19,7 +19,30 @@
    "a": 0,
    "e": "Correct: A. Flow cytometry would be the most appropriate answer as it would rapidly provide and confirm clonality of lymphoid cells on biopsy based on flow immunophenotype (i.e. clonal B or T cells)\nB: Cytogenetics finds translocations but does not quickly confirm clonality. Right for: finding t(14;18) in follicular or t(8;14) in Burkitt lymphoma.\nC: Molecular studies look for gene mutations, not the first confirmation. Right for: finding specific mutations after diagnosis.\nD: EBV studies do not confirm lymphoma. Right for: mononucleosis, or EBV links in some Hodgkin subtypes.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "An FNA gives loose cells with no architecture. Flow cytometry run on those cells shows whether the lymphocytes are one clone of B or T cells.",
+      "Clonality is what makes it lymphoma rather than a reactive node."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Choosing a biopsy",
+      "t": [
+       "|Method|Strength|Limit",
+       "|FNA|Quick, cheap, least invasive, no surgeon or OR|No architecture, so lymphoma cannot be sub-classified. False negatives",
+       "|Core biopsy|Widely used, done by radiologists. Best with 16 to 18 gauge needles plus flow|Only the tissue sampled. May be too little for cytogenetics",
+       "|Excisional|Always representative, no false negatives, shows architecture|Needs a surgeon, often an OR. Costly. Not for very sick patients",
+       "A node must be over 1 cm to be tested clinically."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Targeted therapy",
@@ -33,7 +56,42 @@
    "a": 1,
    "e": "Correct: B. The stem indicates the use of anti CD 20 monoclonal antibody such as Rituximab which is commonly utilized for the treatment of B cell lymphomas\nA: Topoisomerase inhibitors are chemotherapy, not antibodies. Right for: etoposide and anthracyclines.\nC: Alkylating agents are chemotherapy that crosslinks DNA. Right for: cyclophosphamide, chlorambucil, cisplatin, carboplatin.\nD: Tyrosine kinase inhibitors are small molecule drugs, not antibodies. Right for: imatinib in CML or ibrutinib in CLL.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Mature B cells carry CD20. Rituximab is a monoclonal antibody that binds it.",
+      "It kills the cells through complement and antibody-dependent killing."
+     ]
+    },
+    "more": [
+     {
+      "h": "Antibody and cell therapies",
+      "t": [
+       "|Type|Example|How it works",
+       "|Naked antibody|Rituximab (CD20)|Complement and antibody-dependent killing",
+       "|Conjugated antibody|Zevalin|Carries a radioisotope to the CD marker",
+       "|Bi-specific antibody|Blinatumomab|Links a tumour marker to a cytotoxic T cell",
+       "|CAR-T cells|Tisagenlecleucel (Kymriah)|The patient's own T cells, modified to attack the cancer",
+       "|Checkpoint inhibitor|Nivolumab|Blocks PD-1 or PD-L1 to release the immune brake"
+      ]
+     },
+     {
+      "h": "Targeted drugs and their targets",
+      "t": [
+       "|Drug|Target|Disease",
+       "|Rituximab|CD20|B cell lymphomas, CLL, ITP, AIHA",
+       "|Daratumumab|CD38|Myeloma",
+       "|Imatinib|BCR-ABL tyrosine kinase|CML, GIST",
+       "|Ibrutinib|Bruton kinase|CLL",
+       "|Bortezomib|Proteasome|Myeloma",
+       "|Lenalidomide|Immune modulator|Myeloma, MDS with del(5q)",
+       "|ATRA|Retinoic acid receptor alpha|APL",
+       "|Nivolumab, pembrolizumab|PD-1|Myeloma, Hodgkin, lung cancer"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Lymphoma staging",
@@ -47,7 +105,31 @@
    "a": 3,
    "e": "Correct: D. PET CT would provide accurate staging (often more accurate than CT body in aggressive B cell lymphomas) of the disease including the presence of marrow involvement or involvement of other extranodal sites. Together with the LDH, this would provide sufficient indices for the prognostic scoring used in DLBCL - the R-IPI score\nA: Bone, gallium scans and routine marrow biopsy add little once PET/CT is done (Elentra's rationale). Right for: no current DLBCL workup.\nB: Gallium and MRI scans are not routine staging. Right for: MRI to judge compression or invasion of structures, as in a mediastinal mass.\nC: CT plus abdominal ultrasound and marrow biopsy is less accurate than PET/CT. Right for: an older approach where PET/CT is unavailable.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "PET-CT shows where active lymphoma is, including the marrow and extranodal sites. It is often more accurate than CT in aggressive B cell lymphoma.",
+      "With LDH, it gives what the DLBCL prognostic score (R-IPI) needs."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Ann Arbor staging",
+      "t": [
+       "|Stage|Where the disease is",
+       "|I|One node region, or one extralymphatic site (IE)",
+       "|II|Two or more node regions, or an extralymphatic site plus nodes, on the same side of the diaphragm",
+       "|III|Node regions on both sides of the diaphragm, with or without the spleen or one extralymphatic site",
+       "|IV|Diffuse involvement of one or more extralymphatic organs, including bone marrow",
+       "Add A if there are no B symptoms and B if there are."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Lymph node and spleen",
@@ -61,7 +143,24 @@
    "a": 2,
    "e": "Correct: C. The spleen does not have afferent lymphatic vessels that lymph nodes have, therefore it collects the white blood cells only from the blood\nA: Both organs have a capsule. Right for: no case. (Outside the notes.)\nB: Both organs have lymphoid follicles. Right for: no case. (Outside the notes.)\nD: Both organs have sinuses. Right for: no case. (Outside the notes.)",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Lymph reaches a node through afferent lymphatics, so nodes filter lymph.",
+      "The spleen has no afferent lymphatics. It collects white cells only from the blood."
+     ]
+    },
+    "more": [
+     {
+      "h": "Shared structure",
+      "t": [
+       "Both organs have a capsule, follicles and sinuses. Only the route in differs."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Lymphoma staging",
@@ -75,7 +174,39 @@
    "a": 0,
    "e": "Correct: A. The involvement of one side of the diaphragm with bilateral nodal involvement is indicative of Stage II disease. If there were B symptoms (constitutional symptoms), one may indicate a Stage IIB as per the Ann-Arbor stage.\nB: E marks an extralymphatic site, and she has none. Right for: stage II with spread into one nearby extranodal organ.\nC: X marks bulky disease, and none is described. Right for: stage II with a bulky mass. (Outside the notes.)\nD: Stage IV needs diffuse extralymphatic or marrow involvement, and her marrow is normal. Right for: marrow or diffuse organ involvement.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Neck and axilla are both above the diaphragm. Two or more node regions on one side is stage II.",
+      "She has no B symptoms, so the letter is A."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Ann Arbor staging",
+      "t": [
+       "|Stage|Where the disease is",
+       "|I|One node region, or one extralymphatic site (IE)",
+       "|II|Two or more node regions, or an extralymphatic site plus nodes, on the same side of the diaphragm",
+       "|III|Node regions on both sides of the diaphragm, with or without the spleen or one extralymphatic site",
+       "|IV|Diffuse involvement of one or more extralymphatic organs, including bone marrow",
+       "Add A if there are no B symptoms and B if there are."
+      ]
+     },
+     {
+      "h": "Suffixes",
+      "t": [
+       "- A or B: no B symptoms or B symptoms",
+       "- E: an extralymphatic site",
+       "- X: bulky disease (outside the notes)"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Hodgkin vs non-Hodgkin",
@@ -96,7 +227,30 @@
    "e": "Correct: A, C and E. Hodgkin Lymphoma tends to spread contiguously. On flow cytometry for Hodgkin Lymphoma, the Reed Sternberg cells which are the hallmark tumour cells represent less than 1% of the tumour tissue and therefore, unselected screening flow cytometry may not identify any abnormalities. Often, morphologic evaluation with immunohistochemistry staining is required for the diagnosis of Hodgkin Lymphoma. Most indolent non-Hodgkin lymphomas are deemed non-curable if beyond stage I where radiation could be applied for curative intent. In those situations, watchful waiting is first applied and treatment is indicated if the disease becomes symptomatic.\nB: This reverses the spread pattern. Hodgkin spreads node to node. Right for: no case.\nD: Classic translocations belong to non-Hodgkin lymphomas, not Hodgkin. Right for: the reverse, as in t(14;18) follicular or t(8;14) Burkitt.\nF: Ann Arbor staging is used for both. Right for: no case.",
    "explainedBy": "elentra",
    "l": [],
-   "multi": true
+   "multi": true,
+   "xp": {
+    "how": {
+     "t": [
+      "Hodgkin spreads node to node in order. Non-Hodgkin can skip.",
+      "Reed-Sternberg cells are under 1% of a Hodgkin node, so flow shows no monoclonal pattern. Non-Hodgkin is monoclonal.",
+      "All Hodgkin is treated with the aim to cure. Some indolent non-Hodgkin lymphomas are watched or are not curable."
+     ]
+    },
+    "more": [
+     {
+      "h": "Hodgkin versus non-Hodgkin",
+      "t": [
+       "|Feature|Hodgkin (15%)|Non-Hodgkin (85%)",
+       "|Who|Younger, males more than females|Older",
+       "|Site|Nodal, extranodal is rare|Nodal or extranodal",
+       "|Spread|Contiguous|Contiguous or non-contiguous",
+       "|Cells|Reed-Sternberg cells in an inflammatory background|No RS cells, no inflammatory background",
+       "|Flow cytometry|No monoclonal pattern|Monoclonal pattern",
+       "|Treatment|All treated, aim to cure|Some low grades treated, some incurable"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Lymph node biopsy",
@@ -117,7 +271,28 @@
    "e": "Correct: D and F. Answer A, B, E and F would be appropriate for the benefits of FNA. Decreasing the size of a tumour via biopsy is rarely pertinent in hematologic malignancies.\nA: Faster results are a benefit of FNA (Elentra's rationale). Right for: an advantage of fine needle aspiration.\nB: Convenience is a benefit of FNA. Right for: an advantage of fine needle aspiration.\nC: Shrinking the tumour is rarely a goal of biopsy in blood cancers. Right for: no case.\nE: Lower cost is a benefit of FNA. Right for: an advantage of fine needle aspiration.\nG: Deep abdominal and pelvic nodes are hard to excise. Right for: image-guided needle biopsy of deep nodes. (Outside the notes.)",
    "explainedBy": "elentra",
    "l": [],
-   "multi": true
+   "multi": true,
+   "xp": {
+    "how": {
+     "t": [
+      "Removing the whole node keeps its architecture. The pathologist can judge cell size and growth pattern.",
+      "It also gives plenty of tissue for flow, cytogenetics and other tests.",
+      "FNA is faster, cheaper and easier, but loses all of that."
+     ]
+    },
+    "more": [
+     {
+      "h": "Choosing a biopsy",
+      "t": [
+       "|Method|Strength|Limit",
+       "|FNA|Quick, cheap, least invasive, no surgeon or OR|No architecture, so lymphoma cannot be sub-classified. False negatives",
+       "|Core biopsy|Widely used, done by radiologists. Best with 16 to 18 gauge needles plus flow|Only the tissue sampled. May be too little for cytogenetics",
+       "|Excisional|Always representative, no false negatives, shows architecture|Needs a surgeon, often an OR. Costly. Not for very sick patients",
+       "A node must be over 1 cm to be tested clinically."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Targeted therapy",
@@ -132,7 +307,30 @@
    "a": 2,
    "e": "Correct: C. Imatinib - BCR-ABL Tyrosine Kinase\nA: This is not the target of the drug asked about. Right for: nivolumab (an immune checkpoint inhibitor), which targets PD-1.\nB: This is not the target of the drug asked about. Right for: rituximab, which targets CD20.\nD: This is not the target of the drug asked about. Right for: ibrutinib, which targets Bruton's kinase.\nE: This is not the target of the drug asked about. Right for: ATRA, which targets the retinoic acid receptor alpha.\nRituximab - CD 20\nATRA - Retinoic Acid Receptor Alpha\nNivolumab - PD1\nIbrutinib - Bruton's Tyrosine Kinase",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Imatinib blocks the BCR-ABL tyrosine kinase made by t(9;22) in CML."
+     ]
+    },
+    "more": [
+     {
+      "h": "Targeted drugs and their targets",
+      "t": [
+       "|Drug|Target|Disease",
+       "|Rituximab|CD20|B cell lymphomas, CLL, ITP, AIHA",
+       "|Daratumumab|CD38|Myeloma",
+       "|Imatinib|BCR-ABL tyrosine kinase|CML, GIST",
+       "|Ibrutinib|Bruton kinase|CLL",
+       "|Bortezomib|Proteasome|Myeloma",
+       "|Lenalidomide|Immune modulator|Myeloma, MDS with del(5q)",
+       "|ATRA|Retinoic acid receptor alpha|APL",
+       "|Nivolumab, pembrolizumab|PD-1|Myeloma, Hodgkin, lung cancer"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Targeted therapy",
@@ -147,7 +345,41 @@
    "a": 1,
    "e": "Correct: B. Imatinib - BCR-ABL Tyrosine Kinase\nA: This is not the target of the drug asked about. Right for: nivolumab (an immune checkpoint inhibitor), which targets PD-1.\nC: This is not the target of the drug asked about. Right for: imatinib, which targets BCR-ABL.\nD: This is not the target of the drug asked about. Right for: ibrutinib, which targets Bruton's kinase.\nE: This is not the target of the drug asked about. Right for: ATRA, which targets the retinoic acid receptor alpha.\nRituximab - CD 20\nATRA - Retinoic Acid Receptor Alpha\nNivolumab - PD1\nIbrutinib - Bruton's Tyrosine Kinase",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Rituximab is an antibody against CD20 on mature B cells."
+     ]
+    },
+    "more": [
+     {
+      "h": "Targeted drugs and their targets",
+      "t": [
+       "|Drug|Target|Disease",
+       "|Rituximab|CD20|B cell lymphomas, CLL, ITP, AIHA",
+       "|Daratumumab|CD38|Myeloma",
+       "|Imatinib|BCR-ABL tyrosine kinase|CML, GIST",
+       "|Ibrutinib|Bruton kinase|CLL",
+       "|Bortezomib|Proteasome|Myeloma",
+       "|Lenalidomide|Immune modulator|Myeloma, MDS with del(5q)",
+       "|ATRA|Retinoic acid receptor alpha|APL",
+       "|Nivolumab, pembrolizumab|PD-1|Myeloma, Hodgkin, lung cancer"
+      ]
+     },
+     {
+      "h": "Antibody and cell therapies",
+      "t": [
+       "|Type|Example|How it works",
+       "|Naked antibody|Rituximab (CD20)|Complement and antibody-dependent killing",
+       "|Conjugated antibody|Zevalin|Carries a radioisotope to the CD marker",
+       "|Bi-specific antibody|Blinatumomab|Links a tumour marker to a cytotoxic T cell",
+       "|CAR-T cells|Tisagenlecleucel (Kymriah)|The patient's own T cells, modified to attack the cancer",
+       "|Checkpoint inhibitor|Nivolumab|Blocks PD-1 or PD-L1 to release the immune brake"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Targeted therapy",
@@ -162,7 +394,41 @@
    "a": 4,
    "e": "Correct: E. Imatinib - BCR-ABL Tyrosine Kinase\nA: This is not the target of the drug asked about. Right for: nivolumab (an immune checkpoint inhibitor), which targets PD-1.\nB: This is not the target of the drug asked about. Right for: rituximab, which targets CD20.\nC: This is not the target of the drug asked about. Right for: imatinib, which targets BCR-ABL.\nD: This is not the target of the drug asked about. Right for: ibrutinib, which targets Bruton's kinase.\nRituximab - CD 20\nATRA - Retinoic Acid Receptor Alpha\nNivolumab - PD1\nIbrutinib - Bruton's Tyrosine Kinase",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "ATRA acts on the retinoic acid receptor alpha, part of the PML/RARα fusion in APL, and lets the cells mature."
+     ]
+    },
+    "more": [
+     {
+      "h": "Targeted drugs and their targets",
+      "t": [
+       "|Drug|Target|Disease",
+       "|Rituximab|CD20|B cell lymphomas, CLL, ITP, AIHA",
+       "|Daratumumab|CD38|Myeloma",
+       "|Imatinib|BCR-ABL tyrosine kinase|CML, GIST",
+       "|Ibrutinib|Bruton kinase|CLL",
+       "|Bortezomib|Proteasome|Myeloma",
+       "|Lenalidomide|Immune modulator|Myeloma, MDS with del(5q)",
+       "|ATRA|Retinoic acid receptor alpha|APL",
+       "|Nivolumab, pembrolizumab|PD-1|Myeloma, Hodgkin, lung cancer"
+      ]
+     },
+     {
+      "h": "APL in brief",
+      "t": [
+       "- 10 to 15% of AML, median age 40",
+       "- t(15;17), the PML/RARα fusion, confirms it",
+       "- Blasts with 2 or more Auer rods, HLA-DR negative on flow",
+       "- M3 (75%): hypergranular, low WBC. M3v (25%): few granules, WBC over 10",
+       "- Dangers: hemorrhage (often cerebral), DIC, TLS, leukostasis, febrile neutropenia",
+       "- Treatment: ATRA, arsenic, chemotherapy if high risk"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Targeted therapy",
@@ -177,7 +443,39 @@
    "a": 0,
    "e": "Correct: A. Imatinib - BCR-ABL Tyrosine Kinase\nB: This is not the target of the drug asked about. Right for: rituximab, which targets CD20.\nC: This is not the target of the drug asked about. Right for: imatinib, which targets BCR-ABL.\nD: This is not the target of the drug asked about. Right for: ibrutinib, which targets Bruton's kinase.\nE: This is not the target of the drug asked about. Right for: ATRA, which targets the retinoic acid receptor alpha.\nRituximab - CD 20\nATRA - Retinoic Acid Receptor Alpha\nNivolumab - PD1\nIbrutinib - Bruton's Tyrosine Kinase",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Nivolumab blocks PD-1 on T cells, which takes the brake off the immune system."
+     ]
+    },
+    "more": [
+     {
+      "h": "Targeted drugs and their targets",
+      "t": [
+       "|Drug|Target|Disease",
+       "|Rituximab|CD20|B cell lymphomas, CLL, ITP, AIHA",
+       "|Daratumumab|CD38|Myeloma",
+       "|Imatinib|BCR-ABL tyrosine kinase|CML, GIST",
+       "|Ibrutinib|Bruton kinase|CLL",
+       "|Bortezomib|Proteasome|Myeloma",
+       "|Lenalidomide|Immune modulator|Myeloma, MDS with del(5q)",
+       "|ATRA|Retinoic acid receptor alpha|APL",
+       "|Nivolumab, pembrolizumab|PD-1|Myeloma, Hodgkin, lung cancer"
+      ]
+     },
+     {
+      "h": "Toxicities to know",
+      "t": [
+       "- All classic chemo: myelosuppression, alopecia, mucositis",
+       "- Imatinib: muscle cramps, edema, diarrhea, cytopenias, effusions, vascular disease",
+       "- Ibrutinib: bruising, atrial fibrillation, diarrhea",
+       "- Checkpoint inhibitors: colitis, pneumonitis, rash, hepatitis, hypophysitis, nephritis, treated with glucocorticoids"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Targeted therapy",
@@ -192,7 +490,39 @@
    "a": 3,
    "e": "Correct: D. Imatinib - BCR-ABL Tyrosine Kinase\nA: This is not the target of the drug asked about. Right for: nivolumab (an immune checkpoint inhibitor), which targets PD-1.\nB: This is not the target of the drug asked about. Right for: rituximab, which targets CD20.\nC: This is not the target of the drug asked about. Right for: imatinib, which targets BCR-ABL.\nE: This is not the target of the drug asked about. Right for: ATRA, which targets the retinoic acid receptor alpha.\nRituximab - CD 20\nATRA - Retinoic Acid Receptor Alpha\nNivolumab - PD1\nIbrutinib - Bruton's Tyrosine Kinase",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Ibrutinib blocks Bruton kinase, which CLL cells need for B cell receptor signalling."
+     ]
+    },
+    "more": [
+     {
+      "h": "Targeted drugs and their targets",
+      "t": [
+       "|Drug|Target|Disease",
+       "|Rituximab|CD20|B cell lymphomas, CLL, ITP, AIHA",
+       "|Daratumumab|CD38|Myeloma",
+       "|Imatinib|BCR-ABL tyrosine kinase|CML, GIST",
+       "|Ibrutinib|Bruton kinase|CLL",
+       "|Bortezomib|Proteasome|Myeloma",
+       "|Lenalidomide|Immune modulator|Myeloma, MDS with del(5q)",
+       "|ATRA|Retinoic acid receptor alpha|APL",
+       "|Nivolumab, pembrolizumab|PD-1|Myeloma, Hodgkin, lung cancer"
+      ]
+     },
+     {
+      "h": "Toxicities to know",
+      "t": [
+       "- All classic chemo: myelosuppression, alopecia, mucositis",
+       "- Imatinib: muscle cramps, edema, diarrhea, cytopenias, effusions, vascular disease",
+       "- Ibrutinib: bruising, atrial fibrillation, diarrhea",
+       "- Checkpoint inhibitors: colitis, pneumonitis, rash, hepatitis, hypophysitis, nephritis, treated with glucocorticoids"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Lymphadenopathy",
@@ -214,7 +544,45 @@
    "e": "Correct: A, D and G. Non-malignant adenopathy tends to be mobile, tender and associated with inflammatory changes (erythema of overlying skin). Malignant adenopathy tends to be non-mobile, pathogenic in size (generally >1-1.5 cm) and may involve other sites such as the spleen including nodal chains which are often not involved during reactive adenopathy such as the infraclavicular chain\nB: Recent onset suggests a reactive node. Right for: a benign reactive node. Concern grows if a node is not resolving after 2 weeks.\nC: Tenderness suggests a reactive or infected node. Right for: an infected or reactive node.\nE: Mobile nodes tend to be benign. Right for: a reactive node. Fixed or matted nodes are a red flag.\nF: Redness over a node suggests inflammation. Right for: an infected or reactive node.",
    "explainedBy": "elentra",
    "l": [],
-   "multi": true
+   "multi": true,
+   "xp": {
+    "how": {
+     "t": [
+      "Reactive nodes are tender, mobile, red and recent because they are inflamed by infection.",
+      "Malignant nodes are painless, fixed, large, sit in unusual chains such as infraclavicular, and come with a big spleen."
+     ]
+    },
+    "more": [
+     {
+      "h": "Features concerning for malignancy",
+      "t": [
+       "- Fever over 1 week, fatigue, night sweats, weight loss over 10%",
+       "- Supraclavicular nodes",
+       "- Generalized lymphadenopathy",
+       "- Fixed, matted or non-tender nodes with no other symptoms",
+       "- Non-tender nodes over 1 cm starting in the neonatal period",
+       "- Non-tender nodes 2 cm or more that grow, or persist after 2 weeks of antibiotics",
+       "- Abnormal CXR (mediastinal mass, hilar nodes) or CBC (blasts, cytopenias)",
+       "- No ear, nose or throat symptoms",
+       "- ESR or CRP that stays high or keeps rising"
+      ]
+     },
+     {
+      "h": "What each node group drains",
+      "t": [
+       "|Node group|Drains",
+       "|Preauricular|Scalp, skin",
+       "|Posterior cervical|Scalp, neck, upper thoracic skin",
+       "|Submandibular|Oral cavity",
+       "|Anterior cervical|Larynx, tongue, oropharynx, anterior neck",
+       "|Supraclavicular|GI tract, GU tract, lungs",
+       "|Axillary|Breast, upper limb, chest wall",
+       "|Epitrochlear|Ulnar forearm, hand",
+       "|Inguinal|Lower abdomen, external genitalia, anal canal, lower third of vagina, lower limb"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Mediastinal mass",
@@ -229,7 +597,34 @@
    "a": 0,
    "e": "Correct: A. “4 Ts:” thymoma, teratoma, “terrible” lymphoma, and thyroid; mnemonic for differential for anterior mediastinal mass\nB: True. Lymphoma is one of the Ts of an anterior mediastinal mass. Right for: a true anterior mediastinal mass.\nC: True. Thymoma is one of the Ts. Right for: a true anterior mediastinal mass.\nD: True. Teratoma is one of the Ts. Right for: a true anterior mediastinal mass.\nE: True. Thyroid tumour is one of the Ts. Right for: a true anterior mediastinal mass.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The anterior mediastinal Ts are thymus, terrible lymphoma, teratoma, thyroid and thoracic aorta.",
+      "Lung cancer arises in the lung. It can spread to mediastinal nodes, but it is not a primary mediastinal mass."
+     ]
+    },
+    "more": [
+     {
+      "h": "Mediastinal compartments",
+      "t": [
+       "|Compartment|Contents|Masses",
+       "|Anterior|Internal thoracic arteries, connective tissue, fat, nodes, thymus|5Ts: thymus, terrible lymphoma, teratoma and germ cell tumour, thyroid, thoracic aorta",
+       "|Middle|Heart, pericardium, ascending aorta, nodes, pulmonary vessels, phrenic nerves, vena cavae|Nodes (lymphoma, sarcoid, lung cancer), bronchogenic and pericardial cysts, esophageal tumours",
+       "|Posterior|Descending aorta, thoracic duct, azygos veins, esophagus, vagus nerves, sympathetic trunk|Neurogenic tumours, meningoceles, thoracic spine lesions"
+      ]
+     },
+     {
+      "h": "Speed of onset",
+      "t": [
+       "- Days: lymphoblastic lymphoma, non-seminomatous germ cell tumour",
+       "- Months: Hodgkin and non-Hodgkin lymphoma, seminoma",
+       "- Years or no symptoms: thymoma, teratoma"
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {}

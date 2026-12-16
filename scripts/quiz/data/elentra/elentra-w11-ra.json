@@ -19,7 +19,28 @@
    "a": 2,
    "e": "Correct: C. Leukoerythroblastic is seen in cases of marrow infiltration or fibrosis -for example, in metastatic malignancy, myelofibrosis and severe infections. The constellation of Leukoerythroblastic changes on blood film including enlarged spleen and teardrops are most consistent with myelofibrosis\nA: Polycythemia vera raises red cells and does not give a leukoerythroblastic film with teardrops. Right for: erythrocytosis with aquagenic pruritus, a ruddy face and a JAK2 mutation.\nB: Essential thrombocythemia raises platelets. Right for: a platelet count of 450 or more with erythromelalgia and a JAK2, CALR or MPL mutation.\nD: CML raises white cells with basophils and a left shift. Right for: high WBC with basophilia, eosinophilia and the Philadelphia chromosome.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "A leukoerythroblastic film shows nucleated red cells and immature myeloid cells in the blood. It means the marrow is fibrotic or infiltrated and pushes cells out early.",
+      "Add teardrops and a big spleen, where blood cells are made instead, and the picture is myelofibrosis."
+     ]
+    },
+    "more": [
+     {
+      "h": "The three classic MPNs",
+      "t": [
+       "|Feature|PV|ET|PMF",
+       "|Too much of|Red cells|Platelets|Fibrosis, so counts fall",
+       "|JAK2|90 to 95%|50 to 60%|50 to 60%",
+       "|Other drivers|JAK2 exon 12|CALR, MPL W515L/K|CALR, MPL W515L/K",
+       "|Clues|Aquagenic pruritus, ruddy face, low EPO|Erythromelalgia, ocular migraines|Teardrop cells, leukoerythroblastic film, big spleen",
+       "|Treatment|ASA 81 mg, hct under 0.45, phlebotomy or hydroxyurea|Individual goals|Transplant to cure, ruxolitinib and support for symptoms"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Polycythemia vera",
@@ -33,7 +54,38 @@
    "a": 0,
    "e": "Correct: A. A is the only correct answer. Plus, it would be unlikely to phlebotomize in B, C or D\nB: ET is a platelet disorder, and phlebotomy does not treat it. Right for: thrombocytosis with erythromelalgia.\nC: Myelofibrosis is not treated with phlebotomy. Right for: splenomegaly with teardrop cells and a leukoerythroblastic film.\nD: CML is treated with tyrosine kinase inhibitors, not phlebotomy. Right for: a Philadelphia chromosome positive leukocytosis.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Itching after a hot bath, a JAK2 mutation and treatment by phlebotomy all point to PV.",
+      "Phlebotomy removes red cells, so it only helps a disease of too many red cells."
+     ]
+    },
+    "more": [
+     {
+      "h": "The three classic MPNs",
+      "t": [
+       "|Feature|PV|ET|PMF",
+       "|Too much of|Red cells|Platelets|Fibrosis, so counts fall",
+       "|JAK2|90 to 95%|50 to 60%|50 to 60%",
+       "|Other drivers|JAK2 exon 12|CALR, MPL W515L/K|CALR, MPL W515L/K",
+       "|Clues|Aquagenic pruritus, ruddy face, low EPO|Erythromelalgia, ocular migraines|Teardrop cells, leukoerythroblastic film, big spleen",
+       "|Treatment|ASA 81 mg, hct under 0.45, phlebotomy or hydroxyurea|Individual goals|Transplant to cure, ruxolitinib and support for symptoms"
+      ]
+     },
+     {
+      "h": "Treating polycythemia vera",
+      "t": [
+       "- Everyone: ASA 81 mg daily and a hematocrit under 0.45 to prevent clots",
+       "- Low risk: phlebotomy",
+       "- High risk (age 60 or older, or prior thrombosis): hydroxyurea with or without phlebotomy",
+       "- Treat smoking, diabetes, blood pressure and lipids too",
+       "Complications: arterial and venous clots, bleeding, AML, myelofibrosis."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "AML",
@@ -47,7 +99,36 @@
    "a": 1,
    "e": "Correct: B. Pancytopenia with inappropriately low retic count plus presence of myeloblasts in peripheral blood is concerning for AML unless proven otherwise. You expect high retic with normo/macro-cytic anemia in AIHA, Megaloblastic anemia should have a high MCV. CLL should lead to increased WBC due to increase in lymphocytic fraction; plus, myeloblast should not be present in A, C or D\nA: AIHA has a high reticulocyte count and no blasts (Elentra's rationale). Right for: anemia with high reticulocytes, spherocytes and a positive DAT.\nC: Megaloblastic anemia has a high MCV and no blasts. Right for: macrocytic pancytopenia with hypersegmented neutrophils.\nD: CLL raises the WBC with small mature lymphocytes. Right for: an older adult with lymphocytosis and smudge cells.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "He has all three lines low and a low reticulocyte count, so the marrow is not making cells.",
+      "Myeloblasts in the blood say why: the marrow is full of blasts. That is AML until proven otherwise."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "The four leukemias",
+      "t": [
+       "|Leukemia|Who|Key finding|Main treatment",
+       "|AML|80% of adult acute leukemia|Blasts with Auer rods|7+3 induction, consolidation, transplant if high risk",
+       "|ALL|80% of childhood leukemia|Lymphoblasts, mediastinal mass|Dana-Farber protocol over 2 to 3 years, CNS prophylaxis",
+       "|CML|All ages, median 65|t(9;22), basophilia, left shift|Tyrosine kinase inhibitor, allopurinol",
+       "|CLL|Older adults, median 70|Smudge cells, CD5, CD19, CD23|Watch if low risk, chemo or targeted drugs if not"
+      ]
+     },
+     {
+      "h": "Why the reticulocytes help",
+      "t": [
+       "High reticulocytes mean the marrow is working and cells are lost or destroyed, as in AIHA. Low reticulocytes mean the marrow is failing."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Multiple myeloma",
@@ -61,7 +142,37 @@
    "a": 0,
    "e": "Correct: A. Back pain with tender vertebrae, anemia and rouleaux on the blood smear point to multiple myeloma. The abnormal protein causes rouleaux and drives bone thinning, with the spine most commonly affected (Nicole's Notes, Multiple Myeloma).\nB: Follicular lymphoma is an indolent node disease without rouleaux or lytic bone pain. Right for: painless lymphadenopathy in an older adult, with t(14;18).\nC: AML shows blasts, not rouleaux. Right for: pancytopenia with myeloblasts and Auer rods.\nD: MDS causes cytopenias with dysplasia, not rouleaux or bone pain. Right for: an older adult with macrocytosis and cytopenias.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Myeloma makes a lot of one abnormal protein. It coats red cells so they stack like coins, which is rouleaux.",
+      "Myeloma cells also activate bone breakdown, and the spine is most often hit. That gives back pain and tender vertebrae.",
+      "Marrow crowding explains her anemia and low WBC."
+     ]
+    },
+    "more": [
+     {
+      "h": "CRAB cutoffs",
+      "t": [
+       "- Calcium over 2.52 mmol/L",
+       "- Renal: creatinine over 175 µmol/L or CrCl under 40 mL/min",
+       "- Anemia: Hb under 100, or 20 g below baseline",
+       "- Bone: lytic lesions or fractures on X-ray, CT, PET-CT or MRI. Skeletal survey is the standard of care"
+      ]
+     },
+     {
+      "h": "The plasma cell spectrum",
+      "t": [
+       "|Stage|Marrow plasma cells|CRAB|Plan and risk",
+       "|MGUS|Under 10%|No|Monitor 1 to 2 times a year. 0.5 to 2% risk of myeloma",
+       "|Smoldering myeloma|10% or more|No|Follow up every 3 to 6 months. 5 to 25% risk of myeloma",
+       "|Overt myeloma|10% or more|Yes|Therapy",
+       "|Plasma cell leukemia|Plasma cells in blood (20%)|Yes|High dose combination chemo. A medical emergency"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "CLL",
@@ -78,7 +189,37 @@
    "l": [],
    "img": [
     "../elentra/elentra-w11-ra-q5-13.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A well older man with lymphocytosis, mild nodes and a slightly big spleen fits CLL.",
+      "The film shows small mature lymphocytes and smudge cells, the fragile CLL cells crushed when the slide is made."
+     ]
+    },
+    "more": [
+     {
+      "h": "CLL care in the notes",
+      "t": [
+       "- Incurable, so low risk or asymptomatic disease is not treated",
+       "- Rai stage 0 is low risk, 1 to 2 intermediate, 3 to 4 high",
+       "- When treatment is needed: chlorambucil, fludarabine, anti-CD20 antibodies, ibrutinib",
+       "- Complications: AIHA, ITP, low antibodies, neutropenia",
+       "- Median survival 10 to 15 years when caught early"
+      ]
+     },
+     {
+      "h": "The four leukemias",
+      "t": [
+       "|Leukemia|Who|Key finding|Main treatment",
+       "|AML|80% of adult acute leukemia|Blasts with Auer rods|7+3 induction, consolidation, transplant if high risk",
+       "|ALL|80% of childhood leukemia|Lymphoblasts, mediastinal mass|Dana-Farber protocol over 2 to 3 years, CNS prophylaxis",
+       "|CML|All ages, median 65|t(9;22), basophilia, left shift|Tyrosine kinase inhibitor, allopurinol",
+       "|CLL|Older adults, median 70|Smudge cells, CD5, CD19, CD23|Watch if low risk, chemo or targeted drugs if not"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "CLL",
@@ -92,7 +233,38 @@
    "a": 1,
    "e": "Correct: B. B is the only correct answer. Tip - non invasive. In clinical practice, BM and lymph node biopsy is not always necessary for diagnosis in CLL\nA: A lymph node aspirate is invasive and not needed in CLL (Elentra's rationale). Right for: lymphoma, where an excisional node biopsy gives the architecture.\nC: Marrow flow cytometry works but needs an invasive marrow aspirate. Right for: a marrow process with no abnormal cells in the blood.\nD: Marrow core biopsy is invasive and not needed to diagnose CLL. Right for: assessing marrow cellularity, fibrosis or infiltration.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "CLL cells circulate in the blood. So flow cytometry on a blood sample can show the clone without a needle in the marrow or node.",
+      "Marrow and node biopsies are not always needed to diagnose CLL."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "CLL on flow",
+      "t": [
+       "CD5, CD19, dim CD20, CD23 and clonal light chain restriction."
+      ]
+     },
+     {
+      "h": "What each marrow test answers",
+      "t": [
+       "|Test|Sample|Question it answers",
+       "|Morphology|Aspirate|What the cells look like at each stage",
+       "|Flow cytometry|Fresh liquid aspirate or blood|Immunophenotype and clonality",
+       "|Cytogenetics|Aspirate|Chromosome structure, as in karyotype and FISH",
+       "|Molecular|Aspirate|Gene mutations",
+       "|Pathology|Core biopsy|Cellularity, fibrosis, infiltration",
+       "On flow, FSC is size and SSC is granularity."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "ALL",
@@ -106,7 +278,30 @@
    "a": 1,
    "e": "Correct: B. A, B and D are possible for his presentation. However, as ALL tends to predominate in the pediatric setting, this is the MOST likely answer\nA: Follicular lymphoma is a disease of older adults. Right for: an older adult with indolent painless nodes and t(14;18).\nC: CML raises the WBC, and his is low. Right for: an older adult with a very high WBC and basophilia.\nD: Nodular sclerosis Hodgkin is possible, but ALL is more common in children and explains the low counts. Right for: a young adult with a mediastinal mass and Reed-Sternberg cells.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "His low WBC, Hb and platelets mean his marrow is crowded out. Generalized nodes in a 12 year old add a lymphoid process.",
+      "ALL is the most common leukemia in children, so it is the most likely cause."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "The four leukemias",
+      "t": [
+       "|Leukemia|Who|Key finding|Main treatment",
+       "|AML|80% of adult acute leukemia|Blasts with Auer rods|7+3 induction, consolidation, transplant if high risk",
+       "|ALL|80% of childhood leukemia|Lymphoblasts, mediastinal mass|Dana-Farber protocol over 2 to 3 years, CNS prophylaxis",
+       "|CML|All ages, median 65|t(9;22), basophilia, left shift|Tyrosine kinase inhibitor, allopurinol",
+       "|CLL|Older adults, median 70|Smudge cells, CD5, CD19, CD23|Watch if low risk, chemo or targeted drugs if not"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "AML",
@@ -120,7 +315,24 @@
    "a": 0,
    "e": "Correct: A. AML is a disorder of myeloid blasts\nB: Myelocytes are later cells. Right for: no leukemia arrest point in the notes. CML has no maturation arrest.\nC: Metamyelocytes are later cells. Right for: no leukemia arrest point in the notes.\nD: Bands and segmented granulocytes are mature cells. Right for: normal cells seen in the blood.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "AML is a failure of myeloid cells to differentiate beyond the blast stage. The blast is where the arrest happens.",
+      "Later cells such as myelocytes and bands are past that point."
+     ]
+    },
+    "more": [
+     {
+      "h": "Myeloid maturation",
+      "t": [
+       "Myeloblast, then promyelocyte, then myelocyte, then metamyelocyte, then band, then segmented neutrophil.",
+       "AML arrests at the blast. APL arrests at the promyelocyte. CML keeps maturing, so all stages show."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "CML",
@@ -142,7 +354,41 @@
    "e": "Correct: A, C and F. Rituximab is used in B cell disorders; Aspirin are often necessary in PV and potentially ET (MPNs); ATRA is used in APL.\nB: Rituximab treats B cell disorders. Right for: B cell lymphomas, CLL, ITP and TTP.\nD: Supportive transfusions do not treat CML. Right for: supportive care in AML or myelofibrosis.\nE: Aspirin is used in PV and sometimes ET (Elentra's rationale). Right for: polycythemia vera, to prevent thrombosis (81 mg daily).\nG: ATRA is used in APL. Right for: acute promyelocytic leukemia with t(15;17).",
    "explainedBy": "elentra",
    "l": [],
-   "multi": true
+   "multi": true,
+   "xp": {
+    "how": {
+     "t": [
+      "CML is driven by BCR-ABL, so a tyrosine kinase inhibitor is the main treatment.",
+      "Hydroxyurea can bring the count down while the diagnosis is confirmed, and allogeneic transplant is a possible cure."
+     ]
+    },
+    "more": [
+     {
+      "h": "The four leukemias",
+      "t": [
+       "|Leukemia|Who|Key finding|Main treatment",
+       "|AML|80% of adult acute leukemia|Blasts with Auer rods|7+3 induction, consolidation, transplant if high risk",
+       "|ALL|80% of childhood leukemia|Lymphoblasts, mediastinal mass|Dana-Farber protocol over 2 to 3 years, CNS prophylaxis",
+       "|CML|All ages, median 65|t(9;22), basophilia, left shift|Tyrosine kinase inhibitor, allopurinol",
+       "|CLL|Older adults, median 70|Smudge cells, CD5, CD19, CD23|Watch if low risk, chemo or targeted drugs if not"
+      ]
+     },
+     {
+      "h": "Targeted drugs and their targets",
+      "t": [
+       "|Drug|Target|Disease",
+       "|Rituximab|CD20|B cell lymphomas, CLL, ITP, AIHA",
+       "|Daratumumab|CD38|Myeloma",
+       "|Imatinib|BCR-ABL tyrosine kinase|CML, GIST",
+       "|Ibrutinib|Bruton kinase|CLL",
+       "|Bortezomib|Proteasome|Myeloma",
+       "|Lenalidomide|Immune modulator|Myeloma, MDS with del(5q)",
+       "|ATRA|Retinoic acid receptor alpha|APL",
+       "|Nivolumab, pembrolizumab|PD-1|Myeloma, Hodgkin, lung cancer"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Multiple myeloma",
@@ -165,7 +411,43 @@
    "e": "Correct: A, C, D and F. Myeloma defining events include \"CRAB\", SFLC ratio >100 with involved light chain ratio of >100, BM plasma cells >60% and 2 or more MRI myelomatous lesions of 5mm or larger. Therefore, C and F would be correct. A and D would be indicative of presence of a clonal plasma cell disorder. Lymphadenopathy is an uncommon feature in myeloma. Hypercalcemia instead of hypocalcemia occurs in myeloma.\nB: Fewer than 10% plasma cells in the marrow fits MGUS, not myeloma. Right for: monoclonal gammopathy of undetermined significance.\nE: An M-protein over 30 g/L is not a myeloma defining event in the notes. Right for: no case in the notes.\nG: Myeloma causes hypercalcemia, not hypocalcemia. Right for: tumour lysis syndrome, where calcium falls.",
    "explainedBy": "elentra",
    "l": [],
-   "multi": true
+   "multi": true,
+   "xp": {
+    "how": {
+     "t": [
+      "Myeloma needs a clone of plasma cells and harm to organs.",
+      "The clone shows as 10% or more marrow plasma cells and a monoclonal protein in the serum.",
+      "Organ harm is CRAB: high calcium, renal failure, anemia and bone lesions."
+     ]
+    },
+    "more": [
+     {
+      "h": "CRAB cutoffs",
+      "t": [
+       "- Calcium over 2.52 mmol/L",
+       "- Renal: creatinine over 175 µmol/L or CrCl under 40 mL/min",
+       "- Anemia: Hb under 100, or 20 g below baseline",
+       "- Bone: lytic lesions or fractures on X-ray, CT, PET-CT or MRI. Skeletal survey is the standard of care"
+      ]
+     },
+     {
+      "h": "The plasma cell spectrum",
+      "t": [
+       "|Stage|Marrow plasma cells|CRAB|Plan and risk",
+       "|MGUS|Under 10%|No|Monitor 1 to 2 times a year. 0.5 to 2% risk of myeloma",
+       "|Smoldering myeloma|10% or more|No|Follow up every 3 to 6 months. 5 to 25% risk of myeloma",
+       "|Overt myeloma|10% or more|Yes|Therapy",
+       "|Plasma cell leukemia|Plasma cells in blood (20%)|Yes|High dose combination chemo. A medical emergency"
+      ]
+     },
+     {
+      "h": "Other myeloma defining events",
+      "t": [
+       "Elentra's rationale adds: free light chain ratio of 100 or more, 60% or more marrow plasma cells, and 2 or more MRI lesions of 5 mm or larger."
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {}
