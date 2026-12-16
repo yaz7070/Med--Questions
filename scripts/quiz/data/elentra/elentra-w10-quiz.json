@@ -135,7 +135,7 @@
     "Dabigatran"
    ],
    "a": 2,
-   "e": "Correct: C. Dalteparin (LMWH) is available as IV or subcutaneous administration. The rest are oral therapy – warfarin, edoxaban, rivaroxaban and dabigatran\nA: True. Warfarin is oral.\nB: True. Edoxaban, a direct Xa inhibitor, is oral.\nD: True. Rivaroxaban, a direct Xa inhibitor, is oral.\nE: True. Dabigatran, a direct thrombin inhibitor, is oral.",
+   "e": "Correct: C. Dalteparin (LMWH) is available as IV or subcutaneous administration. The rest are oral therapy – warfarin, edoxaban, rivaroxaban and dabigatran\nA: True. Warfarin is oral. Right for: a true statement. Warfarin is an oral anticoagulant.\nB: True. Edoxaban, a direct Xa inhibitor, is oral. Right for: a true statement. Edoxaban is an oral anticoagulant.\nD: True. Rivaroxaban, a direct Xa inhibitor, is oral. Right for: a true statement. Rivaroxaban is an oral anticoagulant.\nE: True. Dabigatran, a direct thrombin inhibitor, is oral. Right for: a true statement. Dabigatran is an oral anticoagulant.",
    "explainedBy": "elentra",
    "l": []
   },
@@ -179,7 +179,7 @@
     "Factor VII"
    ],
    "a": 2,
-   "e": "Correct: C. The vitamin K dependent factors are II, VII, IX and X, plus proteins C and S (Nicole's Notes, Hemostasis: vitamin K dependent X, IX, VII, II). Factor XI is not vitamin K dependent.\nA: True. Factor IX is vitamin K dependent.\nB: True. Factor II is vitamin K dependent.\nD: True. Protein C is vitamin K dependent.\nE: True. Factor VII is vitamin K dependent.",
+   "e": "Correct: C. The vitamin K dependent factors are II, VII, IX and X, plus proteins C and S (Nicole's Notes, Hemostasis: vitamin K dependent X, IX, VII, II). Factor XI is not vitamin K dependent.\nA: True. Factor IX is vitamin K dependent. Right for: a true statement. Factor IX is a vitamin K dependent factor.\nB: True. Factor II is vitamin K dependent. Right for: a true statement. Factor II is a vitamin K dependent factor.\nD: True. Protein C is vitamin K dependent. Right for: a true statement. Protein C is a vitamin K dependent factor.\nE: True. Factor VII is vitamin K dependent. Right for: a true statement. Factor VII is a vitamin K dependent factor.",
    "explainedBy": "nexus",
    "l": []
   }

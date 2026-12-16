@@ -31,7 +31,7 @@
     "Hypothyroidism"
    ],
    "a": 0,
-   "e": "Correct: A. Radiation therapy is localized to the tissue of interest but side effects may occur if radiation affects normal tissue which leads to unwanted toxicity. Therefore, the approach to this question has to be to review the anatomy surrounding the radiation field. In this case, radiation of the mediastinum may lead to toxicity to breast tissue, pericardium and thyroid.\nB: True. Breast tissue sits in the mediastinal field and can develop secondary cancer.\nC: True. Radiation pericarditis follows mediastinal radiation.\nD: True. Hypothyroidism is a late effect when the thyroid is in the field.",
+   "e": "Correct: A. Radiation therapy is localized to the tissue of interest but side effects may occur if radiation affects normal tissue which leads to unwanted toxicity. Therefore, the approach to this question has to be to review the anatomy surrounding the radiation field. In this case, radiation of the mediastinum may lead to toxicity to breast tissue, pericardium and thyroid.\nB: True. Breast tissue sits in the mediastinal field and can develop secondary cancer. Right for: a true late effect of mediastinal radiation.\nC: True. Radiation pericarditis follows mediastinal radiation. Right for: a true effect of mediastinal radiation.\nD: True. Hypothyroidism is a late effect when the thyroid is in the field. Right for: a true late effect of mediastinal radiation.",
    "explainedBy": "elentra",
    "l": []
   },

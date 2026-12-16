@@ -28,7 +28,7 @@
     "JAK2 mutations are found in only 50 to 60% of PV"
    ],
    "a": 3,
-   "e": "Correct: D. JAK2 is found in 90 to 95% of PV. The 50 to 60% figure belongs to ET and PMF.\nA: This is true. JAK2 is found in 90 to 95% of PV.\nB: This is true. CALR is listed for ET.\nC: This is true. MPL W515L/K is listed for PMF.\nRed herring: Both 90 to 95% and 50 to 60% are real figures for JAK2, which makes the false statement easy to miss. The 50 to 60% figure belongs to ET and PMF, not PV.\nTakeaway: JAK2: about 95% of PV, about half of ET and PMF. CALR and MPL cover much of the rest.",
+   "e": "Correct: D. JAK2 is found in 90 to 95% of PV. The 50 to 60% figure belongs to ET and PMF.\nA: This is true. JAK2 is found in 90 to 95% of PV. Right for: a true statement about MPN mutations.\nB: This is true. CALR is listed for ET. Right for: a true statement about MPN mutations.\nC: This is true. MPL W515L/K is listed for PMF. Right for: a true statement about MPN mutations.\nRed herring: Both 90 to 95% and 50 to 60% are real figures for JAK2, which makes the false statement easy to miss. The 50 to 60% figure belongs to ET and PMF, not PV.\nTakeaway: JAK2: about 95% of PV, about half of ET and PMF. CALR and MPL cover much of the rest.",
    "l": [
     "W11 6.5"
    ]
@@ -230,7 +230,7 @@
     "CLL is the most common leukemia overall"
    ],
    "a": 2,
-   "e": "Correct: C. CML accounts for only 5% of childhood leukemias. ALL makes up 80%.\nA: This is true. AML is 80% of acute adult leukemias.\nB: This is true. ALL is 80% of childhood leukemias.\nD: This is true. CLL is 30% of all leukemias, the most common.\nRed herring: Each true statement uses 80% or \"most common\", so the false one blends in. CML is only about 5% of childhood leukemias.\nTakeaway: Children get ALL. Older adults get CLL. Adults with acute leukemia mostly have AML.",
+   "e": "Correct: C. CML accounts for only 5% of childhood leukemias. ALL makes up 80%.\nA: This is true. AML is 80% of acute adult leukemias. Right for: a true statement about leukemia epidemiology.\nB: This is true. ALL is 80% of childhood leukemias. Right for: a true statement about leukemia epidemiology.\nD: This is true. CLL is 30% of all leukemias, the most common. Right for: a true statement about leukemia epidemiology.\nRed herring: Each true statement uses 80% or \"most common\", so the false one blends in. CML is only about 5% of childhood leukemias.\nTakeaway: Children get ALL. Older adults get CLL. Adults with acute leukemia mostly have AML.",
    "l": [
     "W11 3.1"
    ]
@@ -423,7 +423,7 @@
     "Digital rectal exam"
    ],
    "a": 3,
-   "e": "Correct: D. The notes specify the GI exam in febrile neutropenia is done with no DRE.\nA: True. Blood and urine cultures are part of the initial investigations.\nB: True. A chest x-ray is part of the initial investigations.\nC: True. Skin and indwelling IV catheter sites are part of the focused exam.\nRed herring: Her rectal pain tempts a digital rectal exam to look for an abscess. In febrile neutropenia, the GI exam is done with no DRE.\nTakeaway: Examine mouth, sinuses, lungs, abdomen, GU, skin and lines, but skip the DRE.",
+   "e": "Correct: D. The notes specify the GI exam in febrile neutropenia is done with no DRE.\nA: True. Blood and urine cultures are part of the initial investigations. Right for: a true step in febrile neutropenia.\nB: True. A chest x-ray is part of the initial investigations. Right for: a true step in febrile neutropenia.\nC: True. Skin and indwelling IV catheter sites are part of the focused exam. Right for: a true step in febrile neutropenia.\nRed herring: Her rectal pain tempts a digital rectal exam to look for an abscess. In febrile neutropenia, the GI exam is done with no DRE.\nTakeaway: Examine mouth, sinuses, lungs, abdomen, GU, skin and lines, but skip the DRE.",
    "l": [
     "W11 2.3"
    ]

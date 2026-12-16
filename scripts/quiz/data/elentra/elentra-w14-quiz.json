@@ -18,7 +18,7 @@
     "Chest radiograph"
    ],
    "a": 0,
-   "e": "Correct: A. Arterial blood gases can identify impaired oxygenation or metabolic acidosis, a complete blood count may show an inflammatory response, cultures may identify the causative organism, and chest imaging may assess an alternative source or complication. Troponin is primarily used to assess myocardial injury and is not a core investigation for establishing sepsis, although it may be helpful when cardiac injury is suspected.\nB: True. ABGs are useful, since they show poor oxygenation or acidosis.\nC: True. A CBC is useful, since it can show an inflammatory response.\nD: True. Cultures are useful, since they can find the organism.\nE: True. A chest film is useful, since it checks for another source or a complication.",
+   "e": "Correct: A. Arterial blood gases can identify impaired oxygenation or metabolic acidosis, a complete blood count may show an inflammatory response, cultures may identify the causative organism, and chest imaging may assess an alternative source or complication. Troponin is primarily used to assess myocardial injury and is not a core investigation for establishing sepsis, although it may be helpful when cardiac injury is suspected.\nB: True. ABGs are useful, since they show poor oxygenation or acidosis. Right for: a useful test in sepsis.\nC: True. A CBC is useful, since it can show an inflammatory response. Right for: a useful test in sepsis.\nD: True. Cultures are useful, since they can find the organism. Right for: a useful test in sepsis.\nE: True. A chest film is useful, since it checks for another source or a complication. Right for: a useful test in sepsis.",
    "explainedBy": "elentra",
    "l": []
   },

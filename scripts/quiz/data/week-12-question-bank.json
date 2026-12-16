@@ -205,7 +205,7 @@
     "It damages only cancer cells and spares normal cells"
    ],
    "a": 3,
-   "e": "Correct: D. Radiation damages the DNA of both normal and cancer cells. So the claim that it spares normal cells is false.\nA: True. There is a slight risk of a second cancer many years later.\nB: True. Radiation only works on tumour cells in the field.\nC: True. External beam radiation is painless.\nRed herring: \"Painless\" and \"slight second cancer risk\" sound like the risky claims, but both are true. Radiation damages DNA in normal and cancer cells alike.\nTakeaway: Every tissue has a dose limit. Spinal cord, bowel, kidney and lungs often limit treatment.",
+   "e": "Correct: D. Radiation damages the DNA of both normal and cancer cells. So the claim that it spares normal cells is false.\nA: True. There is a slight risk of a second cancer many years later. Right for: a true statement about radiation.\nB: True. Radiation only works on tumour cells in the field. Right for: a true statement about radiation.\nC: True. External beam radiation is painless. Right for: a true statement about radiation.\nRed herring: \"Painless\" and \"slight second cancer risk\" sound like the risky claims, but both are true. Radiation damages DNA in normal and cancer cells alike.\nTakeaway: Every tissue has a dose limit. Spinal cord, bowel, kidney and lungs often limit treatment.",
    "l": [
     "W12 12.2"
    ]
@@ -251,7 +251,7 @@
     "Hodgkin lymphoma is usually nodal, and extranodal disease is rare"
    ],
    "a": 1,
-   "e": "Correct: B. Hodgkin lymphoma spreads contiguously, from neck to supraclavicular, thorax and abdomen. Non-Hodgkin lymphoma can spread non-contiguously. So this statement is false.\nA: True. All HL patients are treated with the aim of cure.\nC: True. RS cells in an inflammatory background are the HL hallmark.\nD: True. HL is nodal, and extranodal disease is rare.\nRed herring: \"Non-contiguous\" sounds like an aggressive feature that fits Hodgkin. Hodgkin spreads contiguously. Non-Hodgkin can skip.\nTakeaway: HL: contiguous, nodal, RS cells, curable. NHL: varied spread, monoclonal.",
+   "e": "Correct: B. Hodgkin lymphoma spreads contiguously, from neck to supraclavicular, thorax and abdomen. Non-Hodgkin lymphoma can spread non-contiguously. So this statement is false.\nA: True. All HL patients are treated with the aim of cure. Right for: a true statement about Hodgkin lymphoma.\nC: True. RS cells in an inflammatory background are the HL hallmark. Right for: a true statement about Hodgkin lymphoma.\nD: True. HL is nodal, and extranodal disease is rare. Right for: a true statement about Hodgkin lymphoma.\nRed herring: \"Non-contiguous\" sounds like an aggressive feature that fits Hodgkin. Hodgkin spreads contiguously. Non-Hodgkin can skip.\nTakeaway: HL: contiguous, nodal, RS cells, curable. NHL: varied spread, monoclonal.",
    "l": [
     "W12 4.8"
    ]

@@ -227,7 +227,7 @@
     "Thyroid tumor"
    ],
    "a": 0,
-   "e": "Correct: A. “4 Ts:” thymoma, teratoma, “terrible” lymphoma, and thyroid; mnemonic for differential for anterior mediastinal mass\nB: True. Lymphoma is one of the Ts of an anterior mediastinal mass.\nC: True. Thymoma is one of the Ts.\nD: True. Teratoma is one of the Ts.\nE: True. Thyroid tumour is one of the Ts.",
+   "e": "Correct: A. “4 Ts:” thymoma, teratoma, “terrible” lymphoma, and thyroid; mnemonic for differential for anterior mediastinal mass\nB: True. Lymphoma is one of the Ts of an anterior mediastinal mass. Right for: a true anterior mediastinal mass.\nC: True. Thymoma is one of the Ts. Right for: a true anterior mediastinal mass.\nD: True. Teratoma is one of the Ts. Right for: a true anterior mediastinal mass.\nE: True. Thyroid tumour is one of the Ts. Right for: a true anterior mediastinal mass.",
    "explainedBy": "elentra",
    "l": []
   }

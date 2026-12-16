@@ -193,7 +193,7 @@
     "Paroxysmal nocturnal hemoglobinuria is an immune-mediated hemolysis"
    ],
    "a": 3,
-   "e": "Correct: D. PNH is an acquired clonal disorder from a somatic PIGA mutation and is not immune mediated. So this statement is false.\nA: True. Marathon running and bongo drumming are listed traumatic causes.\nB: True. High shear stress from mechanical valves gives intravascular hemolysis with schistocytes.\nC: True. Merozoites lyse the red cell to escape.\nRed herring: PNH is acquired and causes hemolysis, which makes it sound immune mediated. It is clonal, from a somatic PIGA mutation.\nTakeaway: PNH is clonal and non-immune. Valves and trauma are mechanical.",
+   "e": "Correct: D. PNH is an acquired clonal disorder from a somatic PIGA mutation and is not immune mediated. So this statement is false.\nA: True. Marathon running and bongo drumming are listed traumatic causes. Right for: a true cause of acquired hemolysis.\nB: True. High shear stress from mechanical valves gives intravascular hemolysis with schistocytes. Right for: a true cause of acquired hemolysis.\nC: True. Merozoites lyse the red cell to escape. Right for: a true cause of acquired hemolysis.\nRed herring: PNH is acquired and causes hemolysis, which makes it sound immune mediated. It is clonal, from a somatic PIGA mutation.\nTakeaway: PNH is clonal and non-immune. Valves and trauma are mechanical.",
    "l": [
     "W9 6.1"
    ]
@@ -357,7 +357,7 @@
     "A woman with iron deficiency from heavy periods"
    ],
    "a": 3,
-   "e": "Correct: D. Iron deficiency from blood loss is treated with iron and by finding the cause. It is not a listed EPO indication.\nA: True. Anemia in AIDS on antivirals is a listed EPO indication.\nB: True. EPO is listed in MDS to reduce transfusions.\nC: True. Chronic renal failure is a listed EPO indication.\nRed herring: Every patient is anemic, which makes all four seem eligible. Iron deficiency is treated with iron and by finding the source, not with EPO.\nTakeaway: EPO indications: renal failure, AIDS on antivirals, chemotherapy, pre-op, MDS.",
+   "e": "Correct: D. Iron deficiency from blood loss is treated with iron and by finding the cause. It is not a listed EPO indication.\nA: True. Anemia in AIDS on antivirals is a listed EPO indication. Right for: a true EPO indication.\nB: True. EPO is listed in MDS to reduce transfusions. Right for: a true EPO indication.\nC: True. Chronic renal failure is a listed EPO indication. Right for: a true EPO indication.\nRed herring: Every patient is anemic, which makes all four seem eligible. Iron deficiency is treated with iron and by finding the source, not with EPO.\nTakeaway: EPO indications: renal failure, AIDS on antivirals, chemotherapy, pre-op, MDS.",
    "l": [
     "W9 7.4"
    ]
@@ -454,7 +454,7 @@
     "Liver disease from alcohol"
    ],
    "a": 1,
-   "e": "Correct: B. Target cells come from extra membrane relative to cell volume. Hereditary spherocytosis does the opposite. The membrane is lost and cells become spheres.\nA: True. Hyposplenism is a listed cause of target cells.\nC: True. Thalassemia is a listed cause of target cells.\nD: True. Liver disease and alcohol are listed causes of target cells.\nOn the film: target cells, with a dense centre inside a ring of pallor. Image: Nicole's Notes.\nRed herring: Her mother's hereditary spherocytosis is in the family, which makes it tempting to count. Hereditary spherocytosis loses membrane and forms spheres, the opposite of target cells.\nTakeaway: Target cells: liver disease, hyposplenism, thalassemia, rarely severe iron deficiency.",
+   "e": "Correct: B. Target cells come from extra membrane relative to cell volume. Hereditary spherocytosis does the opposite. The membrane is lost and cells become spheres.\nA: True. Hyposplenism is a listed cause of target cells. Right for: a true cause of target cells.\nC: True. Thalassemia is a listed cause of target cells. Right for: a true cause of target cells.\nD: True. Liver disease and alcohol are listed causes of target cells. Right for: a true cause of target cells.\nOn the film: target cells, with a dense centre inside a ring of pallor. Image: Nicole's Notes.\nRed herring: Her mother's hereditary spherocytosis is in the family, which makes it tempting to count. Hereditary spherocytosis loses membrane and forms spheres, the opposite of target cells.\nTakeaway: Target cells: liver disease, hyposplenism, thalassemia, rarely severe iron deficiency.",
    "l": [
     "W9 9.3"
    ],

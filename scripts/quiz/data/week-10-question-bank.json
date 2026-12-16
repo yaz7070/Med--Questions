@@ -29,7 +29,7 @@
     "Glucocorticoids such as prednisone or dexamethasone"
    ],
    "a": 2,
-   "e": "Correct: C. Plasma exchange to replace ADAMTS-13 treats TTP.\nA: True. Rituximab is an ITP treatment, and it is also used in TTP.\nB: True. TPO mimetics (romiplostim, eltrombopag) treat ITP.\nD: True. Glucocorticoids are first-line ITP treatment.\nRed herring: Her friend's TTP tempts you to borrow its treatment. Plasma exchange replaces ADAMTS-13 in TTP and is not an ITP treatment. Rituximab is used in both.\nTakeaway: ITP: steroids, IVIg, splenectomy, rituximab, TPO mimetics, immune suppression.",
+   "e": "Correct: C. Plasma exchange to replace ADAMTS-13 treats TTP.\nA: True. Rituximab is an ITP treatment, and it is also used in TTP. Right for: a true part of ITP management.\nB: True. TPO mimetics (romiplostim, eltrombopag) treat ITP. Right for: a true part of ITP management.\nD: True. Glucocorticoids are first-line ITP treatment. Right for: a true part of ITP management.\nRed herring: Her friend's TTP tempts you to borrow its treatment. Plasma exchange replaces ADAMTS-13 in TTP and is not an ITP treatment. Rituximab is used in both.\nTakeaway: ITP: steroids, IVIg, splenectomy, rituximab, TPO mimetics, immune suppression.",
    "l": [
     "W10 3.5"
    ]
@@ -269,7 +269,7 @@
     "Wear a helmet when riding a bicycle"
    ],
    "a": 0,
-   "e": "Correct: A. Routine dental care is recommended because it prevents the need for dental surgery.\nB: True. Avoiding aspirin and other antiplatelet agents is recommended.\nC: True. Home prophylactic infusion is the norm in Canada for severe hemophilia.\nD: True. Protective gear such as a helmet is recommended.\nRed herring: Worry about bleeding tempts avoiding the dentist. Routine dental care is recommended because it prevents the need for dental surgery.\nTakeaway: Primary prophylaxis prevents joint bleeds and has improved life expectancy.",
+   "e": "Correct: A. Routine dental care is recommended because it prevents the need for dental surgery.\nB: True. Avoiding aspirin and other antiplatelet agents is recommended. Right for: a true precaution in hemophilia.\nC: True. Home prophylactic infusion is the norm in Canada for severe hemophilia. Right for: a true precaution in hemophilia.\nD: True. Protective gear such as a helmet is recommended. Right for: a true precaution in hemophilia.\nRed herring: Worry about bleeding tempts avoiding the dentist. Routine dental care is recommended because it prevents the need for dental surgery.\nTakeaway: Primary prophylaxis prevents joint bleeds and has improved life expectancy.",
    "l": [
     "W10 10.1"
    ]
@@ -284,7 +284,7 @@
     "Unpredictable pharmacokinetics"
    ],
    "a": 1,
-   "e": "Correct: B. UFH is degraded by the RES in the liver and is safe in renal failure. LMWH is the one that accumulates.\nA: True. Osteoporosis is an adverse event of UFH.\nC: True. HIT is an adverse event of UFH, more often than with LMWH.\nD: True. UFH is heterogeneous, with unpredictable pharmacokinetics.\nRed herring: Her kidney disease tempts you to call accumulation a UFH problem. UFH is cleared by the liver and is safe in renal failure. LMWH is the one that accumulates.\nTakeaway: LMWH vs UFH: less bleeding, less HIT, less osteoporosis, home treatment, but renal clearance.",
+   "e": "Correct: B. UFH is degraded by the RES in the liver and is safe in renal failure. LMWH is the one that accumulates.\nA: True. Osteoporosis is an adverse event of UFH. Right for: a true limit of UFH.\nC: True. HIT is an adverse event of UFH, more often than with LMWH. Right for: a true limit of UFH.\nD: True. UFH is heterogeneous, with unpredictable pharmacokinetics. Right for: a true limit of UFH.\nRed herring: Her kidney disease tempts you to call accumulation a UFH problem. UFH is cleared by the liver and is safe in renal failure. LMWH is the one that accumulates.\nTakeaway: LMWH vs UFH: less bleeding, less HIT, less osteoporosis, home treatment, but renal clearance.",
    "l": [
     "W10 7.2"
    ]
