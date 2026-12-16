@@ -958,10 +958,12 @@ function youPanel(){
   const head = st.a
     ? `<div class="yh"><b>Your progress</b><div class="ystats"><span><b>${st.a}</b> of ${st.n} answered</span><span><b>${pc}%</b> right</span>${dd.run>=2?`<span><b>${dd.run}</b> days in a row</span>`:""}${dd.today?`<span><b>${dd.today}</b> today</span>`:""}${st.bad.length?`<a class="wrongl" href="${ROOT}wrong-answers/" target="_top">See wrong answers</a>`:""}</div></div>`
     : `<div class="yh"><b>Start anywhere</b><div class="ystats"><span>Answers save in this browser.</span></div></div>`;
-  const wk=st.weak;
+  const wk=st.weak, ad=adaptiveTopics().slice(0,3);
+  const adSub = ad.length ? "Weakest: "+ad.map(t=>topicName(t.k)).join(", ") : "";
   return `<section class="panel you" aria-label="Your progress">
     <div class="ring" style="--p:${st.n?100*st.a/st.n:0}"><span><b>${pct(st.a,st.n)}</b><small>done</small></span></div>${head}
     <div class="quick">
+      ${ad.length?`<button class="qs" data-qs="adapt" title="${esc(AD_N+" questions from your weakest topics. "+adSub+".")}"><b>Adaptive practice</b><small>${AD_N} from your weakest topics. ${esc(adSub)}</small></button>`:""}
       ${qs("new", `${Math.min(10,fresh)||10} new questions`, fresh?`Unanswered, from ${prefs.weeks.length===Object.keys(D.weeks).length?"all weeks":weekLabel(prefs.weeks.slice().sort((x,y)=>x-y))}`:"None left in the weeks you picked", fresh>0)}
       ${qs("bad", `Redo mistakes${st.bad.length?` (${st.bad.length})`:""}`, st.bad.length?`Up to 20 you got wrong, any week`:"Nothing to redo yet", st.bad.length>0)}
       ${qs("weak", wk?`Weakest: Week ${wk.w}`:"Weakest week", wk?`${esc(D.weeks[wk.w]||"")}, ${Math.round(100*wk.pc)}% right so far`:"Shows up after 5 answers in a week", !!wk, wk?WEEK_BLOCK(wk.w):0)}
@@ -974,9 +976,60 @@ function quickStart(k){
   const st=poolStats();
   if(k==="new"){ const l=shuffle(pool().filter(q=>state(q)==="new")).slice(0,10); if(l.length) newSession(l.map(q=>q.id), "New questions: "+weekLabel([...new Set(l.map(q=>q.w))].sort((a,b)=>a-b))); }
   else if(k==="bad"){ const l=shuffle(st.bad.slice()).slice(0,20); if(l.length) newSession(l.map(q=>q.id), "Mistakes: "+weekLabel([...new Set(l.map(q=>q.w))].sort((a,b)=>a-b))); }
+  else if(k==="adapt"){ const x=adaptiveList(); if(x.ids.length) newSession(x.ids, x.label); }
   else if(k==="weak" && st.weak){ const w=st.weak.w, all=st.weekly.filter(q=>q.w===w);
     const l=shuffle(all.filter(q=>state(q)!=="ok")).concat(shuffle(all.filter(q=>state(q)==="ok"))).slice(0,20);
     newSession(shuffle(l).map(q=>q.id), "Weak spot: Week "+w); }
+}
+/* ---------- adaptive practice ---------- */
+/* One tap builds a session from your weakest topics. A topic is a question's study module, or its week when it has none.
+   Every answered question counts toward its topic, weekly and test, as in the heat map. A saved wrong answer counts
+   as a full miss. A right answer that was wrong on an earlier try counts as 0.4 of a miss ("shaky").
+   A topic's miss rate is pulled toward your overall rate by AD_K answers, so one miss in a small topic
+   does not top the list. Only topics with a miss are ranked.
+   The session takes weekly questions only (tests stay whole), from the sources you have ticked, any week.
+   Weakest topic first, up to 6, 5, 4, 3, 2 questions from the top five, then more topics if needed.
+   In each topic it mixes about two review questions (missed, flagged, then shaky) to one you have never answered.
+   Questions you got right with no misses stay out unless flagged. Ones answered in the last 12 hours wait unless too few are left.
+   Ids and saved answers are untouched: answers save to each set's key as in any session. */
+const AD_N=20, AD_K=4, AD_REST=12*36e5, AD_QUOTA=[6,5,4,3,2];
+function qInfo(q){
+  const d=setData(q.set.slug), r=d&&d.answers&&d.answers["q"+q.n], s=state(q);
+  const tr = s!=="new" && Array.isArray(r.tries) ? r.tries.filter(t=>t&&t.at) : [];
+  const shaky = s==="ok" && tr.some(t=>t.ok===false);
+  return {s, shaky, last: tr.length ? Date.parse(tr[tr.length-1].at)||0 : 0, miss: s==="bad" ? 1 : shaky ? 0.4 : 0};
+}
+const topicOf = q => q.m && q.m.length ? q.m[0][0]+"|"+q.m[0][1] : "w"+q.w;
+const topicName = k => k.startsWith("w") ? "Week "+k.slice(1) : k.split("|").slice(1).join("|");
+/* Weekly questions you could practise in each topic, from the sources you have ticked. */
+function adaptivePool(){ const g={}; Q.forEach(q=>{ if(q.src!=="test" && prefs.src[q.k]) (g[topicOf(q)]=g[topicOf(q)]||[]).push(q); }); return g; }
+/* Topics ranked weakest first: {k, a answered, r right, miss, score}. */
+function adaptiveTopics(){
+  const g={}, P=adaptivePool(); let A=0, M=0;
+  Q.forEach(q=>{ const i=qInfo(q); if(i.s==="new") return; const k=topicOf(q), v=g[k]=g[k]||{k,a:0,r:0,miss:0};
+    v.a++; v.miss+=i.miss; if(i.s==="ok") v.r++; A++; M+=i.miss; });
+  const p0 = A ? M/A : 0;
+  return Object.values(g).filter(v=>v.miss>0 && P[v.k] && P[v.k].length)
+    .map(v=>Object.assign(v, {score:(v.miss+AD_K*p0)/(v.a+AD_K)})).sort((x,y)=>y.score-x.score||y.a-x.a);
+}
+function adaptiveList(){
+  const tops=adaptiveTopics(), P=adaptivePool(), fs=flagSet(), now=Date.now(), took=new Set(), out=[], used=[];
+  const info={}; Object.values(P).flat().forEach(q=>{ info[q.id]=qInfo(q); });
+  /* Two review questions, then one new, until both run out. */
+  const order = k => { const qs=P[k]||[], I=q=>info[q.id];
+    const rev = shuffle(qs.filter(q=>I(q).s==="bad")).concat(shuffle(qs.filter(q=>I(q).s!=="bad" && fs.has(q.id))),
+      shuffle(qs.filter(q=>I(q).shaky && !fs.has(q.id)))), fresh = shuffle(qs.filter(q=>I(q).s==="new" && !fs.has(q.id)));
+    const l=[]; while(rev.length||fresh.length){ for(let i=0;i<2&&rev.length;i++) l.push(rev.shift()); if(fresh.length) l.push(fresh.shift()); }
+    return l; };
+  const lists={}; tops.forEach(t=>{ lists[t.k]=order(t.k); });
+  const take = (k, max, rested) => { let n=0;
+    for(const q of lists[k]){ if(out.length>=AD_N || n>=max) break; if(took.has(q.id) || (rested && info[q.id].last>now-AD_REST)) continue;
+      took.add(q.id); out.push(q); n++; if(!used.includes(k)) used.push(k); } };
+  tops.forEach((t,i)=>take(t.k, AD_QUOTA[i]||2, true));
+  tops.forEach(t=>take(t.k, AD_N, true));      // short topics leave room: fill it from the weakest first
+  tops.forEach(t=>take(t.k, AD_N, false));     // still short: let recent questions back in
+  const names=used.map(topicName), label="Adaptive: "+(names.length>2 ? names.slice(0,2).join(", ")+" and "+(names.length-2)+" more" : names.join(" and "));
+  return {ids: shuffle(out).map(q=>q.id), label, topics: used};
 }
 /* One line that sums up the folded settings on phones: "Tutor, timer off, 20, shuffled". */
 function setsLine(){
