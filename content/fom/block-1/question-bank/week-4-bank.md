@@ -3,7 +3,7 @@ title: "Week 4 questions: The well child and adolescent"
 description: "Every Week 4 question in the bank: The well child and adolescent."
 ---
 
-<p class="moved">This page moved. <a href="/question-bank/#w4">Go to Week 4 in the question bank</a>.</p>
+<p class="moved">This page moved. <a href="/fom/question-bank/#w4">Go to Week 4 in the question bank</a>.</p>
 
 <script>(function(){var a=document.querySelector(".moved a");if(a)location.replace(a.href);})();</script>
 

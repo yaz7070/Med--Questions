@@ -3,7 +3,7 @@ title: "Week 12 questions: Lymphoid disorders"
 description: "Every Week 12 question in the bank: Lymphoid disorders."
 ---
 
-<p class="moved">This page moved. <a href="/question-bank/#w12">Go to Week 12 in the question bank</a>.</p>
+<p class="moved">This page moved. <a href="/fom/question-bank/#w12">Go to Week 12 in the question bank</a>.</p>
 
 <script>(function(){var a=document.querySelector(".moved a");if(a)location.replace(a.href);})();</script>
 

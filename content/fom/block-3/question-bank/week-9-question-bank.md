@@ -3,7 +3,7 @@ title: "Week 9 questions: Anemia"
 description: "Every Week 9 question in the bank: Anemia."
 ---
 
-<p class="moved">This page moved. <a href="/question-bank/#w9">Go to Week 9 in the question bank</a>.</p>
+<p class="moved">This page moved. <a href="/fom/question-bank/#w9">Go to Week 9 in the question bank</a>.</p>
 
 <script>(function(){var a=document.querySelector(".moved a");if(a)location.replace(a.href);})();</script>
 

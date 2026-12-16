@@ -1,8 +1,7 @@
 ---
-title: "Question bank"
-description: "Every Nexus and Elentra question in one bank. Filter by block, week and source."
+title: "Moved"
 ---
 
-<iframe class="embed-page bank" src="/static/pages/bank.html" title="Question bank"></iframe>
+<p class="moved">This page moved. <a href="/fom/question-bank/">Go to the question bank</a>.</p>
 
-<script>(function(){var f=document.querySelector("iframe.embed-page");function go(){if(f&&location.hash)f.src=f.getAttribute("src").split("#")[0]+location.hash;}go();addEventListener("hashchange",go);})();</script>
+<script>(function(){var a=document.querySelector(".moved a");if(a)location.replace(a.href+location.hash);})();</script>

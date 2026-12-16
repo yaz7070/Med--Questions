@@ -3,7 +3,7 @@ title: "Week 15 questions: Immune dysfunction"
 description: "Every Week 15 question in the bank: Immune dysfunction."
 ---
 
-<p class="moved">This page moved. <a href="/question-bank/#w15">Go to Week 15 in the question bank</a>.</p>
+<p class="moved">This page moved. <a href="/fom/question-bank/#w15">Go to Week 15 in the question bank</a>.</p>
 
 <script>(function(){var a=document.querySelector(".moved a");if(a)location.replace(a.href);})();</script>
 

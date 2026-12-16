@@ -3,7 +3,7 @@ title: "Week 14 questions: Fever and sepsis"
 description: "Every Week 14 question in the bank: Fever and sepsis."
 ---
 
-<p class="moved">This page moved. <a href="/question-bank/#w14">Go to Week 14 in the question bank</a>.</p>
+<p class="moved">This page moved. <a href="/fom/question-bank/#w14">Go to Week 14 in the question bank</a>.</p>
 
 <script>(function(){var a=document.querySelector(".moved a");if(a)location.replace(a.href);})();</script>
 
