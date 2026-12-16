@@ -9,6 +9,7 @@ block, week and source. The Practice tests page lists every practice test. Each 
 lists its weeks (links into the bank), practice tests, flowcharts, notes and summaries.
 Each practice test, flowchart, note and summary has one wrapper page that embeds it.
 The old weekly bank pages forward to the bank with their week ticked.
+The Progress page (/progress/) embeds static/pages/progress.html: streak, accuracy and every session.
 """
 import html, json, pathlib, re, shutil, sys
 
@@ -490,15 +491,20 @@ for b, (name, wk, about) in BLOCKS.items():
         if (d / folder).exists():
             (d / folder / "index.md").write_text(moved(f"Block {b}", f"/fom/block-{b}/"))
 (FOM / "index.md").write_text(moved("the home page", "/"))
+# ---------- Progress page: streak, accuracy, blocks and every session, worked out in the browser ----------
 (C / "progress").mkdir(exist_ok=True)
-(C / "progress" / "index.md").write_text(moved("the home page", "/"))
+(C / "progress" / "index.md").write_text(
+    fm("Progress", 'description: "Your streak, accuracy by week, blocks and every session you started."\n')
+    + '<iframe class="embed-page bank" src="/static/pages/progress.html" title="Progress"></iframe>\n'
+)
 
 # ---------- Question bank page: the bank fills the page ----------
 (C / "question-bank").mkdir(exist_ok=True)
 (C / "question-bank" / "index.md").write_text(
     fm("Question bank", f'description: "Every Nexus and Elentra question in one bank. Filter by block, week and source."\n')
     + '<iframe class="embed-page bank" src="/static/pages/bank.html" title="Question bank"></iframe>\n\n'
-    # A link like /question-bank/#w9 (one week), #b3 (one block) or #resume passes on to the bank.
+    # A link like /question-bank/#w9 (one week), #b3 (one block), #resume, #s-<id> (one session)
+    # or #quick (20 mixed questions) passes on to the bank.
     + '<script>(function(){var f=document.querySelector("iframe.embed-page");function go(){if(f&&location.hash)f.src=f.getAttribute("src").split("#")[0]+location.hash;}go();addEventListener("hashchange",go);})();</script>\n'
 )
 
@@ -637,8 +643,8 @@ home = fm("Nexus", 'description: "Practice questions, flowcharts and notes for S
 <p class="crumb">Schulich MD 2030 &middot; Foundations of Medicine</p>
 <h1 class="hero-title">Nexus</h1>
 <p class="hero-lede">{BANK_N} practice questions in one bank, {n_tests} practice tests{exam_bit}. Made with Claude for the class of 2030.</p>
-<p class="hero-actions"><a id="resume" class="btn pri" hidden></a><a id="start" class="btn pri" href="/question-bank/">Start practising</a><a class="btn" href="/practice-tests/">Practice tests</a></p>
-<p class="progress-line"><span class="pg-bar wide" aria-hidden="true"><i data-sum-bar="all"></i></span><span data-sum="all"></span></p>
+<p class="hero-actions"><a id="resume" class="btn pri" hidden></a><a id="start" class="btn pri" href="/question-bank/#quick">Start 20 questions</a><a class="btn" href="/question-bank/">Choose weeks</a></p>
+<p class="progress-line"><span class="pg-bar wide" aria-hidden="true"><i data-sum-bar="all"></i></span><span data-sum="all"></span><a class="see-prog" href="/progress/">See your progress</a></p>
 <p class="backup-line">Progress saves only in this browser. <a href="/question-bank/#backup">Back it up</a> so a cleared browser does not wipe it.</p>
 </div>{ring([(str(b), f"var(--b{b})") for b in BLOCKS], "Progress by block")}</section>
 
