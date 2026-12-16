@@ -168,8 +168,8 @@ PROG_JS = """<script>
     let last = null;
     for (const q of Q) {
       const s = stat(q);
-      sums[q.b] = sums[q.b] || {a: 0, n: 0};
-      sums[q.b].a += s.a; sums[q.b].n += q.n; sums.all.a += s.a; sums.all.n += q.n;
+      sums[q.b] = sums[q.b] || {a: 0, n: 0, c: 0};
+      sums[q.b].a += s.a; sums[q.b].n += q.n; sums[q.b].c += s.c; sums.all.a += s.a; sums.all.n += q.n; sums.all.c = (sums.all.c || 0) + s.c;
       if (q.w) { const w = wk[q.w] = wk[q.w] || {a: 0, c: 0, n: 0}; w.a += s.a; w.c += s.c; w.n += q.n; }
       if (q.k === "test" && s.a && s.a < q.n && (!last || s.u > last.u)) last = {q: q, u: s.u};
       each('[data-wk="' + q.s + '"]', el => { el.style.setProperty("--p", s.a / q.n); el.classList.toggle("done", s.a >= q.n); });
@@ -201,7 +201,7 @@ PROG_JS = """<script>
     }
     for (const k in sums) {
       const v = sums[k];
-      each('[data-sum="' + k + '"]', el => { el.textContent = v.a ? v.a.toLocaleString() + " of " + v.n.toLocaleString() + " questions answered" : v.n.toLocaleString() + " questions, none answered yet"; });
+      each('[data-sum="' + k + '"]', el => { el.textContent = v.a ? v.a.toLocaleString() + " of " + v.n.toLocaleString() + " questions answered" + (k === "all" ? ", " + Math.round(100 * (v.c || 0) / v.a) + "% right" : "") : v.n.toLocaleString() + " questions, none answered yet"; });
       each('[data-sum-bar="' + k + '"]', el => { el.style.width = (v.n ? 100 * v.a / v.n : 0) + "%"; });
     }
     each("[data-ring]", el => { const v = sums[el.dataset.ring] || {a: 0, n: 0}, f = v.n ? Math.max(v.a / v.n, v.a ? 0.01 : 0) : 0; el.setAttribute("stroke-dasharray", (f * el.dataset.len) + " 999"); el.style.opacity = f ? 1 : 0; });
@@ -576,7 +576,7 @@ n_flow = sum(len(by.get((b, "flow"), [])) for b in BLOCKS)
 
 
 # ---------- home ----------
-# Kept short at the student's request: one hero, one row of blocks, one row of quick links.
+# Kept short at the student's request: one hero, one row of blocks, one compact strip of features.
 tiles = []
 for b, (name, wk, about) in BLOCKS.items():
     q, t = by.get((b, "quiz"), []), by.get((b, "test"), [])
@@ -592,12 +592,46 @@ for b, (name, wk, about) in BLOCKS.items():
 n_tests = sum(len(by.get((b, "test"), [])) for b in BLOCKS)
 n_flow = sum(len(by.get((b, "flow"), [])) for b in BLOCKS)
 exam_bit = " and a final exam" if EXAMS else ""
-links = [("/wrong-answers/", icon("quiz"), "Wrong answers"),
-         ("/flagged/", icon("quiz"), "Flagged")]
+# What's in Nexus: one compact tile per feature, each with its own colour and icon
+# (--f-<key> in custom.scss, same colours in the bank), a name and one line on what it does.
+# It replaces the old row of quick links, so the home page keeps its height.
+FEAT_ICON = {
+    "adapt": '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M12 12l7-7M16 5h3v3"/>',
+    "heat": '<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>',
+    "wrong": '<circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/>',
+    "flag": '<path d="M5 21V4M5 4h12l-2.5 4 2.5 4H5"/>',
+    "mode": '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M10 2h4"/>',
+}
+
+
+def feat_icon(k):
+    p = FEAT_ICON.get(k)
+    if not p:
+        return icon(k)
+    return (f'<svg class="ico" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" '
+            f'stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{p}</svg>')
+
+
+feats = [
+    ("adapt", "/question-bank/#adapt", "Adaptive practice", "20 questions from your weakest topics, rebuilt as you go.", "New"),
+    ("heat", "/question-bank/#heat", "Heat map", "Every week and module, coloured by how often you get it right.", ""),
+    ("wrong", "/wrong-answers/", "Wrong answers", "Every question you missed, ready to redo until it sticks.", ""),
+    ("flag", "/flagged/", "Flagged", "Questions you saved for later. Redo them or export to Anki.", ""),
+    ("mode", "/question-bank/", "Tutor or Test mode", "Tutor explains every option. Test hides answers and runs a 90 s timer.", ""),
+    ("test", "/practice-tests/", "Practice tests", f"{n_tests} timed block tests, set out like the exam.", ""),
+]
 if EXAMS:
-    links.append(("/practice-tests/#final-exam", icon("test"), "Final exam"))
-links.append(("/flowcharts/", icon("flow"), f"Flowcharts ({n_flow})"))
-quick = "".join(f'<a class="qlink" href="{h}">{i}{e(t)}</a>' for h, i, t in links)
+    feats.append(("exam", "/practice-tests/#final-exam", "Final exam", f"{EXAM_N} questions across all four blocks.", ""))
+feats.append(("flow", "/flowcharts/", "Flowcharts", f"{n_flow} one-page workup maps to zoom, print or save as PDF.", ""))
+
+
+def feat_li(k, h, t, d, badge):
+    em = f"<em>{e(badge)}</em>" if badge else ""
+    return (f'<li><a class="feat" data-f="{k}" href="{h}"><span class="feat-ico">{feat_icon("test" if k == "exam" else k)}</span>'
+            f'<span class="feat-t">{e(t)}{em}</span><span class="feat-d">{e(d)}</span></a></li>')
+
+
+quick = "".join(feat_li(*f) for f in feats)
 
 home = fm("Nexus", 'description: "Practice questions, flowcharts and notes for Schulich Foundations of Medicine."\n') + f'''<section class="hero home" style="--bc:var(--pri)"><div>
 <p class="crumb">Schulich MD 2030 &middot; Foundations of Medicine</p>
@@ -613,7 +647,8 @@ home = fm("Nexus", 'description: "Practice questions, flowcharts and notes for S
 {chr(10).join(tiles)}
 </ul></section>
 
-<nav class="qlinks" aria-label="Quick links">{quick}</nav>
+<section class="group" id="features"><h2 class="section-title">What's in Nexus</h2>
+<ul class="feats">{quick}</ul></section>
 
 {prog_js()}'''
 (C / "index.md").write_text(home)
