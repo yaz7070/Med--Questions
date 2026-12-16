@@ -765,14 +765,17 @@ async function boot(){
   addEventListener("hashchange", applyHash);
 }
 /* A link can preselect one week (#w9) or one block (#b3), pick a practice test or the exam (#t-<slug>),
-   or reopen the current session (#resume). */
+   reopen the current session (#resume) or any saved one (#s-<id>, from the Progress tab),
+   or start 20 mixed weekly questions at once (#quick, the home page's main button). */
 function applyHash(){
-  const h = location.hash.slice(1), m = h.match(/^([wb])(\d+)$/), t = h.match(/^t-(.+)$/);
+  const h = location.hash.slice(1), m = h.match(/^([wb])(\d+)$/), t = h.match(/^t-(.+)$/), sid = h.match(/^s-(.+)$/);
   const ts = t && D.sets.find(s=>s.src==="test" && s.slug===t[1]);
   if(m && m[1]==="w" && D.weeks[m[2]]){ prefs.weeks = [+m[2]]; prefs.kind="custom"; view="build"; }
   else if(m && m[1]==="b"){ prefs.weeks = Object.keys(D.weeks).map(Number).filter(w=>WEEK_BLOCK(w)===+m[2]); prefs.kind="custom"; view="build"; }
   else if(ts){ prefs.kind=ts.k; prefs.pick[ts.k]=ts.slug; view="build"; }
   else if(h==="resume"){ const x=allSes().find(y=>!y.fin && !y.done); if(x){ ses=x; view="ses"; } }
+  else if(sid){ const x=allSes().find(y=>y.id===sid[1]); if(x){ ses=x; ses.results=!!ses.fin; put(SES_KEY,ses); mapOpen=null; view="ses"; } }
+  else if(h==="quick"){ cue=false; quick20(); return; }
   else if(h==="adapt"){ prefs.kind="custom"; view="build"; }
   if(h && h!=="backup" && h!=="heat") cue=false;   // a link chose what to show, so there is nothing to point out
   render();
@@ -1029,6 +1032,19 @@ function quickStart(k){
   else if(k==="weak" && st.weak){ const w=st.weak.w, all=st.weekly.filter(q=>q.w===w);
     const l=shuffle(all.filter(q=>state(q)!=="ok")).concat(shuffle(all.filter(q=>state(q)==="ok"))).slice(0,20);
     newSession(shuffle(l).map(q=>q.id), "Weak spot: Week "+w); }
+}
+/* One tap from the home page: 20 weekly questions from every week and source, the ones you have
+   never answered first, then ones you got wrong, then ones you got right. Your saved filters stay as they were.
+   The #quick is taken off the address (here and on the page around the bank), so a reload does not start another. */
+function quick20(){
+  const W = Q.filter(q=>q.src!=="test" && q.w), by = k => shuffle(W.filter(q=>state(q)===k));
+  const l = by("new").concat(by("bad"), by("ok")).slice(0,20);
+  const kind = prefs.kind; prefs.kind = "custom";
+  if(l.length) newSession(shuffle(l).map(q=>q.id), "Quick 20: all weeks");
+  prefs.kind = kind;
+  const clear = w => { try{ w.history.replaceState(null, "", w.location.pathname + w.location.search); }catch(e){} };
+  clear(window); if(window.top !== window) clear(window.top);
+  if(!l.length){ view="build"; render(); }
 }
 /* ---------- adaptive practice ---------- */
 /* One tap builds a session from your weakest topics. A topic is a question's study module, or its week when it has none.
@@ -1353,6 +1369,14 @@ function weekLabel(ws){
   return (ws.length===1?"Week ":"Weeks ") + (parts.length>1 ? parts.slice(0,-1).join(", ")+" and "+parts[parts.length-1] : parts[0]);
 }
 
+/* Name a session by what you chose, not by the weeks the random draw happened to hit:
+   "All weeks", "Block 2", or "Weeks 1 to 4 and 9". */
+function scopeLabel(list){
+  const ws=[...new Set(list.map(q=>q.w))].sort((a,b)=>a-b), all=Object.keys(D.weeks).map(Number);
+  if(all.every(w=>ws.includes(w))) return "All weeks";
+  for(const b of Object.keys(D.blocks).map(Number)){ const bw=all.filter(w=>WEEK_BLOCK(w)===b); if(ws.length===bw.length && bw.every(w=>ws.includes(w))) return "Block "+b; }
+  return weekLabel(ws);
+}
 function shuffle(a){ for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
 function start(){
   let list = filtered();
@@ -1362,10 +1386,10 @@ function start(){
     return newSession(list.slice().sort((x,y)=>x.n-y.n).map(q=>q.id), t.title+sub);
   }
   const n = Math.min(prefs.count, list.length); if(!n) return;
+  const scope = list;
   if(prefs.order==="random") list = shuffle(list.slice()).slice(0,n);
   else list = list.slice().sort((x,y)=>(x.w-y.w)||(x.src<y.src?-1:x.src>y.src?1:0)||(x.s-y.s)||(x.n-y.n)).slice(0,n);
-  const weeks = [...new Set(list.map(q=>q.w))].sort((a,b)=>a-b);
-  newSession(list.map(q=>q.id), weekLabel(weeks));
+  newSession(list.map(q=>q.id), scopeLabel(scope));
 }
 function newSession(ids, label){
   ses = {v:1, id:newId(), ids, picks:{}, strikes:{}, firstTry:{}, cur:0, done:false, label, mode:curMode()==="test"?"test":"tutor", at:new Date().toISOString()};
