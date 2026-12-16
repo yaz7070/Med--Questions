@@ -154,6 +154,12 @@ mark{background:color-mix(in srgb,#ffd84d 55%,transparent);color:inherit;padding
 .views a{padding:7px 14px;border-radius:8px;font-weight:700;font-size:14px;color:var(--muted);text-decoration:none}
 .views a:hover{color:var(--ink)}
 .views a[aria-current="page"]{background:var(--paper);color:var(--ink);box-shadow:0 1px 3px rgba(32,30,25,.12)}
+/* Each list keeps its feature colour from the home page: Flagged gold, Wrong answers red. */
+.views a{display:inline-flex;align-items:center;gap:7px}
+.views a::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--fc);opacity:.55}
+.views a[aria-current="page"]::before{opacity:1}
+#v-flag{--fc:#9a6d00}#v-wrong{--fc:#b42318}
+:root[data-theme="dark"] #v-flag{--fc:#f0c454}:root[data-theme="dark"] #v-wrong{--fc:#ff8a80}
 .rm.fl[aria-pressed="true"]{color:var(--accent);border-color:var(--accent)}
 /* Nothing scrolls sideways. */
 html,body{overflow-x:clip}
