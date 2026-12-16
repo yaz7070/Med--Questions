@@ -628,7 +628,6 @@ table.lab tr.f-crit .lf{color:var(--paper,#fff);background:var(--bad)}
 .you.slim .qs b{font-size:14.5px}
 .you.slim .qs b::after{margin-left:6px}
 .you.slim .qs.lock{display:flex;opacity:.6}
-.you.slim .lk{font-style:normal;font-family:var(--body);font-size:11.5px;font-weight:700;color:var(--faint);border:1px solid var(--line);border-radius:5px;padding:0 5px}
 .you.slim .accd{border-top:0;padding-top:2px}
 .qs[data-f]{--accent:var(--fc);flex-direction:row;align-items:flex-start;gap:10px;background:linear-gradient(135deg,color-mix(in srgb,var(--fc) 8%,var(--paper)),var(--paper) 65%)}
 .qs[data-f]:hover:not(:disabled){border-color:color-mix(in srgb,var(--fc) 65%,var(--line))}
@@ -1006,7 +1005,7 @@ function youPanel(){
   return `<section class="panel you slim" aria-label="Quick start">
     <p class="qlbl">Quick start</p>
     <div class="quick" id="quick-starts">
-      ${qs("adapt","adapt",`Adaptive practice${ad.length?"":`<em class="lk">Locked</em>`}`, `${AD_N} from your weakest topics. ${adSub}`, ad.length>0, `${AD_N} questions from your weakest topics. Unlocks after your first wrong answer.`)}
+      ${qs("adapt","adapt","Adaptive practice", `${AD_N} from your weakest topics. ${adSub}`, ad.length>0, `${AD_N} questions from your weakest topics. Unlocks after your first wrong answer.`)}
       ${qs("new","new", `${Math.min(10,fresh)||10} new questions`, fresh?`Unanswered, from ${prefs.weeks.length===Object.keys(D.weeks).length?"all weeks":weekLabel(prefs.weeks.slice().sort((x,y)=>x-y))}`:"None left in the weeks you picked", fresh>0)}
       ${qs("bad","wrong", `Redo mistakes${st.bad.length?` (${st.bad.length})`:""}`, st.bad.length?`Up to 20 you got wrong, any week`:"Nothing to redo yet", st.bad.length>0)}
       ${qs("weak","weak", wk?`Weakest: Week ${wk.w}`:"Weakest week", wk?`${D.weeks[wk.w]||""}, ${Math.round(100*wk.pc)}% right so far`:"Shows up after 5 answers in a week", !!wk, "", wk?WEEK_BLOCK(wk.w):0)}
