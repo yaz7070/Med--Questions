@@ -2410,7 +2410,50 @@
    "l": [
     "W12 4.6",
     "W11 3.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Each table in the notes has a top entry, and this item tests three of them.",
+      "DLBCL is 50% of NHL. CLL is 30% of all leukemias. Classical HL is 95% of HL.",
+      "All three are true, so the answer is all of the above."
+     ]
+    },
+    "more": [
+     {
+      "h": "The three NHLs to know",
+      "t": [
+       "|Feature|DLBCL|Follicular|SLL or CLL",
+       "|Share|Most common NHL, 50%|Second, 30 to 40%|30% of all leukemias",
+       "|Behaviour|Aggressive, rapidly fatal if untreated|Indolent|Indolent",
+       "|Node|Lost structure, large nuclei, visible nucleoli|Follicular pattern, t(14;18)|Smudge cells",
+       "|Treatment|CHOP-R, aim to cure|Watch and wait, BR then rituximab|Do not treat low risk"
+      ]
+     },
+     {
+      "h": "Hodgkin versus non-Hodgkin",
+      "t": [
+       "|Feature|Hodgkin (15%)|Non-Hodgkin (85%)",
+       "|Who|Younger, males more than females|Older",
+       "|Site|Nodal, extranodal is rare|Nodal or extranodal",
+       "|Spread|Contiguous|Contiguous or non-contiguous",
+       "|Cells|Reed-Sternberg cells in an inflammatory background|No RS cells, no inflammatory background",
+       "|Flow cytometry|No monoclonal pattern|Monoclonal pattern",
+       "|Treatment|All treated, aim to cure|Some low grades treated, some incurable"
+      ]
+     },
+     {
+      "h": "The four leukemias",
+      "t": [
+       "|Leukemia|Who|Key finding|Main treatment",
+       "|AML|80% of adult acute leukemia|Blasts with Auer rods|7+3 induction, consolidation, transplant if high risk",
+       "|ALL|80% of childhood leukemia|Lymphoblasts, mediastinal mass|Dana-Farber protocol over 2 to 3 years, CNS prophylaxis",
+       "|CML|All ages, median 65|t(9;22), basophilia, left shift|Tyrosine kinase inhibitor, allopurinol",
+       "|CLL|Older adults, median 70|Smudge cells, CD5, CD19, CD23|Watch if low risk, chemo or targeted drugs if not"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 11",
@@ -2427,7 +2470,45 @@
    "l": [
     "W11 3.5",
     "W11 1.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Her WBC is 186 from a flood of blasts.",
+      "Blasts are big and sticky, so they block small vessels in the lungs and brain.",
+      "That explains the dyspnea, confusion, headache and blurry vision.",
+      "Her electrolytes are normal, which argues against tumour lysis."
+     ]
+    },
+    "flow": {
+     "h": "How leukostasis starves tissue",
+     "s": [
+      "Very high blast count :: her WBC is 186",
+      "Blasts are big and sticky",
+      "They lodge in small vessels",
+      "Local hypoxemia :: cytokines, endothelial damage",
+      "Poor perfusion :: dyspnea, confusion, headache, visual change",
+      "Treat :: IV fluids, leukapheresis, cytoreduction"
+     ]
+    },
+    "near": [
+     1,
+     3
+    ],
+    "more": [
+     {
+      "h": "TLS versus leukostasis",
+      "t": [
+       "|Feature|TLS|Leukostasis",
+       "|Cause|Tumour cells die and release their contents|Big, sticky blasts get stuck in small vessels",
+       "|Setting|Spontaneous or after treatment|AML, ALL with a high blast count",
+       "|Signs|Renal failure, arrhythmias, seizures, acidosis|Dyspnea, hypoxia, confusion, headache, visual change, priapism",
+       "|Workup|Urate, potassium, phosphate, creatinine, calcium|CXR, ECG, cardiac enzymes",
+       "|Treatment|Hydration, allopurinol, rasburicase, dialysis|IV fluids, leukapheresis, cytoreduction"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 10",
@@ -2443,7 +2524,39 @@
    "e": "Correct: E. The notes list HIV 1 and 2, hepatitis B, hepatitis C and HTLV I and II as viral infectious risks, along with bacterial contamination.\nA: Hepatitis B and HTLV are also listed. Right for: no case.\nB: All four are listed. Right for: no case.\nC: HIV and HTLV are also listed. Right for: no case.\nD: HTLV is also listed. Right for: no case.\nRed herring: HTLV is less familiar than the others, which tempts you to leave it out.\nCore concept: Transfusion risks split into infectious (viruses, bacterial contamination) and non-infectious (fever, dyspnea, urticaria, hypotension, hemolysis).\nWhat to know: Bacterial sepsis or contamination presents with fever. Consent for transfusion covers risks, benefits and alternatives.",
    "l": [
     "W10 9.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Consent for transfusion covers both infectious and non-infectious risks.",
+      "The notes list HIV, hepatitis B, hepatitis C and HTLV as viral risks.",
+      "HTLV is the least familiar, which is why it gets left out."
+     ]
+    },
+    "more": [
+     {
+      "h": "Infectious risks of transfusion",
+      "t": [
+       "|Kind|Listed in the notes",
+       "|Viruses|HIV 1 and 2, hepatitis B, hepatitis C, HTLV I and II, West Nile virus",
+       "|Bacteria|Syphilis, bacterial contamination",
+       "Bacterial contamination shows up as fever, along with hemolytic reactions and FNHTR."
+      ]
+     },
+     {
+      "h": "Transfusion risks by clue",
+      "t": [
+       "|Clue|Reactions to think of",
+       "|Fever|Bacterial contamination, acute hemolytic reaction, FNHTR",
+       "|Dyspnea|TRALI, TACO",
+       "|Hives|Minor allergic reaction, anaphylaxis",
+       "|Hypotension|Bradykinin-mediated hypotension",
+       "|Hemolysis afterwards|Acute or delayed hemolytic reactions",
+       "|Cytopenias afterwards|TA-GvHD, post-transfusion purpura, alloimmune thrombocytopenia or neutropenia"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -2460,7 +2573,51 @@
    "l": [
     "W14 O4",
     "W13 O34"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Rose has new delirium, new incontinence and suprapubic tenderness. Those are symptoms.",
+      "Older adults often show infection as confusion, falls or not eating, with no fever and no dysuria.",
+      "A positive culture with symptoms is a UTI. Without symptoms it would be asymptomatic bacteriuria."
+     ]
+    },
+    "flow": {
+     "h": "Positive urine culture, now what",
+     "s": [
+      "Any dysuria, frequency, fever, flank pain or new delirium? :: if yes, treat as UTI",
+      "No symptoms :: asymptomatic bacteriuria",
+      "Pregnant, before bleeding urologic surgery, or a child with reflux? :: treat",
+      "Everyone else :: no antibiotics and no repeat culture"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Fever in older adults",
+      "t": [
+       "- Fever can be absent in 30 to 50% of frail older adults with infection",
+       "- Fever: 37.8°C once, or 37.2°C persistent, or a rise of 1.1°C or more above baseline",
+       "- Falls and delirium often signal infection",
+       "- Get collateral history when there is delirium",
+       "- A positive urine culture is not a UTI. Do not do urinalysis in patients over 65"
+      ]
+     },
+     {
+      "h": "Atypical presentations in older adults",
+      "t": [
+       "|Disease|Atypical picture",
+       "|Rapid AF|Anorexia, fatigue, falls",
+       "|Acute MI|Abdominal pain, nausea, functional decline, delirium",
+       "|Hyperthyroidism|New AF, weakness, apathy, delirium",
+       "|Appendicitis|Diffuse pain, dysuria, tachypnea, delirium",
+       "|Depression|No sadness, appetite and sleep change"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -2476,7 +2633,27 @@
    "e": "Correct: C. Clavulanic acid and tazobactam are beta-lactamase inhibitors that protect the partner drug. Ceftriaxone is a cephalosporin and meropenem is a carbapenem, each used alone.\nA: Amoxicillin-clavulanate contains clavulanic acid. Right for: no case. i) belongs.\nB: Meropenem is a carbapenem with no partner inhibitor. Right for: no case. Meropenem has no inhibitor.\nD: Tazobactam is also an inhibitor, so ii) belongs. Right for: no case. ii) also belongs.\nE: Ceftriaxone and meropenem are not combinations. Right for: no case.\nRed herring: Meropenem resists most beta-lactamases, which tempts you to include it. Resisting the enzyme is not the same as containing an inhibitor.\nCore concept: Beta-lactamase inhibitors (clavulanate, tazobactam) protect a partner beta-lactam from bacterial enzymes.\nWhat to know: ESBL organisms break down pip-tazo in serious infection. Carbapenems are the drug of choice.",
    "l": [
     "W13 O40"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A beta-lactamase inhibitor sits beside a beta-lactam and blocks the enzyme that cuts the ring.",
+      "Clavulanate protects amoxicillin. Tazobactam protects piperacillin.",
+      "The other drugs on the list are given alone."
+     ]
+    },
+    "more": [
+     {
+      "h": "Beta-lactamase inhibitors",
+      "t": [
+       "- Beta-lactamases cut the beta-lactam ring before the drug reaches its target",
+       "- Clavulanic acid and tazobactam block those enzymes",
+       "- That protects amoxicillin or piperacillin and widens their cover",
+       "- Neither adds MRSA cover, because MRSA resists through PBP2a, not an enzyme"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -2493,7 +2670,42 @@
    "l": [
     "W13 O42",
     "W13 O41"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "His blood cultures grew ESBL-producing Klebsiella.",
+      "An ESBL organism breaks third and fourth generation cephalosporins and can break pip-tazo.",
+      "Carbapenems resist ESBL enzymes, so the switch is to meropenem."
+     ]
+    },
+    "flow": {
+     "h": "Why the carbapenem still works",
+     "s": [
+      "ESBL gene in E. coli or Klebsiella",
+      "Enzyme breaks 3rd and 4th generation cephalosporins :: ceftriaxone fails",
+      "Also breaks pip-tazo",
+      "Carbapenems resist it :: meropenem works",
+      "Carbapenemase producers break carbapenems too :: CPE"
+     ]
+    },
+    "near": [
+     2,
+     1
+    ],
+    "more": [
+     {
+      "h": "Carbapenems",
+      "t": [
+       "- Imipenem, meropenem, ertapenem",
+       "- Broadest spectrum of all antibiotics: Gram-positives, Gram-negatives, anaerobes",
+       "- Do not cover MRSA, VRE or carbapenem-resistant organisms",
+       "- Reserve for serious infections or multi-drug resistant organisms",
+       "- Ertapenem does not cover Pseudomonas"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -2509,7 +2721,53 @@
    "e": "Correct: E. Acid-fast bacilli such as Mycobacterium tuberculosis hold the carbol fuchsin stain through an acid-alcohol wash. The Ziehl-Neelsen stain shows them as red rods.\nA: PAS highlights fungi and glycogen. Right for: fungi and glycogen.\nB: Mycobacteria stain poorly on Gram stain because of their mycolic acid wall. Right for: bacteria that are not acid fast.\nC: Calcofluor white stains fungal walls. Right for: fungal walls.\nD: H&E shows the granuloma but does not pick out the bacilli. Right for: routine tissue structure, such as the granuloma itself.\nRed herring: H&E shows the caseating granuloma, which is why it tempts you. It shows the tissue reaction, not the organism.\nCore concept: Caseating granuloma plus acid-fast bacilli on Ziehl-Neelsen means tuberculosis until proven otherwise.\nWhat to know: H&E: hematoxylin stains acids (DNA, RNA) blue. Eosin stains cytoplasmic proteins pink.",
    "l": [
     "W13 O28"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A caseating granuloma in a man with cough and weight loss points to TB.",
+      "Mycobacteria have so much mycolic acid that acid-alcohol cannot wash the stain out.",
+      "Ziehl-Neelsen shows them as red rods. H&E shows the granuloma but not the bacilli."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Stains to know",
+      "t": [
+       "|Stain|Positive looks|Used for",
+       "|Gram|Positive purple, negative pink|Bacteria",
+       "|Ziehl-Neelsen acid-fast|Acid-fast red, others blue|Mycobacteria",
+       "|Auramine-rhodamine|Fluorescent|Acid-fast bacilli",
+       "|Calcofluor white, KOH|Fluorescent or visible hyphae|Fungi",
+       "|Giemsa|Stained parasites|Parasites"
+      ]
+     },
+     {
+      "h": "Mycobacteria",
+      "t": [
+       "- High mycolic acid in the wall, so acid-alcohol cannot wash out the stain",
+       "- Technically Gram-positive bacteria",
+       "- TB complex: M. tuberculosis, M. bovis",
+       "- Rapid growers (5 to 7 days): M. abscessus, M. fortuitum",
+       "- Slow growers: M. avium complex, M. kansasii, M. marinum",
+       "- TB spreads by the airborne route"
+      ]
+     },
+     {
+      "h": "Granulomas",
+      "t": [
+       "- Activated macrophages (epithelioid histiocytes) rimmed by T cells",
+       "- Macrophages may fuse into multinucleate giant cells",
+       "- Caseating centre from hypoxia and free radical injury",
+       "- Causes: TB, fungi such as histoplasmosis, cat scratch disease, sarcoidosis, vasculitis, Crohn's, foreign body, cancer",
+       "- Rule out TB before immunosuppression for a non-infectious cause"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -2526,7 +2784,36 @@
    "l": [
     "W14 1.2",
     "W14 1.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "qSOFA scores RR 22 or more, BP 100/60 or less and altered mentation. Ingrid has all three, so her qSOFA is 3.",
+      "Her temperature and heart rate already meet SIRS, so no WBC is needed.",
+      "Sepsis is a clinical diagnosis. You do not wait for a culture."
+     ]
+    },
+    "flow": {
+     "h": "Basic sepsis management",
+     "s": [
+      "Recognize early :: vitals, confusion, family worry",
+      "Cultures if they will not delay antibiotics",
+      "Broad-spectrum antibiotics fast :: about 8% more mortality each hour",
+      "Source control :: drain, remove, operate",
+      "Support failing organs :: pressors, ventilation, dialysis"
+     ]
+    },
+    "more": [
+     {
+      "h": "Screening for sepsis",
+      "t": [
+       "|Tool|Criteria|Positive",
+       "|qSOFA (adults)|RR 22 or more, BP 100/60 or less, altered mentation|2 or more",
+       "|SIRS (pediatrics)|Temp under 36 or over 38, HR over 90, RR over 20, WBC over 12 or under 4|2 or more"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -2543,7 +2830,39 @@
    "l": [
     "W14 O12",
     "W14 O11"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Varicella stays latent in a dorsal root ganglion for decades.",
+      "When immunity falls with age, it reactivates down one sensory nerve.",
+      "So the rash follows one dermatome on one side and stops at the midline."
+     ]
+    },
+    "flow": {
+     "h": "From chickenpox to shingles",
+     "s": [
+      "Primary varicella :: chickenpox in childhood",
+      "Virus travels up sensory nerves",
+      "Latent in dorsal root ganglion :: for decades",
+      "Immunity falls with age or chemotherapy",
+      "Reactivates down one sensory nerve :: painful band that stops at the midline"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Varicella and zoster precautions",
+      "t": [
+       "- Primary varicella needs airborne and contact precautions",
+       "- Lesions in all stages at once point to varicella",
+       "- Hand, foot and mouth disease hits the mouth, palms and soles"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -2560,7 +2879,40 @@
    "l": [
     "W14 1.3",
     "W14 O18"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Sepsis treatment has two parts: antibiotics that target the bacteria and source control that removes the focus.",
+      "Antibiotics reach an infected gallbladder poorly, so it needs draining or removal.",
+      "A better BP shows she is responding. It does not mean the source is gone."
+     ]
+    },
+    "flow": {
+     "h": "Basic sepsis management",
+     "s": [
+      "Recognize early :: vitals, confusion, family worry",
+      "Cultures if they will not delay antibiotics",
+      "Broad-spectrum antibiotics fast :: about 8% more mortality each hour",
+      "Source control :: drain, remove, operate",
+      "Support failing organs :: pressors, ventilation, dialysis"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Sepsis or septic shock",
+      "t": [
+       "|Term|Meaning",
+       "|Sepsis|Life-threatening organ dysfunction from a dysregulated response to infection",
+       "|Septic shock|Low BP that does not respond to fluids",
+       "In septic shock the arterioles dilate and fluid leaks out, so vasopressors are added. Sepsis mortality is 30 to 40%."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -2577,7 +2929,40 @@
    "l": [
     "W13 5.7",
     "W14 O20"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Live vaccines replicate, so they drive a strong immune response by themselves.",
+      "Inactivated and subunit vaccines cannot replicate and are less immunogenic.",
+      "An adjuvant boosts the response to that non-live antigen."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Why non-live vaccines need help",
+      "t": [
+       "Live vaccines replicate, so they make a strong response alone.",
+       "Inactivated and subunit vaccines don't replicate. Adjuvants boost the response to them.",
+       "Non-live vaccines often need boosters too."
+      ]
+     },
+     {
+      "h": "What is in a vaccine",
+      "t": [
+       "|Ingredient|Purpose",
+       "|Active ingredient|A small amount of a harmless form of the organism",
+       "|Adjuvant|A stronger immune response. No significant risk in the small amounts used",
+       "|Residual traces|Left from manufacturing, measured in ppm or ppb",
+       "|Preservatives and stabilizers|Keep quality, allow safe storage, prevent contamination",
+       "|Water|The main ingredient"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -2611,7 +2996,51 @@
    "l": [
     "W15 1.3",
     "W15 1.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Kai has repeated pneumonias and abscesses with catalase-positive organisms.",
+      "His neutrophils are present but cannot kill, which an abnormal DHR test confirms.",
+      "That is chronic granulomatous disease, a defect in NADPH oxidase."
+     ]
+    },
+    "flow": {
+     "h": "Why CGD lets catalase-positive bugs win",
+     "s": [
+      "Phagocyte eats the organism",
+      "NADPH oxidase broken :: no oxidative burst",
+      "Catalase-positive organisms break down their own peroxide",
+      "Organism survives inside the cell",
+      "Granuloma walls it off :: abscess, poor healing"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Chronic granulomatous disease",
+      "t": [
+       "- Mutations in the NADPH oxidase complex, so phagocytes cannot kill what they eat",
+       "- X-linked in 70%, presenting in the first 5 years. Autosomal recessive in 22%",
+       "- Severe infections with catalase-positive organisms: pneumonia, skin and liver abscess, osteomyelitis",
+       "- Granulomas, poor wound healing, abscesses",
+       "- Test: dihydrorhodamine 123 assay, genetic testing"
+      ]
+     },
+     {
+      "h": "Primary immunodeficiency by arm",
+      "t": [
+       "|Type|Onset|Typical infections",
+       "|Phagocytic (CGD)|Infancy, early childhood|S. aureus, Serratia, Klebsiella, Pseudomonas, Candida, Aspergillus",
+       "|Complement|Any age|Neisseria, encapsulated bacteria",
+       "|T cell (SCID)|First 6 months|Opportunists: CMV, EBV, VZV, Candida, PJP, mycobacteria",
+       "|Humoral|After 6 months or adulthood|Encapsulated bacteria, Giardia, enterovirus"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -2628,7 +3057,28 @@
    "l": [
     "W13 O21",
     "W4 11.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Adaptive cells have specific antigen receptors and build memory. They are T cells and B cells, plasma cells included.",
+      "Macrophages recognize microbes by pattern, so they belong to the innate system.",
+      "They still present antigen to T cells, which links the two arms."
+     ]
+    },
+    "more": [
+     {
+      "h": "Innate or adaptive",
+      "t": [
+       "|Innate|Adaptive",
+       "|Barriers, neutrophils, macrophages, NK cells, complement|T cells and B cells",
+       "|Pattern recognition receptors|Specific antigen receptors",
+       "|Fast, no memory|Slower, clonal selection, memory",
+       "Macrophages present antigen to T cells, but they recognize microbes by pattern, so they stay innate."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -2644,7 +3094,33 @@
    "e": "Correct: D. Year-round symptoms worst in the bedroom fit house dust mites, a common indoor perennial allergen.\nA: She has no pets. Right for: symptoms around a pet.\nB: Tree pollen is seasonal and worse outdoors. Right for: seasonal symptoms worse outdoors.\nC: Peanut is a food allergen and gives reactions after eating. Right for: reactions after eating peanut.\nE: Bee venom gives reactions after stings. Right for: reactions after a bee sting.\nRed herring: Cat dander is a classic indoor allergen, but she has no pets.\nCore concept: Perennial and indoor: dust mites, pets, molds. Seasonal and outdoor: pollens.\nWhat to know: Allergic rhinitis is a type I (IgE-mediated) reaction.",
    "l": [
     "W15 3.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Her symptoms are perennial, worst in the bedroom and in the morning, and she has no pets.",
+      "Persistent symptoms point to dust mites or pets. Intermittent ones under 6 weeks point to pollen or mold.",
+      "With no pets, dust mites in the bedding fit best."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Types of rhinitis",
+      "t": [
+       "|Type|Clue",
+       "|Allergic|Itching and conjunctivitis",
+       "|Non-allergic or vasomotor|Congestion and rhinorrhea",
+       "|Nasal polyps|Loss of smell",
+       "|Infectious|Fever, sore throat",
+       "Intermittent symptoms under 6 weeks point to pollen or mold. Persistent symptoms point to dust mites or pets.",
+       "Prevention follows the trigger. Pollen and mold: A/C and closed windows. Dust mites: wash sheets weekly in hot water. Pets: remove from the home or bathe regularly."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -2660,7 +3136,51 @@
    "e": "Correct: A. Hives, airway swelling, wheeze and low BP after a vaccine is anaphylaxis. Remove the trigger and give IM epinephrine at once. Other drugs come after epinephrine.\nB: Antihistamines do not treat airway swelling or shock. Right for: itchy hives without airway or circulation signs.\nC: Waiting risks cardiorespiratory arrest. Right for: no case in anaphylaxis.\nD: Steroids are given after epinephrine, not instead of it. Right for: a second-line step after epinephrine.\nE: Salbutamol helps wheeze but does not treat shock. Right for: wheeze after epinephrine, as an add-on.\nRed herring: The nurse's antihistamine fits mild allergy. Low BP and wheeze make this anaphylaxis.\nCore concept: Anaphylaxis: IM epinephrine first, repeat every 5 to 15 minutes as needed. O2, fluids, antihistamine, salbutamol and steroids follow.\nWhat to know: Anaphylaxis after vaccines is rare (about 1 per million doses for many vaccines) and is reported as an AEFI.",
    "l": [
     "W15 O4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Hives, lip swelling, wheeze and a low BP minutes after a vaccine is anaphylaxis.",
+      "IM epinephrine treats the airway swelling and the shock. Nothing else does.",
+      "Antihistamines, salbutamol and steroids come after epinephrine."
+     ]
+    },
+    "flow": {
+     "h": "Anaphylaxis: the first minutes",
+     "s": [
+      "Remove the trigger, call for help, check ABCs",
+      "IM epinephrine :: 0.01 mg/kg of 1:1000, max 0.3 mg, mid-outer thigh",
+      "Repeat every 5 to 15 minutes :: if symptoms persist",
+      "Then the rest :: oxygen, fluids, antihistamine, salbutamol, steroids"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Anaphylaxis",
+      "t": [
+       "- Rapid onset, minutes to within 1 hour, from mast cell and basophil mediators",
+       "- Likely when skin or mucosa signs come with breathing trouble or low BP, or 2 or more systems after a likely trigger",
+       "- IM epinephrine first: 0.01 mg/kg of 1:1000, max 0.3 mg, repeat every 5 to 15 minutes",
+       "- Then oxygen, fluids, antihistamine, salbutamol, steroids"
+      ]
+     },
+     {
+      "h": "Vasovagal syncope or anaphylaxis",
+      "t": [
+       "|Feature|Vasovagal|Anaphylaxis",
+       "|Onset|Seconds to a minute around the needle|Minutes to within 1 hour",
+       "|Skin|Pale, cool, clammy|Hives, flushing, swelling",
+       "|Heart rate|Slow|Fast",
+       "|Breathing|Normal|Wheeze, stridor, throat tightness",
+       "|Lying flat|Recovers quickly|Does not fix it"
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -2695,7 +3215,47 @@
    "l": [
     "W15 1.2",
     "W15 1.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Rituximab targets CD20, so B cells disappear and antibody levels fall.",
+      "Low antibodies give recurrent sinus and lung infections.",
+      "A drug caused it, so it is secondary, not primary CVID."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Rituximab and B cells",
+      "t": [
+       "- Rituximab targets CD20 on B cells",
+       "- B cells disappear, so IgG falls",
+       "- Low antibody means recurrent sinus and lung infections",
+       "- A drug cause makes it secondary immunodeficiency"
+      ]
+     },
+     {
+      "h": "Secondary immunodeficiency",
+      "t": [
+       "The most common type in clinical practice.",
+       "- Causes: cancer, immunosuppressive drugs, HIV, asplenia, malnutrition, very young or old age",
+       "- Drugs: anti-TNF, rituximab, JAK inhibitors, calcineurin inhibitors, azathioprine, mycophenolate, steroids",
+       "- Vaccines matter. Live vaccines are generally unsafe. Give vaccines before immunosuppression when possible"
+      ]
+     },
+     {
+      "h": "Humoral immunodeficiency",
+      "t": [
+       "|Condition|Key facts|Treatment",
+       "|Selective IgA deficiency|Most common, about 1 in 400. Most have no symptoms because IgG replaces IgA|Antibiotics for infections",
+       "|CVID|Most common symptomatic primary immunodeficiency. Sinopulmonary infections, chronic diarrhea|IgG replacement, monthly IV or weekly SC"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -2728,7 +3288,31 @@
    "e": "Correct: B. Martin already has symptomatic disease. Rehabilitation after a heart attack aims to reduce complications and disability, which is tertiary prevention.\nA: Primordial prevention targets the whole population to stop risk factors from forming. Right for: a population measure that stops risk factors from forming.\nC: Secondary prevention finds limited disease early, such as a screening test. Martin's disease is already established and symptomatic. Right for: screening for early disease, such as a mammogram.\nD: Primary prevention manages risk factors before disease appears. That describes his brother's blood pressure pill. Right for: managing risk factors before disease, like his brother's BP pill.\nRed herring: The brother's blood pressure pill is primary prevention. It is a distractor that sits beside the real question about Martin.\nCore concept: Match the level to the disease stage: no risk factors (primordial), risk factors (primary), early disease (secondary), symptomatic disease (tertiary).\nWhat to know: Tertiary prevention reduces complications and disability once disease is symptomatic or advanced.",
    "l": [
     "W1 12.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Martin already had his heart attack, so the disease is established.",
+      "Cardiac rehab aims to reduce complications and the next event.",
+      "That is tertiary prevention."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Levels of prevention",
+      "t": [
+       "|Level|Who|Aim",
+       "|Primordial|Whole population|Prevent risk factors",
+       "|Primary|People with risk factors|Prevent disease",
+       "|Secondary|Limited disease|Early diagnosis and treatment",
+       "|Tertiary|Advanced disease|Reduce complications"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -2743,7 +3327,37 @@
    "e": "Correct: C. The rule changes a determinant of incidence for everyone and lowers the mean level of a risk factor. That is the population strategy. The small personal gain with a large community gain is the prevention paradox.\nA: The clinical approach looks at causes of cases in individual patients, like the doctor's clinic. Right for: the family doctor's clinic finding causes in each patient.\nB: Secondary prevention detects limited disease early. Lowering salt acts before disease exists. Right for: a screening test that finds early disease.\nD: The high-risk strategy picks out susceptible people first. The salt rule applies to everyone. Right for: targeting high-risk people, such as the doctor's clinic for high BP.\nRed herring: The doctor's screening clinic is the high-risk and clinical approach. It is placed in the stem to pull you toward those options.\nCore concept: The population strategy lowers the mean level of a risk factor across everyone. Prevention paradox: a large community benefit offers little to each person.\nWhat to know: High-risk strategy finds susceptible individuals. Population strategy shifts the distribution.",
    "l": [
     "W1 12.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The salt rule acts on everyone, not on people picked out as high risk.",
+      "It shifts the whole blood pressure distribution down a little.",
+      "A small gain for each person adds up to a large gain for the population. That is the prevention paradox."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Two approaches to prevention",
+      "t": [
+       "|Approach|Asks about|Strategy",
+       "|Clinical, individual|Causes of cases|High-risk strategy: find and treat high-risk people",
+       "|Public health, population|Causes of incidence|Population strategy: shift the whole risk distribution down",
+       "Prevention paradox: what brings large benefits to the community offers little to each person."
+      ]
+     },
+     {
+      "h": "Why most events come from moderate risk",
+      "t": [
+       "People at mildly raised risk far outnumber those at high risk.",
+       "So most heart attacks happen in that large middle group, which a high-risk clinic never reaches."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -2774,7 +3388,42 @@
    "e": "Correct: A. FIFE asks about Feelings, Ideas, Function and Expectations. 'What do you think is wrong?' is the Ideas question.\nB: Function asks how symptoms affect daily activities, like missing work. Right for: asking how the headaches affect her daily life, such as missing work.\nC: Expectations asks what the patient hopes to get from the visit. Right for: asking what she hopes to get from the visit.\nD: Feelings asks how the illness makes the patient feel. The student asked that earlier. Right for: asking how the headaches make her feel.\nRed herring: The tumour fear sounds like a feeling, and missed work sounds like function. The question itself asks for her own explanation, which is Ideas.\nCore concept: FIFE explores the illness experience inside the Patient Centered Clinical Method: Feelings, Ideas, Function, Expectations.\nWhat to know: FIFE belongs to component 1 of the method: exploring both disease and illness experiences.",
    "l": [
     "W1 5.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The student asked what Ms. Liu thinks is causing the headaches.",
+      "Her answer, a brain tumour, is her idea about the cause.",
+      "Her worry is a feeling, but the question asked for her ideas."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "FIFE questions",
+      "t": [
+       "|Part|Question",
+       "|Feelings|How does this make you feel?",
+       "|Ideas|What do you think is wrong?",
+       "|Function|How is this affecting your daily life?",
+       "|Expectations|What do you hope to get from the visit?"
+      ]
+     },
+     {
+      "h": "Patient centered clinical method",
+      "t": [
+       "- 1. Exploring both disease and illness experiences, including FIFE",
+       "- 2. Understanding the whole person, both modifiable and non-modifiable contexts",
+       "- 3. Finding common ground on problems, goals, roles and decisions",
+       "- 4. Incorporating prevention and health promotion",
+       "- 5. Enhancing the patient-physician relationship",
+       "- 6. Being realistic"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -2806,7 +3455,31 @@
    "e": "Correct: D. Osteoclasts form from the fusion of peripheral blood monocytes or macrophages. They are multinucleated, sit in Howship's lacunae and resorb bone.\nA: Osteocytes stay in lacunae and talk through canaliculi. They regulate osteoblasts and osteoclasts but do not become them. Right for: the cells trapped in lacunae that regulate bone remodelling.\nB: The osteoblast line forms bone, not the multinucleated resorbing cell. Right for: the bone-forming cells lining the trabecula.\nC: Chondroblasts secrete cartilage matrix. They have no role in bone resorption. Right for: the cells that secrete cartilage matrix.\nRed herring: The trainee's note about lacunae and canaliculi describes osteocytes. Those cells regulate resorption but do not carry it out.\nCore concept: Osteoclasts are blood-derived (monocyte or macrophage fusion), multinucleated, sit in Howship's lacunae and resorb bone for remodelling and calcium balance.\nWhat to know: Bone remodelling starts with osteoclast recruitment and activation.",
    "l": [
     "W2 5.7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Large multinucleated cells in pits on the bone surface are osteoclasts.",
+      "They come from fused blood monocytes or macrophages, not from the bone-forming line.",
+      "Osteocytes stay trapped in lacunae and regulate remodelling."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Bone cells",
+      "t": [
+       "|Cell|Origin|Job",
+       "|Osteoprogenitor|Marrow stem cell|Becomes osteoblast",
+       "|Osteoblast|Osteoprogenitor|Lays down osteoid",
+       "|Osteocyte|Osteoblast|Senses load, network in matrix",
+       "|Osteoclast|Fused monocytes|Resorbs bone, multinucleated"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -2823,7 +3496,36 @@
    "l": [
     "W3 1.5",
     "W3 4.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "An affected father gives his X to every daughter and his Y to every son.",
+      "So no son is affected and every daughter is a carrier.",
+      "Carrier daughters pass it to sons, and skewed X inactivation can make a carrier show signs."
+     ]
+    },
+    "flow": {
+     "h": "When the father is affected",
+     "s": [
+      "He gives his X to every daughter :: all are carriers",
+      "He gives his Y to every son :: no son is affected",
+      "A carrier daughter passes the X to half her sons",
+      "Skewed X inactivation can make a carrier mildly affected"
+     ]
+    },
+    "more": [
+     {
+      "h": "X-linked clues",
+      "t": [
+       "- Males are affected almost only.",
+       "- Carrier females pass it to sons.",
+       "- No male-to-male transmission.",
+       "- Carrier females can be mildly affected from skewed X inactivation."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -2840,7 +3542,33 @@
    "l": [
     "W3 8.4",
     "W3 9.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A baby with Down syndrome features and 46 chromosomes cannot have simple trisomy, which gives 47.",
+      "In a Robertsonian translocation the extra 21 is attached to chromosome 14.",
+      "The count stays at 46, but there is still three copies' worth of chromosome 21."
+     ]
+    },
+    "near": [
+     4,
+     2
+    ],
+    "more": [
+     {
+      "h": "Ways to get trisomy 21",
+      "t": [
+       "|Cause|Karyotype",
+       "|Nondisjunction in meiosis I or II|47,XY,+21",
+       "|Robertsonian translocation|21 attached to 14, 46 chromosomes plus the extra 21",
+       "|Mosaicism|A mix of normal and trisomic cells",
+       "A balanced Robertsonian carrier has 45 chromosomes, is healthy, but can have children with trisomy 21.",
+       "A balanced reciprocal translocation, between non-homologous chromosomes, raises the risk of miscarriage and stillbirth."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -2857,7 +3585,30 @@
    "l": [
     "W3 1.4",
     "W3 9.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Hypotonia from birth, constant hunger and obesity fit Prader-Willi syndrome.",
+      "It comes from losing the paternal 15q11-q13 region, or from two maternal copies.",
+      "Losing the maternal region instead gives Angelman syndrome."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Prader-Willi versus Angelman",
+      "t": [
+       "|Syndrome|Features|Cause",
+       "|Prader-Willi|Hypotonia, hypogonadism, low intellect, obesity|Paternal 15q11-q13 deletion, or two maternal copies",
+       "|Angelman|Small head, seizures, happy demeanor, stiff gait with arms up, no speech|Maternal 15q11-q13 deletion, or two paternal copies",
+       "Genomic imprinting means a gene's expression depends on which parent it came from. Methylation maintains it."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -2874,7 +3625,51 @@
    "l": [
     "W2 4.6",
     "W2 4.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Harold has proximal leg weakness that eases with use, low reflexes and a dry mouth.",
+      "Lambert-Eaton antibodies block voltage-gated calcium channels on the nerve ending, so less ACh is released.",
+      "In a heavy smoker, think of small cell lung cancer behind it."
+     ]
+    },
+    "flow": {
+     "h": "Neuromuscular junction",
+     "s": [
+      "AP reaches axon terminal",
+      "V.G. Ca2+ channels open, Ca2+ enters",
+      "ACh released and crosses the cleft",
+      "ACh binds nicotinic receptors :: Na+ in, K+ out",
+      "End plate potential",
+      "V.G. Na+ channels fire a muscle AP"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Myasthenia gravis versus Lambert-Eaton",
+      "t": [
+       "|Feature|Myasthenia gravis|Lambert-Eaton",
+       "|Target|ACh receptors|V.G. Ca2+ channels on the nerve ending",
+       "|Weakness|Eyes first, worse with use|Hips and thighs first, better briefly with use",
+       "|Other|Ptosis, double vision|Dry mouth, low reflexes"
+      ],
+      "out": 1
+     },
+     {
+      "h": "Lambert-Eaton and lung cancer",
+      "t": [
+       "Lambert-Eaton is often a paraneoplastic syndrome of small cell lung cancer.",
+       "Her 40 pack-years and weight loss call for a chest CT.",
+       "On repetitive stimulation, amplitude rises at high rates, the opposite of myasthenia gravis."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -2890,7 +3685,31 @@
    "l": [
     "W3 6.5",
     "W3 6.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Noah shows little response when his mother leaves and turns away when she returns.",
+      "Ignoring the caregiver on reunion is the avoidant pattern.",
+      "An ambivalent child is very distressed and angry but still wants closeness."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Attachment styles",
+      "t": [
+       "|Style|Infant on reunion|Caregiver",
+       "|Secure, 60 to 65%|Protests separation, comforted on return|Prompt, consistent",
+       "|Avoidant, 20%|Little response, ignores caregiver|Little response to distress",
+       "|Ambivalent, 10 to 15%|Very distressed, angry but wants closeness, a stranger can't calm them|Inconsistent",
+       "|Disorganized, 5 to 10%|Contradictory, freezing, approaches with back turned|Frightening or frightened, maltreatment"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -2907,7 +3726,39 @@
    "l": [
     "W4 7.2",
     "W4 5.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Liam meets the symptom count, the timing and the school impact.",
+      "Only his teacher sees the symptoms. His parents and his soccer coach see none.",
+      "ADHD needs symptoms in two or more settings, so he fails that criterion."
+     ]
+    },
+    "flow": {
+     "h": "Is it ADHD?",
+     "s": [
+      "Concern raised :: by a parent, a teacher or both",
+      "Look for other causes :: hearing, vision, learning disability, mood, anxiety",
+      "Count symptoms :: 6 or more in either group",
+      "Check timing :: 6 months or more, some before age 12",
+      "Check settings :: two or more",
+      "Check harm :: school, friends or home"
+     ]
+    },
+    "more": [
+     {
+      "h": "ADHD criteria",
+      "t": [
+       "- A: 6 or more inattentive and/or 6 or more hyperactive-impulsive symptoms for at least 6 months, beyond what fits the child's age.",
+       "- B: several symptoms before age 12.",
+       "- C: several symptoms in two or more settings, such as home, school and with relatives.",
+       "- D: clear harm to social, school or work function.",
+       "- E: not better explained by another mental disorder, such as a mood or anxiety disorder."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -2924,7 +3775,40 @@
    "l": [
     "W4 11.1",
     "W13 5.7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Sofia is pregnant, so the live measles vaccine is not an option.",
+      "Pregnant contacts get immunoglobulin within 4 to 6 days of exposure.",
+      "She is at day 4, so she is still in time."
+     ]
+    },
+    "flow": {
+     "h": "Measles exposure",
+     "s": [
+      "Exposure confirmed",
+      "Up to 72 hours :: vaccine for immunocompetent people over 6 months",
+      "Up to 4 to 6 days :: IG for immunocompromised, pregnant, infants under 6 months",
+      "Past both windows :: watch for symptoms"
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Post-exposure prophylaxis",
+      "t": [
+       "|Disease|Immunoglobulin|Vaccine",
+       "|Measles|Within 4 to 6 days: immunocompromised, pregnant, infants under 6 months|Within 72 hours: immunocompetent, over 6 months",
+       "|Varicella|Within 96 hours: immunocompromised, pregnant, newborns of non-immune mothers|Within 3 to 5 days: immunocompetent, over 1 year",
+       "|Hepatitis A|Within 2 weeks: immunocompromised, under 6 months, chronic liver disease or over 40|Within 2 weeks: immunocompetent, 6 months to 40 years",
+       "|Rabies|As soon as possible if unvaccinated with a high-risk exposure|As soon as possible: 4 doses, 5 if immunosuppressed, 2 boosters if vaccinated before"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -2939,7 +3823,43 @@
    "e": "Correct: A. Cultural safety means fostering an environment that is spiritually, socially and emotionally safe. The patient, not the provider, judges it.\nB: Cultural blindness ignores differences and treats everyone the same. Right for: no case. It ignores differences.\nC: Cultural humility is recognizing that our own perspective is not the only or the 'correct' one. That is the staff instruction, not the environment. Right for: the staff attitude that their own view of health is not the only one.\nD: Cultural competence is recognizing differences, seeking advice and interacting effectively. Right for: recognizing differences, seeking advice and interacting effectively.\nRed herring: The instruction that staff accept their view is not the only one describes cultural humility. It sits beside the safety goal to test whether you separate the two.\nCore concept: Cultural competence is about provider skills. Cultural humility is about provider self-awareness. Cultural safety is the environment the patient experiences.\nWhat to know: The continuum runs from cultural destructiveness to incapacity, blindness, pre-competence, competence and proficiency.",
    "l": [
     "W1 16.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The elders felt judged, and the clinic changed its process so families feel safe.",
+      "Cultural safety is the environment the patient experiences, and the patient decides whether it is safe.",
+      "Humility is the staff's own attitude that their view is not the only one."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Competence, humility and safety",
+      "t": [
+       "|Term|What it means",
+       "|Cultural competence|Recognizing differences, seeking advice, interacting effectively",
+       "|Cultural humility|Our own perspective is not the only or the correct one",
+       "|Cultural safety|An environment that is spiritually, socially and emotionally safe, as the patient judges it"
+      ]
+     },
+     {
+      "h": "The cultural competence continuum",
+      "t": [
+       "|Stage|What it looks like",
+       "|Destructiveness|Forced assimilation, rights for dominant groups only",
+       "|Incapacity|Racism, stereotypes, unfair hiring",
+       "|Blindness|Differences ignored, everyone treated the same",
+       "|Pre-competence|Cultural issues raised, needs assessed",
+       "|Competence|Differences recognized, diverse advice sought",
+       "|Proficiency|Services changed to meet cultural needs",
+       "Cultural humility means accepting that your own view is not the only or the correct one."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -2954,7 +3874,30 @@
    "e": "Correct: D. Intention-to-treat analyses groups according to the treatment they were assigned, not what they received.\nA: Per-protocol includes only patients who completed their allocated treatment. That is the reviewer's suggestion. Right for: an analysis of only those who took their assigned treatment, as the reviewer suggests.\nB: Block randomization is a way of allocating patients, not an analysis method. Right for: a way to keep group sizes balanced during allocation.\nC: Stratified randomization is a way of allocating patients, not an analysis method. Right for: a way to balance a known risk factor between groups during allocation.\nRed herring: The reviewer's comment describes per-protocol analysis. The dropouts and crossovers make that option tempting.\nCore concept: Intention-to-treat keeps randomization intact by analysing people as assigned. Per-protocol analyses only those who completed the allocated treatment.\nWhat to know: Patients excluded from a per-protocol analysis are often those unable to tolerate the drug or were doing poorly.",
    "l": [
     "W2 10.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "People switch groups or stop the drug in both arms.",
+      "Intention to treat analyses everyone in the group they were randomized to, dropouts included.",
+      "That keeps randomization intact and reflects real-world use."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "ITT versus per-protocol",
+      "t": [
+       "|Analysis|Who is counted|Effect estimate",
+       "|Intention to treat|Everyone randomized, by assigned group, even dropouts|More conservative, reflects the real world",
+       "|Per-protocol|Only those who finished the assigned treatment|Usually higher, because those doing poorly drop out",
+       "ITT is the standard most journals and regulators ask for, and it helps minimize bias."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 5",
@@ -2969,7 +3912,29 @@
    "e": "Correct: D. Lowering a screening cut-point increases sensitivity but lowers specificity. More true positives are caught, and more healthy people test positive.\nA: Moving the cut-point trades one against the other. Both do not rise. Right for: no case. Moving the cut-off trades one for the other.\nB: Raising the cut-point gives that trade. Right for: raising the cut-off.\nC: More false positives lower the positive predictive value. Right for: a higher cut-off or a higher disease prevalence.\nRed herring: The unchanged precision, accuracy and cost are true but irrelevant. Cut-off position drives the sensitivity and specificity trade.\nCore concept: A cut-off trades sensitivity for specificity. Lower it to catch more disease (sensitivity up), raise it to cut false positives (specificity up).\nWhat to know: SPIN and SNOUT: a specific positive rules in, a sensitive negative rules out.",
    "l": [
     "W5 7.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Lowering the cut-off calls more people positive.",
+      "Fewer true cases are missed, so sensitivity rises.",
+      "More healthy people are flagged too, so specificity falls."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Moving the cut-point",
+      "t": [
+       "Lowering a screening cut-point raises sensitivity and lowers specificity.",
+       "SPIN: a specific test, when positive, rules in. SNOUT: a sensitive test, when negative, rules out.",
+       "Screen with a sensitive test, then confirm with a specific one."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 5",
@@ -2985,7 +3950,42 @@
    "e": "Correct: E. PPV = TP / (TP + FP) = 90 / (90 + 90) = 50%. Half of the positive results are true.\nA: 47% does not match any of the four standard measures here. Right for: no case.\nB: 10% is the false negative share of diseased people. Right for: the false negative share of diseased people.\nC: 90% is the sensitivity, TP / (TP + FN). Right for: the sensitivity.\nD: 98.8% is the negative predictive value, 810 / 820. Right for: the negative predictive value.\nRed herring: The advertised 90% sensitivity is a correct number for the wrong measure.\nCore concept: PPV is the chance a positive result truly means disease: TP / (TP + FP). It falls when false positives are common.\nWhat to know: NPV = TN / (TN + FN). Sensitivity = TP / (TP + FN). Specificity = TN / (TN + FP).",
    "l": [
     "W5 7.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "PPV asks how many positives truly have the disease.",
+      "There are 90 true positives and 90 false positives, so PPV is 50%.",
+      "98.8% is the NPV, which is the trap."
+     ]
+    },
+    "flow": {
+     "h": "Working out PPV here",
+     "s": [
+      "With disease :: 90 positive, 10 negative, 100 in all",
+      "Without disease :: 900 in all, 810 negative",
+      "False positives :: 900 minus 810 is 90",
+      "All positives :: 90 + 90 = 180",
+      "PPV :: 90 / 180 = 50%",
+      "NPV for comparison :: 810 / 820, about 98.8%"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "The 2 by 2 table",
+      "t": [
+       "|Formula|Meaning",
+       "|TP / (TP + FN)|Sensitivity",
+       "|TN / (TN + FP)|Specificity",
+       "|TP / (TP + FP)|PPV",
+       "|TN / (TN + FN)|NPV"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 5",
@@ -3001,7 +4001,31 @@
    "l": [
     "W5 7.2.1",
     "W5 7.2.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The manufacturer already built the interval, so the lab only needs to verify it.",
+      "Verifying needs more than 20 local patients per partition.",
+      "Building a new interval would need more than 120 per partition."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Reference intervals",
+      "t": [
+       "A reference interval is the central 95% of values in healthy people, so 2.5% fall off each end.",
+       "Hard populations: children, older adults, pregnant and transgender patients.",
+       "|Task|Patients per partition",
+       "|Establish a new interval|More than 120",
+       "|Verify an existing one|More than 20"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 5",
@@ -3016,7 +4040,38 @@
    "e": "Correct: A. Hypertrophy increases cell size with no new cells. Cardiac myocytes are permanent cells, which cannot use hyperplasia.\nB: Metaplasia is a change of cell type, as in the father's Barrett's esophagus. Right for: a change of cell type, such as Barrett's esophagus.\nC: Hyperplasia cannot be used by permanent cells such as cardiac myocytes. Right for: cells that can divide, such as the endometrium or the thyroid.\nD: Atrophy shrinks cells or tissue. His wall is thicker. Right for: shrinking cells, as in disuse or lost blood supply.\nRed herring: The coach's 'new muscle cells' points to hyperplasia. The father's Barrett's esophagus points to metaplasia. Both are adaptations, but neither fits the runner.\nCore concept: Adaptations are reversible: hypertrophy (bigger cells), hyperplasia (more cells, not in permanent cells), metaplasia (cell type swap), atrophy (smaller or fewer).\nWhat to know: Hyperplasia is common in breast, colon and endometrium.",
    "l": [
     "W5 9.9"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Cardiac myocytes are permanent cells, so they cannot divide.",
+      "Training adds work, so each cell gets bigger. That is hypertrophy.",
+      "Hyperplasia needs cells that can divide."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Hypertrophy in the heart",
+      "t": [
+       "Cardiac myocytes are permanent and can't divide, so pressure overload makes them bigger.",
+       "Hyperplasia can't happen in permanent cells."
+      ]
+     },
+     {
+      "h": "Cell adaptations",
+      "t": [
+       "|Adaptation|Change",
+       "|Hyperplasia|More cells",
+       "|Hypertrophy|Bigger cells",
+       "|Atrophy|Smaller or fewer cells",
+       "|Metaplasia|One cell type replaced by another"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 5",
@@ -3032,7 +4087,35 @@
    "e": "Correct: C. Labile cells of the skin and GI epithelium regenerate after mild injury. Cardiac myocytes and neurons are permanent cells, which always heal by scarring.\nA: Cardiac myocytes do not regenerate. Right for: no case.\nB: The gastric erosion also regenerates, since GI epithelium is labile. Right for: no case. iv) also regenerates.\nD: Heart and brain are permanent cells. They heal by scar. Right for: no case. Heart and brain heal by scar.\nE: Heart and brain injury heal by repair, not regeneration. Right for: no case.\nRed herring: The 6 week healing time for the heart attack sounds like recovery. The tissue still never functions normally again, since it is scar.\nCore concept: Regeneration restores normal function in labile and stable tissues after mild injury. Repair lays down scar when injury is severe or the cells are permanent.\nWhat to know: Permanent cells: cardiac myocytes, neurons, skeletal muscle cells, RBCs.",
    "l": [
     "W5 9.12"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Skin and GI epithelium are labile cells, so they regenerate after mild injury.",
+      "Heart muscle and neurons are permanent cells, so they heal by scar.",
+      "So only the graze and the gastric erosion regenerate."
+     ]
+    },
+    "flow": {
+     "h": "Scar formation",
+     "s": [
+      "Angiogenesis",
+      "Granulation tissue :: new capillaries, fibroblasts, loose matrix",
+      "Remodelling :: stable fibrous scar"
+     ]
+    },
+    "more": [
+     {
+      "h": "Cells and healing",
+      "t": [
+       "|Type|Examples|Heals by",
+       "|Labile|Skin, GI epithelium|Regeneration",
+       "|Stable|Cells resting in G0|Regeneration after injury",
+       "|Permanent|Cardiac myocytes, neurons, skeletal muscle|Scar"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 6",
@@ -3048,7 +4131,36 @@
    "e": "Correct: D. Oncogenes act with a single hit (gain of function). Tumour suppressor genes such as BRCA1 and p53 need two hits (loss of function) and normally inhibit the cell cycle. Proto-oncogenes are normal growth genes.\nA: Statements ii) and iii) about tumour suppressors are also true. Right for: no case.\nB: Statement iv) is the textbook definition of a proto-oncogene. Right for: no case. iv) is also true.\nC: Statements i) and iv) about oncogenes are also true. Right for: no case.\nE: Every statement matches the notes. Right for: no case.\nRed herring: It is tempting to treat p53 as an oncogene because its mutation is so common in cancer. It is a tumour suppressor.\nCore concept: Proto-oncogene mutation gives an oncogene (gain of function, one hit). Tumour suppressor loss needs two hits (loss of function) and fits a strong family history.\nWhat to know: Oncogenes: VEGF, EGFR, Ras, c-myc, Her2-neu, RET. Tumour suppressors: p53, Rb, PTEN, BRCA1/2.",
    "l": [
     "W6 7.9"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Oncogenes are gain of function, so one mutated allele is enough.",
+      "Tumour suppressors such as BRCA1 and p53 are loss of function, so both alleles must be hit.",
+      "Proto-oncogenes are normal growth genes that can become oncogenes."
+     ]
+    },
+    "flow": {
+     "h": "Two-hit hypothesis",
+     "s": [
+      "First hit :: inherited, or a rare event",
+      "Cell still has one working copy",
+      "Second hit damages the other copy",
+      "Loss of function :: cancer"
+     ]
+    },
+    "more": [
+     {
+      "h": "Oncogenes and tumour suppressors",
+      "t": [
+       "|Feature|Proto-oncogene|Tumour suppressor",
+       "|Change|Gain of function|Loss of function",
+       "|Hits|One allele|Both alleles",
+       "|Examples|Ras, Her2, RET, c-myc|p53, Rb, PTEN, BRCA1/2"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 6",
@@ -3063,7 +4175,29 @@
    "e": "Correct: A. In the two stage clonal expansion model, promotion is when premalignant cells proliferate.\nB: Progression runs from the malignant cell to clinical cancer. Right for: the change from a malignant cell to clinical cancer.\nC: Transformation is the second rapid change that makes a malignant cell. Right for: the second rapid change that makes a cell malignant.\nD: Initiation is the first genetic change that makes a premalignant cell. Right for: the first genetic change that makes a premalignant cell.\nRed herring: The first chemical that 'damages DNA' is initiation. It comes first in the stem to tempt you to name the stage it caused.\nCore concept: Carcinogenesis stages: initiation, promotion, transformation, progression.\nWhat to know: Two-hit hypothesis: one hit is hereditary or rare, the second hit gives cancer.",
    "l": [
     "W6 7.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The first chemical damaged DNA. That was initiation.",
+      "The second agent made those altered cells multiply into a premalignant pool.",
+      "Proliferation of premalignant cells is promotion."
+     ]
+    },
+    "flow": {
+     "h": "Two stage clonal expansion model",
+     "s": [
+      "Initiation :: healthy cell becomes premalignant",
+      "Promotion :: premalignant cells proliferate",
+      "Transformation :: second rapid change, malignant cell",
+      "Progression :: malignant cell to clinical cancer"
+     ]
+    },
+    "near": [
+     3,
+     2
+    ]
+   }
   },
   {
    "c": "Week 6",
@@ -3078,7 +4212,30 @@
    "e": "Correct: B. Hepatitis B causes hepatocellular carcinoma. Burkitt lymphoma is linked to Epstein-Barr virus.\nA: HCV causes hepatocellular carcinoma, like the ward patient. Right for: a true pairing.\nC: EBV causes nasopharyngeal cancer, Burkitt lymphoma, Hodgkin lymphoma and post-transplant lymphoma. Right for: a true pairing.\nD: HPV causes cervical, anal and oropharyngeal cancers. Right for: a true pairing.\nRed herring: The ward patients prime you with true pairings, EBV with post-transplant lymphoma and HCV with liver cancer.\nCore concept: Know the viral carcinogen table: HPV (cervical, anal, oropharyngeal), HBV and HCV (hepatocellular), EBV (nasopharyngeal, Burkitt, Hodgkin, post-transplant).\nWhat to know: Carcinogens come in three types: chemical, radiation and virus or microbe.",
    "l": [
     "W6 7.7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "EBV causes Burkitt lymphoma, nasopharyngeal cancer and post-transplant lymphoma.",
+      "Hepatitis B causes hepatocellular carcinoma, not Burkitt lymphoma.",
+      "So that pair is the wrong one."
+     ]
+    },
+    "more": [
+     {
+      "h": "Infections that cause cancer",
+      "t": [
+       "|Agent|Cancer",
+       "|HPV|Cervical, anal, oropharyngeal, penile, vulvar, vaginal",
+       "|Hepatitis B and C|Hepatocellular carcinoma",
+       "|EBV|Nasopharyngeal, Burkitt, Hodgkin, post-transplant lymphoproliferative disorder",
+       "|HHV8|Kaposi sarcoma, often with HIV",
+       "|HTLV-1|Adult T-cell lymphoma",
+       "|H. pylori|Gastric cancer"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 6",
@@ -3093,7 +4250,30 @@
    "e": "Correct: C. Invitation obtains overt permission and respects the patient's right to know or not to know. Asking how much detail he wants does that.\nA: Strategy and summary comes last, with a clear plan of next steps. Right for: the last step, with a clear plan of next steps.\nB: Perception asks what he already understands. She did that first. Right for: asking what he already understands.\nD: Knowledge gives the information after a warning. She has not given the result yet. Right for: giving the result after a warning shot.\nRed herring: The earlier question about his understanding is Perception. It sits in the stem to test whether you know which step comes next.\nCore concept: SPIKES runs Setting, Perception, Invitation, Knowledge, Empathy, Strategy and summary.\nWhat to know: If a patient is in denial, do not confront the denial at the first interview.",
    "l": [
     "W6 5.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She has set up the room and asked what he understands. That covers Setting and Perception.",
+      "Next she asks how much he wants to know.",
+      "That is Invitation, and it comes before giving the knowledge."
+     ]
+    },
+    "flow": {
+     "h": "SPIKES",
+     "s": [
+      "Setting :: privacy, sit down, no interruptions",
+      "Perception :: ask what they understand first",
+      "Invitation :: ask how much they want to know",
+      "Knowledge :: warn, plain words, small pieces",
+      "Empathy :: identify and acknowledge emotion",
+      "Strategy and summary :: concerns, then a clear plan"
+     ]
+    },
+    "near": [
+     1
+    ]
+   }
   },
   {
    "c": "Week 6",
@@ -3110,7 +4290,39 @@
    "l": [
     "W6 7.11",
     "W5 8.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Denise is 52 and average risk. A mother's fear is not a family history.",
+      "Average-risk women 50 to 74 have a mammogram every 2 years, and FIT runs every 2 years too.",
+      "Her last Pap was 3 years ago, so one is due now."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Average-risk cancer screening",
+      "t": [
+       "|Cancer|Who|How",
+       "|Colorectal|50 to 74|FIT every 2 years, or scope every 10 years",
+       "|Breast|Women 50 to 74|Mammogram every 2 years",
+       "|Cervical|Women 25 to 70|Pap every 3 years",
+       "|Lung|55 to 74, heavy smokers|Low-dose CT yearly",
+       "|Prostate|Controversial|PSA every 2 to 4 years, 55 to 69"
+      ]
+     },
+     {
+      "h": "Who gets high-risk breast screening",
+      "t": [
+       "Known mutation carrier or a first-degree relative of one, lifetime risk 25% or more, or chest radiation before 30 at least 8 years ago.",
+       "They get annual MRI plus mammogram from 30."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 7",
@@ -3127,7 +4339,47 @@
    "l": [
     "W7 7.3",
     "W7 7.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Eleanor and her daughter notice a change, and her MoCA of 23 confirms it.",
+      "She still runs her own life, using notes to cope.",
+      "Change with daily function kept is mild cognitive impairment."
+     ]
+    },
+    "flow": {
+     "h": "Where on the cognitive spectrum",
+     "s": [
+      "Subjective change only :: normal aging",
+      "Subjective plus objective change, function kept :: MCI",
+      "Subjective, objective and lost daily function :: dementia"
+     ]
+    },
+    "near": [
+     1,
+     2
+    ],
+    "more": [
+     {
+      "h": "MCI and dementia risk",
+      "t": [
+       "MCI converts to dementia at about 10% a year, versus 1 to 3% a year in the general population."
+      ]
+     },
+     {
+      "h": "Cognitive screening tools",
+      "t": [
+       "|Tool|Cutoff|Note",
+       "|MMSE|Below 24|Misses MCI and mild dementia",
+       "|MoCA|Below 26|Better for MCI, tests executive and language",
+       "|Mini-Cog|None|3-word recall plus clock draw",
+       "|RUDAS|20 to 25 mild|Life skills, less affected by culture and language",
+       "|4-AT|4 or more|Screens for delirium, not dementia"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 7",
@@ -3144,7 +4396,42 @@
    "l": [
     "W7 8.3",
     "W7 8.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Frank had an acute change during an illness, with confusion that comes and goes.",
+      "That pattern is delirium.",
+      "The 4-AT screens for delirium. The MoCA and Mini-Cog screen for dementia."
+     ]
+    },
+    "flow": {
+     "h": "Scoring the 4-AT",
+     "s": [
+      "Alertness :: normal 0, clearly abnormal 4",
+      "AMT4 (age, DoB, place, year) :: 0 mistakes 0, 1 mistake 1, 2+ mistakes 2",
+      "Months backwards :: 7+ correct 0, fewer 1, untestable 2",
+      "Acute change or fluctuation over 2 weeks, still present :: no 0, yes 4",
+      "Total 4+ :: possible delirium; 1 to 3 :: possible cognitive impairment"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "The 3 Ds side by side",
+      "t": [
+       "|Feature|Depression|Dementia|Delirium",
+       "|Onset|Weeks to months|Months to years|Acute",
+       "|Course|Slow|Slow, good and bad days|Fluctuating",
+       "|Consciousness|Normal|Normal until late|Fluctuating",
+       "|Attention|Normal or altered|Normal until late|Decreased",
+       "|Reversible|Yes|No|Yes"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 7",
@@ -3161,7 +4448,42 @@
    "l": [
     "W7 6.3",
     "W7 6.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Raymond has hand weakness, wasting and fasciculations.",
+      "Atrophy and fasciculations are lower motor neuron signs.",
+      "Upper motor neuron lesions give brisk reflexes and spasticity without wasting."
+     ]
+    },
+    "flow": {
+     "h": "Localizing weakness by pattern",
+     "s": [
+      "Hemibody, face or cranial nerves :: brain",
+      "All four limbs :: cervical cord",
+      "Both legs :: thoracic cord or lumbar roots",
+      "Eyes and swallowing :: NMJ",
+      "Generalized proximal :: muscle"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "UMN or LMN",
+      "t": [
+       "|Sign|UMN|LMN",
+       "|Reflexes|Brisk|Reduced or absent",
+       "|Plantar|Extensor|Flexor or absent",
+       "|Tone|Spastic|Normal",
+       "|Atrophy|No|Yes",
+       "|Fasciculations|No|May be present"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 8",
@@ -3176,7 +4498,43 @@
    "e": "Correct: C. Hemolysis after primaquine in G6PD deficiency is the notes' example of an unpredictable idiosyncratic reaction.\nA: Pseudoallergic reactions are anaphylactoid, such as after radiocontrast. Right for: an anaphylactoid reaction, such as to radiocontrast.\nB: Seizure from excess lidocaine is drug overdose, as in the brother. Right for: the brother's seizure after a lidocaine overdose.\nD: Thrush on antibiotics is the secondary pharmacologic side effect, as in the wife. Right for: the wife's thrush after antibiotics.\nRed herring: The wife and brother give real examples of predictable reactions, so each option looks familiar.\nCore concept: Predictable (Type A) reactions follow the drug's known pharmacology. Unpredictable (Type B) reactions are pseudoallergic, idiosyncratic or intolerance.\nWhat to know: An ADR happens at normal doses with the right drug, dose and route. An error is a separate category.",
    "l": [
     "W8 O43"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "G6PD deficiency is a genetic defect, so the hemolysis is an abnormal reaction in that person.",
+      "That is unpredictable and idiosyncratic.",
+      "Thrush after antibiotics is a predictable secondary side effect."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Kinds of adverse drug reaction",
+      "t": [
+       "|Group|Kind|Notes example",
+       "|Immunologic|Antibody or T cell mediated|Drug allergy",
+       "|Predictable|Pharmacological side effect|Dry mouth from antihistamines",
+       "|Predictable|Secondary side effect|Thrush on antibiotics",
+       "|Predictable|Toxicity|Hepatotoxicity from methotrexate",
+       "|Predictable|Drug-drug interaction|Seizure from theophylline with erythromycin",
+       "|Predictable|Overdose|Seizure from too much lidocaine",
+       "|Unpredictable|Pseudoallergic|Anaphylactoid reaction to radiocontrast",
+       "|Unpredictable|Idiosyncratic|Hemolysis in G6PD deficiency after primaquine",
+       "|Unpredictable|Intolerance|Tinnitus after one small dose of aspirin"
+      ]
+     },
+     {
+      "h": "Intolerance versus idiosyncrasy",
+      "t": [
+       "Intolerance: a usual effect at an unusually low dose, as with tinnitus after one small aspirin.",
+       "Idiosyncratic: an abnormal reaction, often genetic, such as G6PD hemolysis."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 8",
@@ -3192,7 +4550,34 @@
    "l": [
     "W8 O29",
     "W8 O32"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Steady state takes 3 to 5 half-lives.",
+      "With a half-life of 12 hours, that is 36 to 60 hours.",
+      "A bigger dose raises the level but not the time. Only a loading dose gets there faster."
+     ]
+    },
+    "more": [
+     {
+      "h": "Half-life and steady state",
+      "t": [
+       "Half-life is the time for blood level to fall by half. A dose is mostly gone after 3 to 5 half-lives.",
+       "Larger volume of distribution means longer half-life. Higher clearance means shorter.",
+       "Steady state is reached when input equals elimination, after 3 to 5 half-lives.",
+       "A loading dose reaches therapeutic levels faster than maintenance dosing alone."
+      ]
+     },
+     {
+      "h": "Loading versus maintenance dose",
+      "t": [
+       "A loading dose is larger than the maintenance dose and reaches therapeutic levels quickly.",
+       "Time to steady state depends on half-life, not on dose or how often you give it."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 5",
@@ -3208,7 +4593,32 @@
    "e": "Correct: E. A PHQ-9 of 10 to 14 is moderate depression. The notes advise considering pharmacotherapy or CBT.\nA: Watchful waiting fits mild depression, 5 to 9. Right for: mild depression, a score of 5 to 9.\nB: Minimal depression is 0 to 4. Right for: minimal depression, a score of 0 to 4.\nC: Psychiatry referral fits severe depression, 20 to 27. Right for: severe depression, a score of 20 to 27.\nD: Moderately severe depression is 15 to 19. Right for: moderately severe depression, a score of 15 to 19.\nRed herring: His job loss suggests situational stress, and he calls it stress himself. The score over 2 weeks still places him in moderate depression.\nCore concept: PHQ-9 bands: 0-4 minimal, 5-9 mild, 10-14 moderate, 15-19 moderately severe, 20-27 severe.\nWhat to know: GAD-7 bands: 0-5 minimal, 6-10 mild, 11-15 moderate, 16-21 severe.",
    "l": [
     "W5 3.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Jordan's PHQ-9 score of 12 falls in the moderate band, 10 to 14.",
+      "The plan for moderate depression is to consider pharmacotherapy or CBT.",
+      "Pharmacotherapy and CBT together are for moderately severe, 15 to 19."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "PHQ9 scoring",
+      "t": [
+       "|Score|Severity|Plan",
+       "|0 to 4|Minimal|None",
+       "|5 to 9|Mild|Watchful waiting, repeat at follow-up",
+       "|10 to 14|Moderate|Consider pharmacotherapy or CBT",
+       "|15 to 19|Moderately severe|Pharmacotherapy and CBT",
+       "|20 to 27|Severe|Pharmacotherapy, CBT, psychiatrist referral"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 11",
@@ -3224,7 +4634,29 @@
    "e": "Correct: D. ARR = 20% minus 15% = 5%. NNT = 1 / ARR = 1 / 0.05 = 20.\nA: 5 is the ARR in percent, not the NNT. Right for: the ARR in percent.\nB: 25 is the relative risk reduction as a whole number. Right for: the relative risk reduction in percent.\nC: 4 is the cost ratio, not part of the calculation. Right for: the cost ratio.\nE: 12.5 has no basis in these numbers. The 8% nausea rate does not enter the NNT. Right for: no case.\nRed herring: The cost, the nausea rate and the RRR are all extra numbers. Only the two event rates give the NNT.\nCore concept: ARR = control risk minus treatment risk. NNT = 1 / ARR. RRR = ARR / control risk, which here is 5/20 = 25%.\nWhat to know: RRR stays large when baseline risk is small, so always look at the ARR and NNT.",
    "l": [
     "W11 11.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "NNT is 1 divided by the absolute risk reduction.",
+      "The ARR is 20% minus 15%, which is 5%.",
+      "So 20 people need the drug to prevent one stroke."
+     ]
+    },
+    "flow": {
+     "h": "Working out NNT here",
+     "s": [
+      "Control risk :: 20%",
+      "Treatment risk :: 15%",
+      "ARR :: 20% minus 15% = 5%",
+      "RRR :: 5% divided by 20% = 25%",
+      "NNT :: 1 / 0.05 = 20"
+     ]
+    },
+    "near": [
+     0
+    ]
+   }
   },
   {
    "c": "Week 11",
@@ -3239,7 +4671,41 @@
    "e": "Correct: D. A positive non-inferiority trial implies the new therapy is better than or no worse than the control by at least the margin set in advance.\nA: Showing the new drug is better needs a superiority trial. Right for: a superiority trial.\nB: The margin is the most it is allowed to be worse, not the result. Right for: no case. The margin is a limit, not a result.\nC: Non-inferiority does not prove the drugs are the same. Right for: no case.\nRed herring: The news story says 'beats warfarin', which is a superiority claim. This trial was not designed to show that.\nCore concept: Non-inferiority asks whether a new drug is not clinically worse than an existing one, within a margin that must be set in advance.\nWhat to know: The non-inferiority margin is the maximum clinically acceptable loss of efficacy.",
    "l": [
     "W11 11.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The authors set a margin in advance, 1.5 points.",
+      "They only need to show the new drug is not worse by more than that.",
+      "That is a non-inferiority trial. It does not show the new drug is better."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Trial designs",
+      "t": [
+       "|Design|Aim",
+       "|Superiority|New drug is better than placebo or standard",
+       "|Non-inferiority|New drug is not clinically worse, with other advantages",
+       "|Equivalence|Difference is clinically unimportant, within set margins"
+      ]
+     },
+     {
+      "h": "Trial statistics terms",
+      "t": [
+       "|Term|Meaning",
+       "|One-sided test|Difference expected in one direction only. Needs a smaller sample",
+       "|Two-sided test|Direction of difference unknown",
+       "|Type I error (alpha)|False positive rate",
+       "|Type II error (beta)|False negative rate",
+       "|Power|1 minus beta. Chance of finding a true difference"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 12",
@@ -3255,7 +4721,27 @@
    "e": "Correct: C. The 5Ts are thymus, terrible lymphoma, teratoma or germ cell tumour, thyroid and thoracic aorta. Tuberculous lymphadenitis is not one of them.\nA: Terrible lymphoma is on the list for women, men and children. Right for: a true member of the Ts.\nB: Thyroid is on the list. Right for: a true member of the Ts.\nD: Teratoma and germ cell tumours are on the list for children and men. Right for: a true member of the Ts.\nE: Thymus in children and thymoma over 40 are on the list. Right for: a true member of the Ts.\nRed herring: The hilar lymph nodes tempt you toward lymphadenopathy, which sits in the middle mediastinum DDx.\nCore concept: Anterior mediastinum 5Ts: thymus, terrible lymphoma, teratoma, thyroid, thoracic aorta. Middle mediastinum: lymphadenopathy (lymphoma, sarcoid, lung cancer), cysts, esophageal tumours.\nWhat to know: A large mediastinal mass is a medical emergency risk, so lymphoma must be considered early.",
    "l": [
     "W12 6.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The anterior mediastinum has the 5 Ts: thymus, terrible lymphoma, teratoma, thyroid and thoracic aorta.",
+      "Tuberculous nodes are a cause of hilar and middle mediastinal masses.",
+      "So TB is not one of the anterior Ts."
+     ]
+    },
+    "more": [
+     {
+      "h": "Mediastinal compartments",
+      "t": [
+       "|Compartment|Contents|Masses",
+       "|Anterior|Internal thoracic arteries, connective tissue, fat, nodes, thymus|5Ts: thymus, terrible lymphoma, teratoma and germ cell tumour, thyroid, thoracic aorta",
+       "|Middle|Heart, pericardium, ascending aorta, nodes, pulmonary vessels, phrenic nerves, vena cavae|Nodes (lymphoma, sarcoid, lung cancer), bronchogenic and pericardial cysts, esophageal tumours",
+       "|Posterior|Descending aorta, thoracic duct, azygos veins, esophagus, vagus nerves, sympathetic trunk|Neurogenic tumours, meningoceles, thoracic spine lesions"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 9",
@@ -3272,7 +4758,41 @@
    "l": [
     "W9 10.2",
     "W9 10.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Walter has three low cell lines, macrocytosis and dysplasia on the film.",
+      "His B12 and folate are normal, and past chemotherapy raises his risk.",
+      "That fits MDS, which can later turn into AML."
+     ]
+    },
+    "near": [
+     0,
+     1
+    ],
+    "more": [
+     {
+      "h": "MDS",
+      "t": [
+       "Clonal stem cell cancers with ineffective blood production, low counts and a risk of AML. Median age 65 to 70.",
+       "- IPSS: marrow blasts, chromosome changes, number of low cell lines",
+       "- Lower risk: quality of life, transfusions below 70, manage iron overload, EPO and G-CSF",
+       "- Higher risk: slow progression with azacitidine or decitabine, chemotherapy, stem cell transplant",
+       "- Del(5q): macrocytic anemia with high platelets, treated with lenalidomide"
+      ]
+     },
+     {
+      "h": "Macrocytic anemia: ABCDEF",
+      "t": [
+       "Alcohol and liver disease, B12 deficiency, compensatory reticulocytosis, drugs and dysplasia, endocrine (hypothyroidism), folate deficiency and fetus (pregnancy).",
+       "|Type|Cause|Film",
+       "|Megaloblastic|B12 or folate, DNA synthesis fails|Oval macrocytes, hypersegmented neutrophils",
+       "|Non-megaloblastic|Liver disease, hypothyroidism, retics|Large round cells, normal neutrophils"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 9",
@@ -3324,7 +4844,38 @@
    "l": [
     "W9 6.1",
     "W9 6.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Patient 1 has CLL and antibodies that bind at 37°C. That is warm AIHA, which is IgG.",
+      "Patient 2 had Mycoplasma pneumonia and her fingers turn white in the cold. That is cold AIHA, which is IgM.",
+      "So the order is IgG, then IgM."
+     ]
+    },
+    "more": [
+     {
+      "h": "Warm or cold AIHA",
+      "t": [
+       "|Feature|Warm (70%)|Cold (30%)",
+       "|Antibody|IgG, no complement|IgM, fixes complement",
+       "|Binds at|37°C|4 to 30°C",
+       "|Causes|Idiopathic, CLL, lymphoma, SLE, drugs|Mycoplasma, mono, LPD, hepatitis",
+       "|Treatment|Steroids, splenectomy, immunosuppression|Treat cause, avoid the cold"
+      ]
+     },
+     {
+      "h": "Hemolytic anemias",
+      "t": [
+       "|Disease|Defect|Film|DAT",
+       "|G6PD deficiency|Oxidants not cleared|Bite cells, Heinz bodies|Negative",
+       "|Hereditary spherocytosis|Membrane proteins|Spherocytes|Negative",
+       "|Warm AIHA|IgG at 37°C|Spherocytes|Positive, IgG",
+       "|Cold AIHA|IgM at 4 to 30°C|Agglutination|Positive, C3"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 10",
@@ -3363,7 +4914,37 @@
    "img": [
     "../figs/marrow-01.jpg"
    ],
-   "rv": 1
+   "rv": 1,
+   "xp": {
+    "how": {
+     "t": [
+      "Normal marrow cellularity is about 100 minus age.",
+      "At 70 that is about 30%, so 70% is hypercellular for him.",
+      "The core biopsy is the right sample for judging cellularity."
+     ]
+    },
+    "flow": {
+     "h": "Reading marrow cellularity by age",
+     "s": [
+      "Expected cellularity :: about 100 minus age",
+      "At 70 :: about 30%",
+      "His core :: 70%",
+      "Far above expected :: hypercellular for his age"
+     ]
+    },
+    "more": [
+     {
+      "h": "Marrow sampling",
+      "t": [
+       "- Usual site: posterior superior iliac spine (PSIS)",
+       "- Sternum: aspirate only, in special cases, children or adults",
+       "- Tibia: young children only",
+       "- Never take a core from the sternum, tibia, skull or ribs",
+       "Normal marrow has a myeloid to erythroid ratio of 1:1 to 3:1, and cellularity of about 100 minus age."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 10",
@@ -3413,7 +4994,39 @@
    "e": "Correct: A. A negative D-dimer is used to rule out VTE, especially when pretest probability is low.\nB: An elevated D-dimer is nonspecific. A negative one is useful for ruling out. Right for: no case for a negative result. A positive D-dimer is nonspecific.\nC: With low probability and a negative D-dimer, VTE is ruled out without imaging. Right for: a positive D-dimer, or a high pretest probability.\nD: A negative test does not confirm disease. Right for: no case. No negative test confirms disease.\nRed herring: His friend's DVT and the long flight raise worry. A low Wells score with a negative D-dimer still rules it out.\nCore concept: D-dimer comes from plasmin breaking down cross-linked fibrin. Negative rules out VTE. Elevated is nonspecific (surgery, inflammation, pregnancy, cancer).\nWhat to know: Virchow's triad: stasis, injury, hypercoagulability.",
    "l": [
     "W10 6.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Jun's Wells score is low, so a DVT is unlikely before any test.",
+      "A negative D-dimer in that setting helps rule out VTE.",
+      "A positive one would not confirm a clot, because it is not specific."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "What a D-dimer can tell you",
+      "t": [
+       "- Plasmin breaks down cross-linked fibrin into D-dimers",
+       "- A negative D-dimer helps rule out VTE",
+       "- A raised D-dimer is not specific. Inflammation and many other conditions raise it",
+       "- So it is useful when the pretest probability is low"
+      ]
+     },
+     {
+      "h": "VTE prevention and treatment length",
+      "t": [
+       "- Highest risk: hip fracture or joint arthroplasty",
+       "- Prophylaxis: at least 7 to 10 days after surgery, 4 to 6 weeks with cancer or past VTE",
+       "- Treatment: cancer at least 6 months, major transient trigger at least 3 months",
+       "- Unprovoked: men stay on. Women use HERDOO2 (age over 65, BMI over 30, D-dimer over 250, post-thrombotic signs): 1 or less stop at 6 months"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 10",
@@ -3429,7 +5042,30 @@
    "l": [
     "W10 6.2",
     "W10 8.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Joint replacement is the highest VTE risk.",
+      "Prophylaxis runs at least 7 to 10 days, or 4 to 6 weeks with cancer or a past VTE.",
+      "Rosa has both, so she needs 4 to 6 weeks."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "VTE prevention and treatment length",
+      "t": [
+       "- Highest risk: hip fracture or joint arthroplasty",
+       "- Prophylaxis: at least 7 to 10 days after surgery, 4 to 6 weeks with cancer or past VTE",
+       "- Treatment: cancer at least 6 months, major transient trigger at least 3 months",
+       "- Unprovoked: men stay on. Women use HERDOO2 (age over 65, BMI over 30, D-dimer over 250, post-thrombotic signs): 1 or less stop at 6 months"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 11",
@@ -3446,7 +5082,55 @@
    "l": [
     "W11 3.2",
     "W11 8.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Daniel has a big spleen, weight loss and a high WBC with basophils, which fits CML.",
+      "CML is driven by the BCR-ABL tyrosine kinase from t(9;22).",
+      "Imatinib blocks that kinase."
+     ]
+    },
+    "flow": {
+     "h": "How CML progresses",
+     "s": [
+      "t(9;22) :: BCR-ABL fusion gene",
+      "Constant tyrosine kinase signal",
+      "Chronic phase :: often few symptoms, high WBC, big spleen",
+      "Accelerated phase",
+      "Blast crisis :: behaves like acute leukemia"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "The four leukemias",
+      "t": [
+       "|Leukemia|Who|Key finding|Main treatment",
+       "|AML|80% of adult acute leukemia|Blasts with Auer rods|7+3 induction, consolidation, transplant if high risk",
+       "|ALL|80% of childhood leukemia|Lymphoblasts, mediastinal mass|Dana-Farber protocol over 2 to 3 years, CNS prophylaxis",
+       "|CML|All ages, median 65|t(9;22), basophilia, left shift|Tyrosine kinase inhibitor, allopurinol",
+       "|CLL|Older adults, median 70|Smudge cells, CD5, CD19, CD23|Watch if low risk, chemo or targeted drugs if not"
+      ]
+     },
+     {
+      "h": "Targeted drugs and their targets",
+      "t": [
+       "|Drug|Target|Disease",
+       "|Rituximab|CD20|B cell lymphomas, CLL, ITP, AIHA",
+       "|Daratumumab|CD38|Myeloma",
+       "|Imatinib|BCR-ABL tyrosine kinase|CML, GIST",
+       "|Ibrutinib|Bruton kinase|CLL",
+       "|Bortezomib|Proteasome|Myeloma",
+       "|Lenalidomide|Immune modulator|Myeloma, MDS with del(5q)",
+       "|ATRA|Retinoic acid receptor alpha|APL",
+       "|Nivolumab, pembrolizumab|PD-1|Myeloma, Hodgkin, lung cancer"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 11",
@@ -3463,7 +5147,42 @@
    "l": [
     "W11 6.4",
     "W11 3.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Itching after showers and a red face fit polycythemia vera.",
+      "Helen is over 60 and had a DVT, so she is high risk.",
+      "High risk PV gets hydroxyurea with or without phlebotomy, plus ASA."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Treating polycythemia vera",
+      "t": [
+       "- Everyone: ASA 81 mg daily and a hematocrit under 0.45 to prevent clots",
+       "- Low risk: phlebotomy",
+       "- High risk (age 60 or older, or prior thrombosis): hydroxyurea with or without phlebotomy",
+       "- Treat smoking, diabetes, blood pressure and lipids too",
+       "Complications: arterial and venous clots, bleeding, AML, myelofibrosis."
+      ]
+     },
+     {
+      "h": "The three classic MPNs",
+      "t": [
+       "|Feature|PV|ET|PMF",
+       "|Too much of|Red cells|Platelets|Fibrosis, so counts fall",
+       "|JAK2|90 to 95%|50 to 60%|50 to 60%",
+       "|Other drivers|JAK2 exon 12|CALR, MPL W515L/K|CALR, MPL W515L/K",
+       "|Clues|Aquagenic pruritus, ruddy face, low EPO|Erythromelalgia, ocular migraines|Teardrop cells, leukoerythroblastic film, big spleen",
+       "|Treatment|ASA 81 mg, hct under 0.45, phlebotomy or hydroxyurea|Individual goals|Transplant to cure, ruxolitinib and support for symptoms"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 12",
@@ -3478,7 +5197,27 @@
    "e": "Correct: B. Excisional biopsy is always representative with no false negatives. It shows the architecture and gives tissue for every study.\nA: It needs a surgeon and an OR, as the surgeon warned. Right for: a needle biopsy.\nC: It is the expensive option. Right for: a fine needle aspirate.\nD: It is not possible in severely sick or compromised patients. Right for: a needle biopsy in a patient too sick for surgery.\nRed herring: The patient's wish for a quicker needle test is tempting. A non-diagnostic aspirate already shows its limits.\nCore concept: Lymphoma diagnosis needs architecture. Excisional biopsy gives it with no false negatives, at the cost of surgery, an OR and expense.\nWhat to know: Excisional biopsy detects transformation and focal disease, and gives tissue for immunohistochemistry and flow cytometry.",
    "l": [
     "W12 4.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The FNA could not give a diagnosis.",
+      "An excisional biopsy takes the whole node, so it is always representative and shows the architecture.",
+      "Lymphoma subtypes need that architecture."
+     ]
+    },
+    "more": [
+     {
+      "h": "Ways to sample a node",
+      "t": [
+       "|Method|Strengths|Limits",
+       "|FNA|No surgeon, least invasive, cheapest, fast|False negatives, no architecture, too little tissue for all studies",
+       "|Core biopsy|Widely used, often by radiologists|Limited to the tissue sampled",
+       "|Excisional|Always representative, shows architecture, enough tissue for every study|Needs a surgeon and often an OR, costly, not for very sick patients"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -3495,7 +5234,40 @@
    "l": [
     "W13 O26",
     "W13 O27"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Labs reject unlabelled specimens, leaking containers and the wrong transport medium.",
+      "A culture taken after antibiotics breaks a collection principle, but it is still processed.",
+      "So specimens i), ii) and iii) are rejected."
+     ]
+    },
+    "more": [
+     {
+      "h": "Why a lab rejects a specimen",
+      "t": [
+       "- Unlabelled, mislabelled or incompletely labelled",
+       "- Too little to test",
+       "- Wrong transport medium or wrong swab",
+       "- Handled badly: temperature, timing or storage",
+       "- Wrong collection site for the test",
+       "- Leaking container"
+      ]
+     },
+     {
+      "h": "Getting a good specimen",
+      "t": [
+       "- From the site of infection",
+       "- Enough for the tests asked for",
+       "- Collected before antibiotics",
+       "- Without normal flora mixed in",
+       "- Right swab or container, labelled, sent to the lab quickly",
+       "Blood cultures: volume matters most. Always send 2 sets. Catheter-drawn cultures carry a higher contamination risk."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -3511,7 +5283,29 @@
    "l": [
     "W13 O27",
     "W13 O34"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Bacteria in blood are scarce, so more blood gives a better chance of growing them.",
+      "Volume is the most critical factor in blood culture yield.",
+      "Skin prep and fast delivery help, but less."
+     ]
+    },
+    "more": [
+     {
+      "h": "Getting a good specimen",
+      "t": [
+       "- From the site of infection",
+       "- Enough for the tests asked for",
+       "- Collected before antibiotics",
+       "- Without normal flora mixed in",
+       "- Right swab or container, labelled, sent to the lab quickly",
+       "Blood cultures: volume matters most. Always send 2 sets. Catheter-drawn cultures carry a higher contamination risk."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -3528,7 +5322,30 @@
    "l": [
     "W13 O36",
     "W13 O35"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "An intermediate MIC means usual doses may not work at every site.",
+      "Nitrofurantoin concentrates in urine, so it can still work for a bladder infection.",
+      "Grace has no fever or flank pain, so the infection is in the bladder."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Reading an MIC",
+      "t": [
+       "|Category|MIC|Meaning",
+       "|Susceptible|4 or less|Usual doses inhibit it at the infection site",
+       "|Intermediate|8 to 16|May work where the drug concentrates, or with a higher dose",
+       "|Resistant|32 or more|Usual doses do not inhibit it"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -3544,7 +5361,31 @@
    "e": "Correct: A. Pertussis spreads by large droplets propelled less than 2 m. Droplet precautions use a face mask and eye protection within 2 m of the patient.\nB: Contact precautions are for C. difficile, MRSA and gastroenteritis viruses. Right for: C. difficile, MRSA and gastroenteritis viruses.\nC: Enhanced PPE with an N95 is for COVID-19 with an aerosol-generating procedure. Right for: COVID-19 with an aerosol-generating procedure.\nD: Pertussis needs additional precautions. Right for: a patient with no transmissible infection.\nE: Airborne precautions are for measles, varicella and TB. Right for: measles, varicella and TB.\nRed herring: The open negative pressure room and the resident's N95 suggestion pull toward airborne. Pertussis is droplet.\nCore concept: Droplet: meningitis, pertussis, rubella. Airborne: measles, varicella, TB. Contact: C. difficile, MRSA, CPE, gastroenteritis viruses.\nWhat to know: A droplet patient wears a procedure mask for transport.",
    "l": [
     "W13 5.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Spells of coughing that end in a gasp and vomiting fit pertussis.",
+      "Pertussis spreads by droplets.",
+      "Droplet precautions mean a mask and eye protection within 2 m."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Additional precautions",
+      "t": [
+       "|Route|PPE and room|Examples",
+       "|Contact|Gloves, gown, dedicated equipment|C. difficile, MRSA, CPE, gastroenteritis viruses",
+       "|Droplet (5 microns or more)|Mask and eye protection within 2 m|Meningitis, pertussis, rubella",
+       "|Droplet and contact|Gloves, gown, mask, eye protection|Influenza, pneumonia of unknown cause",
+       "|Airborne (under 5 microns)|Fit-tested N95, negative pressure room|Measles, chickenpox, TB"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -3559,7 +5400,42 @@
    "e": "Correct: B. An effective reproductive number of 1 means the disease is endemic. Each case replaces itself.\nA: Cases rise when R is over 1, as early on. Right for: an effective reproductive number over 1.\nC: R0 assumes everyone is susceptible. The effective number counts immune people too. Right for: the basic reproductive number, R0.\nD: The outbreak ends when R is under 1. Right for: an effective reproductive number under 1.\nRed herring: The early figure of 3 is R0 when everyone was susceptible. It tempts you to predict growth.\nCore concept: R0 is secondary cases when all are susceptible. Effective R includes immune hosts: over 1 rises, 1 is endemic, under 1 declines.\nWhat to know: R0 above 1 means an outbreak continues, below 1 means it ends.",
    "l": [
     "W13 5.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Early on, each case infected 3 people. That was R0, with everyone susceptible.",
+      "The vaccine made many people immune, so the effective R dropped to 1.",
+      "An effective R of 1 means each case replaces itself, so the disease is endemic."
+     ]
+    },
+    "flow": {
+     "h": "What R tells you",
+     "s": [
+      "R0 about 3 :: everyone susceptible, cases grow",
+      "Vaccination makes many people immune",
+      "Effective R falls to 1 :: each case replaces itself, endemic",
+      "Effective R below 1 :: cases decline and the outbreak ends"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Epidemic terms",
+      "t": [
+       "|Term|Meaning",
+       "|Incubation period|Exposure to first symptoms",
+       "|Infectious period|Time a person can pass it on",
+       "|Generation time|Infectiousness in one case to infectiousness in the case it infected",
+       "|R0|Secondary cases when everyone is susceptible",
+       "|Effective R|Secondary cases in a mix of susceptible and immune people",
+       "R above 1 grows, R of 1 is endemic, R below 1 declines."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -3574,7 +5450,43 @@
    "e": "Correct: C. Incubation period is the time from exposure to the first symptoms.\nA: This is not the term the notes use for exposure to symptoms. Right for: no case.\nB: The period of communicability is when she is able to spread it, which started before symptoms. Right for: the time she could spread it, from day 13.\nD: Generation time runs from the onset of infectiousness in the first case (day 13) to that in the second (day 27). Right for: the time from her becoming infectious (day 13) to her sister becoming infectious (day 27).\nRed herring: The day 13 and day 27 dates set up generation time. Infectiousness before symptoms sets up the period of communicability.\nCore concept: Incubation period: exposure to symptoms. Infectious period: when spread is possible, and it sometimes starts before symptoms. Generation time: infectiousness in case 1 to infectiousness in case 2.\nWhat to know: Each disease has its own incubation period.",
    "l": [
     "W13 O19"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The incubation period runs from exposure to first symptoms.",
+      "She was exposed on day 0 and felt unwell on day 14.",
+      "So her incubation period is 14 days."
+     ]
+    },
+    "flow": {
+     "h": "Her timeline in terms",
+     "s": [
+      "Day 0 :: exposure",
+      "Day 13 :: she can infect others",
+      "Day 14 :: first symptoms",
+      "Exposure to first symptoms :: incubation period, 14 days",
+      "Infectious before symptoms :: why chickenpox spreads so easily"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Epidemic terms",
+      "t": [
+       "|Term|Meaning",
+       "|Incubation period|Exposure to first symptoms",
+       "|Infectious period|Time a person can pass it on",
+       "|Generation time|Infectiousness in one case to infectiousness in the case it infected",
+       "|R0|Secondary cases when everyone is susceptible",
+       "|Effective R|Secondary cases in a mix of susceptible and immune people",
+       "R above 1 grows, R of 1 is endemic, R below 1 declines."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -3589,7 +5501,30 @@
    "e": "Correct: C. Antigenic shift is reassortment of genetic elements from two viruses into a new strain. It risks a pandemic.\nA: Drift is slow point mutation in one virus, not reassortment. Right for: no case. Drift does not cause pandemics.\nB: Drift does risk epidemics, but it is the yearly process the virologist mentions, not this new strain. Right for: the yearly changes in seasonal flu.\nD: Shift is the process, but it risks a pandemic, not only local spread. Right for: no case. Shift risks a pandemic.\nRed herring: The virologist's comment about slow point mutations describes drift. It is true but explains seasonal change, not this strain.\nCore concept: Drift: slow point mutations in one virus, causes epidemics. Shift: two viruses reassort into a new strain, causes pandemics.\nWhat to know: Influenza A has 8 gene segments, which lets segments reassort.",
    "l": [
     "W13 O17"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Gene segments from two viruses mixed in a pig. That is antigenic shift.",
+      "Most people have no immunity to the new strain.",
+      "So it can spread worldwide, which is a pandemic."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Drift or shift",
+      "t": [
+       "|Change|How|Result",
+       "|Antigenic drift|Slow point mutations in one virus|Epidemics",
+       "|Antigenic shift|Two viruses swap gene segments|Pandemics",
+       "Influenza A has 8 segments and infects humans, pigs, birds and other animals, so it does both. Influenza B and C only drift."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -3605,7 +5540,27 @@
    "e": "Correct: D. Reporting is critical for surveillance, empowers public health action such as contact tracing, triggers the authority of medical officers of health and fulfills Canada's IHR duties.\nA: Statement iv), the International Health Regulations, is also a reason. Right for: no case. iv) is also a reason.\nB: Statements iii) and iv) are also reasons. Right for: no case.\nC: Statements i) and iii) are also reasons. Right for: no case.\nE: All four are listed reasons. Right for: no case.\nRed herring: The patient is treated and well, which makes reporting look pointless. Reporting serves the population, not only the patient.\nCore concept: Reportable diseases are set by law. Clinicians, labs and institutions must report them to public health for surveillance and action.\nWhat to know: Outbreak steps start with verifying the outbreak and confirming the diagnosis.",
    "l": [
     "W13 5.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Reporting is not about this patient's care.",
+      "It feeds surveillance, starts contact tracing, triggers the medical officer's legal authority and meets Canada's duties under the IHR.",
+      "All four reasons are true."
+     ]
+    },
+    "more": [
+     {
+      "h": "Why diseases are reportable",
+      "t": [
+       "- Surveillance, with risk factor information",
+       "- Individual information for actions such as contact tracing",
+       "- Triggers the legal authority of medical officers of health",
+       "- Meets Canada's duties under the International Health Regulations"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -3620,7 +5575,30 @@
    "e": "Correct: C. Neuraminidase inhibitors block the enzyme needed to release virus from infected cells and prevent viral aggregation.\nA: Oseltamivir needs a renal dose adjustment. Right for: no case. It needs a renal dose change.\nB: DNA polymerase inhibition is how acyclovir and its relatives work. Right for: acyclovir, valacyclovir or ganciclovir.\nD: In otherwise healthy people it shortens symptoms by only about 1 day. Right for: no case. It shortens symptoms by about 1 day.\nRed herring: The roommate's claim that it kills virus inside cells is wrong. It stops release from the cell.\nCore concept: Oseltamivir (oral) and zanamivir (inhaled) inhibit neuraminidase. They reduce symptom duration by about 1 day in healthy people.\nWhat to know: Oseltamivir treatment: 75 mg po q12h for 5 days. Prophylaxis: 75 mg daily.",
    "l": [
     "W13 O46"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Neuraminidase releases new virus from infected cells.",
+      "Oseltamivir blocks it, so new virus stays stuck.",
+      "In healthy adults it shortens symptoms by about 1 day, not a week, and it needs a renal dose change."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Antivirals for influenza",
+      "t": [
+       "- Oseltamivir (oral) and zanamivir (inhaled) inhibit neuraminidase",
+       "- Neuraminidase releases new virus from infected cells",
+       "- In healthy people they shorten symptoms by about 1 day",
+       "- Oseltamivir needs renal dose adjustment"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -3637,7 +5615,42 @@
    "l": [
     "W13 O48",
     "W15 O9"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Peter is 3 months after a transplant with fever and diarrhea, and his CMV PCR shows a high viral load.",
+      "Ganciclovir covers CMV.",
+      "Acyclovir and valacyclovir cover HSV and VZV but not CMV."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "CMV in the immunocompromised",
+      "t": [
+       "- 40 to 50% of people are infected. Spread by saliva, genital fluids, urine, pregnancy and birth",
+       "- Risk: HIV with CD4 under 100, organ or stem cell transplant, immunosuppressive drugs",
+       "- Reactivation: pneumonia, colitis, retinitis, meningoencephalitis, transverse myelitis",
+       "- CMV syndrome: fever, thrombocytopenia, leukopenia, mild hepatitis",
+       "- Monitor with CMV PCR. Treat with ganciclovir or valganciclovir. Letermovir is prophylaxis for transplant patients"
+      ]
+     },
+     {
+      "h": "Antivirals for herpesviruses",
+      "t": [
+       "|Drug|Covers|Route",
+       "|Acyclovir|HSV, VZV|Oral or IV",
+       "|Valacyclovir|HSV, VZV|Oral prodrug",
+       "|Ganciclovir, valganciclovir|CMV, HSV, VZV|IV or oral",
+       "|Foscarnet|Resistant viruses, CMV|IV",
+       "All inhibit viral DNA polymerase, are cleared in urine and need renal dose adjustment. Renal dysfunction is a shared side effect."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -3652,7 +5665,40 @@
    "e": "Correct: C. Azoles inhibit the CYP450 enzyme lanosterol 14-alpha-demethylase, which blocks ergosterol, the fungal version of cholesterol.\nA: Echinocandins block glucan synthesis in the cell wall, the student's guess. Right for: the cell wall glucan blocker, the student's guess.\nB: Guanosine analogues are antivirals. Right for: herpesvirus infections, such as acyclovir.\nD: Amphotericin B is a polyene, a different class from the CYP450 inhibitors. Right for: a polyene that binds ergosterol and makes pores in the membrane.\nRed herring: The student's glucan guess describes echinocandins. The CYP450 enzyme and the cholesterol clue point to azoles.\nCore concept: Antifungals target what differs from humans: ergosterol synthesis (azoles), the glucan cell wall (echinocandins), and the membrane (polyenes).\nWhat to know: Echinocandins are IV only and reliably cover Candida.",
    "l": [
     "W13 O47"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Fungi are eukaryotes, so drugs need a target that human cells lack.",
+      "Azoles block lanosterol 14-alpha-demethylase, a CYP450 enzyme, so the fungus cannot make ergosterol.",
+      "Because they hit CYP450, azoles also change levels of other drugs."
+     ]
+    },
+    "flow": {
+     "h": "Why fluconazole changes other drugs",
+     "s": [
+      "Fluconazole blocks lanosterol 14-alpha-demethylase :: a CYP450 enzyme",
+      "The fungus cannot make ergosterol :: membrane leaks",
+      "Azoles also inhibit human CYP450 enzymes",
+      "Drugs cleared by CYP450 build up :: here warfarin and simvastatin"
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Antifungal classes",
+      "t": [
+       "|Class|Target|Examples",
+       "|Azoles|Lanosterol 14-alpha-demethylase, so no ergosterol|Fluconazole, voriconazole, posaconazole",
+       "|Echinocandins|Beta-1,3-D-glucan synthesis in the wall|Caspofungin, micafungin, anidulafungin",
+       "|Polyenes|Ergosterol in the membrane|Amphotericin B",
+       "Azoles inhibit human CYP450 too, so watch for drug interactions. Amphotericin B is nephrotoxic."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -3667,7 +5713,39 @@
    "e": "Correct: A. SJS-type skin and mucosal loss is Type IV (T cell). Serum sickness (fever, rash, joint pain) is Type III (immune complex). Drug-induced cytopenia is Type II (antibody against cells).\nB: This swaps Types II and III. Right for: no case. It swaps Types II and III.\nC: Type I is immediate IgE, with urticaria and anaphylaxis within minutes. Patient 1 reacted after 10 days. Right for: no case. Patient 1 reacted after 10 days.\nD: This swaps Types III and IV. Right for: no case. It swaps Types III and IV.\nRed herring: Every patient has a drug trigger and a rash or blood change, so they look alike. The timing and mechanism separate them.\nCore concept: Type I: IgE, mast cells, immediate. Type II: antibody against cells (cytopenias). Type III: immune complexes (serum sickness). Type IV: T cells, delayed (SJS, TEN).\nWhat to know: Never rechallenge a patient after a severe Type II, III or IV reaction.",
    "l": [
     "W15 3.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Skin peeling and mouth sores days later is a delayed T-cell reaction, Type IV.",
+      "Fever, rash and joint pain from immune complexes is serum sickness, Type III.",
+      "Antibodies against blood cells give Type II cytopenia or hemolysis."
+     ]
+    },
+    "more": [
+     {
+      "h": "Gell and Coombs reactions",
+      "t": [
+       "|Type|Mechanism|Example",
+       "|I|IgE, mast cells, eosinophils|Allergic rhinitis, food allergy, anaphylaxis",
+       "|II|IgG or IgM against cell surfaces|Drug-induced cytopenia, hemolytic anemia",
+       "|III|Immune complexes in vessel walls|Serum sickness",
+       "|IV|T cells, delayed|SJS/TEN, contact dermatitis"
+      ]
+     },
+     {
+      "h": "Beta-lactam reactions by type",
+      "t": [
+       "|Type|Reaction|Effects",
+       "|I|Immediate hypersensitivity|Urticaria, bronchospasm, anaphylaxis",
+       "|II|Cytotoxic antibodies|Hemolytic anemia, cytopenias, interstitial nephritis",
+       "|III|Immune complexes|Fever, rash, arthritis (serum sickness)",
+       "|IV|Delayed|Contact dermatitis, morbilliform rash, blistering rash",
+       "Skin prick testing is the most reliable test, with over 95% NPV. Never rechallenge a severe type II, III or IV reaction."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -3684,7 +5762,43 @@
    "l": [
     "W14 O18",
     "W13 O42"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Blistering skin 9 days after amoxicillin is SJS or TEN, a severe Type IV reaction.",
+      "Never challenge after a severe Type II, III or IV reaction.",
+      "Skin prick testing only looks at IgE, Type I allergy."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Penicillin allergy labels",
+      "t": [
+       "- Over 90% of people labelled allergic are not allergic on testing",
+       "- Immediate allergy wanes: 80% are not allergic after 10 years of avoidance",
+       "- Delayed reactions persist throughout life",
+       "- Skin prick testing is the most reliable drug test, with over 95% NPV",
+       "- An oral drug challenge can be single step, or two step with 10% then 90% of the dose",
+       "- Risk rises with high molecular weight drugs, topical over IV or IM over oral, and frequent or prolonged dosing"
+      ]
+     },
+     {
+      "h": "Beta-lactam reactions by type",
+      "t": [
+       "|Type|Reaction|Effects",
+       "|I|Immediate hypersensitivity|Urticaria, bronchospasm, anaphylaxis",
+       "|II|Cytotoxic antibodies|Hemolytic anemia, cytopenias, interstitial nephritis",
+       "|III|Immune complexes|Fever, rash, arthritis (serum sickness)",
+       "|IV|Delayed|Contact dermatitis, morbilliform rash, blistering rash",
+       "Skin prick testing is the most reliable test, with over 95% NPV. Never rechallenge a severe type II, III or IV reaction."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -3700,7 +5814,29 @@
    "l": [
     "W15 O2",
     "W15 O5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Fainting from anxiety is a vaccine process reaction.",
+      "A broken wrist from a bike fall is independent of the vaccine.",
+      "A contaminated vial is a vaccine process error."
+     ]
+    },
+    "more": [
+     {
+      "h": "Adverse events following immunization",
+      "t": [
+       "|Cause|Example",
+       "|Vaccine component allergy|Anaphylaxis to Pfizer in a patient with PEG hypersensitivity",
+       "|Defective component|Paralysis after oral polio vaccine that was not fully inactivated",
+       "|Vaccine process, error or anxiety|Abscess from a contaminated vial, syncope, hyperventilation",
+       "|Unrelated to the vaccine|A broken radius, a UTI",
+       "An AEFI is any unwanted or unexpected health effect within 6 weeks of a vaccine. The vaccine may or may not have caused it."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -3715,7 +5851,29 @@
    "e": "Correct: D. Vaccine hesitancy refers to delay in acceptance or refusal of vaccines despite available services. Most hesitant parents under-immunize, and about 3% refuse.\nA: Hesitancy happens despite available services. Right for: no case. Hesitancy happens despite available services.\nB: Delay also counts as hesitancy. Right for: no case. Delay also counts.\nC: Most hesitant parents under-immunize. Only about 3% are refusers. Right for: no case. Only about 3% are refusers.\nRed herring: The few refusing parents tempt you to equate hesitancy with refusal. Delay counts too.\nCore concept: Vaccine hesitancy is delay or refusal despite available services. Counsel with preparation: immunization history, barriers, trust issues, language, interpreter and handouts.\nWhat to know: COVID-19 hesitancy factors: distrust, fear of harm, feeling of no risk.",
    "l": [
     "W15 O6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Vaccine hesitancy is delay or refusal despite available services.",
+      "Most hesitant parents under-immunize rather than refuse.",
+      "Only about 3% of parents refuse outright."
+     ]
+    },
+    "more": [
+     {
+      "h": "Why people hesitate",
+      "t": [
+       "|Factor|Example",
+       "|Distrust|Bad past experience, mixed messages, historical harms such as Tuskegee",
+       "|Fear of harm|Made too fast, myths on social media, needle fear",
+       "|Low perceived risk|Belief that their age or health protects them",
+       "|Denial|Belief that COVID-19 is just the flu",
+       "Most hesitant parents under-immunize rather than refuse. Only about 3% of parents refuse outright."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -3732,7 +5890,40 @@
    "l": [
     "W15 1.2",
     "W15 O9"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Marcus had a flu-like illness 6 years ago, which was his initial infection.",
+      "Since then he has felt well, but the virus has kept replicating and killing CD4 cells.",
+      "That is clinical latency, which lasts about 8 years."
+     ]
+    },
+    "flow": {
+     "h": "The course of untreated HIV",
+     "s": [
+      "Initial infection :: mild illness about 1 month after exposure",
+      "Immune response lowers the viral load :: symptoms settle",
+      "Clinical latency :: about 8 years, no symptoms, virus still replicates and kills CD4 cells",
+      "AIDS :: opportunistic infections and cancers, about 2 years"
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "HIV infections by CD4 count",
+      "t": [
+       "|CD4|What to expect",
+       "|Over 500|The same infections as people without HIV, including TB",
+       "|Under 200|PJP",
+       "|Under 100|CMV",
+       "|Under 50|Disseminated MAC, CMV retinitis, lymphomas"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -3749,7 +5940,40 @@
    "l": [
     "W15 1.3",
     "W15 1.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Ethan has had Neisseria twice, and his CD4 count and antibodies are normal.",
+      "Recurrent systemic Neisseria points to terminal complement (MAC) deficiency.",
+      "C9 deficiency is the most common."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Complement deficiencies",
+      "t": [
+       "|Deficiency|Picture",
+       "|Early complement|Milder encapsulated infections, most likely to have autoimmunity",
+       "|C3|Opsonization fails, infections with encapsulated organisms",
+       "|Terminal (MAC, C5 to C9)|Most severe, recurrent systemic Neisseria. C9 is most common"
+      ]
+     },
+     {
+      "h": "Primary immunodeficiency by arm",
+      "t": [
+       "|Type|Onset|Typical infections",
+       "|Phagocytic (CGD)|Infancy, early childhood|S. aureus, Serratia, Klebsiella, Pseudomonas, Candida, Aspergillus",
+       "|Complement|Any age|Neisseria, encapsulated bacteria",
+       "|T cell (SCID)|First 6 months|Opportunists: CMV, EBV, VZV, Candida, PJP, mycobacteria",
+       "|Humoral|After 6 months or adulthood|Encapsulated bacteria, Giardia, enterovirus"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -3766,7 +5990,31 @@
    "l": [
     "W13 O37",
     "W13 O30"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Paired samples compare IgG at onset and 3 weeks later.",
+      "Her titre rose from 1:16 to 1:256, a 16-fold rise, so this is a new antibody response.",
+      "That means acute or recent infection."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Reading IgM and IgG",
+      "t": [
+       "|IgM|IgG|Meaning",
+       "|Negative|Positive|Immunity",
+       "|Positive|Positive|Acute or recent infection",
+       "|Positive|Negative|Acute or recent infection, or a non-specific reaction",
+       "IgM is collected at the onset of illness. IgG is compared between acute and convalescent sera 2 to 6 weeks apart, looking for a fourfold rise."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -3782,7 +6030,28 @@
    "l": [
     "W13 O38",
     "W13 O31"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "PCR detects only the organisms its primers target.",
+      "It gives no live isolate, so the lab cannot test susceptibility.",
+      "Finding dead or unculturable organisms is a strength of PCR."
+     ]
+    },
+    "more": [
+     {
+      "h": "Molecular tests: pros and cons",
+      "t": [
+       "|Pros|Cons",
+       "|Detect organisms that are dead, unculturable or slow to grow|Detect only what the primers target",
+       "|Measure how much organism is present|Give no live isolate for susceptibility testing",
+       "|Find previously unknown organisms|Can be falsely negative",
+       "||Cannot separate colonization from infection"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -3798,7 +6067,49 @@
    "e": "Correct: B. Granulomas have many causes, including TB. Before starting immunosuppression for a non-infectious condition, make sure the patient does not have TB.\nA: Crohn disease is a cause of granulomas, but TB must be excluded first. Right for: no case. TB must be excluded first.\nC: TB does not always cause symptoms. Right for: no case. TB can be silent.\nD: Steroids are also immunosuppressive. Right for: no case. Steroids also suppress immunity.\nE: Her sister's sarcoidosis does not change the need to exclude TB. Right for: a patient with bilateral hilar nodes and suspected sarcoidosis.\nRed herring: Crohn disease and her sister's sarcoidosis both explain granulomas. Her TB exposure risk and the planned immunosuppression make TB the step to check.\nCore concept: Granuloma causes: mycobacterial (TB), fungal, bacterial (cat scratch), sarcoidosis, vasculitis, Crohn disease, foreign body, malignancy. Rule out TB before immunosuppression.\nWhat to know: A granuloma is a cluster of macrophages surrounded by T lymphocytes, often trying to contain something hard to clear.",
    "l": [
     "W14 6.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Granulomas have many causes, and TB is one of them.",
+      "Strong immunosuppression can let TB reactivate.",
+      "So make sure Nadia does not have TB before starting the drug."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "TB in the immunocompromised",
+      "t": [
+       "- TB spreads through the air",
+       "- Risk groups: foreign born, close contacts, Indigenous Canadians, incarceration, older adults",
+       "- Reactivation risk: past active or latent TB, HIV, immunocompromise",
+       "- Workup: 3 sputum samples, CXR or CT, acid-fast stain, culture and PCR",
+       "- Treatment combines drugs: isoniazid, rifampin and ethambutol"
+      ]
+     },
+     {
+      "h": "Screening before strong immunosuppression",
+      "t": [
+       "Before an anti-TNF or similar drug, clinics usually screen for latent TB with a TST or an IGRA, plus a CXR.",
+       "Latent TB found this way is treated before or alongside the new drug."
+      ],
+      "out": 1
+     },
+     {
+      "h": "Granulomas",
+      "t": [
+       "- Activated macrophages (epithelioid histiocytes) rimmed by T cells",
+       "- Macrophages may fuse into multinucleate giant cells",
+       "- Caseating centre from hypoxia and free radical injury",
+       "- Causes: TB, fungi such as histoplasmosis, cat scratch disease, sarcoidosis, vasculitis, Crohn's, foreign body, cancer",
+       "- Rule out TB before immunosuppression for a non-infectious cause"
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {
