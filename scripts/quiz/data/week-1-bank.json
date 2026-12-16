@@ -16,7 +16,41 @@
    "e": "Correct: B. She came for screening advice after a family diagnosis, with a normal exam. Cancer and metabolic screening such as a Pap test or fecal blood test is the preventative care or health promotion presentation.\nA: Undifferentiated means a symptom not specific to one body system, such as fatigue. Her fatigue has a clear cause and is not why she came. Right for: a patient whose main concern is fatigue or weight loss with no clear system.\nC: Life threatening relates to the ABCs. Her vitals and exam are normal. Right for: a patient with failing airway, breathing or circulation.\nD: Single typical means a symptom specific to one body system, such as diarrhea. She has no bowel symptoms. Right for: a patient who comes in for diarrhea or a sore knee alone.\nE: Multiple problems means several symptoms across body systems. Her cough has settled and her fatigue is explained. Right for: a patient with active symptoms in several systems at once.\nRed herring: The fatigue tempts undifferentiated, and the recent cough plus fatigue tempts multisystem. Both are explained or resolved, and her stated reason for the visit is screening.\nTakeaway: The five types are undifferentiated, single typical, multiple problems or multisystem, life threatening, and preventative care or health promotion.",
    "l": [
     "W1 3.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She came for screening advice after her sister's cancer, with a normal exam.",
+      "Screening visits are preventative care or health promotion."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Five types of clinical presentation",
+      "t": [
+       "|Type|What it looks like|Example",
+       "|Undifferentiated|Not specific to one system|Fatigue, malaise",
+       "|Single typical|Specific to one system|Abdominal pain, knee swelling",
+       "|Multiple problems or multisystem|Symptoms across systems|Fever with cough",
+       "|Life threatening|ABCs at risk|Low oxygen, low blood pressure",
+       "|Preventative care or health promotion|Screening|Pap test, fecal blood test, lipids"
+      ]
+     },
+     {
+      "h": "Levels of prevention",
+      "t": [
+       "|Level|Who|Aim",
+       "|Primordial|Whole population|Prevent risk factors",
+       "|Primary|People with risk factors|Prevent disease",
+       "|Secondary|Limited disease|Early diagnosis and treatment",
+       "|Tertiary|Advanced disease|Reduce complications"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Clinical presentations",
@@ -33,7 +67,49 @@
    "l": [
     "W1 3.2",
     "W1 3.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Low oxygen, low blood pressure and fast breathing threaten breathing and circulation.",
+      "A life threatening presentation starts with the ABCs."
+     ]
+    },
+    "flow": {
+     "h": "The diagnostic pathway",
+     "s": [
+      "Is the patient stable? :: ABCs and vitals",
+      "History :: ID, chief concern, HPI, PMHx, meds, allergies, FHx, SHx, review of systems",
+      "Physical exam :: focused or general",
+      "Investigations :: biochemistry, micro, hematology, pathology, imaging",
+      "Differential diagnosis :: VITAMIN C&D",
+      "Treatment, disposition and follow-up"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Unstable first",
+      "t": [
+       "The first question on the diagnostic pathway is whether the patient is stable.",
+       "His knee and loose stools can wait until airway, breathing and circulation are handled."
+      ]
+     },
+     {
+      "h": "Five types of clinical presentation",
+      "t": [
+       "|Type|What it looks like|Example",
+       "|Undifferentiated|Not specific to one system|Fatigue, malaise",
+       "|Single typical|Specific to one system|Abdominal pain, knee swelling",
+       "|Multiple problems or multisystem|Symptoms across systems|Fever with cough",
+       "|Life threatening|ABCs at risk|Low oxygen, low blood pressure",
+       "|Preventative care or health promotion|Screening|Pap test, fecal blood test, lipids"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Patient centered method",
@@ -49,7 +125,31 @@
    "e": "Correct: D. Agreeing on problems, goals, roles and a mutual decision about the walking program, physiotherapy and return to work is finding common ground, component 3.\nA: Exploring disease and illness uses the history, exam, investigations and FIFE. Asking what he fears is that step, but the question asks about the agreed plan. Right for: asking about his feelings, ideas, function and expectations.\nB: Prevention and health promotion would add screening or risk reduction, which is not the focus here. Right for: offering screening or advice to lower future risk.\nC: Understanding the whole person looks at proximal and distal contexts, such as his job and family. Right for: exploring how his work, family and culture shape his illness.\nE: Being realistic is component 6 and concerns time and resources, not a shared decision. Right for: planning care around limited time and resources.\nRed herring: His fears about his father's disc and his lost hockey game tempt the illness experience and whole person components. The question asks about the plan both parties agreed on, which is common ground.\nTakeaway: The six components in order: illness and disease, whole person, common ground, prevention, relationship, realistic.",
    "l": [
     "W1 5.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "They agree on the problem, the goals, who does what and the plan.",
+      "That is finding common ground, component 3."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Patient centered clinical method",
+      "t": [
+       "- 1. Exploring both disease and illness experiences, including FIFE",
+       "- 2. Understanding the whole person, both modifiable and non-modifiable contexts",
+       "- 3. Finding common ground on problems, goals, roles and decisions",
+       "- 4. Incorporating prevention and health promotion",
+       "- 5. Enhancing the patient-physician relationship",
+       "- 6. Being realistic"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "FIFE",
@@ -66,7 +166,40 @@
    "l": [
     "W1 5.1",
     "W1 5.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Expectations ask what the patient hopes to get from the visit."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "FIFE questions",
+      "t": [
+       "|Part|Question",
+       "|Feelings|How does this make you feel?",
+       "|Ideas|What do you think is wrong?",
+       "|Function|How is this affecting your daily life?",
+       "|Expectations|What do you hope to get from the visit?"
+      ]
+     },
+     {
+      "h": "Patient centered clinical method",
+      "t": [
+       "- 1. Exploring both disease and illness experiences, including FIFE",
+       "- 2. Understanding the whole person, both modifiable and non-modifiable contexts",
+       "- 3. Finding common ground on problems, goals, roles and decisions",
+       "- 4. Incorporating prevention and health promotion",
+       "- 5. Enhancing the patient-physician relationship",
+       "- 6. Being realistic"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Choosing Wisely",
@@ -83,7 +216,32 @@
    "l": [
     "W1 7.3",
     "W1 7.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "No test would change management for a mild cold.",
+      "Ordering the x-ray because the preceptor did last week anticipates preceptor preference."
+     ]
+    },
+    "near": [
+     4,
+     3
+    ],
+    "more": [
+     {
+      "h": "Choosing Wisely, for learners",
+      "t": [
+       "- Consider the least invasive test first.",
+       "- Only order tests that will change management.",
+       "- Discuss with patients whether tests are needed.",
+       "- Ask if you think a test was ordered unnecessarily.",
+       "- Don't order tests just for the learning experience.",
+       "- Don't order tests in anticipation of preceptor preference."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Differential diagnosis",
@@ -100,7 +258,42 @@
    "l": [
     "W1 6.3",
     "W1 6.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A drug started by a clinician three weeks before the confusion is iatrogenic."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "VITAMIN C&D",
+      "t": [
+       "|Letter|Category",
+       "|V|Vascular",
+       "|I|Infection or inflammation",
+       "|T|Traumatic or toxic",
+       "|A|Autoimmune, acquired or allergic",
+       "|M|Metabolic or mental health",
+       "|I|Iatrogenic",
+       "|N|Neoplastic",
+       "|C|Congenital",
+       "|D|Degenerative"
+      ]
+     },
+     {
+      "h": "Why oxybutynin fits",
+      "t": [
+       "Oxybutynin is an anticholinergic, a high-risk drug class in older adults.",
+       "Dry mouth on exam backs up the anticholinergic picture.",
+       "The head bump was a month ago and her TSH was normal."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Diagnostic pathway",
@@ -117,7 +310,30 @@
    "l": [
     "W1 7.1",
     "W1 7.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Fine needle aspiration takes cells from a palpable or deep lesion with the least invasion."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Five kinds of biopsy",
+      "t": [
+       "|Biopsy|Takes|Use",
+       "|Fine needle aspiration|Cells|Palpable or deep lesion",
+       "|Needle core|Tissue|Deeper lesions",
+       "|Punch|Skin tissue|Shallow sample",
+       "|Incisional|Tissue|Diagnosis",
+       "|Excisional|Tissue|Diagnosis and treatment"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "4 Ps",
@@ -133,7 +349,30 @@
    "e": "Correct: C. A perpetuating factor maintains the problem once it is established. His isolation keeps him withdrawn and makes his mood worse.\nA: A family history of alcohol use disorder puts him at risk, which is predisposing. Right for: a predisposing factor.\nB: The breakup is the specific trigger to onset, which is precipitating. Right for: a precipitating factor.\nD: A supportive friend reduces severity, which is protective. Right for: a protective factor.\nE: A family history of depression puts him at risk, which is predisposing. Right for: a predisposing factor.\nRed herring: The breakup tempts as the most dramatic factor, but it started the problem. The isolation is what keeps it going.\nTakeaway: Predisposing puts at risk, precipitating triggers, perpetuating maintains, protective reduces severity.",
    "l": [
     "W1 8.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A perpetuating factor keeps a problem going once it has started.",
+      "His evenings alone keep him isolated and worsen his mood."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "The 4 Ps",
+      "t": [
+       "|Factor|Meaning|In Jordan",
+       "|Predisposing|Puts him at risk|Mother's depression, grandfather's alcohol use",
+       "|Precipitating|Triggered the onset|The October breakup",
+       "|Perpetuating|Keeps it going|Evenings alone",
+       "|Protective|Lessens it|Weekly call from his friend, his job"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "ADL and IADL",
@@ -166,7 +405,29 @@
    "e": "Correct: A. Instructions and warnings such as taking the drug with food and returning with fever are step 5, give patient information.\nB: Start treatment is writing the prescription, which you already did. Right for: step 4, writing the prescription.\nC: Treatment choice weighs contraindications, interactions and comedications, which you already did. Right for: step 3, choosing a drug around her sulfa allergy.\nD: Monitor treatment means deciding to continue, adjust or stop at follow-up. Right for: step 6, the follow-up visit.\nE: The therapeutic objective, a cure, was agreed earlier. Right for: step 2, setting the goal of treatment.\nRed herring: The return precautions tempt monitoring, and the review of her allergy and breastfeeding tempts treatment choice. Telling her what to do and what to watch for is giving information.\nTakeaway: 1 problem, 2 objective, 3 choice, 4 start, 5 information, 6 monitor.",
    "l": [
     "W1 9.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Instructions and warnings are step 5, give patient information.",
+      "The prescription is already written, so step 4 is done."
+     ]
+    },
+    "flow": {
+     "h": "WHO 6 steps of rational prescribing",
+     "s": [
+      "1. Patient's problem :: symptoms, diagnosis, patient factors",
+      "2. Therapeutic objective :: curative, symptomatic, preventative",
+      "3. Treatment choice :: contraindications, interactions, other drugs",
+      "4. Start treatment :: write the prescription",
+      "5. Give patient information :: instructions, warnings",
+      "6. Monitor treatment :: continue, adjust, stop"
+     ]
+    },
+    "near": [
+     1
+    ]
+   }
   },
   {
    "c": "Levels of prevention",
@@ -234,7 +495,28 @@
    "e": "Correct: C. Explaining why the problem exists, distinguishing the cause and highlighting ethical issues is evaluation, step 3.\nA: Designation, step 2, clarifies goals and describes the conflict. The team already did this. Right for: step 2, naming the conflict and goals.\nB: Clarification, step 4, evaluates the feasible options and their implications. Right for: step 4, weighing the options.\nD: Recognition, step 1, gathers data and relevant values. The team already did this. Right for: step 1, gathering facts and values.\nE: Determination, step 5, decides the best solution. Right for: step 5, choosing what to do.\nRed herring: The word clarifies in the designation step and the name of step 4 both tempt clarification. Explaining the cause and naming the issues is evaluation.\nTakeaway: Recognition, designation, evaluation, clarification, determination, implementation.",
    "l": [
     "W1 14.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Explaining why the problem exists and naming the ethical issues is evaluation, step 3."
+     ]
+    },
+    "flow": {
+     "h": "Practical ethical decision-making",
+     "s": [
+      "1. Recognition :: gather data and the relevant values",
+      "2. Designation :: clarify goals, describe the conflict",
+      "3. Evaluation :: why the problem exists, the ethical issues",
+      "4. Clarification :: weigh feasible options",
+      "5. Determination :: decide the best solution",
+      "6. Implementation :: act and evaluate"
+     ]
+    },
+    "near": [
+     0
+    ]
+   }
   },
   {
    "c": "Refugee health",
@@ -250,7 +532,39 @@
    "e": "Correct: D. The WHO list says refugees and migrants have a lower risk for all forms of cancer, except cervical cancer. She has never had a Pap test, so cervical screening matters.\nA: Refugees and migrants have more diabetes than the host population. Right for: no case, the risk is higher.\nB: Refugees and migrants are likely to be healthy in general. Right for: no case, they tend to arrive healthy.\nC: The exception for cervical cancer makes this wrong. Right for: no case, since cervical cancer risk is not lower.\nE: PTSD seems more prevalent among refugees and asylum seekers. Right for: no case, PTSD is more common.\nRed herring: Her husband's work injury points to the labour migrant item, and her son interpreting points to access barriers. Both are true points on the list but do not answer her cancer risk question.\nTakeaway: Labour migrants are the largest group of migrants globally and have more work-related injuries.",
    "l": [
     "W1 16.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Refugees have a lower risk of all cancers except cervical cancer.",
+      "She has never had a Pap test, so cervical screening matters."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "WHO: health of refugees and migrants",
+      "t": [
+       "- Usually healthy in general on arrival.",
+       "- Face access barriers such as legal status, language and discrimination.",
+       "- Lower risk of all cancers except cervical cancer.",
+       "- More diabetes than the host population.",
+       "- PTSD seems more common than in the host population.",
+       "- Labour migrants are the largest group and have more work injuries."
+      ]
+     },
+     {
+      "h": "Family members as interpreters",
+      "t": [
+       "Using a child to interpret can limit what a patient shares and burdens the child.",
+       "A professional interpreter is the usual choice."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "MCC",
@@ -265,7 +579,24 @@
    "e": "Correct: A. A sign is what the health care practitioner identifies on physical exam. You found the swelling and warmth.\nB: Feeling that the leg is wrong is also a symptom. Right for: a symptom, what the patient perceives.\nC: A tight feeling is what the patient perceives as not normal, a symptom. Right for: a symptom.\nD: A relative's worry is history, not a sign or symptom of the patient. Right for: collateral history.\nRed herring: The wife's family history of a clot draws attention but is neither a sign nor a symptom.\nTakeaway: Symptom: what the patient perceives as not normal for them.",
    "l": [
     "W1 3.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A sign is found by the clinician on exam.",
+      "You found the swelling and warmth."
+     ]
+    },
+    "more": [
+     {
+      "h": "Sign or symptom",
+      "t": [
+       "A sign is what the clinician finds on exam.",
+       "A symptom is what the patient notices as not normal for them."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Prevention",
@@ -296,7 +627,27 @@
    "e": "Correct: C. A risk condition is a chronic condition that contributes to risk of disease. Pre-diabetes is listed as a risk condition, with obesity and hypertension.\nA: Diet is a behaviour, which makes it a risk factor. Right for: a risk factor.\nB: Smoking is a behaviour, which makes it a risk factor. Right for: a risk factor.\nD: Physical activity is a behaviour, which makes it a risk factor. Right for: a risk factor.\nRed herring: Her BMI of 33 is also a risk condition but is not an option. The three behaviours are all risk factors.\nTakeaway: Risk factors: smoking, alcohol, diet, physical activity. Risk conditions: obesity, hypertension, pre-diabetes, high cholesterol, metabolic syndrome.",
    "l": [
     "W1 11.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Pre-diabetes is a chronic condition that adds risk, so it is a risk condition.",
+      "Smoking, diet and inactivity are risk factors."
+     ]
+    },
+    "more": [
+     {
+      "h": "The chronic disease continuum",
+      "t": [
+       "|Term|Meaning|Examples",
+       "|Risk factor|Behaviour or trait that raises risk|Smoking, alcohol, diet, activity",
+       "|Risk condition|Chronic condition that adds risk|Obesity, hypertension, pre-diabetes",
+       "|Multimorbidity|2 or more chronic conditions together|No one condition leads",
+       "|Co-morbidity|One index disease takes priority|COPD flare first"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Chronic disease continuum",
@@ -311,7 +662,29 @@
    "e": "Correct: C. Co-morbidity means an index disease holds priority over other co-occurring chronic diseases. The COPD is the index disease at this visit.\nA: Multimorbidity is the co-existence of 2 or more chronic conditions without one taking priority. Right for: several chronic conditions managed as equals.\nB: A risk condition contributes to risk of disease, such as hypertension. Right for: pre-diabetes, obesity or hypertension.\nD: An undifferentiated presentation is a symptom not specific to one body system. Right for: a patient with fatigue and no clear system.\nRed herring: Three chronic conditions tempt multimorbidity. The visit gives one disease priority, which is co-morbidity.\nTakeaway: Multimorbidity: 2 or more chronic conditions. Co-morbidity: an index disease takes priority.",
    "l": [
     "W1 11.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "One index disease takes priority over the others, which is co-morbidity."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "The chronic disease continuum",
+      "t": [
+       "|Term|Meaning|Examples",
+       "|Risk factor|Behaviour or trait that raises risk|Smoking, alcohol, diet, activity",
+       "|Risk condition|Chronic condition that adds risk|Obesity, hypertension, pre-diabetes",
+       "|Multimorbidity|2 or more chronic conditions together|No one condition leads",
+       "|Co-morbidity|One index disease takes priority|COPD flare first"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Epidemiological transition",
@@ -344,7 +717,33 @@
    "l": [
     "W1 14.7",
     "W1 14.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Virtue ethics asks what a good person would do and balances traits between vices.",
+      "The balance between cowardice and recklessness is that idea."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Ethical theories",
+      "t": [
+       "|Theory|Core idea",
+       "|Deontology|Duty and reason, never use people only as a means",
+       "|Utilitarianism|Maximize good, minimize bad",
+       "|Principlism|Autonomy, beneficence, non-maleficence, justice",
+       "|Casuistry|Reason from similar past cases",
+       "|Narrative ethics|Stories, identity and context",
+       "|Pragmatism|Look for a third option",
+       "|Virtue ethics|Character, balance between vices"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Ethics",
@@ -359,7 +758,28 @@
    "e": "Correct: B. Social intuitionism runs moral dilemma, then moral judgement, then rationalization. She judged first and rationalized after.\nA: Ethical deliberation runs dilemma, then rational deliberation, then judgement. That is what the colleague suggests. Right for: reasoning through a dilemma before judging.\nC: Casuistry infers from similar past cases. Right for: deciding by comparing to past cases.\nD: Principlism weighs autonomy, beneficence, non-maleficence and justice. Right for: balancing the four principles.\nRed herring: The colleague's advice describes ethical deliberation, which tempts the reader. The doctor judged before reasoning.\nTakeaway: Intuitionism: judgement before reasons. Deliberation: reasons before judgement.",
    "l": [
     "W1 14.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She judged first and built reasons afterward.",
+      "That order is social intuitionism."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Two ways to reach a moral judgement",
+      "t": [
+       "|Model|Order",
+       "|Social intuitionism|Dilemma, judgement, then rationalization",
+       "|Ethical deliberation|Dilemma, rational deliberation, then judgement"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cultural competence",
@@ -406,7 +826,29 @@
    "e": "Correct: B. Galen took clinical Hippocratic medicine and set it within a wider anatomy and physiology framework.\nA: Osler emphasized the doctor-patient relationship and bedside manner. That is the student's confusion. Right for: the physician who stressed bedside manner.\nC: Hippocrates rejected magical healing and introduced the practitioner as diagnostician and therapist. Right for: the physician who replaced magic with clinical observation.\nD: Germ theory focuses on identifying the organism, a lab test and a chemotherapeutic agent. Right for: the idea that a specific microbe causes a specific disease.\nRed herring: The bedside manner detail points to Osler. The anatomy and physiology framework is Galen.\nTakeaway: Humoral theory: blood, yellow bile, black bile, phlegm.",
    "l": [
     "W1 15.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Galen set Hippocratic clinical medicine within anatomy and physiology."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Figures in the history of medicine",
+      "t": [
+       "|Who|Known for",
+       "|Hippocrates|Rejected magical healing, doctor as diagnostician",
+       "|Galen|Set Hippocratic medicine in anatomy and physiology",
+       "|William Osler|Doctor-patient relationship, bedside manner",
+       "Humoral theory had four humours: blood, yellow bile, black bile and phlegm."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Diagnostic pathway",
@@ -422,7 +864,31 @@
    "l": [
     "W1 5.2",
     "W1 7.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Be aware means knowing the container, fixative, patient ID and test order.",
+      "She talked to the lab, so communicate was done."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "ABCDE approach to investigations",
+      "t": [
+       "|Step|Meaning",
+       "|Acquire|Prepare for the sample or test",
+       "|Be aware|Container, fixative, patient ID, test order",
+       "|Communicate|Talk to the lab, patient and family",
+       "|Diagnose|Interpret the result",
+       "|Expedite|Flag urgent or not with the lab or imaging"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Diagnostic pathway",
@@ -437,7 +903,26 @@
    "e": "Correct: A. The review of systems covers general, HEENT, CVS, RS, GI, GU, MSK, skin, neurologic system and psychiatric.\nB: The HPI describes the chief complaint in detail. Right for: the detailed story of the chest pain.\nC: The physical exam is a separate step after the history. Right for: what you find when you examine him.\nD: Past medical history lists previous illnesses. Right for: his earlier diagnoses.\nRed herring: The list of body systems tempts physical examination. These are symptoms asked about in the history, which is the review of systems.\nTakeaway: The diagnostic pathway: stable, Hx, PEx, Ix, DDx, Tx and follow-up.",
    "l": [
     "W1 5.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A head-to-toe symptom check is the review of systems."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Review of systems",
+      "t": [
+       "General, HEENT, CVS, RS, GI, GU, MSK, skin, neurologic and psychiatric.",
+       "It sits in the history, so it is about symptoms, not exam findings."
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {

@@ -19,7 +19,35 @@
    "a": 1,
    "e": "Correct: B. This presentation fits Rome IV criteria for infant colic: Age < 5 months. Prolonged unexplained crying. No growth faltering or illness. While distressing, it is a normal developmental phenomenon, likely related to immature neurologic regulation. GERD or allergy would typically include feeding issues, vomiting, or poor growth. Infantile spasms would involve abnormal movements and developmental regression—not prolonged crying.\nA: GERD would bring feeding problems, vomiting or poor growth. Right for: an infant who spits up, arches and gains poorly.\nC: Milk protein allergy would bring feeding problems or poor growth. Right for: an infant with blood in the stool, rash or poor weight gain.\nD: Infantile spasms bring abnormal movements and developmental regression. Right for: clusters of jerks with loss of skills.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Long crying bouts in the evening at 7 weeks, in a baby who feeds well, gains weight and isn't sick, fit colic.",
+      "Colic peaks at about 6 weeks."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Colic",
+      "t": [
+       "More frequent or intense crying in a young infant with no illness.",
+       "Crying over 3 hours a day, over 3 days a week, for over 3 weeks.",
+       "Worst in the evening and peaks at 6 weeks.",
+       "Treat by checking for causes of discomfort, reassuring and supporting parents with respite."
+      ]
+     },
+     {
+      "h": "Hidden causes of discomfort in young children",
+      "t": [
+       "Otitis media, dental caries, constipation, GERD, UTI, occult fracture, hair tourniquet, eczema, mouth ulcers, undiagnosed seizures and asthma medicines."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Infant colic",
@@ -33,7 +61,35 @@
    "a": 2,
    "e": "Correct: C. There is no evidence that probiotics or OTC treatments are effective, and colic is benign. Management focuses on: Parental coping strategies. Preventing caregiver burnout. Validating distress. Unnecessary medications should be avoided due to lack of benefit and potential harm.\nA: There is no evidence that probiotics help colic. Right for: no case.\nB: Acid suppression has no benefit in colic and can cause harm. Right for: no case.\nD: A formula switch is not needed for benign colic. Right for: a confirmed cow's milk protein allergy.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Colic is benign, and probiotics and over-the-counter remedies have no proven benefit.",
+      "Management is reassurance, teaching, and support so the parents can cope and avoid burnout."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Colic",
+      "t": [
+       "More frequent or intense crying in a young infant with no illness.",
+       "Crying over 3 hours a day, over 3 days a week, for over 3 weeks.",
+       "Worst in the evening and peaks at 6 weeks.",
+       "Treat by checking for causes of discomfort, reassuring and supporting parents with respite."
+      ]
+     },
+     {
+      "h": "Hidden causes of discomfort in young children",
+      "t": [
+       "Otitis media, dental caries, constipation, GERD, UTI, occult fracture, hair tourniquet, eczema, mouth ulcers, undiagnosed seizures and asthma medicines."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Childhood behaviours",
@@ -47,7 +103,45 @@
    "a": 1,
    "e": "Correct: B. Headbanging in toddlers is typically attention-seeking, avoidance, or self-soothing behavior. The “connect then redirect” strategy: Validate emotion (connection). Shift to safer behavior (redirection). Remember to look for red flags on assessment and those would include developmental delay, or regression—otherwise, reassurance is appropriate.\nA: Imaging is not needed without red flags. Right for: head banging with regression or neurological signs.\nC: Medication is not indicated. Right for: no case.\nD: Urgent neurology is not needed with normal development. Right for: head banging with delay or regression.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Headbanging under 2 is usually attention seeking, avoiding a request or self-soothing.",
+      "Connect with him first, then redirect him to a safer behaviour.",
+      "Developmental red flags or injury would change the plan."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Common childhood behaviours",
+      "t": [
+       "|Behaviour|Who|Management",
+       "|Colic|5 to 20% of young infants|Look for causes of discomfort, reassure, give parents respite",
+       "|Night waking|25% of children|Sleep hygiene, limits, no bottle after 12 months",
+       "|Headbanging|Under 2 years|Time-in, redirection, distraction",
+       "|Infant masturbation|Most children|Evaluation, caregiver education, time-in, redirection",
+       "|Tantrums|18 to 36 months|Parent behaviour strategies",
+       "|School avoidance|5% of children|Return to school, manage anxiety, address what rewards staying home"
+      ]
+     },
+     {
+      "h": "Red flags in development",
+      "t": [
+       "- No social smile by 2 months.",
+       "- Hands still fisted at 4 months.",
+       "- Not sitting by 9 months.",
+       "- Not pointing by 15 months.",
+       "- Not walking or no single words by 18 months.",
+       "- No 2-word phrases by 2 years.",
+       "- Loss of skills at any age."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Childhood behaviours",
@@ -61,7 +155,41 @@
    "a": 2,
    "e": "Correct: C. This describes infant masturbation, often mistaken for seizures. Key distinguishing features: Consciousness preserved. Stops with distraction. No postictal state. Education prevents unnecessary investigations and anxiety.\nA: An EEG is not needed when awareness is kept and episodes stop with distraction. Right for: episodes with loss of awareness or a postictal state.\nB: These are not seizures. Right for: a confirmed seizure disorder.\nD: A referral adds anxiety and cost when the picture is benign. Right for: unusual movements that do not stop with distraction.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Rocking, thigh squeezing and flushing that stop with distraction describe infant masturbation.",
+      "It is often mistaken for seizures. Reassurance and teaching spare her needless tests."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Seizure or not",
+      "t": [
+       "- Awareness kept during the episode.",
+       "- Stops when the child is distracted.",
+       "- No drowsy period after.",
+       "These point away from seizure and spare the child needless tests."
+      ]
+     },
+     {
+      "h": "Common childhood behaviours",
+      "t": [
+       "|Behaviour|Who|Management",
+       "|Colic|5 to 20% of young infants|Look for causes of discomfort, reassure, give parents respite",
+       "|Night waking|25% of children|Sleep hygiene, limits, no bottle after 12 months",
+       "|Headbanging|Under 2 years|Time-in, redirection, distraction",
+       "|Infant masturbation|Most children|Evaluation, caregiver education, time-in, redirection",
+       "|Tantrums|18 to 36 months|Parent behaviour strategies",
+       "|School avoidance|5% of children|Return to school, manage anxiety, address what rewards staying home"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Childhood behaviours",
@@ -75,7 +203,29 @@
    "a": 1,
    "e": "Correct: B. Tantrums between 18 months–3 years that are brief (<5 minutes) are normal. Red flags for atypical tantrums:15 minutes. Multiple daily episodes. Associated aggression or injury\nA: ODD is not diagnosed in a 2-year-old with brief tantrums. Right for: an older child with persistent defiance and anger.\nC: Normal development and brief tantrums do not suggest autism. Right for: a toddler with poor eye contact and limited language.\nD: Conduct disorder involves violating rights of others in an older child. Right for: an older child or teen with aggression and rule-breaking.\nShort tantrums reflect poor emotional regulation, which improves with development.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Tantrums under 5 minutes at 18 months to 3 years, with quick recovery and normal development, are typical.",
+      "Tantrums over 15 minutes, many each day, or with aggression or injury would be red flags."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Temper tantrums",
+      "t": [
+       "Most common at 18 to 36 months, as children assert independence and test limits.",
+       "They are brief, under 5 minutes, improve with age and may include breath-holding.",
+       "Manage with careful evaluation and parent behaviour strategies.",
+       "Consider sensory problems, communication disorders, seizures, abuse or neglect, family violence, unrealistic expectations, neurological conditions and emerging mental health disorders."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "School refusal",
@@ -89,7 +239,28 @@
    "a": 1,
    "e": "Correct: B. School avoidance is commonly linked to separation anxiety and shy temperament. Physical symptoms (e.g., abdominal pain) are often somatic expressions of anxiety.\nA: Nothing points to a learning disability. Right for: a child who struggles with one subject and avoids school work.\nC: Conduct disorder brings aggression and rule-breaking. Right for: an older child who skips school to break rules.\nD: Substance use does not fit an 8-year-old. Right for: an adolescent with falling grades and new friends.\nGradual reinforcement of attendance is key.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "School refusal with morning stomachaches that vanish on weekends, plus shyness and trouble separating, points to separation anxiety.",
+      "Physical symptoms are often how anxiety shows in children."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "School avoidance",
+      "t": [
+       "Affects about 5% of children, often with a shy temperament or separation anxiety.",
+       "Consider past trauma or bullying, and assess for a learning or language disorder.",
+       "Manage with a return to school, anxiety management, coaching and support, and removing what rewards staying home."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Well baby assessment",
@@ -103,7 +274,36 @@
    "a": 1,
    "e": "Correct: B. The Rourke Baby Record is a standardized tool for well-child visits. It includes: Growth tracking. Developmental milestones. Immunizations. Anticipatory guidance. It is widely used in Canada for structured pediatric care.\nA: DSM-5 is for diagnosing mental disorders. Right for: diagnosing ADHD or autism.\nC: PHQ-9 screens for depression in teens and adults. Right for: a teen with low mood.\nD: MMSE screens cognition in adults. Right for: an older adult with memory loss.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The Rourke Baby Record guides well-child visits in Canada.",
+      "It tracks growth, milestones, immunizations and anticipatory guidance."
+     ]
+    },
+    "more": [
+     {
+      "h": "Developmental surveillance",
+      "t": [
+       "- Surveillance: Rourke Baby Record.",
+       "- Screening: Nipissing or LookSee, where one no is a positive screen, and ASQ.",
+       "Early intervention aims to improve the developmental path, prevent secondary problems and help the child take part."
+      ]
+     },
+     {
+      "h": "Which screening tool",
+      "t": [
+       "|Tool|Screens for|Who",
+       "|M-CHAT|Autism|Toddlers, 18 to 24 months",
+       "|SNAP-IV|ADHD symptoms|School-age children",
+       "|PHQ-9|Depression|Teens and adults",
+       "|MMSE|Cognitive impairment|Adults",
+       "|Rourke Baby Record|Growth, milestones, shots, advice|Well baby visits"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Adolescent assessment",
@@ -117,7 +317,39 @@
    "a": 1,
    "e": "Correct: B. Adolescent visits include physical, mental, social, and behavioral assessment. Adolescence is a high-risk period for Risk-taking behaviors. Screening can be life-saving.\nA: A physical exam alone misses mental health and risk. Right for: no case.\nC: Growth alone misses mental health and risk. Right for: no case.\nD: Vision testing alone misses the main risks. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Adolescence is a high-risk time for risk-taking.",
+      "A well adolescent visit covers mental health and risk behaviours, not just growth and a physical exam."
+     ]
+    },
+    "more": [
+     {
+      "h": "Goals of a well adolescent visit",
+      "t": [
+       "- Growth.",
+       "- The patient's own concerns.",
+       "- Sexual health with the 7Ps: partners, practices, protection from STIs, past STIs, pregnancy, permission, personal identity.",
+       "- Physical, social, mental and emotional health, including risk-taking.",
+       "- A therapeutic relationship, with confidentiality and its limits."
+      ]
+     },
+     {
+      "h": "HEADSS interview",
+      "t": [
+       "|Letter|Domain",
+       "|H|Home and environment",
+       "|E|Education and employment",
+       "|A|Activities",
+       "|D|Drugs",
+       "|S|Sexuality",
+       "|S|Suicide and depression"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Adolescent confidentiality",
@@ -131,7 +363,27 @@
    "a": 1,
    "e": "Correct: B. Adolescent care involves building trust and explaining confidentiality limits. Confidentiality improves: Disclosure of risk behaviors, and healthcare engagement. Limits include risk of harm to self/others.\nA: Refusing harms trust and disclosure. Right for: no case.\nC: Wanting privacy is not a protection concern. Right for: a disclosure of abuse or risk of harm.\nD: There is nothing to refuse, since her request is appropriate. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Seeing a teen alone, with confidentiality and its limits explained, builds trust and helps them disclose risks.",
+      "The limits include risk of harm to self or others."
+     ]
+    },
+    "more": [
+     {
+      "h": "The developmental approach with teens",
+      "t": [
+       "- Explain confidentiality and their capacity to make treatment decisions.",
+       "- Interview without parents, and encourage working with parents when it is safe.",
+       "- Ask open-ended questions and avoid jargon.",
+       "- Check what the youth understands about their health.",
+       "- Keep self-image, adherence and the move to adult care in mind."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "ADHD",
@@ -145,7 +397,40 @@
    "a": 1,
    "e": "Correct: B. ADHD is defined as a neurodevelopmental disorder with persistent inattention and/or hyperactivity-impulsivity causing functional impairment. Not just “high energy”, diagnosis requires functional impairment. Must affect school, social, or home functioning. Multifactorial etiology (genetics + environment)\nA: ADHD is not caused by poor parenting. Right for: no case.\nC: ADHD needs functional impairment, so it is not normal temperament. Right for: an energetic child with no impairment.\nD: ADHD includes hyperactivity and impulsivity, not attention alone. Right for: no case.\nRationale:\nADHD treatment should be multimodal, including: Psychoeducation, Behavioral therapy, and Medications (with stimulants being first line). ~90% respond to stimulant medications. Behavioral interventions improve long-term outcomes. School accommodations are essential as well.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "ADHD is a neurodevelopmental disorder of persistent inattention and/or hyperactivity-impulsivity that harms functioning.",
+      "It is not caused by poor parenting, and it affects more than attention alone."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "ADHD causes and treatment",
+      "t": [
+       "ADHD is a neurodevelopmental disorder. It is highly heritable and comes from gene and environment interaction.",
+       "- Psychoeducation.",
+       "- Parent training and behaviour management.",
+       "- School accommodations.",
+       "- Stimulants and non-stimulants."
+      ]
+     },
+     {
+      "h": "ADHD criteria",
+      "t": [
+       "- A: 6 or more inattentive and/or 6 or more hyperactive-impulsive symptoms for at least 6 months, beyond what fits the child's age.",
+       "- B: several symptoms before age 12.",
+       "- C: several symptoms in two or more settings, such as home, school and with relatives.",
+       "- D: clear harm to social, school or work function.",
+       "- E: not better explained by another mental disorder, such as a mood or anxiety disorder."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Developmental delay",
@@ -159,7 +444,34 @@
    "a": 1,
    "e": "Correct: B. Global developmental delay (GDD) refers to delays in more than one developmental domain. The newer term is Early Developmental Impairment (EDI). Important to identify early because some children catch up with intervention. Requires evaluation across domains (motor, language, social)\nA: She has delays in more than one domain. Right for: a child with delay in speech only.\nC: Autism may be on the differential, but the term for delay in several domains is GDD. Right for: a child with social and communication deficits and restricted interests.\nD: ADHD is not diagnosed at 20 months. Right for: a school-age child with inattention and hyperactivity.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Delays in two or more areas at age 5 or younger are global developmental delay.",
+      "Maya is behind in speech, motor and social skills. The newer term is early developmental impairment."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Global developmental delay",
+      "t": [
+       "Failure to meet milestones in 2 or more areas at 5 years or younger.",
+       "Prematurity with very low birth weight is a known biological risk."
+      ]
+     },
+     {
+      "h": "Early intervention",
+      "t": [
+       "Works best when started as early as possible, while the brain is most plastic.",
+       "Includes therapists, family training and counselling, and help navigating services."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Developmental regression",
@@ -173,7 +485,32 @@
    "a": 1,
    "e": "Correct: B. Correct answer: B. Developmental Regression. Loss of previously acquired skills is a major developmental red flag. Regression is strongly associated with: Autism, Neurologic disorders. Requires urgent assessment.\nA: Shyness does not cause loss of words. Right for: a quiet child who keeps her skills.\nC: Losing skills is never normal. Right for: no case.\nD: Speech delay means skills came late, not that they were lost. Right for: a child who has never gained words on time.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Loss of skills she already had is regression, a major red flag at any age.",
+      "It is linked to autism and neurological disorders and needs urgent assessment."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Red flags in development",
+      "t": [
+       "- No social smile by 2 months.",
+       "- Hands still fisted at 4 months.",
+       "- Not sitting by 9 months.",
+       "- Not pointing by 15 months.",
+       "- Not walking or no single words by 18 months.",
+       "- No 2-word phrases by 2 years.",
+       "- Loss of skills at any age."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Autism",
@@ -187,7 +524,27 @@
    "a": 2,
    "e": "Correct: C. Early intervention should begin before diagnosis is confirmed. These include speech therapy, Occupational therapy, physiotherapy and behavioural analysis. Early therapy improves long-term outcomes substantially.\nA: Intervention should start before diagnosis is confirmed. Right for: no case.\nB: Medication is not first-line for autism. Right for: no case.\nD: Reassurance delays help. Right for: a child with no red flags.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Early intervention should start before a diagnosis is confirmed.",
+      "Speech therapy, occupational therapy, physiotherapy and behaviour therapy work best when started early."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Early intervention",
+      "t": [
+       "Works best when started as early as possible, while the brain is most plastic.",
+       "Includes therapists, family training and counselling, and help navigating services."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Immunity",
@@ -201,7 +558,39 @@
    "a": 2,
    "e": "Correct: C. Vaccines stimulate the body to actively produce antibodies, leading to immunologic memory. Active immunity: Takes time to develop, Produces memory B and T cells. Can last years to lifelong. Passive immunity (e.g., immunoglobulin) provides immediate but short-lived protection.\nA: Passive immunity comes from given antibodies. Right for: immunoglobulin or maternal antibodies.\nB: Innate immunity is present from birth and non-specific. Right for: the first, non-specific defence.\nD: Active immunity from vaccines makes memory and can last for life. Right for: passive immunity, which is short-lived.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "A vaccine makes the body produce its own antibody and memory cells. That is active immunity.",
+      "Passive immunity, such as immunoglobulin, works at once but doesn't last."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Active versus passive immunity",
+      "t": [
+       "|Type|Source|Example",
+       "|Active|The body makes its own antibody after meeting an antigen|Vaccines",
+       "|Passive|Ready-made immunoglobulin from a person or animal|IG, antibody across the placenta",
+       "Immunologic memory gives a fast, strong response on a later exposure."
+      ]
+     },
+     {
+      "h": "Vaccine types",
+      "t": [
+       "|Type|Examples|Key point",
+       "|Live attenuated|Measles, varicella, rotavirus, yellow fever, BCG, oral polio, oral typhoid|Strong, lasting response, but can cause vaccine-strain disease",
+       "|Inactivated whole cell|IPV, hepatitis A, pertussis, cholera|Can't cause disease, weaker, needs a primary series",
+       "|Toxoid|Tetanus, diphtheria|Mostly antibody response",
+       "|Subunit, polysaccharide, conjugate|Hepatitis B, HPV, Shingrix, Hib, pneumococcal, MCV-4, meningococcal C|Antibody wanes, boosters needed"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Immunization",
@@ -215,7 +604,36 @@
    "a": 2,
    "e": "Correct: C. Polio control is a classic example of global vaccine success, with disease nearly eradicated in most countries. Mass immunization programs interrupted transmission chains, demonstrating that vaccination is the most powerful public health intervention for infectious diseases.\nA: Sanitation helps, but vaccination drove polio near eradication. Right for: no case.\nB: Genetic resistance did not change. Right for: no case.\nD: Antibiotics do not treat viruses. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Mass vaccination broke the chains of polio spread, nearly ending it in most countries."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "What vaccines do",
+      "t": [
+       "- Individual level: protect the immunized person from the disease.",
+       "- Population level: cut how often the disease occurs and shield susceptible people from exposure."
+      ]
+     },
+     {
+      "h": "Herd immunity",
+      "t": [
+       "Herd immunity is a population's immunity to a specific disease.",
+       "It depends on the share of people who are immune and the chance a susceptible person meets an infected one.",
+       "The share needed depends on how easily the germ spreads.",
+       "Diseases with a high R0, like measles, need higher coverage.",
+       "It protects people who can't be immunized, such as young infants and immunocompromised people."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Waning immunity",
@@ -229,7 +647,30 @@
    "a": 1,
    "e": "Correct: B. Pertussis can occur due to waning immunity, especially without boosters. This highlights the importance of adolescence booster doses (Tdap).\nA: He responded to the vaccine, but protection fell over time. Right for: a vaccinated child with no immune response.\nC: No new strain is needed to explain this. Right for: no case.\nD: Pertussis was diagnosed. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Protection from childhood pertussis vaccine wanes without a booster.",
+      "That is why teens get a Tdap booster."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Vaccine types",
+      "t": [
+       "|Type|Examples|Key point",
+       "|Live attenuated|Measles, varicella, rotavirus, yellow fever, BCG, oral polio, oral typhoid|Strong, lasting response, but can cause vaccine-strain disease",
+       "|Inactivated whole cell|IPV, hepatitis A, pertussis, cholera|Can't cause disease, weaker, needs a primary series",
+       "|Toxoid|Tetanus, diphtheria|Mostly antibody response",
+       "|Subunit, polysaccharide, conjugate|Hepatitis B, HPV, Shingrix, Hib, pneumococcal, MCV-4, meningococcal C|Antibody wanes, boosters needed"
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {}

@@ -19,7 +19,29 @@
    "a": 1,
    "e": "Correct: B. The 4AT is a rapid screening tool used to detect delirium and cognitive impairment, particularly in older adults. It has four components: Alertness, AMT4 – Abbreviated Mental Test with 4 questions (age, date of birth, current year, and place), Attention – typically tested by asking the patient to recite months of the year backward and Acute change or fluctuating course – based on collateral history\nA: Naming animals is a verbal fluency task. Right for: the MoCA fluency item.\nC: Copying pentagons is an MMSE task. Right for: the MMSE.\nD: Drawing a clock is in the MoCA and Mini-Cog. Right for: the Mini-Cog or MoCA.\nObjective: Apply the 4-AT to screen for delirium",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The 4-AT tests attention by listing the months backwards.",
+      "Naming animals and clock drawing are MoCA items."
+     ]
+    },
+    "flow": {
+     "h": "Scoring the 4-AT",
+     "s": [
+      "Alertness :: normal 0, clearly abnormal 4",
+      "AMT4 (age, DoB, place, year) :: 0 mistakes 0, 1 mistake 1, 2+ mistakes 2",
+      "Months backwards :: 7+ correct 0, fewer 1, untestable 2",
+      "Acute change or fluctuation over 2 weeks, still present :: no 0, yes 4",
+      "Total 4+ :: possible delirium",
+     "Total 1 to 3 :: possible cognitive impairment"
+     ]
+    },
+    "near": [
+     3
+    ]
+   }
   },
   {
    "c": "Delirium",
@@ -33,7 +55,23 @@
    "a": 2,
    "e": "Correct: C. Alcohol misuse increases a patient's risk of delirium. Other common medical conditions such as rheumatoid arthritis and COPD do not increase the risk.\nA: Older age, not younger, raises the risk. Right for: no case.\nB: Rheumatoid arthritis does not raise delirium risk. Right for: no case.\nD: COPD does not raise delirium risk. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Alcohol abuse is a delirium risk factor in the notes.",
+      "Older age, not younger, raises the risk."
+     ]
+    },
+    "more": [
+     {
+      "h": "Delirium risk factors",
+      "t": [
+       "Dementia or cognitive impairment, past delirium, functional, vision or hearing impairment, severe or multiple illness, depression, past TIA or stroke, alcohol abuse, older age."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Delirium",
@@ -48,7 +86,28 @@
    "a": 2,
    "e": "Correct: C. Both deliruim and dementia can impact function and present with agitation, apathy or delusions, these are not helpful in differentiating them. However dementia doesn't appear over hours to days.\nA: Both can impair IADLs. Right for: no case.\nB: Both can cause agitation. Right for: no case.\nD: Both can cause apathy. Right for: no case.\nE: Both can cause delusions. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Delirium comes on over hours to days. Dementia takes months to years.",
+      "Function loss, agitation, apathy and delusions occur in both."
+     ]
+    },
+    "more": [
+     {
+      "h": "The 3 Ds side by side",
+      "t": [
+       "|Feature|Depression|Dementia|Delirium",
+       "|Onset|Weeks to months|Months to years|Acute",
+       "|Course|Slow|Slow, good and bad days|Fluctuating",
+       "|Consciousness|Normal|Normal until late|Fluctuating",
+       "|Attention|Normal or altered|Normal until late|Decreased",
+       "|Reversible|Yes|No|Yes"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Delirium",
@@ -62,7 +121,25 @@
    "a": 2,
    "e": "Correct: C. Patients with delirium have increased risks of: Death, Institutionalization, Future dementia, Persistent cognitive impairment\nA: Delirium raises mortality. Right for: no case.\nB: Delirium raises the risk of future dementia. Right for: no case.\nD: Delirium can leave lasting cognitive impairment. Right for: no case.\nObjective: Identify adverse outcomes associated with delirium",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Delirium raises the risk of institutionalization, death and later dementia."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Why delirium matters",
+      "t": [
+       "Delirium raises length of stay, falls, functional decline, institutionalization, death and later dementia."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Delirium",
@@ -81,7 +158,23 @@
    "e": "Correct: B and D. Older patients with sensory impairments (both visual and hearing) are at higher risk of developing delirium. Alcoholism also increases a patient's risk of delirium. Other common medical conditions such as rheumatoid arthritis and COPD do not increase the risk.\nA: Older age, not younger, raises the risk. Right for: no case.\nC: Rheumatoid arthritis does not raise delirium risk. Right for: no case.\nE: COPD does not raise delirium risk. Right for: no case.",
    "explainedBy": "elentra",
    "l": [],
-   "multi": true
+   "multi": true,
+   "xp": {
+    "how": {
+     "t": [
+      "Vision impairment and alcohol abuse both raise delirium risk.",
+      "Rheumatoid arthritis and COPD are not on the list."
+     ]
+    },
+    "more": [
+     {
+      "h": "Delirium risk factors",
+      "t": [
+       "Dementia or cognitive impairment, past delirium, functional, vision or hearing impairment, severe or multiple illness, depression, past TIA or stroke, alcohol abuse, older age."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Delirium",
@@ -96,7 +189,44 @@
    "a": 2,
    "e": "Correct: C. This patient is suspected of having delirium. 4-AT screens for delirium\nA: The GDS screens for depression. Right for: low mood in an older adult.\nB: The MoCA screens for cognitive impairment, not an acute change. Right for: slow memory decline.\nD: The MMSE screens cognition, not delirium. Right for: dementia screening.\nE: The PHQ-9 screens for depression. Right for: low mood.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "A change over 3 days in someone with mild dementia suggests delirium.",
+      "The 4-AT screens for delirium. The MoCA should not be used while delirium is possible."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "The 3 Ds side by side",
+      "t": [
+       "|Feature|Depression|Dementia|Delirium",
+       "|Onset|Weeks to months|Months to years|Acute",
+       "|Course|Slow|Slow, good and bad days|Fluctuating",
+       "|Consciousness|Normal|Normal until late|Fluctuating",
+       "|Attention|Normal or altered|Normal until late|Decreased",
+       "|Reversible|Yes|No|Yes"
+      ]
+     },
+     {
+      "h": "Delirium triggers: DIMESPPP",
+      "t": [
+       "- Drugs: benzodiazepines, anticholinergics, antihistamines, narcotics, antipsychotics, alcohol",
+       "- Infection",
+       "- Metabolic: sodium, calcium, high glucose",
+       "- Environmental",
+       "- Structural: CNS events",
+       "- Pee: UTI, retention",
+       "- Poo: constipation, impaction",
+       "- Pain: uncontrolled, or its medication"
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {}

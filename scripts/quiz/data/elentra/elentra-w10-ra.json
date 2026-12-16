@@ -19,7 +19,31 @@
    "a": 0,
    "e": "Correct: A. Corticosteroids such as prednisone or dexamethasone are often utilized as first line management in ITP. The rest of answer options are often utilized in second line or beyond\nB: Splenectomy is a later option, not first line (Elentra's rationale). Right for: ITP that relapses or fails steroids and IVIg.\nC: Rituximab is second line or beyond. Right for: ITP that does not respond to steroids. It is also used in TTP.\nD: Rh immune globulin is not a listed ITP treatment in the notes. Right for: no case in the notes.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "ITP is antibody-driven, so first-line treatment turns down the immune system. Steroids such as prednisone or dexamethasone come first.",
+      "Splenectomy, rituximab and other options are second line."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Platelet-consuming disorders",
+      "t": [
+       "|Disorder|Mechanism|Clue|Treatment",
+       "|ITP|Antibodies destroy platelets|Platelets alone low, often after a virus|Steroids, IVIg, rituximab, TPO mimetics, splenectomy",
+       "|TTP|Low ADAMTS-13, huge vWF multimers|Very sick, neuro signs, schistocytes|Plasma exchange, steroids, rituximab",
+       "|HUS|Shiga toxin damages glomeruli|Child, bloody diarrhea, kidney injury|Supportive, avoid antibiotics, dialysis",
+       "|DIC|Clotting runs wild and uses up factors|Bleeding and clots, high D-dimer, low fibrinogen|Treat the cause, replace products",
+       "|HIT|Antibodies to heparin-PF4 activate platelets|Clots on day 5 to 10 of heparin|Stop heparin, non-heparin anticoagulant"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Anticoagulants",
@@ -33,7 +57,32 @@
    "a": 3,
    "e": "Correct: D. The new oral anticoagulants also known as direct oral anticoagulants has a wide therapeutic window and does not require monitoring to determine efficacy unlike warfarin with a narrow therapeutic window requiring monitoring with the INR\nA: DOACs are not cheaper than warfarin. Right for: no DOAC advantage. Warfarin is the low-cost option. (Outside the notes.)\nB: DOACs are oral only. Right for: unfractionated heparin, given IV or SC.\nC: DOACs are mostly renally cleared, so their half-life lengthens in renal failure. Right for: warfarin, which is preferred in renal failure.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "DOACs have predictable effects, a wide therapeutic window and fixed doses, so they need no routine monitoring.",
+      "Warfarin needs regular INR checks."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Anticoagulants at a glance",
+      "t": [
+       "|Drug|Acts on|Route|Monitor|Reversal",
+       "|UFH|IIa and Xa via antithrombin|IV or SC|aPTT or anti-Xa|Protamine, 1 mg per 100 U in the last 2 to 2.5 h",
+       "|LMWH (dalteparin, enoxaparin)|Mostly Xa via antithrombin|SC|Anti-Xa if needed|Protamine partly",
+       "|Fondaparinux|Xa only via antithrombin|SC|Anti-Xa if needed|None in the notes",
+       "|Warfarin|Blocks VKORC1: II, VII, IX, X, C, S|Oral|INR 2 to 3|Vitamin K plus PCC",
+       "|Rivaroxaban, apixaban, edoxaban|Xa directly|Oral|None|Andexanet alfa",
+       "|Dabigatran|Thrombin directly|Oral|None|Idarucizumab"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Primary hemostasis",
@@ -47,7 +96,34 @@
    "a": 1,
    "e": "Correct: B. The formation of the platelet hemostatic plug is deemed primary hemostasis\nA: Venous thrombosis is a clot in a deep vein, not a step of hemostasis. Right for: DVT, from Virchow's triad of stasis, injury and hypercoagulability.\nC: Activating the coagulation factors is secondary hemostasis. Right for: secondary hemostasis, which makes thrombin and fibrin.\nD: Protein C and S are natural anticoagulants. A fall in them raises clot risk. Right for: thrombophilia (protein C or S deficiency) or warfarin's early effect.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Primary hemostasis is the platelet plug: vasoconstriction, adhesion, activation and aggregation."
+     ]
+    },
+    "flow": {
+     "h": "Primary hemostasis",
+     "s": [
+      "Vessel injury exposes collagen :: reflex vasoconstriction",
+      "Adhesion :: vWF links collagen to platelet GPIb/IX",
+      "Activation :: shape change, granules released, thromboxane A2 made",
+      "Aggregation :: fibrinogen bridges GPIIb/IIIa on neighbouring platelets",
+      "Platelet plug :: surface for clotting factors"
+     ]
+    },
+    "more": [
+     {
+      "h": "Where the bleeding points",
+      "t": [
+       "|Bleeding|Likely defect",
+       "|Mucosal: nose, gums, heavy periods, easy bruising, petechiae|Primary hemostasis: platelets or vWF",
+       "|Deep: joints, muscles, hematomas|Secondary hemostasis: clotting factors"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Lupus anticoagulant",
@@ -61,7 +137,43 @@
    "a": 1,
    "e": "Correct: B. Lupus anticoagulant often leads to clotting (VTE/ATE) instead of bleeding as oppose to the rest of the answers whereby bleeding is the predominant presentation\nA: Von Willebrand disease causes mucosal bleeding, not clots. Right for: a bleeding history (nosebleeds, heavy periods) with a possibly long aPTT.\nC: Factor VIII deficiency causes bleeding. Right for: hemophilia A, with joint and muscle bleeds and a long aPTT.\nD: An acquired factor IX inhibitor causes bleeding. Right for: an isolated long aPTT that does not correct on a 50:50 mix in a bleeding patient.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "A lupus anticoagulant is an antiphospholipid antibody. In the test tube it binds the phospholipid in the aPTT reagent and slows clotting.",
+      "In the body it does the opposite and raises the risk of clots."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Thrombophilias",
+      "t": [
+       "|Cause|Inheritance|Risk",
+       "|Factor V Leiden|Autosomal dominant|3 to 5 times, 80 times if homozygous",
+       "|Prothrombin gene mutation|Autosomal dominant|3 to 5 times, 80 times if homozygous",
+       "|Protein C or S deficiency|Autosomal dominant|30 to 40 times",
+       "|Antithrombin deficiency|Autosomal dominant|40 to 50 times",
+       "|Antiphospholipid antibody|Acquired|80 times",
+       "Screen for idiopathic clots, age under 55, recurrent clots, family history or unusual sites (brain, mesentery, arm)."
+      ]
+     },
+     {
+      "h": "Reading the PT and aPTT",
+      "t": [
+       "|Pattern|Pathway|Usual causes",
+       "|aPTT long alone|Intrinsic: VIII, IX, XI, contact factors|Hemophilia A or B, vWD, FXI deficiency, heparin, lupus anticoagulant, FVIII inhibitor",
+       "|PT/INR long alone|Extrinsic: VII|Warfarin, vitamin K deficiency, liver disease",
+       "|Both long|Common: X, V, II, fibrinogen|Severe vitamin K lack, liver disease, DIC, DOACs",
+       "|Both normal|None|Platelet disorder, vWD with normal FVIII, FXIII deficiency, vessel disorder",
+       "A 50:50 mix that corrects means a deficiency. No correction means an inhibitor."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "DIC",
@@ -75,7 +187,32 @@
    "a": 2,
    "e": "Correct: C. TTP and HUS may lead to fragmentation but does not lead to derangement of PTT or INR. Also, bleeding is uncommon in this situation. Vit K deficiency can lead to prolongation of the PTT and INR in severe deficiency but may not lead to bleeding and does not lead to fragmentation on blood smear. Therefore, DIC is the most appropriate answer which fits the clinical presentation\nA: TTP gives schistocytes but rarely bleeding, and the INR and PTT stay normal (Elentra's rationale). Right for: severe thrombocytopenia, schistocytes, confusion and low ADAMTS-13.\nB: HUS also spares the INR and PTT. Right for: a child with bloody diarrhea (E. coli O157:H7), schistocytes and acute kidney injury.\nD: Vitamin K deficiency prolongs clotting times but causes no red cell fragments. Right for: a long INR (then aPTT) with a normal platelet count and film.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Sepsis from meningococcus switches on clotting throughout the body. Factors and platelets are used up, so the INR and PTT rise and he bleeds.",
+      "Red cells are cut by the small clots, giving fragments.",
+      "TTP and HUS cause fragments but do not lengthen the INR and PTT."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Platelet-consuming disorders",
+      "t": [
+       "|Disorder|Mechanism|Clue|Treatment",
+       "|ITP|Antibodies destroy platelets|Platelets alone low, often after a virus|Steroids, IVIg, rituximab, TPO mimetics, splenectomy",
+       "|TTP|Low ADAMTS-13, huge vWF multimers|Very sick, neuro signs, schistocytes|Plasma exchange, steroids, rituximab",
+       "|HUS|Shiga toxin damages glomeruli|Child, bloody diarrhea, kidney injury|Supportive, avoid antibiotics, dialysis",
+       "|DIC|Clotting runs wild and uses up factors|Bleeding and clots, high D-dimer, low fibrinogen|Treat the cause, replace products",
+       "|HIT|Antibodies to heparin-PF4 activate platelets|Clots on day 5 to 10 of heparin|Stop heparin, non-heparin anticoagulant"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Blood supply in Canada",
@@ -89,7 +226,31 @@
    "a": 1,
    "e": "Correct: B. Canadian Blood Services and Hema-Quebec\nA: The Red Cross no longer runs Canada's blood supply. Right for: no current supplier. (Outside the notes.)\nC: The International Red Cross does not supply Canada's blood. Right for: no case.\nD: Hospital blood banks test and issue products but do not collect the supply. Right for: blood group, antibody screen and crossmatch before transfusion.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Canada's blood is supplied by Canadian Blood Services, and by Hema-Quebec in Quebec."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Blood products",
+      "t": [
+       "|Product|Storage|Shelf life|Main indication",
+       "|Red cells|4°C|42 days|Hb under 70, or 70 to 90 with cardiac risk, symptoms or massive bleeding",
+       "|Platelets|20 to 24°C, slow mixing|7 days|Under 10, bleeding, under 50 for surgery, under 100 for neurosurgery",
+       "|Plasma|-18°C|1 year|Bleeding with INR 1.8 or more, plasma exchange for TTP",
+       "|Cryoprecipitate|-18°C|1 year|Fibrinogen, FVIII, FXIII, vWF replacement",
+       "|PCC|Room temperature|Years|Urgent warfarin reversal, with vitamin K",
+       "Avoid platelet transfusion in TTP, HUS and HIT, where it fuels more clotting."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Anticoagulants",
@@ -103,7 +264,28 @@
    "a": 2,
    "e": "Correct: C. Warfarin has teratogenic potential. LMWH is not an oral agent. Both warfarin and LMWH can be utilized in renal failure. Although, in patients with severe renal dysfunction, warfarin is suggested more so than LMWH. LMWH can be associated with HIT and has a higher likelihood for thrombocytopenia than warfarin\nA: LMWH is given SC, not by mouth. Right for: warfarin and the DOACs, which are oral.\nB: LMWH can cause HIT, so its thrombocytopenia risk is higher than warfarin's. Right for: warfarin over LMWH.\nD: LMWH is renally cleared and builds up in renal failure. Right for: warfarin, preferred in severe renal failure, or unfractionated heparin.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Warfarin is teratogenic, so it can harm the baby.",
+      "LMWH is given by injection and is the choice in pregnancy. It can cause HIT, so its risk of low platelets is higher than warfarin's."
+     ]
+    },
+    "more": [
+     {
+      "h": "UFH or LMWH",
+      "t": [
+       "|Feature|UFH|LMWH",
+       "|Cleared by|RES in the liver|Kidneys",
+       "|Renal failure|Safe|Builds up",
+       "|Pharmacokinetics|Unpredictable|Predictable, dosed by weight",
+       "|Monitoring|aPTT 2 to 4 times a day or anti-Xa|Anti-Xa, not aPTT",
+       "|Side effects|HIT, bleeding, osteoporosis|Less HIT"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Anticoagulants",
@@ -117,7 +299,28 @@
    "a": 1,
    "e": "Correct: B. INR is the appropriate answer\nA: The aPTT monitors heparin, not warfarin. Right for: unfractionated heparin (60 to 80 seconds) or IV direct thrombin inhibitors.\nC: Fibrinogen level checks clotting protein stores. Right for: DIC or massive bleeding, giving cryoprecipitate if under 1.0 g/L.\nD: D-dimer does not measure drug effect. Right for: ruling out VTE when it is negative.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Warfarin mainly lowers the extrinsic pathway factor VII early on, which the PT shows. The INR standardizes the PT across labs for warfarin."
+     ]
+    },
+    "more": [
+     {
+      "h": "Anticoagulants at a glance",
+      "t": [
+       "|Drug|Acts on|Route|Monitor|Reversal",
+       "|UFH|IIa and Xa via antithrombin|IV or SC|aPTT or anti-Xa|Protamine, 1 mg per 100 U in the last 2 to 2.5 h",
+       "|LMWH (dalteparin, enoxaparin)|Mostly Xa via antithrombin|SC|Anti-Xa if needed|Protamine partly",
+       "|Fondaparinux|Xa only via antithrombin|SC|Anti-Xa if needed|None in the notes",
+       "|Warfarin|Blocks VKORC1: II, VII, IX, X, C, S|Oral|INR 2 to 3|Vitamin K plus PCC",
+       "|Rivaroxaban, apixaban, edoxaban|Xa directly|Oral|None|Andexanet alfa",
+       "|Dabigatran|Thrombin directly|Oral|None|Idarucizumab"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Anticoagulants",
@@ -131,7 +334,32 @@
    "a": 0,
    "e": "Correct: A. Warfarin inhibits the vitamin K-dependent synthesis of biologically active forms of the clotting factors II, VII, IX and X, as well as the regulatory factors protein C, protein S.\nB: Warfarin blocks vitamin K reductase, lowering II, VII, IX and X plus proteins C and S. Right for: a drug monitored by INR, reversed by vitamin K and PCC.\nC: LMWH works through antithrombin and blocks both Xa and IIa. Right for: an indirect anticoagulant given SC, preferred in cancer and pregnancy.\nD: Hirudin inhibits thrombin. Right for: a direct thrombin inhibitor (lepirudin, desirudin, bivalirudin).\nLMWH exerts its anticoagulation properties via antithrombin III\nHirudin is the most potent natural inhibitor of thrombin",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Rivaroxaban binds Xa directly. It needs no antithrombin and acts on nothing else.",
+      "LMWH hits Xa and some IIa. Warfarin lowers several factors. Hirudin acts on thrombin."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Anticoagulants at a glance",
+      "t": [
+       "|Drug|Acts on|Route|Monitor|Reversal",
+       "|UFH|IIa and Xa via antithrombin|IV or SC|aPTT or anti-Xa|Protamine, 1 mg per 100 U in the last 2 to 2.5 h",
+       "|LMWH (dalteparin, enoxaparin)|Mostly Xa via antithrombin|SC|Anti-Xa if needed|Protamine partly",
+       "|Fondaparinux|Xa only via antithrombin|SC|Anti-Xa if needed|None in the notes",
+       "|Warfarin|Blocks VKORC1: II, VII, IX, X, C, S|Oral|INR 2 to 3|Vitamin K plus PCC",
+       "|Rivaroxaban, apixaban, edoxaban|Xa directly|Oral|None|Andexanet alfa",
+       "|Dabigatran|Thrombin directly|Oral|None|Idarucizumab"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Vitamin K deficiency",
@@ -145,7 +373,36 @@
    "a": 1,
    "e": "Correct: B. Heparin should affect the PTT more so than INR.\nA: Heparin prolongs the PTT more than the INR, and he takes no drugs. Right for: an isolated long aPTT in a patient on heparin.\nC: Factor XIII deficiency leaves the INR and PTT normal. Right for: bleeding with normal INR and PTT, such as umbilical stump bleeding.\nD: An acquired factor X inhibitor prolongs both INR and PTT. Right for: a long INR and aPTT that fail to correct on mixing.\nFXIII deficiency should not affect the INR or PTT\nAcquired FX inhibitor will cause prolongation of both INR and PTT\nEarly forms of Vit K deficiency often leads to prolongation of the INR first due to the shorter half life of FVII. In prolonged severe Vit K deficiency, both the INR and PTT can be affected",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Only his INR is long. FVII falls first when vitamin K runs short, so the PT is the first test to rise.",
+      "Heparin would mainly lengthen the aPTT."
+     ]
+    },
+    "more": [
+     {
+      "h": "Vitamin K and the factors",
+      "t": [
+       "Vitamin K dependent: II, VII, IX, X, protein C and protein S.",
+       "FVII has the shortest half-life, so the INR rises first when vitamin K runs low. FV is not vitamin K dependent, so it stays normal.",
+       "Liver disease lowers almost all factors, FV included."
+      ]
+     },
+     {
+      "h": "Reading the PT and aPTT",
+      "t": [
+       "|Pattern|Pathway|Usual causes",
+       "|aPTT long alone|Intrinsic: VIII, IX, XI, contact factors|Hemophilia A or B, vWD, FXI deficiency, heparin, lupus anticoagulant, FVIII inhibitor",
+       "|PT/INR long alone|Extrinsic: VII|Warfarin, vitamin K deficiency, liver disease",
+       "|Both long|Common: X, V, II, fibrinogen|Severe vitamin K lack, liver disease, DIC, DOACs",
+       "|Both normal|None|Platelet disorder, vWD with normal FVIII, FXIII deficiency, vessel disorder",
+       "A 50:50 mix that corrects means a deficiency. No correction means an inhibitor."
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {}

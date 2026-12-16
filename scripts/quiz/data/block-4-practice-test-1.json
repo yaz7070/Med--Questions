@@ -20,7 +20,44 @@
    ],
    "img": [
     "../figs/micro-03.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Catalase negative with complete beta hemolysis means Group A Streptococcus.",
+      "Both separate sets grew it, so this is a true bacteremia seeded from non-purulent cellulitis."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "S. aureus or S. pyogenes",
+      "t": [
+       "|Feature|S. aureus|S. pyogenes (GAS)",
+       "|Gram stain|Positive cocci in clusters|Positive cocci in chains",
+       "|Tests|Catalase and coagulase positive|Catalase negative, beta-hemolytic",
+       "|Skin disease|Abscess, cellulitis|Cellulitis, erysipelas, necrotizing fasciitis",
+       "|Invasive disease|Bacteremia, endocarditis, septic arthritis, osteomyelitis|Bacteremia, TSS, necrotizing fasciitis",
+       "|Colonizes|Nares, axilla, groin|Nasopharynx",
+       "|Spread|Contact|Droplet and contact",
+       "|Key virulence|Coagulase, clumping factors, protein A|M-protein, streptolysin O, SpyCEP"
+      ]
+     },
+     {
+      "h": "Contaminant or true bacteremia",
+      "t": [
+       "|Points to a contaminant|Points to true infection",
+       "|Skin flora: CoNS, Corynebacterium, Bacillus|S. aureus, streptococci, Gram-negative bacilli",
+       "|Growth in 1 of several sets|Growth in more than one set",
+       "|Slow time to positivity|Fast time to positivity",
+       "|Patient improving|Patient getting sicker",
+       "This is why the notes say to always send 2 sets."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -37,7 +74,51 @@
    "l": [
     "W14 O4",
     "W13 O35"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Evelyn has cloudy urine and a positive culture but no symptoms and no change in function.",
+      "That is asymptomatic bacteriuria. Treating it only adds side effects and resistance."
+     ]
+    },
+    "flow": {
+     "h": "Positive urine culture, now what",
+     "s": [
+      "Any dysuria, frequency, fever, flank pain or new delirium? :: if yes, treat as UTI",
+      "No symptoms :: asymptomatic bacteriuria",
+      "Pregnant, before bleeding urologic surgery, or a child with reflux? :: treat",
+      "Everyone else :: no antibiotics and no repeat culture"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "When bacteriuria matters",
+      "t": [
+       "- A positive urine culture is not a UTI",
+       "- Do not do a urinalysis in patients over 65",
+       "- Asymptomatic bacteriuria needs treatment only in three groups",
+       "|Group|Why",
+       "|Pregnancy|Listed in the notes",
+       "|Invasive urologic procedure with significant bleeding risk|Listed in the notes",
+       "|Child with vesicoureteral reflux|Listed in the notes"
+      ]
+     },
+     {
+      "h": "Fever in older adults",
+      "t": [
+       "- Fever can be absent in 30 to 50% of frail older adults with infection",
+       "- Fever: 37.8°C once, or 37.2°C persistent, or a rise of 1.1°C or more above baseline",
+       "- Falls and delirium often signal infection",
+       "- Get collateral history when there is delirium",
+       "- A positive urine culture is not a UTI. Do not do urinalysis in patients over 65"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -54,7 +135,48 @@
    "l": [
     "W14 O4",
     "W14 O6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Ruth has new dysuria, frequency and suprapubic tenderness, so this is a symptomatic UTI.",
+      "Her delirium and falls are how infection often shows in older adults, and fever is often absent."
+     ]
+    },
+    "flow": {
+     "h": "Positive urine culture, now what",
+     "s": [
+      "Any dysuria, frequency, fever, flank pain or new delirium? :: if yes, treat as UTI",
+      "No symptoms :: asymptomatic bacteriuria",
+      "Pregnant, before bleeding urologic surgery, or a child with reflux? :: treat",
+      "Everyone else :: no antibiotics and no repeat culture"
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Fever in older adults",
+      "t": [
+       "- Fever can be absent in 30 to 50% of frail older adults with infection",
+       "- Fever: 37.8°C once, or 37.2°C persistent, or a rise of 1.1°C or more above baseline",
+       "- Falls and delirium often signal infection",
+       "- Get collateral history when there is delirium",
+       "- A positive urine culture is not a UTI. Do not do urinalysis in patients over 65"
+      ]
+     },
+     {
+      "h": "UTI organisms: KEEPS",
+      "t": [
+       "Klebsiella, E. coli, enterococcus, Proteus, S. saprophyticus.",
+       "- A positive urine culture is not the same as a UTI",
+       "- Do not do a urinalysis in patients over 65",
+       "- Treat asymptomatic bacteriuria only in pregnancy, before bleeding urologic procedures, and in children with reflux"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -71,7 +193,32 @@
    "l": [
     "W14 O6",
     "W13 O35"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Treat asymptomatic bacteriuria in pregnancy, before urologic surgery with bleeding risk, and in children with reflux.",
+      "The long-term care resident has cloudy urine only, so no treatment."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "When bacteriuria matters",
+      "t": [
+       "- A positive urine culture is not a UTI",
+       "- Do not do a urinalysis in patients over 65",
+       "- Asymptomatic bacteriuria needs treatment only in three groups",
+       "|Group|Why",
+       "|Pregnancy|Listed in the notes",
+       "|Invasive urologic procedure with significant bleeding risk|Listed in the notes",
+       "|Child with vesicoureteral reflux|Listed in the notes"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -88,7 +235,40 @@
    "l": [
     "W14 O17",
     "W13 O35"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A superficial swab of a chronic ulcer grows whatever lives on its surface.",
+      "Harjit has no warmth, induration, tenderness, pus or fever, so the culture shows colonization."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Colonization or infection",
+      "t": [
+       "- Colonization: the organism lives there without causing disease",
+       "- S. pneumoniae colonizes the mouth and nasopharynx",
+       "- S. aureus colonizes the nares, axilla and groin",
+       "- A positive test needs a matching clinical picture before you call it infection"
+      ]
+     },
+     {
+      "h": "Getting a good specimen",
+      "t": [
+       "- From the site of infection",
+       "- Enough for the tests asked for",
+       "- Collected before antibiotics",
+       "- Without normal flora mixed in",
+       "- Right swab or container, labelled, sent to the lab quickly",
+       "Blood cultures: volume matters most. Always send 2 sets. Catheter-drawn cultures carry a higher contamination risk."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -105,7 +285,42 @@
    "l": [
     "W13 O28",
     "W13 O3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The Ziehl-Neelsen stain uses red carbol fuchsin, an acid-alcohol wash, then a blue counterstain.",
+      "Mycolic acid holds the red dye through the wash, so acid-fast bacilli stay red on blue."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Stains to know",
+      "t": [
+       "|Stain|Positive looks|Used for",
+       "|Gram|Positive purple, negative pink|Bacteria",
+       "|Ziehl-Neelsen acid-fast|Acid-fast red, others blue|Mycobacteria",
+       "|Auramine-rhodamine|Fluorescent|Acid-fast bacilli",
+       "|Calcofluor white, KOH|Fluorescent or visible hyphae|Fungi",
+       "|Giemsa|Stained parasites|Parasites"
+      ]
+     },
+     {
+      "h": "Mycobacteria",
+      "t": [
+       "- High mycolic acid in the wall, so acid-alcohol cannot wash out the stain",
+       "- Technically Gram-positive bacteria",
+       "- TB complex: M. tuberculosis, M. bovis",
+       "- Rapid growers (5 to 7 days): M. abscessus, M. fortuitum",
+       "- Slow growers: M. avium complex, M. kansasii, M. marinum",
+       "- TB spreads by the airborne route"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -122,7 +337,41 @@
    "l": [
     "W14 6.2",
     "W14 6.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Granulomas with central caseous necrosis point to TB.",
+      "Chronic fever, sweats and weight loss after arriving from a high-TB country fit."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Granulomas",
+      "t": [
+       "- Activated macrophages (epithelioid histiocytes) rimmed by T cells",
+       "- Macrophages may fuse into multinucleate giant cells",
+       "- Caseating centre from hypoxia and free radical injury",
+       "- Causes: TB, fungi such as histoplasmosis, cat scratch disease, sarcoidosis, vasculitis, Crohn's, foreign body, cancer",
+       "- Rule out TB before immunosuppression for a non-infectious cause"
+      ]
+     },
+     {
+      "h": "Mycobacteria",
+      "t": [
+       "- High mycolic acid in the wall, so acid-alcohol cannot wash out the stain",
+       "- Technically Gram-positive bacteria",
+       "- TB complex: M. tuberculosis, M. bovis",
+       "- Rapid growers (5 to 7 days): M. abscessus, M. fortuitum",
+       "- Slow growers: M. avium complex, M. kansasii, M. marinum",
+       "- TB spreads by the airborne route"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -139,7 +388,37 @@
    "l": [
     "W13 O40",
     "W13 O41"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Clavulanic acid blocks beta-lactamases. It has little killing power alone.",
+      "It protects amoxicillin, which adds selected Gram-negatives and anaerobes."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Beta-lactamase inhibitors",
+      "t": [
+       "- Beta-lactamases cut the beta-lactam ring before the drug reaches its target",
+       "- Clavulanic acid and tazobactam block those enzymes",
+       "- That protects amoxicillin or piperacillin and widens their cover",
+       "- Neither adds MRSA cover, because MRSA resists through PBP2a, not an enzyme"
+      ]
+     },
+     {
+      "h": "Animal bites",
+      "t": [
+       "- The bite breaks the skin and carries the animal's mouth flora into the tissue",
+       "- Infected cat or dog bites are treated with amoxicillin-clavulanate",
+       "- Cat bites to the hand are deep punctures and need close follow-up"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -156,7 +435,43 @@
    "l": [
     "W13 O41",
     "W13 O42"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "ESBL enzymes break ceftriaxone and beta-lactam/beta-lactamase inhibitor combinations like pip-tazo.",
+      "Carbapenems resist them. For severe ESBL pneumonia, meropenem is preferred even when pip-tazo reads susceptible."
+     ]
+    },
+    "flow": {
+     "h": "Why the carbapenem still works",
+     "s": [
+      "ESBL gene in E. coli or Klebsiella",
+      "Enzyme breaks 3rd and 4th generation cephalosporins :: ceftriaxone fails",
+      "Also breaks pip-tazo",
+      "Carbapenems resist it :: meropenem works",
+      "Carbapenemase producers break carbapenems too :: CPE"
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "How bacteria resist",
+      "t": [
+       "|Mechanism|Example",
+       "|New low-affinity PBP|MRSA, mecA gene makes PBP2a",
+       "|Changed vancomycin target|VRE, D-Ala-D-Ala becomes D-Ala-D-Lac",
+       "|Thickened wall|VISA",
+       "|Enzymes that destroy the drug|ESBL, carbapenemase",
+       "|Fewer porins|Pseudomonas, Klebsiella",
+       "|Efflux pumps|Pseudomonas, Acinetobacter",
+       "|Ribosome methylation|ErmB blocks macrolides and clindamycin"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -172,7 +487,30 @@
    "e": "Correct: E. Carbapenems do not cover MRSA, VRE or carbapenem-resistant organisms. A patient with MRSA concerns needs vancomycin added.\nA: True. Ertapenem is the carbapenem without Pseudomonas coverage. Right for: a true statement about carbapenems.\nB: True. Carbapenems cover many ESBL producers. Right for: a true statement about carbapenems.\nC: True. They should be reserved for serious, life-threatening or resistant infections. Right for: a true statement about carbapenems.\nD: True. Carbapenems have the broadest spectrum of all antibiotics. Right for: a true statement about carbapenems.\nRed herring: The word broadest tempts you to assume they cover everything. MRSA is the classic gap.\nCore concept: No beta-lactam except 5th generation cephalosporins covers MRSA, because MRSA has an altered PBP2a.\nWhat to know: Not MRSA: carbapenems, pip-tazo, amox-clav, cefepime. MRSA drugs: vancomycin (IV), or TMP-SMX, doxycycline or clindamycin for selected skin infections.",
    "l": [
     "W13 O40"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Carbapenems miss MRSA, VRE and carbapenem-resistant organisms.",
+      "A patient with MRSA concern needs vancomycin added."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Carbapenems",
+      "t": [
+       "- Imipenem, meropenem, ertapenem",
+       "- Broadest spectrum of all antibiotics: Gram-positives, Gram-negatives, anaerobes",
+       "- Do not cover MRSA, VRE or carbapenem-resistant organisms",
+       "- Reserve for serious infections or multi-drug resistant organisms",
+       "- Ertapenem does not cover Pseudomonas"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -189,7 +527,40 @@
    "l": [
     "W13 O32",
     "W13 O42"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Watery diarrhea, fever and a high WBC after clindamycin and ciprofloxacin, with a positive toxin gene test, mean C. difficile.",
+      "Oral vancomycin stays in the colon. IV vancomycin does not reach the gut lumen."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "C. difficile",
+      "t": [
+       "- Gram-positive, anaerobic, spore-forming bacillus. Hard to culture",
+       "- Tests: NAAT for the toxin gene, ELISA for common antigen and toxin",
+       "- TcdA and TcdB enter gut cells, bring in neutrophils, break tight junctions and kill cells",
+       "- Causes diarrhea and pseudomembranous colitis",
+       "- Needs contact precautions"
+      ]
+     },
+     {
+      "h": "Additional precautions",
+      "t": [
+       "|Route|PPE and room|Examples",
+       "|Contact|Gloves, gown, dedicated equipment|C. difficile, MRSA, CPE, gastroenteritis viruses",
+       "|Droplet (5 microns or more)|Mask and eye protection within 2 m|Meningitis, pertussis, rubella",
+       "|Droplet and contact|Gloves, gown, mask, eye protection|Influenza, pneumonia of unknown cause",
+       "|Airborne (under 5 microns)|Fit-tested N95, negative pressure room|Measles, chickenpox, TB"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -206,7 +577,38 @@
    "l": [
     "W13 5.1",
     "W13 5.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Macules, vesicles and crusts side by side in an unvaccinated child mean varicella.",
+      "Varicella spreads through the air and from lesions, so it needs airborne and contact precautions."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Varicella and zoster precautions",
+      "t": [
+       "- Primary varicella needs airborne and contact precautions",
+       "- Lesions in all stages at once point to varicella",
+       "- Hand, foot and mouth disease hits the mouth, palms and soles"
+      ]
+     },
+     {
+      "h": "Additional precautions",
+      "t": [
+       "|Route|PPE and room|Examples",
+       "|Contact|Gloves, gown, dedicated equipment|C. difficile, MRSA, CPE, gastroenteritis viruses",
+       "|Droplet (5 microns or more)|Mask and eye protection within 2 m|Meningitis, pertussis, rubella",
+       "|Droplet and contact|Gloves, gown, mask, eye protection|Influenza, pneumonia of unknown cause",
+       "|Airborne (under 5 microns)|Fit-tested N95, negative pressure room|Measles, chickenpox, TB"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -223,7 +625,28 @@
    "l": [
     "W13 O33",
     "W15 O9"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Without a spleen, encapsulated bacteria cause overwhelming sepsis within hours.",
+      "Gram-positive diplococci with pneumonia point to S. pneumoniae."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Asplenia",
+      "t": [
+       "- The spleen clears encapsulated bacteria from the blood",
+       "- Vaccinate against pneumococcus, meningococcus and Hib",
+       "- Asplenia is a listed cause of secondary immunodeficiency"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -239,7 +662,39 @@
    "e": "Correct: A. IgG positive with IgM negative means immunity. A positive measles IgG is evidence of immunity from past vaccination or infection.\nB: A positive IgG shows immunity, so she does not need doses on this basis. Right for: a person with negative IgG and no record of two doses.\nC: The test measured measles antibodies. German measles is rubella, which is a different virus. Right for: rubella serology, which is a separate test.\nD: IgM positive with IgG negative is the pattern that suggests acute infection or a non-specific reaction. Right for: acute measles infection or a non-specific IgM reaction.\nE: Acute infection would show a positive IgM. Right for: an acute measles infection.\nRed herring: Her mother's mention of German measles tempts E. Rubella is a different virus, and this test measured measles IgG.\nCore concept: Serology measures the host antibody response. IgM marks acute or recent infection. IgG marks past infection or immunity.\nWhat to know: IgM −, IgG + = immunity. IgM +, IgG + = acute or recent. IgM +, IgG − = acute or a non-specific reaction.",
    "l": [
     "W13 O37"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "IgG positive with IgM negative means immunity from past infection or vaccination.",
+      "German measles is rubella, so her story does not explain a measles IgG."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Reading IgM and IgG",
+      "t": [
+       "|IgM|IgG|Meaning",
+       "|Negative|Positive|Immunity",
+       "|Positive|Positive|Acute or recent infection",
+       "|Positive|Negative|Acute or recent infection, or a non-specific reaction",
+       "IgM is collected at the onset of illness. IgG is compared between acute and convalescent sera 2 to 6 weeks apart, looking for a fourfold rise."
+      ]
+     },
+     {
+      "h": "Measles at a glance",
+      "t": [
+       "- Rubeola virus, spread by the airborne route",
+       "- Fever, cough, coryza, conjunctivitis, Koplik spots, rash spreading from the face down",
+       "- Needs a negative pressure room with the door closed and fit-tested N95s for staff",
+       "- Immediately reportable to public health"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 13",
@@ -255,7 +710,38 @@
    "e": "Correct: B. Hepatitis B is the Baltimore group VII virus: partially double-stranded DNA with reverse transcription.\nA: Hepatitis A is a positive-sense single-stranded RNA picornavirus. Right for: acute hepatitis spread by the fecal-oral route, which does not go chronic.\nC: EBV is a double-stranded DNA herpesvirus without reverse transcription. Right for: infectious mononucleosis, with a double-stranded DNA herpesvirus.\nD: HIV uses reverse transcription but has an RNA genome (group VI). Right for: an RNA retrovirus that uses reverse transcription (group VI).\nE: Hepatitis C is a positive-sense single-stranded RNA virus (group IV). Right for: chronic hepatitis from a positive-sense RNA virus (group IV).\nRed herring: His brother's hepatitis C and the comparison to HIV both pull you away from the DNA genome.\nCore concept: The genome defines the virus. Hepatitis B is the only common virus with partially double-stranded DNA that replicates through reverse transcription.\nWhat to know: Group VI (RNA with RT): HIV, HTLV. Group VII (partially dsDNA with RT): hepatitis B.",
    "l": [
     "W13 O2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Hepatitis B is a partially double-stranded DNA virus that copies itself by reverse transcription.",
+      "HIV also uses reverse transcriptase, but it is an RNA virus."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "DNA viruses in the Baltimore table",
+      "t": [
+       "|Genome|Example|Disease",
+       "|dsDNA, naked|Adenovirus, HPV, JC, BK|URTI, warts, PML, BK nephropathy",
+       "|dsDNA, enveloped|Herpesviruses, poxviruses|Herpes, chickenpox, mono, smallpox",
+       "|ssDNA|Parvovirus B19|Fifth disease",
+       "|dsDNA retrovirus|Hepatitis B|Hepatitis",
+       "Hepatitis B copies its genome by reverse transcription even though it is a DNA virus."
+      ]
+     },
+     {
+      "h": "The other hepatitis viruses",
+      "t": [
+       "Hepatitis A and C are RNA viruses. Hepatitis A spreads by the fecal-oral route and causes acute illness only. Hepatitis C spreads through blood and often becomes chronic."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -271,7 +757,28 @@
    "e": "Correct: C. qSOFA gives 1 point each for RR 22 or more, systolic BP 100 or less, and altered mentation. He scores all 3. SIRS needs 2 or more of temperature, HR over 90, RR over 20 and abnormal WBC. He meets all four.\nA: This misses one qSOFA point. RR 22 and SBP 100 both count because the cutoffs include the boundary. Right for: no case. RR 22 and SBP 100 both meet the cutoffs.\nB: Both scores are wrong. He scores 3 on qSOFA and meets SIRS. Right for: no case. Both scores are wrong.\nD: He meets SIRS with fever, HR 118, RR 22 and WBC 13.4. Right for: no case. He meets four SIRS criteria.\nE: Two qSOFA points are missed. Heart rate and temperature are not qSOFA items, but RR, SBP and mentation are. Right for: no case. Mentation, RR and SBP all score.\nRed herring: His SpO2 of 91% and HR 118 look like the scoring items. Oxygen saturation and heart rate are not part of qSOFA.\nCore concept: qSOFA is a bedside screen for adults with suspected infection: RR ≥ 22, SBP ≤ 100 and altered mentation. A score of 2 or more signals high risk.\nWhat to know: SIRS: T > 38 or < 36, HR > 90, RR > 20, WBC > 12 or < 4 or > 10% bands. Two or more is positive. A low qSOFA does not exclude sepsis.",
    "l": [
     "W14 1.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "qSOFA: RR 22, SBP 100 and new confusion each score a point, so 3.",
+      "SIRS: temperature, HR, RR and WBC are all abnormal, so positive."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Screening for sepsis",
+      "t": [
+       "|Tool|Criteria|Positive",
+       "|qSOFA (adults)|RR 22 or more, BP 100/60 or less, altered mentation|2 or more",
+       "|SIRS (pediatrics)|Temp under 36 or over 38, HR over 90, RR over 20, WBC over 12 or under 4|2 or more"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -288,7 +795,39 @@
    "l": [
     "W14 1.1",
     "W14 1.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "His pressure stays low after 3 L, with warm flushed skin. That is septic shock.",
+      "Arterioles dilate and fluid leaks into the tissues. More fluid adds edema, so vasopressors raise the pressure."
+     ]
+    },
+    "flow": {
+     "h": "Basic sepsis management",
+     "s": [
+      "Recognize early :: vitals, confusion, family worry",
+      "Cultures if they will not delay antibiotics",
+      "Broad-spectrum antibiotics fast :: about 8% more mortality each hour",
+      "Source control :: drain, remove, operate",
+      "Support failing organs :: pressors, ventilation, dialysis"
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Sepsis or septic shock",
+      "t": [
+       "|Term|Meaning",
+       "|Sepsis|Life-threatening organ dysfunction from a dysregulated response to infection",
+       "|Septic shock|Low BP that does not respond to fluids",
+       "In septic shock the arterioles dilate and fluid leaks out, so vasopressors are added. Sepsis mortality is 30 to 40%."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -305,7 +844,38 @@
    "l": [
     "W15 O8",
     "W15 O11"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Priya's ANC is 0.5 with a fever of 38.9°C. That is febrile neutropenia even with a normal total WBC.",
+      "Draw cultures and start broad IV antibiotics now. Waiting costs lives."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Febrile neutropenia",
+      "t": [
+       "- Judge the neutrophil count, not the total WBC",
+       "- An ANC of 0.5 with fever is an oncologic emergency",
+       "- Start antibiotics right away, as for septic shock and bacterial meningitis",
+       "- Draw cultures first only if that does not delay the drug"
+      ]
+     },
+     {
+      "h": "When to add vancomycin",
+      "t": [
+       "- Catheter or skin infection",
+       "- Instability",
+       "- MRSA concern",
+       "Pip-tazo, cefepime or meropenem form the base. Vancomycin covers MRSA, which they miss."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -322,7 +892,40 @@
    "l": [
     "W14 O1",
     "W14 O2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Cytokines raise PGE2, which pushes the hypothalamic set point up.",
+      "Her body now reads 37.5°C as too cold, so she shivers and constricts her skin vessels to make heat."
+     ]
+    },
+    "flow": {
+     "h": "How a fever starts",
+     "s": [
+      "Exogenous pyrogen :: LPS with Lipid A",
+      "Endogenous pyrogens :: IL-1, IL-6, TNF-alpha, IFN-gamma",
+      "PGE2 made :: raises the hypothalamic set point",
+      "Heat-seeking behaviour :: noradrenaline, acetylcholine, thyroid hormones",
+      "Antipyretics block COX :: less PGE2"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Fever or hyperthermia",
+      "t": [
+       "|Feature|Fever|Hyperthermia",
+       "|Set point|Raised|Normal",
+       "|Peak|Rarely over 41°C|Can exceed 41°C",
+       "|Antipyretics|Work|Do not work",
+       "|Causes|Infection, inflammation, trauma|Drugs, exercise, heat"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -339,7 +942,54 @@
    "l": [
     "W14 O10",
     "W14 O11"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Painful grouped vesicles in one band that stop at the midline are herpes zoster.",
+      "VZV hid in a dorsal root ganglion after chickenpox and reactivated with his chemotherapy."
+     ]
+    },
+    "flow": {
+     "h": "From chickenpox to shingles",
+     "s": [
+      "Primary varicella :: chickenpox in childhood",
+      "Virus travels up sensory nerves",
+      "Latent in dorsal root ganglion :: for decades",
+      "Immunity falls with age or chemotherapy",
+      "Reactivates down one sensory nerve :: painful band that stops at the midline"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Herpesviruses to know",
+      "t": [
+       "|Virus|Disease",
+       "|HSV-1, HSV-2|Cold sores, genital herpes, keratitis, encephalitis. Latent in the dorsal root ganglion",
+       "|VZV|Chickenpox, then shingles on reactivation",
+       "|CMV|Mono-like illness, congenital disease, disease in transplant patients",
+       "|EBV|Mononucleosis, lymphoma. Latent in B cells",
+       "|HHV-6|Roseola",
+       "|HHV-8|Kaposi sarcoma",
+       "All are double-stranded DNA viruses that stay latent and can reactivate."
+      ]
+     },
+     {
+      "h": "Antivirals for herpesviruses",
+      "t": [
+       "|Drug|Covers|Route",
+       "|Acyclovir|HSV, VZV|Oral or IV",
+       "|Valacyclovir|HSV, VZV|Oral prodrug",
+       "|Ganciclovir, valganciclovir|CMV, HSV, VZV|IV or oral",
+       "|Foscarnet|Resistant viruses, CMV|IV",
+       "All inhibit viral DNA polymerase, are cleared in urine and need renal dose adjustment. Renal dysfunction is a shared side effect."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -356,7 +1006,37 @@
    "l": [
     "W14 O13",
     "W13 O42"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Wen has CAP with COPD and diabetes but is stable for home.",
+      "Comorbidities call for typical and atypical cover, so amoxicillin-clavulanate plus azithromycin."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Outpatient CAP with comorbidities",
+      "t": [
+       "COPD or diabetes calls for typical and atypical cover: amoxicillin-clavulanate plus azithromycin or doxycycline, or levofloxacin alone.",
+       "Ciprofloxacin has weak Gram-positive activity, so it is a poor pick for pneumococcus."
+      ]
+     },
+     {
+      "h": "Pneumonia organisms and choices",
+      "t": [
+       "|Group|Organisms",
+       "|Gram-positive|S. pneumoniae, S. aureus",
+       "|Gram-negative|Moraxella, H. influenzae",
+       "|Atypical|Mycoplasma, Legionella, Chlamydia",
+       "Admitted CAP gets ceftriaxone plus azithromycin. Azithromycin covers the atypicals that a beta-lactam misses."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -373,7 +1053,38 @@
    "l": [
     "W14 O13",
     "W13 O39"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Pneumonia starting 8 days into a hospital stay is hospital-acquired.",
+      "Pip-tazo covers Pseudomonas, other Gram-negatives and MSSA. His MRSA nares swab adds vancomycin."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "CAP or HAP",
+      "t": [
+       "|Feature|Community-acquired|Hospital-acquired",
+       "|Risk|Age, lung, heart or liver disease, influenza, alcohol, immunosuppression|ICU stay, ventilation, aspiration, colonization, immunosuppression",
+       "|Organisms|Common pathogens|Gram-negatives, including Pseudomonas",
+       "|Empiric choice|Ceftriaxone plus azithromycin if admitted|Pip-tazo or cefepime, plus vancomycin for MRSA risk"
+      ]
+     },
+     {
+      "h": "When to add vancomycin",
+      "t": [
+       "- Catheter or skin infection",
+       "- Instability",
+       "- MRSA concern",
+       "Pip-tazo, cefepime or meropenem form the base. Vancomycin covers MRSA, which they miss."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -389,7 +1100,44 @@
    "e": "Correct: A. Ceftriaxone covers pneumococcus and many Gram-negatives but not Pseudomonas.\nB: Meropenem covers Pseudomonas. Ertapenem is the carbapenem that does not. Right for: Pseudomonas, ESBL producers and other resistant Gram-negatives.\nC: Pip-tazo covers Pseudomonas, Gram-positives, Gram-negatives and anaerobes. Right for: hospital-acquired infections with Pseudomonas risk, or febrile neutropenia.\nD: Ciprofloxacin covers susceptible Pseudomonas. Right for: a susceptible Pseudomonas infection where an oral option is wanted.\nE: Ceftazidime is the anti-pseudomonal third-generation cephalosporin. Right for: a Pseudomonas infection needing a cephalosporin.\nRed herring: Her good past response to ceftriaxone was for pneumococcus. Pseudomonas is a different target.\nCore concept: Two third-generation cephalosporins split on Pseudomonas: ceftazidime covers it, ceftriaxone does not.\nWhat to know: Think Pseudomonas with cystic fibrosis, structural lung disease, dialysis or hospital admission.",
    "l": [
     "W13 O40"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Ceftriaxone covers pneumococcus and many Gram-negatives but not Pseudomonas.",
+      "Ceftazidime is the anti-pseudomonal cephalosporin."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "What covers Pseudomonas",
+      "t": [
+       "|Covers|Misses",
+       "|Piperacillin-tazobactam|Ceftriaxone",
+       "|Ceftazidime, cefepime|Cefazolin",
+       "|Meropenem|Ertapenem",
+       "|Ciprofloxacin|Levofloxacin, moxifloxacin"
+      ]
+     },
+     {
+      "h": "Beta-lactam ladder",
+      "t": [
+       "|Group|Coverage",
+       "|Penicillin, amoxicillin|No S. aureus coverage",
+       "|Cloxacillin|Anti-staphylococcal",
+       "|Piperacillin-tazobactam|Anti-pseudomonal",
+       "|1st generation cephalosporin|Gram-positive cocci, little Gram-negative",
+       "|3rd generation (ceftriaxone)|Better Gram-negative, variable Gram-positive",
+       "|5th generation|Adds MRSA",
+       "|Carbapenems|Broadest: Gram-positive, Gram-negative and anaerobes, but not MRSA, VRE or CRO",
+       "Cephalosporins do not cover enterococcus."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -405,7 +1153,38 @@
    "e": "Correct: A. TMP-SMX causes hyperkalemia and a rise in creatinine. With an ACE inhibitor and a potassium-sparing diuretic, the risk is higher.\nB: Nitrofurantoin causes nausea, vomiting and confusion, not hyperkalemia. Right for: nausea, vomiting or confusion in an older adult.\nC: Amoxicillin does not raise potassium. Right for: a drug rash or diarrhea.\nD: Ciprofloxacin causes tendon injury, QT prolongation and CNS effects. Right for: QT prolongation, tendon rupture or CNS effects.\nE: Cephalexin is a beta-lactam. Beta-lactams cause rash, AKI and neutropenia, not hyperkalemia. Right for: a beta-lactam rash, AKI or neutropenia.\nRed herring: Ramipril and spironolactone raise potassium on their own. The new trigger after 5 days is TMP-SMX.\nCore concept: Know one signature adverse effect per class. TMP-SMX: hyperkalemia and severe rash. Aminoglycosides: kidney and ear. Fluoroquinolones: tendon, QT and CNS.\nWhat to know: ACE inhibitors with potassium-sparing diuretics already carry hyperkalemia risk. Adding TMP-SMX stacks it.",
    "l": [
     "W13 O40"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "TMP-SMX raises potassium and creatinine.",
+      "With ramipril and spironolactone on board, her potassium climbed to 6.3."
+     ]
+    },
+    "more": [
+     {
+      "h": "TMP-SMX and potassium",
+      "t": [
+       "Trimethoprim blocks sodium channels in the distal nephron, which acts like amiloride and holds potassium in. The risk rises with ACE inhibitors, ARBs, spironolactone and kidney disease."
+      ],
+      "out": 1
+     },
+     {
+      "h": "Antibiotic classes",
+      "t": [
+       "|Class|Target|Notes",
+       "|Beta-lactams|Cell wall, via penicillin-binding proteins|Bactericidal, safest in pregnancy",
+       "|Vancomycin|Cell wall cross-linking|Gram-positives including MRSA, nephrotoxic",
+       "|Fluoroquinolones|DNA gyrase|Tendon rupture, C. difficile, CNS effects, aortic aneurysm",
+       "|Macrolides|50S|Respiratory infections, chlamydia",
+       "|Aminoglycosides|30S|Aerobic Gram-negatives only, nephrotoxic and ototoxic",
+       "|Clindamycin|50S|Gram-positive cocci and anaerobes",
+       "|Tetracyclines|30S|Oral only, cover cell wall deficient organisms",
+       "|Sulfonamides|Folate synthesis|Includes some MRSA and Pneumocystis"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -421,7 +1200,33 @@
    "e": "Correct: C. Vancomycin binds the D-Ala-D-Ala end of peptidoglycan precursors. Vancomycin-resistant enterococci change it to D-Ala-D-Lac, so the drug cannot bind.\nA: Porin changes matter in Gram-negatives. Enterococcus is Gram-positive. Right for: no case in Enterococcus. It fits carbapenem resistance in Gram-negatives.\nB: Ribosomal methylation explains macrolide and clindamycin resistance. Right for: macrolide or clindamycin resistance.\nD: Beta-lactamases destroy beta-lactams. Vancomycin is a glycopeptide. Right for: beta-lactam resistance, such as ESBL or penicillinase producers.\nE: PBP2a (mecA) is the MRSA mechanism against beta-lactams. Right for: MRSA resistance to beta-lactams.\nRed herring: The several prior vancomycin courses explain why resistance emerged, not how it works.\nCore concept: Resistance follows the drug's target. Vancomycin targets D-Ala-D-Ala, so VRE alter it to D-Ala-D-Lac. VISA thickens its cell wall instead.\nWhat to know: Five resistance mechanisms: drug inactivation, altered target, reduced permeability, efflux pumps, metabolic bypass.",
    "l": [
     "W13 O41"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Vancomycin binds the D-Ala-D-Ala end of cell wall precursors.",
+      "VRE swap it for D-Ala-D-Lac, so vancomycin cannot grip."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "How bacteria resist",
+      "t": [
+       "|Mechanism|Example",
+       "|New low-affinity PBP|MRSA, mecA gene makes PBP2a",
+       "|Changed vancomycin target|VRE, D-Ala-D-Ala becomes D-Ala-D-Lac",
+       "|Thickened wall|VISA",
+       "|Enzymes that destroy the drug|ESBL, carbapenemase",
+       "|Fewer porins|Pseudomonas, Klebsiella",
+       "|Efflux pumps|Pseudomonas, Acinetobacter",
+       "|Ribosome methylation|ErmB blocks macrolides and clindamycin"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -437,7 +1242,43 @@
    "e": "Correct: A. Timely antibiotics for confirmed GAS pharyngitis help prevent acute rheumatic fever, an immune complication of the joints, heart valves, skin and nervous system.\nB: Bacteremia from pharyngitis is not the main reason given for treatment. Right for: no case. It is not the main reason to treat.\nC: Treatment does not stop future infections. Right for: no case. Antibiotics do not prevent new infections.\nD: Shortening symptoms is not the key reason. He already feels better. Right for: no case. It is not the key reason, and he already feels better.\nE: Antibiotics have no effect on viruses. Right for: no case. Antibiotics do not treat viruses.\nRed herring: His improvement and his cousin's recovery suggest it is not needed. Prevention of rheumatic fever is the reason.\nCore concept: Rheumatic fever follows GAS when antibodies to M protein cross-react with heart tissue. Treating the throat infection reduces that risk.\nWhat to know: GAS remains susceptible to penicillin. Penicillin or amoxicillin is the drug of choice.",
    "l": [
     "W14 O13"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Timely antibiotics for confirmed GAS pharyngitis lower the risk of acute rheumatic fever.",
+      "Feeling better does not remove that risk."
+     ]
+    },
+    "flow": {
+     "h": "How strep throat leads to rheumatic fever",
+     "s": [
+      "GAS pharyngitis",
+      "Antibodies against M-protein",
+      "Antibodies cross-react with heart tropomyosin",
+      "Autoimmune carditis and arthritis"
+     ]
+    },
+    "more": [
+     {
+      "h": "GAS post-infectious syndromes",
+      "t": [
+       "- Rheumatic fever, which can lead to rheumatic heart disease",
+       "- Post-streptococcal glomerulonephritis",
+       "Both come weeks after the throat infection, when it has often cleared. ASO is an antibody to streptolysin O and shows a recent strep infection."
+      ]
+     },
+     {
+      "h": "Testing for strep throat",
+      "t": [
+       "|Test|Sensitivity|Specificity",
+       "|Rapid antigen test|About 70%|About 95%",
+       "|Throat culture|90 to 95%|",
+       "A positive RADT can be trusted. A negative one in a child needs a culture."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -454,7 +1295,31 @@
    "l": [
     "W15 O1",
     "W13 O21"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "An adjuvant such as an aluminum salt makes the immune response stronger.",
+      "It is not a preservative. Preservatives and stabilizers have their own job."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "What is in a vaccine",
+      "t": [
+       "|Ingredient|Purpose",
+       "|Active ingredient|A small amount of a harmless form of the organism",
+       "|Adjuvant|A stronger immune response. No significant risk in the small amounts used",
+       "|Residual traces|Left from manufacturing, measured in ppm or ppb",
+       "|Preservatives and stabilizers|Keep quality, allow safe storage, prevent contamination",
+       "|Water|The main ingredient"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -471,7 +1336,40 @@
    "l": [
     "W15 O12",
     "W4 11.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Varicella vaccine is live attenuated, so it is generally unsafe once chemotherapy starts.",
+      "Ana is varicella IgG negative, so give it before treatment if time allows."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Vaccines before immunosuppression",
+      "t": [
+       "- Live vaccines are generally unsafe once immunosuppressed",
+       "- Give them before immunosuppression when possible",
+       "- Inactivated, subunit and recombinant vaccines stay safe, though the response may be weaker",
+       "- Shingrix is recombinant, so it is not live"
+      ]
+     },
+     {
+      "h": "Vaccine types",
+      "t": [
+       "|Type|Examples",
+       "|Live attenuated|MMR, varicella, rotavirus, oral polio, yellow fever, BCG, oral typhoid",
+       "|Inactivated whole cell|IPV, hepatitis A, pertussis, cholera",
+       "|Toxoid|Tetanus, diphtheria",
+       "|Subunit, polysaccharide or conjugate|Hepatitis B, HPV, Shingrix, pneumococcal, Hib, meningococcal",
+       "Live vaccines are contraindicated in the immunocompromised, in pregnancy and in neonates."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -488,7 +1386,41 @@
    "l": [
     "W14 O18",
     "W14 O16"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A fluctuant abscess with pus needs incision and drainage.",
+      "Antibiotics reach a walled-off pus cavity poorly. At an injection site, think S. aureus including MRSA."
+     ]
+    },
+    "flow": {
+     "h": "Why an abscess needs a knife",
+     "s": [
+      "S. aureus enters skin :: shaving, shared towels",
+      "Neutrophils pour in :: liquefactive necrosis",
+      "Pus walls off :: avascular centre",
+      "Antibiotics reach it poorly",
+      "Incision and drainage removes the source"
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Choosing an antibiotic for skin infection",
+      "t": [
+       "|Situation|Choices",
+       "|No MRSA risk, oral|Cephalexin, cloxacillin, clindamycin",
+       "|No MRSA risk, IV|Cefazolin, cloxacillin",
+       "|MRSA risk, oral|Clindamycin, TMP-SMX, doxycycline, linezolid",
+       "|MRSA risk, IV|Vancomycin, daptomycin, linezolid",
+       "Purulent abscesses need incision and drainage, because antibiotics reach a walled-off pus cavity poorly."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 14",
@@ -504,7 +1436,37 @@
    "e": "Correct: B. Early recognition looks at physiology (tachypnea, hypoxia, tachycardia, hypotension, oliguria), symptomatology (rapid decline, family concern, confusion, looks unwell) and high-risk populations (recent surgery, chemotherapy, immunosuppression, elderly).\nA: These are general parts of a work-up, not the sepsis recognition pillars. Right for: a general patient work-up.\nC: Fever and positive cultures are not required. Treatment should not wait for cultures. Right for: no case. Sepsis can be culture negative.\nD: qSOFA and SIRS are screening tools. The frailty scale is not part of sepsis recognition. Right for: sepsis screening tools (qSOFA, SIRS), not frailty.\nE: These are the treatment steps that follow recognition. Right for: the treatment steps after sepsis is recognized.\nRed herring: Option C lists real sepsis steps, but they are management, not recognition.\nCore concept: Nothing saves lives in sepsis like early, appropriate antibiotics. Early recognition depends on physiology, symptoms and knowing who is high risk.\nWhat to know: Mortality rises about 8% for every hour antibiotics are delayed after hypotension starts.",
    "l": [
     "W14 1.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Early sepsis recognition rests on physiology, symptomatology and high-risk populations.",
+      "Family concern counts under symptomatology."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Three pillars of early recognition",
+      "t": [
+       "|Pillar|What to look for",
+       "|Physiology|Tachypnea or hypoxia, tachycardia or hypotension, oliguria",
+       "|Symptomatology|Rapid decline, family concern, confusion, looks very unwell",
+       "|High-risk populations|Recent surgery, recent chemotherapy, immunosuppression, elderly"
+      ]
+     },
+     {
+      "h": "Screening for sepsis",
+      "t": [
+       "|Tool|Criteria|Positive",
+       "|qSOFA (adults)|RR 22 or more, BP 100/60 or less, altered mentation|2 or more",
+       "|SIRS (pediatrics)|Temp under 36 or over 38, HR over 90, RR over 20, WBC over 12 or under 4|2 or more"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -521,7 +1483,50 @@
    "l": [
     "W15 1.3",
     "W15 1.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Deep abscesses with S. aureus and Serratia, granulomas and normal immunoglobulins fit CGD.",
+      "NADPH oxidase fails, so phagocytes swallow catalase-positive organisms but cannot kill them."
+     ]
+    },
+    "flow": {
+     "h": "Why CGD lets catalase-positive bugs win",
+     "s": [
+      "Phagocyte eats the organism",
+      "NADPH oxidase broken :: no oxidative burst",
+      "Catalase-positive organisms break down their own peroxide",
+      "Organism survives inside the cell",
+      "Granuloma walls it off :: abscess, poor healing"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Chronic granulomatous disease",
+      "t": [
+       "- Mutations in the NADPH oxidase complex, so phagocytes cannot kill what they eat",
+       "- X-linked in 70%, presenting in the first 5 years. Autosomal recessive in 22%",
+       "- Severe infections with catalase-positive organisms: pneumonia, skin and liver abscess, osteomyelitis",
+       "- Granulomas, poor wound healing, abscesses",
+       "- Test: dihydrorhodamine 123 assay, genetic testing"
+      ]
+     },
+     {
+      "h": "Primary immunodeficiency by arm",
+      "t": [
+       "|Type|Onset|Typical infections",
+       "|Phagocytic (CGD)|Infancy, early childhood|S. aureus, Serratia, Klebsiella, Pseudomonas, Candida, Aspergillus",
+       "|Complement|Any age|Neisseria, encapsulated bacteria",
+       "|T cell (SCID)|First 6 months|Opportunists: CMV, EBV, VZV, Candida, PJP, mycobacteria",
+       "|Humoral|After 6 months or adulthood|Encapsulated bacteria, Giardia, enterovirus"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -538,7 +1543,40 @@
    "l": [
     "W13 O20",
     "W4 11.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "CD8 T cells recognize one specific antigen on MHC class I, so they are adaptive.",
+      "Neutrophils, complement, macrophages and NK cells are innate."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Innate or adaptive",
+      "t": [
+       "|Innate|Adaptive",
+       "|Barriers, neutrophils, macrophages, NK cells, complement|T cells and B cells",
+       "|Pattern recognition receptors|Specific antigen receptors",
+       "|Fast, no memory|Slower, clonal selection, memory",
+       "Macrophages present antigen to T cells, but they recognize microbes by pattern, so they stay innate."
+      ]
+     },
+     {
+      "h": "Innate pattern recognition",
+      "t": [
+       "- Mast cells and macrophages recognize molecules by their pattern",
+       "- Pattern recognition receptors include the toll-like receptors",
+       "- PAMPs: conserved microbial parts such as bacterial LPS and CpG motifs",
+       "- DAMPs: molecules released by damaged tissue",
+       "- Activated macrophages release TNF, IL-1 and chemokines such as IL-8"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -555,7 +1593,44 @@
    "l": [
     "W15 3.2",
     "W15 3.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Year-round symptoms that peak in bed point to dust mites, a persistent allergen.",
+      "Washing sheets weekly in hot water cuts the exposure."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Types of rhinitis",
+      "t": [
+       "|Type|Clue",
+       "|Allergic|Itching and conjunctivitis",
+       "|Non-allergic or vasomotor|Congestion and rhinorrhea",
+       "|Nasal polyps|Loss of smell",
+       "|Infectious|Fever, sore throat",
+       "Intermittent symptoms under 6 weeks point to pollen or mold. Persistent symptoms point to dust mites or pets.",
+       "Prevention follows the trigger. Pollen and mold: A/C and closed windows. Dust mites: wash sheets weekly in hot water. Pets: remove from the home or bathe regularly."
+      ]
+     },
+     {
+      "h": "Treating allergic rhinitis",
+      "t": [
+       "- Avoid the allergen",
+       "- Second-generation antihistamines daily or as needed: Claritin, Reactine (cetirizine), Aerius",
+       "- Avoid first-generation antihistamines such as Benadryl",
+       "- Nasal steroids daily, such as mometasone",
+       "- Eye drops such as Patanol",
+       "- Immunotherapy, subcutaneous or sublingual",
+       "- Avoid decongestant nose sprays, which cause dependence"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -572,7 +1647,40 @@
    "l": [
     "W15 3.3",
     "W15 M3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She drinks milk every day with no symptoms.",
+      "A positive skin test without reactions does not mean allergy."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "History before tests",
+      "t": [
+       "- The best allergy testing tool is the clinical history",
+       "- A positive test without reactions does not mean allergy",
+       "- Order tests to answer a question the history raised",
+       "- Oral challenge is the gold standard when the history is unclear"
+      ]
+     },
+     {
+      "h": "Skin prick or intradermal test",
+      "t": [
+       "|Feature|Skin prick|Intradermal",
+       "|Used for|Foods, environmental allergens, penicillin|Drugs, venom after anaphylaxis",
+       "|Sensitivity|57 to 97%|60 to 95%",
+       "|Specificity|70 to 94%|32 to 89%",
+       "|Positive|Wheal at least 3 mm above the negative control|Wheal at least 3 mm above the negative control",
+       "Histamine is the positive control and saline the negative control. RAST measures specific IgE in the blood. Oral challenge is the gold standard."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -588,7 +1696,30 @@
    "e": "Correct: B. Children will likely outgrow milk and egg allergies but are unlikely to outgrow anything else, including peanut.\nA: Peanut and other allergies usually persist. Right for: no case. Peanut usually persists.\nC: Milk is also usually outgrown, not only egg. Right for: no case. Milk is also usually outgrown.\nD: This reverses the pattern. Right for: no case. It reverses the pattern.\nE: Milk and egg allergies are usually outgrown. Right for: no case. Milk and egg are usually outgrown.\nRed herring: Both children have hives, which makes the allergies look alike. The food decides the prognosis.\nCore concept: Most common food allergens: peanuts, tree nuts, milk, eggs, wheat, soy, fish. Milk and egg tend to resolve in childhood.\nWhat to know: Prevention: introduce allergenic foods early, at 4 to 6 months (LEAP and EAT studies).",
    "l": [
     "W15 3.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Children will likely outgrow milk and egg allergies.",
+      "They are unlikely to outgrow anything else, including peanut."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Managing food allergy",
+      "t": [
+       "- Avoid the food",
+       "- Epinephrine autoinjector is the standard of care. Blue to the sky, orange to the thigh",
+       "- Oral immunotherapy: small increasing doses so an accidental exposure causes no reaction",
+       "- Extensively baked milk and egg",
+       "- Children will likely outgrow milk and egg allergies, but are unlikely to outgrow others"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -605,7 +1736,46 @@
    "l": [
     "W15 M5",
     "W15 M4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Type 1 diabetes is organ-specific autoimmunity. T cells destroy the beta cells.",
+      "Antibodies against the TSH receptor and the acetylcholine receptor are Graves' disease and myasthenia gravis."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Type 1 diabetes as autoimmunity",
+      "t": [
+       "- Organ-specific autoimmune disease",
+       "- T cells destroy the insulin-producing beta cells",
+       "- Autoantibodies to beta cells are markers of the attack",
+       "- Treatment replaces what is missing, here insulin"
+      ]
+     },
+     {
+      "h": "Autoimmune disease by mechanism",
+      "t": [
+       "|Mechanism|Disease and target",
+       "|Antibody|Graves (TSH receptor), myasthenia gravis (ACh receptor), SLE (dsDNA), autoimmune hemolytic anemia (RBCs)",
+       "|T cell|MS (myelin), type 1 diabetes (beta cells)",
+       "|Mixed|Rheumatoid arthritis",
+       "About 1 in 30 people have an autoimmune disease, more often women. MHC II genes (HLA) have the strongest link."
+      ]
+     },
+     {
+      "h": "Families with autoimmunity",
+      "t": [
+       "Autoimmune diseases cluster in families and in one person. A child with a parent who has Graves' disease has a higher chance of another autoimmune disease, such as type 1 diabetes."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -621,7 +1791,41 @@
    "e": "Correct: B. Immediate hives and bronchospasm are Type I (IgE). Drug-induced hemolytic anemia is Type II (cytotoxic antibodies). Serum sickness with immune complexes is Type III. Contact dermatitis is Type IV (delayed, T cell).\nA: Hemolytic anemia is Type II, and serum sickness is Type III. This swaps them. Right for: no case. It swaps Types II and III.\nC: Serum sickness is Type III and contact dermatitis is Type IV. This swaps them. Right for: no case. It swaps Types III and IV.\nD: Immediate hives are Type I, and hemolytic anemia is Type II. This swaps them. Right for: no case. It swaps Types I and II.\nE: Immediate hives are Type I, and contact dermatitis is Type IV. This swaps them. Right for: no case. It swaps Types I and IV.\nRed herring: Patients ii) and iii) both follow days of drug exposure. The cell target in ii) and the immune complexes in iii) separate them.\nCore concept: Gell and Coombs: Type I IgE and mast cells, Type II antibodies against cells, Type III immune complexes, Type IV T cells.\nWhat to know: Never challenge a patient who had a severe Type II, III or IV reaction.",
    "l": [
     "W15 M1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Immediate hives and wheeze are type I. Drug hemolysis is type II.",
+      "Serum sickness with immune complexes is type III. Contact dermatitis is type IV."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Gell and Coombs reactions",
+      "t": [
+       "|Type|Mechanism|Example",
+       "|I|IgE, mast cells, eosinophils|Allergic rhinitis, food allergy, anaphylaxis",
+       "|II|IgG or IgM against cell surfaces|Drug-induced cytopenia, hemolytic anemia",
+       "|III|Immune complexes in vessel walls|Serum sickness",
+       "|IV|T cells, delayed|SJS/TEN, contact dermatitis"
+      ]
+     },
+     {
+      "h": "Beta-lactam reactions by type",
+      "t": [
+       "|Type|Reaction|Effects",
+       "|I|Immediate hypersensitivity|Urticaria, bronchospasm, anaphylaxis",
+       "|II|Cytotoxic antibodies|Hemolytic anemia, cytopenias, interstitial nephritis",
+       "|III|Immune complexes|Fever, rash, arthritis (serum sickness)",
+       "|IV|Delayed|Contact dermatitis, morbilliform rash, blistering rash",
+       "Skin prick testing is the most reliable test, with over 95% NPV. Never rechallenge a severe type II, III or IV reaction."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -638,7 +1842,40 @@
    "l": [
     "W15 O9",
     "W15 1.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Kwame has CD4 110, a dry cough, hypoxemia that worsens on walking, a high LDH and diffuse infiltrates.",
+      "That pattern fits PJP, the classic AIDS infection below CD4 200."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Pneumocystis pneumonia (PJP)",
+      "t": [
+       "- Risk: HIV with CD4 under 200, transplant, cancer, long-term steroids",
+       "- Fever, dyspnea, cough, hypoxemia",
+       "- High LDH in HIV, interstitial pattern on CXR, ground glass on CT",
+       "- Bronchoscopy stains: calcofluor, Gomori methenamine silver",
+       "- TMP-SMX first, clindamycin-primaquine second line, adjunctive steroids if severe"
+      ]
+     },
+     {
+      "h": "HIV infections by CD4 count",
+      "t": [
+       "|CD4|What to expect",
+       "|Over 500|The same infections as people without HIV, including TB",
+       "|Under 200|PJP",
+       "|Under 100|CMV",
+       "|Under 50|Disseminated MAC, CMV retinitis, lymphomas"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -655,7 +1892,38 @@
    "l": [
     "W15 1.2",
     "W15 O9"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Rituximab removes CD20 B cells, so IgG falls.",
+      "Low antibody means recurrent sinus and lung infections. A drug cause makes it secondary."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Rituximab and B cells",
+      "t": [
+       "- Rituximab targets CD20 on B cells",
+       "- B cells disappear, so IgG falls",
+       "- Low antibody means recurrent sinus and lung infections",
+       "- A drug cause makes it secondary immunodeficiency"
+      ]
+     },
+     {
+      "h": "Secondary immunodeficiency",
+      "t": [
+       "The most common type in clinical practice.",
+       "- Causes: cancer, immunosuppressive drugs, HIV, asplenia, malnutrition, very young or old age",
+       "- Drugs: anti-TNF, rituximab, JAK inhibitors, calcineurin inhibitors, azathioprine, mycophenolate, steroids",
+       "- Vaccines matter. Live vaccines are generally unsafe. Give vaccines before immunosuppression when possible"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -671,7 +1939,43 @@
    "e": "Correct: D. EBV is a gamma herpesvirus that stays latent in B lymphocytes. Protective antibodies form, so you only get mono once. The latent stage is linked to malignancy.\nA: EBV is a double-stranded DNA virus. Right for: influenza, which changes each year and reinfects.\nB: Herpesviruses cause lifelong latent infection. Right for: no case. Herpesviruses stay latent for life.\nC: Dorsal root ganglion latency and shingles describe VZV. Right for: varicella zoster virus.\nE: EBV mono has no specific antiviral treatment. Steroids help with swelling. Right for: HSV or VZV infection.\nRed herring: Her friend's story of getting mono twice tempts E. Protective antibodies make a second EBV mono unlikely.\nCore concept: All herpesviruses are dsDNA viruses with lifelong latency. The latency site differs: HSV and VZV in ganglia, CMV in WBCs, EBV in B cells.\nWhat to know: EBV peaks at 15 to 19 years with a 4 to 7 week incubation. Monospot detects heterophile IgM antibodies.",
    "l": [
     "W13 O24"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "EBV stays latent in B cells after mono.",
+      "Protective antibodies form, so mono happens once. The latent stage is linked to malignancy."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Epstein-Barr virus",
+      "t": [
+       "- Infects B cells and stays latent there",
+       "- Mononucleosis peaks at 15 to 19 years: fever, pharyngitis, fatigue, nodes, a big spleen",
+       "- The latent virus can drive lymphomas and lymphoproliferative syndromes",
+       "- Diagnosed with serology (IgM, IgG, capsid and nuclear antigens) or the monospot test",
+       "- No routine vaccine and no specific treatment. Steroids for swelling"
+      ]
+     },
+     {
+      "h": "Herpesviruses to know",
+      "t": [
+       "|Virus|Disease",
+       "|HSV-1, HSV-2|Cold sores, genital herpes, keratitis, encephalitis. Latent in the dorsal root ganglion",
+       "|VZV|Chickenpox, then shingles on reactivation",
+       "|CMV|Mono-like illness, congenital disease, disease in transplant patients",
+       "|EBV|Mononucleosis, lymphoma. Latent in B cells",
+       "|HHV-6|Roseola",
+       "|HHV-8|Kaposi sarcoma",
+       "All are double-stranded DNA viruses that stay latent and can reactivate."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 15",
@@ -687,7 +1991,39 @@
    "e": "Correct: B. Lower rates of early childhood infection mean less Th1 stimulation. A Th2 state promotes allergy, so clean environments are linked to more allergy.\nA: This reverses it. Infections push toward a protective Th1 state. Right for: no case. It reverses the hypothesis.\nC: The hypothesis is about immune development, not IgE on the skin. Right for: no case.\nD: Th1 is the allergy-protecting state. Right for: no case. Th1 protects against allergy.\nE: Vaccines are not part of the hypothesis. Right for: no case.\nRed herring: The farm and big family describe the dirty, protective environment. The question tests the direction of the Th1 and Th2 shift.\nCore concept: Th1 inflammation is allergy protecting. Th2 inflammation is allergy promoting through antibody production by B cells.\nWhat to know: The hygiene hypothesis dates from 1989.",
    "l": [
     "W15 3.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Fewer early infections mean less Th1 stimulation.",
+      "The immune system tilts toward Th2, which promotes allergy."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Hygiene hypothesis (1989)",
+      "t": [
+       "- Allergy rose through the 20th century",
+       "- Fewer early childhood infections may explain the rise",
+       "- Th1 is allergy protecting. It defends against cellular organisms",
+       "- Th2 is allergy promoting. It drives B cell antibody production",
+       "- Clean environments promote allergy. Dirty environments protect"
+      ]
+     },
+     {
+      "h": "Th1 or Th2",
+      "t": [
+       "|Subset|Induced by|Secretes|Drives",
+       "|Th1|IL-12, IFN-gamma|IL-2, IFN-gamma, TNF-beta (lymphotoxin)|Cell-mediated immunity",
+       "|Th2|IL-4|IL-4, IL-5, IL-6|IgE and eosinophils, humoral immunity",
+       "IL-4 alone turns a B cell into a plasma cell that makes IgE."
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {

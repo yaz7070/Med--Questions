@@ -20,7 +20,30 @@
    "a": 1,
    "e": "Correct: B. The diagnosis line gives the overall summary of the most important findings in the specimen which will ultimately influence patient management. The microscopic description includes pathology language and is useful to pathologists to communicate their findings to each other, but has little impact on clinical outcome. Clinical information, specimen type and pathologist's signature are also essential in the report but are not the most important components.\nA: Clinical information comes from the requisition and does not summarize findings. Right for: the history sent by the clinician.\nC: The microscopic description is mainly for pathologists. Right for: detailed findings under the microscope.\nD: The signature authenticates the report but adds no findings. Right for: no case.\nE: Specimen type names what was sent. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The diagnosis line sums up the key findings that guide management.",
+      "The microscopic description is mainly for pathologists."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Parts of a pathology report",
+      "t": [
+       "|Section|What it holds",
+       "|Gross description|What the specimen looks like by eye",
+       "|Microscopic|Includes the synoptic report and biomarkers",
+       "|Synoptic report|Checklist: tumour, margins, nodes, stage",
+       "|Diagnosis|Overall summary that guides management"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cancer staging",
@@ -35,7 +58,36 @@
    "a": 3,
    "e": "Correct: D. Stage ultimately trumps all other factors in predicting cancer's behaviour. Grade and type are still important, but are not the most important critical predictor. Size is often incorporated into the stage for some cancers.\nA: Grade matters but stage predicts behaviour best. Right for: how the cells look.\nB: Location matters less than stage. Right for: no case.\nC: Size is part of stage for some cancers. Right for: the T in TNM.\nE: Type matters but stage predicts behaviour best. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Stage is the strongest predictor of how a cancer behaves.",
+      "Grade and type matter, and size is often built into stage."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Stage versus grade",
+      "t": [
+       "|Term|Describes|Scale",
+       "|Stage|Size and spread|0 in situ, I small, II grown, III nodes or nearby tissue, IV distant organs",
+       "|Grade|How cells look|I well differentiated, III poorly differentiated and aggressive"
+      ]
+     },
+     {
+      "h": "TNM",
+      "t": [
+       "T: size and extent of the primary tumour, from Tis to T4.",
+       "N: regional lymph node involvement, N0 to N3.",
+       "M: distant metastasis, M0 or M1."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cancer staging",
@@ -50,7 +102,36 @@
    "a": 2,
    "e": "Correct: C. Given the N0M0 status, the cancer is not in the lymph nodes (N0) and has not spread to the body (M0).The low T stage indicates the cancer is confined to its site of origin and does not equate with an aggressive course. Low grade does not equate with rapid proliferation or an aggressive course.\nA: Low grade does not mean rapid proliferation. Right for: a high grade cancer.\nB: N0 means no node involvement. Right for: N1 or higher.\nD: M0 means no distant spread. Right for: M1.\nE: Low grade and low stage do not mean an aggressive course. Right for: a high grade, high stage cancer.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "N0 means no nodes and M0 means no distant spread. T1 is small and local.",
+      "Low grade means it is not rapidly proliferating."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "TNM",
+      "t": [
+       "T: size and extent of the primary tumour, from Tis to T4.",
+       "N: regional lymph node involvement, N0 to N3.",
+       "M: distant metastasis, M0 or M1."
+      ]
+     },
+     {
+      "h": "Stage versus grade",
+      "t": [
+       "|Term|Describes|Scale",
+       "|Stage|Size and spread|0 in situ, I small, II grown, III nodes or nearby tissue, IV distant organs",
+       "|Grade|How cells look|I well differentiated, III poorly differentiated and aggressive"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Synoptic report",
@@ -65,7 +146,30 @@
    "a": 4,
    "e": "Correct: E. The gross description describes the external appearance of the tissue removed, while the microscopic description includes all of the nitty gritty microscopic findings. THE clinical and operative findings are not part of the synoptic report. The synoptic report summarizes the critical and most important information about her cancer, but does not outline management options.\nA: The gross description covers external appearance. Right for: the gross description.\nB: Clinical and operative findings are not in the synoptic report. Right for: the clinical information section.\nC: The microscopic description holds all the detailed findings. Right for: the microscopic description.\nD: The synoptic report does not give treatment options. Right for: the oncology consult note.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The synoptic report sums up the most important information about her cancer.",
+      "The gross description covers how the tissue looks by eye."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Parts of a pathology report",
+      "t": [
+       "|Section|What it holds",
+       "|Gross description|What the specimen looks like by eye",
+       "|Microscopic|Includes the synoptic report and biomarkers",
+       "|Synoptic report|Checklist: tumour, margins, nodes, stage",
+       "|Diagnosis|Overall summary that guides management"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Synoptic report",
@@ -80,7 +184,29 @@
    "a": 1,
    "e": "Correct: B. A synoptic report is part of a pathology report and is prepared by a physician who specializes in pathology (pathologist).\nA: Oncologists use the report but do not write it. Right for: planning systemic therapy.\nC: Radiologists write imaging reports. Right for: an imaging report.\nD: Surgeons remove the specimen. Right for: the operative note.\nE: Technologists prepare slides but do not diagnose. Right for: processing the tissue.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The synoptic report is part of the pathology report, so a pathologist prepares it."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Parts of a pathology report",
+      "t": [
+       "|Section|What it holds",
+       "|Gross description|What the specimen looks like by eye",
+       "|Microscopic|Includes the synoptic report and biomarkers",
+       "|Synoptic report|Checklist: tumour, margins, nodes, stage",
+       "|Diagnosis|Overall summary that guides management"
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {}

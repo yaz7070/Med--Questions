@@ -17,7 +17,62 @@
    "l": [
     "W4 7.2",
     "W4 7.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Ethan has inattention: he doesn't finish work, loses things and doesn't seem to listen.",
+      "He also has hyperactive-impulsive symptoms: he leaves his seat, blurts answers, talks nonstop and can't wait his turn.",
+      "They began in kindergarten, show at school, at home and with his grandmother, and have hurt his grades and friendships.",
+      "His hearing and vision screen was normal, and the separation is too recent to explain symptoms that began years ago."
+     ]
+    },
+    "flow": {
+     "h": "Is it ADHD?",
+     "s": [
+      "Concern raised :: by a parent, a teacher or both",
+      "Look for other causes :: hearing, vision, learning disability, mood, anxiety",
+      "Count symptoms :: 6 or more in either group",
+      "Check timing :: 6 months or more, some before age 12",
+      "Check settings :: two or more",
+      "Check harm :: school, friends or home"
+     ]
+    },
+    "near": [
+     4,
+     1
+    ],
+    "more": [
+     {
+      "h": "ADHD criteria",
+      "t": [
+       "- A: 6 or more inattentive and/or 6 or more hyperactive-impulsive symptoms for at least 6 months, beyond what fits the child's age.",
+       "- B: several symptoms before age 12.",
+       "- C: several symptoms in two or more settings, such as home, school and with relatives.",
+       "- D: clear harm to social, school or work function.",
+       "- E: not better explained by another mental disorder, such as a mood or anxiety disorder."
+      ]
+     },
+     {
+      "h": "ADHD causes and treatment",
+      "t": [
+       "ADHD is a neurodevelopmental disorder. It is highly heritable and comes from gene and environment interaction.",
+       "- Psychoeducation.",
+       "- Parent training and behaviour management.",
+       "- School accommodations.",
+       "- Stimulants and non-stimulants."
+      ]
+     },
+     {
+      "h": "Specific learning disability",
+      "t": [
+       "Diagnosis needs a significant academic deficit, 2 grades below expectations.",
+       "Mild deficits may not show until school age, as school demands rise.",
+       "Learning disabilities, behaviour disorders and intellectual disability often first become clear during the school years."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "ADHD",
@@ -52,7 +107,51 @@
    "l": [
     "W4 3.1",
     "W4 3.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Two months of low mood, a passive wish not to wake up and healed linear marks on her forearm all point to suicide and depression.",
+      "Her answers on home, school, activities, drugs and sex are reassuring, so this is the domain to follow up today.",
+      "Seeing her alone after explaining confidentiality is what let her say it."
+     ]
+    },
+    "more": [
+     {
+      "h": "HEADSS interview",
+      "t": [
+       "|Letter|Domain",
+       "|H|Home and environment",
+       "|E|Education and employment",
+       "|A|Activities",
+       "|D|Drugs",
+       "|S|Sexuality",
+       "|S|Suicide and depression"
+      ]
+     },
+     {
+      "h": "Adolescent mental health risk factors",
+      "t": [
+       "- Heritability.",
+       "- Early attachment patterns.",
+       "- Looking different in physical or pubertal development.",
+       "- Substance use, screened with CAGE or CRAFFT.",
+       "- Self-harm and suicidality.",
+       "- Trauma and adverse childhood experiences."
+      ]
+     },
+     {
+      "h": "The developmental approach with teens",
+      "t": [
+       "- Explain confidentiality and their capacity to make treatment decisions.",
+       "- Interview without parents, and encourage working with parents when it is safe.",
+       "- Ask open-ended questions and avoid jargon.",
+       "- Check what the youth understands about their health.",
+       "- Keep self-image, adherence and the move to adult care in mind."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Vaccines",
@@ -69,7 +168,46 @@
    "l": [
     "W4 11.3",
     "W4 11.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Varicella is a live attenuated viral vaccine.",
+      "Chemotherapy has left him severely immunosuppressed, so a live vaccine could cause vaccine-strain disease.",
+      "The MMR on the nurse's tray is also live and should wait too, as would yellow fever vaccine for the trip.",
+      "Pneumococcal conjugate, meningococcal C, hepatitis B and IPV are not live, so they cannot replicate."
+     ]
+    },
+    "more": [
+     {
+      "h": "Vaccine types",
+      "t": [
+       "|Type|Examples|Key point",
+       "|Live attenuated|Measles, varicella, rotavirus, yellow fever, BCG, oral polio, oral typhoid|Strong, lasting response, but can cause vaccine-strain disease",
+       "|Inactivated whole cell|IPV, hepatitis A, pertussis, cholera|Can't cause disease, weaker, needs a primary series",
+       "|Toxoid|Tetanus, diphtheria|Mostly antibody response",
+       "|Subunit, polysaccharide, conjugate|Hepatitis B, HPV, Shingrix, Hib, pneumococcal, MCV-4, meningococcal C|Antibody wanes, boosters needed"
+      ]
+     },
+     {
+      "h": "Who can't get live vaccines",
+      "t": [
+       "- Immunocompromised people.",
+       "- Pregnant women.",
+       "- Neonates.",
+       "Live vaccines are also unstable and need careful storage and handling.",
+       "Healthy children can shed vaccine virus in stool for up to 1 month."
+      ]
+     },
+     {
+      "h": "The autism worry",
+      "t": [
+       "Large studies have found no link between MMR vaccine and autism."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Post-exposure prophylaxis",
@@ -86,7 +224,50 @@
    "l": [
     "W4 11.1",
     "W4 11.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Measles IG within 4 to 6 days is for immunocompromised people, pregnant women and infants under 6 months.",
+      "Maria is pregnant with no measles antibody, and the exposure was 3 days ago, so she is inside the IG window.",
+      "Kai, at 4 months, would also qualify, but he is not an answer here.",
+      "Ben has missed the 72-hour vaccine window, and as a healthy child over 6 months he is not in an IG group."
+     ]
+    },
+    "flow": {
+     "h": "Measles exposure",
+     "s": [
+      "Exposure confirmed",
+      "Up to 72 hours :: vaccine for immunocompetent people over 6 months",
+      "Up to 4 to 6 days :: IG for immunocompromised, pregnant, infants under 6 months",
+      "Past both windows :: watch for symptoms"
+     ]
+    },
+    "near": [
+     1,
+     4
+    ],
+    "more": [
+     {
+      "h": "Post-exposure prophylaxis",
+      "t": [
+       "|Disease|Immunoglobulin|Vaccine",
+       "|Measles|Within 4 to 6 days: immunocompromised, pregnant, infants under 6 months|Within 72 hours: immunocompetent, over 6 months",
+       "|Varicella|Within 96 hours: immunocompromised, pregnant, newborns of non-immune mothers|Within 3 to 5 days: immunocompetent, over 1 year",
+       "|Hepatitis A|Within 2 weeks: immunocompromised, under 6 months, chronic liver disease or over 40|Within 2 weeks: immunocompetent, 6 months to 40 years",
+       "|Rabies|As soon as possible if unvaccinated with a high-risk exposure|As soon as possible: 4 doses, 5 if immunosuppressed, 2 boosters if vaccinated before"
+      ]
+     },
+     {
+      "h": "PrEP versus PEP",
+      "t": [
+       "PrEP is given before an expected high-risk exposure.",
+       "PEP is given after the exposure but before the disease starts.",
+       "HIV PEP is anti-HIV drugs started within 72 hours and taken for 28 days."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Rabies PEP",
@@ -120,7 +301,50 @@
    "l": [
     "W4 11.1",
     "W4 11.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "How many people must be immune depends on how easily the germ spreads.",
+      "Measles has a high R0, so 85% coverage leaves enough susceptible children for it to spread.",
+      "The broken fridge lowers effectiveness a little, but the coverage gap for such a contagious virus is the main reason."
+     ]
+    },
+    "near": [
+     1,
+     4
+    ],
+    "more": [
+     {
+      "h": "Herd immunity",
+      "t": [
+       "Herd immunity is a population's immunity to a specific disease.",
+       "It depends on the share of people who are immune and the chance a susceptible person meets an infected one.",
+       "The share needed depends on how easily the germ spreads.",
+       "Diseases with a high R0, like measles, need higher coverage.",
+       "It protects people who can't be immunized, such as young infants and immunocompromised people."
+      ]
+     },
+     {
+      "h": "Efficacy versus effectiveness",
+      "t": [
+       "|Term|Measured in",
+       "|Efficacy|Vaccinated people in controlled studies",
+       "|Effectiveness|Vaccinated people in the real world",
+       "A broken fridge is a cold chain break, which lowers real-world effectiveness of a live vaccine like measles."
+      ]
+     },
+     {
+      "h": "Why tetanus is different",
+      "t": [
+       "Tetanus spores live in soil and enter through wounds. It does not pass from person to person.",
+       "Each person is protected only by their own vaccine, so herd immunity doesn't apply.",
+       "R0 is the average number of people one case infects in a fully susceptible group. Measles is about 12 to 18, so about 95% must be immune."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "MHC",
@@ -137,7 +361,42 @@
    "l": [
     "W4 11.6",
     "W4 11.7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The virus makes its proteins in the airway cell's cytoplasm.",
+      "Peptides from those cytosolic proteins go on MHC class I by the endogenous pathway, where CD8 cytotoxic T cells read them.",
+      "The dendritic cell that ate free virus used the exogenous pathway and MHC class II to show peptides to helper T cells."
+     ]
+    },
+    "near": [
+     0,
+     2
+    ],
+    "more": [
+     {
+      "h": "MHC class I versus class II",
+      "t": [
+       "|Feature|Class I|Class II",
+       "|Found on|All nucleated cells|Dendritic cells, macrophages, some immune cells",
+       "|Binds|CD8 cytotoxic T cells|CD4 helper T cells",
+       "|Pathway|Endogenous, from cytosolic proteins|Exogenous, from taken-up proteins",
+       "|Genes|HLA-A, B, C|HLA-DP, DQ, DR"
+      ]
+     },
+     {
+      "h": "NK cells versus CD8 T cells",
+      "t": [
+       "|Feature|NK cell|CD8 T cell",
+       "|Immunity|Innate|Adaptive",
+       "|Recognizes|Signs of cell stress|Specific antigen on MHC class I",
+       "|Kills with|Perforin, granzyme, FasL|Perforin, granzyme, FasL",
+       "NK cells also kill antibody-coated cells by antibody-dependent cell cytotoxicity."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Immunity",
@@ -154,7 +413,51 @@
    "l": [
     "W4 11.5",
     "W4 11.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The first cells, neutrophils and macrophages, are innate and act within hours.",
+      "They see general signs of infection. Pattern recognition receptors, such as Toll-like receptors, detect PAMPs on the bacteria.",
+      "Antibodies to one exact bacterial protein came a week later, from adaptive immunity."
+     ]
+    },
+    "near": [
+     2,
+     0
+    ],
+    "more": [
+     {
+      "h": "Innate versus adaptive immunity",
+      "t": [
+       "|Feature|Innate|Adaptive",
+       "|Onset|Immediately or within hours|Develops over time",
+       "|Targets|General signs of infection or injury|Very specific antigens",
+       "|Receptors|PRRs: Toll-like, C-type lectin, NOD-like, RIG-I|T-cell and B-cell receptors",
+       "|Phagocytosis|Through PRRs|Through Fc receptors on antibody-coated targets",
+       "|Killing|NK cells|CD8 T cells"
+      ]
+     },
+     {
+      "h": "PAMPs and DAMPs",
+      "t": [
+       "PAMPs are microbe parts, such as viral or bacterial DNA or RNA, lipids and carbohydrates.",
+       "DAMPs are danger signals from damaged cells, or cell parts in the wrong place.",
+       "Both start non-specific inflammation."
+      ]
+     },
+     {
+      "h": "Inflammation",
+      "t": [
+       "Signs are swelling, redness, heat, pain and loss of function. Systemic inflammation is sepsis.",
+       "|Phase|What happens",
+       "|Acute|Tissue repair, healing, clearing local pathogens",
+       "|Resolution|Cytokines shift, M1 to M2 macrophages",
+       "|Chronic|Remodelling and loss of function over time"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "School readiness",
@@ -207,7 +510,60 @@
    "l": [
     "W4 5.5",
     "W4 C"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Liam's tantrums are brief, set off by hearing no, and he recovers on his own.",
+      "Tantrums at 18 to 36 months are a normal part of asserting independence and can include breath-holding.",
+      "He has never lost consciousness, stiffened or jerked, and his development and exam are normal, so a seizure workup isn't needed."
+     ]
+    },
+    "flow": {
+     "h": "Approach to a child's behaviour",
+     "s": [
+      "History with the ABCs :: antecedent, behaviour, consequence",
+      "Assess development :: use assessment tools",
+      "Physical exam :: look for hidden physical causes",
+      "Typical behaviour :: anticipatory guidance",
+      "Atypical behaviour :: more assessment and specific treatment"
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Temper tantrums",
+      "t": [
+       "Most common at 18 to 36 months, as children assert independence and test limits.",
+       "They are brief, under 5 minutes, improve with age and may include breath-holding.",
+       "Manage with careful evaluation and parent behaviour strategies.",
+       "Consider sensory problems, communication disorders, seizures, abuse or neglect, family violence, unrealistic expectations, neurological conditions and emerging mental health disorders."
+      ]
+     },
+     {
+      "h": "Breath-holding spells",
+      "t": [
+       "Blue spells follow crying or anger. The child may briefly go limp and then recovers alone.",
+       "They usually stop by age 5 or 6. Iron deficiency can make them worse."
+      ],
+      "out": 1
+     },
+     {
+      "h": "Common childhood behaviours",
+      "t": [
+       "|Behaviour|Who|Management",
+       "|Colic|5 to 20% of young infants|Look for causes of discomfort, reassure, give parents respite",
+       "|Night waking|25% of children|Sleep hygiene, limits, no bottle after 12 months",
+       "|Headbanging|Under 2 years|Time-in, redirection, distraction",
+       "|Infant masturbation|Most children|Evaluation, caregiver education, time-in, redirection",
+       "|Tantrums|18 to 36 months|Parent behaviour strategies",
+       "|School avoidance|5% of children|Return to school, manage anxiety, address what rewards staying home"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Adolescent development",
@@ -224,7 +580,48 @@
    "l": [
     "W4 4.5",
     "W4 4.7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Girls start their growth spurt at 10.5 years and peak at 12. Boys start at 12.5 and peak at 14.",
+      "At 12, Ava is in her spurt and Max hasn't begun.",
+      "Ava's breasts at 10 are within the normal 8 to 13, and Max's testes can start enlarging any time from 9 to 14.",
+      "Max staying on his percentile line with a late-bloomer father fits normal timing, not growth hormone deficiency."
+     ]
+    },
+    "near": [
+     4,
+     0
+    ],
+    "more": [
+     {
+      "h": "Puberty by sex",
+      "t": [
+       "|Feature|Females|Males",
+       "|Growth spurt starts|10.5 years|12.5 years",
+       "|Peak height velocity|12 years|14 years",
+       "|First sign|Breasts at 8 to 13|Testicular enlargement at 9 to 14",
+       "|Body change|More fat, wider hips|Less fat, more muscle, wider shoulders"
+      ]
+     },
+     {
+      "h": "Constitutional delay",
+      "t": [
+       "A healthy boy who tracks his percentile and has a late-bloomer parent likely has constitutional delay of growth and puberty.",
+       "He usually reaches a normal adult height. Testing is for boys with no testicular growth by 14 or who fall off their curve."
+      ],
+      "out": 1
+     },
+     {
+      "h": "The adolescent brain",
+      "t": [
+       "The prefrontal cortex, which runs executive function, matures later than the limbic regions.",
+       "That fits stronger reward seeking and weaker emotion regulation in teens."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Acculturation",
@@ -258,7 +655,45 @@
    "e": "Correct: B. Pathways describe a sequence where one stage of life influences the probability of later exposures. Early adversity set off a path toward more adversity.\nA: Accumulation is multiple exposures combining over time. That is the second student's idea. Right for: many separate exposures adding up over life.\nC: The prevention paradox concerns population prevention. Right for: a measure that helps the population but each person little.\nD: A critical period refers to brain development, such as vision. Right for: a window where a missed stimulus causes a permanent deficit.\nE: Latency is one exposure affecting health decades later despite intervening experiences. That is the first student's idea. Right for: one early exposure with an effect decades later.\nRed herring: Both students' ideas are valid life course concepts, which tempts latency or accumulation. The question asks about each problem leading to the next, which is pathways.\nTakeaway: Childhood toxic stress alters brain development and causes negative coping skills.",
    "l": [
     "W4 7.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Marcus describes a chain: a violent home with heavy drinking, early drinking with older friends, leaving school, then low-paid work.",
+      "Pathways means one stage of life changes the odds of exposures later, setting off a sequence of adversity.",
+      "The two students described latency and accumulation instead."
+     ]
+    },
+    "near": [
+     0,
+     4
+    ],
+    "more": [
+     {
+      "h": "Life course models",
+      "t": [
+       "|Model|Meaning",
+       "|Latency|One exposure affects health years later, despite what happens in between",
+       "|Accumulation|Many exposures add up to larger effects",
+       "|Pathways|One stage raises the odds of exposures later, a chain of adversity"
+      ]
+     },
+     {
+      "h": "Childhood experiences and health",
+      "t": [
+       "Toxic stress changes brain development.",
+       "It can lead to negative coping skills.",
+       "Adverse childhood experiences affect health across the whole lifespan."
+      ]
+     },
+     {
+      "h": "Social determinants of health",
+      "t": [
+       "Income and social status, work conditions, education and literacy, childhood experiences, physical environments, social supports and coping, healthy behaviours, access to services, biology and genes, gender, culture, and race and racism."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Disability news",
@@ -274,7 +709,42 @@
    "e": "Correct: A. The informing interview works best when the provider is familiar to the parents, both parents are present, the diagnosis is given in a timely manner and time is available later to review it.\nB: The provider should be familiar to the parents. Right for: no case.\nC: Both parents should be present, and a phone call loses the in-person setting. Right for: no case.\nD: Both parents should be present. Right for: no case.\nE: The diagnosis should be given in a timely manner. Right for: no case.\nRed herring: The mother's anxiety and the resident's suggestion tempt a quick phone call. Waiting a short time for both parents meets the principles while staying timely.\nTakeaway: Giving news: introduce self, sit down, warning phrase, get to the point, allow time, be comfortable with silence.",
    "l": [
     "W4 8.8"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The informing interview works best with a provider the parents know, both parents present, a timely diagnosis and time later to go over it.",
+      "Meeting both parents soon in person, with a follow-up booked, meets all four.",
+      "A phone call to the mother alone leaves the father out of the first conversation."
+     ]
+    },
+    "flow": {
+     "h": "Giving news of a disability",
+     "s": [
+      "Introduce yourself",
+      "Sit down :: if the parents agree",
+      "Warning phrase",
+      "Get to the point quickly",
+      "Allow time :: let them take it in",
+      "Stay present :: be comfortable with silence"
+     ]
+    },
+    "near": [
+     2,
+     3
+    ],
+    "more": [
+     {
+      "h": "The informing interview",
+      "t": [
+       "- A provider the parents know.",
+       "- Both parents present.",
+       "- The diagnosis given in a timely way.",
+       "- Time at later meetings to go over it again."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Interventions",
@@ -291,7 +761,36 @@
    "l": [
     "W4 5.5",
     "W4 7.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Midstream work cuts exposure to hazards by improving living or working conditions at a local or regional level.",
+      "Repairing mould with the city changes the cause of the asthma in those buildings.",
+      "The social worker helps families reach services, which is downstream. A national housing strategy is upstream."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Upstream, midstream and downstream",
+      "t": [
+       "|Level|Aim|Scale",
+       "|Upstream|Reform structures that share out wealth, power and opportunity|National policy, changes the causes of the causes",
+       "|Midstream|Cut exposure to hazards or promote healthy behaviour|Regional or local, changes the causes",
+       "|Downstream|Fair access to health and social services|Individuals and families, changes the effects"
+      ]
+     },
+     {
+      "h": "Social determinants of health",
+      "t": [
+       "Income and social status, work conditions, education and literacy, childhood experiences, physical environments, social supports and coping, healthy behaviours, access to services, biology and genes, gender, culture, and race and racism."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "School avoidance",
@@ -324,7 +823,40 @@
    "e": "Correct: B. Neutralization blocks the biological activity of the antigen by binding to its surface.\nA: ADCC is NK cell killing of antibody-coated cells. Right for: NK cells killing a coated infected cell.\nC: Opsonization helps phagocytosis, which is the student's idea. Right for: antibody coating a bacterium so phagocytes eat it.\nD: Complement activation attracts immune cells and aids phagocytosis. Right for: antibody starting the classical complement cascade.\nRed herring: The student's phagocyte idea tempts opsonization.",
    "l": [
     "W4 11.7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Neutralizing antibodies bind the toxin's surface and block its activity before it reaches nerves.",
+      "Tetanus toxoid trained the body to make them years earlier.",
+      "Opsonization helps phagocytes eat a target, but it isn't what stops the toxin working."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "What antibodies do",
+      "t": [
+       "- Neutralize: bind the antigen's surface and block its activity.",
+       "- Opsonize: coat the pathogen so phagocytes eat it.",
+       "- Help recognition: bind immune cells with Fc receptors, as in antibody-dependent cell cytotoxicity.",
+       "- Activate complement: drives phagocytosis and draws in other immune cells."
+      ]
+     },
+     {
+      "h": "Vaccine types",
+      "t": [
+       "|Type|Examples|Key point",
+       "|Live attenuated|Measles, varicella, rotavirus, yellow fever, BCG, oral polio, oral typhoid|Strong, lasting response, but can cause vaccine-strain disease",
+       "|Inactivated whole cell|IPV, hepatitis A, pertussis, cholera|Can't cause disease, weaker, needs a primary series",
+       "|Toxoid|Tetanus, diphtheria|Mostly antibody response",
+       "|Subunit, polysaccharide, conjugate|Hepatitis B, HPV, Shingrix, Hib, pneumococcal, MCV-4, meningococcal C|Antibody wanes, boosters needed"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Immunization",
@@ -372,7 +904,37 @@
    "l": [
     "W4 11.3",
     "W4 11.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Rotavirus is the only oral vaccine on Canada's routine schedule.",
+      "Oral polio is not routine in Canada."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Not routine in Canada",
+      "t": [
+       "Oral polio, yellow fever, shingles, salmonella, Japanese encephalitis, hepatitis A, meningococcal B, polysaccharide pneumococcal and BCG.",
+       "Rotavirus is the only routine oral vaccine. It is live, so infants can shed it in stool for up to 1 month."
+      ]
+     },
+     {
+      "h": "Vaccine types",
+      "t": [
+       "|Type|Examples|Key point",
+       "|Live attenuated|Measles, varicella, rotavirus, yellow fever, BCG, oral polio, oral typhoid|Strong, lasting response, but can cause vaccine-strain disease",
+       "|Inactivated whole cell|IPV, hepatitis A, pertussis, cholera|Can't cause disease, weaker, needs a primary series",
+       "|Toxoid|Tetanus, diphtheria|Mostly antibody response",
+       "|Subunit, polysaccharide, conjugate|Hepatitis B, HPV, Shingrix, Hib, pneumococcal, MCV-4, meningococcal C|Antibody wanes, boosters needed"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cytotoxicity",
@@ -387,7 +949,38 @@
    "e": "Correct: D. NK cells kill with perforin, granzyme and FasL, recognizing evidence of cell stress, as part of innate immunity.\nA: CD8 T cells need a specific antigen on MHC class I. Right for: killing a virus-infected cell that shows viral peptide on MHC I.\nB: CD4 T cells produce cytokines. Right for: helping B cells and macrophages with cytokines.\nC: B cells make antibodies. Right for: making antibody to a specific antigen.\nRed herring: Shared perforin and granzyme tempt CD8 T cells.",
    "l": [
     "W4 11.7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "NK cells kill stressed cells with perforin, granzyme and FasL as part of innate immunity.",
+      "They need no specific antigen on MHC class I. CD8 T cells do, so a cell that stops showing normal markers can escape them."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "NK cells versus CD8 T cells",
+      "t": [
+       "|Feature|NK cell|CD8 T cell",
+       "|Immunity|Innate|Adaptive",
+       "|Recognizes|Signs of cell stress|Specific antigen on MHC class I",
+       "|Kills with|Perforin, granzyme, FasL|Perforin, granzyme, FasL",
+       "NK cells also kill antibody-coated cells by antibody-dependent cell cytotoxicity."
+      ]
+     },
+     {
+      "h": "Missing self",
+      "t": [
+       "Many tumour and virus-infected cells lower MHC class I to hide from CD8 T cells.",
+       "Normal MHC class I holds NK cells back, so losing it frees them to kill."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Freud",
@@ -402,7 +995,41 @@
    "e": "Correct: B. The latency stage runs from 6 years to puberty, when children interact mostly with same-sex peers.\nA: Anal is 2 to 3 years, with potty training. Right for: a toddler during toilet training.\nC: Phallic is 3 to 6 years, with attachment to the opposite-sex parent. Right for: a preschooler attached to the opposite-sex parent.\nD: Genital is beyond puberty. Right for: an adolescent after puberty.\nRed herring: His age near 6 tempts phallic.",
    "l": [
     "W4 4.7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Freud's latency stage runs from 6 years to puberty.",
+      "Children in latency mostly play with same-sex peers, so his behaviour is expected."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Freud's psychosexual stages",
+      "t": [
+       "|Stage|Age|Feature",
+       "|Oral|0 to 1|Pleasure from sucking and tasting",
+       "|Anal|2 to 3|Potty training",
+       "|Phallic|3 to 6|Attachment to the opposite-sex parent",
+       "|Latency|6 to puberty|Mostly same-sex peers",
+       "|Genital|After puberty|Attraction to partners",
+       "Id is instinct, ego is reality and superego is morality."
+      ]
+     },
+     {
+      "h": "School-age development, 6 to 12",
+      "t": [
+       "- Children start to separate from their parents.",
+       "- Peers become important.",
+       "- They play rule-based games.",
+       "- Attention span grows."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Aggression",
@@ -434,7 +1061,40 @@
    "e": "Correct: C. Night waking is managed with sleep hygiene, appropriate limit setting, eliminating the bottle at 12 months, and reassurance.\nA: Medication is not in the management plan. Right for: no case.\nB: Bottles and sippy cups are discouraged after 12 months. Right for: no case.\nD: Cereal in the bottle keeps the bottle habit. Right for: no case.\nRed herring: The neighbour's advice tempts a feeding fix.",
    "l": [
     "W4 5.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Night waking affects about 25% of children, and sleep patterns vary a lot.",
+      "Management is sleep hygiene, limit setting, stopping the bottle by 12 months, and reassurance.",
+      "At 14 months, the night bottle keeps the waking going, and a sippy cup of milk only swaps the container."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Common childhood behaviours",
+      "t": [
+       "|Behaviour|Who|Management",
+       "|Colic|5 to 20% of young infants|Look for causes of discomfort, reassure, give parents respite",
+       "|Night waking|25% of children|Sleep hygiene, limits, no bottle after 12 months",
+       "|Headbanging|Under 2 years|Time-in, redirection, distraction",
+       "|Infant masturbation|Most children|Evaluation, caregiver education, time-in, redirection",
+       "|Tantrums|18 to 36 months|Parent behaviour strategies",
+       "|School avoidance|5% of children|Return to school, manage anxiety, address what rewards staying home"
+      ]
+     },
+     {
+      "h": "Cereal in the bottle",
+      "t": [
+       "Adding cereal to a bottle raises choking risk and does not help sleep."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Learning disability",
@@ -450,7 +1110,42 @@
    "l": [
     "W4 5.3",
     "W4 8.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A specific learning disability needs a significant academic deficit, 2 grades below expectations.",
+      "He reads 1 grade behind, so he doesn't meet it now."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Specific learning disability",
+      "t": [
+       "Diagnosis needs a significant academic deficit, 2 grades below expectations.",
+       "Mild deficits may not show until school age, as school demands rise.",
+       "Learning disabilities, behaviour disorders and intellectual disability often first become clear during the school years."
+      ]
+     },
+     {
+      "h": "Factors in school readiness",
+      "t": [
+       "|Area|What it means",
+       "|Physical|Hearing, vision, chronic conditions",
+       "|Attitude|Knows school matters, can delay gratification a little",
+       "|Attention|Sits and attends, knows when to interrupt, listens",
+       "|Emotional|Tolerates separation, accepts correction, makes friends",
+       "|Cognitive|Earlier milestones reached",
+       "|Cultural|Family values school, home and school agree",
+       "|Academic|Rhyming, fine motor skill, number concepts",
+       "A child who isn't ready may do well with smaller groups, help with specific deficits, delayed entry or special programming."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Adolescent sexual health",
@@ -465,7 +1160,37 @@
    "e": "Correct: A. The 7Ps are partners, practices, protection from STIs, past history of STIs, pregnancy, permission and personal identity.\nB: Partners and practices were already asked. Right for: no case.\nC: Puberty, pressure and pain are not in the 7Ps. Right for: no case.\nD: Parents, pain and periods are not in the 7Ps. Right for: no case.\nRed herring: The birth control question tempts pills.",
    "l": [
     "W4 3.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The 7Ps are partners, practices, protection from STIs, past STIs, pregnancy, permission and personal identity.",
+      "After the first four, pregnancy, permission and personal identity remain."
+     ]
+    },
+    "more": [
+     {
+      "h": "Goals of a well adolescent visit",
+      "t": [
+       "- Growth.",
+       "- The patient's own concerns.",
+       "- Sexual health with the 7Ps: partners, practices, protection from STIs, past STIs, pregnancy, permission, personal identity.",
+       "- Physical, social, mental and emotional health, including risk-taking.",
+       "- A therapeutic relationship, with confidentiality and its limits."
+      ]
+     },
+     {
+      "h": "The developmental approach with teens",
+      "t": [
+       "- Explain confidentiality and their capacity to make treatment decisions.",
+       "- Interview without parents, and encourage working with parents when it is safe.",
+       "- Ask open-ended questions and avoid jargon.",
+       "- Check what the youth understands about their health.",
+       "- Keep self-image, adherence and the move to adult care in mind."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Ideal vaccine",
@@ -480,7 +1205,34 @@
    "e": "Correct: C. An ideal vaccine gives lifelong protection after a single dose given at birth, and is stable during shipment and storage.\nA: The ideal is a single dose. Right for: no case.\nB: The ideal is easy to administer. Right for: no case.\nD: The ideal is stable during shipment and storage. Right for: no case.\nRed herring: The colleague's comment tempts accepting multiple doses.",
    "l": [
     "W4 11.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "An ideal vaccine gives lifelong protection after one dose that can be given at birth.",
+      "It is also safe, cheap, stable in shipping and storage, and easy to give."
+     ]
+    },
+    "more": [
+     {
+      "h": "The ideal vaccine",
+      "t": [
+       "- Safe, with few side effects.",
+       "- Lifelong protection after one dose that can be given at birth.",
+       "- Cheap.",
+       "- Stable in shipping and storage.",
+       "- Easy to give."
+      ]
+     },
+     {
+      "h": "What vaccines do",
+      "t": [
+       "- Individual level: protect the immunized person from the disease.",
+       "- Population level: cut how often the disease occurs and shield susceptible people from exposure."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Inflammation",
@@ -495,7 +1247,39 @@
    "e": "Correct: D. Resolution involves shifts in cytokines and M1 to M2 macrophages.\nA: The direction is reversed. Right for: no case, M1 cells drive early inflammation.\nB: Remodelling with loss of function is chronic inflammation. Right for: chronic inflammation.\nC: Neutrophils arrive in acute inflammation. Right for: the first hours of acute inflammation.\nRed herring: The student's reversed order tempts M2 to M1.",
    "l": [
     "W4 11.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Inflammation resolves as cytokines shift and macrophages change from M1 to M2.",
+      "Remodelling with loss of function is chronic inflammation, not resolution."
+     ]
+    },
+    "near": [
+     0,
+     1
+    ],
+    "more": [
+     {
+      "h": "Inflammation",
+      "t": [
+       "Signs are swelling, redness, heat, pain and loss of function. Systemic inflammation is sepsis.",
+       "|Phase|What happens",
+       "|Acute|Tissue repair, healing, clearing local pathogens",
+       "|Resolution|Cytokines shift, M1 to M2 macrophages",
+       "|Chronic|Remodelling and loss of function over time"
+      ]
+     },
+     {
+      "h": "M1 and M2 macrophages",
+      "t": [
+       "M1 macrophages kill microbes and drive inflammation.",
+       "M2 macrophages clear debris and support tissue repair."
+      ],
+      "out": 1
+     }
+    ]
+   }
   }
  ],
  "objectives": {

@@ -17,7 +17,31 @@
    "l": [
     "W2 7.3",
     "W2 5.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Hypermobile joints, stretchy skin, easy bruising and wide scars fit Ehlers-Danlos.",
+      "The biopsy shows misaligned, poorly packed collagen fibrils."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Connective tissue and bone disorders",
+      "t": [
+       "|Condition|Key features|Cause",
+       "|Ehlers-Danlos|Hypermobile joints, stretchy skin|Misaligned collagen fibrils, lysyl hydroxylase or procollagen peptidase defect",
+       "|Marfan|Cardiovascular and skeletal problems|Fibrillin 1 mutation, elastic fibers disorganized",
+       "|Osteogenesis imperfecta|Fractures, blue-grey sclerae, hearing loss, grey teeth|Autosomal dominant, type I collagen",
+       "|Achondroplasia|Short stature|Autosomal dominant FGFR3 gain of function",
+       "|Scleroderma|Hard, tight skin|Autoimmune, excess collagen"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Connective tissue disease",
@@ -33,7 +57,38 @@
    "e": "Correct: B. Repeated fractures, blue-grey sclerae, early hearing loss in a parent and dentinogenesis imperfecta fit osteogenesis imperfecta, an autosomal dominant type I collagen disorder.\nA: Achondroplasia causes short stature. He is on the 25th percentile. Right for: short limbs and short stature with an FGFR3 mutation.\nC: Scleroderma causes skin hardening, which he lacks. Right for: tight, hard skin from excess collagen.\nD: Ehlers-Danlos causes joint hypermobility and hyperelastic skin. His skin and joints are normal. Right for: loose joints and stretchy skin with poorly packed collagen.\nE: Marfan syndrome causes cardiovascular and skeletal disease with loss of elastic fiber organization, not fractures with blue sclera. Right for: a tall patient with a fibrillin 1 mutation.\nRed herring: The social worker's concern tempts non-accidental injury, and his height on the 25th percentile tempts achondroplasia. Blue-grey sclerae, grey teeth and his mother's fractures and hearing loss point to a dominant collagen disorder.\nTakeaway: Osteogenesis imperfecta: bone fractures, blue or grey sclera, hearing loss, dentinogenesis imperfecta.",
    "l": [
     "W2 7.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Repeated fractures, grey teeth and a mother with fractures and early hearing loss fit osteogenesis imperfecta.",
+      "It is an autosomal dominant type I collagen disorder."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Connective tissue and bone disorders",
+      "t": [
+       "|Condition|Key features|Cause",
+       "|Ehlers-Danlos|Hypermobile joints, stretchy skin|Misaligned collagen fibrils, lysyl hydroxylase or procollagen peptidase defect",
+       "|Marfan|Cardiovascular and skeletal problems|Fibrillin 1 mutation, elastic fibers disorganized",
+       "|Osteogenesis imperfecta|Fractures, blue-grey sclerae, hearing loss, grey teeth|Autosomal dominant, type I collagen",
+       "|Achondroplasia|Short stature|Autosomal dominant FGFR3 gain of function",
+       "|Scleroderma|Hard, tight skin|Autoimmune, excess collagen"
+      ]
+     },
+     {
+      "h": "OI or abuse",
+      "t": [
+       "Blue-grey sclerae, grey teeth and a parent with fractures and early hearing loss point to OI.",
+       "Normal skin and joints argue against Ehlers-Danlos."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Neuromuscular junction",
@@ -67,7 +122,48 @@
    "e": "Correct: E. Ocular myasthenia, ptosis, diplopia, trouble swallowing and dysarthria that fatigue with use fit myasthenia gravis. Transmission fails at low ACh quantal release or rundown, which repetitive nerve stimulation shows.\nA: Scleroderma hardens skin. Her aunt's diagnosis is not her own. Right for: tight, hard skin from excess collagen.\nB: Lambert-Eaton is an attack on voltage-gated Ca2+ channels. Her antibodies are negative. Right for: weakness that improves with use and Ca2+ channel antibodies.\nC: Becker dystrophy causes progressive muscle degeneration, not fatigable ptosis. Right for: an X-linked in-frame dystrophin mutation with slow leg weakness.\nD: Charcot Marie Tooth causes progressive weakness and atrophy. Her nerve conduction is normal. Right for: distal wasting with abnormal nerve conduction and a connexin 32 mutation.\nRed herring: Her aunt's scleroderma and her recent viral illness are distractors. Fatigable eye and bulbar weakness with a decrement on repetitive stimulation point to myasthenia gravis.\nTakeaway: Myasthenia gravis: do repetitive nerve stimulation.",
    "l": [
     "W2 4.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Ptosis, double vision, choking and slurred speech that worsen with use fit myasthenia gravis.",
+      "Repetitive stimulation shows a decrement as ACh release runs down."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Nerve, junction and muscle disorders",
+      "t": [
+       "|Condition|Site|Clue",
+       "|Myasthenia gravis|NMJ|Fatigable ptosis, diplopia, swallowing, decrement on repetitive stimulation",
+       "|Lambert-Eaton|NMJ|Autoimmune attack on V.G. Ca2+ channels",
+       "|Charcot Marie Tooth|Nerve|Connexin 32 mutation, abnormal nerve conduction",
+       "|Duchenne|Muscle|X-linked frameshift, genetic lethal",
+       "|Becker|Muscle|X-linked in-frame, not genetic lethal"
+      ]
+     },
+     {
+      "h": "Reading electrodiagnostic tests",
+      "t": [
+       "|Problem|Nerve conduction|Muscle amplitude",
+       "|Myopathy|Can be normal|Reduced",
+       "|Neuropathy|Abnormal, especially demyelination|Varies",
+       "Repetitive nerve stimulation tests the NMJ."
+      ]
+     },
+     {
+      "h": "What drives myasthenia gravis",
+      "t": [
+       "Antibodies block or destroy ACh receptors on the end plate.",
+       "Each nerve impulse then opens fewer channels, so muscles tire with use."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Electrodiagnostic testing",
@@ -84,7 +180,49 @@
    "l": [
     "W2 4.6",
     "W2 4.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "An X-linked in-frame mutation with slow weakness and an uncle still working at 48 fits Becker.",
+      "Normal nerve conduction with low muscle amplitude is a myopathy pattern."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Nerve, junction and muscle disorders",
+      "t": [
+       "|Condition|Site|Clue",
+       "|Myasthenia gravis|NMJ|Fatigable ptosis, diplopia, swallowing, decrement on repetitive stimulation",
+       "|Lambert-Eaton|NMJ|Autoimmune attack on V.G. Ca2+ channels",
+       "|Charcot Marie Tooth|Nerve|Connexin 32 mutation, abnormal nerve conduction",
+       "|Duchenne|Muscle|X-linked frameshift, genetic lethal",
+       "|Becker|Muscle|X-linked in-frame, not genetic lethal"
+      ]
+     },
+     {
+      "h": "Reading electrodiagnostic tests",
+      "t": [
+       "|Problem|Nerve conduction|Muscle amplitude",
+       "|Myopathy|Can be normal|Reduced",
+       "|Neuropathy|Abnormal, especially demyelination|Varies",
+       "Repetitive nerve stimulation tests the NMJ."
+      ]
+     },
+     {
+      "h": "Frameshift versus in-frame",
+      "t": [
+       "A frameshift scrambles the rest of the dystrophin code, so almost none is made.",
+       "An in-frame deletion keeps the reading frame, so a shorter, partly working protein is made.",
+       "That is why Becker is milder and later."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Body fluids",
@@ -101,7 +239,49 @@
    "l": [
     "W2 2.7",
     "W2 2.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Sweat loses water more than salt, so the ECF becomes concentrated.",
+      "Water leaves cells, so both ECF and ICF shrink."
+     ]
+    },
+    "flow": {
+     "h": "Sweating to shrunken cells",
+     "s": [
+      "Sweat loses water more than salt",
+      "ECF becomes hyperosmotic :: Na+ 151",
+      "Water leaves cells by osmosis",
+      "ECF and ICF both shrink"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Darrow-Yannet patterns",
+      "t": [
+       "|Change|ECF volume|ICF volume|Osmolality",
+       "|Lose water more than salt|Down|Down|Up",
+       "|Gain plain water|Up|Up|Down",
+       "|Gain isotonic fluid|Up|Same|Same",
+       "|Lose isotonic fluid|Down|Same|Same",
+       "Changes always start in the ECF."
+      ],
+      "out": 1
+     },
+     {
+      "h": "Body fluid compartments",
+      "t": [
+       "Total body water is about 60% of body weight.",
+       "ICF holds most of the water and is high in K+. ECF is high in Na+ and Cl-.",
+       "Normal ECF osmolarity is 290 mOsM."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Body fluids",
@@ -118,7 +298,48 @@
    "l": [
     "W2 2.6",
     "W2 3.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Plain water dilutes the ECF.",
+      "Water moves into the more concentrated cells, so they swell."
+     ]
+    },
+    "flow": {
+     "h": "Plain water to swollen cells",
+     "s": [
+      "Large volumes of plain water",
+      "ECF diluted :: Na+ 124",
+      "Water moves into cells by osmosis",
+      "Cells swell"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Darrow-Yannet patterns",
+      "t": [
+       "|Change|ECF volume|ICF volume|Osmolality",
+       "|Lose water more than salt|Down|Down|Up",
+       "|Gain plain water|Up|Up|Down",
+       "|Gain isotonic fluid|Up|Same|Same",
+       "|Lose isotonic fluid|Down|Same|Same",
+       "Changes always start in the ECF."
+      ],
+      "out": 1
+     },
+     {
+      "h": "Why she became confused",
+      "t": [
+       "Brain cells swell in a closed skull, which causes nausea and confusion."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Imaging",
@@ -153,7 +374,36 @@
    "l": [
     "W2 9.3",
     "W2 9.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Long TE and long TR is T2 weighting, where fluid and swelling are bright.",
+      "Proton density uses a short TE."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "MRI weightings",
+      "t": [
+       "|Weighting|TE and TR|Best for",
+       "|T1|Both short|Fat, mostly grey and black image",
+       "|T2|Both long|Fluid and damaged tissue, bright",
+       "|Proton density|Short TE, long TR|Cartilage, tendon, joints"
+      ]
+     },
+     {
+      "h": "MRI facts",
+      "t": [
+       "Most expensive and slowest to produce an image.",
+       "Contraindicated with cardiac pacemakers, cochlear implants and ferromagnetic implants."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Study design",
@@ -169,7 +419,40 @@
    "e": "Correct: C. Cases are compared with controls with respect to exposure. Newly diagnosed cases are incident cases, which identify risk factors but require waiting and exclude deaths.\nA: A prospective cohort confirms exposure as it occurs during the study. Right for: following night workers and day workers forward to see who gets cancer.\nB: Prevalent cases have been diagnosed for a period of time and allow the study to start right away. Right for: using women diagnosed years ago, as the first reviewer asks.\nD: A retrospective cohort confirms exposure from past records and follows exposed and unexposed groups to the outcome. This study starts from the outcome. Right for: starting from past exposure records and looking forward to cancer.\nE: A cross-sectional study measures exposure and outcome at the same point in time. Right for: a one-time survey of shift work and cancer.\nRed herring: The second reviewer's comment about past exposure tempts retrospective cohort. Groups chosen by disease status make it case-control.\nTakeaway: Prevalent cases tend to identify characteristics of survival rather than risk.",
    "l": [
     "W2 10.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Cases with cancer are compared with controls for past shift work, so it is case-control.",
+      "Newly diagnosed cases are incident cases."
+     ]
+    },
+    "near": [
+     1,
+     3
+    ],
+    "more": [
+     {
+      "h": "Incident or prevalent cases",
+      "t": [
+       "|Cases|Strength|Weakness",
+       "|Incident (new)|Identifies risk factors|Must wait, misses deaths",
+       "|Prevalent (existing)|Start right away|May find traits of survival"
+      ]
+     },
+     {
+      "h": "Study designs",
+      "t": [
+       "|Design|Key feature",
+       "|Prospective cohort|Exposure confirmed as it happens",
+       "|Retrospective cohort|Exposure taken from past records, groups defined by exposure",
+       "|Case-control|Cases compared with controls for past exposure",
+       "|Cross-sectional|Exposure and outcome at one time",
+       "|Case report or series|No control group"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Study design",
@@ -204,7 +487,30 @@
    "l": [
     "W2 10.3",
     "W2 10.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Sensitivity is true positives over everyone with the disease: 180 / 200 = 90%."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Working the 2 by 2 table",
+      "t": [
+       "|Result|Disease|No disease",
+       "|Positive|180|80",
+       "|Negative|20|720",
+       "Sensitivity = 180 / 200 = 90%.",
+       "Specificity = 720 / 800 = 90%.",
+       "PPV = 180 / 260 = 69%, which is the trap."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cell transport",
@@ -221,7 +527,25 @@
    "l": [
     "W2 3.2",
     "W2 7.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Salty skin, repeated pneumonia, greasy stools and poor weight gain fit cystic fibrosis.",
+      "The CFTR ∆F508 mutation impairs Cl- transport."
+     ]
+    },
+    "more": [
+     {
+      "h": "Cystic fibrosis",
+      "t": [
+       "Salty skin, persistent cough, lung infections, poor weight gain, male infertility.",
+       "Autosomal recessive CFTR mutation, often ∆F508, with impaired Cl- transport.",
+       "Healthy parents can both be carriers."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Action potential",
@@ -238,7 +562,39 @@
    "l": [
     "W2 4.2",
     "W2 4.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A normal stimulus failed and a stronger one worked.",
+      "That is the relative refractory period, when some V.G. Na+ channels have recovered."
+     ]
+    },
+    "flow": {
+     "h": "The action potential",
+     "s": [
+      "Stimulus :: -70 to -55 mV threshold",
+      "V.G. Na+ channels open, Na+ rushes in :: peak +45 mV",
+      "Na+ channels inactivate, K+ channels open, K+ leaves",
+      "Repolarization back toward -70 mV",
+      "K+ channels close slowly :: hyperpolarize to -90 mV",
+      "Channels reset :: back to -70 mV"
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Refractory periods",
+      "t": [
+       "|Period|Channels|Stimulus needed",
+       "|Absolute|V.G. Na+ inactivated|None will work",
+       "|Relative|Some V.G. Na+ recovered|Stronger than normal"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Bone",
@@ -272,7 +628,31 @@
    "e": "Correct: C. Hyaline cartilage gives a smooth surface for joint movement and covers articular ends. It lacks perichondrium, so it regenerates poorly, as in osteoarthritis.\nA: Elastic cartilage gives shape and elasticity in the ear and epiglottis. Right for: the ear and epiglottis.\nB: Dense regular tissue forms tendons and ligaments. Right for: tendons and ligaments.\nD: Hematopoietic tissue is bone marrow, lymph nodes and spleen. Right for: marrow, nodes and spleen.\nE: Fibrocartilage resists compression and forms menisci and intervertebral disks. Right for: his slipped disc and the menisci.\nRed herring: The meniscus and his slipped disc point to fibrocartilage. The articular surface with poor repair is hyaline.\nTakeaway: Hyaline: epiphyseal plates, articular ends, walls of the respiratory system.",
    "l": [
     "W2 5.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Hyaline cartilage covers joint surfaces with type II collagen.",
+      "It lacks perichondrium, so it repairs poorly in osteoarthritis."
+     ]
+    },
+    "near": [
+     4,
+     0
+    ],
+    "more": [
+     {
+      "h": "Three cartilages",
+      "t": [
+       "|Type|Collagen|Where",
+       "|Hyaline|II|Articular ends, growth plates, airways",
+       "|Elastic|II plus elastin|Ear, epiglottis, larynx",
+       "|Fibrocartilage|I and II|Discs, menisci, tendon insertions",
+       "Hyaline lacks perichondrium, so it repairs poorly."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Excitation contraction coupling",
@@ -289,7 +669,39 @@
    "l": [
     "W2 4.5",
     "W2 4.9"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The NMJ and muscle AP work, but Ca2+ can't leave the SR.",
+      "Without Ca2+ on troponin, myosin can't bind actin."
+     ]
+    },
+    "flow": {
+     "h": "Excitation contraction coupling",
+     "s": [
+      "Muscle AP spreads down T-tubules",
+      "Voltage sensors change shape",
+      "SR lateral sac Ca2+ channels open :: blocked here",
+      "Ca2+ binds troponin",
+      "Tropomyosin rolls off myosin binding sites",
+      "Crossbridges form, filaments slide"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "How muscle relaxes",
+      "t": [
+       "Acetylcholinesterase breaks down ACh.",
+       "Ca2+ ATPase pumps Ca2+ back into the SR, which needs ATP.",
+       "Tropomyosin covers the binding sites again."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Genetics of tissue",
@@ -306,7 +718,42 @@
    "l": [
     "W2 7.2",
     "W2 5.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Slow distal weakness and wasting over years with abnormal nerve conduction fits Charcot Marie Tooth.",
+      "The connexin 32 gene codes a gap junction protein."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Nerve, junction and muscle disorders",
+      "t": [
+       "|Condition|Site|Clue",
+       "|Myasthenia gravis|NMJ|Fatigable ptosis, diplopia, swallowing, decrement on repetitive stimulation",
+       "|Lambert-Eaton|NMJ|Autoimmune attack on V.G. Ca2+ channels",
+       "|Charcot Marie Tooth|Nerve|Connexin 32 mutation, abnormal nerve conduction",
+       "|Duchenne|Muscle|X-linked frameshift, genetic lethal",
+       "|Becker|Muscle|X-linked in-frame, not genetic lethal"
+      ]
+     },
+     {
+      "h": "Cell junctions",
+      "t": [
+       "|Junction|Job",
+       "|Tight|Barrier, polarity",
+       "|Adherens|Cell-cell adhesion with cadherins",
+       "|Gap|Communication, channels made of connexins",
+       "|Desmosome|Adhesion to intermediate filaments",
+       "|Hemidesmosome|Cell to basement membrane"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cell junctions",
@@ -338,7 +785,31 @@
    "l": [
     "W2 5.3",
     "W2 6.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Transitional epithelium stretches as the bladder fills."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Where epithelia sit",
+      "t": [
+       "|Epithelium|Example",
+       "|Simple squamous|Vessels, alveoli",
+       "|Simple cuboidal|Renal tubules",
+       "|Simple columnar|Gut, ciliated in bronchi",
+       "|Stratified squamous|Skin, esophagus",
+       "|Pseudostratified ciliated|Trachea",
+       "|Transitional|Bladder, ureters, urethra"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Stains",
@@ -353,7 +824,27 @@
    "e": "Correct: D. Hematoxylin is a basic stain that stains acids blue. DNA, RNA and ribosomes are basophilic.\nA: Hematoxylin is basic, and it stains acids. Right for: no case.\nB: Ribosomes are basophilic and stain blue with hematoxylin. Right for: no case.\nC: Eosin is an acid stain that colours bases pink, such as cytoplasmic proteins. Right for: no case.\nRed herring: The student's claim that blue structures are basic reverses the rule.",
    "l": [
     "W2 6.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Hematoxylin is basic and stains acidic DNA, RNA and ribosomes blue."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "H&E stains",
+      "t": [
+       "|Stain|Type|Colours",
+       "|Hematoxylin|Basic|Acids blue: DNA, RNA, ribosomes",
+       "|Eosin|Acid|Bases pink: cytoplasmic proteins, muscle"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Muscle types",
@@ -368,7 +859,29 @@
    "e": "Correct: C. Multiunit smooth muscle requires nerve stimulation to contract and has no gap junctions, as in the iris.\nA: Skeletal muscle is voluntary and striated. Right for: voluntary muscle attached to bone.\nB: Visceral smooth muscle has spontaneous contractions and gap junctions, as in the intestine. Right for: the intestine wall.\nD: Cardiac muscle is exclusively in the heart and striated. Right for: the heart.\nRed herring: Both being involuntary tempts visceral. The need for nerve firing and no gap junctions marks multiunit.",
    "l": [
     "W2 5.12"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Smooth muscle that needs nerve input and has no gap junctions is multiunit, as in the iris."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Three muscle types",
+      "t": [
+       "|Type|Striated|Control|Nuclei",
+       "|Skeletal|Yes|Voluntary|Many, peripheral",
+       "|Cardiac|Yes|Involuntary|One, central",
+       "|Smooth|No|Involuntary|One, central",
+       "Visceral smooth muscle has gap junctions and spontaneous peristalsis. Multiunit needs nerve input, as in the iris."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Sarcomere",
@@ -401,7 +914,31 @@
    "l": [
     "W2 5.14",
     "W2 6.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "In the CNS, one oligodendrocyte myelinates many axons.",
+      "Schwann cells work in the PNS, which is spared here."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Myelin and support cells",
+      "t": [
+       "|Cell|Where|Job",
+       "|Schwann cell|PNS|Myelinates one segment of one axon",
+       "|Oligodendrocyte|CNS|Myelinates many axons",
+       "|Astrocyte|CNS|Scaffold, blood-brain barrier",
+       "|Microglia|CNS|Phagocytes",
+       "|Ependymal|Ventricles|Lining, moves CSF"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cell transport",
@@ -416,7 +953,31 @@
    "e": "Correct: D. Secondary transport uses the potential energy of a gradient made by primary transport. Same direction is symport.\nA: Facilitated diffusion moves down a gradient, not against it. Right for: glucose moving into a cell down its gradient through a carrier.\nB: Primary transport takes energy directly from ATP. That is the Na+/K+ pump. Right for: the Na+/K+ pump.\nC: Antiport moves substances in opposite directions. Right for: an exchanger such as Na+ in and Ca2+ out.\nRed herring: The Na+/K+ pump in the setup is primary, which tempts B. Glucose uses the Na+ gradient indirectly.",
    "l": [
     "W2 2.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Glucose rides the Na+ gradient made by the pump, in the same direction.",
+      "That is secondary active transport by symport."
+     ]
+    },
+    "near": [
+     1,
+     2
+    ],
+    "more": [
+     {
+      "h": "Membrane transport",
+      "t": [
+       "|Type|Energy",
+       "|Simple diffusion|None, small lipophilic molecules",
+       "|Facilitated diffusion|None, carrier protein",
+       "|Primary active|ATP directly, as in Na+/K+ pump",
+       "|Secondary active|Gradient from primary, symport or antiport"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Resting membrane potential",
@@ -432,7 +993,28 @@
    "l": [
     "W2 2.4",
     "W2 4.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The pump keeps the gradients by moving 3 Na+ out and 2 K+ in.",
+      "Leak K+ channels do most of the work of setting the negative RMP."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Resting membrane potential",
+      "t": [
+       "RMP is about -70 mV.",
+       "The membrane is very permeable to K+, so leak K+ channels make it negative.",
+       "The pump moves 3 Na+ out and 2 K+ in to keep the gradients."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cell signalling",
@@ -463,7 +1045,27 @@
    "e": "Correct: A. Brown fat stores energy for newborns and provides thermoregulation. Its adipocytes are multilocular with abundant mitochondria.\nB: Dense irregular tissue forms the dermis and capsules. Right for: the dermis and organ capsules.\nC: White fat is unilocular and provides insulation and energy storage for adults. Right for: adult fat.\nD: Hyaline cartilage gives shape and flexibility. Right for: joint surfaces and the trachea.\nRed herring: Adult fat tempts the student's picture. The newborn's thermoregulation points to brown fat.",
    "l": [
     "W2 5.10"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Newborns stay warm with brown fat, which has many small droplets and many mitochondria."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Brown and white fat",
+      "t": [
+       "|Fat|Cells|Job",
+       "|Brown|Multilocular, many mitochondria|Newborn energy, heat",
+       "|White|Unilocular|Adult storage, insulation"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Anatomy terms",
@@ -478,7 +1080,28 @@
    "e": "Correct: A. The sagittal plane divides left and right.\nB: The transverse plane divides superior and inferior. Right for: a slice that splits top from bottom.\nC: The coronal plane divides anterior and posterior. Right for: a slice that splits front from back.\nD: Axial is the same as transverse. Right for: a slice that splits top from bottom.\nRed herring: Both sagittal and coronal planes are vertical, which tempts coronal.",
    "l": [
     "W2 8.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A sagittal plane divides left from right."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Body planes",
+      "t": [
+       "|Plane|Divides",
+       "|Sagittal|Left and right",
+       "|Coronal|Front and back",
+       "|Transverse or axial|Top and bottom"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Imaging",
@@ -493,7 +1116,30 @@
    "e": "Correct: B. Air is least dense and black, but bright on ultrasound.\nA: Bone and metal are white on radiographs. Right for: how bone appears on a radiograph.\nC: Air is bright on ultrasound, not black. Right for: how fluid appears on ultrasound.\nD: Soft tissue is grey. Right for: how soft tissue appears on a radiograph.\nRed herring: The student's expectation that air is black everywhere is the trap.",
    "l": [
     "W2 9.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Air is black on a radiograph but bright on ultrasound."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "How tissues look on imaging",
+      "t": [
+       "|Tissue|Radiograph",
+       "|Air|Black, but bright on ultrasound",
+       "|Water|Charcoal",
+       "|Soft tissue|Grey",
+       "|Bone|White",
+       "|Metal|White with beam hardening"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Evidence-based medicine",
@@ -508,7 +1154,27 @@
    "e": "Correct: C. A confounder is an extraneous variable whose presence affects the variables studied so results do not reflect the actual relationship.\nA: Publication bias concerns which studies get published. Right for: positive studies being more likely to be published.\nB: Lead time is the interval between screening diagnosis and clinical diagnosis. Right for: screening that seems to lengthen survival only by earlier diagnosis.\nD: A type II error shows no difference when one exists. Right for: a study that misses a real effect.\nRed herring: Lung cancer and screening language tempt lead time.",
    "l": [
     "W2 10.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Smoking is linked to both coffee and lung cancer, so it distorts the link.",
+      "That makes it a confounder."
+     ]
+    },
+    "more": [
+     {
+      "h": "Error and bias terms",
+      "t": [
+       "|Term|Meaning",
+       "|Confounder|Extra variable distorting the true link",
+       "|Lead time|Time screening moves diagnosis earlier",
+       "|Type I error|Finding a difference that isn't real",
+       "|Type II error|Missing a real difference"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Evidence-based medicine",

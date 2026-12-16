@@ -17,7 +17,43 @@
    "l": [
     "W14 O1",
     "W14 O2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "He worked for hours in 35°C heat in dark clothing. That is a huge heat load.",
+      "His temperature is 41.6°C and did not fall after acetaminophen. Both point to hyperthermia, not fever.",
+      "In hyperthermia the set point stays normal. Heat gain beats heat loss, and his sweating stopped.",
+      "Fever raises the set point through PGE2, which is why antipyretics work on fever and not here."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Fever or hyperthermia",
+      "t": [
+       "|Feature|Fever|Hyperthermia",
+       "|Set point|Raised|Normal",
+       "|Peak|Rarely over 41°C|Can exceed 41°C",
+       "|Antipyretics|Work|Do not work",
+       "|Causes|Infection, inflammation, trauma|Drugs, exercise, heat"
+      ]
+     },
+     {
+      "h": "How the body sheds heat",
+      "t": [
+       "|Effector|Making heat|Losing heat",
+       "|Skin blood flow|Vasoconstriction|Vasodilation",
+       "|Sweat glands|Inhibited|Sweating",
+       "|Shivering|On|Off",
+       "|Behaviour|Heat-seeking, less exposed skin|Cool-seeking, more exposed skin",
+       "In hyperthermia these losses cannot keep up. Once sweating stops, heat builds fast."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Meningitis",
@@ -34,7 +70,41 @@
    "l": [
     "W15 1.3",
     "W14 O5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She has had Neisseria meningitis twice.",
+      "Recurrent systemic Neisseria infection is the pattern of a terminal complement (MAC) deficiency.",
+      "MAC punches holes in Neisseria. Without it, the body cannot kill this organism well.",
+      "C9 deficiency is the most common terminal defect. Humoral defects bring sinus and lung infections, which she does not have."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Complement deficiencies",
+      "t": [
+       "|Deficiency|Picture",
+       "|Early complement|Milder encapsulated infections, most likely to have autoimmunity",
+       "|C3|Opsonization fails, infections with encapsulated organisms",
+       "|Terminal (MAC, C5 to C9)|Most severe, recurrent systemic Neisseria. C9 is most common"
+      ]
+     },
+     {
+      "h": "Primary immunodeficiency by arm",
+      "t": [
+       "|Type|Onset|Typical infections",
+       "|Phagocytic (CGD)|Infancy, early childhood|S. aureus, Serratia, Klebsiella, Pseudomonas, Candida, Aspergillus",
+       "|Complement|Any age|Neisseria, encapsulated bacteria",
+       "|T cell (SCID)|First 6 months|Opportunists: CMV, EBV, VZV, Candida, PJP, mycobacteria",
+       "|Humoral|After 6 months or adulthood|Encapsulated bacteria, Giardia, enterovirus"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Sepsis screen",
@@ -51,7 +121,49 @@
    "l": [
     "W14 1.2",
     "W14 1.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "His RR is 28, his SBP is 94 and he is confused. That is a qSOFA of 3, high risk.",
+      "Early, appropriate antibiotics save the most lives in sepsis. Each hour of delay adds about 8% mortality once BP drops.",
+      "Cultures come first only if they do not delay antibiotics. Here they take 5 minutes.",
+      "Waiting for a sputum stain or a CT head would delay the one thing that matters most."
+     ]
+    },
+    "flow": {
+     "h": "Basic sepsis management",
+     "s": [
+      "Recognize early :: vitals, confusion, family worry",
+      "Cultures if they will not delay antibiotics",
+      "Broad-spectrum antibiotics fast :: about 8% more mortality each hour",
+      "Source control :: drain, remove, operate",
+      "Support failing organs :: pressors, ventilation, dialysis"
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Screening for sepsis",
+      "t": [
+       "|Tool|Criteria|Positive",
+       "|qSOFA (adults)|RR 22 or more, BP 100/60 or less, altered mentation|2 or more",
+       "|SIRS (pediatrics)|Temp under 36 or over 38, HR over 90, RR over 20, WBC over 12 or under 4|2 or more"
+      ]
+     },
+     {
+      "h": "Sepsis or septic shock",
+      "t": [
+       "|Term|Meaning",
+       "|Sepsis|Life-threatening organ dysfunction from a dysregulated response to infection",
+       "|Septic shock|Low BP that does not respond to fluids",
+       "In septic shock the arterioles dilate and fluid leaks out, so vasopressors are added. Sepsis mortality is 30 to 40%."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Soft tissue infection",
@@ -69,7 +181,51 @@
     "W14 O19",
     "W14 1.4",
     "W14 O18"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Redness spread from ankle to knee in a day, and the pain is out of proportion to the skin.",
+      "He is hypotensive with a high lactate and a rising creatinine. That is a necrotizing infection with organ dysfunction.",
+      "A small scrape let Group A Strep in. Invasive GAS causes necrotizing fasciitis.",
+      "Surgery cannot wait for an MRI. Debridement is source control."
+     ]
+    },
+    "flow": {
+     "h": "Necrotizing infection: what to do",
+     "s": [
+      "Recognize it early :: pain out of proportion, fast spread, shock",
+      "IV vancomycin, pip-tazo and clindamycin",
+      "IVIG",
+      "Emergent surgical debridement :: source control"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "S. aureus or S. pyogenes",
+      "t": [
+       "|Feature|S. aureus|S. pyogenes (GAS)",
+       "|Gram stain|Positive cocci in clusters|Positive cocci in chains",
+       "|Tests|Catalase and coagulase positive|Catalase negative, beta-hemolytic",
+       "|Skin disease|Abscess, cellulitis|Cellulitis, erysipelas, necrotizing fasciitis",
+       "|Invasive disease|Bacteremia, endocarditis, septic arthritis, osteomyelitis|Bacteremia, TSS, necrotizing fasciitis",
+       "|Colonizes|Nares, axilla, groin|Nasopharynx",
+       "|Spread|Contact|Droplet and contact",
+       "|Key virulence|Coagulase, clumping factors, protein A|M-protein, streptolysin O, SpyCEP"
+      ]
+     },
+     {
+      "h": "Why clindamycin and IVIG",
+      "t": [
+       "Clindamycin stops the bacteria from making new toxin proteins, even when many bacteria are present. IVIG contains antibodies that can bind streptococcal toxins."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Septic shock",
@@ -87,7 +243,49 @@
     "W14 1.2",
     "W14 1.3",
     "W14 1.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "His BP stayed low after 2 L of fluid. Low BP that does not respond to fluids defines septic shock.",
+      "Bloody stools, a tender distended abdomen and guarding put the source in the bowel.",
+      "His Hb is stable, so this is not bleeding.",
+      "He needs pip-tazo, vasopressors and surgery to remove the dead bowel."
+     ]
+    },
+    "flow": {
+     "h": "Basic sepsis management",
+     "s": [
+      "Recognize early :: vitals, confusion, family worry",
+      "Cultures if they will not delay antibiotics",
+      "Broad-spectrum antibiotics fast :: about 8% more mortality each hour",
+      "Source control :: drain, remove, operate",
+      "Support failing organs :: pressors, ventilation, dialysis"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Sepsis or septic shock",
+      "t": [
+       "|Term|Meaning",
+       "|Sepsis|Life-threatening organ dysfunction from a dysregulated response to infection",
+       "|Septic shock|Low BP that does not respond to fluids",
+       "In septic shock the arterioles dilate and fluid leaks out, so vasopressors are added. Sepsis mortality is 30 to 40%."
+      ]
+     },
+     {
+      "h": "Screening for sepsis",
+      "t": [
+       "|Tool|Criteria|Positive",
+       "|qSOFA (adults)|RR 22 or more, BP 100/60 or less, altered mentation|2 or more",
+       "|SIRS (pediatrics)|Temp under 36 or over 38, HR over 90, RR over 20, WBC over 12 or under 4|2 or more"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Pharyngitis",
@@ -103,7 +301,46 @@
    "e": "Correct: B. She meets all four Centor criteria at age 9, so she needs a swab. RADT is specific (about 95%) but only about 70% sensitive, so a negative RADT in a child needs a throat culture, which is 90-95% sensitive.\nA: Nothing points to EBV. The exudate and nodes fit GAS, and the culture will decide. Right for: suspected EBV with posterior nodes and fatigue.\nC: She is stable and well hydrated enough for outpatient care. Pharyngitis does not need blood cultures. Right for: a septic or very unwell child.\nD: RADT sensitivity is only about 70%. A negative result does not rule out GAS in a child. Right for: no case.\nE: Treat after a positive test. A Centor score of 4 still calls for a swab result, and culture is the backup. Right for: no case.\nRed herring: Her brother's cough tempts a viral URTI, but Ava has no cough. The old amoxicillin rash tempts you to skip a beta-lactam, but that is a treatment question, not a diagnosis.\nTakeaway: Antibiotics started within 9 days of GAS pharyngitis prevent acute rheumatic fever.",
    "l": [
     "W14 O13"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She has fever, exudate, tender front neck nodes and no cough. At age 9, the score is high enough to test.",
+      "Her rapid antigen test is negative. RADT misses about 30% of strep.",
+      "In a child, a negative RADT needs a throat culture before you decide on antibiotics.",
+      "Her rash with amoxicillin at 3 may not be a true allergy, so it is worth sorting out later."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Testing for strep throat",
+      "t": [
+       "|Test|Sensitivity|Specificity",
+       "|Rapid antigen test|About 70%|About 95%",
+       "|Throat culture|90 to 95%|",
+       "A positive RADT can be trusted. A negative one in a child needs a culture."
+      ]
+     },
+     {
+      "h": "Centor criteria",
+      "t": [
+       "One point each: fever, tonsillar exudate, tender anterior neck nodes, no cough. The modified score adds a point for age 3 to 14 and takes one off for 45 or older."
+      ],
+      "out": 1
+     },
+     {
+      "h": "GAS post-infectious syndromes",
+      "t": [
+       "- Rheumatic fever, which can lead to rheumatic heart disease",
+       "- Post-streptococcal glomerulonephritis",
+       "Both come weeks after the throat infection, when it has often cleared. ASO is an antibody to streptolysin O and shows a recent strep infection."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Otitis media",
@@ -119,7 +356,38 @@
    "e": "Correct: D. A bulging TM confirms acute otitis media. A fever of 39°C or more, or severe pain, calls for antibiotics. Amoxicillin is first line.\nA: He is drinking and consolable. Nothing calls for IV therapy. Right for: a toxic child who cannot drink.\nB: Observation for 24 to 48 hours suits selected children 6 months or older without high fever or severe pain. His fever is 39.4°C. Right for: a child 6 months or older without high fever or severe pain.\nC: Amoxicillin-clavulanate is not first line for a first uncomplicated course. Right for: treatment failure or recent amoxicillin.\nE: Ear drops treat otitis externa, which gives tragal pain from Pseudomonas or S. aureus. His tragus is not tender. Right for: otitis externa.\nRed herring: The daycare colds tempt a viral URTI, and the acetaminophen dose tempts you to discount the fever. The bulging TM and a fever above 39°C settle it.\nTakeaway: AOM organisms: S. pneumoniae, nontypeable H. influenzae, Moraxella catarrhalis.",
    "l": [
     "W14 O13"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A red, bulging tympanic membrane confirms acute otitis media.",
+      "His fever is 39.4°C, so he meets the bar for antibiotics.",
+      "Amoxicillin is first line.",
+      "No tragal tenderness, so this is not an outer ear infection needing drops."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Acute otitis media",
+      "t": [
+       "- A bulging tympanic membrane confirms it",
+       "- Fever of 39°C or more, or severe pain, calls for antibiotics",
+       "- Amoxicillin is first line",
+       "- Otitis media is a common cause of fever in children"
+      ]
+     },
+     {
+      "h": "When watchful waiting fits",
+      "t": [
+       "Older children with mild pain and a fever under 39°C can often wait 48 hours with pain control. Amoxicillin-clavulanate is kept for recent amoxicillin use or treatment failure."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Pneumonia",
@@ -136,7 +404,49 @@
    "l": [
     "W14 O13",
     "W14 O4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "He stayed at a large hotel, and other attendees are sick too.",
+      "Pneumonia with diarrhea and no organisms on Gram stain fits Legionella.",
+      "The urinary antigen test confirms it.",
+      "Mycoplasma fits young adults in close quarters. A hotel water source fits Legionella better."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Legionella",
+      "t": [
+       "- An atypical CAP organism, with Mycoplasma and Chlamydia",
+       "- Clue: shared water systems such as hotels, and clusters of cases",
+       "- Not seen on Gram stain",
+       "- Confirm with the urinary antigen test",
+       "- Treat with azithromycin or levofloxacin"
+      ]
+     },
+     {
+      "h": "Pneumonia organisms and choices",
+      "t": [
+       "|Group|Organisms",
+       "|Gram-positive|S. pneumoniae, S. aureus",
+       "|Gram-negative|Moraxella, H. influenzae",
+       "|Atypical|Mycoplasma, Legionella, Chlamydia",
+       "Admitted CAP gets ceftriaxone plus azithromycin. Azithromycin covers the atypicals that a beta-lactam misses."
+      ]
+     },
+     {
+      "h": "Other Legionella clues",
+      "t": [
+       "Diarrhea, confusion and a low sodium are classic. Beta-lactams miss it because it lives inside cells."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Bite wound",
@@ -154,7 +464,36 @@
     "W14 O17",
     "W14 O18",
     "W14 O15"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A cat bite pushed the cat's mouth flora deep into her hand.",
+      "Infected cat and dog bites are treated with amoxicillin-clavulanate.",
+      "Her old MRSA swab does not change this. There is no abscess."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Animal bites",
+      "t": [
+       "- The bite breaks the skin and carries the animal's mouth flora into the tissue",
+       "- Infected cat or dog bites are treated with amoxicillin-clavulanate",
+       "- Cat bites to the hand are deep punctures and need close follow-up"
+      ]
+     },
+     {
+      "h": "The organism behind cat bites",
+      "t": [
+       "Pasteurella multocida is common in cat and dog mouths. Cephalexin and cloxacillin cover it poorly, which is why amoxicillin-clavulanate is the choice."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Allergic rash",
@@ -171,7 +510,43 @@
    "l": [
     "W14 O10",
     "W14 O11"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "He took amoxicillin twice before with no problem, and this is day 5 of the course.",
+      "The hives started 5 hours after the last dose, not within the hour.",
+      "He just had a viral illness, and the welts fade within an hour and move. That fits infection-related hives.",
+      "History matters more than how the rash looks. Hives do not equal allergy."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Hives during an antibiotic course",
+      "t": [
+       "- Hives do not equal allergy",
+       "- History is more useful than how the rash looks",
+       "- Infection-related hives can start partway through a course",
+       "- Each wheal fades within hours and moves",
+       "- Over 90% who report penicillin allergy are not allergic on testing"
+      ]
+     },
+     {
+      "h": "Beta-lactam reactions by type",
+      "t": [
+       "|Type|Reaction|Effects",
+       "|I|Immediate hypersensitivity|Urticaria, bronchospasm, anaphylaxis",
+       "|II|Cytotoxic antibodies|Hemolytic anemia, cytopenias, interstitial nephritis",
+       "|III|Immune complexes|Fever, rash, arthritis (serum sickness)",
+       "|IV|Delayed|Contact dermatitis, morbilliform rash, blistering rash",
+       "Skin prick testing is the most reliable test, with over 95% NPV. Never rechallenge a severe type II, III or IV reaction."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Severe drug rash",
@@ -188,7 +563,53 @@
    "l": [
     "W14 O12",
     "W14 O11"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She started a new anti-seizure drug 2 weeks ago. Fever and sore eyes came first.",
+      "Her skin is painful and dusky, and it shears off with sideways pressure. That is a positive Nikolsky sign.",
+      "Mouth, eye and genital erosions plus about 15% skin involvement fit SJS/TEN.",
+      "Drug-specific cytotoxic T cells kill the epidermal cells. It is a type IV reaction."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "SJS and TEN",
+      "t": [
+       "- Type IV reaction: drug-specific cytotoxic T cells kill epidermal cells",
+       "- Starts 1 to a few weeks after a new drug, often with fever and sore eyes first",
+       "- Painful, dusky skin with a positive Nikolsky sign",
+       "- Mucosal erosions in mouth, eyes and genitals",
+       "- Rare, severe and life-threatening"
+      ]
+     },
+     {
+      "h": "Gell and Coombs reactions",
+      "t": [
+       "|Type|Mechanism|Example",
+       "|I|IgE, mast cells, eosinophils|Allergic rhinitis, food allergy, anaphylaxis",
+       "|II|IgG or IgM against cell surfaces|Drug-induced cytopenia, hemolytic anemia",
+       "|III|Immune complexes in vessel walls|Serum sickness",
+       "|IV|T cells, delayed|SJS/TEN, contact dermatitis"
+      ]
+     },
+     {
+      "h": "SJS or TEN by body surface",
+      "t": [
+       "|Detachment|Name",
+       "|Under 10%|SJS",
+       "|10 to 30%|SJS/TEN overlap",
+       "|Over 30%|TEN",
+       "Stop the drug at once. Anti-seizure drugs, sulfonamides and allopurinol are common triggers."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Pediatric fever",
@@ -205,7 +626,41 @@
    "l": [
     "W14 O3",
     "W14 O6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "He has had fever for 6 days, past the 5-day mark.",
+      "He has red eyes without pus, a rash, a neck node, a strawberry tongue and swollen red hands.",
+      "That is CRASH and Burn, which fits Kawasaki disease.",
+      "His rapid strep is negative, and scarlet fever does not cause red eyes or swollen hands."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Kawasaki disease: CRASH and Burn",
+      "t": [
+       "- Conjunctivitis without pus",
+       "- Rash",
+       "- Adenopathy in the neck",
+       "- Strawberry tongue and cracked lips",
+       "- Hands and feet red and swollen",
+       "- Burn: fever for 5 days or more",
+       "Risk: coronary artery aneurysm."
+      ]
+     },
+     {
+      "h": "Treating Kawasaki disease",
+      "t": [
+       "IVIG and aspirin, ideally within 10 days of fever, lower the risk of coronary aneurysm. An echocardiogram checks the coronaries."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Infant fever",
@@ -222,7 +677,38 @@
    "l": [
     "W14 O4",
     "W14 O5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She is 3 weeks old with a rectal temperature over 38°C and no source.",
+      "Her mother's membranes ruptured over 18 hours before birth, and GBS status was unknown. Both raise the risk.",
+      "An infant this young needs a full septic work-up: blood, CSF, urine, and a chest X-ray if needed.",
+      "Start antibiotics for Listeria, E. coli and GBS while you wait. A brother with a cold does not explain her fever."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Fever in a young infant",
+      "t": [
+       "- Rectal temperature of 38°C or more counts as fever",
+       "- Birth history: maternal fever, membranes ruptured over 18 hours, chorioamnionitis, GBS status",
+       "- Full septic work-up: blood culture and CBC, CSF culture, cell count, glucose and protein, urine culture and urinalysis, chest X-ray if needed",
+       "- Start empiric antibiotics for Listeria, E. coli and GBS while waiting"
+      ]
+     },
+     {
+      "h": "The usual empiric pair",
+      "t": [
+       "Ampicillin covers Listeria, which cephalosporins miss. It is paired with gentamicin or cefotaxime for E. coli and GBS."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Neutropenic fever",
@@ -240,7 +726,51 @@
     "W15 O8",
     "W15 O11",
     "W15 O10"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Her ANC is 0.2, under 0.5, and she has a fever. That is neutropenic fever, an emergency.",
+      "Start broad IV antibiotics at once. Pip-tazo, cefepime or meropenem are the base.",
+      "Her line site is red and tender. A catheter infection is a reason to add vancomycin for MRSA."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "When to add vancomycin",
+      "t": [
+       "- Catheter or skin infection",
+       "- Instability",
+       "- MRSA concern",
+       "Pip-tazo, cefepime or meropenem form the base. Vancomycin covers MRSA, which they miss."
+      ]
+     },
+     {
+      "h": "Febrile neutropenia steps",
+      "t": [
+       "Febrile neutropenia is an oncologic emergency.",
+       "- Stabilize: ABCs, IV fluids, oxygen for hypoxia",
+       "- Bloods: CBC and differential, electrolytes, urea, creatinine, liver tests, bilirubin, blood and urine cultures, CXR",
+       "- Exam: mouth and sinuses, lungs, abdomen (no DRE), GU, skin and IV sites, mental status",
+       "- Start IV imipenem or piperacillin-tazobactam",
+       "- Add vancomycin for skin or line infection, or instability"
+      ]
+     },
+     {
+      "h": "Neutropenia bands",
+      "t": [
+       "|ANC (x 10^9/L)|Grade",
+       "|1 to 1.5|Mild",
+       "|0.5 to 0.99|Moderate",
+       "|Under 0.5|Severe",
+       "Acquired causes: infection, drugs and toxins (chemotherapy, antibiotics, antithyroid drugs, clozapine, antiepileptics), autoimmunity, B12, folate or copper deficiency, marrow failure, splenic sequestration."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Immunodeficiency",
@@ -258,7 +788,59 @@
     "W15 1.3",
     "W15 1.4",
     "W15 1.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "S. aureus, Serratia and Aspergillus are all catalase positive.",
+      "His liver abscess has granulomas, and his wounds heal poorly.",
+      "He is a boy with an affected maternal uncle, which fits X-linked inheritance.",
+      "That is chronic granulomatous disease. The DHR 123 assay confirms it."
+     ]
+    },
+    "flow": {
+     "h": "Why CGD lets catalase-positive bugs win",
+     "s": [
+      "Phagocyte eats the organism",
+      "NADPH oxidase broken :: no oxidative burst",
+      "Catalase-positive organisms break down their own peroxide",
+      "Organism survives inside the cell",
+      "Granuloma walls it off :: abscess, poor healing"
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Chronic granulomatous disease",
+      "t": [
+       "- Mutations in the NADPH oxidase complex, so phagocytes cannot kill what they eat",
+       "- X-linked in 70%, presenting in the first 5 years. Autosomal recessive in 22%",
+       "- Severe infections with catalase-positive organisms: pneumonia, skin and liver abscess, osteomyelitis",
+       "- Granulomas, poor wound healing, abscesses",
+       "- Test: dihydrorhodamine 123 assay, genetic testing"
+      ]
+     },
+     {
+      "h": "Primary immunodeficiency by arm",
+      "t": [
+       "|Type|Onset|Typical infections",
+       "|Phagocytic (CGD)|Infancy, early childhood|S. aureus, Serratia, Klebsiella, Pseudomonas, Candida, Aspergillus",
+       "|Complement|Any age|Neisseria, encapsulated bacteria",
+       "|T cell (SCID)|First 6 months|Opportunists: CMV, EBV, VZV, Candida, PJP, mycobacteria",
+       "|Humoral|After 6 months or adulthood|Encapsulated bacteria, Giardia, enterovirus"
+      ]
+     },
+     {
+      "h": "The DHR test",
+      "t": [
+       "Neutrophils are stimulated and loaded with a dye that glows when oxidized. In CGD the cells stay dark because no oxidative burst occurs."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Granulomas",
@@ -278,7 +860,50 @@
    ],
    "img": [
     "../figs/path-01.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Her biopsy shows granulomas. Sarcoidosis is one cause, but TB is another.",
+      "One granuloma has central necrosis, which is classic for TB.",
+      "She is from a high-TB country and works on a respiratory ward.",
+      "Prednisone would weaken her defence against TB. Rule TB out first."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Granulomas",
+      "t": [
+       "- Activated macrophages (epithelioid histiocytes) rimmed by T cells",
+       "- Macrophages may fuse into multinucleate giant cells",
+       "- Caseating centre from hypoxia and free radical injury",
+       "- Causes: TB, fungi such as histoplasmosis, cat scratch disease, sarcoidosis, vasculitis, Crohn's, foreign body, cancer",
+       "- Rule out TB before immunosuppression for a non-infectious cause"
+      ]
+     },
+     {
+      "h": "Mycobacteria",
+      "t": [
+       "- High mycolic acid in the wall, so acid-alcohol cannot wash out the stain",
+       "- Technically Gram-positive bacteria",
+       "- TB complex: M. tuberculosis, M. bovis",
+       "- Rapid growers (5 to 7 days): M. abscessus, M. fortuitum",
+       "- Slow growers: M. avium complex, M. kansasii, M. marinum",
+       "- TB spreads by the airborne route"
+      ]
+     },
+     {
+      "h": "Erythema nodosum",
+      "t": [
+       "Tender red nodules on the shins are erythema nodosum. It can come with sarcoidosis, TB, strep infection and Crohn's disease, so it does not settle the cause."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Immunodeficiency",
@@ -295,7 +920,44 @@
    "l": [
     "W15 1.2",
     "W15 1.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Her infections began in adulthood: sinusitis and pneumonia, again and again.",
+      "She has chronic diarrhea with Giardia. Giardia is a humoral deficiency organism.",
+      "Her IgG, IgA and IgM are all low, and she does not respond to the pneumococcal vaccine.",
+      "That is CVID. Treatment is IgG replacement, monthly IV or weekly SC."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Humoral immunodeficiency",
+      "t": [
+       "|Condition|Key facts|Treatment",
+       "|Selective IgA deficiency|Most common, about 1 in 400. Most have no symptoms because IgG replaces IgA|Antibiotics for infections",
+       "|CVID|Most common symptomatic primary immunodeficiency. Sinopulmonary infections, chronic diarrhea|IgG replacement, monthly IV or weekly SC"
+      ]
+     },
+     {
+      "h": "Warning signs of immunodeficiency",
+      "t": [
+       "|Children|Adults",
+       "|4 or more ear infections in a year|2 or more ear infections in a year",
+       "|2 or more serious sinus infections in a year|2 or more sinus infections in a year, without allergy",
+       "|2 or more pneumonias in a year|1 pneumonia a year for more than a year",
+       "|2 or more deep infections, including septicemia|Recurrent viral infections: colds, herpes, warts",
+       "|2 or more months of antibiotics with little effect|Infection with normally harmless TB-like bacteria",
+       "|Needing IV antibiotics|Recurrent need for IV antibiotics",
+       "|Infant failing to gain weight or grow|Chronic diarrhea with weight loss",
+       "Both lists share deep skin or organ abscesses, persistent thrush or fungal skin infection, and a family history of primary immunodeficiency. Two or more signs call for a workup."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Older adult fever",
@@ -313,7 +975,39 @@
     "W14 O4",
     "W14 O6",
     "W14 O3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Fever is often blunted in frail older adults. 37.7°C can matter for her.",
+      "Delirium is a common sign of infection in older adults.",
+      "Her knee is red, hot and swollen. That is the focus, so tap it.",
+      "Her urine has E. coli, but she has no urinary symptoms. A positive culture alone is not a UTI."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Fever in older adults",
+      "t": [
+       "- Fever can be absent in 30 to 50% of frail older adults with infection",
+       "- Fever: 37.8°C once, or 37.2°C persistent, or a rise of 1.1°C or more above baseline",
+       "- Falls and delirium often signal infection",
+       "- Get collateral history when there is delirium",
+       "- A positive urine culture is not a UTI. Do not do urinalysis in patients over 65"
+      ]
+     },
+     {
+      "h": "Septic arthritis tap",
+      "t": [
+       "Joint fluid with a high white count and organisms on culture confirms septic arthritis. Draw blood cultures too, since many cases are seeded from the blood."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Fever physiology",
@@ -328,7 +1022,42 @@
    "e": "Correct: D. Endogenous pyrogens such as IL-1, IL-6, TNF-α and IFN-γ drive production of PGE2. PGE2 raises the thermostatic set point in the hypothalamus.\nA: TNF-α is an endogenous pyrogen upstream of PGE2. Right for: an endogenous pyrogen upstream of PGE2.\nB: IL-1 is an endogenous pyrogen. It acts by driving PGE2 production, not by raising the set point itself. Right for: an endogenous pyrogen upstream of PGE2.\nC: IFN-γ is an endogenous pyrogen upstream of PGE2. Right for: an endogenous pyrogen upstream of PGE2.\nRed herring: The raised cytokines tempt you to pick one of them. Each acts through PGE2.\nTakeaway: Antipyretics inhibit COX-mediated prostaglandin synthesis.",
    "l": [
     "W14 O2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "IL-1, IL-6, TNF-alpha and IFN-gamma are endogenous pyrogens.",
+      "They drive production of PGE2.",
+      "PGE2 is the mediator that raises the hypothalamic set point.",
+      "Ibuprofen blocks COX, so less PGE2 is made and the set point falls."
+     ]
+    },
+    "flow": {
+     "h": "How a fever starts",
+     "s": [
+      "Exogenous pyrogen :: LPS with Lipid A",
+      "Endogenous pyrogens :: IL-1, IL-6, TNF-alpha, IFN-gamma",
+      "PGE2 made :: raises the hypothalamic set point",
+      "Heat-seeking behaviour :: noradrenaline, acetylcholine, thyroid hormones",
+      "Antipyretics block COX :: less PGE2"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Fever or hyperthermia",
+      "t": [
+       "|Feature|Fever|Hyperthermia",
+       "|Set point|Raised|Normal",
+       "|Peak|Rarely over 41°C|Can exceed 41°C",
+       "|Antipyretics|Work|Do not work",
+       "|Causes|Infection, inflammation, trauma|Drugs, exercise, heat"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Antipyretics",
@@ -344,7 +1073,31 @@
    "l": [
     "W14 O20",
     "W14 O2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Alternating two drugs every 2 hours raises the chance of a dosing error.",
+      "Cold sponging before medicine makes her shiver. Shivering makes heat, not loses it.",
+      "Give the medicine first. Tepid sponging comes after, and only without shivering."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Antipyretics",
+      "t": [
+       "- Acetaminophen and NSAIDs block COX, so less PGE2 is made",
+       "- Safe at recommended doses",
+       "- Routine alternating or combined therapy raises dosing errors",
+       "- Tepid sponging only after medicine, and stop if the child shivers",
+       "- Fever helps host defence: it slows many microbes and boosts immune responses"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Primary lesions",
@@ -359,7 +1112,46 @@
    "e": "Correct: C. A fluid-filled blister larger than 1 cm is a bulla. Examples include bullous pemphigoid, burns and drug reactions.\nA: A wheal is transient edema lasting under 24 hours, with no fluid-filled cavity. Right for: hives.\nB: A vesicle is a blister under 1 cm, as in HSV. Right for: a blister under 1 cm, as in HSV.\nD: A pustule contains pus. This blister holds clear fluid. Right for: a blister with pus.\nRed herring: His wife's cold sores tempt HSV vesicles. The size over 1 cm makes it a bulla.\nTakeaway: First question: is it palpable? If not, it is a macule or patch.",
    "l": [
     "W14 O9"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The blister is filled with clear fluid and is 2.5 cm across.",
+      "Over 1 cm makes it a bulla. Under 1 cm would be a vesicle.",
+      "Bullae come from bullous pemphigoid, burns and drug reactions. His new pill is a clue."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Primary skin lesions",
+      "t": [
+       "|Lesion|Description",
+       "|Macule|Flat, under 1 cm",
+       "|Patch|Flat, over 1 cm",
+       "|Papule|Raised, solid, under 1 cm",
+       "|Plaque|Raised, solid, over 1 cm",
+       "|Vesicle|Fluid-filled, under 1 cm",
+       "|Bulla|Fluid-filled, over 1 cm",
+       "|Pustule|Pus-filled",
+       "|Wheal|Raised, transient, from dermal edema"
+      ],
+      "out": 1
+     },
+     {
+      "h": "Patterns of acute inflammation",
+      "t": [
+       "|Pattern|What forms|Example",
+       "|Purulent|Pus, liquefactive necrosis|Abscess, appendicitis",
+       "|Fibrinous|Fibrin from leaky vessels|Pericarditis after MI",
+       "|Serous|Cell-poor fluid|Blister, effusion, ascites",
+       "|Ulcer|Hole in a mucosal surface|Peptic ulcer"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Derm Lens",
@@ -375,7 +1167,45 @@
    "l": [
     "W14 O8",
     "W14 O10"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The Derm Lens builds one sentence in four blocks.",
+      "First the noun: plaques. Then the adjectives: pink and scaly.",
+      "Then the arrangement: scattered. Last the distribution: extensor forearms."
+     ]
+    },
+    "flow": {
+     "h": "Derm Lens sentence order",
+     "s": [
+      "Noun :: primary lesion",
+      "Adjective :: colour, scale and other modifiers",
+      "Arrangement :: configuration",
+      "Distribution :: where on the body"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Primary skin lesions",
+      "t": [
+       "|Lesion|Description",
+       "|Macule|Flat, under 1 cm",
+       "|Patch|Flat, over 1 cm",
+       "|Papule|Raised, solid, under 1 cm",
+       "|Plaque|Raised, solid, over 1 cm",
+       "|Vesicle|Fluid-filled, under 1 cm",
+       "|Bulla|Fluid-filled, over 1 cm",
+       "|Pustule|Pus-filled",
+       "|Wheal|Raised, transient, from dermal edema"
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Rash patterns",
@@ -391,7 +1221,36 @@
    "l": [
     "W14 O11",
     "W14 O8"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "An annular plaque with a scaly red edge and central clearing is the ring of tinea.",
+      "Wrestlers pass dermatophytes by skin contact.",
+      "Dermatitis does not usually clear in the centre. Steroid cream did not help, which fits a fungus."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Dermatophytes",
+      "t": [
+       "- Infect hair, skin and nails",
+       "- Tinea capitis (scalp), corporis (body), cruris (groin), pedis (foot), unguium (nails)",
+       "- Test: KOH smear and fungal culture of scrapings, clippings or hair"
+      ]
+     },
+     {
+      "h": "Why steroids made it worse",
+      "t": [
+       "Topical steroids blunt the immune response to the fungus. The ring can spread and lose its typical look. Treat with a topical antifungal."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Chronic inflammation",
@@ -410,7 +1269,41 @@
    ],
    "img": [
     "../figs/path-02.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Bright red granules and bilobed nuclei identify eosinophils.",
+      "Eosinophil granules hold major basic protein. It is toxic to parasites and to host epithelium.",
+      "Hay fever is an IgE-mediated type I reaction, which draws eosinophils in.",
+      "Histamine comes mainly from mast cells, not neutrophils."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Cells of chronic inflammation",
+      "t": [
+       "|Cell|Look|Role",
+       "|Macrophage|Large, abundant cytoplasm|Dominant cell in most chronic inflammation",
+       "|Eosinophil|Bright red granules, bilobed nucleus|Major basic protein harms parasites and host epithelium",
+       "|Lymphocyte|Purple nucleus, little cytoplasm|Cytokines that sustain inflammation",
+       "|Plasma cell|Eccentric clock-face nucleus|Makes antibodies"
+      ]
+     },
+     {
+      "h": "Nasal polyps",
+      "t": [
+       "- Soft, painless, benign growths in the nose or sinuses",
+       "- Can follow repeated rhinitis, allergic or infectious",
+       "- Allergic rhinitis is a type I reaction mediated by IgE",
+       "- Nasal polyps can cause loss of smell"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Granulomas",
@@ -425,7 +1318,42 @@
    "e": "Correct: D. Granulomas consist of activated macrophages, called epithelioid histiocytes, sometimes fused into multinucleate giant cells, surrounded by a rim of T lymphocytes. The T cells release cytokines that recruit more macrophages.\nA: Fibrin on a serosal surface describes fibrinous acute inflammation. Right for: fibrinous inflammation.\nB: Plasma cells at the mucosal base describe chronic inflammation such as IBD, not a granuloma. Right for: chronic inflammation such as IBD.\nC: Neutrophils in a cavity with liquefactive necrosis describe an abscess. Right for: an abscess.\nRed herring: Scarce neutrophils tempt you to call any chronic infiltrate a granuloma. The structure of macrophages ringed by T cells defines it.\nTakeaway: Central caseous necrosis is classically associated with TB.",
    "l": [
     "W14 6.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A granuloma is a cluster of activated macrophages called epithelioid histiocytes.",
+      "Some fuse into multinucleate giant cells.",
+      "A rim of T cells surrounds them and releases cytokines that bring in more macrophages.",
+      "Sheets of neutrophils with liquefactive necrosis describe an abscess."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Granulomas",
+      "t": [
+       "- Activated macrophages (epithelioid histiocytes) rimmed by T cells",
+       "- Macrophages may fuse into multinucleate giant cells",
+       "- Caseating centre from hypoxia and free radical injury",
+       "- Causes: TB, fungi such as histoplasmosis, cat scratch disease, sarcoidosis, vasculitis, Crohn's, foreign body, cancer",
+       "- Rule out TB before immunosuppression for a non-infectious cause"
+      ]
+     },
+     {
+      "h": "Patterns of acute inflammation",
+      "t": [
+       "|Pattern|What forms|Example",
+       "|Purulent|Pus, liquefactive necrosis|Abscess, appendicitis",
+       "|Fibrinous|Fibrin from leaky vessels|Pericarditis after MI",
+       "|Serous|Cell-poor fluid|Blister, effusion, ascites",
+       "|Ulcer|Hole in a mucosal surface|Peptic ulcer"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Immunodeficiency testing",
@@ -441,7 +1369,43 @@
    "l": [
     "W15 1.4",
     "W15 1.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "SCID is a lack of working T cells.",
+      "When the thymus builds T cell receptors, it cuts DNA and leaves circles called TRECs.",
+      "Few T cells means few TRECs. Newborn screening catches SCID before symptoms.",
+      "He should not get BCG. Live vaccines can disseminate in SCID."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "SCID and TRECs",
+      "t": [
+       "- T cells cannot do their usual job, the most severe immunodeficiency",
+       "- Severe infections in the first 6 months, failure to thrive, thrush, rash",
+       "- Graft versus host disease from maternal lymphocytes",
+       "- Disseminated infection after BCG",
+       "- Making T cell receptors cuts DNA, leaving TRECs. Low or absent TRECs on newborn screening flag SCID",
+       "- Without a bone marrow transplant the likely outcome is death"
+      ]
+     },
+     {
+      "h": "Primary immunodeficiency by arm",
+      "t": [
+       "|Type|Onset|Typical infections",
+       "|Phagocytic (CGD)|Infancy, early childhood|S. aureus, Serratia, Klebsiella, Pseudomonas, Candida, Aspergillus",
+       "|Complement|Any age|Neisseria, encapsulated bacteria",
+       "|T cell (SCID)|First 6 months|Opportunists: CMV, EBV, VZV, Candida, PJP, mycobacteria",
+       "|Humoral|After 6 months or adulthood|Encapsulated bacteria, Giardia, enterovirus"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Immunodeficiency",
@@ -456,7 +1420,30 @@
    "e": "Correct: C. Selective IgA deficiency is the most common immunodeficiency, about 1 in 400. Most patients are asymptomatic because IgG replaces the missing IgA in secretions.\nA: T-cell defects cause SCID, the most severe phenotype. Right for: SCID.\nB: The most common symptomatic primary immunodeficiency in clinic is CVID. Right for: CVID.\nD: IgG replacement treats CVID. Selective IgA deficiency needs none. Right for: CVID.\nRed herring: Two colds and allergies tempt you to call her symptomatic. Both are normal for an adult.\nTakeaway: Most common primary immunodeficiencies are humoral, with a milder phenotype than T-cell disorders.",
    "l": [
     "W15 1.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Her IgA is absent but her IgG and IgM are normal. That is selective IgA deficiency.",
+      "It is the most common immunodeficiency, about 1 in 400.",
+      "Most people have no symptoms because IgG covers for the missing IgA in secretions.",
+      "CVID is the most common symptomatic one. Mixing the two up is the trap."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Humoral immunodeficiency",
+      "t": [
+       "|Condition|Key facts|Treatment",
+       "|Selective IgA deficiency|Most common, about 1 in 400. Most have no symptoms because IgG replaces IgA|Antibiotics for infections",
+       "|CVID|Most common symptomatic primary immunodeficiency. Sinopulmonary infections, chronic diarrhea|IgG replacement, monthly IV or weekly SC"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Warning signs",
@@ -471,7 +1458,35 @@
    "e": "Correct: C. Chronic diarrhea with weight loss is on the adult list only. Thrush, IV antibiotics and deep abscesses appear on both lists. Two or more warning signs are needed in either age group.\nA: Persistent thrush or fungal infection appears on both lists. Right for: no case.\nB: Deep abscesses appear on both lists. Right for: no case.\nD: Need for IV antibiotics appears on both lists. Right for: no case.\nRed herring: All four options are real warning signs, which tempts you to pick by severity. The question asks which belongs only to adults.\nTakeaway: Adult sinus infections count only in the absence of allergy.",
    "l": [
     "W15 1.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Chronic diarrhea with weight loss is on the adult list.",
+      "The child list has infant failure to gain weight or grow in that slot.",
+      "Thrush, deep abscesses and IV antibiotics appear on both lists."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Warning signs of immunodeficiency",
+      "t": [
+       "|Children|Adults",
+       "|4 or more ear infections in a year|2 or more ear infections in a year",
+       "|2 or more serious sinus infections in a year|2 or more sinus infections in a year, without allergy",
+       "|2 or more pneumonias in a year|1 pneumonia a year for more than a year",
+       "|2 or more deep infections, including septicemia|Recurrent viral infections: colds, herpes, warts",
+       "|2 or more months of antibiotics with little effect|Infection with normally harmless TB-like bacteria",
+       "|Needing IV antibiotics|Recurrent need for IV antibiotics",
+       "|Infant failing to gain weight or grow|Chronic diarrhea with weight loss",
+       "Both lists share deep skin or organ abscesses, persistent thrush or fungal skin infection, and a family history of primary immunodeficiency. Two or more signs call for a workup."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Asplenia",
@@ -487,7 +1502,45 @@
    "l": [
     "W15 O9",
     "W15 O12"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "His spleen is gone. The spleen clears encapsulated bacteria from the blood.",
+      "Pneumococcus, meningococcus and Hib are encapsulated.",
+      "Vaccines against all three give him the most protection."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Asplenia",
+      "t": [
+       "- The spleen clears encapsulated bacteria from the blood",
+       "- Vaccinate against pneumococcus, meningococcus and Hib",
+       "- Asplenia is a listed cause of secondary immunodeficiency"
+      ]
+     },
+     {
+      "h": "Secondary immunodeficiency",
+      "t": [
+       "The most common type in clinical practice.",
+       "- Causes: cancer, immunosuppressive drugs, HIV, asplenia, malnutrition, very young or old age",
+       "- Drugs: anti-TNF, rituximab, JAK inhibitors, calcineurin inhibitors, azathioprine, mycophenolate, steroids",
+       "- Vaccines matter. Live vaccines are generally unsafe. Give vaccines before immunosuppression when possible"
+      ]
+     },
+     {
+      "h": "Timing and fever plan",
+      "t": [
+       "After a splenectomy these vaccines are best given at least 2 weeks after surgery. Any fever needs prompt assessment, because overwhelming sepsis can come on fast."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Sinusitis",
@@ -502,7 +1555,30 @@
    "e": "Correct: C. Bacterial sinusitis is suggested by symptoms lasting more than 7 to 10 days, or by double worsening after early improvement.\nA: Coloured discharge early in a cold fits a viral URTI. Right for: a viral URTI.\nB: Early fever does not separate viral from bacterial sinusitis. Right for: no case.\nD: Strep pharyngitis exposure does not cause sinusitis. Right for: no case.\nRed herring: The coworker's strep tempts a bacterial label. Timing decides.\nTakeaway: Most URTIs are viral and need no antibiotics.",
    "l": [
     "W14 O13"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Most sinusitis is viral and settles in a week.",
+      "Getting better and then worse again, called double worsening, suggests bacteria.",
+      "So do symptoms lasting over 7 to 10 days.",
+      "Green discharge and early fever happen with viral colds too."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Viral or bacterial sinusitis",
+      "t": [
+       "- Bacterial sinusitis is suggested by symptoms over 7 to 10 days",
+       "- Or by double worsening after early improvement",
+       "- Green discharge and early fever are common in viral colds"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Neutropenic fever",
@@ -518,7 +1594,51 @@
    "l": [
     "W15 O11",
     "W15 O12"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "His ANC is still 0.3 after 6 days of pip-tazo, and he is still febrile.",
+      "Prolonged neutropenia is a risk for invasive fungal infection. Antibiotics do not cover fungi.",
+      "Fever past 4 to 7 days of antibiotics in a neutropenic patient calls for empiric antifungal therapy.",
+      "Negative blood cultures do not rule out infection, so antibiotics continue."
+     ]
+    },
+    "flow": {
+     "h": "Persistent neutropenic fever",
+     "s": [
+      "Fever and ANC under 0.5",
+      "Broad IV antibiotics at once",
+      "Still febrile after 4 to 7 days, still neutropenic",
+      "Add empiric antifungal :: echinocandin, voriconazole or liposomal amphotericin B"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Antifungal classes",
+      "t": [
+       "|Class|Target|Examples",
+       "|Azoles|Lanosterol 14-alpha-demethylase, so no ergosterol|Fluconazole, voriconazole, posaconazole",
+       "|Echinocandins|Beta-1,3-D-glucan synthesis in the wall|Caspofungin, micafungin, anidulafungin",
+       "|Polyenes|Ergosterol in the membrane|Amphotericin B",
+       "Azoles inhibit human CYP450 too, so watch for drug interactions. Amphotericin B is nephrotoxic."
+      ]
+     },
+     {
+      "h": "Fever in the immunocompromised host",
+      "t": [
+       "- The same differential, plus opportunistic infections, plus context",
+       "- Presentations often differ from healthy people",
+       "- Cytokine-blocking drugs can hide fever",
+       "- High mold risk: CGD, allogeneic stem cell transplant, lung or heart transplant, AML or MDS",
+       "- Prophylaxis covers infections with no vaccine"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Fever and rash",
@@ -534,7 +1654,41 @@
    "l": [
     "W14 O11",
     "W14 O6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She is under 2 and had high fever for 3 days.",
+      "The pink rash came on the trunk as the fever broke. That timing is roseola.",
+      "Roseola is caused by HHV-6."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Roseola",
+      "t": [
+       "- HHV-6, spread in secretions",
+       "- Children under 2",
+       "- High fever for 3 to 5 days, then a rash on the neck and trunk",
+       "- The rash comes as the fever goes, and resolves in 1 to 2 days"
+      ]
+     },
+     {
+      "h": "Childhood rashes by timing",
+      "t": [
+       "|Illness|Rash timing",
+       "|Roseola|Rash appears as the fever breaks",
+       "|Measles|Rash spreads from the face down while fever is high",
+       "|Parvovirus B19|Slapped cheeks, then a lacy body rash",
+       "|Hand-foot-and-mouth|Mouth sores with a rash on hands and feet"
+      ],
+      "out": 1
+     }
+    ]
+   }
   }
  ],
  "objectives": {

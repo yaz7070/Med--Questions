@@ -20,7 +20,30 @@
    "a": 1,
    "e": "Correct: B. As per the WHO 6 step system as well as Oslerian primacy the foundation and first step in management is understanding the problem, i.e. a careful history and physical examination\nA: Endoscopy comes after you understand the problem. Right for: looking for a GI bleeding source once the history points there.\nC: Blood work comes after the history and exam. Right for: checking blood loss and clotting once assessed.\nD: A surgical consult is premature. Right for: a bleed that needs an operation.\nE: Admission is premature before any assessment. Right for: an unstable patient with a major bleed.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "WHO step 1 is to define the patient's problem. That starts with a history and physical exam.",
+      "Tests, consults and admission come after you understand the problem."
+     ]
+    },
+    "flow": {
+     "h": "WHO 6 steps of rational prescribing",
+     "s": [
+      "1. Define the patient's problem",
+      "2. Specify the therapeutic objective :: curative or palliative, the patient's goals",
+      "3a. Choose your standard treatment :: efficacy, safety, guidelines, NNT and NNH",
+      "3b. Verify suitability :: other drugs, history, kidney and liver, age, cost, access, agreement",
+      "4. Start treatment",
+      "5. Give information, instructions and warnings",
+      "6. Monitor or stop treatment"
+     ]
+    },
+    "near": [
+     2
+    ]
+   }
   },
   {
    "c": "Pharmacodynamics",
@@ -35,7 +58,35 @@
    "a": 2,
    "e": "Correct: C. By definition, a competitive antagonist competes with the agonist for the same binding site in the receptor. On the other hand, a noncompetitive antagonist can bind to the same or to an allosteric site of a receptor as the agonist. If the antagonist binds irreversible to the same binding site as the agonist, the agonist wont be able to displace the antagonist. Therefore, although binding to the same site, there is no competition. A non-competitive antagonist can also bind to an allosteric site, changing the conformation of the receptor in a way that impairs its activation by an agonist. A competitive antagonist decreases the potency of an agonist while a non-competitive antagonist decreased the efficacy of an agonist. B: in the presence of a full agonist, a partial agonist can act as an antagonist as it competes with the agonist for the receptor site but can’t promote the maximum effect.\nA: True. Enzymes and transporters can act as drug targets. Right for: a true statement about pharmacodynamics.\nB: True. A partial agonist competes with a full agonist and lowers its maximal effect. Right for: a true statement about pharmacodynamics.\nD: True. Fewer receptors with ongoing use cause tolerance. Right for: a true statement about pharmacodynamics.\nE: True. A non-competitive antagonist lowers the agonist's efficacy. Right for: a true statement about pharmacodynamics.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "A competitive antagonist competes for the same active site. That is what makes it competitive.",
+      "A non-competitive antagonist binds irreversibly to the active site or to an allosteric site."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Where antagonists bind",
+      "t": [
+       "Competitive: same active site, reversible. Lowers potency, keeps efficacy.",
+       "Non-competitive: active site irreversibly, or an allosteric site. Lowers efficacy.",
+       "Orthosteric site = the agonist's main binding site. Allosteric sites are any others."
+      ]
+     },
+     {
+      "h": "Ending a drug's effect",
+      "t": [
+       "The drug-receptor complex dissociates or is destroyed.",
+       "Receptors desensitize with ongoing use. This is drug tolerance or tachyphylaxis."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Routes of administration",
@@ -50,7 +101,33 @@
    "a": 4,
    "e": "Correct: E. The correct answer is E – Topical or inhaled. The oral route would require longer time to onset and while onset may be quicker with sublingual than oral it is still slower than inhaled. Both intravenous and intramuscular routes are invasive and require special expertise and preparations. In the case of all routes other than inhaled, the drug would be seen by the entire body and not primarily the lung, which is the target organ.\nA: Sublingual onset is slower than inhaled and the drug goes to the whole body. Right for: fast systemic delivery that skips first-pass metabolism.\nB: Oral onset is too slow for an acute attack. Right for: routine long-term drugs.\nC: IV is invasive and needs skill and set-up. Right for: 100% bioavailability and fastest systemic effect.\nD: IM is invasive and sends the drug to the whole body. Right for: depot drugs or vaccines.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Inhaled drugs act fast in the airways and keep systemic exposure low.",
+      "Oral and sublingual are slower. IV and IM are invasive."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Routes and when they fit",
+      "t": [
+       "|Route|Strength",
+       "|Oral|Convenient, cheap, safe. First-pass effect, slower",
+       "|IV|Fast, complete bioavailability. Needs a professional, infection risk",
+       "|IM or subcutaneous|Depot and poorly soluble drugs. Painful, invasive",
+       "|Sublingual|Straight to the heart, as for angina",
+       "|Transdermal|Prolonged release",
+       "|Rectal|Unconscious or vomiting. Part bypasses the liver",
+       "|Pulmonary|Local action, low systemic exposure"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Routes of administration",
@@ -69,7 +146,27 @@
    "e": "Correct: B and D. IV bioavailability is considered 100% which is always greater that oral bioavailability. All parenteral routes bear the risk of infection as they are invasive. Since IV drugs bypass the absorption phase, the effects can be seen faster than for oral drugs. In general, an IV preparation will cost more than a tablet of the same drug. As IV drugs bypass absorption, the dose is smaller compared to the same drug given orally.\nA: Greater bioavailability is an advantage of IV. Right for: an advantage of IV over oral.\nC: Faster action is an advantage of IV. Right for: an advantage of IV over oral.\nE: IV doses are smaller, not larger, since absorption is bypassed. Right for: no case.",
    "explainedBy": "elentra",
    "l": [],
-   "multi": true
+   "multi": true,
+   "xp": {
+    "how": {
+     "t": [
+      "IV carries infection risk because it is invasive, and IV forms cost more.",
+      "Full bioavailability and fast onset are advantages. IV doses are smaller, not larger."
+     ]
+    },
+    "more": [
+     {
+      "h": "IV versus oral",
+      "t": [
+       "|Feature|IV|Oral",
+       "|Bioavailability|Complete|Limited by absorption and first pass",
+       "|Onset|Fast|Slower",
+       "|Dose|Smaller|Larger",
+       "|Downsides|Invasive, infection risk, costlier, needs skill|Variable absorption"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Drug metabolism",
@@ -84,7 +181,39 @@
    "a": 2,
    "e": "Correct: C. The correct answer is C. Phase II metabolism reactions (glucuronidation included) usually convert drugs into inactive metabolites that are more water soluble. In the presence of impaired or immature glucuronidation, this drug could potentially accumulate in the body because it wouldn’t be efficiently converted into the water-soluble metabolites that are excreted in the urine. One of the factors that determines the ability of a drug to cross the BBB is its lipophilicity. Phase II reactions decrease the lipophilicity of drugs. An impaired glucuronidation could result in the accumulation of metabolites that would cross the BBB more easily than the final product. First-pass metabolism is mainly accomplished by the Phase I enzymes (CYPs). This is well known for the drug chloramphenicol and the Grey Baby Syndrome which resulted from accumulation of the antibiotic chloramphenicol due to high dosing and immature glucuronidation, causing accumulation of chloramphenicol and resulting in cardiac failure.\nA: Impaired glucuronidation does change therapy. Right for: a drug cleared without phase II reactions.\nB: Slower phase II metabolism slows excretion, not speeds it. Right for: no case.\nD: Phase II reactions lower lipophilicity, so impaired glucuronidation would not stop BBB crossing. Right for: no case.\nE: First-pass activation is mainly phase I (CYP) work. Right for: a prodrug that needs CYP activation.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Glucuronidation usually turns drugs into inactive, water-soluble products for excretion.",
+      "Newborn glucuronidation is immature, so the drug accumulates."
+     ]
+    },
+    "flow": {
+     "h": "Immature glucuronidation to accumulation",
+     "s": [
+      "Phase II conjugation makes drugs water soluble and usually inactive",
+      "Glucuronidation is low at birth",
+      "Drug is not conjugated and cleared",
+      "Drug accumulates :: risk of toxicity"
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Children are not small adults",
+      "t": [
+       "|Change|Effect",
+       "|Thin skin, large surface area for weight|More systemic exposure from creams",
+       "|Low stomach acid|More penicillin absorbed",
+       "|Low GFR at birth|Doubles by 1 week, again by 1 month, adult by 6 to 12 months",
+       "|Low phase I and II activity at birth|Chloramphenicol and morphine build up"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Pharmacokinetics",
@@ -99,7 +228,43 @@
    "a": 3,
    "e": "Correct: D. The correct answer is D – The very young and the very old. There are minimal changes in drug elimination in early onset liver disease or in the peri-menopausal region, and while smoking can induce metabolism of some drugs overall there is little difference in clearance for most drugs. The most prominent changes in ADME are in the very young and very old, primarily being impactful in the areas of metabolism and excretion.\nA: Adolescents have minimal ADME change. Right for: no case.\nB: Early liver disease changes elimination very little. Right for: no case.\nC: The peri-menopausal stage changes elimination very little. Right for: no case.\nE: Smoking induces metabolism of some drugs but changes clearance little overall. Right for: induced metabolism of a few drugs.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "ADME changes most at the extremes of age.",
+      "Newborns have immature kidneys and enzymes. Older adults lose liver mass, kidney function and body water."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "How age changes drugs",
+      "t": [
+       "|Change|Effect",
+       "|Less body water, more fat, less albumin|Larger Vd for some drugs",
+       "|Less kidney and liver blood flow and GFR|Slower elimination",
+       "|Benzodiazepines|More sedation and psychomotor impairment",
+       "|Alpha1 blockers|More orthostatic hypotension",
+       "|Beta-blockers|Smaller heart rate response",
+       "|Digoxin|More cardiac sensitivity",
+       "|Anticholinergics|Falls and confusion"
+      ]
+     },
+     {
+      "h": "Children are not small adults",
+      "t": [
+       "|Change|Effect",
+       "|Thin skin, large surface area for weight|More systemic exposure from creams",
+       "|Low stomach acid|More penicillin absorbed",
+       "|Low GFR at birth|Doubles by 1 week, again by 1 month, adult by 6 to 12 months",
+       "|Low phase I and II activity at birth|Chloramphenicol and morphine build up"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Potency and efficacy",
@@ -114,7 +279,38 @@
    "a": 0,
    "e": "Correct: A. The potency of a drug is related to its affinity to its receptor. Potency is represented by the EC50 which is the concentration at which the drug elicits 50% of its maximal response. The lowest the EC50 of a drug or the lowest the concentration to achieve its maximal effect compared to other drugs in the same class, the highest its potency. Drugs that target the same receptor can present completely different efficacies. The efficacy is a reflection of the conformational changes a ligand can promote to a receptor, which can vary considerably from ligand to ligand. Drugs with a narrow therapeutic window are more prone to cause adverse reactions as the different between the minimal effective concentration and the minimal toxic concentration is small compared to drugs with a wide therapeutic window. For drugs with a narrow therapeutic window, the dose at which 50% of the population responds (ED50) can certainly cause adverse effects in some individuals. This is also true for drugs with a wide therapeutic window. A drug with a narrow therapeutic window may require smaller, more frequent doses to avoid peaks of plasma concentrations that are too close to or above the MEC. However, the time to achieve the steady state concentration is dependent on the half-life of a drug, which is independent of the size of the dose.\nB: Drugs at one target can have very different efficacy. Right for: no case.\nC: A narrow window, not a wide one, makes adverse effects more likely. Right for: a narrow therapeutic window.\nD: The ED50 can cause adverse effects in some people. Right for: no case.\nE: Time to steady state depends on half-life, not dose size. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The most potent drug needs the lowest dose for its effect. Potency is read from the EC50.",
+      "Drugs at one target can differ in efficacy. A narrow window makes adverse effects more likely."
+     ]
+    },
+    "more": [
+     {
+      "h": "Agonists and antagonists",
+      "t": [
+       "|Drug|What it does",
+       "|Full agonist|Complete activation",
+       "|Partial agonist|Less than full effect. Acts as an agonist alone, as an antagonist beside a full agonist",
+       "|Inverse agonist|Lowers the number of active receptors",
+       "|Competitive antagonist|Lowers potency (EC50 shifts right), Emax unchanged",
+       "|Non-competitive antagonist|Lowers efficacy (Emax falls), EC50 unchanged",
+       "|Positive allosteric modulator|Helps the agonist bind"
+      ]
+     },
+     {
+      "h": "Therapeutic window",
+      "t": [
+       "- The range between the minimum effective and minimum toxic dose",
+       "- Wide window: start at the ED50",
+       "- Narrow window: titrate and monitor",
+       "- Warfarin has a narrow window and 16-fold variation in dose"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Pharmacokinetics",
@@ -133,7 +329,38 @@
    "e": "Correct: A and B. the correct answers are A and B. The half-life of a drug is dependent on the volume of distribution and clearance. Since the excretion of repaglinide is heavily dependent on hepatic metabolism, its half-life would increase as a result of decreased clearance. The accumulation of the active form of this drug could result in adverse effects as the plasma concentration may achieve toxic levels if dosage and/or dosing interval are not adjusted. The accumulation of repaglinide on its active form would result in higher plasma concentrations at the site of action. The new steady concentration would fall within the therapeutic range and potentially achieve the toxic levels. The dose adjustment or even discontinuation of this drug would be required not because of lack of efficacy but because of toxicity.\nC: Repaglinide would accumulate, so levels at the site of action would rise. Right for: no case.\nD: The new steady state would rise, possibly to toxic levels. Right for: an induced or faster clearance.\nE: Dose adjustment is needed because the active drug accumulates. Right for: a drug not cleared by the liver.",
    "explainedBy": "elentra",
    "l": [],
-   "multi": true
+   "multi": true,
+   "xp": {
+    "how": {
+     "t": [
+      "Repaglinide is cleared by the liver. Liver failure lowers clearance and lengthens its half-life.",
+      "Without a dose change, it accumulates toward toxic levels."
+     ]
+    },
+    "flow": {
+     "h": "Liver failure and repaglinide",
+     "s": [
+      "Liver metabolism is the main way out",
+      "Clearance falls :: half-life lengthens",
+      "Active drug accumulates :: levels at the site of action rise",
+      "Unadjusted dosing can reach toxic levels"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Half-life and steady state",
+      "t": [
+       "Half-life is the time for blood level to fall by half. A dose is mostly gone after 3 to 5 half-lives.",
+       "Larger volume of distribution means longer half-life. Higher clearance means shorter.",
+       "Steady state is reached when input equals elimination, after 3 to 5 half-lives.",
+       "A loading dose reaches therapeutic levels faster than maintenance dosing alone."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Prescribing in renal impairment",
@@ -148,7 +375,36 @@
    "a": 0,
    "e": "Correct: A. The answer is A. Mrs. Stephanec is already at maximum recommended doses of ibuprofen and it is already causing renal impairment. For answer B, medications other than NSAIDs and opioids could alleviate the pain without causing the renal impairment and interactions. For answer C, opioids are recommended for acute pain but their chronic use may be concerning. For answer D, paroxetine inhibits CYP2D6-mediated bioactivation of codeine to morphine, so lowering dose can reduce enzyme inhibition.\nB: True. Non-NSAID, non-opioid drugs avoid kidney harm and interactions. Right for: a sensible step in her care.\nC: True. Morphine needs no CYP2D6 bioactivation, so paroxetine does not block it. Right for: a sensible step in her care.\nD: True. Paroxetine inhibits CYP2D6 activation of codeine. Right for: a sensible step in her care.\nE: True. Non-drug care helps back pain without kidney risk. Right for: a sensible step in her care.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "She is already at the top ibuprofen dose, and it is harming her kidneys.",
+      "Every other option eases pain without more NSAID or deals with paroxetine blocking codeine."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Mrs. Stephanec's plan",
+      "t": [
+       "Ibuprofen is at the top dose and already hurting her kidneys.",
+       "Paroxetine blocks CYP2D6, so codeine in Tylenol 3 gives little morphine.",
+       "Better options: non-NSAID non-opioid drugs, an opioid needing no activation, or non-drug care."
+      ]
+     },
+     {
+      "h": "CYP2D6 phenotypes",
+      "t": [
+       "CYP2D6 activity shows poor, intermediate, normal and ultrarapid metabolizers.",
+       "Paroxetine and fluoxetine inhibit CYP2D6, which mimics a poor metabolizer.",
+       "Morphine needs no activation, so CYP2D6 does not change it."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Adverse drug reactions",
@@ -163,7 +419,35 @@
    "a": 0,
    "e": "Correct: A. This is a type A ADR as it is predictable based on the pharmacological actions of beta-blockers. It is an off-target effect of beta-agonist activity in skeletal muscle, and as such is commonly called a side effect; it is self limited and will diminish with time.\nB: Type B reactions are unpredictable. Right for: an idiosyncratic or allergic reaction.\nC: Tremor is a predictable off-target effect, not an immune reaction. Right for: a type B immune reaction such as hives.\nD: An idiosyncratic reaction cannot be predicted from the drug's actions. Right for: a type B reaction.\nE: Tremor is an adverse effect, a type A one. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Salbutamol is a beta agonist, not a beta-blocker. Tremor comes from beta receptors in skeletal muscle.",
+      "It follows from the drug's known action, so it is predictable. Type A means predictable."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Kinds of adverse drug reaction",
+      "t": [
+       "|Group|Kind|Notes example",
+       "|Immunologic|Antibody or T cell mediated|Drug allergy",
+       "|Predictable|Pharmacological side effect|Dry mouth from antihistamines",
+       "|Predictable|Secondary side effect|Thrush on antibiotics",
+       "|Predictable|Toxicity|Hepatotoxicity from methotrexate",
+       "|Predictable|Drug-drug interaction|Seizure from theophylline with erythromycin",
+       "|Predictable|Overdose|Seizure from too much lidocaine",
+       "|Unpredictable|Pseudoallergic|Anaphylactoid reaction to radiocontrast",
+       "|Unpredictable|Idiosyncratic|Hemolysis in G6PD deficiency after primaquine",
+       "|Unpredictable|Intolerance|Tinnitus after one small dose of aspirin"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Drug interactions",
@@ -178,7 +462,29 @@
    "a": 3,
    "e": "Correct: D. Inhibition of metabolism will result in decreased clearance of Drug B, which will increase the concentration in the blood and relevant tissues. Thus, given usual dose-response curves it is likely that its pharmacological effects will be increased as well as the risk of toxicity.\nA: Lower clearance raises levels, so adverse effects are likely. Right for: no case.\nB: Inhibiting metabolism raises effects, not lowers them. Right for: an enzyme inducer added.\nC: Effects rise, but toxicity risk rises too, so D is more complete. Right for: part of the answer.\nE: Lower clearance has a clinically relevant impact. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Inhibiting metabolism lowers clearance, so Drug B levels rise.",
+      "Higher levels bring stronger effects and a risk of toxicity."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Induction or inhibition",
+      "t": [
+       "- Inhibition lowers clearance, so levels rise and toxicity follows",
+       "- Induction raises clearance, so levels fall and the drug fails",
+       "- For a prodrug the effects flip",
+       "- Changed elimination is the most common cause of adverse interactions"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Variable drug response",
@@ -192,7 +498,27 @@
    "a": 0,
    "e": "Correct: A. A is false. Nicole's Notes (Causes of Variable Drug Response) lists sex differences that run the other way: women have increased sensitivity to opioid analgesia, longer half-lives for fat-stored drugs because of more body fat, and zolpidem causes more next-day sedation in women, so it is started at a lower dose. Adverse drug events are on average more frequent and serious in women, not men (outside the notes).\nB: True. More body fat in women lengthens half-lives of fat-stored drugs. Right for: a true statement about sex and drug response.\nC: True. Women are more sensitive to opioid analgesia. Right for: a true statement about sex and drug response.\nD: True. Zolpidem starts at a lower dose in women. Right for: a true statement about sex and drug response.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The notes list women as more sensitive to opioids, slower to clear zolpidem and longer to clear fat-stored drugs.",
+      "Adverse drug events are on average more common and serious in women, not men."
+     ]
+    },
+    "more": [
+     {
+      "h": "Sex and race in prescribing",
+      "t": [
+       "- Women: lower zolpidem metabolism, more morning sedation and impaired driving",
+       "- Women: more statin myopathy, more ACE inhibitor cough, more QT prolongation",
+       "- Asians: 2x the rosuvastatin level of Caucasians at the same dose",
+       "- African Americans: about 2x the tacrolimus dose",
+       "- Black Canadians: ACE inhibitors work less well as monotherapy"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Deprescribing",
@@ -206,7 +532,27 @@
    "a": 3,
    "e": "Correct: D. Barriers to deprescribing:\nA: This leaves out feasibility, which is also a barrier. Right for: no case.\nB: This leaves out self-efficacy, which is also a barrier. Right for: no case.\nC: This leaves out awareness, which is also a barrier. Right for: no case.\n•Awareness\nThe prescriber’s insight into the appropriateness of their prescribing\n•Inertia\nFailure to act despite awareness\n•Self-efficacy\nHaving the skills, knowledge, attitudes and information to deprescribe\n•Feasibility\nIncluding regulatory, patient, resources, time and medical culture influences",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The notes list four barriers to deprescribing: awareness, inertia, self-efficacy and feasibility."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Deprescribing",
+      "t": [
+       "- Supervised withdrawal of an inappropriate medication",
+       "- Targets: changed guidelines, new comorbidities, polypharmacy, palliative care",
+       "- Barriers: awareness, inertia, self-efficacy, feasibility"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Drug payment in Canada",
@@ -221,7 +567,29 @@
    "a": 4,
    "e": "Correct: E. Drugs in Canada are currently funded by a mix of private and public sources. Provincial drug plans, which generally cover the highest users of medications, cover the plurality of these costs, but smaller portions are paid by private drug plans, and by patients out of pocket. While it is important to remember that healthcare is primarily the constitutional purview of provinces, there are a few exceptions where funding is provided directly by the Federal government including inmates in federal prisons, active Canadian Armed Services personnel and certain veterans, some refugees, as well as some First Nations and Inuit groups.\nA: The federal government pays only for a few groups. Right for: federal inmates, Armed Forces, some veterans, refugees and First Nations and Inuit groups.\nB: Provinces pay the most but not alone. Right for: the largest public payer.\nC: Private plans and patients pay a part only. Right for: the private share.\nD: This leaves out the federal government. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Canadian drug costs are split among public plans, private plans and patients.",
+      "Federal plans cover some groups, so all four payers apply."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Drug spending in Canada",
+      "t": [
+       "- About $40 billion a year, 16% of health care costs",
+       "- 85% of that goes to prescription drugs",
+       "- 50% public, 25% private plans, 25% individuals",
+       "- Canada ranks third in per capita drug spending, after the USA and Switzerland"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Drug utilization",
@@ -236,7 +604,28 @@
    "a": 0,
    "e": "Correct: A. While new drugs and chronic diseases are cost pressures, age is the major driver for cost as it is the major driver of drug utilization\nB: Province of residence is not the main driver. Right for: no case.\nC: Chronic disease is a cost pressure, not the main driver. Right for: a cost pressure.\nD: Sex is not the main driver. Right for: no case.\nE: New drugs are a cost pressure, not the main driver. Right for: a cost pressure.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The number of drugs prescribed rises with age, so age drives use and cost most.",
+      "New drugs and chronic disease add pressure, but age is the main driver."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Who uses drugs in Canada",
+      "t": [
+       "Canada spends $40 billion a year on drugs, about $1100 per person.",
+       "The number of drugs prescribed rises with age.",
+       "Major cost drivers are age and high-cost drugs."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Drug interactions",
@@ -251,7 +640,39 @@
    "a": 3,
    "e": "Correct: D. Carbamazepine is metabolized in the liver mainly by CYP3A4, inhibition of CYPs by minocycline would lead to higher (i.e. not sub-therapeutic) carbamazepine plasma levels, and possibly toxicity (but not therapeutic failure, as described in the case).\nA: True. Growth without dose change can drop levels below the therapeutic range. Right for: a plausible cause of her seizures.\nB: True. Poor adherence is common in adolescence. Right for: a plausible cause of her seizures.\nC: True. St John's wort induces CYPs and lowers carbamazepine levels. Right for: a plausible cause of her seizures.\nE: True. Strong topical steroids can be absorbed and induce CYPs. Right for: a plausible cause of her seizures.\nAll other options are possible explanations for therapeutic failure (growth in a teenager should usually be accompanied by dose adjustments to avoid a fall in therapeutic levels in plasma; poor adherence is common at any stage of life, but seems more common in adolescence; St John's wort, and strong steroids like clobetasol (which can be absorbed and have systemic effects even if applied topically), can induce CYP expression, increasing carbamazepine clearance.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Carbamazepine is cleared mainly by CYP3A4. An inhibitor would raise its level, not cause seizures.",
+      "The other options all lower the level or the dose actually taken."
+     ]
+    },
+    "flow": {
+     "h": "Why seizures came back",
+     "s": [
+      "Carbamazepine is cleared mainly by CYP3A4",
+      "Inducer or growth without dose change :: level falls",
+      "Level below therapeutic range :: breakthrough seizures",
+      "An inhibitor would raise the level instead"
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Potent CYP inhibitors and inducers",
+      "t": [
+       "|Enzyme|Inhibitors|Inducers",
+       "|CYP1A2|Ciprofloxacin, fluvoxamine|Cigarette smoke",
+       "|CYP2C9|Fluconazole, amiodarone|Rifampin, phenytoin",
+       "|CYP2D6|Fluoxetine, bupropion|Corticosteroids",
+       "|CYP3A4|Ketoconazole, itraconazole, erythromycin, clarithromycin, protease inhibitors|Phenytoin, carbamazepine, rifampin, St. John's Wort"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Drug development",
@@ -266,7 +687,31 @@
    "a": 3,
    "e": "Correct: D. The current average per capita cost of prescription drugs for a Canadian is about$1200 per year. Given drugs that can cost $20,000 to $50,000 or more per year, cost will be a major issue in determining if these agents are likely to be practical elements in therapeutic plans for Canadian patients. As an example, over the past decade biologics targeted for Tumour Necrosis Factor have replaced cardiovascular drugs as the most expensive therapeutic class for provincial drug benefit plans.\nA: Efficacy is shown before approval. Right for: no case.\nB: Safety is shown before approval. Right for: no case.\nC: Availability is not the main issue. Right for: no case.\nE: Monitoring and delivery are not the main issue. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Biologic and gene therapies can cost $20,000 to $50,000 or more a year.",
+      "Average drug spending is about $1200 per person, so cost decides their place in therapy."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Who does what with a new drug",
+      "t": [
+       "|Body|Role",
+       "|Health Canada (HPFB)|Approves on quality, safety and efficacy",
+       "|PMPRB|Sets price ceilings for patented drugs",
+       "|CADTH|Judges value for money",
+       "|pCPA|Negotiates price with the company",
+       "|Drug plans|Set formularies and reimbursement rules"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Dose-response curve",
@@ -284,7 +729,32 @@
    "l": [],
    "img": [
     "../elentra/elentra-w8-quiz-q18-7.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Efficacy is the highest response reached. Drug B goes highest.",
+      "Potency is the dose for half the maximum. Drug A is most potent and Drug C least."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Agonists and antagonists",
+      "t": [
+       "|Drug|What it does",
+       "|Full agonist|Complete activation",
+       "|Partial agonist|Less than full effect. Acts as an agonist alone, as an antagonist beside a full agonist",
+       "|Inverse agonist|Lowers the number of active receptors",
+       "|Competitive antagonist|Lowers potency (EC50 shifts right), Emax unchanged",
+       "|Non-competitive antagonist|Lowers efficacy (Emax falls), EC50 unchanged",
+       "|Positive allosteric modulator|Helps the agonist bind"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "ADME",
@@ -298,7 +768,26 @@
    "a": 2,
    "e": "Correct: C. Metabolism (biotransformation) can activate, inactivate or convert drugs into water-soluble products for excretion.\nA: Absorption is how a drug gets from its site of entry into the blood. Right for: blood flow, first-pass metabolism and physicochemical properties.\nB: Distribution is how a drug moves from blood to tissues. Right for: plasma protein binding and crossing the blood brain barrier.\nD: Excretion removes the drug from the body. Right for: renal or biliary elimination.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Metabolism can activate or inactivate a drug and makes it water soluble for excretion."
+     ]
+    },
+    "more": [
+     {
+      "h": "Absorption to excretion",
+      "t": [
+       "- Bioavailability: share of parent drug reaching the circulation unchanged. IV is complete",
+       "- First-pass metabolism trims oral drugs before they reach the circulation",
+       "- Larger volume of distribution means a longer half-life. Higher clearance means a shorter one",
+       "- Steady state takes 3 to 5 half-lives, whatever the dose",
+       "- Biliary drugs can be deconjugated and reabsorbed: enterohepatic recycling"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "ADME",
@@ -312,7 +801,26 @@
    "a": 0,
    "e": "Correct: A. Absorption depends on blood flow at the site, first-pass metabolism and the drug's physicochemical properties.\nB: Distribution is how a drug moves from blood to tissues. Right for: plasma protein binding and crossing the blood brain barrier.\nC: Metabolism changes the drug itself. Right for: activating, inactivating or making a drug water soluble, in liver and gut cells.\nD: Excretion removes the drug from the body. Right for: renal or biliary elimination.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Absorption depends on blood flow at the site, first-pass metabolism and the drug's properties."
+     ]
+    },
+    "more": [
+     {
+      "h": "Absorption to excretion",
+      "t": [
+       "- Bioavailability: share of parent drug reaching the circulation unchanged. IV is complete",
+       "- First-pass metabolism trims oral drugs before they reach the circulation",
+       "- Larger volume of distribution means a longer half-life. Higher clearance means a shorter one",
+       "- Steady state takes 3 to 5 half-lives, whatever the dose",
+       "- Biliary drugs can be deconjugated and reabsorbed: enterohepatic recycling"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "ADME",
@@ -326,7 +834,26 @@
    "a": 1,
    "e": "Correct: B. Distribution depends on plasma protein binding and the drug's ability to cross barriers such as the blood-brain barrier.\nA: Absorption is how a drug gets from its site of entry into the blood. Right for: blood flow, first-pass metabolism and physicochemical properties.\nC: Metabolism changes the drug itself. Right for: activating, inactivating or making a drug water soluble, in liver and gut cells.\nD: Excretion removes the drug from the body. Right for: renal or biliary elimination.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Distribution depends on plasma protein binding and crossing barriers like the blood-brain barrier."
+     ]
+    },
+    "more": [
+     {
+      "h": "Absorption to excretion",
+      "t": [
+       "- Bioavailability: share of parent drug reaching the circulation unchanged. IV is complete",
+       "- First-pass metabolism trims oral drugs before they reach the circulation",
+       "- Larger volume of distribution means a longer half-life. Higher clearance means a shorter one",
+       "- Steady state takes 3 to 5 half-lives, whatever the dose",
+       "- Biliary drugs can be deconjugated and reabsorbed: enterohepatic recycling"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "ADME",
@@ -340,7 +867,26 @@
    "a": 2,
    "e": "Correct: C. Metabolism takes place in the cytosol and smooth endoplasmic reticulum of liver and intestinal cells, where CYP enzymes act (Nicole's Notes, Drug Metabolism: hepatic metabolism, CYP enzymes).\nA: Absorption is how a drug gets from its site of entry into the blood. Right for: blood flow, first-pass metabolism and physicochemical properties.\nB: Distribution is how a drug moves from blood to tissues. Right for: plasma protein binding and crossing the blood brain barrier.\nD: Excretion removes the drug from the body. Right for: renal or biliary elimination.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Metabolism happens in the cytosol and smooth ER of liver and intestinal cells."
+     ]
+    },
+    "more": [
+     {
+      "h": "Absorption to excretion",
+      "t": [
+       "- Bioavailability: share of parent drug reaching the circulation unchanged. IV is complete",
+       "- First-pass metabolism trims oral drugs before they reach the circulation",
+       "- Larger volume of distribution means a longer half-life. Higher clearance means a shorter one",
+       "- Steady state takes 3 to 5 half-lives, whatever the dose",
+       "- Biliary drugs can be deconjugated and reabsorbed: enterohepatic recycling"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "ADME",
@@ -354,7 +900,26 @@
    "a": 3,
    "e": "Correct: D. Excretion includes biliary excretion: liver to gallbladder to bile duct to duodenum, then out in feces (Nicole's Notes, Drug Excretion). Active transport into bile is an example.\nA: Absorption is how a drug gets from its site of entry into the blood. Right for: blood flow, first-pass metabolism and physicochemical properties.\nB: Distribution is how a drug moves from blood to tissues. Right for: plasma protein binding and crossing the blood brain barrier.\nC: Metabolism changes the drug itself. Right for: activating, inactivating or making a drug water soluble, in liver and gut cells.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Transport from hepatocytes into bile is biliary excretion. The drug leaves in feces."
+     ]
+    },
+    "more": [
+     {
+      "h": "Absorption to excretion",
+      "t": [
+       "- Bioavailability: share of parent drug reaching the circulation unchanged. IV is complete",
+       "- First-pass metabolism trims oral drugs before they reach the circulation",
+       "- Larger volume of distribution means a longer half-life. Higher clearance means a shorter one",
+       "- Steady state takes 3 to 5 half-lives, whatever the dose",
+       "- Biliary drugs can be deconjugated and reabsorbed: enterohepatic recycling"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Pediatric pharmacology",
@@ -369,7 +934,28 @@
    "a": 2,
    "e": "Correct: C. Kidney function is low in newborns, and lower in premature babies. The elimination of drugs through the kidney is therefore slow in premature newborns, but increases relatively rapidly during the first weeks after delivery. Meropenem, the antibiotic mentioned, is eliminated almost exclusively by the kidney, and increasing kidney function will lead to lower plasma levels (unless the dose is increased)\nA: Elimination speeds up as the kidneys mature. Right for: no case.\nB: Meropenem is cleared by the kidney, not CYP3A4. Right for: a CYP3A4 substrate in a newborn.\nD: Meropenem is not cleared by the liver. Right for: a liver-cleared drug in a premature baby.\nE: Drug interactions do not all need CYP inhibition. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Meropenem is cleared almost only by the kidney, and newborn kidneys mature fast.",
+      "Clearance rises in the first weeks, so levels fall unless the dose goes up."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Newborn kidney clearance",
+      "t": [
+       "GFR is low at birth and lower in premature babies.",
+       "It doubles by 1 week and again by 1 month, and reaches adult values at 6 to 12 months.",
+       "Kidney-cleared drugs need dose increases as the kidneys mature."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Pharmacology in aging",
@@ -384,7 +970,33 @@
    "a": 2,
    "e": "Correct: C. Liver mass and blood flow decrease with age, which lowers hepatic clearance. Aging also brings more body fat and less total body water, and lower GFR (Nicole's Notes, Therapeutics in Older Adults: ↑ body fat, ↓ total body water). Enzymatic metabolism does not increase.\nA: Aging lowers body water and raises fat. Right for: no case.\nB: GFR falls with age. Right for: no case.\nD: Absorption changes little with age. Right for: no case.\nE: Liver metabolism does not increase with age. Right for: no case.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Aging lowers liver mass and blood flow, which lowers hepatic clearance.",
+      "Body water falls, body fat rises and GFR falls."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "How age changes drugs",
+      "t": [
+       "|Change|Effect",
+       "|Less body water, more fat, less albumin|Larger Vd for some drugs",
+       "|Less kidney and liver blood flow and GFR|Slower elimination",
+       "|Benzodiazepines|More sedation and psychomotor impairment",
+       "|Alpha1 blockers|More orthostatic hypotension",
+       "|Beta-blockers|Smaller heart rate response",
+       "|Digoxin|More cardiac sensitivity",
+       "|Anticholinergics|Falls and confusion"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Drug interactions",
@@ -399,7 +1011,38 @@
    "a": 2,
    "e": "Correct: C. A: An idiosyncratic ADR is an unpredictable reaction that cannot be explained based on the known pharmacological actions of a drug. They tend to be severe. The hypertensive crisis developed by Mario aligns more with a lack of or reduced efficacy of the antihypertensive medication than with an idiosyncratic type of reaction.\nA: High BP fits lost efficacy, not an idiosyncratic reaction. Right for: an unpredictable, severe reaction.\nB: A stronger antihypertensive effect would not raise BP. Right for: hypotension from two antihypertensives.\nC: Correct. A decrease in the bioavailability of the first antihypertensive drug would have decreased its plasma drug concentration and, thus, clinical efficacy.\nD: Lower clearance would raise levels and lower BP. Right for: hypotension from accumulation.\nE: ADRs happen even when prescribing is correct. Right for: an adverse drug event, where an error occurred.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Mario's BP rose, so his first drug lost effect. Lower bioavailability lowers its level.",
+      "Lower clearance would raise the level and lower his BP."
+     ]
+    },
+    "flow": {
+     "h": "Why Mario's BP climbed",
+     "s": [
+      "Second drug lowers absorption of the CCB",
+      "CCB plasma level falls",
+      "Less BP-lowering effect",
+      "Hypertensive crisis :: an ADR from a PK interaction"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "PK or PD interaction",
+      "t": [
+       "|Type|What changes|Example",
+       "|Pharmacokinetic|How the body handles the drug: absorption, metabolism, elimination|Ciprofloxacin raises theophylline",
+       "|Pharmacodynamic|Drugs with matching or opposing effects|ACE inhibitor plus spironolactone raises potassium",
+       "Other PD pairs: TCAs with antihistamines (delirium), MAOIs with cold medicine or cheese (hypertension), stacked antithrombotics (GI bleeding)."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Pharmacogenetics",
@@ -418,7 +1061,37 @@
    "e": "Correct: B and C. if ibuprofen was reducing the renal elimination of codeine, Mrs. Lewis would have more codeine circulating for a longer period of time. With more circulating codeine, more morphine (one of the forms) would also be available for longer. Moreover, the other active metabolites that are renally excreted would accumulate. Thus, I would expect higher not lower response. If the enzyme (CYP2D6) that metabolizes codeine into its active form is inhibited, that means less active drug is available. In this case, codeine would be ineffective or less efficacious than expected. This would occur in the presence of paroxetine (CYP2D6 inhibitor). If Mrs. Lewis is a poor metabolizer than she would convert less codeine to morphine, making this drug ineffective or less efficacious for her. If she decided to take more tablets than recommended, assuming that everything else is working, I would expect more not less response.\nA: Less renal elimination would give more effect, not less. Right for: no case.\nD: An ultra-rapid metabolizer makes more morphine and risks toxicity. Right for: codeine toxicity.\nE: Taking too much would give more effect, not less. Right for: no case.",
    "explainedBy": "elentra",
    "l": [],
-   "multi": true
+   "multi": true,
+   "xp": {
+    "how": {
+     "t": [
+      "CYP2D6 turns codeine into morphine. Paroxetine inhibits CYP2D6.",
+      "A poor metabolizer also makes little morphine. Either way codeine fails."
+     ]
+    },
+    "flow": {
+     "h": "Codeine needs CYP2D6",
+     "s": [
+      "Codeine is a prodrug with little activity",
+      "CYP2D6 demethylates it to morphine",
+      "Poor metabolizer or CYP2D6 inhibitor :: little morphine, little pain relief",
+      "Ultrarapid metabolizer :: extra morphine, more relief and serious toxicity"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "CYP2D6 phenotypes",
+      "t": [
+       "CYP2D6 activity shows poor, intermediate, normal and ultrarapid metabolizers.",
+       "Paroxetine and fluoxetine inhibit CYP2D6, which mimics a poor metabolizer.",
+       "Morphine needs no activation, so CYP2D6 does not change it."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Rational prescribing",
@@ -432,7 +1105,30 @@
    "a": 1,
    "e": "Correct: B. Using the framework for appropriate prescribing (Pollock et al., 2007), before considering specific therapies, even non-pharmacologic ones, we must evaluate and clearly define the patient’s problem and specify the therapeutic objective. That we know what we target we are trying to meet with our therapy. The other options may be a good choice further along in the process.\nA: Non-drug care comes after you define the problem and goal. Right for: a later step.\nC: Combination pills come later. Right for: a later step to cut pill burden.\nD: A pill organizer comes later. Right for: a later adherence step.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Before any treatment, define the problem and set a goal.",
+      "Non-drug care, combination pills and pill organizers come later."
+     ]
+    },
+    "flow": {
+     "h": "WHO 6 steps of rational prescribing",
+     "s": [
+      "1. Define the patient's problem",
+      "2. Specify the therapeutic objective :: curative or palliative, the patient's goals",
+      "3a. Choose your standard treatment :: efficacy, safety, guidelines, NNT and NNH",
+      "3b. Verify suitability :: other drugs, history, kidney and liver, age, cost, access, agreement",
+      "4. Start treatment",
+      "5. Give information, instructions and warnings",
+      "6. Monitor or stop treatment"
+     ]
+    },
+    "near": [
+     0
+    ]
+   }
   },
   {
    "c": "Older adult prescribing",
@@ -446,7 +1142,30 @@
    "a": 3,
    "e": "Correct: D. Rationale: Enhancing therapeutic efficacy while minimizing risks. Optimal prescribing focuses on finding the right balance between the benefits and risks of medications to improve patient outcomes\nA: Adding drugs is not the goal. Right for: no case.\nB: Cost is not the primary goal. Right for: no case.\nC: Adherence helps but is not the primary goal. Right for: a secondary aim.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Optimal prescribing balances benefit against risk for each drug.",
+      "Adherence and cost matter, but they serve that balance."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Polypharmacy and cascades",
+      "t": [
+       "- Polypharmacy: at least 5 to 10 medications",
+       "- More drugs mean more cost, ADRs, interactions, nonadherence and admissions",
+       "- A prescribing cascade treats a drug's side effect with another drug",
+       "- Review at least yearly, with the bottles, and at transitions of care",
+       "- Look for duplicates and cascades, cut what is not needed, simplify"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Pharmacodynamics",
@@ -461,7 +1180,29 @@
    "a": 1,
    "e": "Correct: B. Rationale: Rationale: The correct answer is B. 1, 2 and 3\nA: This leaves out statement 3, which is also correct. Right for: no case.\nC: Statement 4 is wrong, and it leaves out statements 2 and 3. Right for: no case.\nD: This leaves out statement 1, which is also correct. Right for: no case.\nE: Statement 4 is wrong. The LD50 is the dose lethal to half the population, not a measure of potency or efficacy. Right for: no case.\nStatement 4 is incorrect, as the LD50 represents the concentration of a drug that is lethal to 50% of the studied population.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Statements 1 to 3 are true. Half-life sets how long levels stay above the minimum effective level.",
+      "Statement 4 is wrong. LD50 is the dose lethal to half the population. Potency is read from the EC50."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Half-life and steady state",
+      "t": [
+       "Half-life is the time for blood level to fall by half. A dose is mostly gone after 3 to 5 half-lives.",
+       "Larger volume of distribution means longer half-life. Higher clearance means shorter.",
+       "Steady state is reached when input equals elimination, after 3 to 5 half-lives.",
+       "A loading dose reaches therapeutic levels faster than maintenance dosing alone."
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {}

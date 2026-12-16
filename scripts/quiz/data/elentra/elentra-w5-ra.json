@@ -19,7 +19,27 @@
    "a": 0,
    "e": "Correct: A. Adaptation describes the different mechanisms cells can use to respond to stress / injury. The adaptive mechanisms are hyperplasia, hypertrophy, atrophy and metaplasia. Apoptosis is controlled / programmed cell death and necrosis is uncontrolled cell death, both of which may occur in response to irreversible cell injury. CDK inhibition is a mechanism of cell cycle inhibition whereby the cell cycle is delayed at certain checkpoints to check for DNA damage.\nB: Apoptosis is controlled cell death. Right for: programmed death without inflammation.\nC: CDK inhibition controls the cell cycle. Right for: stopping cell division.\nD: Necrosis is uncontrolled cell death. Right for: death after irreversible injury.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Adaptation is a successful, reversible cell response to stress.",
+      "Apoptosis and necrosis are cell death."
+     ]
+    },
+    "more": [
+     {
+      "h": "Cell adaptations",
+      "t": [
+       "|Adaptation|Change",
+       "|Hyperplasia|More cells",
+       "|Hypertrophy|Bigger cells",
+       "|Atrophy|Smaller or fewer cells",
+       "|Metaplasia|One cell type replaced by another"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cell death",
@@ -46,7 +66,28 @@
    "a": 0,
    "e": "Correct: A. The immediate host inflammatory response involves dilation and opening of capillary beds, increased permeability of blood vessels, increased expression of endothelial adhesion molecules to attract and stop leukocytes, and contraction of endothelial cells in response to histamine to allow leukocytes to pass through interendothelial spaces into the surrounding tissues. Once recruited and activated, leukocytes become able to ingest microbes, dead cells and foreign material.\nB: Cyclins and CDK inhibitors control the cell cycle. Right for: cell division.\nC: Stem cells repair tissue later. Right for: regeneration.\nD: Stem cells are part of repair, not the immediate response. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Blood vessels and leukocytes drive the immediate inflammatory response."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Blood vessels and leukocytes in inflammation",
+      "t": [
+       "|Part|Role",
+       "|Vessels|Dilate, leak protein-rich fluid, express adhesion molecules",
+       "|Endothelium|Contracts to histamine so leukocytes squeeze through",
+       "|Leukocytes|Ingest microbes, dead cells and debris"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Inflammation",
@@ -60,7 +101,36 @@
    "a": 3,
    "e": "Correct: D. Calor = heat, Dolor = pain, Rubor = red discolouration, Tumor = swelling / mass\nA: Calor is heat from more blood flow. Right for: heat.\nB: Dolor is pain. Right for: pain.\nC: Rubor is redness from more blood flow. Right for: redness.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Tumor, or swelling, comes from protein-rich fluid leaking into tissue.",
+      "An abscess can also cause it."
+     ]
+    },
+    "flow": {
+     "h": "The 5 Rs of inflammation",
+     "s": [
+      "Recognition :: offending agent detected",
+      "Recruitment :: leukocytes and proteins arrive",
+      "Removal :: agent destroyed",
+      "Regulation :: reaction controlled and stopped",
+      "Resolution :: tissue repaired"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Signs of inflammation",
+      "t": [
+       "Rubor redness, calor heat, dolor pain, tumor swelling, and functio laesa loss of function."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Repair",
@@ -72,7 +142,33 @@
    "a": 1,
    "e": "Correct: B. Even in tissues with regenerative capacity, if an injury is severe / large, healing is primarily by repair with scar formation, although some regeneration may also occur.\nA: Regeneration needs a mild injury with intact framework. Right for: a mild injury in labile tissue.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Severe injury heals mainly by repair with a scar, even in tissue that can regenerate."
+     ]
+    },
+    "flow": {
+     "h": "Scar formation",
+     "s": [
+      "Angiogenesis",
+      "Granulation tissue :: new capillaries, fibroblasts, loose matrix",
+      "Remodelling :: stable fibrous scar"
+     ]
+    },
+    "more": [
+     {
+      "h": "Cells and healing",
+      "t": [
+       "|Type|Examples|Heals by",
+       "|Labile|Skin, GI epithelium|Regeneration",
+       "|Stable|Cells resting in G0|Regeneration after injury",
+       "|Permanent|Cardiac myocytes, neurons, skeletal muscle|Scar"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Repair",
@@ -86,7 +182,28 @@
    "a": 1,
    "e": "Correct: B. Permanent cells have very limited regenerative capacity. Tissues composed of permanent cells must therefore heal predominantly by repair, resulting in formation of a fibrous scar.\nA: Permanent cells barely regenerate. Right for: labile tissue.\nC: Repair dominates in permanent tissue. Right for: stable tissue with a moderate injury.\nD: Tissue does heal, by scarring. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Permanent cells can't regenerate, so they heal mainly by repair and scarring."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Cells and healing",
+      "t": [
+       "|Type|Examples|Heals by",
+       "|Labile|Skin, GI epithelium|Regeneration",
+       "|Stable|Cells resting in G0|Regeneration after injury",
+       "|Permanent|Cardiac myocytes, neurons, skeletal muscle|Scar"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cell adaptation",
@@ -100,7 +217,29 @@
    "a": 1,
    "e": "Correct: B. Hyperplasia is an increase in cell number. It is common in the endometrium, for example under excess estrogen (Nicole's Notes, Adaptation).\nA: Atrophy is a decrease in cell size and number. Right for: brain shrinking from reduced blood flow.\nC: Hypertrophy is an increase in cell size. Right for: muscle growing with weight training.\nD: Metaplasia is a change from one cell type to another. Right for: Barrett esophagus.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "More endometrial glands means more cells, which is hyperplasia."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Classic adaptation examples",
+      "t": [
+       "|Scenario|Adaptation",
+       "|Estrogen and endometrium|Hyperplasia",
+       "|Barrett esophagus|Metaplasia",
+       "|Aging brain with less blood flow|Atrophy",
+       "|Weight training muscle|Hypertrophy"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cell adaptation",
@@ -114,7 +253,26 @@
    "a": 3,
    "e": "Correct: D. Metaplasia is a change from one specialized cell type to another. Barrett esophagus, where squamous lining becomes intestinal-type in response to acid, is the classic example (Nicole's Notes, Adaptation).\nA: Atrophy is a decrease in cell size and number. Right for: brain shrinking from reduced blood flow.\nB: Hyperplasia is an increase in cell number. Right for: endometrial glands growing under estrogen.\nC: Hypertrophy is an increase in cell size. Right for: muscle growing with weight training.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Squamous lining turning intestinal is metaplasia, as in Barrett esophagus."
+     ]
+    },
+    "more": [
+     {
+      "h": "Classic adaptation examples",
+      "t": [
+       "|Scenario|Adaptation",
+       "|Estrogen and endometrium|Hyperplasia",
+       "|Barrett esophagus|Metaplasia",
+       "|Aging brain with less blood flow|Atrophy",
+       "|Weight training muscle|Hypertrophy"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cell adaptation",
@@ -128,7 +286,32 @@
    "a": 0,
    "e": "Correct: A. Atrophy is a decrease in cell size and number. Reduced blood supply to the aging brain shrinks brain volume.\nB: Hyperplasia is an increase in cell number. Right for: endometrial glands growing under estrogen.\nC: Hypertrophy is an increase in cell size. Right for: muscle growing with weight training.\nD: Metaplasia is a change from one cell type to another. Right for: Barrett esophagus.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Less blood flow shrinks the brain, which is atrophy."
+     ]
+    },
+    "more": [
+     {
+      "h": "Classic adaptation examples",
+      "t": [
+       "|Scenario|Adaptation",
+       "|Estrogen and endometrium|Hyperplasia",
+       "|Barrett esophagus|Metaplasia",
+       "|Aging brain with less blood flow|Atrophy",
+       "|Weight training muscle|Hypertrophy"
+      ]
+     },
+     {
+      "h": "Causes of atrophy",
+      "t": [
+       "Less blood supply, disuse, less hormone stimulation, poor nutrition, pressure, denervation."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cell adaptation",
@@ -142,7 +325,29 @@
    "a": 2,
    "e": "Correct: C. Hypertrophy is an increase in cell size. Skeletal muscle fibres are permanent cells, so they grow by hypertrophy with weight training rather than by dividing.\nA: Atrophy is a decrease in cell size and number. Right for: brain shrinking from reduced blood flow.\nB: Hyperplasia is an increase in cell number. Right for: endometrial glands growing under estrogen.\nD: Metaplasia is a change from one cell type to another. Right for: Barrett esophagus.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Skeletal muscle cells are permanent, so they grow bigger instead of dividing. That is hypertrophy."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Classic adaptation examples",
+      "t": [
+       "|Scenario|Adaptation",
+       "|Estrogen and endometrium|Hyperplasia",
+       "|Barrett esophagus|Metaplasia",
+       "|Aging brain with less blood flow|Atrophy",
+       "|Weight training muscle|Hypertrophy"
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {}

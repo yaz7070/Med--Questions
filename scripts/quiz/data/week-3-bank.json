@@ -17,7 +17,39 @@
    "l": [
     "W3 9.3",
     "W3 8.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Short stature, no periods, puffy hands at birth, past coarctation and a 45,X karyotype fit Turner syndrome.",
+      "Intelligence is normal, with visual-perceptual trouble like her maps and geometry."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Chromosome disorders",
+      "t": [
+       "|Syndrome|Karyotype|Clues",
+       "|Turner|45,X|Short, amenorrhea, webbed neck, coarctation, normal intelligence",
+       "|Klinefelter|47,XXY|Tall, small testes, gynecomastia, infertility",
+       "|Patau|Trisomy 13|Midline defects, cleft palate, polydactyly",
+       "|Edward|Trisomy 18|Overlapping fingers, rocker bottom feet, heart defects",
+       "|DiGeorge|22q11.2 deletion|Cleft palate, heart defect, low calcium, immunodeficiency"
+      ]
+     },
+     {
+      "h": "Turner versus Noonan",
+      "t": [
+       "Noonan also causes short stature, a webbed neck and heart problems.",
+       "It affects both sexes and the karyotype is normal."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Imprinting",
@@ -70,7 +102,40 @@
    "l": [
     "W3 2.5",
     "W3 2.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She wants a diagnostic answer as early as possible.",
+      "CVS is diagnostic at 11 to 13 weeks, earlier than amniocentesis."
+     ]
+    },
+    "near": [
+     4,
+     2
+    ],
+    "more": [
+     {
+      "h": "Prenatal screening and diagnosis",
+      "t": [
+       "|Test|When|Type",
+       "|NT ultrasound|11 to 13w6d|Screen",
+       "|eFTS|11 to 13w6d|Screen for T18, T21 (cut-off 1 in 350)",
+       "|NIPT|After 9 weeks|Screen for T13, T18, T21, X, Y",
+       "|Fetal anatomy scan|18 to 20 weeks|Screen for malformations",
+       "|CVS|11 to 13 weeks|Diagnostic, 1 in 100 miscarriage",
+       "|Amniocentesis|15 to 20 weeks|Diagnostic, 1 in 200 miscarriage"
+      ]
+     },
+     {
+      "h": "Why her NT matters",
+      "t": [
+       "An NT over 3.5 mm raises risk of aneuploidy, heart defects, skeletal dysplasia and Noonan syndrome.",
+       "Her eFTS of 1 in 60 is well over the 1 in 350 cut-off."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Trisomy 21",
@@ -105,7 +170,31 @@
    "l": [
     "W3 8.2",
     "W3 9.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Moderate delay plus several anomalies is the indication for microarray.",
+      "It finds small imbalances a normal karyotype can miss."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Cytogenetic tests",
+      "t": [
+       "|Test|Shows|Order for",
+       "|Karyotype|Structure, balanced rearrangements|Suspected syndromes, 3+ miscarriages, infertility",
+       "|FISH|One targeted region|A specific suspected deletion",
+       "|Microarray|Gene content of imbalances|Moderate to severe delay, multiple anomalies",
+       "|QF-PCR|Amount of DNA in set regions|Rapid aneuploidy check",
+       "Microarray misses balanced rearrangements."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Pedigree",
@@ -125,7 +214,36 @@
    ],
    "img": [
     "../figs/pedigree-01.svg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Affected males, carrier daughters and no male-to-male spread mean X-linked."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "X-linked clues",
+      "t": [
+       "- Males are affected almost only.",
+       "- Carrier females pass it to sons.",
+       "- No male-to-male transmission.",
+       "- Carrier females can be mildly affected from skewed X inactivation."
+      ]
+     },
+     {
+      "h": "Duchenne versus Becker",
+      "t": [
+       "|Type|Mutation|Course",
+       "|Duchenne|X-linked frameshift|Genetic lethal",
+       "|Becker|X-linked in-frame|Not genetic lethal"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Triplet repeats",
@@ -142,7 +260,41 @@
    "l": [
     "W3 1.4",
     "W3 1.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Earlier and worse each generation is anticipation.",
+      "A CAG repeat with gain of function is Huntington disease."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Triplet repeat disorders",
+      "t": [
+       "|Disorder|Repeat|Mechanism",
+       "|Fragile X|CGG|Silencing, loss of function",
+       "|Friedreich ataxia|GAA|Loss of frataxin",
+       "|Huntington|CAG|Gain of function",
+       "|Myotonic dystrophy I|CTG|Gain of function"
+      ]
+     },
+     {
+      "h": "Genetics terms",
+      "t": [
+       "|Term|Meaning",
+       "|Allelic heterogeneity|Different variants in one gene",
+       "|Locus heterogeneity|Different genes, same phenotype",
+       "|Penetrance|Share of carriers who show the trait",
+       "|Anticipation|Worse or earlier each generation",
+       "|Pleiotropy|One gene, effects in many organs"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Developmental milestones",
@@ -159,7 +311,42 @@
    "l": [
     "W3 6.1.1",
     "W3 7.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Not pointing to objects of interest by 15 months is a red flag.",
+      "Two blocks and scribbling are on target at 18 months."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Red flags in development",
+      "t": [
+       "- No social smile by 2 months.",
+       "- Hands still fisted at 4 months.",
+       "- Not sitting by 9 months.",
+       "- Not pointing by 15 months.",
+       "- Not walking or no single words by 18 months.",
+       "- No 2-word phrases by 2 years.",
+       "- Loss of skills at any age."
+      ]
+     },
+     {
+      "h": "18-month milestones",
+      "t": [
+       "|Area|Expected",
+       "|Gross motor|Walks well, bends without falling",
+       "|Fine motor|Tower of two blocks, scribbles",
+       "|Language|6 to 20 words, points to body parts",
+       "|Social|Imitates adults"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Growth",
@@ -176,7 +363,38 @@
    "l": [
     "W3 6.1.5",
     "W3 12.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She lost about 8% by day 3 and is now 20 g short of birth weight on day 12.",
+      "Babies regain birth weight by 10 to 14 days."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Normal infant growth",
+      "t": [
+       "|Age|Expect",
+       "|Days 1 to 3|Lose 5 to 10%",
+       "|Days 10 to 14|Back to birth weight",
+       "|4 to 5 months|Double birth weight",
+       "|1 year|Triple birth weight, about 10 kg",
+       "|5 years|About 20 kg"
+      ]
+     },
+     {
+      "h": "Growth faltering",
+      "t": [
+       "Weight under the 3rd percentile and family norm, or crossing 2 major percentile lines.",
+       "Use WHO growth charts and correct for prematurity until 24 months."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Attachment",
@@ -211,7 +429,28 @@
    "l": [
     "W3 3.1",
     "W3 3.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Ontario screens for 30 metabolic disorders, most autosomal recessive.",
+      "Screening needs an asymptomatic stage, which is why Ava looks well."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Ontario newborn screening",
+      "t": [
+       "Screens for 30 metabolic disorders, most autosomal recessive.",
+       "Wilson and Junger: serious disease, asymptomatic stage, good test, treatment available.",
+       "A positive screen needs assessment and diagnostic testing."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Infant nutrition",
@@ -228,7 +467,41 @@
    "l": [
     "W3 11.1.2",
     "W3 12.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Prematurity, low birth weight and an iron-deficient mother put him at high risk.",
+      "Offer iron-rich foods and don't delay eggs or peanuts."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Who needs extra iron",
+      "t": [
+       "- Birth weight under 3 kg.",
+       "- Born before 37 weeks.",
+       "- Prenatal alcohol exposure.",
+       "- Maternal diabetes.",
+       "- Mother with iron deficiency."
+      ]
+     },
+     {
+      "h": "Feeding from 6 to 24 months",
+      "t": [
+       "- Open cups from 6 months. Bottles discouraged after 12 months.",
+       "- No honey before 12 months, because of infant botulism.",
+       "- Start lumpy textures.",
+       "- Iron-rich foods: fortified cereal, meat, tofu, legumes, eggs.",
+       "- Don't delay eggs or peanut products.",
+       "- Homo milk can't replace breastmilk or formula."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Vitamins",
@@ -245,7 +518,38 @@
    "l": [
     "W3 14.5",
     "W3 12.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Bowed legs and cupped growth plates are rickets from low vitamin D."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Vitamin deficiencies",
+      "t": [
+       "|Vitamin|Deficiency",
+       "|A|Night blindness",
+       "|B12|Pernicious anemia, large RBCs",
+       "|C|Scurvy",
+       "|D|Rickets in children",
+       "|K1|Bleeding"
+      ]
+     },
+     {
+      "h": "Why him",
+      "t": [
+       "Breastmilk is low in vitamin D, and he never had the 400 IU daily supplement.",
+       "Dark skin and little winter sun in the north add risk."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Inheritance terms",
@@ -262,7 +566,30 @@
    "l": [
     "W3 1.3",
     "W3 1.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Two different genes giving the same phenotype is locus heterogeneity."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Genetics terms",
+      "t": [
+       "|Term|Meaning",
+       "|Allelic heterogeneity|Different variants in one gene",
+       "|Locus heterogeneity|Different genes, same phenotype",
+       "|Penetrance|Share of carriers who show the trait",
+       "|Anticipation|Worse or earlier each generation",
+       "|Pleiotropy|One gene, effects in many organs"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Preconception",
@@ -279,7 +606,40 @@
    "l": [
     "W3 2.1",
     "W3 2.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Folic acid 0.8 to 1 mg starts 3 months before pregnancy.",
+      "She should stop alcohol and hot tubs and see genetics for the family history."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Preconception counselling",
+      "t": [
+       "- Folic acid 0.8 to 1 mg daily from 3 months before pregnancy through the first trimester.",
+       "- Avoid smoking, alcohol, drugs, saunas and heat stress.",
+       "- Review personal and family history, and refer for genetic conditions."
+      ]
+     },
+     {
+      "h": "Ethnic background and genetic risk",
+      "t": [
+       "|Background|Conditions",
+       "|Ashkenazi Jewish|Tay-Sachs, BRCA1, Canavan, familial dysautonomia",
+       "|French Canadian|Tay-Sachs",
+       "|Mediterranean|β-thalassemia",
+       "|Southeast Asian|α-thalassemia",
+       "|African|Sickle cell anemia",
+       "|Caucasian|Cystic fibrosis"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cognitive development",
@@ -314,7 +674,41 @@
    "l": [
     "W3 2.4",
     "W3 9.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Ashkenazi Jewish background in both partners raises risk of recessive disorders like Tay-Sachs."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "When to think genetics",
+      "t": [
+       "- Delays, dysmorphic features or malformations.",
+       "- Family history of a genetic disorder.",
+       "- 3 or more miscarriages, stillbirths or neonatal deaths.",
+       "- Consanguinity or high-risk ethnic background.",
+       "- Early or multiple cancers, early heart disease or sudden death."
+      ]
+     },
+     {
+      "h": "Ethnic background and genetic risk",
+      "t": [
+       "|Background|Conditions",
+       "|Ashkenazi Jewish|Tay-Sachs, BRCA1, Canavan, familial dysautonomia",
+       "|French Canadian|Tay-Sachs",
+       "|Mediterranean|β-thalassemia",
+       "|Southeast Asian|α-thalassemia",
+       "|African|Sickle cell anemia",
+       "|Caucasian|Cystic fibrosis"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Brain development",
@@ -330,7 +724,30 @@
    "e": "Correct: A. In a critical period a permanent deficit results if stimuli are missed, as in visual development. In a sensitive period, skills become harder but not impossible to acquire, as in language.\nB: Language improves, so it is not a critical period. Right for: no case.\nC: Vision is permanent, so it is not a sensitive period. Right for: no case.\nD: The notes pair vision with critical periods and language with sensitive periods. Right for: no case, this swaps the pair.\nE: Pruning removes unused connections and sculpting strengthens used ones. They do not explain the contrast. Right for: how the brain refines connections with use.\nRed herring: The early intervention comment tempts a general plasticity answer. The permanent versus improving outcome is the critical versus sensitive distinction.\nTakeaway: Early intervention relies on brain plasticity.",
    "l": [
     "W3 7.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Vision has a critical period, so missed input leaves a permanent deficit.",
+      "Language has a sensitive period, so it is harder but still possible later."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Brain development terms",
+      "t": [
+       "|Term|Meaning",
+       "|Pruning|Unused connections removed",
+       "|Sculpting|Used connections strengthened",
+       "|Critical period|Missed input leaves a permanent deficit, as in vision",
+       "|Sensitive period|Missed input makes skills harder, as in language"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Mitochondrial inheritance",
@@ -345,7 +762,29 @@
    "e": "Correct: A. Heteroplasmy is a mixture of normal and mutant mtDNA in a cell, with a threshold effect and random segregation.\nB: Haploinsufficiency is one working allele that is not enough. Right for: a dominant disease from loss of one copy.\nC: Uniparental disomy is two chromosomes from one parent. Right for: Prader-Willi or Angelman from two copies from one parent.\nD: Polyplasmy is multiple copies of mtDNA per cell, not a mixture. Right for: the many mtDNA copies in each cell.\nRed herring: The husband's brother tempts a paternal route, but mitochondria are maternally inherited.",
    "l": [
     "W3 1.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A mix of normal and mutant mtDNA is heteroplasmy, which explains varying severity."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Mitochondrial genetics",
+      "t": [
+       "|Term|Meaning",
+       "|Polyplasmy|Many mtDNA copies per cell",
+       "|Heteroplasmy|Mix of normal and mutant mtDNA",
+       "|Threshold effect|Symptoms appear above a set share of mutants",
+       "Mitochondria come from the mother, and segregate randomly as cells divide."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Autosomal dominant",
@@ -360,7 +799,28 @@
    "e": "Correct: D. A gain of function mutation increases the activity of the normal gene product. Achondroplasia is an FGFR3 gain of function mutation.\nA: Pleiotropy is one gene causing effects in several organs. Right for: one gene affecting many organs.\nB: Dominant negative means a mutant protein interferes with the normal one. That is the student's guess. Right for: a mutant protein that blocks the normal one, as in osteogenesis imperfecta.\nC: Haploinsufficiency is one working allele that is not enough. Right for: a dominant disease from loss of one copy.\nRed herring: The idea of blocking the normal protein tempts dominant negative.",
    "l": [
     "W3 1.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "FGFR3 is overactive, so this is a gain of function."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "How a dominant mutation causes disease",
+      "t": [
+       "|Mechanism|What happens",
+       "|Gain of function|Gene product more active",
+       "|Dominant negative|Mutant protein disrupts the normal one",
+       "|Haploinsufficiency|One working copy isn't enough"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Autosomal recessive",
@@ -375,7 +835,28 @@
    "e": "Correct: B. Trans means two different mutations on different alleles of the same gene, so the individual is affected. Cis variants on one allele leave a person unaffected.\nA: Two different mutations in trans still cause disease. Right for: no case.\nC: One variant makes a carrier in recessive disease. Right for: no case.\nD: Cis variants on one allele leave the individual not affected. Right for: no case.\nRed herring: The father carries two variants, which tempts calling him affected.",
    "l": [
     "W3 1.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Her two variants sit on different alleles, in trans, so no working copy remains.",
+      "Her father's two variants are in cis, so his other allele works."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Cis or trans",
+      "t": [
+       "|Arrangement|Variants|Result",
+       "|Cis|Both on one allele|Other allele works, unaffected",
+       "|Trans|One on each allele|No working copy, affected"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Mosaicism",
@@ -407,7 +888,29 @@
    "e": "Correct: C. Autonomy vs. shame and doubt runs from 18 months to 3 years, with the virtue of will.\nA: Initiative vs. guilt runs from 3 to 5 years. Right for: a preschooler starting play and plans.\nB: Industry vs. inferiority runs from 5 to 13 years. Right for: a school-age child building skills.\nD: Trust vs. mistrust runs from birth to 18 months. Right for: an infant learning to rely on caregivers.\nRed herring: The friend's trust comment tempts the first stage.",
    "l": [
     "W3 6.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "From 18 months to 3 years the crisis is autonomy vs. shame and doubt."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Erikson's early stages",
+      "t": [
+       "|Age|Crisis|Virtue",
+       "|0 to 18 months|Trust vs. mistrust|Hope",
+       "|18 months to 3 years|Autonomy vs. shame and doubt|Will",
+       "|3 to 5 years|Initiative vs. guilt|Purpose",
+       "|5 to 13 years|Industry vs. inferiority|Competency"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Operant conditioning",
@@ -422,7 +925,31 @@
    "e": "Correct: A. Negative reinforcement is the ending of a negative event that increases the behaviour.\nB: Response cost removes a positive reinforcer to decrease behaviour. Right for: taking away screen time for misbehaviour.\nC: Punishment adds an event that decreases the behaviour. Right for: scolding that makes a behaviour less likely.\nD: Positive reinforcement adds a positive event. Right for: praise or a reward that increases a behaviour.\nRed herring: The unpleasant nagging tempts punishment, but the behaviour increases.",
    "l": [
     "W3 6.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Removing the nagging when he sits down makes him sit sooner.",
+      "Ending something unpleasant to raise a behaviour is negative reinforcement."
+     ]
+    },
+    "near": [
+     2,
+     3
+    ],
+    "more": [
+     {
+      "h": "Skinner's operant conditioning",
+      "t": [
+       "|Term|Event|Behaviour",
+       "|Positive reinforcement|Add something good|Goes up",
+       "|Negative reinforcement|Remove something bad|Goes up",
+       "|Punishment|Add something unpleasant|Goes down",
+       "|Response cost|Take away a reward|Goes down"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Dietary reference intakes",
@@ -453,7 +980,29 @@
    "e": "Correct: C. Protein hydrolysate formula is for babies who cannot digest or are allergic to intact protein, or have fat malabsorption.\nA: Lactose free removes lactose, not intact protein. Right for: a baby who cannot digest lactose.\nB: Hydrolyzed whey lowers osmolality and improves gastric emptying. Right for: a baby with reflux or slow emptying.\nD: Soy suits vegetarians, lactase deficiency and galactosemia. Right for: a baby with galactosemia or vegetarian parents and no allergy.\nRed herring: The vegetarian parents tempt soy.",
    "l": [
     "W3 13.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Protein hydrolysate is for babies allergic to intact protein."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Special formulas",
+      "t": [
+       "|Formula|For",
+       "|Hydrolyzed whey|Lower osmolality, faster stomach emptying",
+       "|Soy|Vegetarians, lactase deficiency, galactosemia",
+       "|Lactose free|Lactose intolerance",
+       "|Protein hydrolysate|Allergy to intact protein, fat malabsorption"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Breast milk",
@@ -468,7 +1017,24 @@
    "e": "Correct: A. Colostrum contains IgA, IgM and IgG, before transitional and mature milk.\nB: Breast milk protein is 60-80% whey and 20-40% casein. Right for: no case.\nC: Formula has more minerals, though its iron is absorbed less. Right for: no case.\nD: Breast milk is 50% fat and 40% lactose. Right for: no case.\nRed herring: The friend's advice to discard it tempts a negative view of colostrum.",
    "l": [
     "W3 12.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Colostrum is rich in antibodies: IgA, IgM and IgG."
+     ]
+    },
+    "more": [
+     {
+      "h": "Breastmilk basics",
+      "t": [
+       "Colostrum, then transitional, then mature milk.",
+       "Colostrum is rich in IgA, IgM and IgG.",
+       "Mature milk is about 50% fat, 40% lactose and 10% protein, mostly whey."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Normal growth",
@@ -483,7 +1049,30 @@
    "e": "Correct: B. Infants triple birth weight by 1 year, and a 1-year-old weighs about 10 kg.\nA: Nothing suggests a BMI above the 95th percentile. Right for: a child whose BMI is above the 95th percentile.\nC: Doubling happens at 4 to 5 months. Right for: no case, doubling is the 4 to 5 month mark.\nD: His weight is well above the failure to thrive range. Right for: weight below the 3rd percentile or crossing 2 major lines.\nRed herring: The cousin's lower weight tempts calling him overweight.",
    "l": [
     "W3 6.1.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Babies triple birth weight by 1 year. 3.5 kg times 3 is 10.5 kg."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Normal infant growth",
+      "t": [
+       "|Age|Expect",
+       "|Days 1 to 3|Lose 5 to 10%",
+       "|Days 10 to 14|Back to birth weight",
+       "|4 to 5 months|Double birth weight",
+       "|1 year|Triple birth weight, about 10 kg",
+       "|5 years|About 20 kg"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Protein synthesis",
@@ -498,7 +1087,28 @@
    "e": "Correct: B. RNA is single-stranded, degrades quickly, contains uracil and is translated into proteins.\nA: Guanine is in both DNA and RNA. Right for: no case, it marks neither.\nC: Thymine marks DNA. Right for: the first molecule, DNA.\nD: Adenine is in both DNA and RNA. Right for: no case, it marks neither.\nRed herring: Adenine and guanine appear in both and tempt a guess.",
    "l": [
     "W3 14.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "RNA is single-stranded, short-lived and uses uracil."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "DNA and RNA",
+      "t": [
+       "|Feature|DNA|RNA",
+       "|Strands|Double|Single",
+       "|Stability|Stable|Degrades quickly",
+       "|Base|Thymine|Uracil"
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {

@@ -19,7 +19,39 @@
    "a": 1,
    "e": "Correct: B. Acute chest syndrome would be the main consideration especially in a patient with sickle cell disease with hypoxemia and lung infiltrates. ACS is a particular risk factor for patients with sickle cell anemia given that they are relatively immunosuppressed from functional asplenia. We would not typically expect bilateral lung infiltrates with an asthma attack alone, and in parvovirus infections, there is often reticulocytopenia given the association between sickle cell disease and parvovirus B19 related aplastic crisis.\nA: An asthma attack alone would not cause bilateral infiltrates (Elentra's rationale). Right for: wheeze and breathlessness with a clear chest X-ray.\nC: Parvovirus causes an aplastic crisis with few reticulocytes. His reticulocyte response is good. Right for: a sudden Hb drop with reticulocytopenia in sickle cell disease.\nD: Emphysema is a slow, chronic disease, not a sickle cell complication. Right for: none of the sickle cell complications in the notes.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "He has sickle cell disease with chest pain, cough, fever, hypoxemia and new infiltrates on both sides.",
+      "That combination is acute chest syndrome, a listed complication of sickle cell disease.",
+      "Asthma would not cause bilateral infiltrates."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Sickle cell care",
+      "t": [
+       "- Folate supplementation",
+       "- Hydroxyurea",
+       "- Penicillin prophylaxis up to age 5",
+       "- Stem cell transplant",
+       "- Crisis: oxygen, IV fluids, opiates or NSAIDs, treat the cause",
+       "Complications include dactylitis, acute chest syndrome, stroke and neuropathy."
+      ]
+     },
+     {
+      "h": "Parvovirus in sickle cell disease",
+      "t": [
+       "Parvovirus B19 stops red cell production for a while. In sickle cell disease, it causes a sudden drop in Hb with low retics. His Hb is at baseline with good retics."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "RBC parameters",
@@ -33,7 +65,28 @@
    "a": 0,
    "e": "Correct: A. We would expect RDW to be elevated in iron deficiency anemia. In iron deficiency anemia we would expect the MCV to be low, the ferritin to be low and the transferrin saturation to be low.\nB: MCV is low in iron deficiency. Right for: a macrocytic anemia (B12, folate, liver disease), where MCV is high.\nC: Ferritin is low in iron deficiency. Right for: anemia of chronic inflammation or iron overload, where ferritin is high.\nD: Transferrin saturation is low in iron deficiency. Right for: none in the notes. It is low in both iron deficiency and anemia of chronic inflammation.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "In iron deficiency, the cells made as iron runs low are smaller than older cells. So sizes vary and the RDW rises.",
+      "MCV, ferritin and transferrin saturation all fall."
+     ]
+    },
+    "more": [
+     {
+      "h": "Iron studies side by side",
+      "t": [
+       "|Test|Iron deficiency|Chronic inflammation",
+       "|Ferritin|Low|High",
+       "|Serum iron|Low|Low",
+       "|Transferrin|High|Low",
+       "|Transferrin saturation|Low|Low",
+       "|RDW|High|Normal"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Macrocytic anemia",
@@ -47,7 +100,39 @@
    "a": 0,
    "e": "Correct: A. Pancytopenia with megaloblastic anemia based on lab testing. Clinical picture concerning for malnutrition. Therefore considerations would include deficiency in folic acid or Vit B12.\nB: Iron deficiency is microcytic and does not cause pancytopenia or hypersegmented neutrophils. Right for: a microcytic anemia with a high RDW and low ferritin.\nC: Vitamin B1 deficiency is not an anemia cause in the notes. Right for: none of the anemias in the notes.\nD: Vitamin B6 deficiency causes an acquired sideroblastic anemia, which is microcytic. Right for: a microcytic anemia with ring sideroblasts in the marrow.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "His MCV is 120 with hypersegmented neutrophils, which is megaloblastic. All three cell lines are low.",
+      "He looks malnourished. B12 or folate deficiency fits, and B12 is the only one offered.",
+      "Iron and B6 deficiencies give microcytic anemia."
+     ]
+    },
+    "more": [
+     {
+      "h": "Macrocytic anemia: ABCDEF",
+      "t": [
+       "Alcohol and liver disease, B12 deficiency, compensatory reticulocytosis, drugs and dysplasia, endocrine (hypothyroidism), folate deficiency and fetus (pregnancy).",
+       "|Type|Cause|Film",
+       "|Megaloblastic|B12 or folate, DNA synthesis fails|Oval macrocytes, hypersegmented neutrophils",
+       "|Non-megaloblastic|Liver disease, hypothyroidism, retics|Large round cells, normal neutrophils"
+      ]
+     },
+     {
+      "h": "B12 or folate",
+      "t": [
+       "|Feature|B12|Folate",
+       "|Stores last|3 to 4 years|3 to 6 months",
+       "|Methylmalonic acid|High|Normal",
+       "|Homocysteine|High|High",
+       "|Neurological signs|Yes|No",
+       "|Absorbed|Ileum, with intrinsic factor|Jejunum",
+       "B12 is the cofactor for methylmalonyl CoA mutase, so only B12 deficiency raises MMA. Both vitamins feed methionine synthase, so both raise homocysteine."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Hemolytic anemia",
@@ -64,7 +149,44 @@
    "l": [],
    "img": [
     "../elentra/elentra-w9-quiz-q4-8.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The film shows red cells clustered in large groups: agglutination.",
+      "In cold agglutinin disease, IgM forms tetramers that bridge many red cells at once.",
+      "Myeloma stacks cells into rouleaux, not clusters. Warm AIHA gives spherocytes."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Red cell shapes and their causes",
+      "t": [
+       "|Cell|Causes|Why",
+       "|Target|Liver disease, hyposplenism, thalassemia|Extra membrane bulges in the centre",
+       "|Spherocyte|HS, AIHA|Membrane removed, cell rounds up",
+       "|Bite|G6PD, dapsone|Spleen removes denatured Hb",
+       "|Schistocyte|DIC, TTP, HUS, valves|Cells cut on microthrombi",
+       "|Teardrop|Myelofibrosis, marrow infiltration|Squeezed out of the marrow",
+       "|Rouleaux|Myeloma, inflammation|Proteins cancel the charges",
+       "|Agglutination|Cold AIHA|IgM bridges cells"
+      ]
+     },
+     {
+      "h": "Warm or cold AIHA",
+      "t": [
+       "|Feature|Warm (70%)|Cold (30%)",
+       "|Antibody|IgG, no complement|IgM, fixes complement",
+       "|Binds at|37°C|4 to 30°C",
+       "|Causes|Idiopathic, CLL, lymphoma, SLE, drugs|Mycoplasma, mono, LPD, hepatitis",
+       "|Treatment|Steroids, splenectomy, immunosuppression|Treat cause, avoid the cold"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Iron deficiency",
@@ -78,7 +200,41 @@
    "a": 2,
    "e": "Correct: C. The CBC is suggestive of iron deficiency anemia despite ferrous sulfate (oral iron supplementation). He likely has poor oral absorption given his history of gastric bypass surgery which is why the ferrous sulfate may not be adequate. Another oral option with similar iron content is not likely to be helpful. The lucky iron fish has only a small amount of iron meant more for prophylaxis purposes and similarly will be affected by oral absorption. IV iron will avoid the absorption issue and is appropriate after a good trial of oral iron. A red cell transfusion would not be appropriate in a stable patient with iron deficiency anemia.\nA: Transfusion is not right for a stable patient with iron deficiency (Elentra's rationale). Right for: an unstable patient or rapid blood loss.\nB: Ferrous fumarate is another oral iron, and bypass surgery blocks oral absorption. Right for: first-line oral iron when absorption works.\nD: The lucky iron fish gives a small dose for prevention and still needs gut absorption (Elentra's rationale). Right for: preventing iron deficiency, not treating it.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "His MCV is low and he is anemic even though he takes ferrous sulfate. Gastric bypass reduces how much oral iron he can absorb.",
+      "Another oral iron would fail the same way. IV iron bypasses the gut. It is listed for inadequate absorption.",
+      "He is stable, so a transfusion is not needed."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Oral iron response",
+      "t": [
+       "|Time|Change",
+       "|1 week|Reticulocytes rise",
+       "|2 to 4 weeks|Hb rises",
+       "|3 months|Anemia corrected",
+       "|3 to 6 months|Stores replenished",
+       "IV iron is for poor absorption or fast blood loss."
+      ]
+     },
+     {
+      "h": "Causes of iron deficiency",
+      "t": [
+       "- Low intake: vegan diet",
+       "- Poor absorption: celiac, atrophic gastritis, H. pylori, gastric bypass",
+       "- More demand: pregnancy",
+       "- Loss: GI bleeding, heavy periods, fibroids, marathon running, blood donation"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Sickle cell disease",
@@ -92,7 +248,28 @@
    "a": 3,
    "e": "Correct: D. Hydroxyurea is recommended in sickle cell anemia to increase the fraction of fetal hemoglobin and has been shown to reduce frequency of pain crises and hospitalizations. Stem cell transplant is a curative treatment. Penicillin prophylaxis is given to children with sickle cell disease until age 5 to reduce the incidence of streptococcus pneumoniae infections.\nA: True, but only part of the answer. Right for: the curative treatment of sickle cell disease.\nB: True, but only part of the answer. Right for: raising fetal hemoglobin to cut pain crises and hospital stays.\nC: True, but only part of the answer. Right for: children under 5 with sickle cell disease, to prevent pneumococcal infection.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "All three are used.",
+      "Hydroxyurea raises fetal hemoglobin and cuts pain crises and admissions. Penicillin prophylaxis until age 5 lowers pneumococcal infection. Stem cell transplant can cure it."
+     ]
+    },
+    "more": [
+     {
+      "h": "Sickle cell care",
+      "t": [
+       "- Folate supplementation",
+       "- Hydroxyurea",
+       "- Penicillin prophylaxis up to age 5",
+       "- Stem cell transplant",
+       "- Crisis: oxygen, IV fluids, opiates or NSAIDs, treat the cause",
+       "Complications include dactylitis, acute chest syndrome, stroke and neuropathy."
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {}

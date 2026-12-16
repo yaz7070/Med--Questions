@@ -16,7 +16,38 @@
    "l": [
     "W11 8.1",
     "W11 8.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "In blood cancers the disease is in the blood, marrow or many nodes, so cutting it out rarely helps. The notes give surgery one main job: diagnosis, such as removing a node to read its architecture.",
+      "Radiation is local but can kill all the disease in a small field. That is why it can cure limited-stage lymphoma.",
+      "Radiation also reaches places chemo misses, which is why it is used for CNS prophylaxis in ALL."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Therapy roles in the notes",
+      "t": [
+       "|Therapy|Use|Example",
+       "|Surgery|Diagnosis only|Resect a lymph node",
+       "|Radiotherapy|Curative|Limited stage lymphoma, CNS prophylaxis in ALL",
+       "|Radiotherapy|Palliation|Myeloma bone pain",
+       "|Systemic therapy|Most blood cancers|Chemo, targeted drugs, immunotherapy, hormones"
+      ]
+     },
+     {
+      "h": "Why the friend's splenectomy worked",
+      "t": [
+       "Splenectomy treats disorders where the spleen destroys cells, such as ITP or hereditary spherocytosis. It removes the site of destruction, not a cancer."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Myeloproliferative neoplasms",
@@ -31,7 +62,35 @@
    "e": "Correct: D. JAK2 is found in 90 to 95% of PV. The 50 to 60% figure belongs to ET and PMF.\nA: This is true. JAK2 is found in 90 to 95% of PV. Right for: a true statement about MPN mutations.\nB: This is true. CALR is listed for ET. Right for: a true statement about MPN mutations.\nC: This is true. MPL W515L/K is listed for PMF. Right for: a true statement about MPN mutations.\nRed herring: Both 90 to 95% and 50 to 60% are real figures for JAK2, which makes the false statement easy to miss. The 50 to 60% figure belongs to ET and PMF, not PV.\nTakeaway: JAK2: about 95% of PV, about half of ET and PMF. CALR and MPL cover much of the rest.",
    "l": [
     "W11 6.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "All three MPNs can carry JAK2, but at different rates. PV is the JAK2 disease: 90 to 95% have it.",
+      "ET and PMF have JAK2 in only 50 to 60%. CALR and MPL W515L/K drive many of the rest.",
+      "So 50 to 60% is a real JAK2 figure, but it belongs to ET and PMF."
+     ]
+    },
+    "more": [
+     {
+      "h": "The three classic MPNs",
+      "t": [
+       "|Feature|PV|ET|PMF",
+       "|Too much of|Red cells|Platelets|Fibrosis, so counts fall",
+       "|JAK2|90 to 95%|50 to 60%|50 to 60%",
+       "|Other drivers|JAK2 exon 12|CALR, MPL W515L/K|CALR, MPL W515L/K",
+       "|Clues|Aquagenic pruritus, ruddy face, low EPO|Erythromelalgia, ocular migraines|Teardrop cells, leukoerythroblastic film, big spleen",
+       "|Treatment|ASA 81 mg, hct under 0.45, phlebotomy or hydroxyurea|Individual goals|Transplant to cure, ruxolitinib and support for symptoms"
+      ]
+     },
+     {
+      "h": "Why the gene matters",
+      "t": [
+       "JAK2, CALR and MPL all end up switching on the same growth signal. Finding one proves the disease is clonal, which is a major criterion for PV, ET and PMF."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Trial design",
@@ -62,7 +121,39 @@
    "e": "Correct: A. The notes list myelosuppression, alopecia and mucositis as common to all classic chemotherapies.\nB: Atrial fibrillation is an ibrutinib toxicity, and myelosuppression is missing. Right for: no case.\nC: Atrial fibrillation is an ibrutinib toxicity, and mucositis is missing. Right for: no case.\nD: Atrial fibrillation does not belong in the list. Right for: no case.\nRed herring: The neighbour's atrial fibrillation came from ibrutinib, a targeted drug, not classic chemotherapy.\nTakeaway: Classic chemotherapy hits fast-dividing cells: marrow, hair, mucosa.",
    "l": [
     "W11 7.7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Classic chemotherapy kills cells that divide fast. Cancer cells divide fast, but so do marrow, hair follicles and the lining of the mouth and gut.",
+      "That is why every classic chemo shares myelosuppression, alopecia and mucositis.",
+      "Targeted drugs hit one pathway, so each has its own side effects. Atrial fibrillation belongs to ibrutinib."
+     ]
+    },
+    "more": [
+     {
+      "h": "Toxicities to know",
+      "t": [
+       "- All classic chemo: myelosuppression, alopecia, mucositis",
+       "- Imatinib: muscle cramps, edema, diarrhea, cytopenias, effusions, vascular disease",
+       "- Ibrutinib: bruising, atrial fibrillation, diarrhea",
+       "- Checkpoint inhibitors: colitis, pneumonitis, rash, hepatitis, hypophysitis, nephritis, treated with glucocorticoids"
+      ]
+     },
+     {
+      "h": "Chemo classes in the notes",
+      "t": [
+       "|Class|Examples|How it works",
+       "|Alkylating agents|Cyclophosphamide, chlorambucil, cisplatin, carboplatin|Crosslink guanine so DNA cannot divide",
+       "|Anti-metabolites|Methotrexate, 5-fluorouracil, 6-mercaptopurine, 6-thioguanine|Interfere with nucleic acid metabolism",
+       "|Anti-tumour antibiotics|Doxorubicin, daunorubicin, bleomycin|Inhibit topoisomerase II, intercalate DNA, make ROS",
+       "|Topoisomerase inhibitors|Etoposide, anthracyclines|Stop DNA uncoiling, so no replication",
+       "|Anti-microtubule agents|Vincristine, paclitaxel, docetaxel|Disrupt M phase",
+       "All classic chemo shares myelosuppression, alopecia and mucositis."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Trial design",
@@ -77,7 +168,49 @@
    "e": "Correct: B. ITT analyzes patients by assigned group, including those who stop treatment. It almost always gives a more conservative estimate and reflects real-world use.\nA: Completers only is per-protocol. Right for: the definition of a PP analysis.\nC: Analyzing everyone randomized is ITT, not PP. Right for: the definition of an ITT analysis.\nD: PP usually gives a higher estimate, because patients doing poorly drop out. Right for: no case. It reverses the usual direction.\nRed herring: The large effect in the company's analysis tempts you to trust it. Including only finishers is per-protocol and tends to inflate the effect. ITT keeps everyone randomized and gives a more conservative estimate.\nTakeaway: ITT is conservative and real world. PP inflates the effect.",
    "l": [
     "W11 11.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Randomization makes the groups alike at the start. Dropping people after randomization breaks that balance.",
+      "Patients who stop a drug early are usually the ones who did poorly or could not tolerate it. Leaving them out makes the drug look better than it is.",
+      "ITT keeps everyone in the group they were assigned to. That gives a more conservative estimate that matches real-world use."
+     ]
+    },
+    "flow": {
+     "h": "Why per-protocol inflates the effect",
+     "s": [
+      "Randomize :: groups start alike",
+      "30% stop early from side effects :: often the ones doing poorly",
+      "Per-protocol drops them :: only tolerant patients counted",
+      "Drug looks stronger than it is",
+      "ITT keeps them :: honest, conservative estimate"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "ITT versus per-protocol",
+      "t": [
+       "|Analysis|Who is counted|Effect estimate",
+       "|Intention to treat|Everyone randomized, by assigned group, even dropouts|More conservative, reflects the real world",
+       "|Per-protocol|Only those who finished the assigned treatment|Usually higher, because those doing poorly drop out",
+       "ITT is the standard most journals and regulators ask for, and it helps minimize bias."
+      ]
+     },
+     {
+      "h": "Other ways trials limit bias",
+      "t": [
+       "- Randomization",
+       "- Blinding: open label, single, double or triple blind",
+       "- Intention-to-treat analysis",
+       "Chance is random error. Bias is systematic error."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Trial design",
@@ -108,7 +241,49 @@
    "e": "Correct: A. Low-risk PV is treated with phlebotomy. High risk means age 60 or older, or prior thrombosis, and adds cytoreduction with hydroxyurea with or without phlebotomy. Patient 2 is high risk because of the prior DVT.\nB: Ruxolitinib and transplant are listed for primary myelofibrosis. Right for: PMF symptom control (ruxolitinib) and cure (transplant).\nC: This reverses the risk groups. Right for: no case.\nD: Patient 2's prior thrombosis makes him high risk, which adds hydroxyurea. Right for: two low-risk PV patients under 60 with no clots.\nRed herring: Patient 1's smoking and cholesterol tempt you to call him high risk, and Patient 2's DVT had a trigger. High risk in PV means age 60 or older, or any prior thrombosis. Only Patient 2 is high risk.\nTakeaway: High-risk PV: age 60 or older, or any prior thrombosis.",
    "l": [
     "W11 6.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Every PV patient gets ASA 81 mg and a hematocrit target under 0.45, because thrombosis is the main danger.",
+      "What gets added depends on clot risk. The notes define high risk as age 60 or older, or any prior thrombosis.",
+      "Patient 1 is 42 with no clots, so he is low risk and gets phlebotomy. His smoking and lipids are treated as cardiovascular risks, not PV risk groups.",
+      "Patient 2 had a DVT, so Patient 2 is high risk and gets hydroxyurea with or without phlebotomy."
+     ]
+    },
+    "flow": {
+     "h": "Choosing PV therapy",
+     "s": [
+      "Everyone :: ASA 81 mg and hct under 0.45",
+      "Age 60 or older? :: high risk",
+      "Any prior thrombosis? :: high risk",
+      "Neither :: low risk, phlebotomy",
+      "High risk :: add hydroxyurea, with or without phlebotomy"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Treating polycythemia vera",
+      "t": [
+       "- Everyone: ASA 81 mg daily and a hematocrit under 0.45 to prevent clots",
+       "- Low risk: phlebotomy",
+       "- High risk (age 60 or older, or prior thrombosis): hydroxyurea with or without phlebotomy",
+       "- Treat smoking, diabetes, blood pressure and lipids too",
+       "Complications: arterial and venous clots, bleeding, AML, myelofibrosis."
+      ]
+     },
+     {
+      "h": "How hydroxyurea helps",
+      "t": [
+       "Hydroxyurea blocks ribonucleotide reductase, so the marrow makes DNA more slowly and counts fall. Lower counts mean fewer clots."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Marrow testing",
@@ -123,7 +298,39 @@
    "e": "Correct: D. In flow cytometry, forward scatter (FSC) measures size and side scatter (SSC) measures complexity or granularity.\nA: Flow samples must be fresh (under 24 hours) and in liquid or suspension. Right for: the marrow core, which is fixed for histology.\nB: Chromosome changes are studied by cytogenetics. Right for: karyotyping and FISH.\nC: This reverses the two measures. Right for: no case. FSC is size and SSC is granularity.\nRed herring: Cytogenetics, not flow, looks at chromosomes, and the core is the fixed sample. On flow, forward scatter measures size and side scatter measures granularity.\nTakeaway: FSC is size, SSC is granularity. Immunophenotype is the pattern of antigens.",
    "l": [
     "W11 9.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Flow cytometry passes single cells through a laser. How the light scatters describes the cell, and fluorescent antibodies show which antigens it carries.",
+      "Light scattered forward tracks size. Light scattered to the side tracks internal complexity, or granularity.",
+      "The pattern of antigens is the immunophenotype. It shows immaturity, lineage and whether the cells are one clone."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "What each marrow test answers",
+      "t": [
+       "|Test|Sample|Question it answers",
+       "|Morphology|Aspirate|What the cells look like at each stage",
+       "|Flow cytometry|Fresh liquid aspirate or blood|Immunophenotype and clonality",
+       "|Cytogenetics|Aspirate|Chromosome structure, as in karyotype and FISH",
+       "|Molecular|Aspirate|Gene mutations",
+       "|Pathology|Core biopsy|Cellularity, fibrosis, infiltration",
+       "On flow, FSC is size and SSC is granularity."
+      ]
+     },
+     {
+      "h": "Flow samples",
+      "t": [
+       "Flow needs fresh cells, under 24 hours old, in liquid: blood, marrow aspirate, CSF or ascites. Solid tissue such as a node works once it is broken up and suspended in fluid."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Leukemias",
@@ -138,7 +345,43 @@
    "e": "Correct: D. Rai stage 0 is low risk. The notes say do NOT treat low risk or asymptomatic CLL.\nA: Transplant is not a first step in low-risk CLL. Right for: high-risk acute leukemia, or CML as a possible cure.\nB: Imatinib is a tyrosine kinase inhibitor for CML. Right for: chronic phase CML.\nC: Chlorambucil is a CLL chemotherapy once treatment is needed. Right for: symptomatic or higher-risk CLL in a frail patient.\nRed herring: His daughter's urgency tempts active treatment. Low-risk, asymptomatic CLL is not treated.\nTakeaway: CLL is incurable. Low-risk, asymptomatic CLL is watched, not treated.",
    "l": [
     "W11 3.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "CLL is incurable, and many patients live 10 to 15 years. Treating early, symptom-free disease adds side effects without adding life.",
+      "Rai stage 0 means lymphocytosis only: no nodes, no big organs, normal Hb and platelets. That is low risk.",
+      "The notes say do not treat low-risk or asymptomatic CLL. He is watched, and treatment starts if he develops symptoms or a higher stage."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "CLL care in the notes",
+      "t": [
+       "- Incurable, so low risk or asymptomatic disease is not treated",
+       "- Rai stage 0 is low risk, 1 to 2 intermediate, 3 to 4 high",
+       "- When treatment is needed: chlorambucil, fludarabine, anti-CD20 antibodies, ibrutinib",
+       "- Complications: AIHA, ITP, low antibodies, neutropenia",
+       "- Median survival 10 to 15 years when caught early"
+      ]
+     },
+     {
+      "h": "Rai stages",
+      "t": [
+       "|Stage|Finding|Risk",
+       "|0|Lymphocytosis only|Low",
+       "|I|Plus enlarged nodes|Intermediate",
+       "|II|Plus enlarged liver or spleen|Intermediate",
+       "|III|Plus anemia (Hb under 110)|High",
+       "|IV|Plus platelets under 100|High"
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Myeloproliferative neoplasms",
@@ -153,7 +396,37 @@
    "e": "Correct: A. The notes list allogeneic stem cell transplantation as the curative option for PMF.\nB: Hydroxyurea and steroids control symptoms and quality of life. Right for: conventional PMF care.\nC: Transfusions are supportive, not curative. Right for: PMF anemia and low platelets.\nD: Ruxolitinib controls symptoms and shrinks the spleen but does not cure. Right for: the newer symptom-control option in PMF.\nRed herring: Ruxolitinib improved his symptoms and spleen, which tempts you to call it curative. It controls the disease. Allogeneic stem cell transplant is the curative option.\nTakeaway: PMF: transplant to cure, everything else to control symptoms.",
    "l": [
     "W11 8.7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "PMF is a clonal stem cell disease. Only replacing the stem cells can remove the clone.",
+      "Allogeneic stem cell transplant does that, so the notes list it as the curative option.",
+      "Everything else, including ruxolitinib, controls symptoms and improves quality of life without curing."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "PMF care in the notes",
+      "t": [
+       "- Curative: allogeneic stem cell transplantation",
+       "- Conventional: transfusions, steroids, hydroxyurea, erythropoietin",
+       "- Newer: ruxolitinib, a JAK inhibitor",
+       "- Untreated: 2 to 3 years. Treated: slightly reduced survival"
+      ]
+     },
+     {
+      "h": "Why transplant is not for everyone",
+      "t": [
+       "Allogeneic transplant carries a real risk of death from graft-versus-host disease and infection, so it suits fit patients with a donor, like George."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Emergencies",
@@ -186,7 +459,53 @@
    "l": [
     "W11 7.5",
     "W11 7.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Chlorambucil is an alkylating agent, the same class as cyclophosphamide, cisplatin and carboplatin.",
+      "Alkylating agents crosslink guanine in DNA. The strands cannot separate to divide or enter S phase.",
+      "The cell arrests and dies by apoptosis."
+     ]
+    },
+    "flow": {
+     "h": "From chlorambucil to cell death",
+     "s": [
+      "Alkyl groups bind DNA :: guanine crosslinks",
+      "Strands cannot separate :: no S phase, no division",
+      "Cell cycle arrest",
+      "Apoptosis"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Chemo classes in the notes",
+      "t": [
+       "|Class|Examples|How it works",
+       "|Alkylating agents|Cyclophosphamide, chlorambucil, cisplatin, carboplatin|Crosslink guanine so DNA cannot divide",
+       "|Anti-metabolites|Methotrexate, 5-fluorouracil, 6-mercaptopurine, 6-thioguanine|Interfere with nucleic acid metabolism",
+       "|Anti-tumour antibiotics|Doxorubicin, daunorubicin, bleomycin|Inhibit topoisomerase II, intercalate DNA, make ROS",
+       "|Topoisomerase inhibitors|Etoposide, anthracyclines|Stop DNA uncoiling, so no replication",
+       "|Anti-microtubule agents|Vincristine, paclitaxel, docetaxel|Disrupt M phase",
+       "All classic chemo shares myelosuppression, alopecia and mucositis."
+      ]
+     },
+     {
+      "h": "Antibody and cell therapies",
+      "t": [
+       "|Type|Example|How it works",
+       "|Naked antibody|Rituximab (CD20)|Complement and antibody-dependent killing",
+       "|Conjugated antibody|Zevalin|Carries a radioisotope to the CD marker",
+       "|Bi-specific antibody|Blinatumomab|Links a tumour marker to a cytotoxic T cell",
+       "|CAR-T cells|Tisagenlecleucel (Kymriah)|The patient's own T cells, modified to attack the cancer",
+       "|Checkpoint inhibitor|Nivolumab|Blocks PD-1 or PD-L1 to release the immune brake"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Erythrocytosis",
@@ -203,7 +522,51 @@
    "l": [
     "W11 5.2",
     "W11 5.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "First ask whether the high Hb is the only thing high. His WBC and platelets are normal, so this is an isolated erythrocytosis.",
+      "Then check EPO. In PV the clone grows without EPO, so EPO falls. His EPO is high, which means his kidneys are responding to a signal.",
+      "That signal is hypoxia. His COPD, heavy smoking and saturation of 88% explain it, and JAK2 is negative."
+     ]
+    },
+    "flow": {
+     "h": "Working up a high Hb",
+     "s": [
+      "Hb 182 :: erythrocytosis",
+      "WBC and platelets normal :: isolated red cell rise",
+      "EPO high :: secondary, not PV",
+      "Hypoxic cause? :: COPD, smoking, sat 88%",
+      "Secondary erythrocytosis :: treat the cause"
+     ]
+    },
+    "near": [
+     3,
+     2
+    ],
+    "more": [
+     {
+      "h": "Primary or secondary erythrocytosis",
+      "t": [
+       "|Type|EPO|Causes",
+       "|Primary|Low|PV, congenital EPOR mutations (ECYT1)",
+       "|Secondary|Normal or high|Systemic hypoxia (COPD, smoking, OSA, altitude, right to left shunt), local renal hypoxia, EPO-secreting tumours (RCC, HCC, cerebellar hemangioblastoma, pheochromocytoma), EPO or androgens",
+       "Secondary erythrocytosis is treated by treating the cause."
+      ]
+     },
+     {
+      "h": "Clues that he does not have PV",
+      "t": [
+       "- No aquagenic pruritus or erythromelalgia",
+       "- No splenomegaly",
+       "- Normal WBC and platelets",
+       "- High EPO and negative JAK2",
+       "Gout can occur in PV, but it is not specific."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Myeloproliferative neoplasms",
@@ -218,7 +581,46 @@
    "e": "Correct: A. JAK2V617F is an acquired somatic mutation in the negative regulatory JH2 pseudokinase domain. The receptor is always phosphorylated and on, so it signals the STAT, PI3K and RAS-MAPK pathways without EPO.\nB: Tumour EPO raises EPO, but hers is low. Right for: secondary erythrocytosis from an EPO-secreting tumour (RCC, HCC).\nC: EPOR mutations are a rare congenital cause, while JAK2V617F is acquired. Right for: congenital primary erythrocytosis (ECYT1).\nD: This reverses the effect. The mutant does not need EPO at all. Right for: no case.\nRed herring: A hidden EPO-secreting tumour would raise EPO, not lower it. The mutant receptor signals on its own, without EPO.\nTakeaway: JAK2V617F: valine to phenylalanine, acquired, constitutively on.",
    "l": [
     "W11 6.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Normally EPO binds its receptor, changes its shape and lets JAK2 be phosphorylated. Only then does the cell get the signal to grow.",
+      "JAK2V617F is an acquired mutation in the JH2 pseudokinase domain, the part that normally holds JAK2 back.",
+      "Without that brake, JAK2 stays phosphorylated and on. Red cell precursors grow without EPO, and the body lowers EPO in response."
+     ]
+    },
+    "flow": {
+     "h": "How JAK2V617F switches the receptor on",
+     "s": [
+      "Normal :: EPO binds and changes the receptor's shape",
+      "JAK2 is phosphorylated :: STAT, PI3K and RAS-MAPK signal growth",
+      "V617F hits the JH2 pseudokinase domain :: the brake on JAK2",
+      "Receptor stays phosphorylated :: no EPO needed",
+      "Red cells keep dividing :: EPO falls by feedback"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Primary or secondary erythrocytosis",
+      "t": [
+       "|Type|EPO|Causes",
+       "|Primary|Low|PV, congenital EPOR mutations (ECYT1)",
+       "|Secondary|Normal or high|Systemic hypoxia (COPD, smoking, OSA, altitude, right to left shunt), local renal hypoxia, EPO-secreting tumours (RCC, HCC, cerebellar hemangioblastoma, pheochromocytoma), EPO or androgens",
+       "Secondary erythrocytosis is treated by treating the cause."
+      ]
+     },
+     {
+      "h": "Naming the mutation",
+      "t": [
+       "V617F means valine at position 617 is replaced by phenylalanine. It sits on chromosome 9p."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Leukemias",
@@ -233,7 +635,27 @@
    "e": "Correct: C. CML accounts for only 5% of childhood leukemias. ALL makes up 80%.\nA: This is true. AML is 80% of acute adult leukemias. Right for: a true statement about leukemia epidemiology.\nB: This is true. ALL is 80% of childhood leukemias. Right for: a true statement about leukemia epidemiology.\nD: This is true. CLL is 30% of all leukemias, the most common. Right for: a true statement about leukemia epidemiology.\nRed herring: Each true statement uses 80% or \"most common\", so the false one blends in. CML is only about 5% of childhood leukemias.\nTakeaway: Children get ALL. Older adults get CLL. Adults with acute leukemia mostly have AML.",
    "l": [
     "W11 3.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Leukemia type follows age. Children mostly get ALL. Older adults get CLL. Adults with an acute leukemia mostly have AML.",
+      "CML can appear at any age, with a median of 65, but it is only 5% of childhood leukemia."
+     ]
+    },
+    "more": [
+     {
+      "h": "The four leukemias",
+      "t": [
+       "|Leukemia|Who|Key finding|Main treatment",
+       "|AML|80% of adult acute leukemia|Blasts with Auer rods|7+3 induction, consolidation, transplant if high risk",
+       "|ALL|80% of childhood leukemia|Lymphoblasts, mediastinal mass|Dana-Farber protocol over 2 to 3 years, CNS prophylaxis",
+       "|CML|All ages, median 65|t(9;22), basophilia, left shift|Tyrosine kinase inhibitor, allopurinol",
+       "|CLL|Older adults, median 70|Smudge cells, CD5, CD19, CD23|Watch if low risk, chemo or targeted drugs if not"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cancer therapy",
@@ -249,7 +671,36 @@
    "l": [
     "W11 8.5",
     "W11 4.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Targeted drugs work only where their target drives the disease.",
+      "Myeloma cells make huge amounts of protein, so blocking the proteasome with bortezomib overwhelms them.",
+      "APL is blocked by the PML/RARα fusion. ATRA acts on the retinoic acid receptor and lets the cells mature.",
+      "CLL cells depend on B cell receptor signalling through Bruton kinase, which ibrutinib blocks."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Targeted drugs and their targets",
+      "t": [
+       "|Drug|Target|Disease",
+       "|Rituximab|CD20|B cell lymphomas, CLL, ITP, AIHA",
+       "|Daratumumab|CD38|Myeloma",
+       "|Imatinib|BCR-ABL tyrosine kinase|CML, GIST",
+       "|Ibrutinib|Bruton kinase|CLL",
+       "|Bortezomib|Proteasome|Myeloma",
+       "|Lenalidomide|Immune modulator|Myeloma, MDS with del(5q)",
+       "|ATRA|Retinoic acid receptor alpha|APL",
+       "|Nivolumab, pembrolizumab|PD-1|Myeloma, Hodgkin, lung cancer"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Leukemias",
@@ -265,7 +716,49 @@
    "l": [
     "W11 3.3",
     "W11 8.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "CML is driven by one fusion gene. t(9;22) makes BCR-ABL, a tyrosine kinase that is always on.",
+      "A tyrosine kinase inhibitor blocks that kinase directly. So the long-term treatment is a daily TKI such as imatinib, nilotinib or dasatinib.",
+      "Allopurinol is added at the start to prevent uric acid problems as the high WBC falls. Transplant is a possible cure."
+     ]
+    },
+    "flow": {
+     "h": "From translocation to treatment",
+     "s": [
+      "t(9;22) :: Philadelphia chromosome",
+      "BCR-ABL fusion :: always-on tyrosine kinase",
+      "Granulocytes overproduced :: very high WBC, basophils",
+      "Imatinib blocks the kinase :: counts fall"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "CML phases",
+      "t": [
+       "- Chronic phase: often no symptoms",
+       "- Accelerated phase",
+       "- Blast crisis: behaves like an acute leukemia",
+       "Symptoms when present: fatigue, weight loss, sweats, fever, a big liver and spleen."
+      ]
+     },
+     {
+      "h": "The four leukemias",
+      "t": [
+       "|Leukemia|Who|Key finding|Main treatment",
+       "|AML|80% of adult acute leukemia|Blasts with Auer rods|7+3 induction, consolidation, transplant if high risk",
+       "|ALL|80% of childhood leukemia|Lymphoblasts, mediastinal mass|Dana-Farber protocol over 2 to 3 years, CNS prophylaxis",
+       "|CML|All ages, median 65|t(9;22), basophilia, left shift|Tyrosine kinase inhibitor, allopurinol",
+       "|CLL|Older adults, median 70|Smudge cells, CD5, CD19, CD23|Watch if low risk, chemo or targeted drugs if not"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Leukocytosis",
@@ -314,7 +807,42 @@
    "e": "Correct: A. The notes list IV fluids, leukapheresis and cytoreduction for leukostasis.\nB: Rasburicase belongs to tumour lysis syndrome, and IV fluids are missing. Right for: no case.\nC: Rasburicase belongs to tumour lysis syndrome, and leukapheresis is missing. Right for: no case.\nD: Rasburicase is not part of the leukostasis plan. Right for: no case.\nRed herring: Rasburicase treats tumour lysis syndrome, which the resident has just seen. It is not listed for leukostasis.\nTakeaway: Leukostasis: fluids, leukapheresis, cytoreduction. TLS: hydration, rasburicase, allopurinol, dialysis.",
    "l": [
     "W11 3.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "In leukostasis, huge numbers of big, sticky blasts clog small vessels. Tissues downstream lose oxygen, cytokines are released and the endothelium is damaged.",
+      "So the fix is to lower the blast count fast and keep blood flowing: IV fluids, leukapheresis to filter out white cells, and cytoreduction.",
+      "Rasburicase clears uric acid. That belongs to tumour lysis syndrome."
+     ]
+    },
+    "flow": {
+     "h": "How leukostasis causes his symptoms",
+     "s": [
+      "WBC 210 of sticky blasts",
+      "Blasts plug small vessels :: lungs and brain",
+      "Local hypoxia :: cytokines, endothelial damage",
+      "Dyspnea, hypoxia, confusion",
+      "Fluids, leukapheresis, cytoreduction"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "TLS versus leukostasis",
+      "t": [
+       "|Feature|TLS|Leukostasis",
+       "|Cause|Tumour cells die and release their contents|Big, sticky blasts get stuck in small vessels",
+       "|Setting|Spontaneous or after treatment|AML, ALL with a high blast count",
+       "|Signs|Renal failure, arrhythmias, seizures, acidosis|Dyspnea, hypoxia, confusion, headache, visual change, priapism",
+       "|Workup|Urate, potassium, phosphate, creatinine, calcium|CXR, ECG, cardiac enzymes",
+       "|Treatment|Hydration, allopurinol, rasburicase, dialysis|IV fluids, leukapheresis, cytoreduction"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Leukemias",
@@ -363,7 +891,42 @@
    "e": "Correct: D. Febrile neutropenia is a single oral temperature above 38.3°C, or 38.0°C or higher sustained over 1 hour.\nA: A single reading of 38.1°C is under the 38.3°C single-reading cutoff. Right for: a fever to recheck, not yet febrile neutropenia.\nB: 37.9°C never reaches 38.0°C, however long it lasts. Right for: no case.\nC: A single 38.2°C reading is still under 38.3°C. Right for: a fever to recheck, not yet febrile neutropenia.\nRed herring: Several readings sit just above 38°C, which tempts you to pick them. Febrile neutropenia is a single oral reading above 38.3°C, or 38.0°C or higher sustained over 1 hour.\nTakeaway: Two ways in: one reading above 38.3°C, or 38.0°C or more for over an hour.",
    "l": [
     "W11 2.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "With few neutrophils, infection spreads fast and the usual signs such as pus are weak. Fever may be the only clue, so the definition is set low.",
+      "There are two ways in: one oral reading above 38.3°C, or 38.0°C or more sustained over 1 hour.",
+      "A single reading of 38.1 or 38.2 does not qualify yet, but it should be rechecked."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Febrile neutropenia steps",
+      "t": [
+       "Febrile neutropenia is an oncologic emergency.",
+       "- Stabilize: ABCs, IV fluids, oxygen for hypoxia",
+       "- Bloods: CBC and differential, electrolytes, urea, creatinine, liver tests, bilirubin, blood and urine cultures, CXR",
+       "- Exam: mouth and sinuses, lungs, abdomen (no DRE), GU, skin and IV sites, mental status",
+       "- Start IV imipenem or piperacillin-tazobactam",
+       "- Add vancomycin for skin or line infection, or instability"
+      ]
+     },
+     {
+      "h": "Neutropenia bands",
+      "t": [
+       "|ANC (x 10^9/L)|Grade",
+       "|1 to 1.5|Mild",
+       "|0.5 to 0.99|Moderate",
+       "|Under 0.5|Severe",
+       "Acquired causes: infection, drugs and toxins (chemotherapy, antibiotics, antithyroid drugs, clozapine, antiepileptics), autoimmunity, B12, folate or copper deficiency, marrow failure, splenic sequestration."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Neutropenia",
@@ -379,7 +942,38 @@
    "l": [
     "W11 2.1",
     "W11 2.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Grade first. An ANC of 0.8 falls in 0.5 to 0.99, which is moderate.",
+      "Then find the cause. His ANC was normal before clozapine, and drugs such as clozapine are a listed acquired cause.",
+      "A congenital cause would show up early in life, not after a new drug."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Neutropenia bands",
+      "t": [
+       "|ANC (x 10^9/L)|Grade",
+       "|1 to 1.5|Mild",
+       "|0.5 to 0.99|Moderate",
+       "|Under 0.5|Severe",
+       "Acquired causes: infection, drugs and toxins (chemotherapy, antibiotics, antithyroid drugs, clozapine, antiepileptics), autoimmunity, B12, folate or copper deficiency, marrow failure, splenic sequestration."
+      ]
+     },
+     {
+      "h": "Clozapine and the ANC",
+      "t": [
+       "Clozapine can cause severe neutropenia or agranulocytosis, so patients have regular ANC checks while on it."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "APL",
@@ -394,7 +988,37 @@
    "e": "Correct: B. The hypergranular or typical form (M3, 75% of cases) usually has a decreased WBC. The microgranular form (M3v, 25%) has a WBC above 10.\nA: This reverses the two subtypes. Right for: no case.\nC: A high WBC with few granules fits M3v. Right for: two patients who both have low WBC and many granules.\nD: M4 and M5 are monoblastic and monocytic leukemias, not APL. Right for: AML with monocytic cells, not t(15;17).\nRed herring: A high WBC sounds like the typical leukemia picture, but in APL the typical hypergranular form has a low WBC. The microgranular form has a WBC above 10.\nTakeaway: APL: M3 has a low WBC and many granules. M3v has a high WBC and few granules.",
    "l": [
     "W11 9.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Both have APL, confirmed by t(15;17) and the PML/RARα fusion.",
+      "The typical hypergranular form (M3, 75%) is packed with granules and usually has a low WBC.",
+      "The microgranular form (M3v, 25%) has few granules and a WBC above 10."
+     ]
+    },
+    "more": [
+     {
+      "h": "APL in brief",
+      "t": [
+       "- 10 to 15% of AML, median age 40",
+       "- t(15;17), the PML/RARα fusion, confirms it",
+       "- Blasts with 2 or more Auer rods, HLA-DR negative on flow",
+       "- M3 (75%): hypergranular, low WBC. M3v (25%): few granules, WBC over 10",
+       "- Dangers: hemorrhage (often cerebral), DIC, TLS, leukostasis, febrile neutropenia",
+       "- Treatment: ATRA, arsenic, chemotherapy if high risk"
+      ]
+     },
+     {
+      "h": "Why APL bleeds",
+      "t": [
+       "APL promyelocytes are full of granules with procoagulant and fibrinolytic activity. Released into the blood, they set off DIC and abnormal fibrinolysis, which is why early bleeding deaths are common.",
+       "ATRA lets the cells mature past the block, which settles the coagulopathy. That is why ATRA is started as soon as APL is suspected."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Cancer therapy",
@@ -426,7 +1050,38 @@
    "e": "Correct: D. The notes specify the GI exam in febrile neutropenia is done with no DRE.\nA: True. Blood and urine cultures are part of the initial investigations. Right for: a true step in febrile neutropenia.\nB: True. A chest x-ray is part of the initial investigations. Right for: a true step in febrile neutropenia.\nC: True. Skin and indwelling IV catheter sites are part of the focused exam. Right for: a true step in febrile neutropenia.\nRed herring: Her rectal pain tempts a digital rectal exam to look for an abscess. In febrile neutropenia, the GI exam is done with no DRE.\nTakeaway: Examine mouth, sinuses, lungs, abdomen, GU, skin and lines, but skip the DRE.",
    "l": [
     "W11 2.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "With almost no neutrophils, the gut lining is fragile and bacteria are everywhere in the rectum.",
+      "A finger in the rectum can tear the mucosa and push bacteria into the blood. So the notes say the GI exam is done with no DRE.",
+      "Her rectal area can still be inspected from outside."
+     ]
+    },
+    "more": [
+     {
+      "h": "Febrile neutropenia steps",
+      "t": [
+       "Febrile neutropenia is an oncologic emergency.",
+       "- Stabilize: ABCs, IV fluids, oxygen for hypoxia",
+       "- Bloods: CBC and differential, electrolytes, urea, creatinine, liver tests, bilirubin, blood and urine cultures, CXR",
+       "- Exam: mouth and sinuses, lungs, abdomen (no DRE), GU, skin and IV sites, mental status",
+       "- Start IV imipenem or piperacillin-tazobactam",
+       "- Add vancomycin for skin or line infection, or instability"
+      ]
+     },
+     {
+      "h": "Common culprits",
+      "t": [
+       "- Gram negatives: E. coli, Pseudomonas, Klebsiella",
+       "- Gram positives: S. aureus, streptococci, enterococci",
+       "- Viruses: HSV, CMV, VZV reactivation",
+       "- Fungi: Candida, Aspergillus, mucormycosis"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Leukocytosis",
@@ -441,7 +1096,41 @@
    "e": "Correct: B. Eosinophilia lists drug reaction (penicillin). Basophilia lists hypothyroidism. Monocytosis lists chronic infection (TB).\nA: Parasites cause eosinophilia, but penicillin points to a drug reaction, and the other pairings are wrong. Right for: no case.\nC: Hypothyroidism causes basophilia, not eosinophilia. Right for: no case.\nD: TB causes monocytosis, and hypothyroidism causes basophilia. Right for: no case. It swaps Patients 2 and 3.\nRed herring: Patient 2's splenomegaly tempts CML as the cause of basophilia. Cold intolerance and fatigue point to the listed benign cause, hypothyroidism.\nTakeaway: Eosinophils: drugs, allergy, parasites. Basophils: hypothyroidism. Monocytes: TB, endocarditis, IBD.",
    "l": [
     "W11 1.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A single raised white cell type usually has a benign cause. Match each cell to its list.",
+      "Eosinophils rise with drug reactions such as penicillin. Basophils rise with hypothyroidism, which fits fatigue and cold intolerance.",
+      "Monocytes rise with chronic infection such as TB, which fits cough, night sweats and a high-TB country."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Benign causes by cell type",
+      "t": [
+       "|Raised cell|Benign causes",
+       "|Eosinophils|Drug reaction (penicillin), allergy, asthma, eczema, parasites, vasculitis",
+       "|Basophils|Growth factor drugs, anaphylaxis, hypothyroidism",
+       "|Monocytes|TB, endocarditis, malaria, SLE, ulcerative colitis, post-splenectomy",
+       "|Lymphocytes|EBV mononucleosis with atypical lymphocytes"
+      ]
+     },
+     {
+      "h": "Reactive or malignant leukocytosis",
+      "t": [
+       "|Points to malignancy|Points to a reaction",
+       "|Blasts in the blood|No blasts or promyelocytes",
+       "|WBC over 30|Toxic granules, vacuoles, Döhle bodies",
+       "|More eosinophils or basophils|A clear trigger such as infection, burns or steroids",
+       "|A clone on testing|Settles when the cause goes"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Leukemias",
@@ -456,7 +1145,46 @@
    "e": "Correct: C. ALL follows the Dana-Farber protocol over 2 to 3 years. Maintenance gives low-dose intermittent chemotherapy over 2 to 3 years to prevent relapse.\nA: Watch and wait applies to low-risk, asymptomatic CLL. Right for: Rai stage 0 CLL.\nB: A 4 to 6 month course is the AML timeline. Right for: AML, with 4 to 6 weeks in hospital.\nD: A lifelong tyrosine kinase inhibitor is the CML approach. Right for: chronic phase CML.\nRed herring: His uncle's 5-month course matches AML, which tempts a short timeline. ALL maintenance is low-dose intermittent chemotherapy for 2 to 3 years.\nTakeaway: ALL treatment runs 2 to 3 years: induction, consolidation, then maintenance, plus CNS and testes prophylaxis.",
    "l": [
     "W11 4.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "ALL treatment is long because leukemic cells can hide and regrow. The Dana-Farber protocol runs 2 to 3 years.",
+      "After induction and consolidation comes maintenance: low-dose intermittent chemotherapy over 2 to 3 years to prevent relapse.",
+      "The CNS and testes are sanctuary sites, so they get prophylaxis too."
+     ]
+    },
+    "flow": {
+     "h": "ALL treatment phases",
+     "s": [
+      "Induction :: put the disease into remission",
+      "Consolidation :: more chemo, or transplant",
+      "Maintenance :: low-dose chemo for 2 to 3 years",
+      "CNS and testes prophylaxis"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Treatment timelines",
+      "t": [
+       "|Leukemia|Timeline",
+       "|AML|4 to 6 months, 4 to 6 weeks in hospital",
+       "|ALL|2 to 3 years",
+       "|CML|Long-term TKI",
+       "|CLL|Watch if low risk, treat when needed"
+      ]
+     },
+     {
+      "h": "Prognosis in ALL",
+      "t": [
+       "Children: 90% are cured."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cancer therapy",
@@ -472,7 +1200,39 @@
    "l": [
     "W11 8.4",
     "W11 8.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "CAR-T therapy is a living drug. T cells are collected from the patient's own blood and genetically modified to carry a receptor for a tumour marker.",
+      "They are given back and kill the cancer cells that carry that marker.",
+      "The notes list CAR-T cells (tisagenlecleucel, axicabtagene) for ALL and relapsed DLBCL."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Antibody and cell therapies",
+      "t": [
+       "|Type|Example|How it works",
+       "|Naked antibody|Rituximab (CD20)|Complement and antibody-dependent killing",
+       "|Conjugated antibody|Zevalin|Carries a radioisotope to the CD marker",
+       "|Bi-specific antibody|Blinatumomab|Links a tumour marker to a cytotoxic T cell",
+       "|CAR-T cells|Tisagenlecleucel (Kymriah)|The patient's own T cells, modified to attack the cancer",
+       "|Checkpoint inhibitor|Nivolumab|Blocks PD-1 or PD-L1 to release the immune brake"
+      ]
+     },
+     {
+      "h": "Side effects of CAR-T",
+      "t": [
+       "CAR-T can cause cytokine release syndrome (fever, low blood pressure) and neurotoxicity, so patients are watched closely after the infusion."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Trial design",
@@ -487,7 +1247,39 @@
    "e": "Correct: D. ARR = 20% minus 15% = 5%. RR = 15 ÷ 20 = 0.75, so RRR = 1 minus 0.75 = 25%. NNT is the number treated to prevent one bad outcome, 1 ÷ 0.05 = 20.\nA: 75% is the relative risk, not the RRR. Right for: no case.\nB: This swaps ARR and RRR. Right for: no case.\nC: 15% is the treatment group's risk, not the ARR. Right for: no case.\nRed herring: The side effect rate and survival are extra numbers. Use only the relapse rates: ARR 5%, RR 0.75, RRR 25%, NNT 20.\nTakeaway: ARR is a subtraction. RRR = 1 minus RR. NNT = 1 ÷ ARR.",
    "l": [
     "W11 11.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Use only the outcome the question asks about, which is relapse.",
+      "ARR is a subtraction: 20% minus 15% is 5%.",
+      "RR is a ratio: 15 divided by 20 is 0.75. RRR is 1 minus 0.75, which is 25%.",
+      "NNT is 1 divided by ARR: 1 divided by 0.05 is 20."
+     ]
+    },
+    "flow": {
+     "h": "Working out treatment effects",
+     "s": [
+      "Absolute risk :: events divided by people in the group",
+      "ARR :: control risk minus treatment risk",
+      "RR :: treatment risk divided by control risk",
+      "RRR :: 1 minus RR",
+      "NNT :: 1 divided by ARR"
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Reading the numbers",
+      "t": [
+       "RRR sounds large (25%) while ARR is small (5%). Both are true, but ARR and NNT show how many patients actually benefit.",
+       "Treating 20 patients for 3 years prevents one relapse."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Leukemias",
@@ -554,7 +1346,33 @@
    "e": "Correct: C. Aplastic anemia, myelofibrosis and vitamin deficiencies are listed under decreased production.\nA: Splenomegaly causes sequestration, and aplastic anemia is missing. Right for: no case.\nB: Splenomegaly causes pancytopenia by sequestration, not decreased production. Right for: no case.\nD: Splenomegaly belongs to sequestration. Right for: no case.\nRed herring: A massive spleen does cause pancytopenia, which tempts you to include it, but through sequestration, not decreased production.\nTakeaway: Pancytopenia: decreased production, increased destruction, or sequestration.",
    "l": [
     "W11 9.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Pancytopenia has three mechanisms: the marrow makes too few cells, cells are destroyed, or a big spleen holds them.",
+      "Aplastic anemia, myelofibrosis and B12 or folate deficiency all reduce production.",
+      "A massive spleen pools cells out of the circulation. That is sequestration, not low production."
+     ]
+    },
+    "more": [
+     {
+      "h": "Causes of pancytopenia",
+      "t": [
+       "|Mechanism|Examples",
+       "|Decreased production|Aplastic anemia, MDS, CMML, AML, myelofibrosis, marrow infiltration, vitamin deficiencies",
+       "|Increased destruction|Immune, medications, infections, connective tissue disease",
+       "|Sequestration|Splenomegaly"
+      ]
+     },
+     {
+      "h": "What pancytopenia looks like",
+      "t": [
+       "Anemia gives fatigue, low platelets give mucocutaneous bleeding, and low WBC gives recurrent infections."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "APL",

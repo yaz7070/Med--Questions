@@ -20,7 +20,30 @@
    "a": 0,
    "e": "Correct: A. Answer B and C is associated with a thrombotic disorder and not bleeding. Hemophilia A tends to affect males however, female carriers may have a bleeding phenotype. FXIII deficiency is rare. Statistically, VWD is most likely and except for VWD2N and 3, is inherited mostly in an autosomal dominant manner\nB: Protein C deficiency causes clots, not bleeding. Right for: an inherited thrombophilia with VTE, autosomal dominant.\nC: Factor V Leiden causes clots, and it is autosomal dominant. Right for: the most common inherited thrombophilia (10 to 20% of DVT/PE).\nD: Hemophilia A mainly affects males and gives joint bleeds. Right for: a boy with joint or muscle bleeds and low factor VIII.\nE: Factor XIII deficiency is rare. Right for: bleeding with a normal INR and PTT, such as umbilical stump bleeding.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Heavy periods, nosebleeds and iron deficiency are mucosal bleeding, which points to platelets or vWF.",
+      "VWD is the most common inherited bleeding disorder and is mostly autosomal dominant, so girls are affected as often as boys."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Von Willebrand disease types",
+      "t": [
+       "|Type|Defect|Lab clue|Treatment",
+       "|1|Partial lack of vWF, most common|Antigen and activity both low, in proportion|DDAVP",
+       "|2 (2A, 2B, 2M, 2N)|vWF does not work|Activity under 70% of antigen. 2B can lower platelets|vWF/FVIII concentrate",
+       "|3|vWF almost absent, rare and severe|Antigen and activity near zero, FVIII low|vWF/FVIII concentrate",
+       "vWF sticks platelets to collagen and carries FVIII, so losing it can lower FVIII and lengthen the aPTT."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Hemolytic anemia",
@@ -34,7 +57,28 @@
    "a": 2,
    "e": "Correct: C. Based on low hemoglobin and an elevated retic count, we are concerned with hemolysis or blood loss. Together with thrombocytopenia, it would be imperative to rule out an underlying microangiopathic hemolytic anemia. Therefore, assessment of schistocytes on blood smear would be required. His clinical picture with prolonged PTT and elevated INR would be consistent with DIC\nA: Target cells do not explain low platelets with hemolysis. Right for: liver disease, alcohol, hyposplenism or thalassemia.\nB: Spherocytes point to immune or membrane hemolysis, not MAHA. Right for: hereditary spherocytosis or warm AIHA.\nD: Rouleaux reflect extra protein, not red cell fragments. Right for: multiple myeloma or severe inflammation.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "His Hb is very low with high reticulocytes, so red cells are being destroyed. His platelets are very low and his INR and PTT are long.",
+      "Hemolysis with low platelets raises a microangiopathic hemolytic anemia. Red cells are cut by small clots, leaving schistocytes."
+     ]
+    },
+    "more": [
+     {
+      "h": "Platelet-consuming disorders",
+      "t": [
+       "|Disorder|Mechanism|Clue|Treatment",
+       "|ITP|Antibodies destroy platelets|Platelets alone low, often after a virus|Steroids, IVIg, rituximab, TPO mimetics, splenectomy",
+       "|TTP|Low ADAMTS-13, huge vWF multimers|Very sick, neuro signs, schistocytes|Plasma exchange, steroids, rituximab",
+       "|HUS|Shiga toxin damages glomeruli|Child, bloody diarrhea, kidney injury|Supportive, avoid antibiotics, dialysis",
+       "|DIC|Clotting runs wild and uses up factors|Bleeding and clots, high D-dimer, low fibrinogen|Treat the cause, replace products",
+       "|HIT|Antibodies to heparin-PF4 activate platelets|Clots on day 5 to 10 of heparin|Stop heparin, non-heparin anticoagulant"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Anticoagulants",
@@ -49,7 +93,29 @@
    "a": 0,
    "e": "Correct: A. Warfarin requires monitoring of the INR due to the narrow therapeutic window. Other listed anticoagulants may not require monitoring.\nB: LMWH generally needs no lab monitoring. Right for: VTE in cancer or pregnancy. Anti-Xa is checked only in special cases.\nC: Apixaban, a direct Xa inhibitor, needs no monitoring. Right for: VTE or atrial fibrillation treatment with a fixed oral dose.\nD: Rivaroxaban, a direct Xa inhibitor, needs no monitoring. Right for: oral VTE treatment and prevention.\nE: Fondaparinux generally needs no monitoring. Right for: SC VTE treatment, or anticoagulation in HIT.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Warfarin has a narrow therapeutic window and many drug and food interactions, so the INR is checked. The target is 2 to 3.",
+      "LMWH, fondaparinux and DOACs have predictable effects and do not need routine monitoring."
+     ]
+    },
+    "more": [
+     {
+      "h": "Anticoagulants at a glance",
+      "t": [
+       "|Drug|Acts on|Route|Monitor|Reversal",
+       "|UFH|IIa and Xa via antithrombin|IV or SC|aPTT or anti-Xa|Protamine, 1 mg per 100 U in the last 2 to 2.5 h",
+       "|LMWH (dalteparin, enoxaparin)|Mostly Xa via antithrombin|SC|Anti-Xa if needed|Protamine partly",
+       "|Fondaparinux|Xa only via antithrombin|SC|Anti-Xa if needed|None in the notes",
+       "|Warfarin|Blocks VKORC1: II, VII, IX, X, C, S|Oral|INR 2 to 3|Vitamin K plus PCC",
+       "|Rivaroxaban, apixaban, edoxaban|Xa directly|Oral|None|Andexanet alfa",
+       "|Dabigatran|Thrombin directly|Oral|None|Idarucizumab"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "TTP",
@@ -66,7 +132,31 @@
    "l": [],
    "img": [
     "../elentra/elentra-w10-quiz-q4-9.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The film shows schistocytes with few platelets. Red cells are being sheared by small clots.",
+      "That is a microangiopathic hemolytic anemia. In TTP, low ADAMTS-13 leaves huge vWF multimers that make platelet clots."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Platelet-consuming disorders",
+      "t": [
+       "|Disorder|Mechanism|Clue|Treatment",
+       "|ITP|Antibodies destroy platelets|Platelets alone low, often after a virus|Steroids, IVIg, rituximab, TPO mimetics, splenectomy",
+       "|TTP|Low ADAMTS-13, huge vWF multimers|Very sick, neuro signs, schistocytes|Plasma exchange, steroids, rituximab",
+       "|HUS|Shiga toxin damages glomeruli|Child, bloody diarrhea, kidney injury|Supportive, avoid antibiotics, dialysis",
+       "|DIC|Clotting runs wild and uses up factors|Bleeding and clots, high D-dimer, low fibrinogen|Treat the cause, replace products",
+       "|HIT|Antibodies to heparin-PF4 activate platelets|Clots on day 5 to 10 of heparin|Stop heparin, non-heparin anticoagulant"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Primary hemostasis",
@@ -80,7 +170,35 @@
    "a": 1,
    "e": "Correct: B. Interaction of Von Willebrand protein with platelets is associated with Primary hemostasis with the goal of forming a platelet plug.\nA: Fibrinolysis breaks the clot down after hemostasis. Right for: t-PA turning plasminogen into plasmin, which makes D-dimers.\nC: The coagulation cascade is secondary hemostasis. Right for: secondary hemostasis.\nD: Fibrin polymerization is clot formation, after secondary hemostasis. Right for: thrombin turning fibrinogen into fibrin, stabilized by factor XIII.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Primary hemostasis is the platelet plug. vWF sticks platelets to exposed collagen through GPIb/IX.",
+      "The coagulation cascade, fibrin polymerization and fibrinolysis come after."
+     ]
+    },
+    "flow": {
+     "h": "Primary hemostasis",
+     "s": [
+      "Vessel injury exposes collagen :: reflex vasoconstriction",
+      "Adhesion :: vWF links collagen to platelet GPIb/IX",
+      "Activation :: shape change, granules released, thromboxane A2 made",
+      "Aggregation :: fibrinogen bridges GPIIb/IIIa on neighbouring platelets",
+      "Platelet plug :: surface for clotting factors"
+     ]
+    },
+    "more": [
+     {
+      "h": "Where the bleeding points",
+      "t": [
+       "|Bleeding|Likely defect",
+       "|Mucosal: nose, gums, heavy periods, easy bruising, petechiae|Primary hemostasis: platelets or vWF",
+       "|Deep: joints, muscles, hematomas|Secondary hemostasis: clotting factors"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "TTP",
@@ -94,7 +212,31 @@
    "a": 0,
    "e": "Correct: A. Platelet transfusions has been shown to be deleterious with concerns for thrombotic events. Plasma exchange is key to replace the deficient ADAMTS13 in TTP. Steroids and rituximab are utilized to remove autoantibodies against ADAMTS13\nB: Platelet transfusions are avoided in TTP. Right for: no case. Plasma exchange alone is right, the platelets are not.\nC: Steroids and rituximab fit, but platelets are avoided and plasma exchange is missing. Right for: no case.\nD: Avoiding antibiotics with supportive care is the HUS plan. Right for: hemolytic uremic syndrome.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "TTP is caused by antibodies against ADAMTS-13. Plasma exchange removes the antibodies and replaces ADAMTS-13.",
+      "Steroids and rituximab reduce the antibodies. Platelets are avoided because they feed more clots."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Platelet-consuming disorders",
+      "t": [
+       "|Disorder|Mechanism|Clue|Treatment",
+       "|ITP|Antibodies destroy platelets|Platelets alone low, often after a virus|Steroids, IVIg, rituximab, TPO mimetics, splenectomy",
+       "|TTP|Low ADAMTS-13, huge vWF multimers|Very sick, neuro signs, schistocytes|Plasma exchange, steroids, rituximab",
+       "|HUS|Shiga toxin damages glomeruli|Child, bloody diarrhea, kidney injury|Supportive, avoid antibiotics, dialysis",
+       "|DIC|Clotting runs wild and uses up factors|Bleeding and clots, high D-dimer, low fibrinogen|Treat the cause, replace products",
+       "|HIT|Antibodies to heparin-PF4 activate platelets|Clots on day 5 to 10 of heparin|Stop heparin, non-heparin anticoagulant"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Bleeding disorders",
@@ -108,7 +250,31 @@
    "a": 3,
    "e": "Correct: D. F9 deficiency will cause isolate prolonged aPTT, Protein S deficiency will not affect INR/aPTT and is a thrombotic condition, F5 Leiden will not affect INR/aPTT and is a thrombotic condition. F13 deficiency is the right answer and an important differential for neonatal bleeding.\nA: Factor IX deficiency gives an isolated long aPTT. Right for: hemophilia B.\nB: Protein S deficiency is a clotting disorder with normal tests. Right for: inherited thrombophilia with VTE.\nC: Factor V Leiden is a clotting disorder with normal tests. Right for: the most common inherited thrombophilia.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "FXIII cross-links fibrin after the clot forms. The PT and aPTT stop once fibrin forms, so they are normal in FXIII deficiency.",
+      "Without cross-links the clot breaks down, which shows as umbilical stump bleeding in newborns."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Reading the PT and aPTT",
+      "t": [
+       "|Pattern|Pathway|Usual causes",
+       "|aPTT long alone|Intrinsic: VIII, IX, XI, contact factors|Hemophilia A or B, vWD, FXI deficiency, heparin, lupus anticoagulant, FVIII inhibitor",
+       "|PT/INR long alone|Extrinsic: VII|Warfarin, vitamin K deficiency, liver disease",
+       "|Both long|Common: X, V, II, fibrinogen|Severe vitamin K lack, liver disease, DIC, DOACs",
+       "|Both normal|None|Platelet disorder, vWD with normal FVIII, FXIII deficiency, vessel disorder",
+       "A 50:50 mix that corrects means a deficiency. No correction means an inhibitor."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Blood products",
@@ -122,7 +288,28 @@
    "a": 1,
    "e": "Correct: B. Platelets, unlike red blood cells, cryoppt and plasma, are stored at room temperature because platelets transfused after refrigeration at 4 degrees C are rapidly cleared from the circulation\nA: Red cells are stored at 4°C. Right for: the refrigerator product, kept up to 42 days.\nC: Plasma is frozen at -18°C. Right for: the freezer product, kept up to 1 year.\nD: Cryoprecipitate is frozen at -18°C. Right for: fibrinogen replacement, kept up to 1 year.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Platelets cooled to 4°C are cleared quickly from the circulation after transfusion. So they are kept at room temperature with gentle mixing."
+     ]
+    },
+    "more": [
+     {
+      "h": "Blood products",
+      "t": [
+       "|Product|Storage|Shelf life|Main indication",
+       "|Red cells|4°C|42 days|Hb under 70, or 70 to 90 with cardiac risk, symptoms or massive bleeding",
+       "|Platelets|20 to 24°C, slow mixing|7 days|Under 10, bleeding, under 50 for surgery, under 100 for neurosurgery",
+       "|Plasma|-18°C|1 year|Bleeding with INR 1.8 or more, plasma exchange for TTP",
+       "|Cryoprecipitate|-18°C|1 year|Fibrinogen, FVIII, FXIII, vWF replacement",
+       "|PCC|Room temperature|Years|Urgent warfarin reversal, with vitamin K",
+       "Avoid platelet transfusion in TTP, HUS and HIT, where it fuels more clotting."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Anticoagulants",
@@ -137,7 +324,29 @@
    "a": 2,
    "e": "Correct: C. Dalteparin (LMWH) is available as IV or subcutaneous administration. The rest are oral therapy – warfarin, edoxaban, rivaroxaban and dabigatran\nA: True. Warfarin is oral. Right for: a true statement. Warfarin is an oral anticoagulant.\nB: True. Edoxaban, a direct Xa inhibitor, is oral. Right for: a true statement. Edoxaban is an oral anticoagulant.\nD: True. Rivaroxaban, a direct Xa inhibitor, is oral. Right for: a true statement. Rivaroxaban is an oral anticoagulant.\nE: True. Dabigatran, a direct thrombin inhibitor, is oral. Right for: a true statement. Dabigatran is an oral anticoagulant.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Dalteparin is an LMWH, given by injection.",
+      "Warfarin and the DOACs (edoxaban, rivaroxaban, dabigatran) are taken by mouth."
+     ]
+    },
+    "more": [
+     {
+      "h": "Anticoagulants at a glance",
+      "t": [
+       "|Drug|Acts on|Route|Monitor|Reversal",
+       "|UFH|IIa and Xa via antithrombin|IV or SC|aPTT or anti-Xa|Protamine, 1 mg per 100 U in the last 2 to 2.5 h",
+       "|LMWH (dalteparin, enoxaparin)|Mostly Xa via antithrombin|SC|Anti-Xa if needed|Protamine partly",
+       "|Fondaparinux|Xa only via antithrombin|SC|Anti-Xa if needed|None in the notes",
+       "|Warfarin|Blocks VKORC1: II, VII, IX, X, C, S|Oral|INR 2 to 3|Vitamin K plus PCC",
+       "|Rivaroxaban, apixaban, edoxaban|Xa directly|Oral|None|Andexanet alfa",
+       "|Dabigatran|Thrombin directly|Oral|None|Idarucizumab"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "DIC",
@@ -151,7 +360,37 @@
    "a": 2,
    "e": "Correct: C. In DIC, fibrinogen decreases with increase in INR and prolonged aPTT. Also, as fibrin degradation occurs, D-dimer is elevated. As DIC can induce hemolysis, anemia can occur instead of polycythemia\nA: D-dimer is high in DIC as fibrin breaks down. Right for: a negative D-dimer, used to rule out VTE.\nB: DIC causes anemia from hemolysis, not polycythemia. Right for: erythrocytosis, as in polycythemia vera.\nD: DIC raises the INR and PTT. Right for: no case. Clotting times do not fall below normal in disease.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "In DIC, clotting is switched on throughout the body. Fibrinogen, factors and platelets are used up.",
+      "So fibrinogen falls, the INR and PTT rise, and broken-down fibrin raises the D-dimer."
+     ]
+    },
+    "flow": {
+     "h": "How DIC develops",
+     "s": [
+      "Trigger :: sepsis, cancer, APL, trauma, obstetric problems",
+      "Clotting switched on everywhere",
+      "Factors, fibrinogen and platelets used up :: bleeding",
+      "Fibrin broken down :: high D-dimer"
+     ]
+    },
+    "more": [
+     {
+      "h": "Platelet-consuming disorders",
+      "t": [
+       "|Disorder|Mechanism|Clue|Treatment",
+       "|ITP|Antibodies destroy platelets|Platelets alone low, often after a virus|Steroids, IVIg, rituximab, TPO mimetics, splenectomy",
+       "|TTP|Low ADAMTS-13, huge vWF multimers|Very sick, neuro signs, schistocytes|Plasma exchange, steroids, rituximab",
+       "|HUS|Shiga toxin damages glomeruli|Child, bloody diarrhea, kidney injury|Supportive, avoid antibiotics, dialysis",
+       "|DIC|Clotting runs wild and uses up factors|Bleeding and clots, high D-dimer, low fibrinogen|Treat the cause, replace products",
+       "|HIT|Antibodies to heparin-PF4 activate platelets|Clots on day 5 to 10 of heparin|Stop heparin, non-heparin anticoagulant"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Hemophilia",
@@ -166,7 +405,28 @@
    "a": 2,
    "e": "Correct: C. Severe hemophilia A and B is most likely which are inherited in an x-linked recessive manner. Severe hemophilia may cause spontaneous joint bleeding. Prophylactic factor replacement could help reduce bleeding events and preserve joint function\nA: Autosomal dominant fits von Willebrand disease or thrombophilias, not a boy with joint bleeds. Right for: type 1 VWD or factor V Leiden.\nB: Autosomal recessive does not fit two affected brothers with joint bleeds on factor. Right for: sickle cell disease or β-thalassemia major.\nD: Multifactorial inheritance does not fit a single factor deficiency. Right for: common complex traits. (Outside the notes.)\nE: No chromosome disorder causes hemophilia. Right for: trisomies such as Down syndrome.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "A joint bleed after a small fall in a baby boy, with a brother on factor, points to hemophilia.",
+      "Hemophilia A and B are X-linked recessive, so boys are affected and mothers are carriers."
+     ]
+    },
+    "more": [
+     {
+      "h": "Hemophilia in brief",
+      "t": [
+       "- A is FVIII deficiency, B is FIX deficiency",
+       "- X-linked, so mostly boys. 30% are new mutations",
+       "- Bleeds into joints, muscles and soft tissue",
+       "- aPTT long, PT normal, low factor activity",
+       "- Severity: mild bleeds only with major trauma, moderate has occasional spontaneous bleeds, severe bleeds into joints on its own",
+       "- Treatment: factor replacement (1 U/kg FVIII raises the level 2%, 1 U/kg FIX raises it 1%), DDAVP for mild A, tranexamic acid, RICE"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Coagulation factors",
@@ -181,7 +441,25 @@
    "a": 2,
    "e": "Correct: C. The vitamin K dependent factors are II, VII, IX and X, plus proteins C and S (Nicole's Notes, Hemostasis: vitamin K dependent X, IX, VII, II). Factor XI is not vitamin K dependent.\nA: True. Factor IX is vitamin K dependent. Right for: a true statement. Factor IX is a vitamin K dependent factor.\nB: True. Factor II is vitamin K dependent. Right for: a true statement. Factor II is a vitamin K dependent factor.\nD: True. Protein C is vitamin K dependent. Right for: a true statement. Protein C is a vitamin K dependent factor.\nE: True. Factor VII is vitamin K dependent. Right for: a true statement. Factor VII is a vitamin K dependent factor.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Vitamin K lets the liver activate factors II, VII, IX and X and proteins C and S.",
+      "Factor XI is made without vitamin K."
+     ]
+    },
+    "more": [
+     {
+      "h": "Vitamin K and the factors",
+      "t": [
+       "Vitamin K dependent: II, VII, IX, X, protein C and protein S.",
+       "FVII has the shortest half-life, so the INR rises first when vitamin K runs low. FV is not vitamin K dependent, so it stays normal.",
+       "Liver disease lowers almost all factors, FV included."
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {}

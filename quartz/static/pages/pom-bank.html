@@ -281,6 +281,37 @@ h2.ph{font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:-
 .obj{font-size:13.5px;color:var(--faint);line-height:1.5}
 .obj b{color:var(--muted)}
 .xby{font-size:13px;color:var(--faint)}
+/* Deeper explanations (xp). Source: scripts/quiz/xp.css, pasted into bank.html and flagged.html by build.py. */
+.xh{font-family:var(--display);font-weight:700;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--faint);margin:4px 0 0}
+.xhow{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;padding:12px 16px;display:flex;flex-direction:column;gap:8px}
+.xhow .xh{margin:0}
+.xhow p,.xsec p{max-width:72ch}
+.xhow ul,.xsec ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:3px}
+.xflow{margin:4px 0 0;padding:12px 14px;background:var(--soft);border-radius:8px}
+.xflow figcaption{font-family:var(--display);font-weight:700;font-size:14px;margin-bottom:10px}
+.xflow ol{list-style:none;margin:0;padding:0;counter-reset:xs}
+.xflow li{position:relative;padding:0 0 12px 34px;counter-increment:xs;line-height:1.45}
+.xflow li::before{content:counter(xs);position:absolute;left:0;top:0;width:22px;height:22px;box-sizing:border-box;border-radius:50%;border:1.5px solid var(--accent);background:var(--paper);color:var(--ink);font:700 12px/19px var(--display);text-align:center}
+.xflow li::after{content:"";position:absolute;left:10.5px;top:24px;bottom:3px;width:1.5px;background:var(--accent);opacity:.45}
+.xflow li:last-child{padding-bottom:0}
+.xflow li:last-child::after{display:none}
+.xflow li>span{font-weight:600}
+.xflow small{display:block;color:var(--muted);font-size:13.5px;margin-top:1px}
+.xo{display:inline-block;font-family:var(--body);font-size:12px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:0 8px;margin-left:6px;vertical-align:1px;background:var(--paper)}
+details.xfold{border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+details.xfold>summary{cursor:pointer;list-style:none;padding:10px 40px 10px 14px;font-weight:700;font-family:var(--display);position:relative;line-height:1.4}
+details.xfold>summary::-webkit-details-marker{display:none}
+details.xfold>summary::after{content:"+";position:absolute;right:14px;top:50%;transform:translateY(-50%);font-size:18px;font-weight:600;color:var(--muted)}
+details.xfold[open]>summary::after{content:"\2212"}
+details.xfold>summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:10px}
+.xn{font-family:var(--body);font-weight:400;font-size:14px;color:var(--muted);margin-left:4px}
+.xin{padding:0 14px 14px;display:flex;flex-direction:column;gap:12px}
+.xsec{display:flex;flex-direction:column;gap:6px}
+.xsec+.xsec{border-top:1px solid var(--line);padding-top:12px}
+.xsec h5{font-family:var(--display);font-size:15px;font-weight:700;margin:0}
+.xsec .labs,.xhow .labs{margin:2px 0}
+@media (max-width:560px){.xhow{padding:12px}.xflow li{padding-left:30px}}
+
 .fbtools{display:flex;justify-content:flex-end}
 .offrow{display:flex}
 .offbtn{font-size:13.5px;color:var(--faint);background:none;border:0;padding:2px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
@@ -1255,6 +1286,75 @@ function fmtLine(t){
   return `<p>${esc(t)}</p>`;
 }
 function coreFirst(e){ const ls=String(e||"").split("\n"), c=x=>/^Core concept:/i.test(x); return ls.filter(c).concat(ls.filter(x=>!c(x))); }
+/* ---------- deeper explanations (xp) ----------
+   Source: scripts/quiz/xp.js. build.py pastes it into bank.html and flagged.html.
+   Some questions carry a longer teaching explanation in their JSON, field "xp":
+     how:  {t:[lines], out}            How it works: the mechanism behind the answer
+     flow: {h, s:["step :: note"], out} a step diagram drawn under How it works
+     near: [option indexes]            the close calls. Their notes stay open, the rest fold away
+     more: [{h, t:[lines], out}]       Good to know: linked concepts, folded
+   Lines starting "- " are bullets, lines starting "|" are table rows (first row is the header).
+   out:1 marks a part that goes beyond Nicole's Notes, shown with a "Beyond course notes" tag.
+   build.py writes every set's xp to xp/<slug>.json, and pages load a set's file only when they need it. */
+const XP = {}, xpAsk = {}, xpOpen = {};
+function xpLoad(slug, done){
+  if(XP[slug]) { if(done) done(); return; }
+  (xpAsk[slug] = xpAsk[slug] || []).push(done || (()=>{}));
+  if(xpAsk[slug].length > 1) return;
+  fetch("xp/"+slug+".json", {cache:"no-cache"}).then(r=>r.ok ? r.json() : {}).then(d=>{
+    XP[slug] = d || {}; const fs = xpAsk[slug]; delete xpAsk[slug]; fs.forEach(f=>f());
+  }).catch(()=>{ delete xpAsk[slug]; });
+}
+function xpOf(slug, n){ const d = XP[slug]; return d ? d[n] || null : null; }
+function xpTag(s){ return s && s.out ? ` <span class="xo">Beyond course notes</span>` : ""; }
+function xpBody(lines){
+  const out = []; let ul = [], tab = [];
+  const flushUl = () => { if(ul.length) out.push(`<ul>${ul.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`); ul = []; };
+  const flushTab = () => { if(tab.length) out.push(tab.length > 1 ? labTable(tab) : `<p>${esc(tab[0])}</p>`); tab = []; };
+  (lines || []).forEach(l=>{
+    if(/^\s*\|/.test(l)){ flushUl(); tab.push(l); }
+    else if(/^- /.test(l)){ flushTab(); ul.push(l.slice(2)); }
+    else { flushUl(); flushTab(); out.push(`<p>${esc(l)}</p>`); }
+  });
+  flushUl(); flushTab();
+  return out.join("");
+}
+function xpFlow(f){
+  if(!f || !f.s || !f.s.length) return "";
+  return `<figure class="xflow">${f.h ? `<figcaption>${esc(f.h)}${xpTag(f)}</figcaption>` : ""}<ol>${f.s.map(st=>{
+    const i = st.indexOf(" :: "), a = i < 0 ? st : st.slice(0, i), b = i < 0 ? "" : st.slice(i + 4);
+    return `<li><span>${esc(a)}</span>${b ? `<small>${esc(b)}</small>` : ""}</li>`; }).join("")}</ol></figure>`;
+}
+function xpFold(id, kind, label, inner){
+  const k = id + ":" + kind;
+  return `<details class="xfold" data-xk="${esc(k)}"${xpOpen[k] ? " open" : ""}><summary>${label}</summary><div class="xin">${inner}</div></details>`;
+}
+/* Wire the folds after a redraw, so each one stays open or shut as you left it while the page is open. */
+function xpWire(root){ (root || document).querySelectorAll("details.xfold").forEach(d=>{ d.ontoggle = () => { xpOpen[d.dataset.xk] = d.open; }; }); }
+/* The whole explanation for one question: e (the classic lines), x (its xp), picks (options chosen, to keep
+   a wrong pick in view) and key (the right options). */
+function xpHtml(id, e, x, picks, key){
+  const ls = String(e || "").split("\n").filter(l=>l.trim());
+  const isCore = l => /^Core concept:/i.test(l), isWhy = l => /^Correct:/.test(l) || /^[A-K] is correct\b/.test(l);
+  const altK = l => { const m = /^([A-K]):/.exec(l); return m ? "ABCDEFGHIJK".indexOf(m[1]) : -1; };
+  const near = new Set((x.near || []).concat((picks || []).filter(i => !key.includes(i))));
+  const core = ls.filter(isCore), why = ls.filter(isWhy);
+  const alts = ls.filter(l => !isCore(l) && !isWhy(l) && altK(l) >= 0);
+  const rest = ls.filter(l => !isCore(l) && !isWhy(l) && altK(l) < 0);
+  const close = alts.filter(l => near.has(altK(l))), other = alts.filter(l => !near.has(altK(l)));
+  let h = core.concat(why).map(fmtLine).join("");
+  const how = x.how || {};
+  if((how.t && how.t.length) || x.flow)
+    h += `<section class="xhow"><h4 class="xh">How it works${xpTag(how)}</h4>${xpBody(how.t)}${xpFlow(x.flow)}</section>`;
+  if(close.length) h += `<h4 class="xh">${close.length > 1 ? "Close calls" : "Close call"}</h4>` + close.map(fmtLine).join("");
+  h += rest.map(fmtLine).join("");
+  if(other.length) h += xpFold(id, "alt", `Other options <span class="xn">${other.map(l=>"ABCDEFGHIJK"[altK(l)]).join(", ")}</span>`, other.map(fmtLine).join(""));
+  const more = (x.more || []).filter(s => s && (s.t || []).length);
+  if(more.length) h += xpFold(id, "more", `Good to know <span class="xn">${more.map(s=>esc(s.h || "")).filter(Boolean).join(" · ")}</span>`,
+    more.map(s => `<section class="xsec">${s.h ? `<h5>${esc(s.h)}${xpTag(s)}</h5>` : ""}${xpBody(s.t)}</section>`).join(""));
+  return h;
+}
+
 function renderSes(){
   if(ses.results) return renderResults();
   const q = sq(), a = picked(q.id), done = isDone(q.id), tm = testing(), st = ses.strikes[q.id]||[], N = ses.ids.length, last = ses.cur===N-1;
@@ -1269,6 +1369,8 @@ function renderSes(){
     const sb = done ? `<span class="strike gone" aria-hidden="true"></span>` : `<button class="strike" data-s="${i}" aria-pressed="${struck}" aria-label="${struck?"Restore":"Strike out"} option ${L[i]}" title="${struck?"Restore":"Strike out"} option">${struck?"↺":"✕"}</button>`;
     return `<div class="optrow ${struck?"struck":""}"><button class="opt ${c}" data-i="${i}" ${done?"disabled":""}><span class="k">${L[i]}</span><span>${esc(o)}</span></button>${sb}</div>`;
   }).join("");
+  /* Load the set's deeper explanations while you read the question, and redraw if they arrive after you answer. */
+  if(q.xp && !XP[q.set.slug]) xpLoad(q.set.slug, ()=>{ if(view==="ses" && ses && !ses.results && sq()===q && isDone(q.id)) renderSes(); });
   let fb = "";
   if(done){
     const ok=right(q,a);
@@ -1277,7 +1379,11 @@ function renderSes(){
     const topic = q.c && !/^Week \d+$/.test(q.c) ? q.c : "";
     const study = `<div class="study"><span class="sl">Study this</span><span><b>Week ${q.w}</b>: ${esc(D.weeks[q.w]||"")}</span>${q.m&&q.m.length?`<span><b>Module</b>: ${q.m.map(([w,m])=>esc(m)+(w!==q.w?` (Week ${w})`:"")).join("; ")}</span>`:topic?`<span><b>Topic</b>: ${esc(topic)}</span>`:""}</div>`;
     const xby = (q.src==="elentra" ? (q.x==="nexus" ? `<p class="xby">Explanation written by Nexus</p>` : /^[A-K]:/m.test(q.e||"") ? `<p class="xby">Rationale from Elentra. Notes on the other options written by Nexus.</p>` : "") : "") + (q.sa ? `<p class="xby">Short answer in Elentra. Options built from Elentra's key.</p>` : "");
-    fb = `<div class="fb" role="status"><div class="verdict ${ok?"ok":"bad"}">${ok?"Correct.":(multi(q)?partial(q,a)+" ":"Incorrect. ")+"The answer is "+keyOf(q).map(i=>L[i]).join(", ")+"."}</div>${coreFirst(q.e).map(fmtLine).join("")}${imgs(q.eimg)}${study}${objs}${xby}${ses.mode==="test"?"":`<div class="fbtools"><button class="btn ghost" id="redo">Reset and redo this question</button></div>`}</div>`;
+    /* A deeper explanation replaces the classic lines once its set's file has loaded. Until then the classic lines show. */
+    const xx = q.xp ? xpOf(q.set.slug, q.n) : null;
+    const xout = xx && [xx.how, xx.flow].concat(xx.more||[]).some(p=>p && p.out);
+    const xpb = xx ? xpHtml(q.id, q.e, xx, Array.isArray(a) ? a : a===null||a===undefined ? [] : [a], keyOf(q)) + `<p class="xby">How it works${xx.more&&xx.more.length?" and Good to know":""} written by Nexus from Nicole's Notes.${xout?" Parts tagged Beyond course notes come from outside the notes.":""}</p>` : "";
+    fb = `<div class="fb" role="status"><div class="verdict ${ok?"ok":"bad"}">${ok?"Correct.":(multi(q)?partial(q,a)+" ":"Incorrect. ")+"The answer is "+keyOf(q).map(i=>L[i]).join(", ")+"."}</div>${xpb||coreFirst(q.e).map(fmtLine).join("")}${imgs(q.eimg)}${study}${objs}${xby}${ses.mode==="test"?"":`<div class="fbtools"><button class="btn ghost" id="redo">Reset and redo this question</button></div>`}</div>`;
   }
   else if(tm && a!==null) fb = `<div class="pending">Answer saved. You can change it until you submit the test.</div>`;
   const srcTag = q.src==="elentra" ? `<span class="tag src el">${esc(q.set.label)}</span>` : q.src==="test" ? "" : `<span class="tag src">Nexus</span>`;
@@ -1296,6 +1402,7 @@ function renderSes(){
     ${keys}</div></div>
   </article>`;
   justAns=null;
+  xpWire($("#app"));
   wireHead();
   document.querySelectorAll(".opt").forEach(b=>{
     b.onclick=()=>choose(+b.dataset.i);

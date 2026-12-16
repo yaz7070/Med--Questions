@@ -17,7 +17,39 @@
    "l": [
     "W5 6.5",
     "W5 8.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "FPG 6.4 and A1C 6.2% both fall in the prediabetes range.",
+      "Diabetes needs FPG 7.0 or more, or A1C 6.5% or more."
+     ]
+    },
+    "near": [
+     1,
+     3
+    ],
+    "more": [
+     {
+      "h": "Glucose categories",
+      "t": [
+       "|Category|FPG (mmol/L)|A1C",
+       "|Normal|Under 5.6|Under 5.5%",
+       "|At risk|5.6 to 6.0|5.5 to 5.9%",
+       "|Prediabetes|6.1 to 6.9|6.0 to 6.4%",
+       "|Diabetes|7.0 or more|6.5% or more"
+      ]
+     },
+     {
+      "h": "Diabetes screening",
+      "t": [
+       "Screen adults 40 and over every 3 years with FPG or A1C.",
+       "Screen high-risk people every 6 to 12 months, using a risk calculator.",
+       "A1C reflects average blood sugar over the past 3 months."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Lipid screening",
@@ -34,7 +66,37 @@
    "l": [
     "W5 6.5",
     "W5 11.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A Framingham risk of 14% is medium risk.",
+      "Medium risk gets lifestyle changes and a moderate-potency statin."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Lipid plan by Framingham risk",
+      "t": [
+       "|10-year risk|Plan",
+       "|Under 10% (low)|Lifestyle, retest in 5 years",
+       "|10 to 19% (medium)|Lifestyle, moderate-potency statin",
+       "|20% or more (high)|Lifestyle, high-potency statin, consider aspirin"
+      ]
+     },
+     {
+      "h": "Who gets a lipid panel",
+      "t": [
+       "Men 40 and over, and women 50 and over or postmenopausal, every 5 years.",
+       "Earlier with a compelling risk factor such as ethnicity, obesity or diabetes.",
+       "The panel can be non-fasting."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Mental health screening",
@@ -51,7 +113,53 @@
    "l": [
     "W5 3.2",
     "W5 3.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A PHQ9 of 17 is moderately severe, which calls for pharmacotherapy and CBT.",
+      "He has passive thoughts of death, so ask about safety too."
+     ]
+    },
+    "near": [
+     2,
+     4
+    ],
+    "more": [
+     {
+      "h": "PHQ9 scoring",
+      "t": [
+       "|Score|Severity|Plan",
+       "|0 to 4|Minimal|None",
+       "|5 to 9|Mild|Watchful waiting, repeat at follow-up",
+       "|10 to 14|Moderate|Consider pharmacotherapy or CBT",
+       "|15 to 19|Moderately severe|Pharmacotherapy and CBT",
+       "|20 to 27|Severe|Pharmacotherapy, CBT, psychiatrist referral"
+      ]
+     },
+     {
+      "h": "A mental health screen",
+      "t": [
+       "- Current mood, interest and anxiety",
+       "- Physical symptoms of anxiety or depression",
+       "- Risks to self or others, including thoughts of self-harm",
+       "- Alcohol, drugs, tobacco and caffeine",
+       "- Sleep, eating and concentration",
+       "- Relationships and current stressors"
+      ]
+     },
+     {
+      "h": "GAD7 scoring",
+      "t": [
+       "|Score|Severity",
+       "|0 to 5|Minimal",
+       "|6 to 10|Mild",
+       "|11 to 15|Moderate, further evaluation recommended",
+       "|16 to 21|Severe"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Alcohol screening",
@@ -68,7 +176,39 @@
    "l": [
     "W5 3.2",
     "W5 2.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "CAGE 2 of 4 means high suspicion for alcoholism.",
+      "AUDIT 14 is medium risk, so he should cut down or stop."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "CAGE scoring",
+      "t": [
+       "|Score|Meaning",
+       "|0 to 1|Low risk of problem drinking",
+       "|2 to 3|High suspicion for alcoholism",
+       "|4|Virtually diagnostic"
+      ]
+     },
+     {
+      "h": "AUDIT scoring",
+      "t": [
+       "|Score|Risk|Advice",
+       "|0 to 7|Low|Moderation or none",
+       "|8 to 15|Medium|Cut down or stop",
+       "|16 to 19|High|Cut down or stop completely",
+       "|20+|Addiction likely|Medication and counselling"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Unexpected lab results",
@@ -85,7 +225,49 @@
    "l": [
     "W5 7.3",
     "W5 7.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "After seeing that the result doesn't fit, look for pre-analytical errors.",
+      "Hemolysis, a hard-shaken tube and heat in transport are all pre-analytical."
+     ]
+    },
+    "flow": {
+     "h": "Approach to an unexpected lab result",
+     "s": [
+      "Understand the issue :: compare with related tests, previous values, presentation",
+      "Pre-analytical :: wrong test, prep, collection, transport, processing",
+      "Analytical :: random error, lab mix-up, method",
+      "Post-analytical :: transcription, reporting mix-up, wrong reference interval",
+      "Consult a lab professional",
+      "Consider more testing :: repeat or another method",
+      "Consider the result could be correct"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Common pre-analytical errors",
+      "t": [
+       "- Wrong tube or order of draw",
+       "- Under-filled tubes, or tubes not mixed properly",
+       "- Hemolysis",
+       "- Extreme temperature or storage",
+       "- Delayed transport or processing"
+      ]
+     },
+     {
+      "h": "Why hemolysis raises potassium",
+      "t": [
+       "Red cells hold much more potassium than plasma. When they burst in the tube, potassium spills out and reads falsely high."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Test performance",
@@ -102,7 +284,47 @@
    "l": [
     "W5 7.1",
     "W5 6.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "PPV is TP divided by all positives: 95 of 590, about 16%.",
+      "Low prevalence drags PPV down even with a 95% sensitive and specific test."
+     ]
+    },
+    "flow": {
+     "h": "Working out PPV here",
+     "s": [
+      "True positives :: 95 of 100 with cancer",
+      "False positives :: 5% of 9,900 is 495",
+      "All positives :: 95 + 495 = 590",
+      "PPV :: 95 / 590, about 16%"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "The 2 by 2 table",
+      "t": [
+       "|Formula|Meaning",
+       "|TP / (TP + FN)|Sensitivity",
+       "|TN / (TN + FP)|Specificity",
+       "|TP / (TP + FP)|PPV",
+       "|TN / (TN + FN)|NPV"
+      ]
+     },
+     {
+      "h": "Prevalence and predictive value",
+      "t": [
+       "Predictive values change with prevalence. Sensitivity and specificity do not.",
+       "Higher pretest probability gives a higher PPV.",
+       "In low-prevalence screening, most positives can be false positives."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Screening cut-points",
@@ -119,7 +341,35 @@
    "l": [
     "W5 7.1",
     "W5 6.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A lower cut-point calls more people positive, so sensitivity rises and specificity falls.",
+      "Follow a sensitive screen with a highly specific diagnostic test."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Moving the cut-point",
+      "t": [
+       "Lowering a screening cut-point raises sensitivity and lowers specificity.",
+       "SPIN: a specific test, when positive, rules in. SNOUT: a sensitive test, when negative, rules out.",
+       "Screen with a sensitive test, then confirm with a specific one."
+      ]
+     },
+     {
+      "h": "ROC curves",
+      "t": [
+       "The x-axis is the false positive rate (1 minus specificity). The y-axis is sensitivity.",
+       "A larger area under the curve means a more effective test."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Reference intervals",
@@ -136,7 +386,30 @@
    "l": [
     "W5 7.2.1",
     "W5 7.2.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Verifying an interval needs more than 20 patients per partition.",
+      "Establishing a new one needs more than 120."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Reference intervals",
+      "t": [
+       "A reference interval is the central 95% of values in healthy people, so 2.5% fall off each end.",
+       "Hard populations: children, older adults, pregnant and transgender patients.",
+       "|Task|Patients per partition",
+       "|Establish a new interval|More than 120",
+       "|Verify an existing one|More than 20"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Blood pressure regulation",
@@ -153,7 +426,51 @@
    "l": [
     "W5 9.3",
     "W5 9.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The autonomic system gives the fast response. Hormones are slower.",
+      "Sympathetic activity raises HR and stroke volume and constricts arterioles."
+     ]
+    },
+    "flow": {
+     "h": "Fast compensation for blood loss",
+     "s": [
+      "Blood loss lowers MAP",
+      "Sympathetic activity rises :: seconds",
+      "HR and stroke volume rise :: CO = HR x SV",
+      "Arterioles constrict :: TPR rises",
+      "MAP = CO x TPR rises",
+      "Hormones follow later :: angiotensin II, ADH, aldosterone"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Sympathetic versus parasympathetic control",
+      "t": [
+       "|SNS|PNS",
+       "|Raises HR and contractility|Lowers HR and contractility",
+       "|Constricts arterioles, raises TPR|Does not innervate blood vessels",
+       "|Raises MAP|Lowers MAP"
+      ]
+     },
+     {
+      "h": "Hormonal control (slow)",
+      "t": [
+       "|Hormone|Effect on MAP",
+       "|Epinephrine on alpha receptors|Constricts, raises",
+       "|Angiotensin II|Constricts, raises, adds thirst",
+       "|ADH|Water reabsorption, raises",
+       "|Epinephrine on beta2 (muscle, heart, liver)|Dilates, lowers",
+       "|ANP from stretched atria|Dilates, lowers"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Mean arterial pressure",
@@ -169,7 +486,35 @@
    "e": "Correct: A. MAP = DP + 1/3(SP minus DP). That is 65 + 1/3 of 45 = 65 + 15 = 80 mmHg.\nB: 45 is the pulse pressure, SP minus DP. Right for: the pulse pressure.\nC: 65 is the diastolic pressure alone. Right for: the diastolic pressure.\nD: 93 is the MAP for a BP of 120/80. Right for: a BP of 120/80.\nE: 87.5 is the simple average of systolic and diastolic, the student's error. Right for: no case.\nRed herring: The student's simple average and the textbook value of 93 are traps.\nTakeaway: MAP = CO × TPR.",
    "l": [
     "W5 9.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "MAP = DP + 1/3(SP minus DP), which is 65 + 15 = 80 mmHg.",
+      "87.5 is the simple average, which overweights systole."
+     ]
+    },
+    "flow": {
+     "h": "Working out MAP",
+     "s": [
+      "Pulse pressure :: 110 minus 65 = 45",
+      "One third of 45 :: 15",
+      "MAP :: 65 + 15 = 80 mmHg"
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Why not the simple average",
+      "t": [
+       "The heart spends longer in diastole than systole, so MAP sits closer to diastolic pressure."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Dehydration response",
@@ -186,7 +531,38 @@
    "l": [
     "W5 9.4",
     "W5 9.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The first step in dehydration is restoring osmolality.",
+      "Osmoreceptors in the hypothalamus fire and ADH is released."
+     ]
+    },
+    "flow": {
+     "h": "Response to dehydration",
+     "s": [
+      "Restore osmolality :: osmoreceptors up, ADH released",
+      "Conserve fluid :: kidneys make less urine",
+      "Restore volume :: thirst",
+      "Increase BP"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "RAAS",
+      "t": [
+       "Low BP and high extracellular K+ activate RAAS.",
+       "Angiotensin II raises aldosterone, Na+ reabsorption, vasoconstriction, ADH and thirst.",
+       "ANP and BNP inhibit RAAS.",
+       "Plasma osmolality is guarded before ECF volume."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cell adaptation",
@@ -220,7 +596,39 @@
    "e": "Correct: D. Necrosis is pathologic, with loss of membrane integrity, leakage of contents, enzymatic digestion and inflammation in surrounding tissue.\nA: Metaplasia is a change in cell type. Right for: one adult cell type replaced by another, as in a smoker's airway.\nB: Atrophy is a reduction in cell size or number. Right for: a muscle shrinking after disuse.\nC: Apoptosis is controlled, with fragments devoured before leaking and no inflammation, as in the gut lining. Right for: programmed cell death without inflammation.\nE: Cardiac myocytes cannot regenerate and heal by scarring. Right for: labile tissue such as skin.\nRed herring: The gut comparison tempts apoptosis, and the fever tempts infection. Membrane rupture with inflammation is necrosis.\nTakeaway: Hypoxia is a cause of cell injury.",
    "l": [
     "W5 9.8"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Burst membranes, leaked contents and neutrophils mean necrosis.",
+      "Apoptosis is quiet, with no leakage and no inflammation."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Necrosis versus apoptosis",
+      "t": [
+       "|Necrosis|Apoptosis",
+       "|Always pathologic|Often physiologic",
+       "|Membrane bursts, contents leak|Controlled breakdown",
+       "|Inflammation around it|No inflammation"
+      ]
+     },
+     {
+      "h": "Cell adaptations",
+      "t": [
+       "|Adaptation|Change",
+       "|Hyperplasia|More cells",
+       "|Hypertrophy|Bigger cells",
+       "|Atrophy|Smaller or fewer cells",
+       "|Metaplasia|One cell type replaced by another"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Regeneration and repair",
@@ -237,7 +645,43 @@
    "l": [
     "W5 9.11",
     "W5 9.12"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Skin is labile, so it regenerates and restores normal tissue.",
+      "Cardiac myocytes are permanent, so the heart heals with a scar."
+     ]
+    },
+    "flow": {
+     "h": "Scar formation",
+     "s": [
+      "Angiogenesis",
+      "Granulation tissue :: new capillaries, fibroblasts, loose matrix",
+      "Remodelling :: stable fibrous scar"
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Cells and healing",
+      "t": [
+       "|Type|Examples|Heals by",
+       "|Labile|Skin, GI epithelium|Regeneration",
+       "|Stable|Cells resting in G0|Regeneration after injury",
+       "|Permanent|Cardiac myocytes, neurons, skeletal muscle|Scar"
+      ]
+     },
+     {
+      "h": "What slows repair",
+      "t": [
+       "Infection, diabetes, poor nutrition including vitamin C deficiency, steroids, pressure, poor blood supply, foreign bodies."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Referred pain",
@@ -254,7 +698,36 @@
    "l": [
     "W5 9.5",
     "W5 9.7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The brain is used to body wall signals at those spinal levels, so it misreads visceral pain as body wall pain.",
+      "Visceral pain is diffuse and achy."
+     ]
+    },
+    "flow": {
+     "h": "Referred pain",
+     "s": [
+      "Visceral afferent from the organ",
+      "Splanchnic nerve, sympathetic chain, spinal nerve",
+      "Dorsal horn at the same levels as body wall sensation",
+      "Brain reads it as body wall pain :: diffuse, achy"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Why appendicitis pain moves",
+      "t": [
+       "Early pain is visceral and referred to the umbilicus (T10). Once the parietal peritoneum is inflamed, somatic nerves localize it to the right lower quadrant."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Screening bias",
@@ -271,7 +744,29 @@
    "l": [
     "W5 6.4",
     "W5 8.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Finding cancer 3 years earlier with the same age at death is lead-time bias.",
+      "The second reviewer describes length bias."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Screening study biases",
+      "t": [
+       "|Bias|What happens",
+       "|Lead-time|Earlier detection adds survival time without delaying death",
+       "|Length|Screening catches slow-growing cases, so survival looks better",
+       "Disease-specific mortality is the outcome that shows real benefit."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Choosing Wisely",
@@ -288,7 +783,34 @@
    "l": [
     "W5 6.8",
     "W5 6.7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Unneeded tests lead to needless procedures and treatment that can harm her.",
+      "They also add cost to the health system."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Why overtesting harms",
+      "t": [
+       "Inappropriate testing leads to needless procedures and treatment that can harm patients.",
+       "It also adds cost to the health care system.",
+       "Appropriate use balances both overuse and underuse."
+      ]
+     },
+     {
+      "h": "Why patients push for more tests",
+      "t": [
+       "Beliefs that more is better, wellness trends, Dr. Google, and lack of testing knowledge."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Health equity",
@@ -305,7 +827,28 @@
    "l": [
     "W5 4.1",
     "W5 4.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Vertical equity justifies giving more support to those who face more barriers."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Equity",
+      "t": [
+       "|Term|Meaning",
+       "|Horizontal|Equal treatment of equals",
+       "|Vertical|Unequal treatment of those who are unequal in relevant ways",
+       "The poorest fifth of Canadians use cancer screening less."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Lab performance",
@@ -320,7 +863,28 @@
    "e": "Correct: C. Precision is how close data are to each other. Accuracy is how well data match the true value. Tight but biased results are precise and inaccurate.\nA: They do not match the true value, so they are not accurate. Right for: results spread around the true value.\nB: They are 20% off, so they are not accurate. Right for: tight results at the true value.\nD: They agree closely, so they are precise. Right for: scattered results away from the true value.\nRed herring: The supervisor's comment about agreement tempts calling them accurate.",
    "l": [
     "W5 7.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Results close together are precise. Being 20% off the true value means they are not accurate."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Accuracy and precision",
+      "t": [
+       "|Results|Description",
+       "|Close together, on target|Accurate and precise",
+       "|Close together, off target|Precise, not accurate",
+       "|Spread out, centred on target|Accurate, not precise"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "BP categories",
@@ -335,7 +899,28 @@
    "e": "Correct: A. Medium risk is 121-139/80-89. Her reading of 134/86 falls in that band.\nB: Low risk is 120/80. Right for: a BP of 120/80 or lower.\nC: The notes give risk bands, not age-specific normals. Right for: no case.\nD: High risk is 140 or more over 90. Right for: a BP of 140/90 or more.\nRed herring: Her father's stroke tempts the high-risk band.",
    "l": [
     "W5 2.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "134/86 falls in the medium-risk band of 121 to 139 over 80 to 89."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Blood pressure risk",
+      "t": [
+       "|Risk|BP",
+       "|Low|120/80",
+       "|Medium|121 to 139 / 80 to 89",
+       "|High|140/90 or more"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Smoking cessation",
@@ -350,7 +935,27 @@
    "e": "Correct: D. The sequence is ask, advise, assess readiness, assist with the quit attempt, then arrange follow-up. He is ready, so assist comes next.\nA: Arrange follow-up comes after assisting. Right for: the last step.\nB: Advise was already done. Right for: the second step.\nC: Ask was already done. Right for: the first step.\nRed herring: Follow-up sounds like the natural next step after a plan, which tempts C.",
    "l": [
     "W5 11.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "He has been asked, advised and is ready. Assisting with the quit attempt comes next."
+     ]
+    },
+    "flow": {
+     "h": "Five As for smoking",
+     "s": [
+      "Ask about tobacco use",
+      "Advise to quit",
+      "Assess readiness",
+      "Assist with the quit attempt",
+      "Arrange follow-up"
+     ]
+    },
+    "near": [
+     0
+    ]
+   }
   },
   {
    "c": "Mental disorder",
@@ -365,7 +970,35 @@
    "e": "Correct: A. An expectable or culturally approved response to a common stressor or loss is not a mental disorder. Her function is preserved.\nB: She has no excess worry. Right for: months of excess worry that harms function.\nC: Duration matters, but so does interference with function. Right for: no case.\nD: She keeps her function and interest, so criteria are not met. Right for: low mood with loss of interest and function for 2 weeks or more.\nRed herring: The 3-week duration tempts depression.",
    "l": [
     "W5 3.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "An expectable response to a common loss is not a mental disorder.",
+      "She is still working, sleeping, eating and enjoying her children."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "What counts as a mental disorder",
+      "t": [
+       "A syndrome of significant disturbance in thinking, emotion or behaviour from an underlying dysfunction.",
+       "Duration and interference with function are key.",
+       "An expectable or culturally approved response to a common loss is not a disorder."
+      ]
+     },
+     {
+      "h": "Usual duration for diagnosis",
+      "t": [
+       "Depression: about 2 weeks of excessive symptoms that impair function.",
+       "Anxiety: about 6 months."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Anxiety",
@@ -381,7 +1014,36 @@
    "l": [
     "W5 3.1",
     "W5 3.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A GAD7 of 13 is moderate anxiety, and further evaluation is recommended."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "GAD7 scoring",
+      "t": [
+       "|Score|Severity",
+       "|0 to 5|Minimal",
+       "|6 to 10|Mild",
+       "|11 to 15|Moderate, further evaluation recommended",
+       "|16 to 21|Severe"
+      ]
+     },
+     {
+      "h": "Usual duration for diagnosis",
+      "t": [
+       "Depression: about 2 weeks of excessive symptoms that impair function.",
+       "Anxiety: about 6 months."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Drug screening",
@@ -396,7 +1058,30 @@
    "e": "Correct: D. A DAST-10 of 3 to 5 is a moderate level of problems, managed with feedback and counselling.\nA: 6 to 8 is substantial, with intensive assessment and referral. Right for: a DAST-10 of 6 to 8.\nB: 0 means no problems, with encouragement and education. Right for: a DAST-10 of 0.\nC: 1 to 2 is a low level, with feedback and advice. Right for: a DAST-10 of 1 to 2.\nRed herring: His claim of only social use tempts a lower band.",
    "l": [
     "W5 3.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A DAST-10 of 4 is a moderate level of problems.",
+      "That calls for feedback and counselling."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "DAST-10 scoring",
+      "t": [
+       "|Score|Level|Response",
+       "|0|None|Encouragement and education",
+       "|1 to 2|Low|Feedback and advice",
+       "|3 to 5|Moderate|Feedback and counselling",
+       "|6 to 8|Substantial|Intensive assessment and referral"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Inflammation",
@@ -411,7 +1096,36 @@
    "e": "Correct: B. Regulation is when the reaction is controlled and terminated.\nA: Resolution is when damaged tissue is repaired. Right for: the repair step.\nC: Recruitment brings leukocytes from the circulation. Right for: white cells leaving the vessels.\nD: Removal is when leukocytes destroy the offending agent. Right for: white cells killing the bacteria.\nRed herring: Resolution sounds like an ending, which tempts B.",
    "l": [
     "W5 9.10"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Regulation is when the reaction is controlled and shut off.",
+      "Resolution is the repair that follows."
+     ]
+    },
+    "flow": {
+     "h": "The 5 Rs of inflammation",
+     "s": [
+      "Recognition :: offending agent detected",
+      "Recruitment :: leukocytes and proteins arrive",
+      "Removal :: agent destroyed",
+      "Regulation :: reaction controlled and stopped",
+      "Resolution :: tissue repaired"
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Signs of inflammation",
+      "t": [
+       "Rubor redness, calor heat, dolor pain, tumor swelling, and functio laesa loss of function."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Atherosclerosis",
@@ -427,7 +1141,25 @@
    "l": [
     "W5 9.8",
     "W5 9.14"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Monocytes enter the intima and turn into macrophages and foam cells."
+     ]
+    },
+    "flow": {
+     "h": "Atherosclerosis",
+     "s": [
+      "Endothelial dysfunction",
+      "Lipoproteins build up in the wall",
+      "Monocytes enter intima :: become macrophages and foam cells",
+      "Platelets adhere and release factors",
+      "Smooth muscle proliferates, matrix laid down",
+      "T cells recruited, lipid builds up"
+     ]
+    }
+   }
   },
   {
    "c": "Autonomic nervous system",
@@ -442,7 +1174,39 @@
    "e": "Correct: D. Abdominopelvic presynaptic fibres pass through the chain with no synapse, travel in splanchnic nerves (T5-L2/3) and synapse in a ganglion outside the chain.\nA: The DRG holds sensory cell bodies. Right for: sensory neuron cell bodies.\nB: Trunk fibres synapse in the chain at the same level, not abdominopelvic ones. Right for: sympathetic fibres to the body wall.\nC: Vagal fibres are parasympathetic. Right for: parasympathetic fibres to the gut.\nRed herring: The usual chain synapse tempts B.",
    "l": [
     "W5 9.7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Presynaptic fibres to abdominopelvic organs pass through the chain without synapsing.",
+      "They travel in splanchnic nerves and synapse in a ganglion outside the chain."
+     ]
+    },
+    "flow": {
+     "h": "Sympathetic path to abdominal organs",
+     "s": [
+      "Cell body in intermediolateral horn (T5 to L2/3)",
+      "White ramus into the chain",
+      "Pass through with no synapse",
+      "Splanchnic nerve",
+      "Synapse in a ganglion outside the chain",
+      "Short postsynaptic fibre to the organ"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Other sympathetic routes",
+      "t": [
+       "Body wall: synapse in the chain at the same level, out the grey ramus.",
+       "Thoracic organs: cardiopulmonary splanchnics from T1 to T4.",
+       "Parasympathetic fibres synapse in ganglia close to the target."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Lymphatics",
@@ -457,7 +1221,29 @@
    "e": "Correct: B. The right lymphatic duct drains the right upper quadrant: right head, neck, thorax and upper limb.\nA: The left subclavian vein receives the thoracic duct. Right for: where the thoracic duct drains.\nC: The thoracic duct drains three quarters of the body, including the legs and left side. Right for: swelling of both legs and the left side.\nD: The cisterna chyli drains the lower body. Right for: swelling of the legs.\nRed herring: The thoracic duct is the best-known vessel, which tempts B.",
    "l": [
     "W5 9.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Right head, neck, chest and arm drain to the right lymphatic duct.",
+      "The thoracic duct drains the rest, including both legs."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Lymphatic drainage",
+      "t": [
+       "|Duct|Drains|Empties into",
+       "|Right lymphatic duct|Right head, neck, thorax, upper limb|Right subclavian/internal jugular",
+       "|Thoracic duct|Everything else, about 3/4 of the body|Left subclavian/internal jugular",
+       "Blocked lymphatics cause edema in the region they drain."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Appraisal tools",
@@ -472,7 +1258,36 @@
    "e": "Correct: A. QUADAS-2 assesses previously published studies in systematic reviews across patient selection, index test, reference standard, and flow and timing.\nB: STARD is a 30-item reporting checklist for authors. Right for: writing up a diagnostic accuracy study.\nC: AGREE II appraises practice guidelines. Right for: rating a clinical guideline.\nD: PICO frames a clinical question. Right for: building a search question.\nRed herring: STARD is also about diagnostic accuracy, which tempts B.",
    "l": [
     "W5 7.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "QUADAS-2 rates published diagnostic accuracy studies in systematic reviews.",
+      "STARD is a reporting checklist for authors."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "QUADAS-2 domains",
+      "t": [
+       "Patient selection, index test, reference standard, and flow and timing.",
+       "Each is rated for risk of bias and applicability."
+      ]
+     },
+     {
+      "h": "Appraisal tools",
+      "t": [
+       "|Tool|Use",
+       "|STARD|Reporting checklist for diagnostic accuracy studies",
+       "|QUADAS-2|Rating quality of published diagnostic studies in reviews",
+       "|AGREE II|Rating clinical practice guidelines"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Stem cells",
@@ -487,7 +1302,34 @@
    "e": "Correct: A. Embryonic stem cells are totipotent and present in the inner cell mass of the blastocyst.\nB: Tissue stem cells only generate cells of their own tissue. Right for: adult skin stem cells.\nC: Labile cells divide continuously but are not totipotent. Right for: skin and gut lining cells.\nD: Permanent cells cannot divide. Right for: neurons and cardiac myocytes.\nRed herring: The skin comparison describes tissue stem cells.",
    "l": [
     "W5 9.8"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Inner cell mass cells are embryonic stem cells, which are totipotent."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Embryonic versus tissue stem cells",
+      "t": [
+       "|Embryonic|Tissue",
+       "|Totipotent, any cell type|Only that tissue's cells",
+       "|Inner cell mass of blastocyst|Mixed among differentiated cells",
+       "|Near limitless self-renewal|Limited"
+      ]
+     },
+     {
+      "h": "Asymmetric division",
+      "t": [
+       "One daughter cell differentiates. The other stays a stem cell and keeps self-renewing."
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {

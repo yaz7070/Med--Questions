@@ -17,7 +17,39 @@
    "l": [
     "W1 5.2",
     "W1 3.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The diagnostic pathway starts by asking if the patient is stable.",
+      "Victor collapsed with crushing chest pain and is pale, sweaty and barely talking, so airway, breathing, circulation and vitals come first.",
+      "The history can wait until he is stable."
+     ]
+    },
+    "flow": {
+     "h": "The diagnostic pathway",
+     "s": [
+      "Is the patient stable? :: ABCs and vitals",
+      "History :: ID, chief concern, HPI, PMHx, meds, allergies, FHx, SHx, review of systems",
+      "Physical exam :: focused or general",
+      "Investigations :: biochemistry, micro, hematology, pathology, imaging",
+      "Differential diagnosis :: VITAMIN C&D",
+      "Treatment, disposition and follow-up"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Unstable first",
+      "t": [
+       "The first question on the diagnostic pathway is whether the patient is stable.",
+       "His knee and loose stools can wait until airway, breathing and circulation are handled."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -33,7 +65,38 @@
    "e": "Correct: B. IADLs include cooking, cleaning, transportation, laundry and managing finances, which she has lost. ADLs are feeding, dressing, bathing and walking, which she still does.\nA: She still feeds, dresses, bathes and walks, so her ADLs are intact. Right for: a patient who cannot bathe or dress but manages her money.\nC: A normal cognitive screen does not mean normal function. Right for: no case.\nD: Deficits in ADLs point to home healthcare or a nursing facility. Her ADLs are intact. Right for: a patient who cannot bathe, dress or feed herself.\nE: She has lost cooking, laundry, finances and driving. Right for: a fully independent patient.\nRed herring: Her daughter's nursing home comment tempts C. Her intact ADLs argue against it.\nTakeaway: IADL support improves quality of life.",
    "l": [
     "W1 8.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Cooking, cleaning and laundry are IADLs, and she has lost them.",
+      "Feeding, dressing, bathing and walking are ADLs, and she still does them all.",
+      "A normal cognitive screen doesn't mean her function is normal."
+     ]
+    },
+    "near": [
+     0,
+     2
+    ],
+    "more": [
+     {
+      "h": "ADLs and IADLs in the course notes",
+      "t": [
+       "|Type|Examples|Loss suggests",
+       "|ADLs|Feeding, dressing, bathing, walking|Home care or a nursing facility",
+       "|IADLs|Cooking, cleaning, transport, laundry, money|Help to improve quality of life"
+      ]
+     },
+     {
+      "h": "ADLs and IADLs",
+      "t": [
+       "ADLs (DEATH): dressing, eating, ambulating, toileting, hygiene.",
+       "IADLs (SHAFT): shopping, housework, accounting, food preparation, telephone.",
+       "IADLs are usually lost first."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -49,7 +112,30 @@
    "e": "Correct: A. Step 2 is the therapeutic objective: curative, symptomatic or preventative. You agreed his objective is preventative.\nB: Step 1, defining the problem, was confirming hypertension. Right for: confirming the diagnosis.\nC: Step 3, treatment choice, comes next when you consider contraindications and interactions. Right for: picking a drug around his other conditions.\nD: Step 5 gives instructions and warnings after starting treatment. Right for: telling him how to take the drug.\nE: Step 6 continues, adjusts or stops treatment. Right for: the follow-up visit.\nRed herring: His question about which pill and his friend's advice tempt step 3. You have only agreed on the goal.\nTakeaway: WHO 6 steps: problem, objective, treatment choice, start, information, monitor.",
    "l": [
     "W1 9.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Agreeing that treatment aims to prevent complications sets the therapeutic objective.",
+      "That is step 2. Choosing the pill comes next, at step 3."
+     ]
+    },
+    "flow": {
+     "h": "WHO 6 steps of rational prescribing",
+     "s": [
+      "1. Patient's problem :: symptoms, diagnosis, patient factors",
+      "2. Therapeutic objective :: curative, symptomatic, preventative",
+      "3. Treatment choice :: contraindications, interactions, other drugs",
+      "4. Start treatment :: write the prescription",
+      "5. Give patient information :: instructions, warnings",
+      "6. Monitor treatment :: continue, adjust, stop"
+     ]
+    },
+    "near": [
+     2,
+     1
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -66,7 +152,38 @@
    "l": [
     "W1 13.2",
     "W1 10.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Rising tobacco, alcohol and high-fat diets, chronic disease overtaking infection and a life expectancy of about 60 fit degenerative and man-made diseases.",
+      "Heart disease being common isn't enough for the delayed degenerative stage."
+     ]
+    },
+    "near": [
+     1,
+     4
+    ],
+    "more": [
+     {
+      "h": "The epidemiological transition",
+      "t": [
+       "|Stage|Pattern|Life expectancy",
+       "|Pestilence and famine|Malnutrition and infection|35",
+       "|Receding pandemics|Infections fall, chronic disease appears|50",
+       "|Degenerative and man-made diseases|Chronic disease overtakes infection|60",
+       "|Delayed degenerative diseases|CVD and cancer lead, onset delayed|70+"
+      ]
+     },
+     {
+      "h": "Why not delayed degenerative",
+      "t": [
+       "In the delayed degenerative stage, heart disease and cancer lead, but better treatment delays death to older ages.",
+       "With life expectancy around 60 and little treatment available, this country is not there yet."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -83,7 +200,35 @@
    "l": [
     "W1 14.6",
     "W1 14.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Giving ventilators to those most likely to survive aims to save the most lives.",
+      "Maximizing good and minimizing harm is utilitarianism.",
+      "The third member's outside-the-box idea is pragmatism. The fourth member's comparison with past cases is casuistry."
+     ]
+    },
+    "near": [
+     1,
+     4
+    ],
+    "more": [
+     {
+      "h": "Ethical theories",
+      "t": [
+       "|Theory|Core idea",
+       "|Deontology|Duty and reason, never use people only as a means",
+       "|Utilitarianism|Maximize good, minimize bad",
+       "|Principlism|Autonomy, beneficence, non-maleficence, justice",
+       "|Casuistry|Reason from similar past cases",
+       "|Narrative ethics|Stories, identity and context",
+       "|Pragmatism|Look for a third option",
+       "|Virtue ethics|Character, balance between vices"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -100,7 +245,30 @@
    "l": [
     "W1 11.2",
     "W1 12.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Risk factors are things he does or traits he has: smoking, alcohol, diet and inactivity.",
+      "Risk conditions are chronic conditions that add risk: obesity, hypertension, pre-diabetes and high cholesterol."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "The chronic disease continuum",
+      "t": [
+       "|Term|Meaning|Examples",
+       "|Risk factor|Behaviour or trait that raises risk|Smoking, alcohol, diet, activity",
+       "|Risk condition|Chronic condition that adds risk|Obesity, hypertension, pre-diabetes",
+       "|Multimorbidity|2 or more chronic conditions together|No one condition leads",
+       "|Co-morbidity|One index disease takes priority|COPD flare first"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -115,7 +283,31 @@
    "e": "Correct: D. Primary prevention targets people with 1+ risk factors, managing risk factors to prevent development of disease.\nA: Tertiary prevention reduces complications of symptomatic or advanced disease. Right for: cardiac rehab after a heart attack.\nB: Primordial prevention prevents risk factors in the entire population. Right for: stopping high cholesterol from developing in the first place.\nC: Secondary prevention is early diagnosis and prompt treatment of limited disease. Right for: screening to find disease early.\nRed herring: Her friend's reasoning tempts B. High cholesterol is a risk, not the disease.",
    "l": [
     "W1 12.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She has a risk factor, high cholesterol, but no heart disease.",
+      "Treating risk factors to prevent a first heart attack is primary prevention.",
+      "Secondary prevention would mean she already had early disease."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Levels of prevention",
+      "t": [
+       "|Level|Who|Aim",
+       "|Primordial|Whole population|Prevent risk factors",
+       "|Primary|People with risk factors|Prevent disease",
+       "|Secondary|Limited disease|Early diagnosis and treatment",
+       "|Tertiary|Advanced disease|Reduce complications"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -130,7 +322,32 @@
    "e": "Correct: A. An excisional biopsy removes tissue for diagnosis and/or treatment.\nB: A needle core biopsy samples deeper lesions. Right for: a deep mass.\nC: A punch biopsy takes a shallow skin sample. Right for: sampling part of a skin rash or lesion.\nD: An incisional biopsy samples tissue for diagnosis only. Right for: taking part of a large lesion.\nRed herring: The skin location tempts C.",
    "l": [
     "W1 5.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Removing the whole lesion to diagnose and treat it at once is an excisional biopsy.",
+      "A punch biopsy takes a small shallow core of skin. It does not remove a 1 cm lesion whole."
+     ]
+    },
+    "near": [
+     2,
+     3
+    ],
+    "more": [
+     {
+      "h": "Five kinds of biopsy",
+      "t": [
+       "|Biopsy|Takes|Use",
+       "|Fine needle aspiration|Cells|Palpable or deep lesion",
+       "|Needle core|Tissue|Deeper lesions",
+       "|Punch|Skin tissue|Shallow sample",
+       "|Incisional|Tissue|Diagnosis",
+       "|Excisional|Tissue|Diagnosis and treatment"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -145,7 +362,30 @@
    "e": "Correct: A. Germ theory: identify the micro-organism, develop a laboratory diagnostic test, discover a chemotherapeutic agent.\nB: Galen set Hippocratic medicine within anatomy and physiology. Right for: Galen.\nC: Osler emphasized the doctor-patient relationship and bedside manner. Right for: Osler.\nD: Humoral theory is about blood, yellow bile, black bile and phlegm. Right for: Hippocratic medicine.\nRed herring: The historical setting tempts B.",
    "l": [
     "W1 15.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Identify the micro-organism, develop a lab test, then find a drug to treat it. That is germ theory.",
+      "Humoral theory blamed imbalance of four body fluids."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Figures in the history of medicine",
+      "t": [
+       "|Who|Known for",
+       "|Hippocrates|Rejected magical healing, doctor as diagnostician",
+       "|Galen|Set Hippocratic medicine in anatomy and physiology",
+       "|William Osler|Doctor-patient relationship, bedside manner",
+       "Humoral theory had four humours: blood, yellow bile, black bile and phlegm."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -160,7 +400,33 @@
    "e": "Correct: B. Cultural humility is recognizing that our own perspective is not the only and not necessarily the correct perspective.\nA: Cultural proficiency implements changes to services based on cultural needs. Right for: a clinic that redesigns services for cultural needs.\nC: Cultural blindness ignores differences. Right for: treating everyone the same.\nD: Cultural safety fosters a spiritually, socially and emotionally safe environment. Right for: care the patient feels safe in.\nRed herring: Her respectful tone tempts cultural safety.",
    "l": [
     "W1 16.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Saying your view of the illness is not the only or necessarily the correct one is cultural humility.",
+      "Cultural safety is about the environment feeling spiritually, socially and emotionally safe."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "The cultural competence continuum",
+      "t": [
+       "|Stage|What it looks like",
+       "|Destructiveness|Forced assimilation, rights for dominant groups only",
+       "|Incapacity|Racism, stereotypes, unfair hiring",
+       "|Blindness|Differences ignored, everyone treated the same",
+       "|Pre-competence|Cultural issues raised, needs assessed",
+       "|Competence|Differences recognized, diverse advice sought",
+       "|Proficiency|Services changed to meet cultural needs",
+       "Cultural humility means accepting that your own view is not the only or the correct one."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -176,7 +442,42 @@
    "e": "Correct: D. In myopathy, nerve conduction is often normal, but compound muscle amplitude is reduced. Generalized proximal weakness fits a muscle disorder.\nA: In neuropathy, nerve conduction is expected to be abnormal, especially in demyelinating diseases. His conduction is normal. Right for: slowed conduction.\nB: The amplitude and EMG are abnormal. Right for: no case.\nC: NMJ disorders affect the eyes and swallowing and are tested with repetitive nerve stimulation. Right for: ptosis and fatigable weakness.\nE: A spinal cord lesion gives UMN signs. His reflexes are normal. Right for: brisk reflexes and spasticity.\nRed herring: His brother's neuropathy tempts B. Normal conduction speed and normal sensation rule it out.\nTakeaway: Repetitive nerve stimulation tests the NMJ.",
    "l": [
     "W2 4.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Normal conduction speed with reduced muscle amplitude fits a myopathy.",
+      "His weakness is proximal, with no sensory loss or droopy eyelids, and his CK was mildly raised.",
+      "A demyelinating neuropathy would slow conduction and cause sensory symptoms like his brother's."
+     ]
+    },
+    "near": [
+     0,
+     2
+    ],
+    "more": [
+     {
+      "h": "Reading electrodiagnostic tests",
+      "t": [
+       "|Problem|Nerve conduction|Muscle amplitude",
+       "|Myopathy|Can be normal|Reduced",
+       "|Neuropathy|Abnormal, especially demyelination|Varies",
+       "Repetitive nerve stimulation tests the NMJ."
+      ]
+     },
+     {
+      "h": "Nerve, junction and muscle disorders",
+      "t": [
+       "|Condition|Site|Clue",
+       "|Myasthenia gravis|NMJ|Fatigable ptosis, diplopia, swallowing, decrement on repetitive stimulation",
+       "|Lambert-Eaton|NMJ|Autoimmune attack on V.G. Ca2+ channels",
+       "|Charcot Marie Tooth|Nerve|Connexin 32 mutation, abnormal nerve conduction",
+       "|Duchenne|Muscle|X-linked frameshift, genetic lethal",
+       "|Becker|Muscle|X-linked in-frame, not genetic lethal"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -193,7 +494,41 @@
    "l": [
     "W2 2.6",
     "W2 2.7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Isotonic saline has the same osmolarity as the ECF.",
+      "It adds ECF volume without changing osmolality, so no water shifts into or out of cells.",
+      "The classmate is wrong. Water moves into cells only if the ECF becomes hypotonic."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Darrow-Yannet patterns",
+      "t": [
+       "|Change|ECF volume|ICF volume|Osmolality",
+       "|Lose water more than salt|Down|Down|Up",
+       "|Gain plain water|Up|Up|Down",
+       "|Gain isotonic fluid|Up|Same|Same",
+       "|Lose isotonic fluid|Down|Same|Same",
+       "Changes always start in the ECF."
+      ],
+      "out": 1
+     },
+     {
+      "h": "Why isotonic fluid stays out of cells",
+      "t": [
+       "Isotonic fluid adds volume without changing osmolality.",
+       "With no osmotic pull, water doesn't move, so only the ECF expands."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -210,7 +545,43 @@
    "l": [
     "W2 10.5",
     "W1 10.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "PPV is true positives over all positives.",
+      "40 true positives plus 15 false positives is 55, and 40 / 55 is about 73%.",
+      "80% is the sensitivity and about 93% is the NPV."
+     ]
+    },
+    "flow": {
+     "h": "Reading a 2 by 2 table",
+     "s": [
+      "Down the columns :: sensitivity and specificity, fixed by the test",
+      "Across the rows :: PPV and NPV, change with prevalence",
+      "PPV :: true positives over all positives",
+      "NPV :: true negatives over all negatives"
+     ]
+    },
+    "near": [
+     1,
+     4
+    ],
+    "more": [
+     {
+      "h": "Working the 2 by 2 table",
+      "t": [
+       "|Rapid test|Strep|No strep",
+       "|Positive|40|15",
+       "|Negative|10|135",
+       "Sensitivity = 40 / 50 = 80%.",
+       "Specificity = 135 / 150 = 90%.",
+       "PPV = 40 / 55, about 73%.",
+       "NPV = 135 / 145, about 93%."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -227,7 +598,39 @@
    "l": [
     "W2 10.4",
     "W2 10.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "With only 30 patients, the first trial had low power.",
+      "It found no difference when a larger trial later showed a real one. That is a type II error.",
+      "Randomization and blinding guard against bias, not against being too small."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Power",
+      "t": [
+       "Power is the chance of finding a real difference when one exists. Power = 1 minus beta.",
+       "Small trials have low power, so they miss real effects. That is a type II error.",
+       "A type I error is the opposite: finding a difference that isn't real."
+      ]
+     },
+     {
+      "h": "Error and bias terms",
+      "t": [
+       "|Term|Meaning",
+       "|Confounder|Extra variable distorting the true link",
+       "|Lead time|Time screening moves diagnosis earlier",
+       "|Type I error|Finding a difference that isn't real",
+       "|Type II error|Missing a real difference"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -244,7 +647,49 @@
    "l": [
     "W2 5.9",
     "W2 7.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Short limbs with a large head and normal trunk, plus an FGFR3 gain of function mutation, fit achondroplasia.",
+      "FGFR3 over-inhibits cartilage growth, so endochondral ossification, which sets long bone length, is impaired.",
+      "The skull vault forms by intramembranous ossification, which is why her head is normal or large."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Two ways bone forms",
+      "t": [
+       "|Type|How|Where",
+       "|Intramembranous|No cartilage template|Skull, maxilla, mandible, clavicle, outer surface of long bones",
+       "|Endochondral|Replaces a cartilage template|Length of long bones, vertebrae, base of skull",
+       "In achondroplasia, FGFR3 gain of function over-inhibits cartilage growth, so long bones are short and the skull vault is spared."
+      ]
+     },
+     {
+      "h": "Connective tissue and bone disorders",
+      "t": [
+       "|Condition|Key features|Cause",
+       "|Ehlers-Danlos|Hypermobile joints, stretchy skin|Misaligned collagen fibrils, lysyl hydroxylase or procollagen peptidase defect",
+       "|Marfan|Cardiovascular and skeletal problems|Fibrillin 1 mutation, elastic fibers disorganized",
+       "|Osteogenesis imperfecta|Fractures, blue-grey sclerae, hearing loss, grey teeth|Autosomal dominant, type I collagen",
+       "|Achondroplasia|Short stature|Autosomal dominant FGFR3 gain of function",
+       "|Scleroderma|Hard, tight skin|Autoimmune, excess collagen"
+      ]
+     },
+     {
+      "h": "New dominant mutations",
+      "t": [
+       "Most children with achondroplasia have average-height parents. It usually comes from a new mutation.",
+       "Risk is higher with older fathers."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -260,7 +705,37 @@
    "e": "Correct: B. T2-weighted images use long TE and TR and show damaged or pathologic tissue and fluids best, as a bright signal.\nA: Radiographs cannot visualize the brain. Right for: no case.\nC: T1-weighted images use short TE and TR and give a mostly grey or black image. Right for: anatomy with dark fluid.\nD: Proton density images reveal dense tissue such as cartilage and tendon. Right for: imaging cartilage and tendon.\nE: Ultrasound is safe and cheap but not the choice for this brain lesion. Right for: no case.\nRed herring: The husband's wish for speed and the resident's anatomy argument distract. Fluid and damaged tissue show best on T2.\nTakeaway: MRI is contraindicated with pacemakers, cochlear implants and ferromagnetic implants.",
    "l": [
     "W2 9.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "T2-weighted MRI uses long TE and TR and shows fluid and damaged tissue as bright.",
+      "That suits a suspected lesion with swelling. She has no pacemaker or metal, so MRI is safe.",
+      "T1 shows fluid as dark and is best for fat."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "MRI weightings",
+      "t": [
+       "|Weighting|TE and TR|Best for",
+       "|T1|Both short|Fat, mostly grey and black image",
+       "|T2|Both long|Fluid and damaged tissue, bright",
+       "|Proton density|Short TE, long TR|Cartilage, tendon, joints"
+      ]
+     },
+     {
+      "h": "MRI facts",
+      "t": [
+       "Most expensive and slowest to produce an image.",
+       "Contraindicated with cardiac pacemakers, cochlear implants and ferromagnetic implants."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -276,7 +751,32 @@
    "l": [
     "W2 5.14",
     "W2 6.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "In the CNS, oligodendrocytes make myelin, and each one covers many axons.",
+      "Schwann cells myelinate in the PNS, one segment of one axon each."
+     ]
+    },
+    "near": [
+     1,
+     2
+    ],
+    "more": [
+     {
+      "h": "Myelin and support cells",
+      "t": [
+       "|Cell|Where|Job",
+       "|Schwann cell|PNS|Myelinates one segment of one axon",
+       "|Oligodendrocyte|CNS|Myelinates many axons",
+       "|Astrocyte|CNS|Scaffold, blood-brain barrier",
+       "|Microglia|CNS|Phagocytes",
+       "|Ependymal|Ventricles|Lining, moves CSF"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -292,7 +792,30 @@
    "l": [
     "W2 5.12",
     "W2 6.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Iris smooth muscle is multiunit. It needs nerve input to contract and has no gap junctions.",
+      "Visceral smooth muscle, as in the intestine, contracts on its own in waves through gap junctions."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Three muscle types",
+      "t": [
+       "|Type|Striated|Control|Nuclei",
+       "|Skeletal|Yes|Voluntary|Many, peripheral",
+       "|Cardiac|Yes|Involuntary|One, central",
+       "|Smooth|No|Involuntary|One, central",
+       "Visceral smooth muscle has gap junctions and spontaneous peristalsis. Multiunit needs nerve input, as in the iris."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -308,7 +831,42 @@
    "l": [
     "W2 4.8",
     "W2 5.13"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "In the sliding filament model, the I bands and H zones shorten and the sarcomere shortens.",
+      "The A band is the length of the thick filaments, so it stays the same."
+     ]
+    },
+    "flow": {
+     "h": "Excitation contraction coupling",
+     "s": [
+      "Muscle AP spreads down T-tubules",
+      "Voltage sensors change shape",
+      "SR lateral sac Ca2+ channels open :: blocked here",
+      "Ca2+ binds troponin",
+      "Tropomyosin rolls off myosin binding sites",
+      "Crossbridges form, filaments slide"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "The sarcomere",
+      "t": [
+       "|Part|What it is|In contraction",
+       "|Sarcomere|Z line to Z line|Shortens",
+       "|I band|Thin filaments only, split by the Z line|Shortens",
+       "|H zone|Thick filaments only, in the middle of the A band|Shortens",
+       "|A band|Full length of thick filaments|Stays the same",
+       "Filaments slide past each other. Neither thick nor thin filaments change length."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -323,7 +881,32 @@
    "e": "Correct: D. Paracrine signalling releases chemical messengers over relatively short distances.\nA: Synaptic signalling uses neurotransmitters from nerve cells. Right for: a neuron signalling across a synapse.\nB: Endocrine hormones travel in the bloodstream to target cells. Right for: a hormone acting at a distant organ.\nC: Autocrine signalling is a cell signalling to itself. Right for: a cell that responds to its own messenger.\nRed herring: The release of a chemical tempts B.",
    "l": [
     "W2 4.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A messenger that acts on nearby cells a short distance away is paracrine signalling.",
+      "Endocrine signals travel in the blood to distant targets."
+     ]
+    },
+    "near": [
+     2,
+     1
+    ],
+    "more": [
+     {
+      "h": "Types of cell signalling",
+      "t": [
+       "|Type|How it works",
+       "|Autocrine|A cell signals itself",
+       "|Paracrine|Messengers act over short distances",
+       "|Cell-cell contact|Mediators pass through gap junctions",
+       "|Synaptic|Neurons release neurotransmitters",
+       "|Endocrine|Hormones travel in the blood to distant targets"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -340,7 +923,42 @@
    "l": [
     "W3 1.4",
     "W3 9.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Ben was floppy and fed poorly as a baby, then ate constantly and gained weight, with small genitals and learning problems. That is Prader-Willi.",
+      "Prader-Willi comes from a paternal 15q11-q13 deletion.",
+      "The same region gives Angelman, like Clara, when the deletion is maternal. Genomic imprinting explains the difference."
+     ]
+    },
+    "near": [
+     0,
+     2
+    ],
+    "more": [
+     {
+      "h": "Prader-Willi versus Angelman",
+      "t": [
+       "|Syndrome|Features|Cause",
+       "|Prader-Willi|Hypotonia, hypogonadism, low intellect, obesity|Paternal 15q11-q13 deletion, or two maternal copies",
+       "|Angelman|Small head, seizures, happy demeanor, stiff gait with arms up, no speech|Maternal 15q11-q13 deletion, or two paternal copies",
+       "Genomic imprinting means a gene's expression depends on which parent it came from. Methylation maintains it."
+      ]
+     },
+     {
+      "h": "Genetics terms",
+      "t": [
+       "|Term|Meaning",
+       "|Allelic heterogeneity|Different variants in one gene",
+       "|Locus heterogeneity|Different genes, same phenotype",
+       "|Penetrance|Share of carriers who show the trait",
+       "|Anticipation|Worse or earlier each generation",
+       "|Pleiotropy|One gene, effects in many organs"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -357,7 +975,41 @@
    "l": [
     "W3 5.4",
     "W3 8.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Short stature, a webbed neck, puffy hands at birth, past coarctation and no periods or breasts fit Turner syndrome.",
+      "Intelligence is normal, often with trouble in visual-spatial tasks like maps and geometry.",
+      "The karyotype is 45,X."
+     ]
+    },
+    "near": [
+     4,
+     3
+    ],
+    "more": [
+     {
+      "h": "Chromosome disorders",
+      "t": [
+       "|Syndrome|Karyotype|Clues",
+       "|Turner|45,X|Short, amenorrhea, webbed neck, coarctation, normal intelligence",
+       "|Klinefelter|47,XXY|Tall, small testes, gynecomastia, infertility",
+       "|Patau|Trisomy 13|Midline defects, cleft palate, polydactyly",
+       "|Edward|Trisomy 18|Overlapping fingers, rocker bottom feet, heart defects",
+       "|DiGeorge|22q11.2 deletion|Cleft palate, heart defect, low calcium, immunodeficiency"
+      ]
+     },
+     {
+      "h": "Turner versus Noonan",
+      "t": [
+       "Noonan also causes short stature, a webbed neck and heart problems.",
+       "It affects both sexes and the karyotype is normal."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -374,7 +1026,38 @@
    "l": [
     "W3 6.1.1",
     "W3 6.7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Looking for a toy she saw hidden shows object permanence.",
+      "Object permanence is reached in Piaget's sensorimotor stage, birth to 2 years."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Piaget's stages",
+      "t": [
+       "|Age|Stage|Key gain",
+       "|0 to 2|Sensorimotor|Object permanence",
+       "|2 to 7|Preoperational|Symbolic play and language, egocentrism fades",
+       "|7 to 11|Concrete operational|Conservation, reversibility, sequences",
+       "|12 and up|Formal operational|Abstract and logical reasoning",
+       "Preschool thinking is semi-logical, which leads to ideas like a parents' divorce being the child's fault."
+      ]
+     },
+     {
+      "h": "Stranger anxiety",
+      "t": [
+       "Wariness of less familiar people starts around 6 to 9 months and is a normal sign of attachment."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -391,7 +1074,39 @@
    "l": [
     "W3 12.3",
     "W3 11.1.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "All breastfed infants need vitamin D 400 IU a day. Her mother's own vitamin D doesn't cover Noor.",
+      "Noor was born at 34 weeks weighing 2.1 kg, so she also needs iron."
+     ]
+    },
+    "near": [
+     1,
+     4
+    ],
+    "more": [
+     {
+      "h": "Supplements for breastfed infants",
+      "t": [
+       "- Vitamin D 400 IU a day for every breastfed infant.",
+       "- Iron for high-risk infants, such as birth weight under 3 kg or birth before 37 weeks.",
+       "- Iron-rich solids start at about 6 months, not 2."
+      ]
+     },
+     {
+      "h": "Who needs extra iron",
+      "t": [
+       "- Birth weight under 3 kg.",
+       "- Born before 37 weeks.",
+       "- Prenatal alcohol exposure.",
+       "- Maternal diabetes.",
+       "- Mother with iron deficiency."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -408,7 +1123,41 @@
    "l": [
     "W3 1.2",
     "W3 9.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Two children with the same new dominant variant that isn't in either parent's blood point to gonadal mosaicism.",
+      "The mutation is only in one parent's egg or sperm line, so the parent is unaffected.",
+      "Recurrence risk is about 1%, not zero."
+     ]
+    },
+    "near": [
+     1,
+     0
+    ],
+    "more": [
+     {
+      "h": "Mosaicism",
+      "t": [
+       "|Type|Where the mutation is|Effect",
+       "|Gonadal|Only in the egg or sperm line|Parent looks unaffected, about 1% recurrence",
+       "|Somatic|Only in some body tissues|Milder dominant disease"
+      ]
+     },
+     {
+      "h": "Genetics terms",
+      "t": [
+       "|Term|Meaning",
+       "|Allelic heterogeneity|Different variants in one gene",
+       "|Locus heterogeneity|Different genes, same phenotype",
+       "|Penetrance|Share of carriers who show the trait",
+       "|Anticipation|Worse or earlier each generation",
+       "|Pleiotropy|One gene, effects in many organs"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -425,7 +1174,30 @@
    "l": [
     "W3 13.2",
     "W3 12.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A starchy diet of rice and cassava gives calories but little protein.",
+      "Low protein intake lowers plasma albumin, causing swelling, irritability and thin, light hair. That is kwashiorkor.",
+      "His urine has no protein, so the kidneys aren't the cause. His thin sister fits marasmus."
+     ]
+    },
+    "near": [
+     0,
+     4
+    ],
+    "more": [
+     {
+      "h": "Marasmus or kwashiorkor",
+      "t": [
+       "|Condition|Cause|Look",
+       "|Marasmus|Too few calories|Skin and bones",
+       "|Kwashiorkor|Too little protein|Swelling from low plasma protein"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -440,7 +1212,30 @@
    "e": "Correct: A. Soy formula is used for vegetarians, lactase deficiency and galactosemia.\nB: Hydrolyzed whey lowers osmolality and improves gastric emptying. Right for: a baby with reflux or slow emptying.\nC: Standard formula contains lactose. Right for: a healthy baby who is not breastfed.\nD: Protein hydrolysate is for babies who cannot digest or are allergic to intact protein. Right for: cow's milk protein allergy.\nRed herring: Allergy formulas tempt C.",
    "l": [
     "W3 11.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Galactosemia means he can't handle the galactose in breast milk or standard formula.",
+      "Soy formula is used for galactosemia, lactase deficiency and vegetarians."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Special formulas",
+      "t": [
+       "|Formula|For",
+       "|Hydrolyzed whey|Lower osmolality, faster stomach emptying",
+       "|Soy|Vegetarians, lactase deficiency, galactosemia",
+       "|Lactose free|Lactose intolerance",
+       "|Protein hydrolysate|Allergy to intact protein, fat malabsorption"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -455,7 +1250,30 @@
    "e": "Correct: B. The RDA equals the EAR plus 2 SD and meets the needs of 97.5% of the population.\nA: The UL is the highest intake unlikely to pose risk. Right for: the upper safe limit.\nC: The EAR meets the needs of 50% of the population. Right for: the intake that covers half the population.\nD: The AI is used when an RDA cannot be calculated. Right for: a nutrient without enough data for an RDA.\nRed herring: The student's guess tempts B.",
    "l": [
     "W3 11.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The intake that meets the needs of 97.5% of people is the RDA, which equals the EAR plus 2 SD.",
+      "The EAR meets only 50%."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Dietary reference intakes",
+      "t": [
+       "|Value|Meaning",
+       "|EAR|Meets the needs of 50% of people",
+       "|RDA|EAR plus 2 SD, meets 97.5%",
+       "|AI|Used when an RDA can't be set",
+       "|UL|Highest daily intake unlikely to harm almost anyone"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -470,7 +1288,29 @@
    "e": "Correct: D. Folic acid 0.8-1 mg/day begins 3 months before pregnancy and continues through the first trimester.\nA: It starts before pregnancy, at 0.8-1 mg. Right for: no case.\nB: The notes give 0.8-1 mg/day. Right for: no case in the notes.\nC: It starts 3 months before pregnancy, not in the second trimester. Right for: no case.\nRed herring: Starting at a positive test is a common mistake.",
    "l": [
     "W3 2.7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Folic acid 0.8 to 1 mg a day starts 3 months before pregnancy and continues through the first trimester.",
+      "Neural tube closure happens very early, often before a pregnancy is known."
+     ]
+    },
+    "near": [
+     1,
+     0
+    ],
+    "more": [
+     {
+      "h": "Preconception counselling",
+      "t": [
+       "- Folic acid 0.8 to 1 mg daily from 3 months before pregnancy through the first trimester.",
+       "- Avoid smoking, alcohol, drugs, saunas and heat stress.",
+       "- Review personal and family history, and refer for genetic conditions."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -485,7 +1325,31 @@
    "e": "Correct: B. Average weights are 10 kg at 1 year, 20 kg at 5 years and 30 kg at 10 years.\nA: 10 kg is the expected weight at 1 year. Right for: a 1-year-old.\nC: 40 kg is not an expected weight at 5 years. Right for: no case.\nD: 30 kg is the expected weight at 10 years. Right for: a 10-year-old.\nRed herring: The cousin comparison tempts calling him underweight.",
    "l": [
     "W3 6.1.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Average weight is about 10 kg at 1 year, 20 kg at 5 years and 30 kg at 10 years.",
+      "At 20 kg he is right on average."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Normal infant growth",
+      "t": [
+       "|Age|Expect",
+       "|Days 1 to 3|Lose 5 to 10%",
+       "|Days 10 to 14|Back to birth weight",
+       "|4 to 5 months|Double birth weight",
+       "|1 year|Triple birth weight, about 10 kg",
+       "|5 years|About 20 kg"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -502,7 +1366,40 @@
    "l": [
     "W4 11.1",
     "W4 11.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A bat in the room of an unvaccinated sleeper is a high-risk exposure, even with no visible bite.",
+      "Rabies PEP for an unvaccinated person is IG as soon as possible plus a 4-dose vaccine series.",
+      "Two boosters are only for people vaccinated before."
+     ]
+    },
+    "near": [
+     0,
+     3
+    ],
+    "more": [
+     {
+      "h": "Post-exposure prophylaxis",
+      "t": [
+       "|Disease|Immunoglobulin|Vaccine",
+       "|Measles|Within 4 to 6 days: immunocompromised, pregnant, infants under 6 months|Within 72 hours: immunocompetent, over 6 months",
+       "|Varicella|Within 96 hours: immunocompromised, pregnant, newborns of non-immune mothers|Within 3 to 5 days: immunocompetent, over 1 year",
+       "|Hepatitis A|Within 2 weeks: immunocompromised, under 6 months, chronic liver disease or over 40|Within 2 weeks: immunocompetent, 6 months to 40 years",
+       "|Rabies|As soon as possible if unvaccinated with a high-risk exposure|As soon as possible: 4 doses, 5 if immunosuppressed, 2 boosters if vaccinated before"
+      ]
+     },
+     {
+      "h": "Bats and rabies",
+      "t": [
+       "Bat bites can be tiny and go unnoticed. Waking with a bat in the room counts as an exposure.",
+       "Anyone else asleep in that room, like his wife, needs the same assessment."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -518,7 +1415,39 @@
    "e": "Correct: B. For hepatitis A PEP, immune globulin within 2 weeks is for the immunocompromised, infants under 6 months, people with chronic liver disease or over 40 years. Linda has chronic liver disease and is over 40.\nA: Hepatitis A PEP is IG or vaccine, not antivirals. Right for: no case.\nC: PEP is given within 2 weeks. Right for: no case.\nD: The window is 2 weeks, so it is still open. Right for: an exposure more than 2 weeks ago.\nE: Vaccine within 2 weeks is for immunocompetent people aged 6 months to 40 years, like her daughter. Right for: her daughter.\nRed herring: Her friend's advice tempts vaccine only. Her liver disease and age call for IG.\nTakeaway: PEP is given after a high-risk event but before onset of disease.",
    "l": [
     "W4 11.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Hepatitis A IG within 2 weeks is for immunocompromised people, infants under 6 months, and people with chronic liver disease or over 40.",
+      "Linda has chronic liver disease and is 45, and she is on day 8, inside the window."
+     ]
+    },
+    "near": [
+     4,
+     3
+    ],
+    "more": [
+     {
+      "h": "Post-exposure prophylaxis",
+      "t": [
+       "|Disease|Immunoglobulin|Vaccine",
+       "|Measles|Within 4 to 6 days: immunocompromised, pregnant, infants under 6 months|Within 72 hours: immunocompetent, over 6 months",
+       "|Varicella|Within 96 hours: immunocompromised, pregnant, newborns of non-immune mothers|Within 3 to 5 days: immunocompetent, over 1 year",
+       "|Hepatitis A|Within 2 weeks: immunocompromised, under 6 months, chronic liver disease or over 40|Within 2 weeks: immunocompetent, 6 months to 40 years",
+       "|Rabies|As soon as possible if unvaccinated with a high-risk exposure|As soon as possible: 4 doses, 5 if immunosuppressed, 2 boosters if vaccinated before"
+      ]
+     },
+     {
+      "h": "Hepatitis A PEP by person",
+      "t": [
+       "- Linda, 45 with liver disease: IG within 2 weeks.",
+       "- Her husband, 47 and healthy: over 40, so he is in the IG group too.",
+       "- Her daughter, 16 and healthy: vaccine within 2 weeks."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -535,7 +1464,45 @@
    "l": [
     "W2 7.1",
     "W3 1.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Both boys have an X-linked dystrophin muscle disease.",
+      "Jake's frameshift fits Duchenne, with earlier onset and a faster course. Ryan's in-frame mutation fits the milder Becker."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Duchenne versus Becker",
+      "t": [
+       "|Type|Mutation|Course",
+       "|Duchenne|X-linked frameshift|Genetic lethal",
+       "|Becker|X-linked in-frame|Not genetic lethal"
+      ]
+     },
+     {
+      "h": "X-linked clues",
+      "t": [
+       "- Males are affected almost only.",
+       "- Carrier females pass it to sons.",
+       "- No male-to-male transmission.",
+       "- Carrier females can be mildly affected from skewed X inactivation."
+      ]
+     },
+     {
+      "h": "Clues in the boys",
+      "t": [
+       "Jake uses his hands to climb up his legs to stand. That is the Gowers sign of proximal weakness.",
+       "Duchenne usually starts by age 5. Becker starts later and is milder."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -551,7 +1518,39 @@
    "e": "Correct: D. Latency means an exposure at one point in the life course has an effect on health years to decades later, despite intervening experiences.\nA: Pathways are a sequence where one stage sets up later exposures, which is Lee. Right for: Lee.\nB: Selective optimization is about rescaling goals in aging. Right for: an older adult adjusting goals.\nC: Accumulation is multiple exposures that combine, which is Tom. Right for: Tom.\nE: Reactive ethnicity is about discrimination and heritage culture. Right for: holding to heritage after discrimination.\nRed herring: The colleague's view tempts B. Rosa had one early exposure with a late effect.\nTakeaway: ACEs have effects across the lifespan.",
    "l": [
     "W4 7.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Rosa's infant stress showed up as heart disease decades later, despite a stable home and healthy adult life.",
+      "An early exposure acting years later despite what came in between is latency.",
+      "Tom shows accumulation and Lee shows pathways."
+     ]
+    },
+    "near": [
+     2,
+     0
+    ],
+    "more": [
+     {
+      "h": "Life course models",
+      "t": [
+       "|Model|Meaning",
+       "|Latency|One exposure affects health years later, despite what happens in between",
+       "|Accumulation|Many exposures add up to larger effects",
+       "|Pathways|One stage raises the odds of exposures later, a chain of adversity"
+      ]
+     },
+     {
+      "h": "Childhood experiences and health",
+      "t": [
+       "Toxic stress changes brain development.",
+       "It can lead to negative coping skills.",
+       "Adverse childhood experiences affect health across the whole lifespan."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -568,7 +1567,53 @@
    "l": [
     "W4 3.1",
     "W4 4.7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The developmental approach starts by explaining confidentiality and interviewing the youth without the parent.",
+      "Jordan's dropping grades, time alone, new older friends and a sister with an eating disorder all need open questions in private."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "The developmental approach with teens",
+      "t": [
+       "- Explain confidentiality and their capacity to make treatment decisions.",
+       "- Interview without parents, and encourage working with parents when it is safe.",
+       "- Ask open-ended questions and avoid jargon.",
+       "- Check what the youth understands about their health.",
+       "- Keep self-image, adherence and the move to adult care in mind."
+      ]
+     },
+     {
+      "h": "HEADSS interview",
+      "t": [
+       "|Letter|Domain",
+       "|H|Home and environment",
+       "|E|Education and employment",
+       "|A|Activities",
+       "|D|Drugs",
+       "|S|Sexuality",
+       "|S|Suicide and depression"
+      ]
+     },
+     {
+      "h": "Adolescent mental health risk factors",
+      "t": [
+       "- Heritability.",
+       "- Early attachment patterns.",
+       "- Looking different in physical or pubertal development.",
+       "- Substance use, screened with CAGE or CRAFFT.",
+       "- Self-harm and suicidality.",
+       "- Trauma and adverse childhood experiences."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -585,7 +1630,36 @@
    "l": [
     "W4 5.1",
     "W4 5.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Stomach aches only on school mornings, fine on weekends, in a shy child who clings to her mother, fit school avoidance with separation anxiety.",
+      "She has no red flags, so the plan is return to school with anxiety support, coaching and attention to what rewards staying home.",
+      "A note to stay home would reward the avoidance."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "School avoidance",
+      "t": [
+       "Affects about 5% of children, often with a shy temperament or separation anxiety.",
+       "Consider past trauma or bullying, and assess for a learning or language disorder.",
+       "Manage with a return to school, anxiety management, coaching and support, and removing what rewards staying home."
+      ]
+     },
+     {
+      "h": "Red flags in abdominal pain",
+      "t": [
+       "Weight loss, vomiting, blood in the stool, fever or night waking from pain would point to a physical cause and call for work-up."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -600,7 +1674,38 @@
    "e": "Correct: D. Conjugate vaccines include Haemophilus influenzae type B (Hib), pneumococcal, MCV-4 and meningococcal C.\nA: IPV is an inactivated whole cell viral vaccine. Right for: inactivated polio.\nB: Live attenuated vaccines contain weakened organisms. Right for: MMR or varicella.\nC: Tetanus toxoid is an inactivated bacterial toxin. Right for: tetanus or diphtheria toxoid.\nRed herring: The student's link between strong response and live vaccines tempts B.",
    "l": [
     "W4 11.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Linking a polysaccharide to a carrier protein makes a conjugate vaccine.",
+      "Hib, pneumococcal, MCV-4 and meningococcal C are conjugate vaccines. None of them is live."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Vaccine types",
+      "t": [
+       "|Type|Examples|Key point",
+       "|Live attenuated|Measles, varicella, rotavirus, yellow fever, BCG, oral polio, oral typhoid|Strong, lasting response, but can cause vaccine-strain disease",
+       "|Inactivated whole cell|IPV, hepatitis A, pertussis, cholera|Can't cause disease, weaker, needs a primary series",
+       "|Toxoid|Tetanus, diphtheria|Mostly antibody response",
+       "|Subunit, polysaccharide, conjugate|Hepatitis B, HPV, Shingrix, Hib, pneumococcal, MCV-4, meningococcal C|Antibody wanes, boosters needed"
+      ]
+     },
+     {
+      "h": "Why conjugate vaccines work in infants",
+      "t": [
+       "Polysaccharide alone gives a weak response in children under 2.",
+       "Linking it to a protein brings in helper T cells, so infants make lasting antibody and memory."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -615,7 +1720,29 @@
    "e": "Correct: C. Opsonization means antibodies bind the surface antigen of the pathogen to facilitate phagocytosis.\nA: Antigen presentation is done by MHC on cells, not antibodies. Right for: a dendritic cell showing peptide to a T cell.\nB: Neutralization blocks the biological activity of the antigen. Right for: antibodies blocking a toxin.\nD: Complement activation is a separate function. Right for: antibody triggering the complement cascade.\nRed herring: The student's neutralizing idea tempts B.",
    "l": [
     "W4 11.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Antibodies coating a bacterium so macrophages grab it through Fc receptors is opsonization.",
+      "Neutralization blocks an antigen's activity without needing a phagocyte."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "What antibodies do",
+      "t": [
+       "- Neutralize: bind the antigen's surface and block its activity.",
+       "- Opsonize: coat the pathogen so phagocytes eat it.",
+       "- Help recognition: bind immune cells with Fc receptors, as in antibody-dependent cell cytotoxicity.",
+       "- Activate complement: drives phagocytosis and draws in other immune cells."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -630,7 +1757,33 @@
    "e": "Correct: C. Under 6 years, aggression is to get something. Over 6 years, aggression is to retaliate.\nA: Retaliation is the over 6 pattern. Right for: no case.\nB: Aggression to get something is the under 6 pattern. Right for: no case, this is her 4-year-old.\nD: The notes give normal patterns by age. Right for: no case.\nRed herring: The younger sibling's behaviour tempts B.",
    "l": [
     "W4 7.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Under 6, children hit to get something. Over 6, aggression is to retaliate.",
+      "So both of her children fit the norm for their age."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Aggression by age",
+      "t": [
+       "|Age|Behaviour",
+       "|3 months|Recognizes anger in faces",
+       "|6 months|Shows anger",
+       "|8 to 12 months|Bites in excitement",
+       "|12 to 18 months|50% of peer exchanges confrontational",
+       "|2.5 years|20% confrontational",
+       "|Under 6|Aggression to get something",
+       "|Over 6|Aggression to retaliate"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -645,7 +1798,50 @@
    "e": "Correct: D. Innate immunity acts immediately or within hours, recognizes PAMPs through pattern recognition receptors such as Toll-like receptors, and starts non-specific inflammation.\nA: Passive immunity is transfer of immunoglobulins. Right for: a newborn with maternal antibodies.\nB: BCRs are adaptive antigen-specific receptors. Right for: a B cell response days later.\nC: TCRs are antigen-specific receptors of adaptive immunity, which develops over time. Right for: a T cell response days later.\nRed herring: The student's T-cell idea tempts B.",
    "l": [
     "W4 11.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Acting within hours and recognizing bacterial lipids through Toll-like receptors is innate immunity.",
+      "Toll-like receptors are pattern recognition receptors that detect PAMPs.",
+      "T-cell and B-cell receptors belong to adaptive immunity, which takes longer."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Innate versus adaptive immunity",
+      "t": [
+       "|Feature|Innate|Adaptive",
+       "|Onset|Immediately or within hours|Develops over time",
+       "|Targets|General signs of infection or injury|Very specific antigens",
+       "|Receptors|PRRs: Toll-like, C-type lectin, NOD-like, RIG-I|T-cell and B-cell receptors",
+       "|Phagocytosis|Through PRRs|Through Fc receptors on antibody-coated targets",
+       "|Killing|NK cells|CD8 T cells"
+      ]
+     },
+     {
+      "h": "PAMPs and DAMPs",
+      "t": [
+       "PAMPs are microbe parts, such as viral or bacterial DNA or RNA, lipids and carbohydrates.",
+       "DAMPs are danger signals from damaged cells, or cell parts in the wrong place.",
+       "Both start non-specific inflammation."
+      ]
+     },
+     {
+      "h": "Inflammation",
+      "t": [
+       "Signs are swelling, redness, heat, pain and loss of function. Systemic inflammation is sepsis.",
+       "|Phase|What happens",
+       "|Acute|Tissue repair, healing, clearing local pathogens",
+       "|Resolution|Cytokines shift, M1 to M2 macrophages",
+       "|Chronic|Remodelling and loss of function over time"
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {

@@ -20,7 +20,46 @@
    "a": 1,
    "e": "Correct: B. The first step is to determine how pervasive the behavoiur is (ie is it only happening at school or elsewhere as well)\nA: Waiting delays help, and the first step is to see if the behaviour happens elsewhere. Right for: no case.\nC: You cannot call it typical until you know how pervasive it is. Right for: a behaviour seen only briefly in one setting that fits her age.\nD: A full assessment may come later, after you learn whether the behaviour shows in other settings. Right for: a pervasive problem in several settings.\nE: The teacher's view matters, but first you need the picture at home and in the community. Right for: a later step to gather school information.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The concern so far comes only from school.",
+      "The first step is to ask how she behaves at home and in the community, since ADHD needs symptoms in two or more settings.",
+      "A full developmental assessment comes after you know how widespread the behaviour is."
+     ]
+    },
+    "near": [
+     3,
+     0
+    ],
+    "more": [
+     {
+      "h": "ADHD criteria",
+      "t": [
+       "- A: 6 or more inattentive and/or 6 or more hyperactive-impulsive symptoms for at least 6 months, beyond what fits the child's age.",
+       "- B: several symptoms before age 12.",
+       "- C: several symptoms in two or more settings, such as home, school and with relatives.",
+       "- D: clear harm to social, school or work function.",
+       "- E: not better explained by another mental disorder, such as a mood or anxiety disorder."
+      ]
+     },
+     {
+      "h": "Factors in school readiness",
+      "t": [
+       "|Area|What it means",
+       "|Physical|Hearing, vision, chronic conditions",
+       "|Attitude|Knows school matters, can delay gratification a little",
+       "|Attention|Sits and attends, knows when to interrupt, listens",
+       "|Emotional|Tolerates separation, accepts correction, makes friends",
+       "|Cognitive|Earlier milestones reached",
+       "|Cultural|Family values school, home and school agree",
+       "|Academic|Rhyming, fine motor skill, number concepts",
+       "A child who isn't ready may do well with smaller groups, help with specific deficits, delayed entry or special programming."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Puberty",
@@ -35,7 +74,30 @@
    "a": 0,
    "e": "Correct: A. The peak of growth velocity is in the later stages of puberty on boys\nB: He is at the 50th percentile and early in puberty, so nothing predicts short final height. Right for: a boy below his genetic target line.\nC: Growth speeds up in puberty, then stops. Right for: no case.\nD: Boys peak late in puberty, not 6 months into it. Right for: a girl early in puberty.\nE: His growth is normal, so no GH testing is needed. Right for: a child falling off his growth curve.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Boys start their growth spurt at 12.5 years and peak at 14, in the later stages of puberty.",
+      "Marco is early in puberty and on the 50th percentile, so his spurt is still ahead."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Puberty by sex",
+      "t": [
+       "|Feature|Females|Males",
+       "|Growth spurt starts|10.5 years|12.5 years",
+       "|Peak height velocity|12 years|14 years",
+       "|First sign|Breasts at 8 to 13|Testicular enlargement at 9 to 14",
+       "|Body change|More fat, wider hips|Less fat, more muscle, wider shoulders"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Adolescent development",
@@ -50,7 +112,36 @@
    "a": 3,
    "e": "Correct: D. Finding an identity within a peer group is an important part of adolescent development and often takes precedence over the opinion of adults.\nA: Future careers are not front of mind for a young adolescent. Right for: no case.\nB: Adults' reassurance carries less weight than peers at this age. Right for: a younger child.\nC: Family height matters less to him than fitting in. Right for: no case.\nE: Peers often outweigh parents in adolescence. Right for: a younger child.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Fitting in with a peer group is central to identity in adolescence.",
+      "Peers often matter more to teens than what adults tell them."
+     ]
+    },
+    "near": [
+     4,
+     1
+    ],
+    "more": [
+     {
+      "h": "Adolescent social development",
+      "t": [
+       "Adolescence runs from puberty to a restructured identity, about 11 to 22 years.",
+       "Peer relationships move from close same-sex friends, to a strong peer group, to individual meaningful friendships.",
+       "Identity formation covers sexuality, gender identity, gender expression and attraction."
+      ]
+     },
+     {
+      "h": "The adolescent brain",
+      "t": [
+       "The prefrontal cortex, which runs executive function, matures later than the limbic regions.",
+       "That fits stronger reward seeking and weaker emotion regulation in teens."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Cognitive development",
@@ -65,7 +156,45 @@
    "a": 3,
    "e": "Correct: D. Mathew's expected cognitive development at age 4 years does not include an accurate understanding of time.\nA: Nothing points to an unstimulating home. Right for: no case.\nB: Not grasping time is normal at 4, not a readiness delay. Right for: no case.\nC: Asking about school reflects his understanding of time, not attention seeking. Right for: no case.\nE: Nothing points to insecure attachment. Right for: a child with anxious behaviour on separation.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "At 4, a child does not yet have an accurate sense of time.",
+      "Asking each day if it's a school day fits his cognitive stage, not a readiness or attachment problem."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Piaget's stages",
+      "t": [
+       "|Age|Stage|Key gain",
+       "|0 to 2|Sensorimotor|Object permanence",
+       "|2 to 7|Preoperational|Symbolic play and language, egocentrism fades",
+       "|7 to 11|Concrete operational|Conservation, reversibility, sequences",
+       "|12 and up|Formal operational|Abstract and logical reasoning",
+       "Preschool thinking is semi-logical, which leads to ideas like a parents' divorce being the child's fault."
+      ]
+     },
+     {
+      "h": "Factors in school readiness",
+      "t": [
+       "|Area|What it means",
+       "|Physical|Hearing, vision, chronic conditions",
+       "|Attitude|Knows school matters, can delay gratification a little",
+       "|Attention|Sits and attends, knows when to interrupt, listens",
+       "|Emotional|Tolerates separation, accepts correction, makes friends",
+       "|Cognitive|Earlier milestones reached",
+       "|Cultural|Family values school, home and school agree",
+       "|Academic|Rhyming, fine motor skill, number concepts",
+       "A child who isn't ready may do well with smaller groups, help with specific deficits, delayed entry or special programming."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Upstream approach",
@@ -80,7 +209,32 @@
    "a": 3,
    "e": "Correct: D. Upstream implies potential causal and preventive factors related to the social and community environment.\nA: Medication use is an individual, downstream question. Right for: a downstream history.\nB: A pedigree gathers family history, not social conditions. Right for: genetic risk.\nC: An illness timeline looks at the current problem. Right for: a history of presenting illness.\nE: Past lifestyle is individual history. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Upstream thinking looks at the social and community setting that shapes health.",
+      "Asking about home, neighbourhood and transport gets at those causes. The other questions are about the individual's illness."
+     ]
+    },
+    "more": [
+     {
+      "h": "Upstream, midstream and downstream",
+      "t": [
+       "|Level|Aim|Scale",
+       "|Upstream|Reform structures that share out wealth, power and opportunity|National policy, changes the causes of the causes",
+       "|Midstream|Cut exposure to hazards or promote healthy behaviour|Regional or local, changes the causes",
+       "|Downstream|Fair access to health and social services|Individuals and families, changes the effects"
+      ]
+     },
+     {
+      "h": "Social determinants of health",
+      "t": [
+       "Income and social status, work conditions, education and literacy, childhood experiences, physical environments, social supports and coping, healthy behaviours, access to services, biology and genes, gender, culture, and race and racism."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Developmental conditions",
@@ -95,7 +249,42 @@
    "a": 1,
    "e": "Correct: B. Participation in day to day activities is the main goal rather than a specific treatment or achievement of \"normality\"\nA: The goal is participation, not normality. Right for: no case.\nC: Surgery timing is not the main goal. Right for: no case.\nD: Delaying school is not a goal. Right for: no case.\nE: Segregated schooling is not the goal. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The main goal is helping the child take part in everyday, age-appropriate activities.",
+      "Reaching a typical developmental path or normality is not the target."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Developmental surveillance",
+      "t": [
+       "- Surveillance: Rourke Baby Record.",
+       "- Screening: Nipissing or LookSee, where one no is a positive screen, and ASQ.",
+       "Early intervention aims to improve the developmental path, prevent secondary problems and help the child take part."
+      ]
+     },
+     {
+      "h": "Factors in school readiness",
+      "t": [
+       "|Area|What it means",
+       "|Physical|Hearing, vision, chronic conditions",
+       "|Attitude|Knows school matters, can delay gratification a little",
+       "|Attention|Sits and attends, knows when to interrupt, listens",
+       "|Emotional|Tolerates separation, accepts correction, makes friends",
+       "|Cognitive|Earlier milestones reached",
+       "|Cultural|Family values school, home and school agree",
+       "|Academic|Rhyming, fine motor skill, number concepts",
+       "A child who isn't ready may do well with smaller groups, help with specific deficits, delayed entry or special programming."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "ADHD",
@@ -110,7 +299,31 @@
    "a": 3,
    "e": "Correct: D. The behavior is significantly interfering with activities that are typical for age (ie she is no longer able to attend gymnastics)\nA: Fidgeting in one class is common and mild. Right for: no case.\nB: Interrupting is common at 8. Right for: no case.\nC: Limited patience for shopping is common at 8. Right for: no case.\nE: Struggling at a long ceremony is common at 8. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "ADHD needs clear harm to social, school or other function.",
+      "Being asked to leave gymnastics shows her behaviour is blocking an activity that is normal for her age.",
+      "Fidgeting, interrupting or a short attention span for shopping can be typical at 8."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "ADHD criteria",
+      "t": [
+       "- A: 6 or more inattentive and/or 6 or more hyperactive-impulsive symptoms for at least 6 months, beyond what fits the child's age.",
+       "- B: several symptoms before age 12.",
+       "- C: several symptoms in two or more settings, such as home, school and with relatives.",
+       "- D: clear harm to social, school or work function.",
+       "- E: not better explained by another mental disorder, such as a mood or anxiety disorder."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Immunization",
@@ -125,7 +338,35 @@
    "a": 2,
    "e": "Correct: C. The near-elimination of invasive Haemophilus influenzae type b (Hib) infections in developed countries is primarily due to the introduction of routine Hib vaccination programs.\nA: Hygiene did not cause the drop. Right for: no case.\nB: Better diagnosis would find more cases, not fewer. Right for: no case.\nD: Nutrition did not cause the drop. Right for: no case.\nE: The reason is known: vaccination. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Routine Hib vaccination nearly wiped out invasive Hib disease in children in developed countries.",
+      "Hib vaccine is a conjugate vaccine."
+     ]
+    },
+    "more": [
+     {
+      "h": "Vaccine types",
+      "t": [
+       "|Type|Examples|Key point",
+       "|Live attenuated|Measles, varicella, rotavirus, yellow fever, BCG, oral polio, oral typhoid|Strong, lasting response, but can cause vaccine-strain disease",
+       "|Inactivated whole cell|IPV, hepatitis A, pertussis, cholera|Can't cause disease, weaker, needs a primary series",
+       "|Toxoid|Tetanus, diphtheria|Mostly antibody response",
+       "|Subunit, polysaccharide, conjugate|Hepatitis B, HPV, Shingrix, Hib, pneumococcal, MCV-4, meningococcal C|Antibody wanes, boosters needed"
+      ]
+     },
+     {
+      "h": "Why conjugate vaccines work in infants",
+      "t": [
+       "Polysaccharide alone gives a weak response in children under 2.",
+       "Linking it to a protein brings in helper T cells, so infants make lasting antibody and memory."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Vaccine types",
@@ -140,7 +381,37 @@
    "a": 2,
    "e": "Correct: C. Measles vaccine is live attenuated. Live vaccines give an immune response similar to natural infection but may cause vaccine-strain disease, so they are avoided in immunocompromised patients (Nicole's Notes, Vaccine Types). Hib, polysaccharide pneumococcal, hepatitis A and hepatitis B vaccines are not live.\nA: Hib is a conjugate vaccine and not live. Right for: a non-live vaccine safe in immunocompromise.\nB: Polysaccharide pneumococcal vaccine is not live. Right for: a non-live vaccine.\nD: Hepatitis B is a subunit vaccine. Right for: a non-live vaccine.\nE: Hepatitis A is inactivated. Right for: a non-live vaccine.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Measles vaccine is live attenuated, so it can cause vaccine-strain disease in immunocompromised people.",
+      "Hib, polysaccharide pneumococcal, hepatitis A and hepatitis B vaccines are not live."
+     ]
+    },
+    "more": [
+     {
+      "h": "Vaccine types",
+      "t": [
+       "|Type|Examples|Key point",
+       "|Live attenuated|Measles, varicella, rotavirus, yellow fever, BCG, oral polio, oral typhoid|Strong, lasting response, but can cause vaccine-strain disease",
+       "|Inactivated whole cell|IPV, hepatitis A, pertussis, cholera|Can't cause disease, weaker, needs a primary series",
+       "|Toxoid|Tetanus, diphtheria|Mostly antibody response",
+       "|Subunit, polysaccharide, conjugate|Hepatitis B, HPV, Shingrix, Hib, pneumococcal, MCV-4, meningococcal C|Antibody wanes, boosters needed"
+      ]
+     },
+     {
+      "h": "Who can't get live vaccines",
+      "t": [
+       "- Immunocompromised people.",
+       "- Pregnant women.",
+       "- Neonates.",
+       "Live vaccines are also unstable and need careful storage and handling.",
+       "Healthy children can shed vaccine virus in stool for up to 1 month."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Milestones",
@@ -171,7 +442,42 @@
    "a": 4,
    "e": "Correct: E. E is correct: Routine screening for substance use is a key part of adolescent care and is included in the HEADSSS assessment.\nA: Adolescents should be seen alone for part of the visit. Right for: no case.\nB: Asking about self-harm does not raise risk. Right for: no case.\nC: These should be asked respectfully as part of the history. Right for: no case.\nD: Body image should be screened routinely. Right for: no case.\nA is incorrect: Confidentiality is crucial; adolescents should be interviewed alone for part of the visit to encourage honest disclosure.\nB is incorrect: Asking about self-harm and suicidal ideation is essential and does not increase risk—it allows for early intervention.\nC is incorrect: Sexual orientation and gender identity should be explored respectfully as part of a comprehensive psychosocial history.\nD is incorrect: Body image concerns are common and should be screened for routinely, not just when an eating disorder is suspected.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Screening for substance use is part of every adolescent visit, under Drugs in HEADSS.",
+      "Teens should be seen alone for part of the visit, and self-harm, sexuality and identity are asked about routinely."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "HEADSS interview",
+      "t": [
+       "|Letter|Domain",
+       "|H|Home and environment",
+       "|E|Education and employment",
+       "|A|Activities",
+       "|D|Drugs",
+       "|S|Sexuality",
+       "|S|Suicide and depression"
+      ]
+     },
+     {
+      "h": "The developmental approach with teens",
+      "t": [
+       "- Explain confidentiality and their capacity to make treatment decisions.",
+       "- Interview without parents, and encourage working with parents when it is safe.",
+       "- Ask open-ended questions and avoid jargon.",
+       "- Check what the youth understands about their health.",
+       "- Keep self-image, adherence and the move to adult care in mind."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Social determinants",
@@ -185,7 +491,26 @@
    "a": 3,
    "e": "Correct: D. The scenario illustrates how assumptions based on limited social information (e.g., location, transportation method) can lead to bias. While Social Determinants of Health (SDH) are important in understanding health disparities, they do not guarantee outcomes and should not be used to stereotype individuals.\nA: Where someone lives does not predict their own outcome. Right for: no case.\nB: Taking the bus was his choice, not a sign of poverty. Right for: no case.\nC: Social determinants explain group patterns, not one person's behaviour. Right for: no case.\nThe correct approach is to recognize the influence of SDH while also remaining open-minded and reflective about personal biases.\nOptions A, B, and C reflect common misconceptions or misuses of SDH in clinical reasoning.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Where he lives and how he travels don't tell you his income or his health.",
+      "Social determinants explain patterns across groups. They don't predict what one patient will do, so check your assumptions."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Social determinants of health",
+      "t": [
+       "Income and social status, work conditions, education and literacy, childhood experiences, physical environments, social supports and coping, healthy behaviours, access to services, biology and genes, gender, culture, and race and racism."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Childhood behaviours",
@@ -199,7 +524,41 @@
    "a": 1,
    "e": "Correct: B. Temper tantrums are common behaviors especially between ages 18 months-3 years. It is typically brief (< 5 minutes) and it improves with age. It can occasionally associate with breath-holding spells\nA: His milestones are normal, and tantrums alone do not suggest autism. Right for: a toddler with poor eye contact and no words.\nC: ODD is not diagnosed in a 2-year-old with normal tantrums. Right for: an older child with persistent defiance.\nD: Breath-holding can occur in tantrums, and the episodes are brief and triggered. Right for: episodes with loss of consciousness and jerking.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Brief outbursts under 5 minutes at age 2, ending on their own, are normal toddler tantrums.",
+      "They are part of asserting independence and improve with age."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Temper tantrums",
+      "t": [
+       "Most common at 18 to 36 months, as children assert independence and test limits.",
+       "They are brief, under 5 minutes, improve with age and may include breath-holding.",
+       "Manage with careful evaluation and parent behaviour strategies.",
+       "Consider sensory problems, communication disorders, seizures, abuse or neglect, family violence, unrealistic expectations, neurological conditions and emerging mental health disorders."
+      ]
+     },
+     {
+      "h": "Common childhood behaviours",
+      "t": [
+       "|Behaviour|Who|Management",
+       "|Colic|5 to 20% of young infants|Look for causes of discomfort, reassure, give parents respite",
+       "|Night waking|25% of children|Sleep hygiene, limits, no bottle after 12 months",
+       "|Headbanging|Under 2 years|Time-in, redirection, distraction",
+       "|Infant masturbation|Most children|Evaluation, caregiver education, time-in, redirection",
+       "|Tantrums|18 to 36 months|Parent behaviour strategies",
+       "|School avoidance|5% of children|Return to school, manage anxiety, address what rewards staying home"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "ADHD",
@@ -213,7 +572,30 @@
    "a": 1,
    "e": "Correct: B. DSM-5 (Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition) requires ≥6 months of symptoms. The duration requirement helps differentiate: Temporary stressors, Situational issues, and true chronic neurodevelopmental disorder\nA: 2 months is too short. Right for: no case.\nC: Symptoms must appear in two or more settings. Right for: no case.\nD: Input is needed from more than one source. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "ADHD symptoms must last at least 6 months, with some before age 12.",
+      "Two months is too short to tell ADHD apart from a passing stressor."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "ADHD criteria",
+      "t": [
+       "- A: 6 or more inattentive and/or 6 or more hyperactive-impulsive symptoms for at least 6 months, beyond what fits the child's age.",
+       "- B: several symptoms before age 12.",
+       "- C: several symptoms in two or more settings, such as home, school and with relatives.",
+       "- D: clear harm to social, school or work function.",
+       "- E: not better explained by another mental disorder, such as a mood or anxiety disorder."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "ADHD",
@@ -227,7 +609,27 @@
    "a": 1,
    "e": "Correct: B. Diagnosis is based on: Clinical interview, Parent + teacher input with symptoms occurring in multiple settings. No single test confirms ADHD—this is a clinical diagnosis.\nA: No imaging confirms ADHD. Right for: a child with focal neurological signs.\nC: No blood test confirms ADHD. Right for: no case.\nD: No genetic test confirms ADHD. Right for: a child with dysmorphic features or a known syndrome.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "ADHD is a clinical diagnosis from interviews with the child and parents and reports from other settings, like school.",
+      "No scan, blood test or gene test confirms it."
+     ]
+    },
+    "more": [
+     {
+      "h": "How ADHD is diagnosed",
+      "t": [
+       "It is a clinical diagnosis. No single test confirms it.",
+       "- A thorough history with a parent interview and a child interview.",
+       "- Information from more than one setting, such as the teacher.",
+       "- Rating scales such as SNAP-IV.",
+       "- Psychological tests where needed."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Autism screening",
@@ -241,7 +643,31 @@
    "a": 1,
    "e": "Correct: B. M-CHAT is a Level II autism-specific screening tool for toddlers. Used at 18–24 months. Helps identify children needing further assessment\nA: SNAP-IV rates ADHD symptoms. Right for: a school-age child with suspected ADHD.\nC: PHQ-9 screens for depression. Right for: an adult or teen with low mood.\nD: MMSE screens cognition in adults. Right for: an older adult with memory loss.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "M-CHAT screens toddlers for autism at 18 to 24 months.",
+      "Poor eye contact, no response to his name and using a parent's hand to communicate are early autism signs."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Which screening tool",
+      "t": [
+       "|Tool|Screens for|Who",
+       "|M-CHAT|Autism|Toddlers, 18 to 24 months",
+       "|SNAP-IV|ADHD symptoms|School-age children",
+       "|PHQ-9|Depression|Teens and adults",
+       "|MMSE|Cognitive impairment|Adults",
+       "|Rourke Baby Record|Growth, milestones, shots, advice|Well baby visits"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Herd immunity",
@@ -255,7 +681,39 @@
    "a": 1,
    "e": "Correct: B. Herd immunity occurs when enough of the population is immune, reducing spread. Protects vulnerable populations (e.g., infants, immunocompromised).\nA: Passive immunity comes from given antibodies. Right for: an infant with maternal antibodies or a patient given immunoglobulin.\nC: Genetic resistance is not how this child is protected. Right for: no case.\nD: Cross-immunity comes from a related pathogen. Right for: immunity to one virus that protects against a related one.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "When enough people are immune, measles can't find enough susceptible hosts to spread.",
+      "That herd immunity protects the child who wasn't immunized."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Herd immunity",
+      "t": [
+       "Herd immunity is a population's immunity to a specific disease.",
+       "It depends on the share of people who are immune and the chance a susceptible person meets an infected one.",
+       "The share needed depends on how easily the germ spreads.",
+       "Diseases with a high R0, like measles, need higher coverage.",
+       "It protects people who can't be immunized, such as young infants and immunocompromised people."
+      ]
+     },
+     {
+      "h": "Active versus passive immunity",
+      "t": [
+       "|Type|Source|Example",
+       "|Active|The body makes its own antibody after meeting an antigen|Vaccines",
+       "|Passive|Ready-made immunoglobulin from a person or animal|IG, antibody across the placenta",
+       "Immunologic memory gives a fast, strong response on a later exposure."
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {}

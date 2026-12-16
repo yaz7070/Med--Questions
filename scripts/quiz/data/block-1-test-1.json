@@ -16,7 +16,43 @@
    "e": "Correct: D. Fatigue and malaise are symptoms not specific to one body system. This is an undifferentiated presentation.\nA: The Pap test question is preventative care, but it is not her main concern. Right for: a well patient who comes only for screening.\nB: Multisystem means several symptoms across systems, like fever and cough. She has one vague symptom. Right for: a patient with active symptoms in several systems.\nC: A single typical presentation is specific to one system, like abdominal pain or knee swelling. Right for: a patient with one system-specific symptom.\nE: Her ABCs and vitals are stable. Right for: a patient with failing airway, breathing or circulation.\nRed herring: Her sister's thyroid disease tempts a system-specific label, and the Pap test tempts E. Her main concern is fatigue without a body system.\nTakeaway: The five presentation types: undifferentiated, single typical, multisystem, life threatening, preventative care.",
    "l": [
     "W1 3.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Fatigue and malaise are not tied to one body system, so this is an undifferentiated presentation.",
+      "Her Pap test question is a separate preventive item, not the main concern."
+     ]
+    },
+    "flow": {
+     "h": "The diagnostic pathway",
+     "s": [
+      "Is the patient stable? :: ABCs and vitals",
+      "History :: ID, chief concern, HPI, PMHx, meds, allergies, FHx, SHx, review of systems",
+      "Physical exam :: focused or general",
+      "Investigations :: biochemistry, micro, hematology, pathology, imaging",
+      "Differential diagnosis :: VITAMIN C&D",
+      "Treatment, disposition and follow-up"
+     ]
+    },
+    "near": [
+     1,
+     0
+    ],
+    "more": [
+     {
+      "h": "Five types of clinical presentation",
+      "t": [
+       "|Type|What it looks like|Example",
+       "|Undifferentiated|Not specific to one system|Fatigue, malaise",
+       "|Single typical|Specific to one system|Abdominal pain, knee swelling",
+       "|Multiple problems or multisystem|Symptoms across systems|Fever with cough",
+       "|Life threatening|ABCs at risk|Low oxygen, low blood pressure",
+       "|Preventative care or health promotion|Screening|Pap test, fecal blood test, lipids"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -32,7 +68,43 @@
    "e": "Correct: A. Exploring disease and illness experiences covers the history, exam and investigations plus FIFE: feelings, ideas, function and expectations. Your questions are FIFE.\nB: Finding common ground covers agreeing on problems, goals, roles and mutual decisions. That comes after FIFE. Right for: agreeing on a shared plan.\nC: Prevention and health promotion is a separate component. Right for: offering screening or risk reduction.\nD: Understanding the whole person looks at proximal and distal contexts. Right for: exploring his work, family and culture.\nE: The relationship builds over time and is not the focus of these questions. Right for: trust and continuity built across visits.\nRed herring: His friend's knee replacement and his wish for a shot tempt finding common ground. You are still eliciting his experience.\nTakeaway: FIFE: feelings, ideas, function, expectations.",
    "l": [
     "W1 5.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Asking about his ideas, feelings, function and expectations is FIFE.",
+      "FIFE, with the history, exam and tests, makes up exploring disease and illness.",
+      "Finding common ground comes next, when you agree on the problem, goals and roles."
+     ]
+    },
+    "near": [
+     1,
+     3
+    ],
+    "more": [
+     {
+      "h": "Patient centered clinical method",
+      "t": [
+       "- 1. Exploring both disease and illness experiences, including FIFE",
+       "- 2. Understanding the whole person, both modifiable and non-modifiable contexts",
+       "- 3. Finding common ground on problems, goals, roles and decisions",
+       "- 4. Incorporating prevention and health promotion",
+       "- 5. Enhancing the patient-physician relationship",
+       "- 6. Being realistic"
+      ]
+     },
+     {
+      "h": "FIFE questions",
+      "t": [
+       "|Part|Question",
+       "|Feelings|How does this make you feel?",
+       "|Ideas|What do you think is wrong?",
+       "|Function|How is this affecting your daily life?",
+       "|Expectations|What do you hope to get from the visit?"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -49,7 +121,36 @@
    "l": [
     "W1 6.3",
     "W1 6.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Warm, swollen, tender small joints on both hands, with over an hour of morning stiffness, raised inflammation markers and weight loss, point to an autoimmune cause.",
+      "Overuse or wear and tear would not cause symmetric warm swelling with raised markers."
+     ]
+    },
+    "near": [
+     1,
+     4
+    ],
+    "more": [
+     {
+      "h": "VITAMIN C&D",
+      "t": [
+       "|Letter|Category",
+       "|V|Vascular",
+       "|I|Infection or inflammation",
+       "|T|Traumatic or toxic",
+       "|A|Autoimmune, acquired or allergic",
+       "|M|Metabolic or mental health",
+       "|I|Iatrogenic",
+       "|N|Neoplastic",
+       "|C|Congenital",
+       "|D|Degenerative"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -66,7 +167,32 @@
    "l": [
     "W1 7.3",
     "W1 7.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Order only tests that will change management, and talk with the patient about whether they are needed.",
+      "Don't order tests for practice or because a preceptor usually likes them.",
+      "His sprain has no bone tenderness and he can bear weight, so no test will change his care."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Choosing Wisely, for learners",
+      "t": [
+       "- Consider the least invasive test first.",
+       "- Only order tests that will change management.",
+       "- Discuss with patients whether tests are needed.",
+       "- Ask if you think a test was ordered unnecessarily.",
+       "- Don't order tests just for the learning experience.",
+       "- Don't order tests in anticipation of preceptor preference."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -81,7 +207,44 @@
    "e": "Correct: C. Perpetuating factors maintain the problem once it has become established. His fear of movement and inactivity keep the pain going.\nA: The precipitating factor was the specific trigger: lifting the heavy box. Right for: the box lift.\nB: A predisposing factor puts him at risk, like his family history. Right for: his family history.\nD: Protective factors are strengths, like his church friends and insight. Right for: his church friends.\nRed herring: His father's back pain and the box lift are real factors but fall in other Ps.\nTakeaway: Predisposing, precipitating, perpetuating, protective.",
    "l": [
     "W1 8.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Perpetuating factors keep a problem going once it is established.",
+      "His fear of movement and time on the couch keep the pain going. The lift that started it was the precipitating factor."
+     ]
+    },
+    "near": [
+     0,
+     1
+    ],
+    "more": [
+     {
+      "h": "The 4 Ps",
+      "t": [
+       "|Factor|Meaning|In Jordan",
+       "|Predisposing|Puts him at risk|Mother's depression, grandfather's alcohol use",
+       "|Precipitating|Triggered the onset|The October breakup",
+       "|Perpetuating|Keeps it going|Evenings alone",
+       "|Protective|Lessens it|Weekly call from his friend, his job"
+      ]
+     },
+     {
+      "h": "His protective factors",
+      "t": [
+       "His church friends, good insight and wish to return to work are protective factors to build on."
+      ]
+     },
+     {
+      "h": "Helping fear of movement",
+      "t": [
+       "Fear of movement keeps low back pain going. Graded activity and a return-to-work plan target it."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -98,7 +261,46 @@
    "l": [
     "W1 12.3",
     "W1 11.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The salt campaign shifts the whole city's blood pressure down a little.",
+      "Each person gains little, but the many people at mild risk add up to large benefit. That is the prevention paradox."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Two approaches to prevention",
+      "t": [
+       "|Approach|Asks about|Strategy",
+       "|Clinical, individual|Causes of cases|High-risk strategy: find and treat high-risk people",
+       "|Public health, population|Causes of incidence|Population strategy: shift the whole risk distribution down",
+       "Prevention paradox: what brings large benefits to the community offers little to each person."
+      ]
+     },
+     {
+      "h": "Why most events come from moderate risk",
+      "t": [
+       "People at mildly raised risk far outnumber those at high risk.",
+       "So most heart attacks happen in that large middle group, which a high-risk clinic never reaches."
+      ]
+     },
+     {
+      "h": "Levels of prevention",
+      "t": [
+       "|Level|Who|Aim",
+       "|Primordial|Whole population|Prevent risk factors",
+       "|Primary|People with risk factors|Prevent disease",
+       "|Secondary|Limited disease|Early diagnosis and treatment",
+       "|Tertiary|Advanced disease|Reduce complications"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -114,7 +316,33 @@
    "l": [
     "W1 14.1",
     "W1 14.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Her values are conflicting and need sorting out, and the physician helps her do that without pushing his own.",
+      "That is the interpretive model, with the physician as counselor.",
+      "In the deliberative model, the physician would argue for the values he thinks best."
+     ]
+    },
+    "near": [
+     1,
+     2
+    ],
+    "more": [
+     {
+      "h": "Four physician-patient models",
+      "t": [
+       "|Model|Patient values|Physician's role",
+       "|Informative|Defined, fixed and known|Technical expert who gives facts",
+       "|Interpretive|Unclear and conflicting|Counselor who helps sort them out",
+       "|Deliberative|Open to change through moral discussion|Friend or teacher who argues for the best values",
+       "|Paternalistic|Objective and shared|Guardian who decides on the patient's behalf",
+       "In the first three, the physician carries out the option the patient chooses."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -129,7 +357,33 @@
    "e": "Correct: A. Casuistry is bottom-up reasoning that infers from similar past cases.\nB: Deontology is based on pure reason and duty. Right for: following a duty or rule.\nC: Principlism applies autonomy, beneficence, non-maleficence and justice. Right for: weighing the four principles.\nD: Utilitarianism maximizes utility and minimizes bad. Right for: choosing the greatest good for the most people.\nRed herring: The single mention of autonomy tempts B.",
    "l": [
     "W1 14.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Reasoning from similar past cases, bottom up, is casuistry.",
+      "Mentioning autonomy once doesn't make it principlism, which applies four principles from the top down."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Ethical theories",
+      "t": [
+       "|Theory|Core idea",
+       "|Deontology|Duty and reason, never use people only as a means",
+       "|Utilitarianism|Maximize good, minimize bad",
+       "|Principlism|Autonomy, beneficence, non-maleficence, justice",
+       "|Casuistry|Reason from similar past cases",
+       "|Narrative ethics|Stories, identity and context",
+       "|Pragmatism|Look for a third option",
+       "|Virtue ethics|Character, balance between vices"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -144,7 +398,34 @@
    "e": "Correct: D. Cultural blindness ignores differences, treats everyone the same, and only meets the needs of dominant groups.\nA: Pre-competence exposes cultural issues and assesses needs. Right for: a hospital starting to study its cultural gaps.\nB: Destructiveness involves forced assimilation and subjugation. Right for: policies that force assimilation.\nC: Cultural incapacity involves racism, stereotypes and unfair hiring. Right for: stereotyping and biased hiring.\nRed herring: The staff's fairness claim makes it sound neutral, which tempts D or C.",
    "l": [
     "W1 16.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Ignoring differences and treating everyone the same, so only the dominant group's needs are met, is cultural blindness.",
+      "Calling it fair doesn't change that it leaves other groups' needs unmet."
+     ]
+    },
+    "near": [
+     2,
+     0
+    ],
+    "more": [
+     {
+      "h": "The cultural competence continuum",
+      "t": [
+       "|Stage|What it looks like",
+       "|Destructiveness|Forced assimilation, rights for dominant groups only",
+       "|Incapacity|Racism, stereotypes, unfair hiring",
+       "|Blindness|Differences ignored, everyone treated the same",
+       "|Pre-competence|Cultural issues raised, needs assessed",
+       "|Competence|Differences recognized, diverse advice sought",
+       "|Proficiency|Services changed to meet cultural needs",
+       "Cultural humility means accepting that your own view is not the only or the correct one."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 1",
@@ -159,7 +440,28 @@
    "e": "Correct: D. Refugees and migrants have a lower risk for all forms of cancer except cervical cancer.\nA: Lung cancer risk is lower than in the host population. Right for: no case.\nB: Colorectal cancer risk is lower than in the host population. Right for: no case.\nC: Breast cancer risk is lower than in the host population. Right for: no case.\nRed herring: The staff member's point is partly right, which tempts dropping cancer screening entirely.\nTakeaway: Refugees and migrants have more diabetes than the host population.",
    "l": [
     "W1 16.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "WHO notes refugees and migrants have a lower risk of all cancers except cervical cancer.",
+      "So cervical screening needs particular attention."
+     ]
+    },
+    "more": [
+     {
+      "h": "WHO: health of refugees and migrants",
+      "t": [
+       "- Usually healthy in general on arrival.",
+       "- Face access barriers such as legal status, language and discrimination.",
+       "- Lower risk of all cancers except cervical cancer.",
+       "- More diabetes than the host population.",
+       "- PTSD seems more common than in the host population.",
+       "- Labour migrants are the largest group and have more work injuries."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -176,7 +478,63 @@
    "l": [
     "W2 4.6",
     "W2 4.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Weakness in the hips and thighs that improves briefly with exercise, plus dry mouth and low reflexes, fits Lambert-Eaton.",
+      "Autoantibodies block voltage-gated Ca2+ channels at the nerve ending, so less Ca2+ enters and less ACh is released.",
+      "She has no ptosis or double vision, and the weakness started before the statin."
+     ]
+    },
+    "flow": {
+     "h": "Neuromuscular junction",
+     "s": [
+      "AP reaches axon terminal",
+      "V.G. Ca2+ channels open, Ca2+ enters",
+      "ACh released and crosses the cleft",
+      "ACh binds nicotinic receptors :: Na+ in, K+ out",
+      "End plate potential",
+      "V.G. Na+ channels fire a muscle AP"
+     ]
+    },
+    "near": [
+     1,
+     3
+    ],
+    "more": [
+     {
+      "h": "Nerve, junction and muscle disorders",
+      "t": [
+       "|Condition|Site|Clue",
+       "|Myasthenia gravis|NMJ|Fatigable ptosis, diplopia, swallowing, decrement on repetitive stimulation",
+       "|Lambert-Eaton|NMJ|Autoimmune attack on V.G. Ca2+ channels",
+       "|Charcot Marie Tooth|Nerve|Connexin 32 mutation, abnormal nerve conduction",
+       "|Duchenne|Muscle|X-linked frameshift, genetic lethal",
+       "|Becker|Muscle|X-linked in-frame, not genetic lethal"
+      ]
+     },
+     {
+      "h": "Myasthenia gravis versus Lambert-Eaton",
+      "t": [
+       "|Feature|Myasthenia gravis|Lambert-Eaton",
+       "|Target|ACh receptors|V.G. Ca2+ channels on the nerve ending",
+       "|Weakness|Eyes first, worse with use|Hips and thighs first, better briefly with use",
+       "|Other|Ptosis, double vision|Dry mouth, low reflexes"
+      ],
+      "out": 1
+     },
+     {
+      "h": "Lambert-Eaton and lung cancer",
+      "t": [
+       "Lambert-Eaton is often a paraneoplastic syndrome of small cell lung cancer.",
+       "Her 40 pack-years and weight loss call for a chest CT.",
+       "On repetitive stimulation, amplitude rises at high rates, the opposite of myasthenia gravis."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -193,7 +551,33 @@
    "l": [
     "W2 7.3",
     "W2 5.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Hypermobile joints, stretchy skin, easy bruising and wide thin scars fit Ehlers-Danlos.",
+      "Collagen fibrils are poorly aligned from a lysyl hydroxylase or procollagen peptidase defect.",
+      "Her normal height, arm span, heart and eyes argue against Marfan, which her father's history suggests. White sclera and no fractures argue against osteogenesis imperfecta."
+     ]
+    },
+    "near": [
+     1,
+     4
+    ],
+    "more": [
+     {
+      "h": "Connective tissue and bone disorders",
+      "t": [
+       "|Condition|Key features|Cause",
+       "|Ehlers-Danlos|Hypermobile joints, stretchy skin|Misaligned collagen fibrils, lysyl hydroxylase or procollagen peptidase defect",
+       "|Marfan|Cardiovascular and skeletal problems|Fibrillin 1 mutation, elastic fibers disorganized",
+       "|Osteogenesis imperfecta|Fractures, blue-grey sclerae, hearing loss, grey teeth|Autosomal dominant, type I collagen",
+       "|Achondroplasia|Short stature|Autosomal dominant FGFR3 gain of function",
+       "|Scleroderma|Hard, tight skin|Autoimmune, excess collagen"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -210,7 +594,49 @@
    "l": [
     "W2 2.6",
     "W2 2.7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "About 4 L of plain water with no salt dilutes her ECF first.",
+      "Lower ECF osmolality pulls water into cells by osmosis, so ICF volume rises.",
+      "Both compartments end up with lower osmolality, and swollen brain cells explain her confusion and headache."
+     ]
+    },
+    "flow": {
+     "h": "Plain water to swollen cells",
+     "s": [
+      "Large volumes of plain water",
+      "ECF diluted :: Na+ 124",
+      "Water moves into cells by osmosis",
+      "Cells swell"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Darrow-Yannet patterns",
+      "t": [
+       "|Change|ECF volume|ICF volume|Osmolality",
+       "|Lose water more than salt|Down|Down|Up",
+       "|Gain plain water|Up|Up|Down",
+       "|Gain isotonic fluid|Up|Same|Same",
+       "|Lose isotonic fluid|Down|Same|Same",
+       "Changes always start in the ECF."
+      ],
+      "out": 1
+     },
+     {
+      "h": "Why she became confused",
+      "t": [
+       "Brain cells swell in a closed skull, which causes nausea and confusion."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -226,7 +652,33 @@
    "e": "Correct: E. Exposure was confirmed from past records, and subjects were grouped by exposure, then followed for outcome. This is a retrospective cohort study.\nA: A case-control study starts with cases and controls and compares exposure. This study started with exposure. Right for: comparing nurses with and without cancer for past night work.\nB: No one was allocated by chance. Right for: assigning nurses to shifts at random.\nC: Cross-sectional measures exposure and outcome at the same time. Right for: a one-time survey.\nD: A prospective cohort confirms exposure as it occurs during the study. Right for: following current nurses forward from now.\nRed herring: The first researcher's point that cancers already occurred tempts B. Grouping by exposure from old records marks a retrospective cohort.\nTakeaway: Incident cases are newly diagnosed. Prevalent cases have been diagnosed for a period of time.",
    "l": [
     "W2 10.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The nurses were grouped by exposure from past payroll records, then followed for breast cancer in the registry.",
+      "Grouping by exposure makes it a cohort. Using past records makes it retrospective.",
+      "A case-control study would start with women who had cancer and look back."
+     ]
+    },
+    "near": [
+     0,
+     3
+    ],
+    "more": [
+     {
+      "h": "Study designs",
+      "t": [
+       "|Design|Key feature",
+       "|Prospective cohort|Exposure confirmed as it happens",
+       "|Retrospective cohort|Exposure taken from past records, groups defined by exposure",
+       "|Case-control|Cases compared with controls for past exposure",
+       "|Cross-sectional|Exposure and outcome at one time",
+       "|Case report or series|No control group"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -243,7 +695,39 @@
    "l": [
     "W2 9.1",
     "W2 9.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A cardiac pacemaker is a contraindication to MRI.",
+      "CT and plain X-rays can't show internal joint structures like the meniscus.",
+      "A metal dental crown is not the issue here."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "MRI facts",
+      "t": [
+       "Most expensive and slowest to produce an image.",
+       "Contraindicated with cardiac pacemakers, cochlear implants and ferromagnetic implants."
+      ]
+     },
+     {
+      "h": "How tissues look on imaging",
+      "t": [
+       "|Tissue|Radiograph",
+       "|Air|Black, but bright on ultrasound",
+       "|Water|Charcoal",
+       "|Soft tissue|Grey",
+       "|Bone|White",
+       "|Metal|White with beam hardening"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -260,7 +744,31 @@
    "l": [
     "W2 10.2",
     "W2 10.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Intention to treat analyzes everyone in the group they were assigned to, even if they stopped.",
+      "That keeps the balance randomization created.",
+      "The sponsor wants per-protocol, which counts only completers and would drop the many who stopped for side effects."
+     ]
+    },
+    "near": [
+     0,
+     4
+    ],
+    "more": [
+     {
+      "h": "ITT versus per-protocol",
+      "t": [
+       "|Analysis|Who is counted|Effect estimate",
+       "|Intention to treat|Everyone randomized, by assigned group, even dropouts|More conservative, reflects the real world",
+       "|Per-protocol|Only those who finished the assigned treatment|Usually higher, because those doing poorly drop out",
+       "ITT is the standard most journals and regulators ask for, and it helps minimize bias."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -276,7 +784,32 @@
    "l": [
     "W2 5.4",
     "W2 7.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Skin peeling off the basement membrane means the cell-to-matrix anchor has failed.",
+      "Hemidesmosomes attach intermediate filaments to proteins linked to the basement membrane."
+     ]
+    },
+    "near": [
+     3,
+     2
+    ],
+    "more": [
+     {
+      "h": "Cell junctions",
+      "t": [
+       "|Junction|Job",
+       "|Tight|Barrier, polarity",
+       "|Adherens|Cell-cell adhesion with cadherins",
+       "|Gap|Communication, channels made of connexins",
+       "|Desmosome|Adhesion to intermediate filaments",
+       "|Hemidesmosome|Cell to basement membrane"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -291,7 +824,39 @@
    "e": "Correct: A. During the absolute refractory period no stimulus will excite the nerve, because V.G. Na+ channels are inactivated.\nB: In the relative refractory period a stronger than normal stimulus works. Right for: a stronger stimulus firing late after an AP.\nC: Hyperpolarization is movement to more negative values, not an absolute block. Right for: the undershoot after repolarization.\nD: Threshold is the voltage at which an action potential fires. Right for: the voltage that triggers an AP.\nRed herring: The student's stronger stimulus describes the relative period.",
    "l": [
     "W2 4.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "When V.G. Na+ channels are inactivated, no stimulus, however strong, can fire an action potential.",
+      "That is the absolute refractory period. In the relative period, a stronger stimulus can work."
+     ]
+    },
+    "flow": {
+     "h": "The action potential",
+     "s": [
+      "Stimulus :: -70 to -55 mV threshold",
+      "V.G. Na+ channels open, Na+ rushes in :: peak +45 mV",
+      "Na+ channels inactivate, K+ channels open, K+ leaves",
+      "Repolarization back toward -70 mV",
+      "K+ channels close slowly :: hyperpolarize to -90 mV",
+      "Channels reset :: back to -70 mV"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Refractory periods",
+      "t": [
+       "|Period|Channels|Stimulus needed",
+       "|Absolute|V.G. Na+ inactivated|None will work",
+       "|Relative|Some V.G. Na+ recovered|Stronger than normal"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -306,7 +871,30 @@
    "e": "Correct: B. Hyaline cartilage lacks perichondrium at articular surfaces, so it regenerates poorly, as in osteoarthritis.\nA: Elastic cartilage has type II collagen and elastin. Right for: no case.\nC: Cartilage is avascular. Right for: no case.\nD: Fibrocartilage contains chondrocytes in parallel rows. Right for: no case.\nRed herring: The student's claim about dividing chondrocytes tempts ignoring the perichondrium.",
    "l": [
     "W2 5.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Articular cartilage is hyaline cartilage, with type II collagen.",
+      "At joint surfaces it has no perichondrium, so it repairs poorly, as in osteoarthritis."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Three cartilages",
+      "t": [
+       "|Type|Collagen|Where",
+       "|Hyaline|II|Articular ends, growth plates, airways",
+       "|Elastic|II plus elastin|Ear, epiglottis, larynx",
+       "|Fibrocartilage|I and II|Discs, menisci, tendon insertions",
+       "Hyaline lacks perichondrium, so it repairs poorly."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 2",
@@ -321,7 +909,38 @@
    "e": "Correct: B. Lead time is the interval between diagnosis by screening in the preclinical phase and diagnosis by signs and symptoms.\nA: A confounder is an extraneous variable that distorts a relationship. Right for: a third factor linked to both exposure and outcome.\nC: A type I error finds a difference when none exists. Right for: a false positive result.\nD: Medical reversal is a new trial contradicting current practice. Right for: a trial that overturns an accepted treatment.\nRed herring: The apparent longer survival tempts calling it a real benefit.",
    "l": [
     "W2 10.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Lead time is the gap between diagnosis by screening and when symptoms would have led to diagnosis.",
+      "Survival from diagnosis looks two years longer even though the date of death hasn't moved."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Error and bias terms",
+      "t": [
+       "|Term|Meaning",
+       "|Confounder|Extra variable distorting the true link",
+       "|Lead time|Time screening moves diagnosis earlier",
+       "|Type I error|Finding a difference that isn't real",
+       "|Type II error|Missing a real difference"
+      ]
+     },
+     {
+      "h": "Screening biases",
+      "t": [
+       "Lead time makes survival from diagnosis look longer, even when death comes on the same date.",
+       "Length bias: screening finds more slow-growing cancers, which have a better outlook anyway."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -338,7 +957,50 @@
    "l": [
     "W3 6.1.1",
     "W3 7.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "No single words by 18 months is a red flag. At 18 months a child should say 6 to 20 words.",
+      "Not pointing, little eye contact and not turning to his name add to the concern.",
+      "Walking, finger feeding and scribbling are on track."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Red flags in development",
+      "t": [
+       "- No social smile by 2 months.",
+       "- Hands still fisted at 4 months.",
+       "- Not sitting by 9 months.",
+       "- Not pointing by 15 months.",
+       "- Not walking or no single words by 18 months.",
+       "- No 2-word phrases by 2 years.",
+       "- Loss of skills at any age."
+      ]
+     },
+     {
+      "h": "18-month milestones",
+      "t": [
+       "|Area|Expected",
+       "|Gross motor|Walks well, bends without falling",
+       "|Fine motor|Tower of two blocks, scribbles",
+       "|Language|6 to 20 words, points to body parts",
+       "|Social|Imitates adults"
+      ]
+     },
+     {
+      "h": "Early intervention",
+      "t": [
+       "Works best when started as early as possible, while the brain is most plastic.",
+       "Includes therapists, family training and counselling, and help navigating services."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -355,7 +1017,32 @@
    "l": [
     "W3 6.5",
     "W3 6.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Maya is very distressed when her mother leaves, a stranger can't calm her, and she wants closeness on return but stays upset.",
+      "Her mother is sometimes warm and sometimes slow to respond.",
+      "Inconsistent care and this reunion pattern fit insecure-ambivalent attachment."
+     ]
+    },
+    "near": [
+     3,
+     4
+    ],
+    "more": [
+     {
+      "h": "Attachment styles",
+      "t": [
+       "|Style|Infant on reunion|Caregiver",
+       "|Secure, 60 to 65%|Protests separation, comforted on return|Prompt, consistent",
+       "|Avoidant, 20%|Little response, ignores caregiver|Little response to distress",
+       "|Ambivalent, 10 to 15%|Very distressed, angry but wants closeness, a stranger can't calm them|Inconsistent",
+       "|Disorganized, 5 to 10%|Contradictory, freezing, approaches with back turned|Frightening or frightened, maltreatment"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -372,7 +1059,48 @@
    "l": [
     "W3 4.4",
     "W3 1.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Affected males linked through healthy females, with no male-to-male spread, fits X-linked inheritance.",
+      "Daniel is healthy, so his X does not carry the variant.",
+      "Fathers pass a Y to their sons, so his sons have only population risk."
+     ]
+    },
+    "near": [
+     1,
+     3
+    ],
+    "more": [
+     {
+      "h": "X-linked clues",
+      "t": [
+       "- Males are affected almost only.",
+       "- Carrier females pass it to sons.",
+       "- No male-to-male transmission.",
+       "- Carrier females can be mildly affected from skewed X inactivation."
+      ]
+     },
+     {
+      "h": "Duchenne versus Becker",
+      "t": [
+       "|Type|Mutation|Course",
+       "|Duchenne|X-linked frameshift|Genetic lethal",
+       "|Becker|X-linked in-frame|Not genetic lethal"
+      ]
+     },
+     {
+      "h": "A carrier mother's children",
+      "t": [
+       "|Child|If they get her affected X",
+       "|Son|Affected",
+       "|Daughter|Carrier",
+       "Each child has a 50% chance."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -389,7 +1117,41 @@
    "l": [
     "W3 2.6",
     "W3 2.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She wants the most accurate non-invasive screen and fears miscarriage.",
+      "NIPT tests cell-free fetal DNA for T13, T18, T21, X and Y, and is indicated after a positive eFTS or at 40 or older.",
+      "A positive NIPT would still need CVS or amniocentesis to confirm."
+     ]
+    },
+    "near": [
+     1,
+     0
+    ],
+    "more": [
+     {
+      "h": "Prenatal screening and diagnosis",
+      "t": [
+       "|Test|When|Type",
+       "|NT ultrasound|11 to 13w6d|Screen",
+       "|eFTS|11 to 13w6d|Screen for T18, T21 (cut-off 1 in 350)",
+       "|NIPT|After 9 weeks|Screen for T13, T18, T21, X, Y",
+       "|Fetal anatomy scan|18 to 20 weeks|Screen for malformations",
+       "|CVS|11 to 13 weeks|Diagnostic, 1 in 100 miscarriage",
+       "|Amniocentesis|15 to 20 weeks|Diagnostic, 1 in 200 miscarriage"
+      ]
+     },
+     {
+      "h": "Why her NT matters",
+      "t": [
+       "An NT over 3.5 mm raises risk of aneuploidy, heart defects, skeletal dysplasia and Noonan syndrome.",
+       "Her eFTS of 1 in 60 is well over the 1 in 350 cut-off."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -406,7 +1168,43 @@
    "l": [
     "W3 8.2",
     "W3 9.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A heart defect, cleft palate, low newborn calcium and frequent infections fit DiGeorge syndrome, a 22q11.2 deletion.",
+      "That deletion is too small for a G-banded karyotype.",
+      "Microarray shows the gene content of small imbalances and is ordered for moderate delay with several anomalies."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Cytogenetic tests",
+      "t": [
+       "|Test|Shows|Order for",
+       "|Karyotype|Structure, balanced rearrangements|Suspected syndromes, 3+ miscarriages, infertility",
+       "|FISH|One targeted region|A specific suspected deletion",
+       "|Microarray|Gene content of imbalances|Moderate to severe delay, multiple anomalies",
+       "|QF-PCR|Amount of DNA in set regions|Rapid aneuploidy check",
+       "Microarray misses balanced rearrangements."
+      ]
+     },
+     {
+      "h": "Chromosome disorders",
+      "t": [
+       "|Syndrome|Karyotype|Clues",
+       "|Turner|45,X|Short, amenorrhea, webbed neck, coarctation, normal intelligence",
+       "|Klinefelter|47,XXY|Tall, small testes, gynecomastia, infertility",
+       "|Patau|Trisomy 13|Midline defects, cleft palate, polydactyly",
+       "|Edward|Trisomy 18|Overlapping fingers, rocker bottom feet, heart defects",
+       "|DiGeorge|22q11.2 deletion|Cleft palate, heart defect, low calcium, immunodeficiency"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -423,7 +1221,49 @@
    "l": [
     "W3 12.2",
     "W3 6.1.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "She has lost 0.25 kg of 3.60 kg, about 7%.",
+      "Newborns lose 5 to 10% in the first days and are back to birth weight by 10 to 14 days.",
+      "Her diapers and stools show good intake, so no formula is needed."
+     ]
+    },
+    "near": [
+     4,
+     0
+    ],
+    "more": [
+     {
+      "h": "Working out her weight loss",
+      "t": [
+       "3.60 minus 3.35 is 0.25 kg.",
+       "0.25 divided by 3.60 is about 7%.",
+       "Six wet diapers and yellow stools on day 5 show she is feeding well."
+      ]
+     },
+     {
+      "h": "Normal infant growth",
+      "t": [
+       "|Age|Expect",
+       "|Days 1 to 3|Lose 5 to 10%",
+       "|Days 10 to 14|Back to birth weight",
+       "|4 to 5 months|Double birth weight",
+       "|1 year|Triple birth weight, about 10 kg",
+       "|5 years|About 20 kg"
+      ]
+     },
+     {
+      "h": "Breastmilk basics",
+      "t": [
+       "Colostrum, then transitional, then mature milk.",
+       "Colostrum is rich in IgA, IgM and IgG.",
+       "Mature milk is about 50% fat, 40% lactose and 10% protein, mostly whey."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -438,7 +1278,31 @@
    "e": "Correct: C. In a Robertsonian translocation chromosome 21 attaches to chromosome 14. A carrier is healthy but has a risk of trisomy 21 offspring.\nA: A reciprocal translocation exchanges segments between non-homologous chromosomes. Right for: a swap of pieces between two chromosomes.\nB: Mosaicism is a mixture of cell lines. Right for: a person with two cell lines, such as mosaic trisomy 21.\nD: Uniparental disomy is both chromosomes from the same parent. Right for: Prader-Willi or Angelman from two copies from one parent.\nRed herring: His good health tempts calling it balanced reciprocal.",
    "l": [
     "W3 8.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A healthy carrier with 45 chromosomes and chromosome 21 joined to 14 has a balanced Robertsonian translocation.",
+      "He can pass on the joined chromosome plus a normal 21, giving a child trisomy 21."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Ways to get trisomy 21",
+      "t": [
+       "|Cause|Karyotype",
+       "|Nondisjunction in meiosis I or II|47,XY,+21",
+       "|Robertsonian translocation|21 attached to 14, 46 chromosomes plus the extra 21",
+       "|Mosaicism|A mix of normal and trisomic cells",
+       "A balanced Robertsonian carrier has 45 chromosomes, is healthy, but can have children with trisomy 21.",
+       "A balanced reciprocal translocation, between non-homologous chromosomes, raises the risk of miscarriage and stillbirth."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -453,7 +1317,41 @@
    "e": "Correct: B. Anticipation means symptoms become more apparent or severe with each new generation, as in triple repeat disorders.\nA: Pleiotropy is one variant causing effects in different organs. Right for: Marfan syndrome affecting eye, heart and skeleton.\nC: Locus heterogeneity is different genes causing the same phenotype. Right for: hearing loss from two different genes.\nD: Incomplete penetrance means some carriers show no signs. Right for: a carrier who never develops the disease.\nRed herring: The varied severity tempts penetrance.",
    "l": [
     "W3 1.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Earlier onset and worse disease in each generation is anticipation.",
+      "In triplet repeat disorders the repeat grows as it is passed on."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Triplet repeat disorders",
+      "t": [
+       "|Disorder|Repeat|Mechanism",
+       "|Fragile X|CGG|Silencing, loss of function",
+       "|Friedreich ataxia|GAA|Loss of frataxin",
+       "|Huntington|CAG|Gain of function",
+       "|Myotonic dystrophy I|CTG|Gain of function"
+      ]
+     },
+     {
+      "h": "Genetics terms",
+      "t": [
+       "|Term|Meaning",
+       "|Allelic heterogeneity|Different variants in one gene",
+       "|Locus heterogeneity|Different genes, same phenotype",
+       "|Penetrance|Share of carriers who show the trait",
+       "|Anticipation|Worse or earlier each generation",
+       "|Pleiotropy|One gene, effects in many organs"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -468,7 +1366,31 @@
    "e": "Correct: D. No honey under 12 months because of infantile botulism. There is no delay in starting allergenic foods such as eggs and peanut products.\nA: Honey is not given before 12 months, and allergenic foods are not delayed. Right for: no case.\nB: Honey is not given before 12 months. Right for: no case under 12 months.\nC: Allergenic foods are not delayed. Right for: no case.\nRed herring: The grandmother's allergy fear tempts delaying peanut.",
    "l": [
     "W3 11.1.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "No honey before 12 months, because of infant botulism.",
+      "Don't delay allergenic foods like eggs and peanut products."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Feeding from 6 to 24 months",
+      "t": [
+       "- Open cups from 6 months. Bottles discouraged after 12 months.",
+       "- No honey before 12 months, because of infant botulism.",
+       "- Start lumpy textures.",
+       "- Iron-rich foods: fortified cereal, meat, tofu, legumes, eggs.",
+       "- Don't delay eggs or peanut products.",
+       "- Homo milk can't replace breastmilk or formula."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 3",
@@ -484,7 +1406,28 @@
    "l": [
     "W3 3.1",
     "W3 3.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Ontario screens for 30 metabolic disorders, and most are autosomal recessive.",
+      "Screened diseases must be treatable and have an asymptomatic stage."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Ontario newborn screening",
+      "t": [
+       "Screens for 30 metabolic disorders, most autosomal recessive.",
+       "Wilson and Junger: serious disease, asymptomatic stage, good test, treatment available.",
+       "A positive screen needs assessment and diagnostic testing."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -501,7 +1444,42 @@
    "l": [
     "W4 7.2",
     "W4 7.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Leo's symptoms have lasted only 2 months and show only at school, after a move and his parents' separation.",
+      "ADHD needs at least 6 months, two or more settings and clear harm to function.",
+      "One elevated teacher form and a brother with ADHD don't make the diagnosis."
+     ]
+    },
+    "near": [
+     4,
+     2
+    ],
+    "more": [
+     {
+      "h": "ADHD criteria",
+      "t": [
+       "- A: 6 or more inattentive and/or 6 or more hyperactive-impulsive symptoms for at least 6 months, beyond what fits the child's age.",
+       "- B: several symptoms before age 12.",
+       "- C: several symptoms in two or more settings, such as home, school and with relatives.",
+       "- D: clear harm to social, school or work function.",
+       "- E: not better explained by another mental disorder, such as a mood or anxiety disorder."
+      ]
+     },
+     {
+      "h": "How ADHD is diagnosed",
+      "t": [
+       "It is a clinical diagnosis. No single test confirms it.",
+       "- A thorough history with a parent interview and a child interview.",
+       "- Information from more than one setting, such as the teacher.",
+       "- Rating scales such as SNAP-IV.",
+       "- Psychological tests where needed."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -517,7 +1495,40 @@
    "e": "Correct: E. Live attenuated vaccines are contraindicated in immunocompromised people, pregnant women and neonates. Arjun is healthy, so the contraindication applies to the recipient, not to the family.\nA: Live vaccines are unstable and need careful storage. Right for: no case.\nB: Non-live vaccines need primary series and boosters. Live vaccines give longer lasting immunity. Right for: a statement about non-live vaccines.\nC: Live vaccines sometimes result in vaccine-strain disease. Right for: a statement about inactivated vaccines.\nD: A resolved mild cold is not a listed contraindication. Right for: no case.\nRed herring: His grandmother's chemotherapy and Priya's pregnancy tempt withholding. The contraindication list refers to the person receiving the vaccine.\nTakeaway: Healthy children shed vaccine virus in stool for up to 1 month.",
    "l": [
     "W4 11.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Live attenuated vaccines are contraindicated in immunocompromised people, pregnant women and neonates.",
+      "The rule applies to the person getting the vaccine. Arjun is healthy, so he can have MMR and varicella."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Who can't get live vaccines",
+      "t": [
+       "- Immunocompromised people.",
+       "- Pregnant women.",
+       "- Neonates.",
+       "Live vaccines are also unstable and need careful storage and handling.",
+       "Healthy children can shed vaccine virus in stool for up to 1 month."
+      ]
+     },
+     {
+      "h": "Vaccine types",
+      "t": [
+       "|Type|Examples|Key point",
+       "|Live attenuated|Measles, varicella, rotavirus, yellow fever, BCG, oral polio, oral typhoid|Strong, lasting response, but can cause vaccine-strain disease",
+       "|Inactivated whole cell|IPV, hepatitis A, pertussis, cholera|Can't cause disease, weaker, needs a primary series",
+       "|Toxoid|Tetanus, diphtheria|Mostly antibody response",
+       "|Subunit, polysaccharide, conjugate|Hepatitis B, HPV, Shingrix, Hib, pneumococcal, MCV-4, meningococcal C|Antibody wanes, boosters needed"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -533,7 +1544,40 @@
    "e": "Correct: A. For measles PEP, an immunocompetent person over 6 months gets the vaccine within 72 hours. Immune globulin within 4-6 days is for the immunocompromised, pregnant women and infants under 6 months.\nB: Measles PEP is vaccine or IG, not antivirals. Right for: no case.\nC: Exposure needs PEP even without symptoms. Right for: no case.\nD: IG is for immunocompromised people, pregnant women and infants under 6 months, like his sister. Right for: his infant sister.\nE: The vaccine is given within 72 hours as PEP. Right for: no case.\nRed herring: The friend's child who got IG tempts B. Kai is immunocompetent and over 6 months.\nTakeaway: High R0 diseases like measles need higher immunization coverage for herd immunity.",
    "l": [
     "W4 11.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Kai is healthy and over 6 months, and he is on day 3 since exposure.",
+      "Measles vaccine within 72 hours is the PEP for immunocompetent people over 6 months.",
+      "IG is for immunocompromised people, pregnant women and infants under 6 months, like his 4-month-old sister."
+     ]
+    },
+    "flow": {
+     "h": "Measles exposure",
+     "s": [
+      "Exposure confirmed",
+      "Up to 72 hours :: vaccine for immunocompetent people over 6 months",
+      "Up to 4 to 6 days :: IG for immunocompromised, pregnant, infants under 6 months",
+      "Past both windows :: watch for symptoms"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Post-exposure prophylaxis",
+      "t": [
+       "|Disease|Immunoglobulin|Vaccine",
+       "|Measles|Within 4 to 6 days: immunocompromised, pregnant, infants under 6 months|Within 72 hours: immunocompetent, over 6 months",
+       "|Varicella|Within 96 hours: immunocompromised, pregnant, newborns of non-immune mothers|Within 3 to 5 days: immunocompetent, over 1 year",
+       "|Hepatitis A|Within 2 weeks: immunocompromised, under 6 months, chronic liver disease or over 40|Within 2 weeks: immunocompetent, 6 months to 40 years",
+       "|Rabies|As soon as possible if unvaccinated with a high-risk exposure|As soon as possible: 4 doses, 5 if immunosuppressed, 2 boosters if vaccinated before"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -550,7 +1594,35 @@
    "l": [
     "W4 5.2",
     "W4 4.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Emotional readiness means coping with separation, accepting correction and making friends.",
+      "Mia cries for 30 minutes at drop-off, avoids other children and gets very upset when corrected.",
+      "Her colours, counting, rhyming and crayon skills show her cognitive and academic readiness are fine."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Factors in school readiness",
+      "t": [
+       "|Area|What it means",
+       "|Physical|Hearing, vision, chronic conditions",
+       "|Attitude|Knows school matters, can delay gratification a little",
+       "|Attention|Sits and attends, knows when to interrupt, listens",
+       "|Emotional|Tolerates separation, accepts correction, makes friends",
+       "|Cognitive|Earlier milestones reached",
+       "|Cultural|Family values school, home and school agree",
+       "|Academic|Rhyming, fine motor skill, number concepts",
+       "A child who isn't ready may do well with smaller groups, help with specific deficits, delayed entry or special programming."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -567,7 +1639,41 @@
    "l": [
     "W4 3.1",
     "W4 4.7"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Amir joins Canadian life through basketball, friends and music, and keeps Arabic, weekend classes and his holidays.",
+      "Accepting the new culture while keeping the heritage culture is integration.",
+      "His cousin, who rejects English and keeps to Syrian youth, fits separation."
+     ]
+    },
+    "near": [
+     2,
+     4
+    ],
+    "more": [
+     {
+      "h": "Acculturation strategies",
+      "t": [
+       "|Strategy|New culture|Heritage culture",
+       "|Integration|Accepts|Keeps",
+       "|Assimilation|Accepts|Rejects",
+       "|Separation|Rejects|Keeps",
+       "|Marginalization|Rejects|Rejects",
+       "Reactive ethnicity: discrimination pushes a minority group to hold more tightly to its heritage culture."
+      ]
+     },
+     {
+      "h": "Adolescent social development",
+      "t": [
+       "Adolescence runs from puberty to a restructured identity, about 11 to 22 years.",
+       "Peer relationships move from close same-sex friends, to a strong peer group, to individual meaningful friendships.",
+       "Identity formation covers sexuality, gender identity, gender expression and attraction."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -584,7 +1690,35 @@
    "l": [
     "W4 5.1",
     "W4 5.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Crying over 3 hours a day, over 3 days a week, for over 3 weeks, in a well, growing infant is colic.",
+      "Her full exam is normal, so treatment is reassurance and support, with respite for her tired parents."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Colic",
+      "t": [
+       "More frequent or intense crying in a young infant with no illness.",
+       "Crying over 3 hours a day, over 3 days a week, for over 3 weeks.",
+       "Worst in the evening and peaks at 6 weeks.",
+       "Treat by checking for causes of discomfort, reassuring and supporting parents with respite."
+      ]
+     },
+     {
+      "h": "Hidden causes of discomfort in young children",
+      "t": [
+       "Otitis media, dental caries, constipation, GERD, UTI, occult fracture, hair tourniquet, eczema, mouth ulcers, undiagnosed seizures and asthma medicines."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -600,7 +1734,41 @@
    "l": [
     "W4 11.2",
     "W4 11.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Viral proteins made in the cytosol go on MHC class I, which is on all nucleated cells.",
+      "MHC class I presents to CD8 cytotoxic T cells, which kill the infected cell.",
+      "Helper T cells read MHC class II and don't do the killing."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "MHC class I versus class II",
+      "t": [
+       "|Feature|Class I|Class II",
+       "|Found on|All nucleated cells|Dendritic cells, macrophages, some immune cells",
+       "|Binds|CD8 cytotoxic T cells|CD4 helper T cells",
+       "|Pathway|Endogenous, from cytosolic proteins|Exogenous, from taken-up proteins",
+       "|Genes|HLA-A, B, C|HLA-DP, DQ, DR"
+      ]
+     },
+     {
+      "h": "NK cells versus CD8 T cells",
+      "t": [
+       "|Feature|NK cell|CD8 T cell",
+       "|Immunity|Innate|Adaptive",
+       "|Recognizes|Signs of cell stress|Specific antigen on MHC class I",
+       "|Kills with|Perforin, granzyme, FasL|Perforin, granzyme, FasL",
+       "NK cells also kill antibody-coated cells by antibody-dependent cell cytotoxicity."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -615,7 +1783,29 @@
    "e": "Correct: A. Passive immunity is the transfer of immunoglobulins from human or animal sources, including placental transfer.\nB: Herd immunity is population immunity. Right for: an unvaccinated child protected by high coverage.\nC: Innate immunity uses PRRs and acts immediately, not transferred antibodies. Right for: the first non-specific defence.\nD: Active immunity is when the body makes its own antibodies after an antigen, as with vaccines. Right for: a vaccinated baby.\nRed herring: The mother's vaccine comparison tempts active immunity.",
    "l": [
     "W4 11.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Antibodies passed across the placenta are passive immunity.",
+      "The baby didn't make them, so they fade and leave no memory."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Active versus passive immunity",
+      "t": [
+       "|Type|Source|Example",
+       "|Active|The body makes its own antibody after meeting an antigen|Vaccines",
+       "|Passive|Ready-made immunoglobulin from a person or animal|IG, antibody across the placenta",
+       "Immunologic memory gives a fast, strong response on a later exposure."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -631,7 +1821,29 @@
    "l": [
     "W4 7.5",
     "W1 10.5"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Free transit passes help families reach health services. That is equal access at the family level, a downstream intervention.",
+      "Spending city money doesn't make it upstream. Upstream would reform the structures that share out wealth and power."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Upstream, midstream and downstream",
+      "t": [
+       "|Level|Aim|Scale",
+       "|Upstream|Reform structures that share out wealth, power and opportunity|National policy, changes the causes of the causes",
+       "|Midstream|Cut exposure to hazards or promote healthy behaviour|Regional or local, changes the causes",
+       "|Downstream|Fair access to health and social services|Individuals and families, changes the effects"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 4",
@@ -646,7 +1858,40 @@
    "e": "Correct: C. In the informing interview, both parents are present, the provider is familiar, the diagnosis is given in a timely manner, and time is available at later meetings.\nA: The provider should be familiar to the parents. Right for: no case.\nB: The diagnosis is given in a timely manner. Right for: no case.\nD: Time is available at subsequent meetings to review information again. Right for: no case.\nRed herring: The father's offer to hear it later tempts splitting the news.",
    "l": [
     "W4 8.8"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The informing interview works best with both parents present.",
+      "It also calls for a provider the parents know, a timely diagnosis and later meetings to go over it again."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "flow": {
+     "h": "Giving news of a disability",
+     "s": [
+      "Introduce yourself",
+      "Sit down :: if the parents agree",
+      "Warning phrase",
+      "Get to the point quickly",
+      "Allow time :: let them take it in",
+      "Stay present :: be comfortable with silence"
+     ]
+    },
+    "more": [
+     {
+      "h": "The informing interview",
+      "t": [
+       "- A provider the parents know.",
+       "- Both parents present.",
+       "- The diagnosis given in a timely way.",
+       "- Time at later meetings to go over it again."
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {

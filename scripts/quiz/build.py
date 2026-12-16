@@ -2,6 +2,8 @@
 
 Run from the repo root: python3 scripts/quiz/build.py
 Data file shape: {"title", "context", "questions": [{c, p, o, a, e, l}], "objectives": {id: text}}
+A question may also carry "xp", a deeper explanation (how it works, a step diagram, close calls, good to know).
+See scripts/quiz/xp.js for its shape. The bank and Flagged pages show it. xp/<slug>.json holds each set's.
 Output: quartz/static/pages/<slug>.html, plus flagged.html copied from scripts/quiz/flagged.html
 
 The central question bank (quartz/static/pages/bank.html, source scripts/quiz/bank.html) loads
@@ -20,6 +22,9 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 QDIR = ROOT / "scripts" / "quiz"
 OUT = ROOT / "quartz" / "static" / "pages"
 TEMPLATE = (QDIR / "template.html").read_text()
+# Deeper explanations: shared code pasted into the bank and the Flagged page (see scripts/quiz/xp.js).
+XP_JS = (QDIR / "xp.js").read_text()
+XP_CSS = (QDIR / "xp.css").read_text()
 sys.path.insert(0, str(ROOT / "scripts"))
 from items import ITEMS  # noqa: E402
 from catalog import COURSES, course_of, week_block  # noqa: E402
@@ -63,9 +68,37 @@ def is_case(stem):
     return bool(CASE.search(stem.strip()[:220])) and len(stem) > 140
 
 
+def with_xp(page):
+    return page.replace("/*__XP_CSS__*/", XP_CSS).replace("/*__XP_JS__*/", XP_JS)
+
+
+def check_xp(q, name, n):
+    """A deeper explanation (xp) must have the right shape, so a typo fails the build and not the page."""
+    x = q.get("xp")
+    if x is None:
+        return
+    where = f"{name} q{n} xp"
+    assert isinstance(x, dict) and set(x) <= {"how", "flow", "near", "more"}, f"{where}: unknown keys"
+    keys = q["a"] if isinstance(q["a"], list) else [q["a"]]
+    for i in x.get("near", []):
+        assert isinstance(i, int) and 0 <= i < len(q["o"]) and i not in keys, f"{where}: bad near {i}"
+    secs = ([x["how"]] if "how" in x else []) + x.get("more", [])
+    for sec in secs:
+        assert isinstance(sec, dict) and set(sec) <= {"h", "t", "out"}, f"{where}: bad section"
+        assert all(isinstance(t, str) and t.strip() for t in sec.get("t", [])), f"{where}: bad lines"
+    if "flow" in x:
+        f = x["flow"]
+        assert set(f) <= {"h", "s", "out"} and f.get("s") and all(isinstance(t, str) for t in f["s"]), f"{where}: bad flow"
+    for sec in x.get("more", []):
+        assert sec.get("h"), f"{where}: a Good to know section needs a heading"
+    text = json.dumps(x, ensure_ascii=False)
+    assert "\u2014" not in text and "—" not in text, f"{where}: em dash"
+
+
 def build(path):
     d = json.loads(path.read_text())
-    qs = [dict(q, m=mods(q), w=qweek(q)) for q in d["questions"]]
+    # Quiz pages keep the classic explanation. The deeper one lives in the bank only.
+    qs = [{k: v for k, v in dict(q, m=mods(q), w=qweek(q)).items() if k != "xp"} for q in d["questions"]]
     for n, q in enumerate(qs, 1):
         assert {"c", "p", "o", "a", "e", "l"} <= q.keys(), f"{path.name} q{n} missing fields"
         assert 0 <= q["a"] < len(q["o"]), f"{path.name} q{n} bad answer index"
@@ -86,6 +119,7 @@ def check(d, name):
         assert {"c", "p", "o", "a", "e", "l"} <= q.keys(), f"{name} q{n} missing fields"
         keys = q["a"] if isinstance(q["a"], list) else [q["a"]]  # select-all questions list every right option
         assert keys and all(0 <= k < len(q["o"]) for k in keys), f"{name} q{n} bad answer index"
+        check_xp(q, name, n)
 
 
 def prefix(cid):
@@ -104,7 +138,7 @@ def build_bank(cid="fom"):
     """One data file for a course's bank page. Each question keeps its set slug and number, so saved answers
     ("differential-<slug>") and flags ("<slug>#<n>") are shared with the old weekly pages."""
     C = COURSES[cid]
-    sets, qs, obj = [], [], {}
+    sets, qs, obj, xps = [], [], {}, {}
 
     def add(slug, d, src, label, b, w, href, kind="nexus"):
         check(d, slug)
@@ -133,6 +167,9 @@ def build_bank(cid="fom"):
                 row["sa"] = 1
             if q.get("rv"):  # question swapped in a published set: answers saved for the old one no longer count
                 row["rv"] = q["rv"]
+            if q.get("xp"):  # the deeper explanation goes to xp/<slug>.json, loaded only when needed
+                row["xp"] = 1
+                xps.setdefault(slug, {})[str(n)] = q["xp"]
             for k in ("img", "eimg"):  # image paths, relative to static/pages
                 if q.get(k):
                     row[k] = q[k]
@@ -168,7 +205,18 @@ def build_bank(cid="fom"):
             "wb": {w: week_block(cid, w) for w in C["weeks"]}, "sets": sets, "questions": qs, "objectives": obj}
     (OUT / f"{prefix(cid)}bank-data.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")))
     for name in ("bank.html", "progress.html", "flagged.html"):
-        (OUT / f"{prefix(cid)}{name}").write_text(course_page(name, cid))
+        (OUT / f"{prefix(cid)}{name}").write_text(with_xp(course_page(name, cid)))
+    # Deeper explanations live in xp/<slug>.json, shared by every course. Each course writes and tidies
+    # only its own sets, so building one course never removes another's files.
+    xdir = OUT / "xp"
+    xdir.mkdir(exist_ok=True)
+    for st in sets:
+        f = xdir / f"{st['slug']}.json"
+        if st["slug"] in xps:
+            f.write_text(json.dumps(xps[st["slug"]], ensure_ascii=False, separators=(",", ":")))
+        elif f.exists():  # a set that lost its last deeper explanation loses its file
+            f.unlink()
+    (xdir / "index.json").write_text(json.dumps(sorted(f.stem for f in xdir.glob("*.json") if f.stem != "index")))
     return len(qs)
 
 
