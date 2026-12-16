@@ -204,7 +204,7 @@
     "i), ii), iii), and iv)"
    ],
    "a": 3,
-   "e": "Correct: D. Barriers to deprescribing:\nA: Right for: no case.\nB: Right for: no case.\nC: Right for: no case.\n•Awareness\nThe prescriber’s insight into the appropriateness of their prescribing\n•Inertia\nFailure to act despite awareness\n•Self-efficacy\nHaving the skills, knowledge, attitudes and information to deprescribe\n•Feasibility\nIncluding regulatory, patient, resources, time and medical culture influences",
+   "e": "Correct: D. Barriers to deprescribing:\nA: This leaves out feasibility, which is also a barrier. Right for: no case.\nB: This leaves out self-efficacy, which is also a barrier. Right for: no case.\nC: This leaves out awareness, which is also a barrier. Right for: no case.\n•Awareness\nThe prescriber’s insight into the appropriateness of their prescribing\n•Inertia\nFailure to act despite awareness\n•Self-efficacy\nHaving the skills, knowledge, attitudes and information to deprescribe\n•Feasibility\nIncluding regulatory, patient, resources, time and medical culture influences",
    "explainedBy": "elentra",
    "l": []
   },
@@ -459,7 +459,7 @@
     "3 and 4"
    ],
    "a": 1,
-   "e": "Correct: B. Rationale: Rationale: The correct answer is B. 1, 2 and 3\nA: Right for: no case.\nC: Right for: no case.\nD: Right for: no case.\nE: Right for: no case.\nStatement 4 is incorrect, as the LD50 represents the concentration of a drug that is lethal to 50% of the studied population.",
+   "e": "Correct: B. Rationale: Rationale: The correct answer is B. 1, 2 and 3\nA: This leaves out statement 3, which is also correct. Right for: no case.\nC: Statement 4 is wrong, and it leaves out statements 2 and 3. Right for: no case.\nD: This leaves out statement 1, which is also correct. Right for: no case.\nE: Statement 4 is wrong. The LD50 is the dose lethal to half the population, not a measure of potency or efficacy. Right for: no case.\nStatement 4 is incorrect, as the LD50 represents the concentration of a drug that is lethal to 50% of the studied population.",
    "explainedBy": "elentra",
    "l": []
   }

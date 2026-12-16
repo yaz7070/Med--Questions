@@ -1326,7 +1326,7 @@ function renderSes(){
     /* What to study: the week, and the module from the question's objectives (or its topic when it has none). */
     const topic = q.c && !/^Week \d+$/.test(q.c) ? q.c : "";
     const study = `<div class="study"><span class="sl">Study this</span><span><b>Week ${q.w}</b>: ${esc(D.weeks[q.w]||"")}</span>${q.m&&q.m.length?`<span><b>Module</b>: ${q.m.map(([w,m])=>esc(m)+(w!==q.w?` (Week ${w})`:"")).join("; ")}</span>`:topic?`<span><b>Topic</b>: ${esc(topic)}</span>`:""}</div>`;
-    const xby = (q.src==="elentra" && q.x==="nexus" ? `<p class="xby">Explanation written by Nexus</p>` : "") + (q.sa ? `<p class="xby">Short answer in Elentra. Options built from Elentra's key.</p>` : "");
+    const xby = (q.src==="elentra" ? (q.x==="nexus" ? `<p class="xby">Explanation written by Nexus</p>` : /^[A-K]:/m.test(q.e||"") ? `<p class="xby">Rationale from Elentra. Notes on the other options written by Nexus.</p>` : "") : "") + (q.sa ? `<p class="xby">Short answer in Elentra. Options built from Elentra's key.</p>` : "");
     fb = `<div class="fb" role="status"><div class="verdict ${ok?"ok":"bad"}">${ok?"Correct.":(multi(q)?partial(q,a)+" ":"Incorrect. ")+"The answer is "+keyOf(q).map(i=>L[i]).join(", ")+"."}</div>${coreFirst(q.e).map(fmtLine).join("")}${imgs(q.eimg)}${study}${objs}${xby}${ses.mode==="test"?"":`<div class="fbtools"><button class="btn ghost" id="redo">Reset and redo this question</button></div>`}</div>`;
   }
   else if(tm && a!==null) fb = `<div class="pending">Answer saved. You can change it until you submit the test.</div>`;
