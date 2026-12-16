@@ -24,7 +24,7 @@
 [data-b="1"]{--accent:var(--b1)}[data-b="2"]{--accent:var(--b2)}[data-b="3"]{--accent:var(--b3)}[data-b="4"]{--accent:var(--b4)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.5;font-variant-numeric:tabular-nums}
-.wrap{max-width:860px;margin:0 auto;padding:28px 16px 64px;display:flex;flex-direction:column;gap:22px}
+.wrap{max-width:1200px;margin:0 auto;padding:28px 16px 64px;display:flex;flex-direction:column;gap:22px}
 h1,h2,h3,p{margin:0}
 h1{font-family:var(--title);font-weight:800;font-size:clamp(28px,4.5vw,40px);letter-spacing:-.03em;line-height:1.05}
 .sub{color:var(--muted);margin-top:4px}
@@ -156,6 +156,12 @@ mark{background:color-mix(in srgb,#ffd84d 55%,transparent);color:inherit;padding
 .views a{padding:7px 14px;border-radius:8px;font-weight:700;font-size:14px;color:var(--muted);text-decoration:none}
 .views a:hover{color:var(--ink)}
 .views a[aria-current="page"]{background:var(--paper);color:var(--ink);box-shadow:0 1px 3px rgba(32,30,25,.12)}
+/* Each list keeps its feature colour from the home page: Flagged gold, Wrong answers red. */
+.views a{display:inline-flex;align-items:center;gap:7px}
+.views a::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--fc);opacity:.55}
+.views a[aria-current="page"]::before{opacity:1}
+#v-flag{--fc:#9a6d00}#v-wrong{--fc:#b42318}
+:root[data-theme="dark"] #v-flag{--fc:#f0c454}:root[data-theme="dark"] #v-wrong{--fc:#ff8a80}
 .rm.fl[aria-pressed="true"]{color:var(--accent);border-color:var(--accent)}
 /* Nothing scrolls sideways. */
 html,body{overflow-x:clip}

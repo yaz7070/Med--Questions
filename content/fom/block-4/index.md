@@ -71,8 +71,8 @@ description: "Weeks 13 to 15. Fever, antibiotics, sepsis and immune dysfunction.
     let last = null;
     for (const q of Q) {
       const s = stat(q);
-      sums[q.b] = sums[q.b] || {a: 0, n: 0};
-      sums[q.b].a += s.a; sums[q.b].n += q.n; sums.all.a += s.a; sums.all.n += q.n;
+      sums[q.b] = sums[q.b] || {a: 0, n: 0, c: 0};
+      sums[q.b].a += s.a; sums[q.b].n += q.n; sums[q.b].c += s.c; sums.all.a += s.a; sums.all.n += q.n; sums.all.c = (sums.all.c || 0) + s.c;
       if (q.w) { const w = wk[q.w] = wk[q.w] || {a: 0, c: 0, n: 0}; w.a += s.a; w.c += s.c; w.n += q.n; }
       if (q.k === "test" && s.a && s.a < q.n && (!last || s.u > last.u)) last = {q: q, u: s.u};
       each('[data-wk="' + q.s + '"]', el => { el.style.setProperty("--p", s.a / q.n); el.classList.toggle("done", s.a >= q.n); });
@@ -104,7 +104,7 @@ description: "Weeks 13 to 15. Fever, antibiotics, sepsis and immune dysfunction.
     }
     for (const k in sums) {
       const v = sums[k];
-      each('[data-sum="' + k + '"]', el => { el.textContent = v.a ? v.a.toLocaleString() + " of " + v.n.toLocaleString() + " questions answered" : v.n.toLocaleString() + " questions, none answered yet"; });
+      each('[data-sum="' + k + '"]', el => { el.textContent = v.a ? v.a.toLocaleString() + " of " + v.n.toLocaleString() + " questions answered" + (k === "all" ? ", " + Math.round(100 * (v.c || 0) / v.a) + "% right" : "") : v.n.toLocaleString() + " questions, none answered yet"; });
       each('[data-sum-bar="' + k + '"]', el => { el.style.width = (v.n ? 100 * v.a / v.n : 0) + "%"; });
     }
     each("[data-ring]", el => { const v = sums[el.dataset.ring] || {a: 0, n: 0}, f = v.n ? Math.max(v.a / v.n, v.a ? 0.01 : 0) : 0; el.setAttribute("stroke-dasharray", (f * el.dataset.len) + " 999"); el.style.opacity = f ? 1 : 0; });
