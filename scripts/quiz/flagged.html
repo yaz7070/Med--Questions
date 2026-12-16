@@ -51,7 +51,9 @@ h1{font-family:var(--title);font-weight:800;font-size:clamp(28px,4.5vw,40px);let
 .offlist li + li{border-top:1px solid var(--line)}
 .offlist .set{font-size:13.5px;font-weight:700;color:var(--muted)}
 .offlist .s{grid-column:1}
-.offlist .rm2{grid-row:1 / span 2;grid-column:2}
+.offlist .acts{grid-row:1 / span 2;grid-column:2;display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:baseline;gap:0 4px}
+.offlist .acts .rm{margin-top:0}
+.offlist .acts a{font-size:13px;font-weight:700;color:var(--accent);text-underline-offset:3px;padding:4px 8px}
 .offtools{display:flex;flex-wrap:wrap;gap:10px}
 .linkbtn{font:inherit;font-size:14px;font-weight:700;color:var(--accent);background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 
@@ -487,18 +489,28 @@ function renderOff(){
   if(WRONG){ $("#offsec").innerHTML=""; return; }
   const el=$("#offsec"), items=offAll().sort(order);
   if(review || !items.length){ el.innerHTML=""; return; }
-  el.innerHTML = `<h2 id="offh">Not in course content <span>${items.length} reported</span></h2>
-    <p class="hint">Questions you marked as off-course. Copy the list and send it in to have them removed from the quizzes.</p>
-    <div class="offtools"><button class="btn ghost" id="offcopy">Copy list</button><button class="btn ghost" id="offclear">Clear list</button></div>
+  el.innerHTML = `<h2 id="offh">Not in course content <span>${items.length} hidden</span></h2>
+    <p class="hint">You hid these from your practice, so they stay out of the bank, tests and counts until you unhide them. Report sends one to GitHub for review (needs a free GitHub account).</p>
+    <div class="offtools"><button class="btn ghost" id="offcopy">Copy list</button><button class="btn ghost" id="offclear">Unhide all</button></div>
     <ul class="offlist">${items.map(x=>`<li><span class="set">${esc(x.set)}, Q${x.n}</span><span class="s">${esc(stemPlain(x.p))}</span>
-      <button class="rm rm2" data-off="${esc(x.id)}" aria-label="Remove report for question ${x.n} of ${esc(x.set)}">Remove</button></li>`).join("")}</ul>`;
+      <span class="acts"><a href="${esc(issueUrl(x))}" target="_blank" rel="noopener">Report</a><button class="rm" data-off="${esc(x.id)}" aria-label="Unhide question ${x.n} of ${esc(x.set)}">Unhide</button></span></li>`).join("")}</ul>`;
   $("#offcopy").onclick=async()=>{
     const txt=offText(items);
     try{ await navigator.clipboard.writeText(txt); status(`Copied ${items.length} question${items.length===1?"":"s"}. Paste the list into a message.`); }
     catch(e){ const ta=document.createElement("textarea"); ta.value=txt; document.body.appendChild(ta); ta.select(); try{ document.execCommand("copy"); status("Copied the list."); }catch(_){ status("Could not copy. Select the text in the list instead."); } ta.remove(); }
   };
-  $("#offclear").onclick=()=>{ const keep=offAll(); offPut([]); renderOff(); status(`Cleared ${keep.length} report${keep.length===1?"":"s"}. <button class="linkbtn" id="offundo">Undo</button>`); $("#offundo").onclick=()=>{ offPut(keep); status(""); renderOff(); }; };
+  $("#offclear").onclick=()=>{ const keep=offAll(); offPut([]); renderOff(); status(`Unhid ${keep.length} question${keep.length===1?"":"s"}. <button class="linkbtn" id="offundo">Undo</button>`); $("#offundo").onclick=()=>{ offPut(keep); status(""); renderOff(); }; };
   document.querySelectorAll("[data-off]").forEach(b=>b.onclick=()=>{ offPut(offAll().filter(x=>x.id!==b.dataset.off)); renderOff(); });
+}
+/* A prefilled new issue on the site's GitHub repository, the same one the bank opens. */
+function issueUrl(x){
+  const stem=stemPlain(x.p).replace(/\s+/g," ").trim(), cut=(t,n)=>t.length>n ? t.slice(0,n).replace(/\s+\S*$/,"")+"…" : t;
+  const title=`[Not in course] ${x.set}, Q${x.n}: ${cut(stem,70)}`;
+  const body=["Reported from Nexus as not in the course content.","",
+    `- Question id: ${x.id}`, `- Course: ${x.course||COURSE}`, `- Week: ${x.w||"not set"} (Block ${x.b||"not set"})`, `- Set: ${x.set}, question ${x.n}`, `- Topic: ${x.c||"not set"}`,"",
+    "Stem:", "> "+cut(stem,600),"", "Why it is not in the course (optional):",""].join("\n");
+  const enc=encodeURIComponent;
+  return `https://github.com/yaz7070/Med--Questions/issues/new?labels=not-in-course&title=${enc(title)}&body=${enc(body)}`;
 }
 /* ---------- wrong answers ---------- */
 const flagIds = () => { try{ const d=JSON.parse(localStorage.getItem(KEY)||"null"); return new Set(d&&Array.isArray(d.cards)?d.cards.map(c=>c.id):[]); }catch(e){ return new Set(); } };
@@ -507,8 +519,9 @@ function setSaved(slug){ try{ return JSON.parse(localStorage.getItem("differenti
 /* Each question whose saved answer is wrong, as a card in the same shape the Flagged list keeps. */
 function wrongCards(){
   if(!BANK) return [];
-  const out=[], seen={};
+  const out=[], seen={}, hid=new Set(offRaw().map(x=>x.id));   // questions hidden as not in course stay off the list
   BANK.questions.forEach(q=>{
+    if(hid.has(BANK.sets[q.s].slug+"#"+q.n)) return;
     const s=BANK.sets[q.s], d=seen[s.slug]!==undefined?seen[s.slug]:(seen[s.slug]=setSaved(s.slug)), r=d&&d.answers&&d.answers["q"+q.n];
     if(!r || r.pick===null || r.pick===undefined || (r.rv||0)!==(q.rv||0) || isRight(q, r.pick)) return;
     const w=q.w||s.w||0;
