@@ -20,7 +20,31 @@
    "a": 2,
    "e": "Correct: C. The investigators did not assign exposure, therefore it’s an Observational design. However they did start by determining who had been exposed, therefore it’s a Cohort design. And they went back into past records to gather the necessary study data, therefore it’s a Retrospective Cohort design.\nA: A case-control study starts from people with and without cancer and looks back at exposure. Right for: comparing cancer cases with controls for past PVC work.\nB: A prospective cohort follows exposed and unexposed people forward from now. Right for: tracking current PVC workers for future cancers.\nD: A cross-sectional study measures exposure and outcome at one point in time. Right for: a one-time survey of workers.\nE: A case series describes a group of patients with no comparison group. Right for: a report of several workers with cancer.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Groups were defined by past PVC exposure from old records, then followed for cancer.",
+      "That is a retrospective cohort."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Study designs",
+      "t": [
+       "|Design|Key feature",
+       "|Prospective cohort|Exposure confirmed as it happens",
+       "|Retrospective cohort|Exposure taken from past records, groups defined by exposure",
+       "|Case-control|Cases compared with controls for past exposure",
+       "|Cross-sectional|Exposure and outcome at one time",
+       "|Case report or series|No control group"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Study design",
@@ -35,7 +59,37 @@
    "a": 3,
    "e": "Correct: D. Randomization is the only study design technique that attempts to balance confounders (both known an unknown) equally between the two comparison groups in a trial.\nA: Double-blinding reduces bias in measuring outcomes, not confounding. Right for: stopping patients and assessors from knowing the group.\nB: Hypothesis testing judges whether a result is due to chance. Right for: deciding if a difference is significant.\nC: A larger sample raises power but does not balance confounders. Right for: lowering the chance of a type II error.\nE: Matching balances only the known factors you match on. Right for: controlling known confounders in a case-control study.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Randomization balances known and unknown confounders between groups."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Ways to handle confounding",
+      "t": [
+       "Randomization is the only method that balances both known and unknown confounders.",
+       "Matching and restriction handle only known ones."
+      ],
+      "out": 1
+     },
+     {
+      "h": "Error and bias terms",
+      "t": [
+       "|Term|Meaning",
+       "|Confounder|Extra variable distorting the true link",
+       "|Lead time|Time screening moves diagnosis earlier",
+       "|Type I error|Finding a difference that isn't real",
+       "|Type II error|Missing a real difference"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Anatomical planes",
@@ -50,7 +104,25 @@
    "a": 4,
    "e": "Correct: E. A coronal plane slices through the body from left to right, creating a front and back portion.\nA: Separating the nostrils needs a sagittal cut. Right for: a midsagittal cut.\nB: Separating the brain from the cord needs a transverse cut. Right for: a transverse cut through the neck.\nC: A coronal cut in front of the ear leaves the auricle on the head. Right for: no case.\nD: Separating the lobule needs a transverse cut through the ear. Right for: a transverse cut.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "A coronal cut separates front from back, so it takes off the tip of the nose."
+     ]
+    },
+    "more": [
+     {
+      "h": "Body planes",
+      "t": [
+       "|Plane|Divides",
+       "|Sagittal|Left and right",
+       "|Coronal|Front and back",
+       "|Transverse or axial|Top and bottom"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Imaging",
@@ -65,7 +137,32 @@
    "a": 2,
    "e": "Correct: C. The powerful magnetic field may cause damage to implanted devices such as cardiac pacemakers and cochlear implants and thus patients with these devices are contraindicated from MR imaging.\nA: Most artificial heart valves are MRI safe. Right for: no case.\nB: Dental fillings may cause artifact but are not a contraindication. Right for: no case.\nD: A hip replacement may cause artifact but is not a contraindication. Right for: no case.\nE: Most vascular stents are MRI safe. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "A pacemaker is a contraindication to MRI."
+     ]
+    },
+    "more": [
+     {
+      "h": "MRI facts",
+      "t": [
+       "Most expensive and slowest to produce an image.",
+       "Contraindicated with cardiac pacemakers, cochlear implants and ferromagnetic implants."
+      ]
+     },
+     {
+      "h": "MRI weightings",
+      "t": [
+       "|Weighting|TE and TR|Best for",
+       "|T1|Both short|Fat, mostly grey and black image",
+       "|T2|Both long|Fluid and damaged tissue, bright",
+       "|Proton density|Short TE, long TR|Cartilage, tendon, joints"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Lymphatic system",
@@ -80,7 +177,26 @@
    "a": 3,
    "e": "Correct: D. Tissue fluid arises from blood filtered through the capillary walls and consists of the small molecules of blood plasma, including water, various ions, nutrient molecules, and respiratory gases. For complex reasons slightly more fluid exits from the arteriole end of each capillary bed than reenters the blood at the venule end. The lymphatic vessels function to collect this excess tissue fluid from the loose connective tissue around capillaries and return it to the bloodstream.\nA: The cardiovascular system carries blood. Right for: moving blood and filtering fluid out at the capillaries.\nB: The digestive system breaks down and absorbs food. Right for: nutrient absorption.\nC: The endocrine system releases hormones. Right for: hormone signalling.\nE: The urinary system filters blood and excretes urine. Right for: fluid and salt balance by the kidney.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The lymphatic system returns leaked interstitial fluid to the blood."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "The lymphatic system",
+      "t": [
+       "Picks up fluid leaked from blood vessels and returns it to the blood.",
+       "Nodes filter lymph and house lymphocytes."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Anatomical movement",
@@ -95,7 +211,27 @@
    "a": 4,
    "e": "Correct: E. The screw-home mechanism is the clockwise motion that drives a screw into a receptacle. When using the right hand, the palm and forearm turn laterally and the palm moves from facing posterior to facing anterior, which is supination.\nA: Abduction moves a limb away from the midline. Right for: raising the arm out to the side.\nB: Adduction moves a limb toward the midline. Right for: bringing the arm back to the side.\nC: Flexion bends a joint. Right for: bending the elbow.\nD: Pronation turns the palm to face back. Right for: unscrewing with the right hand.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Turning the right palm to face forward drives a screw in. That is supination."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Pronation and supination",
+      "t": [
+       "Supination turns the palm to face forward or up.",
+       "Pronation turns it to face back or down."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Imaging",
@@ -113,7 +249,40 @@
    "l": [],
    "img": [
     "../elentra/elentra-w2-quiz-q7-1.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A front-to-back slice that shows bone bright white is a sagittal CT.",
+      "MRI would show more disc detail."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Body planes",
+      "t": [
+       "|Plane|Divides",
+       "|Sagittal|Left and right",
+       "|Coronal|Front and back",
+       "|Transverse or axial|Top and bottom"
+      ]
+     },
+     {
+      "h": "How tissues look on imaging",
+      "t": [
+       "|Tissue|Radiograph",
+       "|Air|Black, but bright on ultrasound",
+       "|Water|Charcoal",
+       "|Soft tissue|Grey",
+       "|Bone|White",
+       "|Metal|White with beam hardening"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Epithelium",
@@ -131,7 +300,28 @@
    "l": [],
    "img": [
     "../elentra/elentra-w2-quiz-q8-2.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Cilia on the surface point to the large airways."
+     ]
+    },
+    "more": [
+     {
+      "h": "Where epithelia sit",
+      "t": [
+       "|Epithelium|Example",
+       "|Simple squamous|Vessels, alveoli",
+       "|Simple cuboidal|Renal tubules",
+       "|Simple columnar|Gut, ciliated in bronchi",
+       "|Stratified squamous|Skin, esophagus",
+       "|Pseudostratified ciliated|Trachea",
+       "|Transitional|Bladder, ureters, urethra"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Muscle tissue",
@@ -149,7 +339,26 @@
    "l": [],
    "img": [
     "../elentra/elentra-w2-quiz-q9-3.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Striated fibers lined up in bundles are skeletal muscle."
+     ]
+    },
+    "more": [
+     {
+      "h": "Three muscle types",
+      "t": [
+       "|Type|Striated|Control|Nuclei",
+       "|Skeletal|Yes|Voluntary|Many, peripheral",
+       "|Cardiac|Yes|Involuntary|One, central",
+       "|Smooth|No|Involuntary|One, central",
+       "Visceral smooth muscle has gap junctions and spontaneous peristalsis. Multiunit needs nerve input, as in the iris."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Connective tissue",
@@ -164,7 +373,27 @@
    "a": 3,
    "e": "Correct: D. D is correct as all types of connective tissue have varying proportions of cell, fibers and non-fiber components to meet the demand of the specific type of connective tissue. For example, dense regular connective tissue is packed with fibers with few cells and little non-fiber components.\nA: Arteries, veins and capillaries are blood vessels. Right for: the parts of the vascular system.\nB: Keratin belongs to epithelium, not connective tissue. Right for: no case.\nC: These are only cells. Right for: the cell part of connective tissue.\nE: These are only fibers and ground substance. Right for: the extracellular parts of connective tissue.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "All connective tissue is built from cells, fibers and non-fiber components in different amounts."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Building blocks of connective tissue",
+      "t": [
+       "Cells such as fibroblasts.",
+       "Fibers: type I collagen, type III reticular fibers, elastin, fibrillin.",
+       "Non-fiber ground substance: proteoglycans and glycoproteins."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Nerve repair",
@@ -179,7 +408,38 @@
    "a": 2,
    "e": "Correct: C. C is correct as the axon of peripheral nerves that are severed have the capacity to grow and extend nerve fibers into a conduit formed from proliferating Schwann cells. If all goes well the nerve fiber will innervate the distal muscle restoring function.\nA: Neurons do not divide. Right for: no case.\nB: Oligodendrocytes myelinate CNS axons. Right for: the CNS, where regrowth is poor.\nD: Schwann cells do not secrete neurotransmitters. Right for: no case.\nE: Astrocytes live in the CNS. Right for: scarring in the brain.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Peripheral axons regrow along proliferating Schwann cells.",
+      "Neurons themselves don't divide."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Peripheral nerve repair",
+      "t": [
+       "Neurons don't divide, but cut peripheral axons can sprout.",
+       "Schwann cells guide the new fibers back to the muscle."
+      ]
+     },
+     {
+      "h": "Myelin and support cells",
+      "t": [
+       "|Cell|Where|Job",
+       "|Schwann cell|PNS|Myelinates one segment of one axon",
+       "|Oligodendrocyte|CNS|Myelinates many axons",
+       "|Astrocyte|CNS|Scaffold, blood-brain barrier",
+       "|Microglia|CNS|Phagocytes",
+       "|Ependymal|Ventricles|Lining, moves CSF"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Action potential",
@@ -194,7 +454,29 @@
    "a": 3,
    "e": "Correct: D. the exit of potassium out of the neuronal cell, down its concentration gradient, is the main event responsible for the hyperpolarization of the cell membrane\nA: The pump keeps gradients but does not cause the undershoot. Right for: the slow upkeep of Na+ and K+ gradients.\nB: Na+ inactivation ends the rising phase. Right for: the peak and start of repolarization.\nC: Ca2+ does not drive the neuronal action potential. Right for: no case.\nE: Na+ moves into the cell, not out. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "During hyperpolarization K+ keeps leaving through slow-closing channels.",
+      "The membrane moves toward the K+ equilibrium potential."
+     ]
+    },
+    "flow": {
+     "h": "The action potential",
+     "s": [
+      "Stimulus :: -70 to -55 mV threshold",
+      "V.G. Na+ channels open, Na+ rushes in :: peak +45 mV",
+      "Na+ channels inactivate, K+ channels open, K+ leaves",
+      "Repolarization back toward -70 mV",
+      "K+ channels close slowly :: hyperpolarize to -90 mV",
+      "Channels reset :: back to -70 mV"
+     ]
+    },
+    "near": [
+     0
+    ]
+   }
   },
   {
    "c": "Bone cells",
@@ -209,7 +491,29 @@
    "a": 2,
    "e": "Correct: C. Osteoclasts form from the fusion of peripheral blood monocytes/macrophages. They are multinucleated, sit in Howship's lacunae and resorb bone (Nicole's Notes, Bone Cells). Osteoblasts deposit matrix and become osteocytes. Osteoclasts do not come from osteoblasts.\nA: Osteoblasts become osteocytes. Right for: osteoblasts.\nB: Osteoprogenitor cells become osteoblasts. Right for: osteoprogenitor cells.\nD: Osteocytes in lacunae come from osteoblasts and have one nucleus. Right for: no case.\nE: Osteoclasts come from monocytes, not osteoblasts. Right for: no case.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Osteoclasts are multinucleated, come from fused monocytes and resorb bone."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Bone cells",
+      "t": [
+       "|Cell|Origin|Job",
+       "|Osteoprogenitor|Marrow stem cell|Becomes osteoblast",
+       "|Osteoblast|Osteoprogenitor|Lays down osteoid",
+       "|Osteocyte|Osteoblast|Senses load, network in matrix",
+       "|Osteoclast|Fused monocytes|Resorbs bone, multinucleated"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Body fluids",
@@ -224,7 +528,27 @@
    "a": 1,
    "e": "Correct: B. Most of the total body water is found in the intracellular fluid. The compartment with the least amount of water id the plasma. The concentration of proteins is higher in the plasma as these molecules are too big to cross the endothelial barrier. The lumen of the GI tract is directly connected to the external environment\nA: Na+ is highest in the ECF, but most body water is in the ICF. Right for: no case.\nC: Plasma holds the least water. Right for: no case.\nD: Proteins are higher in plasma, since they cannot cross the endothelium. Right for: no case.\nE: The GI lumen connects to the outside, so it is external. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Most body water is in the ICF, which is high in K+."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Body fluid compartments",
+      "t": [
+       "Total body water is about 60% of body weight.",
+       "ICF holds most of the water and is high in K+. ECF is high in Na+ and Cl-.",
+       "Normal ECF osmolarity is 290 mOsM."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Homeostasis",
@@ -239,7 +563,24 @@
    "a": 4,
    "e": "Correct: E. In the negative feedback control of body temperature, the sensors detect the change in temperature, which is the controlled variable; the control centre receives signals from the sensors (not effectors) and once the temperature is back to normal, the effectors are shut off via the control centre.\nA: Sensors detect temperature. Effectors act on it. Right for: a statement about sensors.\nB: The control centre gets signals from sensors. Right for: no case.\nC: The controlled variable is temperature. Muscle and vessels are effectors. Right for: a statement about effectors.\nD: Sensors signal the control centre, which signals the effector. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "When the variable is back to normal, the control centre switches the effector off."
+     ]
+    },
+    "more": [
+     {
+      "h": "Negative feedback loop",
+      "t": [
+       "Sensors detect the controlled variable.",
+       "The control centre compares it to the set point.",
+       "Effectors act, and switch off through the control centre once it is back to normal."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Darrow-Yannet",
@@ -257,7 +598,29 @@
    "l": [],
    "img": [
     "../elentra/elentra-w2-quiz-q16-4.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Dehydration loses more water than salt.",
+      "Both ECF and ICF shrink and become more concentrated."
+     ]
+    },
+    "more": [
+     {
+      "h": "Darrow-Yannet patterns",
+      "t": [
+       "|Change|ECF volume|ICF volume|Osmolality",
+       "|Lose water more than salt|Down|Down|Up",
+       "|Gain plain water|Up|Up|Down",
+       "|Gain isotonic fluid|Up|Same|Same",
+       "|Lose isotonic fluid|Down|Same|Same",
+       "Changes always start in the ECF."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Darrow-Yannet",
@@ -275,7 +638,37 @@
    "l": [],
    "img": [
     "../elentra/elentra-w2-quiz-q17-4.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Isotonic fluid expands the ECF without changing osmolality.",
+      "The ICF stays the same."
+     ]
+    },
+    "more": [
+     {
+      "h": "Why isotonic fluid stays out of cells",
+      "t": [
+       "Isotonic fluid adds volume without changing osmolality.",
+       "With no osmotic pull, water doesn't move, so only the ECF expands."
+      ],
+      "out": 1
+     },
+     {
+      "h": "Darrow-Yannet patterns",
+      "t": [
+       "|Change|ECF volume|ICF volume|Osmolality",
+       "|Lose water more than salt|Down|Down|Up",
+       "|Gain plain water|Up|Up|Down",
+       "|Gain isotonic fluid|Up|Same|Same",
+       "|Lose isotonic fluid|Down|Same|Same",
+       "Changes always start in the ECF."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Cell specialization",
@@ -290,7 +683,14 @@
    "a": 2,
    "e": "Correct: C. Answer c) constituently open large pores will destroy the integrity of the cell cytoplasm and lead to cell death\nA: True. Cells that make protein build up their ER. Right for: a real specialization.\nB: True. Microvilli add surface area. Right for: a real specialization.\nD: True. Some cells make pigment to absorb light. Right for: a real specialization.\nE: True. Skeletal muscle fibers form by fusion. Right for: a real specialization.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Permanently open large pores would let the cytoplasm leak out and kill the cell."
+     ]
+    }
+   }
   },
   {
    "c": "Skeletal muscle",
@@ -305,7 +705,28 @@
    "a": 3,
    "e": "Correct: D. The uptake of calcium by the sarcoplasmic reticulum (SR) is mediated by an active transporter. This process required ATP and thus, it is not passive. The T-tubules propagate the depolarization of the membrane (action potential) that will open the calcium channels in the SR. Calcium is released from the SR not the T tubules. Ca++ binds to troponin causing tropomyosin to roll off myosin binding sites found on actin. Myosin attaches to Actin (crossbridge formation) and power stroke occurs. Actin (thin filaments) slides over Myosin (thick filaments) and muscle contracts (sliding filaments – sarcomeres shorten). The length of the myofilaments (thin and thick) doesn’t change but the sarcomeres shorten during muscle contraction.\nA: Ca2+ uptake by the SR is active and uses ATP. Right for: no case.\nB: Ca2+ comes from the SR, not the T-tubules. Right for: no case.\nC: Ca2+ binds troponin, not tropomyosin. Right for: no case.\nE: The filaments slide but do not shorten. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "As a sarcomere relaxes and lengthens, the Z lines move apart.",
+      "SR Ca2+ uptake is active, and Ca2+ binds troponin, not tropomyosin."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "How muscle relaxes",
+      "t": [
+       "Acetylcholinesterase breaks down ACh.",
+       "Ca2+ ATPase pumps Ca2+ back into the SR, which needs ATP.",
+       "Tropomyosin covers the binding sites again."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Excitation-contraction coupling",
@@ -320,7 +741,28 @@
    "a": 1,
    "e": "Correct: B. All the other events happen before the opening of the calcium channels in the SR membrane.\nA: Na+ channels open before SR Ca2+ release. Right for: an earlier step.\nC: The EPP comes before SR Ca2+ release. Right for: an earlier step.\nD: ACh release is the first step at the NMJ. Right for: an earlier step.\nE: T-tubule depolarization comes just before SR Ca2+ release. Right for: an earlier step.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Once SR Ca2+ channels open, Ca2+ frees the binding sites and actin binds myosin."
+     ]
+    },
+    "flow": {
+     "h": "Excitation contraction coupling",
+     "s": [
+      "Muscle AP spreads down T-tubules",
+      "Voltage sensors change shape",
+      "SR lateral sac Ca2+ channels open :: blocked here",
+      "Ca2+ binds troponin",
+      "Tropomyosin rolls off myosin binding sites",
+      "Crossbridges form, filaments slide"
+     ]
+    },
+    "near": [
+     4
+    ]
+   }
   },
   {
    "c": "Biochemistry",
@@ -335,7 +777,29 @@
    "a": 0,
    "e": "Correct: A. Amino acids are the building blocks (monomers) of proteins. Monosaccharides build carbohydrates, nucleotides build nucleic acids, and fatty acids build lipids. Peptides are short chains of amino acids, not the basic unit.\nB: Monosaccharides build carbohydrates. Right for: carbohydrates.\nC: Nucleotides build nucleic acids. Right for: DNA and RNA.\nD: Peptides are short chains of amino acids, not the basic unit. Right for: no case.\nE: Fatty acids build lipids. Right for: lipids.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Amino acids are the building blocks of proteins."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Macromolecules and their building blocks",
+      "t": [
+       "|Macromolecule|Building block",
+       "|Protein|Amino acids",
+       "|Carbohydrate|Monosaccharides",
+       "|Lipid|Fatty acids, glycerol",
+       "|Nucleic acid|Nucleotides"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Biochemistry",
@@ -349,7 +813,29 @@
    "a": 1,
    "e": "Correct: B. Genetic information is stored in nucleic acids (DNA and RNA). Nicole's Notes lists nucleic acids under genetics and protein sequencing (Biochemistry).\nA: Lipids form membranes and store energy. Right for: energy storage and membranes.\nC: Carbohydrates are fuel and structure. Right for: energy.\nD: Proteins are made from genetic code but do not store it. Right for: enzymes and structure.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Genetic information is stored in nucleic acids."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Macromolecules and their building blocks",
+      "t": [
+       "|Macromolecule|Building block",
+       "|Protein|Amino acids",
+       "|Carbohydrate|Monosaccharides",
+       "|Lipid|Fatty acids, glycerol",
+       "|Nucleic acid|Nucleotides"
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {}

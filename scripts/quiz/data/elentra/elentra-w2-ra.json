@@ -20,7 +20,28 @@
    "a": 0,
    "e": "Correct: A. In the nerve cells, action potentials are characterized by the transient opening of voltage-gated sodium channels, leading to a rapid depolarization of the cell membrane. In other excitable cells, other ion channels contribute to the generation of action potentials.\nB: The three phases are depolarization, repolarization and hyperpolarization. Right for: no case.\nC: Opening K+ channels lets K+ leave, which makes the membrane more negative. Right for: the opening of V.G. Na+ channels.\nD: Plasma ion levels do affect firing. High K+ brings neurons closer to threshold. Right for: no case.\nE: Refractory periods limit firing rate. The Na+/K+ pump restores gradients. Right for: a statement about the Na+/K+ pump.\nThe 3 key phases of an action potential are depolarization, repolarization and hyperpolarization. In each of these phases, we observe the opening, closing and inactivation (when applicable) of specific channels.\nThe electrochemical gradient for potassium drives this ion out of the cells when its channels are opened. When positive charges leave the cells, the membrane potential becomes more negative.\nChanges in the concentration of ions in the plasma do affect the generation of action potentials. For example, increasing the plasma concentration of potassium favours the depolarization of excitable cells.\nThe refractory periods are essential to control the frequency of action potentials per unit of time. The sodium-potassium pump restores the gradient of these ions, allowing action potentials to proceed uninterruptedly (at a frequency limited by the refractory periods).",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "An AP is a brief change in membrane potential driven by voltage-gated channels."
+     ]
+    },
+    "flow": {
+     "h": "The action potential",
+     "s": [
+      "Stimulus :: -70 to -55 mV threshold",
+      "V.G. Na+ channels open, Na+ rushes in :: peak +45 mV",
+      "Na+ channels inactivate, K+ channels open, K+ leaves",
+      "Repolarization back toward -70 mV",
+      "K+ channels close slowly :: hyperpolarize to -90 mV",
+      "Channels reset :: back to -70 mV"
+     ]
+    },
+    "near": [
+     4
+    ]
+   }
   },
   {
    "c": "Resting membrane potential",
@@ -36,7 +57,31 @@
    "img": [
     "../elentra/elentra-w2-ra-q2-5.jpg",
     "../elentra/elentra-w2-ra-q2-6.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "High outside K+ means less K+ leaves, so the RMP is less negative."
+     ]
+    },
+    "more": [
+     {
+      "h": "High K+ and the RMP",
+      "t": [
+       "More K+ outside shrinks the gradient, so less K+ leaves through leak channels.",
+       "The RMP becomes less negative, closer to threshold."
+      ]
+     },
+     {
+      "h": "Resting membrane potential",
+      "t": [
+       "RMP is about -70 mV.",
+       "The membrane is very permeable to K+, so leak K+ channels make it negative.",
+       "The pump moves 3 Na+ out and 2 K+ in to keep the gradients."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Myelination",
@@ -50,7 +95,37 @@
    "a": 3,
    "e": "Correct: D. the presence of myelin does not affect the release of neurotransmitter. Myelin increases the membrane resistance by preventing potassium ions from moving out of the cell; a process that speeds up the conductance of an action potential. The presence of myelin forces the positive charges to move rapidly throughout the axon. These charges depolarize the next axonal segment that is covered by myelin strengthening the action potential being conducted. The new incoming positive charges will then “jump” to the next node. This saltatory conduction speeds up the propagation of an action potential. Thus, the loss of myelin in degenerative diseases such as MS, leads to slower and impaired conduction.\nA: Myelin does not affect neurotransmitter release. Right for: no case.\nB: Myelin raises membrane resistance, so its loss lowers it. Right for: no case.\nC: Myelin prevents ion leak. Its loss allows more leak. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Losing myelin removes saltatory conduction, so APs travel slower."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Myelin and speed",
+      "t": [
+       "Myelin insulates the axon so the AP jumps between nodes.",
+       "Losing it removes saltatory conduction, so the signal slows."
+      ]
+     },
+     {
+      "h": "Myelin and support cells",
+      "t": [
+       "|Cell|Where|Job",
+       "|Schwann cell|PNS|Myelinates one segment of one axon",
+       "|Oligodendrocyte|CNS|Myelinates many axons",
+       "|Astrocyte|CNS|Scaffold, blood-brain barrier",
+       "|Microglia|CNS|Phagocytes",
+       "|Ependymal|Ventricles|Lining, moves CSF"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Neuromuscular junction",
@@ -65,7 +140,28 @@
    "a": 4,
    "e": "Correct: E. If we were able to specifically inhibit the VG-sodium channels in the motor end plate, no action potential would be generated by the muscle fiber. This inhibition would not affect the release of acetylcholine or the opening of the VG-calcium channels as these processes are happening in the pre-synaptic cell. If the release of ACh is normal, then the nicotinic receptors in motor end plate will be activated and the muscle will be able to generate an end plate potential. However, since the VG-sodium channels are blocked, the EPPs won’t lead to an action potential.\nA: ACh release happens in the nerve terminal, which still works. Right for: a block of nerve terminal Ca2+ channels.\nB: The EPP comes from nicotinic receptors and still forms. Right for: a block of nicotinic receptors.\nC: These Ca2+ channels are in the nerve terminal, not the end plate. Right for: Lambert-Eaton.\nD: Nicotinic receptors still bind ACh. Right for: myasthenia gravis.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The EPP still forms, but V.G. Na+ channels can't turn it into a muscle AP."
+     ]
+    },
+    "flow": {
+     "h": "Neuromuscular junction",
+     "s": [
+      "AP reaches axon terminal",
+      "V.G. Ca2+ channels open, Ca2+ enters",
+      "ACh released and crosses the cleft",
+      "ACh binds nicotinic receptors :: Na+ in, K+ out",
+      "End plate potential",
+      "V.G. Na+ channels fire a muscle AP"
+     ]
+    },
+    "near": [
+     1
+    ]
+   }
   },
   {
    "c": "Neuromuscular junction",
@@ -80,7 +176,26 @@
    "a": 1,
    "e": "Correct: B. Acetylcholine is the primary neurotransmitter of the neuromuscular junction. This is the neurotransmitter that, upon binding to its nicotinic receptor, initiates the endplate potential that will trigger action potentials resulting in muscle contraction. If a toxin prevents the release of this neurotransmitter, muscle weakness will occur.\nA: Blocking specific motor units would give local weakness, not generalized paralysis. Right for: a local nerve injury.\nC: Acetylcholinesterase inhibition can cause weakness, but it is not how botulinum works. Right for: organophosphate pesticide poisoning.\nD: A faster SR Ca2+ pump would weaken contraction but not stop it. Right for: no case.\nE: Faster choline recycling should not cause weakness. Right for: no case.\nInhibiting acetylcholinesterase activity can also lead to muscle weakness and paralysis if the body cannot overcome this inhibition. That is what we see with pesticides that bind irreversibly to this enzyme. Excessive amounts of acetylcholine can lead to desensitization and inactivation of the nicotinic receptors. This option is somewhat correct, but option B best explains the muscle weakness & paralysis in this case.\nThe calcium ATPase or calcium pump located in the sarcoplasmic reticulum act by pumping calcium back into the reticulum. This is a mechanism by which the muscle cells “relax”. Enhancing the activity of this pump would potentially decrease the force of contraction, but it would not prevent muscle contraction.\nThe reuptake of choline and acetate (acetylcholine products) is limited by the capacity of the transporter but also the number of molecules available. If diet and the release if acetylcholine remains the same, enhancing the activity of the choline transporter should not cause muscle weakness & paralysis.\nIf only specific motor units were blocked, we would most likely observe localized and not generalized weakness & paralysis.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Botulinum toxin blocks ACh release from motor neurons."
+     ]
+    },
+    "flow": {
+     "h": "Botulinum toxin to paralysis",
+     "s": [
+      "Toxin enters the motor nerve terminal",
+      "ACh release is blocked",
+      "No end plate potential",
+      "No muscle AP :: flaccid weakness"
+     ]
+    },
+    "near": [
+     2
+    ]
+   }
   }
  ],
  "objectives": {}
