@@ -17,7 +17,44 @@
    "l": [
     "W5 3.2",
     "W5 3.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A PHQ-9 of 22 is severe depression.",
+      "The plan is pharmacotherapy, CBT and psychiatrist referral."
+     ]
+    },
+    "near": [
+     1,
+     3
+    ],
+    "more": [
+     {
+      "h": "PHQ9 scoring",
+      "t": [
+       "|Score|Severity|Plan",
+       "|0 to 4|Minimal|None",
+       "|5 to 9|Mild|Watchful waiting, repeat at follow-up",
+       "|10 to 14|Moderate|Consider pharmacotherapy or CBT",
+       "|15 to 19|Moderately severe|Pharmacotherapy and CBT",
+       "|20 to 27|Severe|Pharmacotherapy, CBT, psychiatrist referral"
+      ]
+     },
+     {
+      "h": "Grief or depression here",
+      "t": [
+       "His father died five months ago, but worthlessness, missed work, weight loss and feeling his family would be better off without him go beyond expected grief."
+      ]
+     },
+     {
+      "h": "SIG-E-CAPS",
+      "t": [
+       "Sleep, interest, guilt, energy, concentration, appetite, psychomotor, suicidal ideation."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 5",
@@ -34,7 +71,30 @@
    "l": [
     "W5 3.2",
     "W5 2.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A DAST-10 of 7 is a substantial level of problems.",
+      "That calls for intensive assessment and referral."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "DAST-10 scoring",
+      "t": [
+       "|Score|Level|Response",
+       "|0|None|Encouragement and education",
+       "|1 to 2|Low|Feedback and advice",
+       "|3 to 5|Moderate|Feedback and counselling",
+       "|6 to 8|Substantial|Intensive assessment and referral"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 5",
@@ -51,7 +111,37 @@
    "l": [
     "W5 11.1",
     "W5 8.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A 10-year risk of 6% is low.",
+      "Low risk gets lifestyle advice and a retest in 5 years."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Lipid plan by Framingham risk",
+      "t": [
+       "|10-year risk|Plan",
+       "|Under 10% (low)|Lifestyle, retest in 5 years",
+       "|10 to 19% (medium)|Lifestyle, moderate-potency statin",
+       "|20% or more (high)|Lifestyle, high-potency statin, consider aspirin"
+      ]
+     },
+     {
+      "h": "Who gets a lipid panel",
+      "t": [
+       "Men 40 and over, and women 50 and over or postmenopausal, every 5 years.",
+       "Earlier with a compelling risk factor such as ethnicity, obesity or diabetes.",
+       "The panel can be non-fasting."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 5",
@@ -68,7 +158,39 @@
    "l": [
     "W5 7.4",
     "W5 7.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "With pre-, analytical and post-analytical causes ruled out, step 5 is to consult a lab professional."
+     ]
+    },
+    "flow": {
+     "h": "Approach to an unexpected lab result",
+     "s": [
+      "Understand the issue :: compare with related tests, previous values, presentation",
+      "Pre-analytical :: wrong test, prep, collection, transport, processing",
+      "Analytical :: random error, lab mix-up, method",
+      "Post-analytical :: transcription, reporting mix-up, wrong reference interval",
+      "Consult a lab professional",
+      "Consider more testing :: repeat or another method",
+      "Consider the result could be correct"
+     ]
+    },
+    "near": [
+     4,
+     0
+    ],
+    "more": [
+     {
+      "h": "When every check comes back clean",
+      "t": [
+       "After pre-, analytical and post-analytical checks, call a lab professional.",
+       "They can explain the result or suggest another test or method."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 5",
@@ -84,7 +206,35 @@
    "e": "Correct: D. Apoptosis is a controlled suicide program. Dead cells and fragments are devoured before contents leak out, with no inflammation. It is often physiologic, eliminating unwanted cells.\nA: Hyperplasia is an increase in cell number, the opposite of this process. Right for: more cells, as in the endometrium under estrogen.\nB: Metaplasia is a change from one specialized cell type to another. Right for: one cell type replaced by another.\nC: Atrophy is a reduction in cell size or number as an adaptation, not cell death with fragments. Right for: cells that shrink as an adaptation.\nE: Necrosis causes loss of membrane integrity, leakage and inflammation. That fits the second slide, not the first. Right for: the second slide, with leakage and inflammation.\nRed herring: The heart muscle slide with neutrophils is a necrosis distractor. The cleared infection tempts an inflammatory answer, but this slide shows no inflammation.\nTakeaway: Necrosis: membrane loss, leakage, inflammation. Apoptosis: controlled, no inflammation.",
    "l": [
     "W5 9.8"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Shrunken single cells, fragmented nuclei and no inflammation mean apoptosis.",
+      "The heart slide with neutrophils shows necrosis."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Necrosis versus apoptosis",
+      "t": [
+       "|Necrosis|Apoptosis",
+       "|Always pathologic|Often physiologic",
+       "|Membrane bursts, contents leak|Controlled breakdown",
+       "|Inflammation around it|No inflammation"
+      ]
+     },
+     {
+      "h": "Apoptosis keeps the immune system in balance",
+      "t": [
+       "After an infection clears, extra lymphocytes are removed by apoptosis. That is physiologic cell death."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 5",
@@ -101,7 +251,37 @@
    "l": [
     "W5 9.1",
     "W5 9.14"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The thoracic duct drains the legs, abdomen and left arm into the left subclavian and internal jugular veins.",
+      "His right upper quadrant is spared."
+     ]
+    },
+    "near": [
+     2,
+     3
+    ],
+    "more": [
+     {
+      "h": "Lymphatic drainage",
+      "t": [
+       "|Duct|Drains|Empties into",
+       "|Right lymphatic duct|Right head, neck, thorax, upper limb|Right subclavian/internal jugular",
+       "|Thoracic duct|Everything else, about 3/4 of the body|Left subclavian/internal jugular",
+       "Blocked lymphatics cause edema in the region they drain."
+      ]
+     },
+     {
+      "h": "Reading the swelling pattern",
+      "t": [
+       "Both legs, abdomen and left arm all drain to the thoracic duct.",
+       "The right arm, face and chest drain to the right lymphatic duct, so they are spared."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 5",
@@ -116,7 +296,30 @@
    "e": "Correct: C. On an ROC curve, a larger area under the curve means greater effectiveness.\nA: Lower cost does not make a test more effective. Right for: no case.\nB: Prevalence is a property of the population, not of a test. Right for: no case.\nD: A larger area under the curve shows a difference. Right for: two curves with the same area.\nRed herring: Test B's lower cost tempts B. The area under the curve is the measure of effectiveness.",
    "l": [
     "W5 7.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A larger area under the ROC curve means a more effective test."
+     ]
+    },
+    "more": [
+     {
+      "h": "ROC curves",
+      "t": [
+       "The x-axis is the false positive rate (1 minus specificity). The y-axis is sensitivity.",
+       "A larger area under the curve means a more effective test."
+      ]
+     },
+     {
+      "h": "What the curve shows",
+      "t": [
+       "Each point on an ROC curve is one cut-off.",
+       "Cost doesn't change which test discriminates better."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 5",
@@ -132,7 +335,35 @@
    "l": [
     "W5 7.4",
     "W5 6.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "AGREE II rates how rigorously and transparently a guideline was made, on a 7-point scale."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "AGREE II domains",
+      "t": [
+       "Scope and purpose, stakeholder involvement, rigour of development, clarity, applicability, editorial independence.",
+       "Each domain is rated from 1 to 7."
+      ]
+     },
+     {
+      "h": "Appraisal tools",
+      "t": [
+       "|Tool|Use",
+       "|STARD|Reporting checklist for diagnostic accuracy studies",
+       "|QUADAS-2|Rating quality of published diagnostic studies in reviews",
+       "|AGREE II|Rating clinical practice guidelines"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 5",
@@ -147,7 +378,35 @@
    "e": "Correct: A. Anxiety disorder needs sustained symptoms, usually 6 months, that are excessive and interfere with functioning.\nB: One month is not the duration the notes give. Right for: no case.\nC: One year is longer than the notes require. Right for: no case.\nD: About 2 weeks is the usual duration for major depressive disorder. Right for: major depressive disorder.\nRed herring: His interference with work tempts a disorder label now. Three months is short of the usual 6 months.",
    "l": [
     "W5 3.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Anxiety disorder needs sustained symptoms, usually about 6 months.",
+      "About 2 weeks is the usual duration for depression."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Usual duration for diagnosis",
+      "t": [
+       "Depression: about 2 weeks of excessive symptoms that impair function.",
+       "Anxiety: about 6 months."
+      ]
+     },
+     {
+      "h": "What counts as a mental disorder",
+      "t": [
+       "A syndrome of significant disturbance in thinking, emotion or behaviour from an underlying dysfunction.",
+       "Duration and interference with function are key.",
+       "An expectable or culturally approved response to a common loss is not a disorder."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 5",
@@ -163,7 +422,36 @@
    "l": [
     "W5 9.9",
     "W5 9.14"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Bigger cells with no new cells is hypertrophy."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Hypertrophy in the heart",
+      "t": [
+       "Cardiac myocytes are permanent and can't divide, so pressure overload makes them bigger.",
+       "Hyperplasia can't happen in permanent cells."
+      ]
+     },
+     {
+      "h": "Cell adaptations",
+      "t": [
+       "|Adaptation|Change",
+       "|Hyperplasia|More cells",
+       "|Hypertrophy|Bigger cells",
+       "|Atrophy|Smaller or fewer cells",
+       "|Metaplasia|One cell type replaced by another"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 6",
@@ -180,7 +468,38 @@
    "l": [
     "W6 2.4",
     "W6 3.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A smooth, fluid-filled sac that collapses when drained is a cyst."
+     ]
+    },
+    "near": [
+     0,
+     3
+    ],
+    "more": [
+     {
+      "h": "Signs of a simple cyst",
+      "t": [
+       "Well demarcated, smooth margins, fluid-filled on ultrasound.",
+       "It collapses when the fluid is drained."
+      ]
+     },
+     {
+      "h": "Benign breast lumps",
+      "t": [
+       "|Lesion|Clues",
+       "|Fibroadenoma|Single, firm, mobile, well circumscribed, benign neoplasm",
+       "|Cyst|Fluid-filled, smooth margins, collapses when drained",
+       "|Fibrocystic change|Lumpy, tender breasts that vary with the cycle",
+       "|Abscess|Pus, acute inflammation, usually bacterial",
+       "|Fat necrosis|After trauma"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 6",
@@ -197,7 +516,36 @@
    "l": [
     "W6 7.11",
     "W6 3.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A first-degree relative with colorectal cancer takes him out of average-risk FIT screening."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Who is out of CRC FIT screening",
+      "t": [
+       "Past CRC or adenomatous polyps, IBD, symptoms such as anemia or bowel change, a first-degree relative with CRC, or a hereditary syndrome."
+      ]
+     },
+     {
+      "h": "Average-risk cancer screening",
+      "t": [
+       "|Cancer|Who|How",
+       "|Colorectal|50 to 74|FIT every 2 years, or scope every 10 years",
+       "|Breast|Women 50 to 74|Mammogram every 2 years",
+       "|Cervical|Women 25 to 70|Pap every 3 years",
+       "|Lung|55 to 74, heavy smokers|Low-dose CT yearly",
+       "|Prostate|Controversial|PSA every 2 to 4 years, 55 to 69"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 6",
@@ -214,7 +562,35 @@
    "l": [
     "W6 7.11",
     "W6 8.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Cervical screening starts at 25, with a Pap every 3 years.",
+      "She is 23, so she waits."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Cervical screening",
+      "t": [
+       "Sexually active women 25 to 70, Pap every 3 years.",
+       "Stop at 70 with 3 or more negative tests in 10 years.",
+       "HPV vaccination does not replace screening."
+      ]
+     },
+     {
+      "h": "Cervical precursors and prevention",
+      "t": [
+       "HPV vaccination prevents infection, and the Pap test screens for cervical pre-cancer.",
+       "Pap tests run from 25 to 70, every 3 years."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 6",
@@ -231,7 +607,47 @@
    "l": [
     "W6 7.5",
     "W6 6.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Late-onset common cancers on one side with shared lifestyle factors is familial cancer.",
+      "Her risk is 2 to 3 times the general population."
+     ]
+    },
+    "near": [
+     2,
+     0
+    ],
+    "more": [
+     {
+      "h": "Familial pattern clues",
+      "t": [
+       "Common cancers, late onset, one primary each, shared lifestyle.",
+       "First-degree relatives have 2 to 3 times the general risk."
+      ]
+     },
+     {
+      "h": "How cancers arise in families",
+      "t": [
+       "|Type|Share|Feature",
+       "|Sporadic|70 to 85%|Somatic mutation, not passed on",
+       "|Familial|10 to 20%|2 to 3x risk in first-degree relatives",
+       "|Hereditary|5 to 10%|Germline mutation in every cell, Mendelian"
+      ]
+     },
+     {
+      "h": "Red flags for hereditary cancer",
+      "t": [
+       "- Early onset: breast under 50, ovarian under 60",
+       "- Multiple primaries in one person, such as bilateral breast, or breast and ovarian",
+       "- Several relatives over generations on one side",
+       "- A typical pattern of cancer types",
+       "- Ethnic background, such as BRCA1/2 in Ashkenazi Jewish families"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 6",
@@ -248,7 +664,40 @@
    "l": [
     "W6 12.1",
     "W6 10.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "He is lost in the system and feels his culture isn't understood.",
+      "The Indigenous health navigator offers advocacy and counselling for that."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Indigenous health navigator",
+      "t": [
+       "Advocacy to navigate the health system, and counselling.",
+       "Social workers offer similar support for any patient."
+      ]
+     },
+     {
+      "h": "The cancer care team",
+      "t": [
+       "|Professional|Role",
+       "|Primary care|Screening, symptom relief, counselling, referrals",
+       "|Medical oncologist|Chemotherapy, endocrine and targeted therapy",
+       "|Radiation oncologist|Radiation for local control and symptoms",
+       "|General surgeon|Biopsy, removal, node dissection",
+       "|Gynecologic surgeon|Fertility and pregnancy options, prophylactic surgery",
+       "|Social worker, navigator|Advocacy, counselling, support",
+       "|Palliative care|Relieve suffering, improve quality of life"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 6",
@@ -265,7 +714,41 @@
    "l": [
     "W6 7.7",
     "W6 2.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "HHV8 causes Kaposi sarcoma, usually in people with HIV."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Viruses and HIV",
+      "t": [
+       "|Virus|Cancer",
+       "|HHV8|Kaposi sarcoma, usually with HIV",
+       "|EBV|Nasopharyngeal, Burkitt, Hodgkin, post-transplant",
+       "|HTLV-1|Adult T-cell lymphoma",
+       "HIV immunosuppression also raises non-Hodgkin lymphoma risk."
+      ]
+     },
+     {
+      "h": "Infections that cause cancer",
+      "t": [
+       "|Agent|Cancer",
+       "|Southeast Asian liver fluke|Cholangiocarcinoma",
+       "|Schistosoma|Bladder",
+       "|H. pylori|Gastric",
+       "|HBV, HCV|Hepatocellular carcinoma",
+       "|HPV|Cervical, anal, oropharyngeal",
+       "|EBV|Nasopharyngeal, Burkitt, Hodgkin"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 6",
@@ -281,7 +764,26 @@
    "l": [
     "W6 7.4",
     "W6 7.3"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A second rapid change turning a premalignant cell malignant is transformation."
+     ]
+    },
+    "flow": {
+     "h": "Two stage clonal expansion model",
+     "s": [
+      "Initiation :: healthy cell becomes premalignant",
+      "Promotion :: premalignant cells proliferate",
+      "Transformation :: second rapid change, malignant cell",
+      "Progression :: malignant cell to clinical cancer"
+     ]
+    },
+    "near": [
+     3
+    ]
+   }
   },
   {
    "c": "Week 6",
@@ -297,7 +799,40 @@
    "l": [
     "W6 7.2",
     "W6 4.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Poorly coordinated differentiation is anaplasia."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Four defining features of cancer cells",
+      "t": [
+       "|Feature|Meaning",
+       "|Clonality|One cell gives rise to many malignant cells",
+       "|Autonomy|Growth resists normal regulation",
+       "|Anaplasia|Differentiation poorly or not coordinated",
+       "|Metastasis|Spread to other parts of the body"
+      ]
+     },
+     {
+      "h": "Hallmarks of cancer",
+      "t": [
+       "- Self-sufficient growth signals",
+       "- Insensitivity to anti-growth signals",
+       "- Evasion of apoptosis, often p53",
+       "- Limitless replication through telomerase",
+       "- Sustained angiogenesis",
+       "- Tissue invasion and metastasis"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 6",
@@ -312,7 +847,31 @@
    "e": "Correct: B. Canadian cancer mortality ranks lung, colorectum, pancreas, breast, then prostate.\nA: Breast ranks fourth in Canadian mortality. Right for: fourth in Canadian cancer deaths.\nC: Prostate ranks fifth. Right for: fifth in Canadian cancer deaths.\nD: Stomach ranks third in worldwide mortality, not Canadian. Right for: third in worldwide cancer deaths.\nRed herring: The reporter's claim tempts breast. Stomach is the worldwide third.",
    "l": [
     "W6 7.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Canadian cancer mortality runs lung, colorectum, pancreas, breast, prostate."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Cancer in Canada",
+      "t": [
+       "|Rank|Incidence|Mortality",
+       "|1|Lung|Lung",
+       "|2|Breast|Colorectum",
+       "|3|Colorectum|Pancreas",
+       "|4|Prostate|Breast",
+       "|5|Bladder|Prostate",
+       "1 in 2 Canadians develop cancer and 1 in 4 die of it."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 6",
@@ -328,7 +887,26 @@
    "l": [
     "W6 3.2",
     "W6 7.11"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "High-risk women, including 25% or more lifetime risk, get breast MRI plus mammography."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Who gets high-risk breast screening",
+      "t": [
+       "Known mutation carrier or a first-degree relative of one, lifetime risk 25% or more, or chest radiation before 30 at least 8 years ago.",
+       "They get annual MRI plus mammogram from 30."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 7",
@@ -345,7 +923,41 @@
    "l": [
     "W7 8.2",
     "W7 8.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "He has not voided in 18 hours and has an enlarged prostate.",
+      "Urinary retention is the Pee in DIMESPPP."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Delirium triggers: DIMESPPP",
+      "t": [
+       "- Drugs: benzodiazepines, anticholinergics, antihistamines, narcotics, antipsychotics, alcohol",
+       "- Infection",
+       "- Metabolic: sodium, calcium, high glucose",
+       "- Environmental",
+       "- Structural: CNS events",
+       "- Pee: UTI, retention",
+       "- Poo: constipation, impaction",
+       "- Pain: uncontrolled, or its medication"
+      ]
+     },
+     {
+      "h": "Urinary retention and delirium",
+      "t": [
+       "Retention is a common reversible trigger in older men, especially with an enlarged prostate.",
+       "A bladder scan confirms it, and draining the bladder often clears the confusion."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 7",
@@ -362,7 +974,37 @@
    "l": [
     "W7 10.1",
     "W7 9.8"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The physiotherapist assesses falls risk, gait aid needs and fear of falling."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Falls team roles",
+      "t": [
+       "|Who|Role",
+       "|Physiotherapist|Falls risk, gait aid, fear of falling, mobility",
+       "|Pharmacist|Medication review, aids for adherence",
+       "|Dietitian|Nutrition and protein needs",
+       "|Social worker|Safety, caregiver strain, living options"
+      ]
+     },
+     {
+      "h": "Causes of falls",
+      "t": [
+       "Falls are almost always multifactorial. Never write \"mechanical fall.\"",
+       "Intrinsic: poor balance, weakness, chronic illness, poor vision, cognitive impairment.",
+       "Extrinsic: medications, alcohol, poor lighting, loose carpets, uneven ground, stairs, pets, weather."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 7",
@@ -378,7 +1020,49 @@
    "e": "Correct: A. For BPSD, the notes list SSRIs such as citalopram and escitalopram for pharmacologic management, with antipsychotics as a last resort.\nB: Antipsychotics are a last resort, and Choosing Wisely advises against them as first choice for BPSD. Right for: a last resort in BPSD.\nC: Anticholinergics are high-risk drugs that cause falls and drowsiness. Right for: no case.\nD: Choosing Wisely advises against benzodiazepines as first choice for agitation. Right for: no case.\nE: Doubling her cholinesterase inhibitor is not in the BPSD plan. Right for: no case.\nRed herring: Her daughter's request tempts an antipsychotic, and the nurse's suggestion tempts a sedative. The notes put SSRIs before antipsychotics.\nTakeaway: BPSD: non-drug first with DICE, then SSRIs, antipsychotics last.",
    "l": [
     "W7 7.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Non-drug measures failed, so an SSRI such as citalopram comes next.",
+      "Antipsychotics are a last resort."
+     ]
+    },
+    "flow": {
+     "h": "DICE for BPSD",
+     "s": [
+      "Describe the symptoms",
+      "Investigate causes :: pain, drugs, constipation, urinary retention",
+      "Create a plan :: non-drug first, such as music or activities",
+      "Evaluate whether it worked",
+      "Drugs last :: SSRIs, then antipsychotics as a last resort"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Drugs for BPSD",
+      "t": [
+       "SSRIs such as citalopram or escitalopram first.",
+       "Antipsychotics only as a last resort.",
+       "Avoid anticholinergics and benzodiazepines in older adults."
+      ]
+     },
+     {
+      "h": "High-risk drug classes in older adults",
+      "t": [
+       "|Class|Problems|Examples",
+       "|Opioids|Addiction, falls, cognition|Morphine, Tylenol 3",
+       "|Benzodiazepines|Falls, cognition, addiction|Lorazepam, diazepam",
+       "|Anticholinergics|Falls, drowsiness, dizziness|Dimenhydrinate, amitriptyline",
+       "|Beta-blockers|Falls, fatigue, dizziness|Atenolol, bisoprolol",
+       "|Antipsychotics|Weight gain, CVD, parkinsonism|Risperidone, haloperidol"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 7",
@@ -395,7 +1079,48 @@
    "l": [
     "W7 6.3",
     "W7 6.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "LMN signs in one myotome after back strain localize to a spinal root."
+     ]
+    },
+    "flow": {
+     "h": "Localizing weakness by pattern",
+     "s": [
+      "Hemibody, face or cranial nerves :: brain",
+      "All four limbs :: cervical cord",
+      "Both legs :: thoracic cord or lumbar roots",
+      "Eyes and swallowing :: NMJ",
+      "Generalized proximal :: muscle"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "UMN or LMN",
+      "t": [
+       "|Sign|UMN|LMN",
+       "|Reflexes|Brisk|Reduced or absent",
+       "|Plantar|Extensor|Flexor or absent",
+       "|Tone|Spastic|Normal",
+       "|Atrophy|No|Yes",
+       "|Fasciculations|No|May be present"
+      ]
+     },
+     {
+      "h": "Single root weakness",
+      "t": [
+       "LMN signs in one myotome, often after back strain, point to a nerve root.",
+       "Foot and big toe lift weakness fits L5."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 7",
@@ -412,7 +1137,38 @@
    "l": [
     "W7 6.5",
     "W7 6.4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Language trouble with right face and arm UMN signs localizes to the brain.",
+      "Onset over minutes is hyperacute, which fits stroke."
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Time course narrows the DDx",
+      "t": [
+       "|Course|Time|DDx",
+       "|Hyperacute|Seconds to minutes|Stroke, migraine aura, trauma",
+       "|Acute|Hours to days|Inflammation, infection",
+       "|Subacute|Days to weeks|Inflammation, infection, tumour, toxic",
+       "|Chronic|Months to years|Degenerative, hereditary"
+      ]
+     },
+     {
+      "h": "Stroke versus migraine aura",
+      "t": [
+       "Both are hyperacute. Aura resolves over minutes, and stroke does not.",
+       "She stopped her blood thinner despite atrial fibrillation, which adds risk of a clot to the brain."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 7",
@@ -429,7 +1185,40 @@
    "l": [
     "W7 10.3",
     "W7 10.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "He needs full care, and the family needs help with cost.",
+      "Nursing homes and LTC give full care with Ontario subsidies."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Living options for older adults",
+      "t": [
+       "|Option|What it offers|Cost",
+       "|Seniors apartment|Independent unit, activities|Private pay",
+       "|Retirement home|Meals, laundry, cleaning|Expensive private pay",
+       "|Nursing home or LTC|Full care|Personal funds plus Ontario subsidies"
+      ]
+     },
+     {
+      "h": "Who does what for older adults",
+      "t": [
+       "|Professional|Main role",
+       "|Pharmacist|Med review, renal dosing, interactions, dosettes and blister packs",
+       "|OT|Function, mobility, cognition, home safety, community resources",
+       "|PT|Fall risk, gait aid, fear of falling",
+       "|Dietitian|Nutrition risk, protein needs, supplements",
+       "|Social worker|Caregiver burden, future planning, living options"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 7",
@@ -445,7 +1234,42 @@
    "l": [
     "W7 1.6",
     "W7 9.6"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Aging lowers immune function, so infections can come without fever."
+     ]
+    },
+    "more": [
+     {
+      "h": "Aging and immunity",
+      "t": [
+       "Older adults have weaker antibody responses to vaccines, afebrile infections and less skin reaction to allergens."
+      ]
+     },
+     {
+      "h": "Atypical presentations in older adults",
+      "t": [
+       "|Disease|Atypical picture",
+       "|Rapid AF|Anorexia, fatigue, falls",
+       "|Acute MI|Abdominal pain, nausea, functional decline, delirium",
+       "|Hyperthyroidism|New AF, weakness, apathy, delirium",
+       "|Appendicitis|Diffuse pain, dysuria, tachypnea, delirium",
+       "|Depression|No sadness, appetite and sleep change"
+      ]
+     },
+     {
+      "h": "Key age-related changes",
+      "t": [
+       "- Heart: max HR falls (200 minus age), stiffer ventricles, less sympathetic response",
+       "- Volume: less thirst, less ADH sensitivity, weaker urine concentration",
+       "- Vitals: more orthostatic hypotension, weaker thermoregulation",
+       "- Immune: weaker vaccine response, afebrile infections"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 7",
@@ -460,7 +1284,23 @@
    "e": "Correct: D. The notes list females who naturally have a child after 40 among features of centenarians.\nA: Healthy aging lists a BMI of 24-30. Right for: no case.\nB: Healthy aging advises no snacking between meals. Right for: no case.\nC: Low neuroticism, not high, is linked to longevity. Right for: no case.\nRed herring: A low BMI sounds healthy, but the notes give 24-30.",
    "l": [
     "W7 1.1"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The notes list women who naturally have a child after 40 among centenarian features."
+     ]
+    },
+    "more": [
+     {
+      "h": "Who reaches 100",
+      "t": [
+       "Centenarians are about 1 in 10,000, 5 women to 1 man.",
+       "Linked factors: lean men, non-smokers, women who naturally had a child after 40, a first-degree relative who reached very old age, low neuroticism and high extraversion, longevity genes."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 7",
@@ -476,7 +1316,35 @@
    "l": [
     "W7 5.3",
     "W7 5.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The PHQ-2 cut-off is 3, so his score is a positive screen."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Depression screening cut-offs",
+      "t": [
+       "|Tool|Cut-off",
+       "|PHQ-2|3",
+       "|PHQ-9|10",
+       "Screen everyone over 60 and anyone newly admitted to long-term care."
+      ]
+     },
+     {
+      "h": "Depression screening tools",
+      "t": [
+       "PHQ-2 (cutoff 3), PHQ-9 (cutoff 10), GDS-15 or GDS-30, and the Cornell Scale for Depression in Dementia.",
+       "A positive screen needs a DSM-5 history to make the diagnosis."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 7",
@@ -491,7 +1359,40 @@
    "e": "Correct: B. Left hemifield information from each eye travels to the right optic tract. A right optic tract lesion loses the left hemifield in both eyes.\nA: The right hemifield travels in the left optic tract. Right for: a left optic tract lesion.\nC: Loss of both outer halves fits a chiasm lesion, which she does not have. Right for: an optic chiasm lesion.\nD: A single eye loss comes from the optic nerve, before the chiasm. Right for: a left optic nerve lesion.\nRed herring: A right-sided lesion tempts right-sided loss. The tracts carry the opposite hemifield.",
    "l": [
     "W7 6.2"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The right optic tract carries the left visual field from both eyes.",
+      "A right tract lesion loses the left hemifield in each eye."
+     ]
+    },
+    "flow": {
+     "h": "Visual pathway",
+     "s": [
+      "Retina",
+      "Optic nerve :: one eye only",
+      "Optic chiasm",
+      "Optic tract :: carries the opposite visual field from both eyes",
+      "Lateral geniculate nucleus",
+      "Optic radiation",
+      "Primary visual cortex in the occipital lobe"
+     ]
+    },
+    "near": [
+     0
+    ],
+    "more": [
+     {
+      "h": "Field loss by lesion site",
+      "t": [
+       "Before the chiasm, loss is in one eye only.",
+       "After the chiasm, the opposite half field is lost in both eyes. That is homonymous hemianopia."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Week 8",
@@ -508,7 +1409,55 @@
    "l": [
     "W8 O45",
     "W8 O46"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Fluconazole inhibits CYP2C9, which metabolizes warfarin.",
+      "Warfarin levels and INR rise."
+     ]
+    },
+    "flow": {
+     "h": "Fluconazole to bleeding",
+     "s": [
+      "Fluconazole inhibits CYP2C9",
+      "Less warfarin is metabolized",
+      "Warfarin levels rise",
+      "INR climbs :: bruising and bleeding"
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Potent CYP inhibitors and inducers",
+      "t": [
+       "|Enzyme|Inhibitors|Inducers",
+       "|CYP1A2|Ciprofloxacin, fluvoxamine|Cigarette smoke",
+       "|CYP2C9|Fluconazole, amiodarone|Rifampin, phenytoin",
+       "|CYP2D6|Fluoxetine, bupropion|Corticosteroids",
+       "|CYP3A4|Ketoconazole, itraconazole, erythromycin, clarithromycin, protease inhibitors|Phenytoin, carbamazepine, rifampin, St. John's Wort"
+      ]
+     },
+     {
+      "h": "Induction or inhibition",
+      "t": [
+       "- Inhibition lowers clearance, so levels rise and toxicity follows",
+       "- Induction raises clearance, so levels fall and the drug fails",
+       "- For a prodrug the effects flip",
+       "- Changed elimination is the most common cause of adverse interactions"
+      ]
+     },
+     {
+      "h": "Why warfarin doses vary",
+      "t": [
+       "Warfarin dose varies 16-fold and its therapeutic window is narrow.",
+       "Variants in VKORC1 and CYP2C9 explain much of the spread."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 8",
@@ -525,7 +1474,49 @@
    "l": [
     "W8 O46",
     "W8 O38"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A TCA plus an antihistamine adds up anticholinergic effects.",
+      "That is a pharmacodynamic interaction causing delirium."
+     ]
+    },
+    "flow": {
+     "h": "Amitriptyline plus antihistamine",
+     "s": [
+      "Both block acetylcholine",
+      "Effects add :: pharmacodynamic interaction",
+      "Dry mouth, urinary retention, fast heart rate",
+      "Confusion and hallucinations :: delirium"
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "PK or PD interaction",
+      "t": [
+       "|Type|What changes|Example",
+       "|Pharmacokinetic|How the body handles the drug: absorption, metabolism, elimination|Ciprofloxacin raises theophylline",
+       "|Pharmacodynamic|Drugs with matching or opposing effects|ACE inhibitor plus spironolactone raises potassium",
+       "Other PD pairs: TCAs with antihistamines (delirium), MAOIs with cold medicine or cheese (hypertension), stacked antithrombotics (GI bleeding)."
+      ]
+     },
+     {
+      "h": "High-risk drug classes in older adults",
+      "t": [
+       "|Class|Problems|Examples",
+       "|Opioids|Addiction, falls, cognition|Morphine, Tylenol 3",
+       "|Benzodiazepines|Falls, cognition, addiction|Lorazepam, diazepam",
+       "|Anticholinergics|Falls, drowsiness, dizziness|Dimenhydrinate, amitriptyline",
+       "|Beta-blockers|Falls, fatigue, dizziness|Atenolol, bisoprolol",
+       "|Antipsychotics|Weight gain, CVD, parkinsonism|Risperidone, haloperidol"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 8",
@@ -542,7 +1533,37 @@
    "l": [
     "W8 O36",
     "W8 O35"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Tacrolimus is metabolized by CYP3A5, which varies genetically.",
+      "The notes say African Americans need about twice the dose."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Tacrolimus and CYP3A5",
+      "t": [
+       "Tacrolimus is metabolized by CYP3A5, which varies genetically.",
+       "The notes say African Americans need about twice the dose."
+      ]
+     },
+     {
+      "h": "Sex and race in prescribing",
+      "t": [
+       "- Women: lower zolpidem metabolism, more morning sedation and impaired driving",
+       "- Women: more statin myopathy, more ACE inhibitor cough, more QT prolongation",
+       "- Asians: 2x the rosuvastatin level of Caucasians at the same dose",
+       "- African Americans: about 2x the tacrolimus dose",
+       "- Black Canadians: ACE inhibitors work less well as monotherapy"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 8",
@@ -559,7 +1580,48 @@
    "l": [
     "W8 O53",
     "W8 O52"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "He knows, has a plan and has help, but keeps things as they are.",
+      "That is inertia."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Barriers to deprescribing",
+      "t": [
+       "|Barrier|Meaning",
+       "|Awareness|Doesn't know the drug is unneeded",
+       "|Inertia|Knows but keeps the status quo",
+       "|Self-efficacy|Doesn't feel able to stop it",
+       "|Feasibility|No time, resources or support"
+      ]
+     },
+     {
+      "h": "Deprescribing",
+      "t": [
+       "- Supervised withdrawal of an inappropriate medication",
+       "- Targets: changed guidelines, new comorbidities, polypharmacy, palliative care",
+       "- Barriers: awareness, inertia, self-efficacy, feasibility"
+      ]
+     },
+     {
+      "h": "Polypharmacy and cascades",
+      "t": [
+       "- Polypharmacy: at least 5 to 10 medications",
+       "- More drugs mean more cost, ADRs, interactions, nonadherence and admissions",
+       "- A prescribing cascade treats a drug's side effect with another drug",
+       "- Review at least yearly, with the bottles, and at transitions of care",
+       "- Look for duplicates and cascades, cut what is not needed, simplify"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 8",
@@ -576,7 +1638,27 @@
    "l": [
     "W8 O54",
     "W8 O15"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Once-daily dosing makes the regimen simpler and helps adherence."
+     ]
+    },
+    "more": [
+     {
+      "h": "STEPS for prescribing decisions",
+      "t": [
+       "|Letter|Question",
+       "|Safety|Family history of ADRs, adherence, toxicity monitoring",
+       "|Tolerability|How well the patient tolerates it, quality of life",
+       "|Effectiveness|Evidence it helps them live longer than alternatives",
+       "|Price|Insurance coverage, generics over brands",
+       "|Simplicity|Once a day beats twice a day for adherence"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 8",
@@ -593,7 +1675,41 @@
    "l": [
     "W8 O43",
     "W8 O42"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Tinnitus after one small aspirin dose is intolerance, an unpredictable non-immune ADR."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Intolerance versus idiosyncrasy",
+      "t": [
+       "Intolerance: a usual effect at an unusually low dose, as with tinnitus after one small aspirin.",
+       "Idiosyncratic: an abnormal reaction, often genetic, such as G6PD hemolysis."
+      ]
+     },
+     {
+      "h": "Kinds of adverse drug reaction",
+      "t": [
+       "|Group|Kind|Notes example",
+       "|Immunologic|Antibody or T cell mediated|Drug allergy",
+       "|Predictable|Pharmacological side effect|Dry mouth from antihistamines",
+       "|Predictable|Secondary side effect|Thrush on antibiotics",
+       "|Predictable|Toxicity|Hepatotoxicity from methotrexate",
+       "|Predictable|Drug-drug interaction|Seizure from theophylline with erythromycin",
+       "|Predictable|Overdose|Seizure from too much lidocaine",
+       "|Unpredictable|Pseudoallergic|Anaphylactoid reaction to radiocontrast",
+       "|Unpredictable|Idiosyncratic|Hemolysis in G6PD deficiency after primaquine",
+       "|Unpredictable|Intolerance|Tinnitus after one small dose of aspirin"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 8",
@@ -608,7 +1724,37 @@
    "e": "Correct: B. Ṫ Ṫ is two, p.o. is orally, q.i.d. is four times a day, and a.c. is before meals.\nA: Once a day is q.d. and bedtime is q.h.s. Right for: ii p.o. q.d. q.h.s.\nC: After meals is p.c., not a.c. Right for: ii p.o. q.i.d. p.c.\nD: Every four hours is q.4h and as needed is prn. Right for: i p.o. q.4h prn.\nRed herring: His last drug after meals tempts p.c. The order says a.c., before meals.",
    "l": [
     "W8 O28"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Two tablets by mouth, four times a day, before meals."
+     ]
+    },
+    "near": [
+     2
+    ],
+    "more": [
+     {
+      "h": "Before and after meals",
+      "t": [
+       "a.c. means before meals. p.c. means after meals.",
+       "q.i.d. means four times a day."
+      ]
+     },
+     {
+      "h": "Prescription abbreviations",
+      "t": [
+       "|Short|Meaning|Short|Meaning",
+       "|O.D.|Right eye|q.d.|Once a day",
+       "|O.S.|Left eye|b.i.d.|Twice a day",
+       "|O.U.|Both eyes|t.i.d.|Three times a day",
+       "|q.t.t.|Drop|q.i.d.|Four times a day",
+       "|q.h.s.|Before bed|q.o.d.|Every other day"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 8",
@@ -624,7 +1770,48 @@
    "l": [
     "W8 O6",
     "W8 O4"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A reversible competitive antagonist shifts the curve right, so potency drops.",
+      "Max response is unchanged, so efficacy stays the same."
+     ]
+    },
+    "flow": {
+     "h": "Reading a shifted dose-response curve",
+     "s": [
+      "Does the curve's top fall? :: efficacy (Emax) lost, non-competitive",
+      "Does the curve slide right with the same top? :: potency lost, competitive",
+      "More agonist overcomes a competitive block :: not a non-competitive one"
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Competitive versus non-competitive",
+      "t": [
+       "|Antagonist|Curve|Potency|Efficacy",
+       "|Competitive (reversible)|Shifts right|Lower|Same",
+       "|Non-competitive|Max drops|Same|Lower"
+      ]
+     },
+     {
+      "h": "Agonists and antagonists",
+      "t": [
+       "|Drug|What it does",
+       "|Full agonist|Complete activation",
+       "|Partial agonist|Less than full effect. Acts as an agonist alone, as an antagonist beside a full agonist",
+       "|Inverse agonist|Lowers the number of active receptors",
+       "|Competitive antagonist|Lowers potency (EC50 shifts right), Emax unchanged",
+       "|Non-competitive antagonist|Lowers efficacy (Emax falls), EC50 unchanged",
+       "|Positive allosteric modulator|Helps the agonist bind"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 8",
@@ -639,7 +1826,38 @@
    "e": "Correct: A. The Biologic and Genetic Therapies Directorate reviews vaccines and biologics.\nB: The Therapeutics Product Directorate reviews drugs. Right for: drug submissions.\nC: The PMPRB sets price ceilings for patented drugs. Right for: price ceilings for patented drugs.\nD: CADTH evaluates value for money. Right for: value for money.\nRed herring: The Therapeutics Product Directorate sounds broad. Vaccines go to the biologics directorate.",
    "l": [
     "W8 O21"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "The Biologic and Genetic Therapies Directorate reviews vaccines and biologics."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Health Canada's review branches",
+      "t": [
+       "|Directorate|Reviews",
+       "|Therapeutic Products Directorate|Drugs",
+       "|Biologic and Genetic Therapies Directorate|Vaccines, biologics"
+      ]
+     },
+     {
+      "h": "Who does what with a new drug",
+      "t": [
+       "|Body|Role",
+       "|Health Canada (HPFB)|Approves on quality, safety and efficacy",
+       "|PMPRB|Sets price ceilings for patented drugs",
+       "|CADTH|Judges value for money",
+       "|pCPA|Negotiates price with the company",
+       "|Drug plans|Set formularies and reimbursement rules"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Week 8",
@@ -655,7 +1873,37 @@
    "l": [
     "W8 O47",
     "W8 O21"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "Phase I is the first study in humans, often about 20 male volunteers aged 21 to 30."
+     ]
+    },
+    "near": [
+     1
+    ],
+    "more": [
+     {
+      "h": "Phase I",
+      "t": [
+       "The first study in humans, often about 20 male volunteers aged 21 to 30.",
+       "Phase II tests patients with the disease, phase III compares with standard care."
+      ]
+     },
+     {
+      "h": "Stages of drug development",
+      "t": [
+       "|Stage|Who",
+       "|Pre-clinical|Lab and animal work, toxicity",
+       "|Phase I|About 20 healthy male volunteers aged 21 to 30",
+       "|Phase II|Patients",
+       "|Phase III|Head-to-head with standard care",
+       "|Phase IV|Post-market surveillance"
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {
