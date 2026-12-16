@@ -19,7 +19,36 @@
    "a": 0,
    "e": "Correct: A. As outlined in the Hippocratic Corpus, specifically Volume I (Ancient Medicine. Airs, Waters, Places) and Volume II (Prognostic. Regimen in Acute Diseases. The Sacred Disease. The Art. Breaths. Law. Decorum. Physician), the four humors of Hippocratic medicine are black bile (Greek: μέλαινα χολή, melaina chole), yellow bile (Greek: ξανθη χολή, xanthe chole), phlegm (Greek: φλέγμα, phlegma), and blood (Greek: αἷμα, haima). Each corresponds to one of the traditional four temperaments. Based on Hippocratic medicine, it was believed that the four humors were to be in balanced proportions with regard to amount and strength of each humor for a body to be healthy.\nB: Pneuma and water were not humors. Right for: no case.\nC: Pneuma and water were not humors, and yellow bile is missing. Right for: no case.\nD: Water was not a humor, and phlegm is missing. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The four humours were blood, phlegm, yellow bile and black bile."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Humoral theory",
+      "t": [
+       "Health meant balance among four humours: blood, yellow bile, black bile and phlegm.",
+       "Pneuma and water were not humours."
+      ]
+     },
+     {
+      "h": "Figures in the history of medicine",
+      "t": [
+       "|Who|Known for",
+       "|Hippocrates|Rejected magical healing, doctor as diagnostician",
+       "|Galen|Set Hippocratic medicine in anatomy and physiology",
+       "|William Osler|Doctor-patient relationship, bedside manner",
+       "Humoral theory had four humours: blood, yellow bile, black bile and phlegm."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "History of medicine",
@@ -33,7 +62,24 @@
    "a": 1,
    "e": "Correct: B. Gazing at a patient's urine collected in a urine-flask was one of the few methods that physicians had of studying the condition of a patient’s interior organs. Along with urine wheels (charts), the physician looked to the thickness and colour of urine as a way to understand internal disease processes. It was an indicator of the profession. The chief task and skill of early medicine lay in correctly “reading” a urine: arriving at a full diagnosis and competent prognosis by gazing studiously at an ample specimen.\nA: The stethoscope came centuries later, in the 1800s. Right for: the tool linked to bedside physical exam in the modern era.\nC: Leeches were used for bloodletting, but they did not mark the physician's expertise. Right for: no case.\nD: The scalpel belonged to surgeons, who were a separate trade. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "The urine-flask was the medieval physician's symbol of expertise."
+     ]
+    },
+    "more": [
+     {
+      "h": "The medieval urine-flask",
+      "t": [
+       "Physicians judged urine colour and thickness to read the state of internal organs.",
+       "Urine wheels, or charts, matched colours to conditions."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Cultural competence",
@@ -47,7 +93,36 @@
    "a": 1,
    "e": "Correct: B. Family members may not be able to be objective when interpreting, and may not accurately convey the patient's words/wishes/feelings.\nA: Statement 1 is false. Family members may not be objective and may not convey the patient's words. Right for: no case.\nC: Statement 1 is false. A trained interpreter is better than a family member. Right for: no case.\nD: Statement 2 is false. Cross-cultural misunderstandings do harm clinical outcomes. Right for: no case.\nCross-cultural misunderstandings have been shown to negatively impact clinical outcomes.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Both statements are false.",
+      "Family interpreters are not ideal, and misunderstandings can harm outcomes."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Why family interpreters fall short",
+      "t": [
+       "Family may not stay objective and may not pass on the patient's words or wishes accurately.",
+       "Cross-cultural misunderstanding can affect measured outcomes, not just trust."
+      ],
+      "out": 1
+     },
+     {
+      "h": "Family members as interpreters",
+      "t": [
+       "Using a child to interpret can limit what a patient shares and burdens the child.",
+       "A professional interpreter is the usual choice."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Epidemiologic transition",
@@ -62,7 +137,27 @@
    "a": 1,
    "e": "Correct: B. B is false. In the delayed degenerative diseases stage, cardiovascular disease and cancer are not cured. They stay the leading causes of death, but prevention delays their onset and treatment prolongs survival (Nicole's Notes, Epidemiological Transition). The pestilence and famine stage is dominated by malnutrition and infectious disease, the receding pandemics stage includes parts of the Caribbean, and later stages have lower fertility.\nA: True, per Elentra's key. This stage is dominated by malnutrition and infectious disease. Right for: describing the pestilence and famine stage.\nC: True. Parts of the Caribbean sit in the receding pandemics stage. Right for: describing the receding pandemics stage.\nD: True. Later stages bring lower fertility. Right for: describing the final stage.\nE: One statement, B, is false. Right for: a question where every statement is true.",
    "explainedBy": "nexus",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "In the delayed degenerative stage, CVD and cancer are not cured.",
+      "They stay the leading causes of death, while prevention delays onset and treatment prolongs survival."
+     ]
+    },
+    "more": [
+     {
+      "h": "The epidemiological transition",
+      "t": [
+       "|Stage|Pattern|Life expectancy",
+       "|Pestilence and famine|Malnutrition and infection|35",
+       "|Receding pandemics|Infections fall, chronic disease appears|50",
+       "|Degenerative and man-made diseases|Chronic disease overtakes infection|60",
+       "|Delayed degenerative diseases|CVD and cancer lead, onset delayed|70+"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Causation",
@@ -80,7 +175,27 @@
    "l": [],
    "eimg": [
     "../elentra/elentra-w1-quiz-q5-0.jpg"
-   ]
+   ],
+   "xp": {
+    "how": {
+     "t": [
+      "A necessary cause must be present, so it appears in every causal pie for the disease."
+     ]
+    },
+    "near": [
+     3
+    ],
+    "more": [
+     {
+      "h": "Necessary and sufficient causes",
+      "t": [
+       "A necessary cause must be present for the disease to occur, so it sits in every causal pie.",
+       "A sufficient cause is a full set of factors that produces the disease by itself."
+      ],
+      "out": 1
+     }
+    ]
+   }
   },
   {
    "c": "Patient context",
@@ -95,7 +210,39 @@
    "a": 1,
    "e": "Correct: B. Proximal context involves those elements of a patient's home, work, or social life that have an influence on their health. Distal context involves a patient's background, beliefs, community or society in which they live. COVID-19 and cultural background would be elements of distal context. Physical fitness and degree of illness or health are not context, but rather direct elements of the patient's health.\nA: A pandemic is part of the wider society. Right for: distal context.\nC: Fitness is a direct part of the patient's health, not context. Right for: no case.\nD: Degree of illness is the patient's health itself, not context. Right for: no case.\nE: Cultural background is part of distal context. Right for: distal context.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Employment is part of work life, which is proximal context.",
+      "The pandemic and cultural background are distal."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Proximal and distal context",
+      "t": [
+       "|Context|Includes",
+       "|Proximal|Home, work, social life: employment, finances, family",
+       "|Distal|Background, beliefs, community, society, culture"
+      ]
+     },
+     {
+      "h": "Patient centered clinical method",
+      "t": [
+       "- 1. Exploring both disease and illness experiences, including FIFE",
+       "- 2. Understanding the whole person, both modifiable and non-modifiable contexts",
+       "- 3. Finding common ground on problems, goals, roles and decisions",
+       "- 4. Incorporating prevention and health promotion",
+       "- 5. Enhancing the patient-physician relationship",
+       "- 6. Being realistic"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Patient centred method",
@@ -110,7 +257,30 @@
    "a": 2,
    "e": "Correct: C. Limiting unnecessary tests is an important consideration in the diagnostic pathway, however is NOT part of the Patient Centred Clinical Method\nA: True. This is a PCCM component. Right for: a PCCM component.\nB: True. This is a PCCM component. Right for: a PCCM component.\nD: True. This is a PCCM component. Right for: a PCCM component.\nE: True. Exploring disease uses the history and exam, which is part of PCCM. Right for: a PCCM component.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Limiting tests belongs to the diagnostic pathway and Choosing Wisely, not the PCCM."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Patient centered clinical method",
+      "t": [
+       "- 1. Exploring both disease and illness experiences, including FIFE",
+       "- 2. Understanding the whole person, both modifiable and non-modifiable contexts",
+       "- 3. Finding common ground on problems, goals, roles and decisions",
+       "- 4. Incorporating prevention and health promotion",
+       "- 5. Enhancing the patient-physician relationship",
+       "- 6. Being realistic"
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Rational prescribing",
@@ -125,7 +295,29 @@
    "a": 4,
    "e": "Correct: E. All of these are correct HOWEVER the first step - without which the other steps are moot - is problem identification and careful diagnosis.\nA: Monitoring comes last, once treatment has started. Right for: step 6 of the WHO 6 steps.\nB: Setting a goal comes after the problem is defined. Right for: step 2 of the WHO 6 steps.\nC: Weighing benefit and risk comes when choosing a treatment. Right for: step 3 of the WHO 6 steps.\nD: Availability is checked when choosing a treatment. Right for: step 3 of the WHO 6 steps.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Step 1 of rational prescribing is defining the patient's problem.",
+      "Every later step depends on it."
+     ]
+    },
+    "flow": {
+     "h": "WHO 6 steps of rational prescribing",
+     "s": [
+      "1. Patient's problem :: symptoms, diagnosis, patient factors",
+      "2. Therapeutic objective :: curative, symptomatic, preventative",
+      "3. Treatment choice :: contraindications, interactions, other drugs",
+      "4. Start treatment :: write the prescription",
+      "5. Give patient information :: instructions, warnings",
+      "6. Monitor treatment :: continue, adjust, stop"
+     ]
+    },
+    "near": [
+     1
+    ]
+   }
   },
   {
    "c": "Choosing Wisely",
@@ -140,7 +332,27 @@
    "a": 4,
    "e": "Correct: E. To reduce financial and volume burden on health care system and answer the specific clinical question, you need to have a clear indication for tests. Routine and additional tests for reassurance have been shown to be overuse of health care system.\nA: Extra tests as a precaution are overuse. Right for: no case.\nB: Daily routine panels are overuse. Right for: no case.\nC: Choosing Wisely asks for a clear reason in each case. Right for: no case.\nD: Broad panels raise cost and volume. Right for: no case.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "Every test needs a clear reason that could change management."
+     ]
+    },
+    "more": [
+     {
+      "h": "Choosing Wisely, for learners",
+      "t": [
+       "- Consider the least invasive test first.",
+       "- Only order tests that will change management.",
+       "- Discuss with patients whether tests are needed.",
+       "- Ask if you think a test was ordered unnecessarily.",
+       "- Don't order tests just for the learning experience.",
+       "- Don't order tests in anticipation of preceptor preference."
+      ]
+     }
+    ]
+   }
   },
   {
    "c": "Choosing Wisely",
@@ -155,7 +367,38 @@
    "a": 0,
    "e": "Correct: A. Given that this is a low risk procedure, there is no indication to order bloodwork, do a Chest Xray or urinalysis or multiple baseline tests. Pre-op tests in a low risk patient have been shown in the literature to be normal usually, do not impact or change surgery time or outcomes, and do not reduce patient anxiety about their procedure. Check out Choosing Wisely Canada, drop the pre-op.\nB: The decision to operate does not rest on routine tests in a healthy patient. Right for: a patient with a condition that the test could change.\nC: Routine pre-op tests in low-risk patients do not reduce complications. Right for: no case.\nD: Baseline tests for long-term monitoring are not a reason to order pre-op tests. Right for: no case.\nE: False positives are a harm of overtesting, but the main point is that results rarely change management. Right for: a reason against testing that is true but secondary.",
    "explainedBy": "elentra",
-   "l": []
+   "l": [],
+   "xp": {
+    "how": {
+     "t": [
+      "In a healthy patient before low-risk surgery, these tests rarely change management."
+     ]
+    },
+    "near": [
+     4
+    ],
+    "more": [
+     {
+      "h": "Pre-op tests in low-risk surgery",
+      "t": [
+       "For a healthy patient having a low-risk procedure, routine pre-op bloodwork, urinalysis and chest x-ray are usually normal.",
+       "They rarely change the operation or its outcome."
+      ],
+      "out": 1
+     },
+     {
+      "h": "Choosing Wisely, for learners",
+      "t": [
+       "- Consider the least invasive test first.",
+       "- Only order tests that will change management.",
+       "- Discuss with patients whether tests are needed.",
+       "- Ask if you think a test was ordered unnecessarily.",
+       "- Don't order tests just for the learning experience.",
+       "- Don't order tests in anticipation of preceptor preference."
+      ]
+     }
+    ]
+   }
   }
  ],
  "objectives": {}
