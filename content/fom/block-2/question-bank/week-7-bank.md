@@ -3,7 +3,7 @@ title: "Week 7 questions: Aging"
 description: "Every Week 7 question in the bank: Aging."
 ---
 
-<p class="moved">This page moved. <a href="/question-bank/#w7">Go to Week 7 in the question bank</a>.</p>
+<p class="moved">This page moved. <a href="/fom/question-bank/#w7">Go to Week 7 in the question bank</a>.</p>
 
 <script>(function(){var a=document.querySelector(".moved a");if(a)location.replace(a.href);})();</script>
 

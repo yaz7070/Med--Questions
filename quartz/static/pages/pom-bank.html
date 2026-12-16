@@ -1,0 +1,1788 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Question bank</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<!-- Fonts load without holding up the first paint, so the page never sits blank. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Inter+Tight:wght@600;700;800&display=swap" media="print" onload="this.media='all'">
+<style>
+/* Nexus question bank. Source: scripts/quiz/bank.html (build.py copies it to quartz/static/pages/ with bank-data.json).
+   Every weekly question sits in one pool, tagged by block, week and source. Answers save under the
+   question's own set ("differential-<slug>", "q<n>"), the same place the old weekly pages used, so
+   home and block progress, flags ("<slug>#<n>") and reports keep working. */
+:root{
+  --bg:#faf9f6;--paper:#ffffff;--ink:#201e19;--muted:#615d54;--faint:#6f6b62;--line:#e5e1d6;--soft:#f3f1eb;
+  --ok:#1d7a46;--okw:#e7f4ec;--bad:#b42318;--badw:#fcecea;--tick:#e4e2dc;
+  --b1:#0b8f6a;--b2:#4f46c8;--b3:#b02a72;--b4:#c2560c;--pri:#2f62d6;--pri-ink:#fff;
+  --accent:var(--pri);
+  --display:"Inter Tight","Atkinson Hyperlegible Next","Segoe UI",system-ui,-apple-system,sans-serif;
+  --body:"Atkinson Hyperlegible Next","Segoe UI",system-ui,-apple-system,sans-serif;
+  --r:12px;--shadow:0 1px 2px rgba(32,30,25,.04),0 4px 14px rgba(32,30,25,.05);
+  /* Feature colours, the same as "What's in Nexus" on the home page (--f-* in custom.scss). */
+  --f-adapt:#6d3fd8;--f-heat:#b7791f;--f-wrong:#b42318;--f-flag:#9a6d00;--f-mode:#0a7a93;--f-new:#615d54;
+}
+:root[data-theme="dark"]{
+  --bg:#0f1217;--paper:#171b23;--ink:#eceef3;--muted:#a4acbc;--faint:#848c9c;--line:#2c3241;--soft:#1f2430;
+  --ok:#5ccf8f;--okw:#13301f;--bad:#f2877c;--badw:#3a1c1a;--tick:#30353e;
+  --b1:#3ed6a6;--b2:#a49df6;--b3:#f08fc4;--b4:#ff9a5c;--pri:#5b8bff;--pri-ink:#0f1217;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25);color-scheme:dark;
+  --f-adapt:#b49bff;--f-heat:#f2b84b;--f-wrong:#ff8a80;--f-flag:#f0c454;--f-mode:#5ccbe3;--f-new:#a4acbc}
+[data-b="1"]{--accent:var(--b1)}[data-b="2"]{--accent:var(--b2)}[data-b="3"]{--accent:var(--b3)}[data-b="4"]{--accent:var(--b4)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p{margin:0}
+button{font:inherit;color:inherit}
+.wrap{max-width:1480px;margin:0 auto;padding:26px max(16px,env(safe-area-inset-right)) 64px max(16px,env(safe-area-inset-left));display:flex;flex-direction:column;gap:20px}
+.wrap.narrow{max-width:820px}
+.qgrid{display:flex;flex-direction:column;gap:18px}
+.qstem,.qside{display:flex;flex-direction:column;gap:18px;min-width:0}
+.keys{display:none;font-size:12.5px;color:var(--faint);line-height:1.9}
+.keys kbd{font:inherit;font-weight:700;font-size:12px;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 5px;background:var(--paper);color:var(--muted)}
+@media (hover:hover) and (pointer:fine){.keys{display:block}}
+@media (min-width:1100px){
+  .wrap.ses{max-width:1440px}
+  .qgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+  .qstem{position:sticky;top:16px;max-height:calc(100vh - 32px);max-height:calc(100svh - 32px);overflow:auto}
+  .qstem .stem{max-width:none}
+  .qstem .imgs img{max-height:min(460px,52vh)}
+}
+.context{color:var(--faint);font-size:14px;font-weight:600}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(28px,4.6vw,40px);line-height:1.05;letter-spacing:-.025em}
+.lede{color:var(--muted);max-width:62ch;margin-top:6px}
+h2.ph{font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:-.01em}
+.ph-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.ph-note{font-size:14px;color:var(--faint)}
+.linkbtn{background:none;border:0;padding:2px 0;color:var(--pri);font-weight:700;font-size:14px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.linkbtn:focus-visible{outline:2px solid var(--pri);outline-offset:2px;border-radius:3px}
+
+/* ---------- Builder ---------- */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:22px;align-items:start}
+.col{display:flex;flex-direction:column;gap:18px;min-width:0}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:18px 18px 20px;display:flex;flex-direction:column;gap:12px}
+.srcs{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:start}
+/* Elentra card: a main checkbox with Readiness and Self-assessment sub-checkboxes inside it. */
+.srcgrp{border:1.5px solid var(--line);border-radius:12px;background:var(--paper);overflow:hidden}
+.srcgrp.on{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 7%,var(--paper))}
+.srcgrp .src{border:0;border-radius:0;background:none;width:100%}
+.srcgrp .src[aria-checked]:hover{background:color-mix(in srgb,var(--pri) 5%,transparent)}
+.subs{display:grid;gap:2px;padding:0 8px 8px 38px}
+.sub{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:0;border-radius:9px;padding:7px 8px;cursor:pointer;font:inherit;color:inherit}
+.sub:hover{background:var(--soft)}
+.sub:focus-visible{outline:2px solid var(--pri);outline-offset:-2px}
+.sub .bx{--accent:var(--pri);flex:none;width:18px;height:18px}
+.sub .t{flex:1;font-size:15px}
+.sub .cnt{font-family:var(--display);font-weight:700;color:var(--muted);font-size:14px}
+.sub[aria-checked="false"] .t{color:var(--muted)}
+.src{position:relative;display:flex;gap:12px;align-items:flex-start;text-align:left;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--paper);cursor:pointer}
+.src:hover:not(:disabled){border-color:var(--pri)}
+.src[aria-pressed="true"]{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 7%,var(--paper))}
+.src:disabled{cursor:default;opacity:.6}
+.src:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
+.src .bx{flex:none;margin-top:2px}
+.src b{display:block;font-family:var(--display);font-size:16px}
+.src small{display:block;color:var(--muted);font-size:13.5px;line-height:1.4;margin-top:2px}
+.src .cnt{margin-left:auto;font-family:var(--display);font-weight:700;color:var(--muted);font-size:14px;white-space:nowrap}
+.bx{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:6px;border:2px solid var(--faint);background:var(--paper);color:var(--pri-ink)}
+.bx::after{content:"";width:10px;height:6px;border-left:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:translateY(-1px) rotate(-45deg);opacity:0}
+[aria-pressed="true"]>.bx,[aria-checked="true"]>.bx{background:var(--accent);border-color:var(--accent)}
+[aria-pressed="true"]>.bx::after,[aria-checked="true"]>.bx::after{opacity:1}
+[aria-checked="mixed"]>.bx{border-color:var(--accent);background:var(--accent)}
+[aria-checked="mixed"]>.bx::after{opacity:1;width:10px;height:0;border-left:0;transform:none}
+.src .bx{--accent:var(--pri)}
+
+.blocks{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.blk{border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:14px;background:var(--paper);display:flex;flex-direction:column;overflow:hidden}
+.blk-h{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:0;padding:12px 14px 10px;cursor:pointer;border-bottom:1px solid var(--line)}
+.blk-h:hover{background:color-mix(in srgb,var(--accent) 6%,var(--paper))}
+.blk-h:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.blk-h .t{min-width:0;flex:1;line-height:1.25}
+.blk-h b{display:block;font-family:var(--display);font-size:15.5px}
+.blk-h small{display:block;color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cnt{font-family:var(--display);font-weight:700;font-size:13.5px;color:var(--muted);white-space:nowrap}
+.wks{display:flex;flex-direction:column;padding:4px}
+.wkb{position:relative;display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:none;border:0;border-radius:9px;padding:8px 10px;cursor:pointer}
+.wkb:hover{background:var(--soft)}
+.wkb:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.wkb .wn{flex:none;font-family:var(--display);font-weight:700;font-size:13px;color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--paper));border-radius:5px;padding:1px 6px;min-width:34px;text-align:center}
+.wkb .wt{flex:1;min-width:0;font-size:15px;line-height:1.3}
+.wkb .pg{flex:none;width:30px;height:4px;border-radius:999px;background:var(--tick);overflow:hidden}
+.wkb .pg i{display:block;height:100%;background:var(--accent);border-radius:999px}
+.wkb .cnt{min-width:2.2em;text-align:right}
+.wkb[aria-checked="false"] .wt{color:var(--muted)}
+
+.side{position:sticky;top:14px;display:flex;flex-direction:column;gap:14px}
+.match{display:flex;align-items:baseline;gap:8px}
+.match b{font-family:var(--display);font-weight:800;font-size:44px;line-height:1;letter-spacing:-.03em}
+.match span{color:var(--muted)}
+.mix{font-size:13.5px;color:var(--muted);line-height:1.45}
+.lbl{font-size:13px;font-weight:700;color:var(--faint);letter-spacing:.02em;text-transform:uppercase}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{white-space:nowrap;border:1.5px solid var(--line);background:var(--paper);border-radius:9px;padding:6px 11px;font-size:14px;font-weight:700;color:var(--muted);cursor:pointer;display:inline-flex;gap:6px;align-items:baseline}
+.seg button small{font-weight:400;color:var(--faint);font-size:12.5px}
+.seg button:hover{border-color:var(--pri)}
+.seg button[aria-pressed="true"]{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 9%,var(--paper));color:var(--ink)}
+.seg button[aria-pressed="true"] small{color:var(--muted)}
+.seg button:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
+.howmany{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.howmany input{width:76px;font:inherit;font-weight:700;font-size:16px;padding:6px 10px;border:1.5px solid var(--line);border-radius:9px;background:var(--paper);color:var(--ink)}
+.howmany input:focus{outline:2px solid var(--pri);outline-offset:1px}
+.start{font-family:var(--display);font-weight:700;font-size:17px;padding:13px 18px;border:0;border-radius:11px;background:var(--pri);color:var(--pri-ink);cursor:pointer;width:100%;white-space:nowrap;box-shadow:var(--shadow-pri)}
+.start:disabled{box-shadow:none}
+.start:hover:not(:disabled){filter:brightness(.93)}
+.start:disabled{opacity:.4;cursor:default}
+.start:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.why0{font-size:13.5px;color:var(--bad);min-height:1em}
+.mbar{display:none}
+.sess{gap:10px}
+.golist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.srow2{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:12px;padding:10px 10px 10px 14px}
+.srow2 .t{flex:1;min-width:0;line-height:1.35}
+.srow2 b,.past b{font-family:var(--display);font-size:15.5px;margin-right:6px}
+.srow2 small,.past small{display:block;color:var(--muted);font-size:13px}
+.btn.sm{padding:7px 14px;font-size:14px}
+.xbtn{border:0;background:none;color:var(--faint);font-size:20px;line-height:1;padding:6px 8px;border-radius:8px;cursor:pointer;white-space:nowrap}
+.xbtn:hover{color:var(--bad);background:var(--badw)}
+.xbtn.armed{font-size:13px;font-weight:700;color:var(--bad);background:var(--badw)}
+.pastd summary{display:flex;justify-content:space-between;align-items:baseline;cursor:pointer;list-style:none}
+.pastd summary::-webkit-details-marker{display:none}
+.pastd summary .ph::before{content:"▸";display:inline-block;margin-right:8px;color:var(--faint);transition:transform .15s ease}
+.pastd[open] summary .ph::before{transform:rotate(90deg)}
+.past{margin-top:6px}
+.past td{vertical-align:middle}
+.past td:nth-child(2){text-align:right;white-space:nowrap;padding:9px 14px}
+.past td:last-child{width:1%}
+.pc{font-family:var(--display);font-weight:800;font-size:17px}
+.pc.hi{color:var(--ok)}.pc.mid{color:var(--b4)}.pc.lo{color:var(--bad)}
+/* What to do: build your own, a practice test or the final exam */
+.kind{display:flex;gap:4px;background:var(--soft);border-radius:11px;padding:4px}
+.kind button{flex:1 1 auto;white-space:nowrap;border:0;background:none;border-radius:8px;padding:8px 4px;font-family:var(--display);font-weight:700;font-size:13.5px;color:var(--muted);cursor:pointer;line-height:1.2}
+.kind button:hover{color:var(--ink)}
+.kind button[aria-pressed="true"]{background:var(--paper);color:var(--ink);box-shadow:0 1px 3px rgba(32,30,25,.12)}
+.kind button:focus-visible{outline:2px solid var(--pri);outline-offset:1px}
+.modehelp{font-size:13px;color:var(--faint);margin-top:6px}
+.tlist{display:flex;flex-direction:column;gap:8px}
+.tgrp{font-size:13px;font-weight:700;color:var(--faint);letter-spacing:.02em;text-transform:uppercase;margin:6px 0 -2px}
+.trow{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:var(--paper);border:1.5px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:12px 14px;cursor:pointer}
+.trow:hover{border-color:var(--pri);border-left-color:var(--accent)}
+.trow[aria-checked="true"]{border-color:var(--pri);border-left-color:var(--accent);background:color-mix(in srgb,var(--pri) 7%,var(--paper))}
+.trow:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
+.trow .rd{flex:none;width:20px;height:20px;border-radius:50%;border:2px solid var(--faint);display:grid;place-items:center}
+.trow[aria-checked="true"] .rd{border-color:var(--pri)}
+.trow[aria-checked="true"] .rd::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--pri)}
+.trow .t{flex:1;min-width:0;line-height:1.3}
+.trow b{display:block;font-family:var(--display);font-size:16px}
+.trow small{display:block;color:var(--muted);font-size:13.5px}
+.trow .tp{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:5px;font-size:13px;color:var(--muted);white-space:nowrap}
+.trow .tp .pg{width:64px;height:4px;border-radius:999px;background:var(--tick);overflow:hidden}
+.trow .tp .pg i{display:block;height:100%;background:var(--accent)}
+.study{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:14.5px;line-height:1.5;display:flex;flex-direction:column;gap:2px}
+.study .sl{font-size:12px;font-weight:700;color:var(--faint);letter-spacing:.03em;text-transform:uppercase}
+.study b{font-family:var(--display)}
+.tick.ans{background:color-mix(in srgb,var(--pri) 55%,var(--tick))}
+.srow .stitle{flex:1;min-width:0;display:flex;align-items:center;gap:8px;justify-content:center;font-size:14.5px;color:var(--muted)}
+.srow .stitle b{font-family:var(--display);color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prow{display:flex;align-items:center;gap:14px}
+.prow .bar{flex:1}
+.prow .stats{flex:none;font-size:14px;gap:14px}
+.shead{gap:8px!important}
+.chead .qn{font-family:var(--display);font-weight:800;font-size:15px;color:var(--ink);margin-right:4px}
+.card .stem{font-size:18px;line-height:1.65}
+.opt{min-height:52px}
+@media (max-width:620px){.srow .stitle{display:none}.prow .stats span+span{display:none}}
+.mtag{font-size:12.5px;font-weight:700;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 9px}
+.strike.gone{display:none}
+.kind.mob{display:none}
+@media (max-width:860px){
+  .kind.mob{display:flex}
+  .side .kind{display:none}
+  .layout.pick .side{order:-1}
+}
+@media (max-width:620px){.trow .bn{display:none}}
+
+/* ---------- Session ---------- */
+.shead{display:flex;flex-direction:column;gap:10px}
+.srow{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.back{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;border:1px solid var(--line);background:var(--paper);border-radius:9px;padding:6px 12px;font-weight:700;font-size:14px;cursor:pointer}
+.back:hover{border-color:var(--pri)}
+.back:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
+.stats{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px;color:var(--muted)}
+.stats b{color:var(--ink);font-weight:700}
+.bar{height:6px;border-radius:999px;background:var(--tick);overflow:hidden}
+.bar span{display:block;height:100%;width:0;background:var(--pri);border-radius:999px;transition:width .25s ease}
+.map summary{cursor:pointer;color:var(--pri);font-weight:600;font-size:14px;width:max-content;list-style:none;padding:2px 0}
+.map summary::-webkit-details-marker{display:none}
+.map summary::before{content:"▸";display:inline-block;margin-right:6px;transition:transform .15s ease}
+.map[open] summary::before{transform:rotate(90deg)}
+.ticks{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.tick{width:14px;height:14px;border:0;border-radius:4px;background:var(--tick);padding:0;cursor:pointer}
+.tick:hover{background:var(--faint)}
+.tick.ok{background:var(--ok)}.tick.bad{background:var(--bad)}
+.tick.cur{outline:2px solid var(--ink);outline-offset:2px}
+.card{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:16px;box-shadow:var(--shadow);padding:26px;display:flex;flex-direction:column;gap:18px}
+.chead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.tag{font-size:13px;font-weight:700;color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--paper));padding:3px 9px;border-radius:5px}
+.tag.src{color:var(--muted);background:var(--soft)}
+.tag.src.el{color:var(--pri);background:color-mix(in srgb,var(--pri) 10%,var(--paper))}
+.chead-r{display:flex;align-items:center;gap:12px}
+.qn{font-family:var(--display);font-weight:700;font-size:15px;color:var(--faint)}
+.ankibtn{white-space:nowrap;font-size:13.5px;font-weight:700;color:var(--muted);background:transparent;border:1.5px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.ankibtn::before{content:"";width:9px;height:11px;background:currentColor;clip-path:polygon(0 0,100% 30%,0 60%);border-left:2px solid currentColor;box-sizing:content-box}
+.ankibtn:hover{border-color:var(--accent);color:var(--accent)}
+.ankibtn[aria-pressed="true"]{border-color:var(--accent);background:var(--soft);color:var(--accent)}
+.stem{font-size:18.5px;line-height:1.6;white-space:pre-line;max-width:70ch}
+.hint{font-size:13px;color:var(--faint)}
+.opts{display:flex;flex-direction:column;gap:10px}
+.optrow{display:flex;gap:8px;align-items:stretch}
+.optrow .opt{flex:1;min-width:0}
+.opt{display:flex;gap:14px;align-items:center;text-align:left;width:100%;background:var(--paper);border:1.5px solid var(--line);border-radius:var(--r);padding:12px 16px;font-size:16.5px;line-height:1.45;cursor:pointer;transition:border-color .12s ease,background .12s ease}
+.opt:hover:not(:disabled){border-color:var(--accent);background:var(--soft)}
+.opt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.opt:disabled{cursor:default}
+.opt .k{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:6px;background:var(--soft);color:var(--accent);font-family:var(--display);font-weight:700;font-size:14px}
+.opt.sel{border-color:var(--accent);background:var(--soft)}
+.opt.sel .k{background:var(--accent);color:var(--paper)}
+.imgs{display:flex;flex-wrap:wrap;gap:10px}
+.imgs img{max-width:100%;max-height:460px;border-radius:10px;border:1px solid var(--line);background:#fff}
+.imgs a{display:block;max-width:100%;cursor:zoom-in}
+.lk.multi{width:auto;padding:0 8px;border-radius:11px}
+.opt.right{border-color:var(--ok);background:var(--okw)}
+.opt.right .k{background:var(--ok);color:var(--paper)}
+.opt.right.missed{border-style:dashed;background:var(--paper)}
+.opt.right.missed .k{background:var(--paper);color:var(--ok);box-shadow:inset 0 0 0 2px var(--ok)}
+.opt.right.missed::after{content:"Missed";margin-left:auto;flex:none;font-size:12.5px;font-weight:700;color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badw)}
+.opt.wrong .k{background:var(--bad);color:var(--paper)}
+.strike{flex:none;width:44px;border:1.5px solid var(--line);border-radius:var(--r);background:var(--paper);color:var(--faint);font-size:14px;cursor:pointer;display:grid;place-items:center}
+.strike:hover{border-color:var(--accent);color:var(--accent)}
+.strike[aria-pressed="true"]{background:var(--soft);color:var(--ink)}
+.optrow.struck .opt>span:last-child{text-decoration:line-through;color:var(--faint)}
+.optrow.struck .opt .k{opacity:.45}
+.fb{background:var(--bg);border-radius:var(--r);padding:18px 20px;display:flex;flex-direction:column;gap:10px}
+.pending{background:var(--bg);border-radius:var(--r);padding:14px 18px;color:var(--muted);font-size:14.5px}
+.verdict{font-family:var(--display);font-weight:700;font-size:18px;display:flex;align-items:center;gap:8px}
+.verdict::before{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;font-size:13px;color:var(--paper)}
+.verdict.ok{color:var(--ok)}.verdict.ok::before{content:"✓";background:var(--ok)}
+.verdict.bad{color:var(--bad)}.verdict.bad::before{content:"✕";background:var(--bad)}
+.fb p{max-width:72ch}
+.fb .why,.fb .alt{display:flex;gap:10px;align-items:baseline}
+.fb .why{font-weight:600}
+.lk{flex:none;display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--line);color:var(--muted);font-family:var(--display);font-weight:700;font-size:12px;transform:translateY(-1px)}
+.lk.ok{background:var(--ok);color:var(--paper)}
+.fb .alt{color:var(--muted)}
+.fb .rf{display:block;margin-top:3px;color:var(--ink,inherit)}
+.fb .rf b{font-weight:600}
+.fb .take{border-left:3px solid var(--accent);padding:2px 0 2px 12px}
+.fb .take b{color:var(--accent)}
+.fb .core{background:var(--soft);border-radius:8px;padding:10px 14px;color:var(--ink);font-weight:600}
+.fb .core b{color:var(--accent)}
+.obj{font-size:13.5px;color:var(--faint);line-height:1.5}
+.obj b{color:var(--muted)}
+.xby{font-size:13px;color:var(--faint)}
+/* Deeper explanations (xp). Source: scripts/quiz/xp.css, pasted into bank.html and flagged.html by build.py. */
+.xh{font-family:var(--display);font-weight:700;font-size:12.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--faint);margin:4px 0 0}
+.xhow{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;padding:12px 16px;display:flex;flex-direction:column;gap:8px}
+.xhow .xh{margin:0}
+.xhow p,.xsec p{max-width:72ch}
+.xhow ul,.xsec ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:3px}
+.xflow{margin:4px 0 0;padding:12px 14px;background:var(--soft);border-radius:8px}
+.xflow figcaption{font-family:var(--display);font-weight:700;font-size:14px;margin-bottom:10px}
+.xflow ol{list-style:none;margin:0;padding:0;counter-reset:xs}
+.xflow li{position:relative;padding:0 0 12px 34px;counter-increment:xs;line-height:1.45}
+.xflow li::before{content:counter(xs);position:absolute;left:0;top:0;width:22px;height:22px;box-sizing:border-box;border-radius:50%;border:1.5px solid var(--accent);background:var(--paper);color:var(--ink);font:700 12px/19px var(--display);text-align:center}
+.xflow li::after{content:"";position:absolute;left:10.5px;top:24px;bottom:3px;width:1.5px;background:var(--accent);opacity:.45}
+.xflow li:last-child{padding-bottom:0}
+.xflow li:last-child::after{display:none}
+.xflow li>span{font-weight:600}
+.xflow small{display:block;color:var(--muted);font-size:13.5px;margin-top:1px}
+.xo{display:inline-block;font-family:var(--body);font-size:12px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:0 8px;margin-left:6px;vertical-align:1px;background:var(--paper)}
+details.xfold{border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+details.xfold>summary{cursor:pointer;list-style:none;padding:10px 40px 10px 14px;font-weight:700;font-family:var(--display);position:relative;line-height:1.4}
+details.xfold>summary::-webkit-details-marker{display:none}
+details.xfold>summary::after{content:"+";position:absolute;right:14px;top:50%;transform:translateY(-50%);font-size:18px;font-weight:600;color:var(--muted)}
+details.xfold[open]>summary::after{content:"\2212"}
+details.xfold>summary:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:10px}
+.xn{font-family:var(--body);font-weight:400;font-size:14px;color:var(--muted);margin-left:4px}
+.xin{padding:0 14px 14px;display:flex;flex-direction:column;gap:12px}
+.xsec{display:flex;flex-direction:column;gap:6px}
+.xsec+.xsec{border-top:1px solid var(--line);padding-top:12px}
+.xsec h5{font-family:var(--display);font-size:15px;font-weight:700;margin:0}
+.xsec .labs,.xhow .labs{margin:2px 0}
+@media (max-width:560px){.xhow{padding:12px}.xflow li{padding-left:30px}}
+
+.fbtools{display:flex;justify-content:flex-end}
+.offrow{display:flex}
+.offbtn{font-size:13.5px;color:var(--faint);background:none;border:0;padding:2px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.offbtn:hover{color:var(--bad)}
+.offbtn[aria-pressed="true"]{color:var(--bad);font-weight:700}
+.nav{display:flex;justify-content:space-between;gap:10px}
+.btn{font-family:var(--display);font-weight:700;font-size:15px;padding:10px 20px;border:1.5px solid var(--accent);border-radius:8px;background:var(--accent);color:var(--paper);cursor:pointer;white-space:nowrap;box-shadow:0 1px 2px color-mix(in srgb,var(--accent) 25%,transparent),0 4px 12px -4px color-mix(in srgb,var(--accent) 40%,transparent)}
+.btn.ghost,.btn:disabled{box-shadow:none}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn.ghost:hover:not(:disabled){background:var(--soft)}
+.btn.pri{--accent:var(--pri);color:var(--pri-ink)}
+.btn:disabled{opacity:.35;cursor:default}
+.btn:focus-visible,.opt:focus-visible,.strike:focus-visible,.ankibtn:focus-visible,.offbtn:focus-visible,.tick:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.big{font-family:var(--display);font-size:clamp(48px,9vw,72px);font-weight:800;line-height:1;letter-spacing:-.03em;color:var(--pri)}
+table{width:100%;border-collapse:collapse}
+td,th{text-align:left;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px;vertical-align:middle}
+th{font-size:13px;font-weight:700;color:var(--faint)}
+td:last-child,th:last-child{text-align:right;white-space:nowrap;padding-left:12px}
+.meter{display:block;height:5px;border-radius:999px;background:var(--tick);margin-top:6px;max-width:320px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--accent);border-radius:999px}
+.card h2{font-family:var(--display);font-size:21px;font-weight:700;margin-top:6px}
+.card h3{font-size:14px;font-weight:700;color:var(--faint);margin-top:6px}
+.miss{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:15px}
+.miss code{font-family:var(--display);font-weight:700;font-size:13px;color:var(--bad);background:var(--badw);padding:1px 7px;border-radius:999px;margin-right:8px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.loading{color:var(--muted);padding:40px 0}
+/* A course with no questions yet */
+.empty-course{padding:48px 0;max-width:640px}
+.empty-course p{color:var(--muted);font-size:17px;margin-top:12px}
+/* Loading skeleton */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.sk{display:flex;flex-direction:column;gap:10px}
+.sk i,.sk-lay i{display:block;border-radius:8px;background:linear-gradient(90deg,var(--tick) 0,var(--soft) 50%,var(--tick) 100%) 0 0/200% 100%;animation:sk 1.3s linear infinite}
+.sk-l{height:16px;width:100%}.sk-h{height:40px;width:46%}.sk-b{height:84px;width:100%}.sk-c{height:190px}
+.sk-p{min-height:120px}
+@keyframes sk{to{background-position:-200% 0}}
+@media (prefers-reduced-motion:reduce){.sk i,.sk-lay i{animation:none}}
+
+@media (max-width:860px){
+  .layout{grid-template-columns:minmax(0,1fr)}
+  .side{position:static}
+  .side .start{display:none}
+  .mbar{display:flex;position:sticky;bottom:0;z-index:5;align-items:center;gap:12px;margin:0 -16px -64px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+  .mbar .t{flex:1;font-size:14px;color:var(--muted);line-height:1.3}
+  .mbar .t b{display:block;font-family:var(--display);font-size:18px;color:var(--ink)}
+  .mbar .start{width:auto;padding:11px 18px;font-size:15.5px}
+}
+@media (max-width:620px){
+  .blocks,.srcs{grid-template-columns:1fr}
+  .src small{display:none}
+  .card{padding:18px}.stem{font-size:17.5px}.opt{padding:11px 12px;gap:10px}.strike{width:40px}
+  .wrap{padding-top:18px}
+}
+@media (prefers-reduced-motion:no-preference){.fb{animation:in .15s ease-out}@keyframes in{from{opacity:.4}to{opacity:1}}}
+/* Your progress: answered, accuracy, days in a row, and one-tap starts. */
+.you{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 18px;align-items:center}
+.ring{--p:0;--c:var(--pri);position:relative;width:78px;height:78px;border-radius:50%;background:conic-gradient(var(--c) calc(var(--p)*1%),var(--tick) 0);display:grid;place-items:center}
+.ring::before{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--paper)}
+.ring>*{position:relative;text-align:center;line-height:1.05}
+.ring b{display:block;font-family:var(--display);font-weight:800;font-size:19px;letter-spacing:-.02em}
+.ring small{display:block;font-size:12px;color:var(--faint);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.ring.lg{width:132px;height:132px}
+.ring.lg::before{inset:12px}
+.ring.lg .big{font-size:40px;color:var(--ink)}
+.yh b{font-family:var(--display);font-weight:700;font-size:17px;letter-spacing:-.01em}
+.ystats{display:flex;flex-wrap:wrap;gap:2px 16px;color:var(--muted);font-size:14px;margin-top:4px}
+.ystats b{color:var(--ink);font-family:var(--display)}
+.quick{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.qs{display:flex;flex-direction:column;gap:2px;text-align:left;border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;background:var(--paper);cursor:pointer;transition:border-color .15s,transform .15s,box-shadow .15s}
+.qs:hover:not(:disabled){border-color:var(--accent);transform:translateY(-1px);box-shadow:var(--shadow)}
+.qs:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.qs b{font-family:var(--display);font-size:15.5px;display:flex;align-items:center;gap:8px}
+.qs b::after{content:"→";margin-left:auto;color:var(--accent);font-weight:800}
+.qs small{color:var(--muted);font-size:13px;line-height:1.35}
+.qs:disabled{opacity:.5;cursor:default}
+.qs:disabled b::after{content:""}
+@media (max-width:620px){.ring{width:64px;height:64px}.ring b{font-size:16px}.quick{grid-template-columns:1fr;gap:8px}.qs{padding:9px 12px}.qs:disabled{display:none}}
+/* Session extras: clock, run of right answers, and a short cue when you answer. */
+.clock{font-variant-numeric:tabular-nums;cursor:pointer;border:0;background:none;padding:0;color:var(--muted);font-size:14px}
+.clock[aria-pressed="false"]{opacity:.55}
+.run{display:inline-flex;align-items:center;gap:5px;font-family:var(--display);font-weight:700;font-size:13px;color:var(--ok);background:var(--okw);border-radius:999px;padding:1px 9px}
+.fb{animation:rise .22s ease-out}
+.opt.right.now{animation:pop .32s ease-out}
+.opt.wrong.now{animation:shake .34s ease-out}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{transform:scale(1)}45%{transform:scale(1.025)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:none}20%{transform:translateX(-5px)}40%{transform:translateX(5px)}60%{transform:translateX(-3px)}80%{transform:translateX(3px)}}
+@media (prefers-reduced-motion:reduce){.fb,.opt.now{animation:none}.qs,.qs:hover{transition:none;transform:none}}
+.rhead{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.rhead .stats{flex-direction:column;gap:4px}
+/* ---------- Polish ---------- */
+/* Shadows under a coloured surface take that colour. */
+:root{--shadow-pri:0 1px 2px color-mix(in srgb,var(--pri) 28%,transparent),0 6px 16px -4px color-mix(in srgb,var(--pri) 45%,transparent)}
+:root[data-theme="dark"]{--shadow-pri:0 1px 2px rgba(0,0,0,.3),0 6px 18px -4px color-mix(in srgb,var(--pri) 35%,transparent)}
+/* Quote marks hang outside the text edge where the browser supports it. */
+body{hanging-punctuation:first last}
+/* Slashed zero in code and keys. */
+code,kbd,pre,samp{font-feature-settings:"zero" 1}
+/* Highlights reach a little past the letters. */
+mark{background:color-mix(in srgb,#ffd84d 55%,transparent);color:inherit;padding:.05em .22em;margin:0 -.22em;border-radius:.3em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+:root[data-theme="dark"] mark{background:color-mix(in srgb,#b39400 55%,transparent)}
+/* Every control you can tab to shows a ring, unless it already draws its own. */
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid var(--pri);outline-offset:2px}
+/* Nothing scrolls sideways. */
+html,body{overflow-x:clip}
+/* ---------- Review fixes (Dec 2026) ---------- */
+.card:focus{outline:none}
+/* Bigger strike-out targets: a full-height column, at least 48px wide. */
+.strike{width:52px;min-height:48px;font-size:17px}
+@media (max-width:620px){.strike{width:48px}}
+/* Restored choices */
+.cue{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:space-between;background:color-mix(in srgb,var(--pri) 8%,var(--paper));border:1.5px solid color-mix(in srgb,var(--pri) 35%,var(--line));border-radius:12px;padding:10px 14px;font-size:14.5px}
+.cue-b{display:flex;gap:16px}
+/* Narrow down */
+.find{display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:10px;padding:0 12px;background:var(--paper);color:var(--faint)}
+.find:focus-within{border-color:var(--pri)}
+.find input{flex:1;min-width:0;border:0;background:none;font:inherit;font-size:16px;color:var(--ink);padding:10px 0;outline:none}
+details.pick{border:1.5px solid var(--line);border-radius:12px;background:var(--paper)}
+details.pick summary{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:11px 14px;cursor:pointer;list-style:none;font-family:var(--display);font-weight:700;font-size:15.5px}
+details.pick summary::-webkit-details-marker{display:none}
+details.pick summary span::before{content:"▸";display:inline-block;margin-right:8px;color:var(--faint);transition:transform .15s ease}
+details.pick[open] summary span::before{transform:rotate(90deg)}
+details.pick summary small{font-family:var(--body);font-weight:400;font-size:13.5px;color:var(--muted)}
+.plist{max-height:340px;overflow:auto;padding:0 6px 8px;border-top:1px solid var(--line)}
+.plist .sub{padding:8px}
+.plist .sub .t{font-size:14.5px;line-height:1.35}
+.tw{font-size:12.5px;font-weight:700;color:var(--faint);letter-spacing:.03em;text-transform:uppercase;margin:10px 8px 2px}
+.oid{font-family:var(--display);margin-right:4px}
+/* Accuracy */
+.accd{grid-column:1/-1;border-top:1px solid var(--line);padding-top:10px}
+.accd>summary{cursor:pointer;color:var(--pri);font-weight:700;font-size:14.5px;list-style:none}
+.accd>summary::-webkit-details-marker{display:none}
+.accd>summary::before{content:"▸";display:inline-block;margin-right:8px;transition:transform .15s ease}
+.accd[open]>summary::before{transform:rotate(90deg)}
+#accbody{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.acc td{font-size:14.5px;line-height:1.4}
+.acc .meter i.hi{background:var(--ok)}.acc .meter i.mid{background:var(--b4)}.acc .meter i.lo{background:var(--bad)}
+.acc tr.sep td{font-size:12.5px;font-weight:700;color:var(--faint);text-transform:uppercase;letter-spacing:.03em;padding-top:14px}
+.acc td b{margin-right:0}
+.acc td small{display:block;color:var(--muted);font-size:13px}
+/* Heat map: one grid per block, a column per week, a cell per module. Colour shows accuracy. */
+.heat{display:flex;flex-direction:column;gap:18px}
+.hkey{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:13px;color:var(--muted)}
+.hkey span{display:inline-flex;align-items:center;gap:6px}
+.hkey i{width:18px;height:14px;border-radius:4px;display:inline-block;border:1px solid var(--line)}
+.hb{border-top:3px solid var(--accent);padding-top:8px}
+.hb>header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;margin-bottom:8px}
+.hb>header b{font-family:var(--display);font-weight:800;font-size:16px;color:var(--accent)}
+.hb>header small{font-size:13px;color:var(--muted)}
+.hg{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px}
+.hw{display:flex;flex-direction:column;gap:4px;min-width:0}
+.hc{all:unset;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;border-radius:8px;padding:5px 8px;background:var(--soft);border:1px solid var(--line);color:var(--ink);font-size:12.5px;line-height:1.25;min-width:0}
+.hc .hn{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.hc .hv{display:flex;flex-direction:column;align-items:flex-end;font-size:12px;color:var(--muted);white-space:nowrap;line-height:1.15}
+.hc .hv b{font-family:var(--display);font-weight:800;font-size:14px;color:var(--ink)}
+.hc.wk{font-weight:700;font-size:13.5px;padding:7px 9px}
+.hc.wk .hv b{font-size:16px}
+/* Overview: every week in one strip, grouped by block. Tap a block to see its modules. */
+.hov{display:grid;grid-template-columns:4fr 4fr 4fr 3fr;gap:8px}
+.hob{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:5px;border-radius:10px;padding:6px;border:1.5px solid var(--line);border-top:3px solid var(--accent);background:var(--paper)}
+.hob[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.hob:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
+.hob>small{font-size:12.5px;font-weight:700;color:var(--accent);display:flex;justify-content:space-between;gap:6px}
+.hob>small span{color:var(--muted);font-weight:400}
+.how{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:3px}
+.how .hc{grid-template-columns:1fr;justify-items:center;text-align:center;padding:4px 2px;gap:0;font-size:12px;font-weight:700}
+.how .hc .hv{align-items:center}
+.how .hc .hv b{font-size:13px}
+.hc.h0{background:color-mix(in srgb,var(--bad) 34%,var(--paper));border-color:color-mix(in srgb,var(--bad) 50%,var(--paper))}
+.hc.h1{background:color-mix(in srgb,var(--bad) 13%,var(--paper));border-color:color-mix(in srgb,var(--bad) 28%,var(--paper))}
+.hc.h2{background:color-mix(in srgb,var(--ok) 13%,var(--paper));border-color:color-mix(in srgb,var(--ok) 28%,var(--paper))}
+.hc.h3{background:color-mix(in srgb,var(--ok) 34%,var(--paper));border-color:color-mix(in srgb,var(--ok) 50%,var(--paper))}
+.hc.few{background:var(--paper);border-style:dashed}
+.hc.none{background:var(--paper);color:var(--faint)}
+.hc.few .hv b{color:var(--muted)}
+.hc.none .hv b{color:var(--faint)}
+.hkey i.h0,.hkey i.h1,.hkey i.h2,.hkey i.h3{border:0}
+.hkey i.h0{background:color-mix(in srgb,var(--bad) 34%,var(--paper))}.hkey i.h1{background:color-mix(in srgb,var(--bad) 13%,var(--paper))}
+.hkey i.h2{background:color-mix(in srgb,var(--ok) 13%,var(--paper))}.hkey i.h3{background:color-mix(in srgb,var(--ok) 34%,var(--paper))}
+.hkey i.few{border-style:dashed;background:var(--paper)}
+/* Dark paper needs stronger tints for the two middle steps to read. */
+:root[data-theme="dark"] .hc.h1,:root[data-theme="dark"] .hkey i.h1{background:color-mix(in srgb,var(--bad) 22%,var(--paper))}
+:root[data-theme="dark"] .hc.h2,:root[data-theme="dark"] .hkey i.h2{background:color-mix(in srgb,var(--ok) 20%,var(--paper))}
+button.hc{cursor:pointer}
+button.hc:hover{box-shadow:0 0 0 2px var(--accent)}
+button.hc:focus-visible{outline:2px solid var(--pri);outline-offset:2px}
+@media (max-width:620px){
+  .hov{grid-template-columns:1fr 1fr}
+  .hg{grid-template-columns:minmax(0,1fr)}
+}
+.wrongl{grid-column:1/-1}
+.wrongl a{color:var(--pri);font-weight:700}
+/* Your data */
+.data>summary{display:flex;justify-content:space-between;align-items:baseline;gap:10px;cursor:pointer;list-style:none}
+.data>summary::-webkit-details-marker{display:none}
+.data>summary .ph::before{content:"▸";display:inline-block;margin-right:8px;color:var(--faint);transition:transform .15s ease}
+.data[open]>summary .ph::before{transform:rotate(90deg)}
+.data.stale{border-color:color-mix(in srgb,var(--b4) 50%,var(--line))}
+.warnline{font-size:14.5px;color:var(--muted);max-width:72ch}
+.warnline b{color:var(--ink)}
+.filebtn{position:relative;overflow:hidden;display:inline-flex;align-items:center}
+.filebtn input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.filebtn:focus-within{outline:2px solid var(--pri);outline-offset:2px}
+.btn.danger{--accent:var(--bad);color:#fff}
+.btn.danger-g{--accent:var(--bad)}
+.ask{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--bad)}
+.srow2 .ask{flex:none}
+/* Countdown */
+.clock.warn{color:var(--b4);opacity:1;font-weight:700}
+.clock.late,.late{color:var(--bad);opacity:1;font-weight:700}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:20;background:var(--ink);color:var(--bg);font-weight:700;font-size:15px;padding:10px 18px;border-radius:999px;box-shadow:var(--shadow);transition:opacity .2s,transform .2s;max-width:calc(100vw - 32px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+/* ---------- Compact builder (Dec 2026): less to scroll ---------- */
+.wrap{gap:14px;padding-top:20px}
+.bh{display:flex;align-items:baseline;gap:6px 16px;flex-wrap:wrap}
+.bh h1{font-size:clamp(26px,3.4vw,32px)}
+.bh .lede{margin:0}
+.panel{padding:14px 16px 16px;gap:10px}
+.col{gap:14px}
+.layout{gap:18px}
+/* Progress strip */
+.you{gap:10px 14px}
+.ring{width:58px;height:58px}
+.ring::before{inset:6px}
+.ring b{font-size:15px}
+.ring small{font-size:12px;letter-spacing:.02em}
+.quick{grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
+.qs{padding:8px 12px}
+.qs b{font-size:15px}
+.wrongl{color:var(--pri);font-weight:700}
+.accd{padding-top:8px}
+/* Sources: one row of checkboxes, Elentra's two kinds nested in one box */
+.srow3{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.srow3 .lbl{margin-right:2px}
+.sch{display:inline-flex;align-items:center;gap:7px;border:1.5px solid var(--line);border-radius:9px;background:var(--paper);padding:5px 10px;font-size:14px;cursor:pointer;white-space:nowrap;color:var(--ink)}
+.sch b{font-family:var(--display);font-size:14.5px}
+.sch .cnt{font-size:12.5px;margin-left:2px}
+.sch .bx{--accent:var(--pri);width:18px;height:18px}
+.sch:hover:not(:disabled){border-color:var(--pri)}
+.sch[aria-pressed="true"]{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 7%,var(--paper))}
+.sch:disabled{opacity:.6;cursor:default}
+.sgrp{display:inline-flex;flex-wrap:wrap;align-items:center;gap:2px;border:1.5px solid var(--line);border-radius:11px;padding:2px}
+.sgrp.on{border-color:color-mix(in srgb,var(--pri) 55%,var(--line));background:color-mix(in srgb,var(--pri) 5%,var(--paper))}
+.sgrp .sch{border:0;background:none;padding:4px 8px}
+.sgrp .sch:hover{background:var(--soft)}
+.sgrp .sub2{font-size:13.5px}
+.sgrp .sub2[aria-checked="false"]{color:var(--muted)}
+/* Weeks: tighter rows, one line each */
+.blocks{gap:10px}
+.blk-h{padding:9px 12px 8px}
+.blk-h b{font-size:15px}
+.blk-h small{font-size:12.5px}
+.wks{padding:3px}
+.wkb{padding:5px 8px;gap:8px}
+.wkb .wt{font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* Narrow down folds away */
+.nar>summary,.sets>summary{display:flex;justify-content:space-between;align-items:baseline;gap:10px;cursor:pointer;list-style:none}
+.nar>summary::-webkit-details-marker,.sets>summary::-webkit-details-marker{display:none}
+.nar>summary .ph::before,.sets>summary .ph::before{content:"▸";display:inline-block;margin-right:8px;color:var(--faint);transition:transform .15s ease}
+.nar[open]>summary .ph::before,.sets[open]>summary .ph::before{transform:rotate(90deg)}
+.nar>summary .ph-note,.sets>summary .ph-note{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13.5px}
+.nar[open]>summary{margin-bottom:4px}
+.nar>*+*:not(summary){margin-top:10px}
+/* Side panel */
+.side{gap:10px;top:10px}
+.match b{font-size:36px}
+.mix{font-size:13px}
+
+.sets>*+*{margin-top:10px}
+.sets>summary{display:none}
+.two{display:grid;grid-template-columns:auto 1fr;gap:12px}
+.lbl{font-size:12px;margin-bottom:4px}
+.modehelp{margin-top:0}
+.seg.sm button{padding:5px 9px;font-size:13.5px}
+.howmany input{width:72px;padding:5px 10px;font-size:15px}
+.start{padding:12px 18px}
+.why0:empty{display:none}
+.data{padding:12px 16px}
+.trow{padding:9px 12px;gap:10px}
+.trow b{font-size:15px}
+.tlist{gap:6px}
+.golist{gap:6px}
+.srow2{padding:7px 8px 7px 12px}
+.more summary{justify-content:flex-start}
+@media (min-width:1000px){.tlist{display:grid;grid-template-columns:1fr 1fr;gap:6px 8px}.tlist .tgrp{grid-column:1/-1}}
+@media (min-width:861px){
+  .you{grid-template-columns:auto minmax(0,.9fr) minmax(0,1.6fr)}
+  .you .quick{grid-column:auto;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+  .you .qs small{display:none}
+}
+.ph{white-space:nowrap}
+@media (max-width:860px){
+  .sets>summary{display:flex}
+  .sets:not([open]){gap:0}
+  .side{gap:8px}
+  .side .match b{font-size:28px}
+}
+@media (max-width:620px){
+  .bh .lede{display:none}
+  .wkb .pg{display:none}
+  .wkb{padding:6px 8px}
+  .srow3 .lbl{width:100%}
+  .you{grid-template-columns:auto minmax(0,1fr)}
+  .ring{width:52px;height:52px}
+  /* Quick starts scroll sideways in one row instead of stacking. */
+  .you .quick{display:flex;overflow-x:auto;gap:8px;margin:0 -16px;padding:0 16px 2px;scrollbar-width:none}
+  .you .quick::-webkit-scrollbar{display:none}
+  .you .qs{flex:none;min-width:0}
+  .you .qs small{display:none}
+  .nar{padding-bottom:14px}
+}
+/* Lab tables in a stem (stemHtml). Lines in the data that start with "|" form a table. Flagged results get a marker and a tinted row. */
+.stem .stx+.labs,.stem .labs+.stx,.stem .labs+.labs{margin-top:12px}
+.labs{white-space:normal;overflow-x:auto}
+/* A long table is cut in two halves. Stacked they read as one table. With room (720px) they sit side by side. */
+.labs.split{container-type:inline-size}
+.lsp>table+table thead{display:none}
+.lsp table.lab{table-layout:fixed}
+.lsp table.lab :is(th,td):nth-child(1){width:34%}.lsp table.lab :is(th,td):nth-child(2){width:37%}.lsp table.lab :is(th,td):nth-child(3){width:29%}
+.lsp table.lab td:last-child,.lsp table.lab .lv{white-space:normal}
+@container (min-width:720px){.lsp{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;align-items:start}.lsp>table+table thead{display:table-header-group}}
+table.lab{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.35;font-variant-numeric:tabular-nums}
+table.lab th,table.lab td{text-align:left;padding:4px 8px;border-bottom:1px solid var(--line);vertical-align:baseline;font-size:inherit}
+table.lab thead th{font-size:12.5px;font-weight:700;color:var(--faint);text-transform:uppercase;letter-spacing:.03em;border-bottom:1.5px solid var(--line);padding-top:0}
+table.lab tbody th{font-weight:400;color:var(--muted)}
+table.lab td:last-child{color:var(--faint);font-size:13.5px;white-space:nowrap}
+table.lab .lv{font-weight:700;margin-right:6px;white-space:nowrap}
+table.lab .lf{display:inline-block;font-size:12px;font-weight:700;line-height:1.5;padding:0 7px;border-radius:999px;white-space:nowrap}
+table.lab tr.f-hi,table.lab tr.f-lo{background:color-mix(in srgb,var(--b4,#c2560c) 9%,transparent)}
+table.lab tr.f-hi .lf,table.lab tr.f-lo .lf{color:var(--b4,#c2560c);background:color-mix(in srgb,var(--b4,#c2560c) 14%,transparent)}
+table.lab tr.f-crit{background:color-mix(in srgb,var(--bad) 10%,transparent)}
+table.lab tr.f-crit .lv,table.lab tr.f-crit th{color:var(--bad)}
+table.lab tr.f-crit .lf{color:var(--paper,#fff);background:var(--bad)}
+@media (max-width:620px){table.lab{font-size:14px}table.lab th,table.lab td{padding:4px 6px}}
+
+/* Feature colours on the quick starts and the Tutor or Test switch (see "What's in Nexus" on home). */
+[data-f="adapt"]{--fc:var(--f-adapt)}[data-f="wrong"]{--fc:var(--f-wrong)}[data-f="new"]{--fc:var(--f-new)}[data-f="weak"]{--fc:var(--f-heat)}
+/* Slim top of the builder: one Continue strip, then one row of quick starts. */
+.cont{flex-direction:row;align-items:center;gap:10px 16px;flex-wrap:wrap;padding:10px 12px}
+.cont .golist{flex:1;min-width:min(100%,320px)}
+.cont .srow2{border:0;padding:0 0 0 4px}
+.hlink{font-size:14px;font-weight:700;color:var(--pri);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.bh .hlink{margin-left:auto}
+.you.slim{display:flex;flex-direction:column;gap:8px;padding-top:12px;padding-bottom:12px}
+.you.slim .qlbl{font-size:12.5px;font-weight:700;color:var(--faint);text-transform:uppercase;letter-spacing:.05em;margin:0}
+.you.slim .quick{display:flex;flex-wrap:wrap;gap:8px}
+.you.slim .qs{flex:0 1 auto;align-items:center;padding:7px 12px;border-radius:10px}
+.you.slim .qs b{font-size:14.5px}
+.you.slim .qs b::after{margin-left:6px}
+.you.slim .qs.lock{display:flex;opacity:.6}
+.you.slim .accd{border-top:0;padding-top:2px}
+.qs[data-f]{--accent:var(--fc);flex-direction:row;align-items:flex-start;gap:10px;background:linear-gradient(135deg,color-mix(in srgb,var(--fc) 8%,var(--paper)),var(--paper) 65%)}
+.qs[data-f]:hover:not(:disabled){border-color:color-mix(in srgb,var(--fc) 65%,var(--line))}
+.qs .qi{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:8px;color:var(--fc);background:color-mix(in srgb,var(--fc) 15%,var(--paper));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--fc) 22%,transparent)}
+.qs .qx{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.qs .qx small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.qs .nb{font-style:normal;font-family:var(--body);font-weight:700;font-size:12px;letter-spacing:.03em;text-transform:uppercase;line-height:1;padding:3px 6px;border-radius:999px;color:var(--paper);background:var(--fc)}
+.qs.lock{opacity:1;border-style:dashed;background:var(--paper)}
+.qs.lock .qi{filter:saturate(.55);opacity:.8}
+.qs.lock b{color:var(--muted)}
+.qs.lock b::after{content:"Locked";font-family:var(--body);font-size:12px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--faint)}
+.qs.pulse{animation:qpulse 1.2s ease-out 2}
+@keyframes qpulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--fc) 55%,transparent)}100%{box-shadow:0 0 0 12px transparent}}
+@media (prefers-reduced-motion:reduce){.qs.pulse{animation:none;outline:2px solid var(--fc);outline-offset:2px}}
+.accd>summary{display:flex;align-items:center;gap:0}
+.accd .hico{flex:none;margin-right:8px}
+.accd.lock{display:flex;align-items:flex-start;gap:8px;margin:0;font-size:14px;color:var(--muted);line-height:1.4}
+.accd.lock .hico{margin:2px 0 0;opacity:.85}
+.accd.lock b{color:var(--ink)}
+#modeseg button[aria-pressed="true"]{border-color:var(--f-mode);background:color-mix(in srgb,var(--f-mode) 10%,var(--paper))}
+@media (min-width:861px){
+  .you .quick{grid-column:1/-1;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+  .you .qs small{display:-webkit-box}
+}
+@media (max-width:620px){
+  .you .qs{width:232px}
+  .you .qs small{display:-webkit-box}
+  .qs.lock:disabled{display:flex}
+}
+</style>
+<script>
+/* Same light or dark choice as the site's toggle. */
+(function(){
+  const r=document.documentElement;
+  function theme(){ let t=null; try{ t=localStorage.getItem("theme"); }catch(e){}
+    r.dataset.theme = t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); }
+  theme(); addEventListener("storage",theme);
+})();
+</script>
+</head><body>
+<div class="wrap" id="app" aria-busy="true"><p class="sr">Loading questions…</p>
+  <!-- Skeleton: the builder's shape while the questions load. -->
+  <div class="sk" aria-hidden="true"><i class="sk-l" style="width:38%"></i><i class="sk-h"></i><i class="sk-l" style="width:62%"></i></div>
+  <div class="layout sk-lay" aria-hidden="true"><div class="col"><div class="panel sk-p"><i class="sk-l" style="width:30%"></i><i class="sk-b"></i></div><div class="panel sk-p"><i class="sk-l" style="width:22%"></i><div class="blocks"><i class="sk-c"></i><i class="sk-c"></i><i class="sk-c"></i><i class="sk-c"></i></div></div></div>
+  <div class="panel sk-p side"><i class="sk-b" style="height:40px"></i><i class="sk-l" style="width:50%;height:40px"></i><i class="sk-l"></i><i class="sk-l" style="width:80%"></i><i class="sk-b" style="height:48px;margin-top:10px"></i></div></div>
+</div>
+
+<script>
+const ROOT = "../../";                       // this page is served at static/pages/bank.html
+/* Course. build.py writes one copy of this page per course: bank.html for Foundations, pom-bank.html for
+   Principles, with this line set. Foundations keeps the old storage keys, so saved progress carries over. */
+const COURSE = "pom";
+const CP = COURSE==="fom" ? "" : COURSE+"-";               // file prefix: pom-bank-data.json
+const KP = "differential-" + CP;                            // session and choice keys: differential-pom-bank-session
+const HOME = ROOT + COURSE + "/";                           // this course's pages: /fom/progress/
+const L = "ABCDEFGHIJK";
+const TICKWORD = {ok:"right", bad:"wrong", ans:"answered"};
+/* Select-all questions (some Elentra items) list every right option in "a". */
+const multi = q => Array.isArray(q.a);
+const keyOf = q => multi(q) ? q.a : [q.a];
+/* A select-all miss says how close it was: right picks out of the key, plus any wrong picks. */
+function partial(q, pick){ const k=keyOf(q), p=Array.isArray(pick)?pick:[pick], h=p.filter(x=>k.includes(x)).length, w=p.length-h;
+  return `Not quite. You picked ${h} of the ${k.length} right answers${w?` and ${w} wrong one${w>1?"s":""}`:""}.`; }
+function right(q, pick){ if(pick===null||pick===undefined) return false; const k=keyOf(q), p=Array.isArray(pick)?pick:[pick]; return p.length===k.length && k.every(x=>p.includes(x)); }
+const imgs = list => (list&&list.length) ? `<div class="imgs">${list.map(src=>`<a href="${esc(src)}" target="_blank" rel="noopener" title="Open full size"><img src="${esc(src)}" alt="Image for this question" loading="lazy"></a>`).join("")}</div>` : "";
+const ANKI_KEY = "differential-anki", OFF_KEY = "differential-offcontent";
+const PREF_KEY = KP+"bank-prefs", SES_KEY = KP+"bank-session";
+/* Every session you start is kept in "differential-bank-sessions" ({v:1, list:[...]}), newest first, so you can
+   resume any one or look back at past scores. SES_KEY still holds the one you have open. */
+const ALL_KEY = KP+"bank-sessions", KEEP = 40;
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+/* Lab tables in a stem. In the data, lines that start with "|" form a table: cells split on "|", the first line is the header.
+   A result that starts with a lab flag (CH, CL, H, L) shows a marker and tints its row. Everything else stays plain text.
+   inline=true gives inline styles, for the Anki export. stemPlain gives one line per row, for short previews. */
+const LABFLAG={CH:["crit","↑ Critical"],CL:["crit","↓ Critical"],H:["hi","↑ High"],L:["lo","↓ Low"]};
+function labCells(r){ return r.trim().replace(/^\|/,"").replace(/\|$/,"").split("|").map(s=>s.trim()); }
+function labTable(rows,inline){
+  const head=labCells(rows[0]), body=rows.slice(1).map(labCells);
+  const S=inline?{t:' style="border-collapse:collapse;font-size:90%"',c:' style="border-bottom:1px solid #ddd;padding:2px 8px;text-align:left"',f:' style="background:#fdebe9"',h:' style="background:#fdf1e6"'}:{t:' class="lab"',c:"",f:"",h:""};
+  const cell=(t,i)=>{
+    if(i===0) return {h:`<th scope="row"${S.c}>${esc(t)}</th>`};
+    const m=/^(CH|CL|H|L)\s+(\S.*)$/.exec(t), f=m&&i===1?LABFLAG[m[1]]:null;
+    if(!f) return {h:`<td${S.c}>${esc(t)}</td>`};
+    return {f:f[0], h:`<td${S.c}><b class="lv">${esc(m[2])}</b>${inline?" ("+f[1]+")":`<span class="lf">${f[1]}</span>`}</td>`};
+  };
+  const tr=r=>{ let fl=""; const tds=r.map((c,i)=>{ const x=cell(c,i); if(x.f) fl=x.f; return x.h; }).join("");
+    return `<tr${fl?(inline?(fl==="crit"?S.f:S.h):` class="f-${fl}"`):""}>${tds}</tr>`; };
+  const tbl=part=>`<table${S.t}><thead><tr>${head.map(h=>`<th scope="col"${S.c}>${esc(h)}</th>`).join("")}</tr></thead><tbody>${part.map(tr).join("")}</tbody></table>`;
+  if(!inline && body.length>12){ const k=Math.ceil(body.length/2); return `<div class="labs split"><div class="lsp">${tbl(body.slice(0,k))}${tbl(body.slice(k))}</div></div>`; }
+  return inline?tbl(body):`<div class="labs">${tbl(body)}</div>`;
+}
+function stemHtml(p,inline){
+  const out=[]; let txt=[], tab=[];
+  const flushT=()=>{ const s=txt.join("\n").replace(/^\n+|\n+$/g,""); if(s) out.push(inline?esc(s).replace(/\n/g,"<br>"):`<div class="stx">${esc(s)}</div>`); txt=[]; };
+  const flushR=()=>{ if(tab.length>1) out.push(labTable(tab,inline)); else if(tab.length) txt.push(tab[0]); tab=[]; };
+  String(p).split("\n").forEach(l=>{ if(/^\s*\|/.test(l)){ flushT(); tab.push(l); } else { flushR(); txt.push(l); } });
+  flushR(); flushT();
+  return out.join(inline?"<br>":"");
+}
+function stemPlain(p){ return String(p).split("\n").map(l=>/^\s*\|/.test(l)?labCells(l).join(" · "):l).join("\n"); }
+const get = k => { try{ return JSON.parse(localStorage.getItem(k)||"null"); }catch(e){ return null; } };
+const put = (k,v) => { try{ localStorage.setItem(k, JSON.stringify(v)); return true; }catch(e){ return false; } };
+/* Block of a week, from the course's data ("wb"). */
+const WEEK_BLOCK = w => (D && D.wb && +D.wb[w]) || 1;
+
+let D = null, Q = [], BYID = {}, prefs = null, ses = null, view = "build";
+let cue = false;
+/* Narrow down and (on phones) the session settings fold away. They stay as you left them while the page is open. */
+let narOpen = false, setsOpenPhone = false;
+const wide = () => matchMedia("(min-width: 861px)").matches;
+const setsOpen = () => wide() || setsOpenPhone;   // open on wide screens, folded into one Settings line on phones
+/* Mode and timer, kept for each tab: Build your own, Practice test, Final exam. */
+const MODE0 = {custom:"tutor", test:"test", exam:"test"}, TIMER0 = {custom:false, test:true, exam:true};
+const PER_Q = 90;   // seconds a question when the timer is on, about exam pace
+function defaultPrefs(){ return {src:{nexus:true, ra:true, sa:true}, weeks:Object.keys(D.weeks).map(Number), status:"all", count:20, order:"random", kind:"custom", pick:{},
+  modes:Object.assign({},MODE0), timer:Object.assign({},TIMER0), type:"all", topics:[], objs:[], find:""}; }
+const curMode = () => prefs.modes[prefs.kind] || MODE0[prefs.kind];
+const timed = () => !!prefs.timer[prefs.kind];
+/* "1 h 5 min" style duration. */
+/* Percent that never rounds a start down to 0: 3 of 1,285 shows "<1%". */
+function pct(a,n){ if(!n||!a) return "0%"; const p=100*a/n; return p<1 ? "<1%" : p>99 && a<n ? ">99%" : Math.round(p)+"%"; }
+function dur(sec){ const m=Math.round(sec/60), h=Math.floor(m/60); return h ? h+" h"+(m%60?" "+(m%60)+" min":"") : Math.max(1,m)+" min"; }
+
+/* ---------- data ---------- */
+async function boot(){
+  try{
+    const r = await fetch(CP+"bank-data.json", {cache:"no-cache"});
+    D = await r.json();
+  }catch(e){ $("#app").innerHTML = `<p class="loading">Could not load the questions. Check your connection and reload.</p>`; return; }
+  /* A course with no questions yet (Principles before it starts) shows one line instead of the builder. */
+  if(!D.questions.length){ $("#app").removeAttribute("aria-busy"); $("#app").innerHTML = `<div class="empty-course"><h1>${esc(D.name||"This course")} question bank</h1><p>No questions yet. They show up here as they are added, with the same builder, tests, heat map and adaptive practice.</p></div>`; return; }
+  Q = D.questions.map(q=>{
+    const s = D.sets[q.s], w = q.w || s.w;
+    const x = Object.assign({}, q, {set:s, w, b:WEEK_BLOCK(w), id:s.slug+"#"+q.n, src:s.src, k:s.k||s.src});
+    BYID[x.id] = x; return x;
+  });
+  const stored = get(PREF_KEY);
+  prefs = Object.assign(defaultPrefs(), stored||{});
+  if(!["custom","test","exam"].includes(prefs.kind)) prefs.kind="custom";
+  /* Mode is kept for each tab. Practice tests and the exam start in Test mode. An older single mode
+     carries over to Build your own only. */
+  if(!prefs.modes || typeof prefs.modes!=="object") prefs.modes = Object.assign({}, MODE0, {custom: prefs.mode==="test"?"test":"tutor"});
+  delete prefs.mode; delete prefs.reveal;
+  if(!prefs.timer || typeof prefs.timer!=="object") prefs.timer = Object.assign({}, TIMER0);
+  for(const k of ["topics","objs"]) if(!Array.isArray(prefs[k])) prefs[k]=[];
+  if(!["all","case","disc"].includes(prefs.type)) prefs.type="all";
+  if(typeof prefs.find!=="string") prefs.find="";
+  cue = !!stored;
+  if(!prefs.pick || typeof prefs.pick!=="object") prefs.pick={};
+  /* Older choices had one Elentra switch. Carry it over to both Elentra kinds. */
+  if("elentra" in prefs.src){ for(const k of ["ra","sa"]) if(!(k in prefs.src)) prefs.src[k]=prefs.src.elentra; delete prefs.src.elentra; }
+  if(!prefs.weeks.length) prefs.weeks = Object.keys(D.weeks).map(Number);
+  ses = live(get(SES_KEY));
+  if(ses && !ses.id){ ses.id = newId(); if(!ses.done) storeSes(ses); }  // a session saved before the list existed
+  refreshFlags();
+  applyHash();
+  addEventListener("hashchange", applyHash);
+}
+/* A link can preselect one week (#w9) or one block (#b3), pick a practice test or the exam (#t-<slug>),
+   reopen the current session (#resume) or any saved one (#s-<id>, from the Progress tab),
+   or start 20 mixed weekly questions at once (#quick, the home page's main button). */
+function applyHash(){
+  const h = location.hash.slice(1), m = h.match(/^([wb])(\d+)$/), t = h.match(/^t-(.+)$/), sid = h.match(/^s-(.+)$/);
+  const ts = t && D.sets.find(s=>s.src==="test" && s.slug===t[1]);
+  if(m && m[1]==="w" && D.weeks[m[2]]){ prefs.weeks = [+m[2]]; prefs.kind="custom"; view="build"; }
+  else if(m && m[1]==="b"){ prefs.weeks = Object.keys(D.weeks).map(Number).filter(w=>WEEK_BLOCK(w)===+m[2]); prefs.kind="custom"; view="build"; }
+  else if(ts){ prefs.kind=ts.k; prefs.pick[ts.k]=ts.slug; view="build"; }
+  else if(h==="resume"){ const x=allSes().find(y=>!y.fin && !y.done); if(x){ ses=x; view="ses"; } }
+  else if(sid){ const x=allSes().find(y=>y.id===sid[1]); if(x){ ses=x; ses.results=!!ses.fin; put(SES_KEY,ses); mapOpen=null; view="ses"; } }
+  else if(h==="quick"){ cue=false; quick20(); return; }
+  else if(h==="adapt"){ prefs.kind="custom"; view="build"; }
+  if(h && h!=="backup" && h!=="heat") cue=false;   // a link chose what to show, so there is nothing to point out
+  render();
+  if(h==="heat"){ accOpen=true; accBy="heat"; render(); const el=$("#acc")||$("#acc0"); if(el){ el.open=true; el.scrollIntoView({block:"start"}); } }
+  if(h==="backup"){ const el=$("#data"); if(el){ el.open=true; el.scrollIntoView({block:"start"}); } }
+  if(h==="adapt"){ const el=document.querySelector('.qs[data-f="adapt"]'); if(el){ el.scrollIntoView({block:"center"}); el.classList.add("pulse"); if(!el.disabled) el.focus({preventScroll:true}); setTimeout(()=>el.classList.remove("pulse"),2600); } }
+}
+
+/* Saved answer for one question, read from its set ("differential-<slug>"). */
+const cache = {};
+function setData(slug){ if(!(slug in cache)) cache[slug] = get("differential-"+slug); return cache[slug]; }
+function state(q){
+  const d = setData(q.set.slug), r = d && d.answers && d.answers["q"+q.n];
+  if(!r || r.pick===null || r.pick===undefined || (r.rv||0)!==(q.rv||0)) return "new";
+  return right(q, r.pick) ? "ok" : "bad";
+}
+function flags(){ const d=get(ANKI_KEY); return d && Array.isArray(d.cards) ? d.cards : []; }
+function flagSet(){ return new Set(flags().map(c=>c.id)); }
+
+/* Write one answer back to its set, in the same shape the weekly pages used. */
+function record(q, pick){
+  const key = "differential-"+q.set.slug;
+  const d = get(key) || {answers:{}, history:[]};
+  d.answers = d.answers || {};
+  const old = d.answers["q"+q.n] || {};
+  const tries = Array.isArray(old.tries) ? old.tries : [];
+  if(pick!==null) tries.push({pick, ok:right(q,pick), at:new Date().toISOString()});
+  d.answers["q"+q.n] = {pick, ok:right(q,pick), l:q.l, tries:(old.rv||0)===(q.rv||0)?tries.slice(-10):tries.slice(-1), strikes:[]};
+  if(q.rv) d.answers["q"+q.n].rv = q.rv;  // revision of a swapped question, so an answer to the old one reads as unanswered
+  let a=0, c=0; for(const k in d.answers){ const r=d.answers[k]; if(r && r.pick!==null && r.pick!==undefined){ a++; if(r.ok) c++; } }
+  Object.assign(d, {total:q.set.n, answered:a, score:c, updatedAt:new Date().toISOString()});
+  put(key, d); cache[q.set.slug] = d;
+}
+
+/* ---------- builder ---------- */
+/* Practice tests and the exam: every set of that kind, and the one picked (the first until you pick). */
+function testsOf(k){ return D.sets.filter(s=>s.src==="test" && s.k===k); }
+function pickedTest(){ const ts=testsOf(prefs.kind); return ts.find(s=>s.slug===prefs.pick[prefs.kind]) || ts[0] || null; }
+function pool(){
+  if(prefs.kind!=="custom"){ const t=pickedTest(); return t ? Q.filter(q=>q.set===t) : []; }
+  return Q.filter(q=>prefs.src[q.k] && prefs.weeks.includes(q.w) && narrow(q));
+}
+/* Narrow down (Build your own): case or discrete, topic (module), objective, and a word to find.
+   skip leaves one filter out, so each control can count what it would add. */
+function narrow(q, skip){
+  if(skip!=="type" && prefs.type!=="all" && (prefs.type==="case") !== !!q.cs) return false;
+  if(skip!=="topic" && prefs.topics.length && !(q.m||[]).some(([w,m])=>prefs.topics.includes(w+"|"+m))) return false;
+  if(skip!=="obj" && prefs.objs.length && !(q.l||[]).some(o=>prefs.objs.includes(o))) return false;
+  if(skip!=="find" && prefs.find.trim() && !findOk(q)) return false;
+  return true;
+}
+const narrowed = () => prefs.type!=="all" || prefs.topics.length || prefs.objs.length || !!prefs.find.trim();
+/* Every word must appear in the stem, the options or the explanation. "hypertension" also finds "hypertensive". */
+function findOk(q){
+  if(!q._t) q._t = (q.p+" "+q.o.join(" ")+" "+q.e+" "+(q.c||"")).toLowerCase();
+  return prefs.find.toLowerCase().split(/\s+/).filter(Boolean).every(w=>{ const stem=w.length>6?w.replace(/(ion|ive|ic|ia|s|es)$/,""):w; return q._t.includes(stem); });
+}
+function filtered(){
+  const fs = flagSet();
+  return pool().filter(q=>{
+    const s = state(q);
+    return prefs.status==="all" || (prefs.status==="new" && s==="new") || (prefs.status==="bad" && s==="bad") || (prefs.status==="flag" && fs.has(q.id));
+  });
+}
+function savePrefs(){ cue=false; put(PREF_KEY, prefs); }
+
+function renderBuild(){
+  document.documentElement.removeAttribute("data-b");
+  /* Source counts follow the ticked weeks and Narrow down, like the week counts. srcAll only decides
+     whether a source has any questions yet. */
+  const srcAll = s => Q.filter(q=>q.k===s).length;
+  const srcN = s => Q.filter(q=>q.k===s && prefs.weeks.includes(q.w) && narrow(q)).length;
+  const inSrc = Q.filter(q=>prefs.src[q.k] && narrow(q));
+  const wN = w => inSrc.filter(q=>q.w===w).length;
+  const wDone = w => { const qs=inSrc.filter(q=>q.w===w); return qs.length ? qs.filter(q=>state(q)!=="new").length/qs.length : 0; };
+  const blocks = Object.keys(D.blocks).map(Number);
+  const weeksOf = b => Object.keys(D.weeks).map(Number).filter(w=>WEEK_BLOCK(w)===b);
+  /* Sources sit in one row above the weeks: Nexus, then Elentra with its two kinds nested in one group. */
+  const srcBtn = (k, name, desc, n) => `<button class="sch" data-src="${k}" aria-pressed="${!!prefs.src[k] && srcAll(k)>0}" ${srcAll(k)?"":"disabled"} title="${desc}"><span class="bx" aria-hidden="true"></span><b>${name}</b><span class="cnt">${srcAll(k)?n:"Soon"}</span></button>`;
+  const elOn = ["ra","sa"].filter(k=>prefs.src[k]).length, elN = srcN("ra")+srcN("sa");
+  const sub = (k, name, desc) => `<button class="sch sub2" data-sub="${k}" role="checkbox" aria-checked="${!!prefs.src[k]}" title="${desc}"><span class="bx" aria-hidden="true"></span>${name}<span class="cnt">${srcN(k)}</span></button>`;
+  const elBox = `<span class="sgrp ${elOn?"on":""}" role="group" aria-label="Elentra"><button class="sch" data-el role="checkbox" aria-checked="${elOn===2?"true":elOn?"mixed":"false"}" title="Readiness assessments and weekly self-assessments from the course"><span class="bx" aria-hidden="true"></span><b>Elentra</b><span class="cnt">${elN}</span></button>${sub("ra","Readiness","Readiness assessments")}${sub("sa","Self-assessments","Weekly self-assessments")}</span>`;
+  const blk = b => {
+    const ws = weeksOf(b), on = ws.filter(w=>prefs.weeks.includes(w)).length;
+    const st = on===ws.length ? "true" : on ? "mixed" : "false";
+    return `<div class="blk" data-b="${b}">
+      <button class="blk-h" data-blk="${b}" role="checkbox" aria-checked="${st}"><span class="bx" aria-hidden="true"></span><span class="t"><b>Block ${b}</b><small>${esc(D.blocks[b])}</small></span><span class="cnt">${ws.reduce((n,w)=>n+wN(w),0)}</span></button>
+      <div class="wks">${ws.map(w=>`<button class="wkb" data-wk="${w}" role="checkbox" aria-checked="${prefs.weeks.includes(w)}"><span class="bx" aria-hidden="true"></span><span class="wn">W${w}</span><span class="wt" title="Week ${w}: ${esc(D.weeks[w])}">${esc(D.weeks[w])}</span><span class="pg" title="${Math.round(100*wDone(w))}% answered"><i style="width:${100*wDone(w)}%"></i></span><span class="cnt">${wN(w)}</span></button>`).join("")}</div>
+    </div>`;
+  };
+  /* Your sessions: the ones still going, with Resume, and the finished ones with their scores. */
+  const list = allSes(), going = list.filter(x=>!x.fin && !x.done), past = list.filter(x=>x.fin);
+  const modeTag = x => `<span class="mtag">${x.mode==="test"?"Test":"Tutor"}</span>`;
+  const goRow = x => { const st=sesStats(x);
+    return `<li class="srow2"><span class="t"><b>${esc(x.label)}</b>${modeTag(x)}<small>${st.a} of ${st.n} answered${st.scored&&st.a?`, ${st.r} right`:""} &middot; ${when(x.u||x.at)}</small></span>
+      <button class="btn pri sm" data-open="${x.id}">Resume</button><button class="xbtn" data-drop="${x.id}" data-label="${esc(x.label)}" title="Remove this session" aria-label="Remove ${esc(x.label)}">&times;</button></li>`; };
+  /* Only the newest open session shows here, as one slim strip. Every session, open or finished, is on the Progress tab. */
+  const allLink = `<a class="hlink" href="${HOME}progress/" target="_top">${going.length>1?`All ${going.length} open sessions`:past.length?"All sessions":"Your progress"}</a>`;
+  const resume = going.length ? `<section class="panel cont" aria-label="Open session"><ul class="golist">${goRow(going[0])}</ul>${allLink}</section>` : "";
+  const custom = prefs.kind==="custom";
+  const you = custom ? youPanel() : "";
+  /* One row per practice test (or exam), with how much of it you have answered. */
+  const trow = s => { const d=setData(s.slug), a=d&&d.answers?Object.values(d.answers).filter(r=>r&&r.pick!==null&&r.pick!==undefined).length:0, on=pickedTest()===s;
+    return `<button class="trow" data-t="${esc(s.slug)}" data-b="${s.b}" role="radio" aria-checked="${on}"><span class="rd" aria-hidden="true"></span><span class="t"><b>${esc(s.title)}</b><small>${s.k==="exam"?allWeeksLabel()+" &middot; ":""}${s.n} questions &middot; ${dur(s.n*PER_Q)}</small></span><span class="tp"><span class="pg" aria-hidden="true"><i style="width:${100*a/s.n}%"></i></span>${a?`${a} of ${s.n} done`:"Not started"}</span></button>`; };
+  const tlist = k => { const ts=testsOf(k); if(k==="exam") return ts.map(trow).join("");
+    return blocks.map(b=>{ const r=ts.filter(s=>s.b===b); return r.length?`<p class="tgrp">Block ${b} &middot; ${esc(D.blocks[b]||"")}</p>${r.map(trow).join("")}`:""; }).join(""); };
+  const left = custom ? `${you}
+        <section class="panel pick-p" aria-labelledby="h-wk">
+          <div class="srow3" role="group" aria-label="Source"><span class="lbl">Source</span>${srcBtn("nexus","Nexus","Written from Nicole's Notes and the course objectives",srcN("nexus"))}${elBox}</div>
+          <div class="ph-row"><h2 class="ph" id="h-wk">Weeks</h2><span><button class="linkbtn" id="all">Select all</button> &nbsp; <button class="linkbtn" id="none">Clear</button></span></div>
+          <div class="blocks">${blocks.map(blk).join("")}</div>
+        </section>
+        ${narrowPanel()}` : `
+        <section class="panel" aria-labelledby="h-t"><div class="ph-row"><h2 class="ph" id="h-t">${prefs.kind==="exam"?"Final exam":"Practice tests"}</h2><span class="ph-note">${prefs.kind==="exam"?"Summative style, "+allWeeksLabel().toLowerCase():"Pick one"}</span></div>
+          <div class="tlist" role="radiogroup" aria-labelledby="h-t">${tlist(prefs.kind)}</div>
+        </section>`;
+  const kindBtn = (k,t) => `<button data-kind="${k}" aria-pressed="${prefs.kind===k}">${t}</button>`;
+  const modeHelp = curMode()==="test" ? "Answers show after you submit, like the exam." : "Answers show as you go, with why each option is right or wrong.";
+  $("#app").className = "wrap";
+  $("#app").innerHTML = `<header class="bh">
+      <h1>Question bank</h1>
+      <p class="lede">${custom?"Tick weeks and sources, then start.":prefs.kind==="exam"?"The summative practice exam, run as one session.":"Each practice test runs whole, in its own order."}</p>
+      ${!going.length && past.length ? allLink : ""}
+    </header>
+    ${cueBanner()}
+    ${resume}
+    <div class="kind mob" role="group" aria-label="What to do">${kindBtn("custom","Build your own")}${kindBtn("test","Practice test")}${kindBtn("exam","Final exam")}</div>
+    <div class="layout ${custom?"":"pick"}">
+      <div class="col">${left}
+      </div>
+      <aside class="side panel" aria-label="Session settings">
+        <div class="kind" role="group" aria-label="What to do">${kindBtn("custom","Build your own")}${kindBtn("test","Practice test")}${kindBtn("exam","Final exam")}</div>
+        <div><div class="match"><b id="nmatch">0</b><span>questions${custom?" match":""}</span></div><p class="mix" id="mix"></p></div>
+        <details class="sets" id="sets" ${setsOpen()?"open":""}><summary><span class="ph">Settings</span><span class="ph-note">${esc(setsLine())}</span></summary>
+        <div class="two"><div><p class="lbl">Mode</p><div class="seg" id="modeseg">
+          <button data-md="tutor" aria-pressed="${curMode()!=="test"}" title="See if you are right, with the explanation, after each question">Tutor</button><button data-md="test" aria-pressed="${curMode()==="test"}" title="No answers until you submit">Test</button></div></div>
+        <div><p class="lbl">Timer</p><div class="seg" id="timerseg">
+          <button data-tm="0" aria-pressed="${!timed()}">Off</button><button data-tm="1" aria-pressed="${timed()}" title="90 seconds a question, about exam pace">90 s/q</button></div></div></div>
+        <p class="modehelp">${modeHelp} <span id="dur"></span></p>
+        <div><p class="lbl">Show</p><div class="seg sm" id="status"></div></div>
+        ${custom?`<div class="two"><div><p class="lbl">How many</p><div class="howmany"><input id="count" type="number" min="1" inputmode="numeric" aria-label="Number of questions"></div></div>
+        <div><p class="lbl">Order</p><div class="seg sm" id="order">
+          <button data-o="random" aria-pressed="${prefs.order==="random"}">Shuffled</button><button data-o="seq" aria-pressed="${prefs.order==="seq"}" title="Week by week">By week</button></div></div></div>
+        <div class="seg sm" id="quick" aria-label="Quick counts"></div>`:""}
+        </details>
+        <button class="start" id="go">Start</button>
+        <p class="why0" id="why0" role="status"></p>
+      </aside>
+    </div>
+    ${dataPanel()}
+    <div class="mbar"><span class="t"><b id="mn">0</b>${prefs.kind==="custom"?"questions match":"questions"}</span><button class="start" id="go2">Start</button></div>`;
+  document.querySelectorAll("[data-src]").forEach(b=>b.onclick=()=>{ prefs.src[b.dataset.src]=!prefs.src[b.dataset.src]; savePrefs(); renderBuild(); });
+  /* Elentra box: turns both kinds on, or both off when both are on. Each sub-checkbox toggles one kind. */
+  document.querySelectorAll("[data-el]").forEach(b=>b.onclick=()=>{ const on=!(prefs.src.ra&&prefs.src.sa); prefs.src.ra=on; prefs.src.sa=on; savePrefs(); renderBuild(); focusSel("[data-el]"); });
+  document.querySelectorAll("[data-sub]").forEach(b=>b.onclick=()=>{ const k=b.dataset.sub; prefs.src[k]=!prefs.src[k]; savePrefs(); renderBuild(); focusSel(`[data-sub="${k}"]`); });
+  document.querySelectorAll("[data-blk]").forEach(b=>b.onclick=()=>{
+    const ws = weeksOf(+b.dataset.blk), all = ws.every(w=>prefs.weeks.includes(w));
+    prefs.weeks = all ? prefs.weeks.filter(w=>!ws.includes(w)) : [...new Set([...prefs.weeks, ...ws])];
+    savePrefs(); renderBuild(); focusSel(`[data-blk="${b.dataset.blk}"]`);
+  });
+  document.querySelectorAll("[data-wk]").forEach(b=>b.onclick=()=>{
+    const w=+b.dataset.wk; prefs.weeks = prefs.weeks.includes(w) ? prefs.weeks.filter(x=>x!==w) : [...prefs.weeks, w];
+    savePrefs(); renderBuild(); focusSel(`[data-wk="${w}"]`);
+  });
+  if(custom){
+    $("#all").onclick=()=>{ prefs.weeks=Object.keys(D.weeks).map(Number); savePrefs(); renderBuild(); };
+    $("#none").onclick=()=>{ prefs.weeks=[]; savePrefs(); renderBuild(); };
+    $("#count").oninput=()=>{ const v=parseInt($("#count").value,10); if(v>0){ prefs.count=v; savePrefs(); } sideUpdate(false); };
+  }
+  document.querySelectorAll("[data-kind]").forEach(b=>b.onclick=()=>{ prefs.kind=b.dataset.kind; savePrefs(); renderBuild(); focusSel(`[data-kind="${prefs.kind}"]`); });
+  document.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{ prefs.pick[prefs.kind]=b.dataset.t; savePrefs(); renderBuild(); focusSel(`[data-t="${b.dataset.t}"]`); });
+  document.querySelectorAll("[data-md]").forEach(b=>b.onclick=()=>{ prefs.modes[prefs.kind]=b.dataset.md; savePrefs(); renderBuild(); focusSel(`[data-md="${b.dataset.md}"]`); });
+  document.querySelectorAll("[data-tm]").forEach(b=>b.onclick=()=>{ prefs.timer[prefs.kind]=b.dataset.tm==="1"; savePrefs(); renderBuild(); focusSel(`[data-tm="${b.dataset.tm}"]`); });
+  wireNarrow(); wireData(); wireYou();
+  const se=$("#sets"); if(se) se.ontoggle=()=>{ if(!wide()) setsOpenPhone=se.open; };
+  const nr=$("#nar"); if(nr) nr.ontoggle=()=>{ narOpen=nr.open; };
+  const cr=$("#cuereset"); if(cr) cr.onclick=()=>{ prefs=Object.assign(defaultPrefs(), {clock:prefs.clock}); savePrefs(); renderBuild(); focusSel("[data-kind]"); };
+  const cx=$("#cueok"); if(cx) cx.onclick=()=>{ cue=false; renderBuild(); };
+  document.querySelectorAll("[data-o]").forEach(b=>b.onclick=()=>{ prefs.order=b.dataset.o; savePrefs(); renderBuild(); });
+
+  $("#go").onclick=$("#go2").onclick=start;
+  document.querySelectorAll("[data-qs]").forEach(b=>b.onclick=()=>quickStart(b.dataset.qs));
+  document.querySelectorAll("[data-open]").forEach(b=>b.onclick=()=>openSes(b.dataset.open));
+  /* Remove asks first, and the question stays until you answer it, so a stray tap does not lose a session.
+     Answers stay saved in their sets either way. */
+  document.querySelectorAll("[data-drop]").forEach(b=>b.onclick=()=>{
+    const li=b.closest("li"), lab=b.dataset.label||"this session";
+    const ask=document.createElement("span"); ask.className="ask"; ask.setAttribute("role","group"); ask.setAttribute("aria-label","Remove "+lab+"?");
+    ask.innerHTML=`<span>Remove it?</span><button class="btn sm danger" data-yes>Remove</button><button class="btn ghost sm" data-no style="--accent:var(--pri)">Keep</button>`;
+    b.replaceWith(ask);
+    ask.querySelector("[data-yes]").onclick=()=>{ dropSes(b.dataset.drop); renderBuild(); };
+    ask.querySelector("[data-no]").onclick=()=>{ ask.replaceWith(b); b.focus(); };
+    ask.querySelector("[data-no]").focus();
+  });
+  sideUpdate(true);
+}
+/* ---------- your progress ---------- */
+/* Weekly questions only (practice tests and the exam stay out), with each one's saved state. */
+function poolStats(){
+  const weekly=Q.filter(q=>q.src!=="test"), by={};
+  let a=0, r=0;
+  weekly.forEach(q=>{ const s=state(q); by[q.w]=by[q.w]||{a:0,r:0,t:0}; by[q.w].t++; if(s!=="new"){ a++; by[q.w].a++; if(s==="ok"){ r++; by[q.w].r++; } } });
+  let weak=null;
+  Object.keys(by).forEach(w=>{ const v=by[w]; if(v.a>=5){ const pc=v.r/v.a; if(!weak||pc<weak.pc) weak={w:+w, pc}; } });
+  return {weekly, n:weekly.length, a, r, weak, bad:weekly.filter(q=>state(q)==="bad")};
+}
+function youPanel(){
+  const st=poolStats();
+  const fresh=pool().filter(q=>state(q)==="new").length;
+  /* Quick starts: one row of small buttons, each with its feature colour, icon and name. The line on what
+     each does shows on hover. Adaptive practice stays on show, locked, until the first miss, so a new visitor learns it exists. */
+  const qs=(k,f,title,sub,on,lock,b)=>on||lock?`<button class="qs ${on?"":"lock"}" ${on?`data-qs="${k}"`:"disabled"} data-f="${f}" ${b?`data-b="${b}" style="--fc:var(--b${b})"`:""} title="${esc(on?sub:lock)}">${fico(f)}<span class="qx"><b>${title}</b></span></button>`:"";
+  const wk=st.weak, ad=adaptiveTopics().slice(0,3);
+  const adSub = ad.length ? "Weakest: "+ad.map(t=>topicName(t.k)).join(", ") : "";
+  /* Streak, accuracy and the ring moved to the Progress tab. */
+  return `<section class="panel you slim" aria-label="Quick start">
+    <p class="qlbl">Quick start</p>
+    <div class="quick" id="quick-starts">
+      ${qs("adapt","adapt","Adaptive practice", `${AD_N} from your weakest topics. ${adSub}`, ad.length>0, `${AD_N} questions from your weakest topics. Unlocks after your first wrong answer.`)}
+      ${qs("new","new", `${Math.min(10,fresh)||10} new questions`, fresh?`Unanswered, from ${prefs.weeks.length===Object.keys(D.weeks).length?"all weeks":weekLabel(prefs.weeks.slice().sort((x,y)=>x-y))}`:"None left in the weeks you picked", fresh>0)}
+      ${qs("bad","wrong", `Redo mistakes${st.bad.length?` (${st.bad.length})`:""}`, st.bad.length?`Up to 20 you got wrong, any week`:"Nothing to redo yet", st.bad.length>0)}
+      ${qs("weak","weak", wk?`Weakest: Week ${wk.w}`:"Weakest week", wk?`${D.weeks[wk.w]||""}, ${Math.round(100*wk.pc)}% right so far`:"Shows up after 5 answers in a week", !!wk, "", wk?WEEK_BLOCK(wk.w):0)}
+    </div>
+    ${st.a?`<details class="accd" id="acc" ${accOpen?"open":""}><summary>${heatIco()}Heat map and accuracy</summary><div id="accbody"></div></details>`:""}
+  </section>`;
+}
+/* Feature icons, the same drawings as on the home page. */
+const FI={
+  adapt:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M12 12l7-7M16 5h3v3"/>',
+  wrong:'<circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/>',
+  new:'<path d="M12 5v14M5 12h14"/>',
+  weak:'<path d="M3 7l6 6 4-4 8 8"/><path d="M21 11v6h-6"/>'
+};
+const fico=k=>`<span class="qi" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${FI[k]||""}</svg></span>`;
+/* The heat map's icon: its four accuracy steps. */
+const heatIco=()=>`<svg class="hico" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5" fill="#d6452f"/><rect x="13" y="4" width="7" height="7" rx="1.5" fill="#e9a23b"/><rect x="4" y="13" width="7" height="7" rx="1.5" fill="#9cc95a"/><rect x="13" y="13" width="7" height="7" rx="1.5" fill="#2f9a5c"/></svg>`;
+/* One tap starts a session in the chosen mode. It leaves your builder choices as they are. */
+function quickStart(k){
+  const st=poolStats();
+  if(k==="new"){ const l=shuffle(pool().filter(q=>state(q)==="new")).slice(0,10); if(l.length) newSession(l.map(q=>q.id), "New questions: "+weekLabel([...new Set(l.map(q=>q.w))].sort((a,b)=>a-b))); }
+  else if(k==="bad"){ const l=shuffle(st.bad.slice()).slice(0,20); if(l.length) newSession(l.map(q=>q.id), "Mistakes: "+weekLabel([...new Set(l.map(q=>q.w))].sort((a,b)=>a-b))); }
+  else if(k==="adapt"){ const x=adaptiveList(); if(x.ids.length) newSession(x.ids, x.label); }
+  else if(k==="weak" && st.weak){ const w=st.weak.w, all=st.weekly.filter(q=>q.w===w);
+    const l=shuffle(all.filter(q=>state(q)!=="ok")).concat(shuffle(all.filter(q=>state(q)==="ok"))).slice(0,20);
+    newSession(shuffle(l).map(q=>q.id), "Weak spot: Week "+w); }
+}
+/* One tap from the home page: 20 weekly questions from every week and source, the ones you have
+   never answered first, then ones you got wrong, then ones you got right. Your saved filters stay as they were.
+   The #quick is taken off the address (here and on the page around the bank), so a reload does not start another. */
+function quick20(){
+  const W = Q.filter(q=>q.src!=="test" && q.w), by = k => shuffle(W.filter(q=>state(q)===k));
+  const l = by("new").concat(by("bad"), by("ok")).slice(0,20);
+  const kind = prefs.kind; prefs.kind = "custom";
+  if(l.length) newSession(shuffle(l).map(q=>q.id), "Quick 20: all weeks");
+  prefs.kind = kind;
+  const clear = w => { try{ w.history.replaceState(null, "", w.location.pathname + w.location.search); }catch(e){} };
+  clear(window); if(window.top !== window) clear(window.top);
+  if(!l.length){ view="build"; render(); }
+}
+/* ---------- adaptive practice ---------- */
+/* One tap builds a session from your weakest topics. A topic is a question's study module, or its week when it has none.
+   Every answered question counts toward its topic, weekly and test, as in the heat map. A saved wrong answer counts
+   as a full miss. A right answer that was wrong on an earlier try counts as 0.4 of a miss ("shaky").
+   A topic's miss rate is pulled toward your overall rate by AD_K answers, so one miss in a small topic
+   does not top the list. Only topics with a miss are ranked.
+   The session takes weekly questions only (tests stay whole), from the sources you have ticked, any week.
+   Weakest topic first, up to 6, 5, 4, 3, 2 questions from the top five, then more topics if needed.
+   In each topic it mixes about two review questions (missed, flagged, then shaky) to one you have never answered.
+   Questions you got right with no misses stay out unless flagged. Ones answered in the last 12 hours wait unless too few are left.
+   Ids and saved answers are untouched: answers save to each set's key as in any session. */
+const AD_N=20, AD_K=4, AD_REST=12*36e5, AD_QUOTA=[6,5,4,3,2];
+function qInfo(q){
+  const d=setData(q.set.slug), r=d&&d.answers&&d.answers["q"+q.n], s=state(q);
+  const tr = s!=="new" && Array.isArray(r.tries) ? r.tries.filter(t=>t&&t.at) : [];
+  const shaky = s==="ok" && tr.some(t=>t.ok===false);
+  return {s, shaky, last: tr.length ? Date.parse(tr[tr.length-1].at)||0 : 0, miss: s==="bad" ? 1 : shaky ? 0.4 : 0};
+}
+const topicOf = q => q.m && q.m.length ? q.m[0][0]+"|"+q.m[0][1] : "w"+q.w;
+const topicName = k => k.startsWith("w") ? "Week "+k.slice(1) : k.split("|").slice(1).join("|");
+/* Weekly questions you could practise in each topic, from the sources you have ticked. */
+function adaptivePool(){ const g={}; Q.forEach(q=>{ if(q.src!=="test" && prefs.src[q.k]) (g[topicOf(q)]=g[topicOf(q)]||[]).push(q); }); return g; }
+/* Topics ranked weakest first: {k, a answered, r right, miss, score}. */
+function adaptiveTopics(){
+  const g={}, P=adaptivePool(); let A=0, M=0;
+  Q.forEach(q=>{ const i=qInfo(q); if(i.s==="new") return; const k=topicOf(q), v=g[k]=g[k]||{k,a:0,r:0,miss:0};
+    v.a++; v.miss+=i.miss; if(i.s==="ok") v.r++; A++; M+=i.miss; });
+  const p0 = A ? M/A : 0;
+  return Object.values(g).filter(v=>v.miss>0 && P[v.k] && P[v.k].length)
+    .map(v=>Object.assign(v, {score:(v.miss+AD_K*p0)/(v.a+AD_K)})).sort((x,y)=>y.score-x.score||y.a-x.a);
+}
+function adaptiveList(){
+  const tops=adaptiveTopics(), P=adaptivePool(), fs=flagSet(), now=Date.now(), took=new Set(), out=[], used=[];
+  const info={}; Object.values(P).flat().forEach(q=>{ info[q.id]=qInfo(q); });
+  /* Two review questions, then one new, until both run out. */
+  const order = k => { const qs=P[k]||[], I=q=>info[q.id];
+    const rev = shuffle(qs.filter(q=>I(q).s==="bad")).concat(shuffle(qs.filter(q=>I(q).s!=="bad" && fs.has(q.id))),
+      shuffle(qs.filter(q=>I(q).shaky && !fs.has(q.id)))), fresh = shuffle(qs.filter(q=>I(q).s==="new" && !fs.has(q.id)));
+    const l=[]; while(rev.length||fresh.length){ for(let i=0;i<2&&rev.length;i++) l.push(rev.shift()); if(fresh.length) l.push(fresh.shift()); }
+    return l; };
+  const lists={}; tops.forEach(t=>{ lists[t.k]=order(t.k); });
+  const take = (k, max, rested) => { let n=0;
+    for(const q of lists[k]){ if(out.length>=AD_N || n>=max) break; if(took.has(q.id) || (rested && info[q.id].last>now-AD_REST)) continue;
+      took.add(q.id); out.push(q); n++; if(!used.includes(k)) used.push(k); } };
+  tops.forEach((t,i)=>take(t.k, AD_QUOTA[i]||2, true));
+  tops.forEach(t=>take(t.k, AD_N, true));      // short topics leave room: fill it from the weakest first
+  tops.forEach(t=>take(t.k, AD_N, false));     // still short: let recent questions back in
+  const names=used.map(topicName), label="Adaptive: "+(names.length>2 ? names.slice(0,2).join(", ")+" and "+(names.length-2)+" more" : names.join(" and "));
+  return {ids: shuffle(out).map(q=>q.id), label, topics: used};
+}
+/* One line that sums up the folded settings on phones: "Tutor, timer off, 20, shuffled". */
+function setsLine(){
+  const b=[curMode()==="test"?"Test":"Tutor", timed()?"90 s/q":"timer off"];
+  if(prefs.status!=="all") b.push({new:"unanswered",bad:"wrong",flag:"flagged"}[prefs.status]);
+  if(prefs.kind==="custom"){ b.push(prefs.count+" q"); b.push(prefs.order==="seq"?"by week":"shuffled"); }
+  return b.join(", ");
+}
+function focusSel(sel){ const el=document.querySelector(sel); if(el) el.focus(); }
+/* ---------- restored choices ---------- */
+/* The builder opens on the tab, mode and filters you used last time. Say so once, with a way back to the defaults. */
+function cueBanner(){
+  if(!cue) return "";
+  const bits=[];
+  const KIND={custom:"Build your own",test:"Practice test",exam:"Final exam"};
+  if(prefs.kind!=="custom") bits.push(KIND[prefs.kind]+" tab");
+  if(curMode()!==MODE0[prefs.kind]) bits.push((curMode()==="test"?"Test":"Tutor")+" mode");
+  if(timed()!==TIMER0[prefs.kind]) bits.push("timer "+(timed()?"on":"off"));
+  if(prefs.status!=="all") bits.push("showing "+{new:"unanswered",bad:"answered wrong",flag:"flagged"}[prefs.status]+" only");
+  if(prefs.kind==="custom"){
+    const all=Object.keys(D.weeks).length;
+    if(prefs.weeks.length && prefs.weeks.length<all) bits.push(weekLabel(prefs.weeks.slice().sort((a,b)=>a-b)));
+    if(narrowed()) bits.push("filters under Narrow down");
+  }
+  if(!bits.length) return "";
+  const list = bits.length>1 ? bits.slice(0,-1).join(", ")+" and "+bits[bits.length-1] : bits[0];
+  return `<div class="cue" role="status"><span><b>Picked up where you left off:</b> ${esc(list)}.</span><span class="cue-b"><button class="linkbtn" id="cuereset">Start fresh</button><button class="linkbtn" id="cueok">Keep</button></span></div>`;
+}
+
+/* ---------- narrow down ---------- */
+let findT=null;
+function narrowPanel(){
+  const base = Q.filter(q=>prefs.src[q.k] && prefs.weeks.includes(q.w));
+  const nType = t => base.filter(q=>narrow(q,"type") && (t==="all" || (t==="case")===!!q.cs)).length;
+  /* Topics: the modules taught in the weeks you picked, with how many questions each has. */
+  const tc={}, oc={};
+  base.forEach(q=>{ if(narrow(q,"topic")) (q.m||[]).forEach(([w,m])=>{ const k=w+"|"+m; tc[k]=(tc[k]||0)+1; }); });
+  base.forEach(q=>{ if(narrow(q,"obj")) (q.l||[]).forEach(o=>{ oc[o]=(oc[o]||0)+1; }); });
+  prefs.topics.forEach(k=>{ if(!(k in tc)) tc[k]=0; });
+  prefs.objs.forEach(k=>{ if(!(k in oc)) oc[k]=0; });
+  const byWeek = obj => { const g={}; Object.keys(obj).forEach(k=>{ const w=parseInt(k.replace(/^W/,""),10)||0; (g[w]=g[w]||[]).push(k); }); return g; };
+  const tg=byWeek(tc), og=byWeek(oc);
+  const tlist = Object.keys(tg).sort((a,b)=>a-b).map(w=>`<p class="tw">Week ${w}</p>`+tg[w].sort().map(k=>{ const m=k.split("|").slice(1).join("|"), on=prefs.topics.includes(k);
+      return `<button class="sub tp" data-topic="${esc(k)}" role="checkbox" aria-checked="${on}"><span class="bx" aria-hidden="true"></span><span class="t">${esc(m)}</span><span class="cnt">${tc[k]}</span></button>`; }).join("")).join("");
+  const nObj = Object.keys(oc).length, tooMany = nObj>160 && !prefs.topics.length;
+  const olist = tooMany ? `<p class="hint">Pick a few weeks or a topic to list their objectives.</p>`
+    : Object.keys(og).sort((a,b)=>a-b).map(w=>`<p class="tw">Week ${w}</p>`+og[w].sort((a,b)=>a.localeCompare(b,undefined,{numeric:true})).map(o=>{ const on=prefs.objs.includes(o);
+      return `<button class="sub tp" data-obj="${esc(o)}" role="checkbox" aria-checked="${on}"><span class="bx" aria-hidden="true"></span><span class="t"><b class="oid">${esc(o.replace(/^W\d+ /,""))}</b> ${esc(D.objectives[o]||"")}</span><span class="cnt">${oc[o]}</span></button>`; }).join("")).join("");
+  const tbtn=(t,lab)=>`<button data-ty="${t}" aria-pressed="${prefs.type===t}">${lab}<small>${nType(t)}</small></button>`;
+  const nOn = [prefs.find.trim()?`"${prefs.find.trim()}"`:"", prefs.type!=="all"?(prefs.type==="case"?"cases":"discrete"):"", prefs.topics.length?prefs.topics.length+" topic"+(prefs.topics.length>1?"s":""):"", prefs.objs.length?prefs.objs.length+" objective"+(prefs.objs.length>1?"s":""):""].filter(Boolean);
+  return `<details class="panel nar" id="nar" ${narOpen||narrowed()?"open":""}><summary><span class="ph" id="h-nar">Narrow down</span><span class="ph-note">${nOn.length?esc(nOn.join(", ")):"Word, case or discrete, topic, objective"}</span></summary>
+    ${narrowed()?`<p><button class="linkbtn" id="clearnar">Clear filters</button></p>`:""}
+    <label class="find"><span class="sr">Find questions that mention a word</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="find" type="search" autocomplete="off" placeholder="Find a word, like hypertension" value="${esc(prefs.find)}"></label>
+    <div><p class="lbl">Question type</p><div class="seg sm" id="typeseg">${tbtn("all","All")}${tbtn("case","Cases")}${tbtn("disc","Discrete")}</div><p class="modehelp">Cases open with a patient. Discrete questions test one fact or idea.</p></div>
+    <details class="pick" ${prefs.topics.length?"open":""}><summary><span>Topics</span><small>${prefs.topics.length?prefs.topics.length+" picked":"Any topic"}</small></summary><div class="plist" role="group" aria-label="Topics">${tlist||`<p class="hint">Pick a week first.</p>`}</div></details>
+    <details class="pick" ${prefs.objs.length?"open":""}><summary><span>Objectives</span><small>${prefs.objs.length?prefs.objs.length+" picked":"Any objective"}</small></summary><div class="plist" role="group" aria-label="Objectives">${olist||`<p class="hint">No objectives listed for these questions.</p>`}</div></details>
+  </details>`;
+}
+function wireNarrow(){
+  const f=$("#find"); if(!f) return;
+  f.oninput=()=>{ clearTimeout(findT); findT=setTimeout(()=>{ prefs.find=f.value; savePrefs(); const pos=f.selectionStart; renderBuild(); const g=$("#find"); if(g){ g.focus(); try{ g.setSelectionRange(pos,pos); }catch(e){} } },260); };
+  document.querySelectorAll("[data-ty]").forEach(b=>b.onclick=()=>{ prefs.type=b.dataset.ty; savePrefs(); renderBuild(); focusSel(`[data-ty="${prefs.type}"]`); });
+  const tog=(arr,k)=>arr.includes(k)?arr.filter(x=>x!==k):[...arr,k];
+  document.querySelectorAll("[data-topic]").forEach(b=>b.onclick=()=>{ prefs.topics=tog(prefs.topics,b.dataset.topic); savePrefs(); renderBuild(); focusSel(`[data-topic="${CSS.escape(b.dataset.topic)}"]`); });
+  document.querySelectorAll("[data-obj]").forEach(b=>b.onclick=()=>{ prefs.objs=tog(prefs.objs,b.dataset.obj); savePrefs(); renderBuild(); focusSel(`[data-obj="${CSS.escape(b.dataset.obj)}"]`); });
+  const c=$("#clearnar"); if(c) c.onclick=()=>{ Object.assign(prefs,{type:"all",topics:[],objs:[],find:""}); savePrefs(); renderBuild(); focusSel("#find"); };
+}
+
+/* ---------- accuracy by source, topic and objective ---------- */
+let accBy="heat", accOpen=false;
+/* ---------- heat map: each block's weeks and modules, coloured by how often you got them right ---------- */
+/* Every answered question counts once in its week, and once in each module it lists. Weekly banks,
+   practice tests and the exam all count. Removed ("gone") questions never reach the bank data. */
+const HEAT_MIN=3; let heatB=0;
+const weekOfQ = q => q.w || (q.m && q.m.length ? q.m[0][0] : 0);
+function heatData(){
+  const wk={}, md={}, mods={};
+  Q.forEach(q=>{ (q.m||[]).forEach(([w,m])=>{ (mods[w]=mods[w]||new Set()).add(m); }); });
+  Q.forEach(q=>{ const s=state(q); if(s==="new") return; const ok=s==="ok"?1:0, w=weekOfQ(q);
+    if(w){ const v=wk[w]=wk[w]||{a:0,r:0,o:{a:0,r:0}}; v.a++; v.r+=ok; if(!(q.m&&q.m.length)){ v.o.a++; v.o.r+=ok; } }
+    (q.m||[]).forEach(([w2,m])=>{ const k=w2+"|"+m, v=md[k]=md[k]||{a:0,r:0}; v.a++; v.r+=ok; });
+  });
+  return {wk, md, mods};
+}
+const heatCls = v => !v||!v.a ? "none" : v.a<HEAT_MIN ? "few" : (p=>p<.5?"h0":p<.7?"h1":p<.85?"h2":"h3")(v.r/v.a);
+const heatVal = v => !v||!v.a ? `<b>–</b><span>not yet</span>` : `<b>${Math.round(100*v.r/v.a)}%</b><span>${v.r} / ${v.a}</span>`;
+const heatTip = (name,v) => name+": "+(!v||!v.a ? "not answered yet" : `${Math.round(100*v.r/v.a)}% right, ${v.r} of ${v.a}`+(v.a<HEAT_MIN?" (too few to colour)":""));
+/* Weekly questions to practise for a week or a module, so a cell only becomes a button when there are some. */
+const heatPool = k => k.startsWith("w") ? Q.filter(q=>q.src!=="test" && q.w===+k.slice(1)) : Q.filter(q=>q.src!=="test" && (q.m||[]).some(([w,m])=>w+"|"+m===k));
+function heatHtml(){
+  const H=heatData();
+  if(!Object.keys(H.wk).length) return `<p class="hint">Answer a few questions and your heat map fills in here.</p>`;
+  const cell=(k,name,v,cls)=>{ const tip=heatTip(name,v), can=heatPool(k).length>0;
+    const inner=`<span class="hn">${esc(name)}</span><span class="hv">${heatVal(v)}</span>`;
+    return can ? `<button class="hc ${cls} ${heatCls(v)}" data-heat="${esc(k)}" title="${esc(tip)}. Tap to practise." aria-label="${esc(tip)}. Practise">${inner}</button>`
+               : `<div class="hc ${cls} ${heatCls(v)}" title="${esc(tip)}" role="img" aria-label="${esc(tip)}">${inner}</div>`; };
+  const blocks=[...new Set(Object.keys(D.weeks).map(w=>WEEK_BLOCK(+w)))].sort();
+  const weeksOf=b=>Object.keys(D.weeks).map(Number).filter(w=>WEEK_BLOCK(w)===b).sort((x,y)=>x-y);
+  const tot=b=>{ let a=0,r=0; weeksOf(b).forEach(w=>{ const v=H.wk[w]; if(v){ a+=v.a; r+=v.r; } }); return {a,r}; };
+  /* Open on the block you are weakest in (10 or more answers), else the first one you started. */
+  if(!heatB){ let best=null; blocks.forEach(b=>{ const t=tot(b); if(t.a>=10 && (!best||t.r/t.a<best.p)) best={b,p:t.r/t.a}; });
+    heatB = best ? best.b : (blocks.find(b=>tot(b).a)||blocks[0]); }
+  const ov=`<div class="hov" role="group" aria-label="Pick a block">${blocks.map(b=>{ const t=tot(b), ws=weeksOf(b);
+    return `<button class="hob" data-heatb="${b}" aria-pressed="${heatB===b}" style="--accent:var(--b${b})"><small>Block ${b}<span>${t.a?Math.round(100*t.r/t.a)+"%":"–"}</span></small><span class="how" style="--n:${ws.length}">${ws.map(w=>{ const v=H.wk[w];
+      return `<span class="hc ${heatCls(v)}" title="${esc(heatTip("Week "+w+": "+(D.weeks[w]||""),v))}"><span class="hn">W${w}</span><span class="hv"><b>${v&&v.a?Math.round(100*v.r/v.a)+"%":"–"}</b></span></span>`; }).join("")}</span></button>`; }).join("")}</div>`;
+  const key=`<div class="hkey" aria-hidden="true"><span><i class="h0"></i>Under 50%</span><span><i class="h1"></i>50 to 69%</span><span><i class="h2"></i>70 to 84%</span><span><i class="h3"></i>85% and up</span><span><i class="few"></i>Fewer than ${HEAT_MIN} answered</span></div>`;
+  const out=[heatB].map(b=>{
+    const weeks=Object.keys(D.weeks).map(Number).filter(w=>WEEK_BLOCK(w)===b).sort((x,y)=>x-y);
+    let a=0,r=0; weeks.forEach(w=>{ const v=H.wk[w]; if(v){ a+=v.a; r+=v.r; } });
+    let weak=null; weeks.forEach(w=>[...(H.mods[w]||[])].forEach(m=>{ const v=H.md[w+"|"+m]; if(v&&v.a>=HEAT_MIN){ const p=v.r/v.a; if(!weak||p<weak.p) weak={m,p}; } }));
+    const bname=(D.blocks&&D.blocks[b]&&(D.blocks[b].name||D.blocks[b].title||D.blocks[b]))||"";
+    const cols=weeks.map(w=>{ const v=H.wk[w], ms=[...(H.mods[w]||[])].sort((x,y)=>x.localeCompare(y,undefined,{numeric:true}));
+      const other=v&&v.o.a ? cell("w"+w,"Elentra, no module listed",v.o,"") : "";
+      return `<div class="hw">${cell("w"+w,`Week ${w}: ${D.weeks[w]||""}`,v,"wk")}${ms.map(m=>cell(w+"|"+m,m,H.md[w+"|"+m],"")).join("")}${other}</div>`; }).join("");
+    return `<section class="hb" data-b="${b}" style="--accent:var(--b${b})" aria-label="Block ${b}"><header><b>Block ${b}${typeof bname==="string"&&bname?": "+esc(bname):""}</b><small>${a?`${Math.round(100*r/a)}% right, ${r} of ${a}`:"Not started"}${weak&&weak.p<.7?` · Weakest: ${esc(weak.m)} (${Math.round(100*weak.p)}%)`:""}</small></header><div class="hg" style="--n:${weeks.length}">${cols}</div></section>`;
+  }).join("");
+  return `<p class="hint">Every question you have answered, weekly and test. Pick a block to see its modules. Tap a week or module to practise up to 20 weekly questions there, missed and new first.</p>${key}<div class="heat">${ov}${out}</div>`;
+}
+function accRows(){
+  const g={};
+  Q.forEach(q=>{ const s=state(q); if(s==="new") return;
+    const keys = accBy==="src" ? [q.src==="test" ? (q.set.k==="exam"?"Final exam":"Practice tests") : q.src==="elentra" ? q.set.label.replace(/^Elentra /,"Elentra ") : "Nexus"]
+      : accBy==="topic" ? (q.m&&q.m.length ? q.m.map(([w,m])=>"W"+w+"|"+m) : ["W"+q.w+"|"+(D.weeks[q.w]||"")+" (no module listed)"])
+      : (q.l&&q.l.length ? q.l : []);
+    keys.forEach(k=>{ const v=g[k]=g[k]||{a:0,r:0,ids:[]}; v.a++; if(s==="ok") v.r++; v.ids.push(q.id); });
+  });
+  return Object.entries(g).map(([k,v])=>Object.assign({k, pc:v.r/v.a},v));
+}
+function accHtml(){
+  if(accBy==="heat") return accSeg()+heatHtml();
+  const rows=accRows(), enough=rows.filter(r=>r.a>=3).sort((x,y)=>x.pc-y.pc||y.a-x.a), few=rows.filter(r=>r.a<3).sort((x,y)=>y.a-x.a);
+  const name = k => accBy==="topic" ? `<b>Week ${esc(k.split("|")[0].slice(1))}</b>: ${esc(k.split("|").slice(1).join("|"))}` : accBy==="obj" ? `<b>${esc(k)}</b> ${esc(D.objectives[k]||"")}` : `<b>${esc(k)}</b>`;
+  const row = r => { const pc=Math.round(100*r.pc), cls=pc>=70?"hi":pc>=50?"mid":"lo", pr=accBy!=="src";
+    return `<tr><td>${name(r.k)}<span class="meter"><i class="${cls}" style="width:${pc}%"></i></span></td><td><span class="pc ${cls}">${pc}%</span><small>${r.r} / ${r.a}</small></td><td>${pr?`<button class="linkbtn" data-acc="${esc(r.k)}">Practise</button>`:""}</td></tr>`; };
+  return `${accSeg()}
+    ${rows.length?`<p class="hint">${accBy==="src"?"Every question you have answered, weekly and test.":"Weakest first. Rows need 3 answers to be ranked. Practise starts up to 20 weekly questions there, missed and new first."}</p>
+    <table class="past acc"><tbody>${enough.map(row).join("")}${few.length?`<tr class="sep"><td colspan="3">Fewer than 3 answered</td></tr>`+few.map(row).join(""):""}</tbody></table>`:`<p class="hint">Answer a few questions and your accuracy shows up here.</p>`}`;
+}
+function accSeg(){
+  const tb=(k,t)=>`<button data-accby="${k}" aria-pressed="${accBy===k}">${t}</button>`;
+  return `<div class="seg">${tb("heat","Heat map")}${tb("src","By source")}${tb("topic","By topic")}${tb("obj","By objective")}</div>`;
+}
+function wireYou(){
+  const d=$("#acc"); if(!d) return;
+  const fill=()=>{ $("#accbody").innerHTML=accHtml();
+    document.querySelectorAll("[data-accby]").forEach(b=>b.onclick=()=>{ accBy=b.dataset.accby; fill(); focusSel(`[data-accby="${accBy}"]`); });
+    document.querySelectorAll("[data-acc]").forEach(b=>b.onclick=()=>{
+      const k=b.dataset.acc, inK = accBy==="topic" ? q=>(q.m||[]).some(([w,m])=>"W"+w+"|"+m===k) : q=>(q.l||[]).includes(k);
+      const all=Q.filter(q=>q.src!=="test" && inK(q));
+      const l=shuffle(all.filter(q=>state(q)!=="ok")).concat(shuffle(all.filter(q=>state(q)==="ok"))).slice(0,20);
+      if(!l.length) return;
+      newSession(shuffle(l).map(q=>q.id), accBy==="topic" ? "Topic: "+k.split("|").slice(1).join("|") : "Objective "+k);
+    });
+    document.querySelectorAll("[data-heatb]").forEach(b=>b.onclick=()=>{ heatB=+b.dataset.heatb; fill(); focusSel(`[data-heatb="${heatB}"]`); });
+    document.querySelectorAll("[data-heat]").forEach(b=>b.onclick=()=>{
+      const k=b.dataset.heat, all=heatPool(k);
+      const l=shuffle(all.filter(q=>state(q)!=="ok")).concat(shuffle(all.filter(q=>state(q)==="ok"))).slice(0,20);
+      if(!l.length) return;
+      newSession(shuffle(l).map(q=>q.id), k.startsWith("w") ? "Week "+k.slice(1)+": "+(D.weeks[k.slice(1)]||"") : "Topic: "+k.split("|").slice(1).join("|"));
+    });
+  };
+  d.ontoggle=()=>{ accOpen=d.open; if(d.open) fill(); };
+  if(d.open) fill();
+}
+
+/* ---------- your data: backup, restore and reset ---------- */
+const BACKUP_AT="differential-backup-at";
+const ownKeys = () => { const ks=[]; for(let i=0;i<localStorage.length;i++){ const k=localStorage.key(i); if(k && k.startsWith("differential-")) ks.push(k); } return ks.sort(); };
+function answeredAll(){ let a=0; D.sets.forEach(s=>{ const d=setData(s.slug); if(d&&d.answers) a+=Object.values(d.answers).filter(r=>r&&r.pick!==null&&r.pick!==undefined).length; }); return a; }
+function dataPanel(){
+  const at=get(BACKUP_AT), a=answeredAll(), fl=flags().length, stale = a>=30 && (!at || Date.now()-new Date(at)>14*864e5);
+  return `<details class="panel data ${stale?"stale":""}" id="data" ${stale?"open":""}><summary><span class="ph">Your data</span><span class="ph-note">${at?"Last backup "+when(at).toLowerCase().replace(/^(\w)/,c=>c):"Never backed up"}</span></summary>
+    <p class="warnline"><b>Answers, flags and sessions live only in this browser.</b> Clearing site data, private browsing or a new device starts you at zero. Export a backup every week or two.</p>
+    <p class="hint">${a} answers and ${fl} flagged question${fl===1?"":"s"} in this browser.</p>
+    <div class="acts"><button class="btn pri sm" id="exp">Export backup</button><label class="btn ghost sm filebtn" style="--accent:var(--pri)">Import backup<input type="file" id="imp" accept="application/json,.json"></label><button class="btn ghost sm danger-g" id="wipe">Reset all progress</button></div>
+    <p class="hint" id="datamsg" role="status"></p>
+  </details>`;
+}
+function wireData(){
+  const e=$("#exp"); if(!e) return;
+  const msg=t=>{ const m=$("#datamsg"); if(m) m.innerHTML=t; };
+  e.onclick=()=>{
+    const data={}; ownKeys().forEach(k=>{ if(k!==BACKUP_AT) data[k]=localStorage.getItem(k); });
+    const blob=new Blob([JSON.stringify({app:"nexus", v:1, at:new Date().toISOString(), data}, null, 1)], {type:"application/json"});
+    const a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="nexus-backup-"+new Date().toISOString().slice(0,10)+".json";
+    document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+    put(BACKUP_AT, new Date().toISOString()); renderBuild(); $("#data").open=true;
+    $("#datamsg").textContent="Saved a backup file. Keep it somewhere safe, like your notes or cloud drive.";
+  };
+  $("#imp").onchange=async ev=>{
+    const f=ev.target.files[0]; if(!f) return;
+    let b=null; try{ b=JSON.parse(await f.text()); }catch(err){}
+    if(!b || b.app!=="nexus" || !b.data || typeof b.data!=="object"){ msg("That file is not a Nexus backup."); return; }
+    const n=mergeBackup(b.data);
+    for(const k in cache) delete cache[k];
+    ses=live(get(SES_KEY));
+    renderBuild(); $("#data").open=true;
+    $("#datamsg").textContent=`Imported a backup from ${new Date(b.at).toLocaleDateString()}. ${n.ans} answers, ${n.flags} flags and ${n.ses} sessions added or updated. Newer answers already here were kept.`;
+  };
+  $("#wipe").onclick=()=>{
+    msg(`<span class="ask"><span>Delete every answer, flag, report and session in this browser? This cannot be undone.</span><button class="btn sm danger" id="wipeyes">Delete everything</button><button class="btn ghost sm" id="wipeno" style="--accent:var(--pri)">Cancel</button></span>`);
+    $("#wipeyes").onclick=()=>{ ownKeys().forEach(k=>localStorage.removeItem(k)); for(const k in cache) delete cache[k]; ses=null; const keep={clock:prefs.clock}; prefs=Object.assign(defaultPrefs(),keep); renderBuild(); $("#data").open=true; $("#datamsg").textContent="All progress in this browser was deleted."; };
+    $("#wipeno").onclick=()=>{ msg(""); $("#wipe").focus(); };
+    $("#wipeno").focus();
+  };
+}
+/* Merge a backup into this browser. Answers: the newer record for each question wins. Flags, reports and
+   sessions: added by id, and a saved one is replaced only by a newer copy. Builder choices here stay. */
+function mergeBackup(data){
+  const n={ans:0, flags:0, ses:0}, parse=v=>{ try{ return JSON.parse(v); }catch(e){ return null; } };
+  const lastAt = r => { const t=r&&Array.isArray(r.tries)&&r.tries.length?r.tries[r.tries.length-1].at:""; return String(t||""); };
+  for(const k in data){
+    if(!k.startsWith("differential-") || /bank-prefs$/.test(k) || k===BACKUP_AT) continue;
+    const inc=parse(data[k]); if(inc===null) continue;
+    const cur=get(k);
+    if(k===ANKI_KEY || k===OFF_KEY){
+      const f=k===ANKI_KEY?"cards":"items", have=(cur&&Array.isArray(cur[f]))?cur[f]:[], ids=new Set(have.map(x=>x.id));
+      (Array.isArray(inc[f])?inc[f]:[]).forEach(x=>{ if(x&&x.id&&!ids.has(x.id)){ have.push(x); ids.add(x.id); if(k===ANKI_KEY) n.flags++; } });
+      put(k, {v:1, [f]:have});
+    } else if(/bank-sessions$/.test(k)){
+      const have=(cur&&Array.isArray(cur.list))?cur.list:[];
+      (Array.isArray(inc.list)?inc.list:[]).forEach(x=>{ if(!x||!x.id) return; const i=have.findIndex(y=>y.id===x.id);
+        if(i<0){ have.push(x); n.ses++; } else if(String(x.u||x.at)>String(have[i].u||have[i].at)){ have[i]=x; n.ses++; } });
+      have.sort((a,b)=>String(b.u||b.at).localeCompare(String(a.u||a.at)));
+      put(k, {v:1, list:have.slice(0,KEEP)});
+    } else if(/bank-session$/.test(k)){
+      if(!cur && inc) put(k, inc);
+    } else if(inc && inc.answers){
+      const d=cur&&cur.answers?cur:{answers:{}, history:[]};
+      for(const q in inc.answers){ const r=inc.answers[q]; if(!r) continue; const o=d.answers[q];
+        if(!o || o.pick===null || o.pick===undefined || lastAt(r)>lastAt(o)){ if(r.pick!==null&&r.pick!==undefined){ d.answers[q]=r; n.ans++; } } }
+      let a=0, c=0; for(const q in d.answers){ const r=d.answers[q]; if(r&&r.pick!==null&&r.pick!==undefined){ a++; if(r.ok) c++; } }
+      Object.assign(d, {total:inc.total||d.total, answered:a, score:c, updatedAt:new Date().toISOString()});
+      put(k, d);
+    } else if(!cur){ put(k, inc); }
+  }
+  return n;
+}
+
+
+function sideUpdate(setInput){
+  const p = pool(), fs = flagSet();
+  const cnt = {all:p.length, new:0, bad:0, flag:0};
+  p.forEach(q=>{ const s=state(q); if(s==="new") cnt.new++; if(s==="bad") cnt.bad++; if(fs.has(q.id)) cnt.flag++; });
+  const opts = [["all","All"],["new","Unanswered"],["bad","Answered wrong"],["flag","Flagged"]];
+  $("#status").innerHTML = opts.map(([k,t])=>`<button data-st="${k}" aria-pressed="${prefs.status===k}">${t}<small>${cnt[k]}</small></button>`).join("");
+  document.querySelectorAll("[data-st]").forEach(b=>b.onclick=()=>{ prefs.status=b.dataset.st; savePrefs(); sideUpdate(true); });
+  const m = cnt[prefs.status], custom = prefs.kind==="custom", t = pickedTest();
+  const n = custom ? Math.min(prefs.count, m) : m;
+  $("#nmatch").textContent = m; $("#mn").textContent = m;
+  const weeks = [...prefs.weeks].sort((a,b)=>a-b);
+  $("#mix").textContent = !custom ? (t ? t.title + (prefs.status==="all" ? ", in its published order." : ", only the questions you picked under Show.") : "Nothing here yet.")
+    : !weeks.length ? "No weeks picked." : (weeks.length===Object.keys(D.weeks).length ? "All "+weeks.length+" weeks" : weekLabel(weeks)) + ", " + srcLabel() + (narrowed() ? ", narrowed down" : "") + ".";
+  if(custom){
+    if(setInput) $("#count").value = n || prefs.count;
+    $("#quick").innerHTML = [10,20,40].filter(x=>x<m).map(x=>`<button data-n="${x}" aria-pressed="${n===x}">${x}</button>`).join("") + (m ? `<button data-n="${m}" aria-pressed="${n===m}">All ${m}</button>` : "");
+    document.querySelectorAll("[data-n]").forEach(b=>b.onclick=()=>{ prefs.count=+b.dataset.n; savePrefs(); sideUpdate(true); });
+  }
+  const dl=$("#dur"); if(dl) dl.textContent = !n ? "" : timed()
+    ? `${dur(n*PER_Q)} on the clock${curMode()==="test"?", then it submits itself":""}.`
+    : `About ${dur(n*PER_Q)} at exam pace.`;
+  const lab = !n ? "Start" : custom ? `Start ${n} question${n===1?"":"s"}` : `Start ${prefs.kind==="exam"?"the exam":"this test"} (${n})`;
+  $("#go").textContent = lab; $("#go2").textContent = lab;
+  $("#go").disabled = $("#go2").disabled = !n;
+  $("#why0").textContent = n ? "" : !custom ? "No questions match. Try another filter under Show." : !prefs.weeks.length ? "Tick at least one week." : !["nexus","ra","sa"].some(k=>prefs.src[k]) ? "Pick a source." : narrowed() ? "No questions match. Loosen a filter under Narrow down or Show." : "No questions match. Try another filter under Show.";
+}
+function srcLabel(){ const s=[]; if(prefs.src.nexus) s.push("Nexus"); const ra=prefs.src.ra&&Q.some(q=>q.k==="ra"), sa=prefs.src.sa&&Q.some(q=>q.k==="sa"); if(ra&&sa) s.push("Elentra"); else if(ra) s.push("Elentra readiness assessment"); else if(sa) s.push("Elentra self-assessment"); return (s.length>2 ? s.slice(0,-1).join(", ")+" and "+s[s.length-1] : s.join(" and "))+" questions"; }
+/* "Weeks 1 to 15": every week of the course. */
+function allWeeksLabel(){ const ws=Object.keys(D.weeks).map(Number).sort((a,b)=>a-b); return ws.length ? weekLabel(ws) : "All weeks"; }
+/* "Weeks 1 to 4 and 9" style label. */
+function weekLabel(ws){
+  const runs=[]; ws.forEach(w=>{ const r=runs[runs.length-1]; if(r && r[1]===w-1) r[1]=w; else runs.push([w,w]); });
+  const parts = runs.map(([a,b])=>a===b?String(a):b===a+1?a+" and "+b:a+" to "+b);
+  return (ws.length===1?"Week ":"Weeks ") + (parts.length>1 ? parts.slice(0,-1).join(", ")+" and "+parts[parts.length-1] : parts[0]);
+}
+
+/* Name a session by what you chose, not by the weeks the random draw happened to hit:
+   "All weeks", "Block 2", or "Weeks 1 to 4 and 9". */
+function scopeLabel(list){
+  const ws=[...new Set(list.map(q=>q.w))].sort((a,b)=>a-b), all=Object.keys(D.weeks).map(Number);
+  if(all.every(w=>ws.includes(w))) return "All weeks";
+  for(const b of Object.keys(D.blocks).map(Number)){ const bw=all.filter(w=>WEEK_BLOCK(w)===b); if(ws.length===bw.length && bw.every(w=>ws.includes(w))) return "Block "+b; }
+  return weekLabel(ws);
+}
+function shuffle(a){ for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function start(){
+  let list = filtered();
+  if(prefs.kind!=="custom"){
+    const t = pickedTest(); if(!list.length || !t) return;
+    const sub = {all:"", new:" (unanswered)", bad:" (answered wrong)", flag:" (flagged)"}[prefs.status];
+    return newSession(list.slice().sort((x,y)=>x.n-y.n).map(q=>q.id), t.title+sub);
+  }
+  const n = Math.min(prefs.count, list.length); if(!n) return;
+  const scope = list;
+  if(prefs.order==="random") list = shuffle(list.slice()).slice(0,n);
+  else list = list.slice().sort((x,y)=>(x.w-y.w)||(x.src<y.src?-1:x.src>y.src?1:0)||(x.s-y.s)||(x.n-y.n)).slice(0,n);
+  newSession(list.map(q=>q.id), scopeLabel(scope));
+}
+function newSession(ids, label){
+  ses = {v:1, id:newId(), ids, picks:{}, strikes:{}, firstTry:{}, cur:0, done:false, label, mode:curMode()==="test"?"test":"tutor", at:new Date().toISOString()};
+  if(timed()) ses.limit = ids.length*PER_Q;   // countdown in seconds
+  saveSes(); view="ses"; render();
+}
+
+/* ---------- session ---------- */
+function sq(){ return BYID[ses.ids[ses.cur]]; }
+/* Test mode: picks stay open and unmarked until you submit. Tutor mode marks each answer at once. */
+const testing = () => ses.mode==="test" && !ses.submitted;
+const isDone = id => picked(id)!==null && !testing();
+let mapOpen = null;   // keeps the question map open or closed across redraws
+function picked(id){ const p=ses.picks[id]; return p===undefined ? null : p; }
+function answeredN(){ return ses.ids.filter(id=>picked(id)!==null).length; }
+function scoreN(){ return testing() ? 0 : ses.ids.filter(id=>right(BYID[id], picked(id))).length; }
+function saveSes(){ ses.u=new Date().toISOString(); put(SES_KEY, ses); storeSes(ses); }
+function newId(){ return Date.now().toString(36)+Math.random().toString(36).slice(2,6); }
+function allSes(){ const d=get(ALL_KEY); return (d && Array.isArray(d.list) ? d.list : []).map(live).filter(x=>x && x.id); }
+/* A saved session that holds a question since removed from the bank (a duplicate) keeps the rest of its questions. */
+function live(x){
+  if(!x || !Array.isArray(x.ids)) return null;
+  if(x.ids.every(id=>BYID[id])) return x;
+  const at=x.ids[x.cur||0]; x.ids=x.ids.filter(id=>BYID[id]);
+  if(!x.ids.length) return null;
+  const i=x.ids.indexOf(at); x.cur=i>=0?i:Math.min(x.cur||0, x.ids.length-1);
+  return x;
+}
+function storeSes(x){
+  let list = allSes().filter(y=>y.id!==x.id); list.unshift(x);
+  list.sort((a,b)=>String(b.u||b.at).localeCompare(String(a.u||a.at)));
+  if(list.length>KEEP) list = list.slice(0,KEEP);
+  put(ALL_KEY, {v:1, list});
+}
+function dropSes(id){ put(ALL_KEY, {v:1, list:allSes().filter(y=>y.id!==id)}); if(ses && ses.id===id){ ses=null; put(SES_KEY,null); } }
+function openSes(id){ const x=allSes().find(y=>y.id===id); if(!x) return; ses=x; ses.results=!!ses.fin; put(SES_KEY,ses); mapOpen=null; view="ses"; render(); }
+/* Score for a saved session, worked out from its picks. Test-mode sessions not yet submitted have no score. */
+function sesStats(x){
+  let a=0, r=0; x.ids.forEach(id=>{ const p=x.picks[id]; if(p===null||p===undefined) return; a++; if(right(BYID[id],p)) r++; });
+  return {a, r, n:x.ids.length, scored: x.mode!=="test" || !!x.submitted};
+}
+function when(t){ const d=new Date(t); if(isNaN(d)) return ""; const days=Math.floor((Date.now()-d)/864e5);
+  return days<1 ? "Today" : days<2 ? "Yesterday" : days<7 ? d.toLocaleDateString(undefined,{weekday:"long"}) : d.toLocaleDateString(undefined,{month:"short",day:"numeric"}); }
+
+function renderSesHead(){
+  const N=ses.ids.length, a=answeredN(), tm=testing();
+  if(mapOpen===null) mapOpen = false;
+  const fin = ses.results ? "" : tm ? `<button class="back" id="finish">${a===N?"Submit test":`Submit, ${N-a} unanswered`}</button>` : `<button class="back" id="finish">${a===N?"See results":"End and see results"}</button>`;
+  return `<div class="shead">
+    <div class="srow"><button class="back" id="setup">&lsaquo; Question bank</button><span class="stitle"><b>${esc(ses.label)}</b><span class="mtag">${ses.mode==="test"?(tm?"Test mode":"Submitted"):"Tutor mode"}</span></span>${fin}</div>
+    <div class="prow"><div class="bar" aria-hidden="true"><span style="width:${100*a/N}%"></span></div><span class="stats">${!tm&&(ses.run||0)>=3&&!ses.results?`<span class="run" title="Right answers in a row">${ses.run} in a row</span>`:""}<span><b>${ses.results?"Done":(ses.cur+1)+" / "+N}</b></span>${tm?`<span>${a} answered</span>`:(a?`<span>${scoreN()} of ${a} right</span>`:"")}${ses.results?"":`<button class="clock ${clockCls()}" id="clock" aria-pressed="${prefs.clock!==false}" title="${prefs.clock!==false?"Hide":"Show"} the ${ses.limit?"countdown":"clock"}">${clockText()}</button>`}</span></div>
+    <details class="map" id="qmap" ${mapOpen?"open":""}><summary>Jump to a question</summary><div class="ticks">${ses.ids.map((id,i)=>{
+      const p=picked(id), st=p===null?"":tm?"ans":right(BYID[id],p)?"ok":"bad";
+      return `<button class="tick ${st} ${!ses.results&&i===ses.cur?"cur":""}" data-i="${i}" aria-label="Question ${i+1}, ${TICKWORD[st]||"not answered"}" title="Question ${i+1}: ${TICKWORD[st]||"not answered"}"></button>`; }).join("")}</div></details>
+  </div>`;
+}
+/* Session clock: counts while the question screen is open and the tab is visible. Tap it to hide or show.
+   A timed session (ses.limit, 90 s a question) counts down instead, warns at 10, 5 and 1 minute left,
+   and in Test mode submits itself at zero. */
+const left = () => (ses.limit||0) - (ses.t||0);
+function clockText(){ if(prefs.clock===false) return ses.limit?"Timer":"Clock"; if(!ses.limit) return mmss(ses.t||0); const l=left(); return l>0 ? mmss(l)+" left" : "Time up"; }
+function clockCls(){ if(!ses.limit) return ""; const l=left(); return l<=60 ? "late" : l<=300 ? "warn" : ""; }
+function toast(t){ let el=$("#toast"); if(!el){ el=document.createElement("div"); el.id="toast"; el.className="toast"; el.setAttribute("role","alert"); document.body.appendChild(el); }
+  el.textContent=t; el.classList.add("on"); clearTimeout(toast.t); toast.t=setTimeout(()=>el.classList.remove("on"), 6000); }
+function tickTimer(){
+  if(!ses.limit || ses.over) return;
+  const l=left(); ses.warned=ses.warned||[];
+  for(const th of [600,300,60]){ if(th<ses.limit*0.8 && l<=th && l>0 && !ses.warned.includes(th)){ ses.warned.push(th); toast(`${th/60} minute${th>60?"s":""} left.`); saveSes(); } }
+  if(l<=0){ ses.over=true;
+    if(testing()){ toast("Time is up. Your test was submitted."); submitTest(true); }
+    else { toast("Time is up. You can keep going, and the results will show your time."); saveSes(); } }
+}
+function mmss(t){ t=Math.floor(t||0); const h=Math.floor(t/3600), m=Math.floor(t/60)%60, s=t%60; return (h?h+":"+String(m).padStart(2,"0"):m)+":"+String(s).padStart(2,"0"); }
+setInterval(()=>{
+  if(view!=="ses" || !ses || ses.results || ses.submitted || document.visibilityState!=="visible") return;
+  ses.t=(ses.t||0)+1;
+  const c=$("#clock"); if(c){ c.textContent=clockText(); c.className="clock "+clockCls(); }
+  tickTimer();
+  if(ses.t%10===0) saveSes();
+}, 1000);
+let justAns=null;   // the question you just answered, so its options animate once
+function altLine(k,t){ const i=t.indexOf(" Right for: "); return `<p class="alt"><span class="lk">${k}</span><span>${i<0?esc(t):esc(t.slice(0,i))+`<span class="rf"><b>Right for:</b> ${esc(t.slice(i+12))}</span>`}</span></p>`; }
+function fmtLine(t){
+  let m;
+  if((m=t.match(/^Correct:\s*([A-K](?:(?:, | and )[A-K])*)\.?\s*(.*)$/)) || (m=t.match(/^([A-K]) is correct\.?\s*(.*)$/)))
+    return `<p class="why"><span class="lk ok ${m[1].length>1?"multi":""}">${m[1]}</span><span>${esc(m[2])}</span></p>`;
+  if((m=t.match(/^([A-K]):\s*(.*)$/))) return altLine(m[1],m[2]);
+  if((m=t.match(/^Core concept:\s*(.*)$/i))) return `<p class="core"><b>Core concept.</b> ${esc(m[1])}</p>`;
+  if((m=t.match(/^(What to know|Takeaway|High yield|High-yield|Key point):\s*(.*)$/i))) return `<p class="take"><b>What to know.</b> ${esc(m[2])}</p>`;
+  if((m=t.match(/^(Clues|Red herring):\s*(.*)$/i))) return `<p class="take"><b>${esc(m[1])}.</b> ${esc(m[2])}</p>`;
+  return `<p>${esc(t)}</p>`;
+}
+function coreFirst(e){ const ls=String(e||"").split("\n"), c=x=>/^Core concept:/i.test(x); return ls.filter(c).concat(ls.filter(x=>!c(x))); }
+/* ---------- deeper explanations (xp) ----------
+   Source: scripts/quiz/xp.js. build.py pastes it into bank.html and flagged.html.
+   Some questions carry a longer teaching explanation in their JSON, field "xp":
+     how:  {t:[lines], out}            How it works: the mechanism behind the answer
+     flow: {h, s:["step :: note"], out} a step diagram drawn under How it works
+     near: [option indexes]            the close calls. Their notes stay open, the rest fold away
+     more: [{h, t:[lines], out}]       Good to know: linked concepts, folded
+   Lines starting "- " are bullets, lines starting "|" are table rows (first row is the header).
+   out:1 marks a part that goes beyond Nicole's Notes, shown with a "Beyond course notes" tag.
+   build.py writes every set's xp to xp/<slug>.json, and pages load a set's file only when they need it. */
+const XP = {}, xpAsk = {}, xpOpen = {};
+function xpLoad(slug, done){
+  if(XP[slug]) { if(done) done(); return; }
+  (xpAsk[slug] = xpAsk[slug] || []).push(done || (()=>{}));
+  if(xpAsk[slug].length > 1) return;
+  fetch("xp/"+slug+".json", {cache:"no-cache"}).then(r=>r.ok ? r.json() : {}).then(d=>{
+    XP[slug] = d || {}; const fs = xpAsk[slug]; delete xpAsk[slug]; fs.forEach(f=>f());
+  }).catch(()=>{ delete xpAsk[slug]; });
+}
+function xpOf(slug, n){ const d = XP[slug]; return d ? d[n] || null : null; }
+function xpTag(s){ return s && s.out ? ` <span class="xo">Beyond course notes</span>` : ""; }
+function xpBody(lines){
+  const out = []; let ul = [], tab = [];
+  const flushUl = () => { if(ul.length) out.push(`<ul>${ul.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`); ul = []; };
+  const flushTab = () => { if(tab.length) out.push(tab.length > 1 ? labTable(tab) : `<p>${esc(tab[0])}</p>`); tab = []; };
+  (lines || []).forEach(l=>{
+    if(/^\s*\|/.test(l)){ flushUl(); tab.push(l); }
+    else if(/^- /.test(l)){ flushTab(); ul.push(l.slice(2)); }
+    else { flushUl(); flushTab(); out.push(`<p>${esc(l)}</p>`); }
+  });
+  flushUl(); flushTab();
+  return out.join("");
+}
+function xpFlow(f){
+  if(!f || !f.s || !f.s.length) return "";
+  return `<figure class="xflow">${f.h ? `<figcaption>${esc(f.h)}${xpTag(f)}</figcaption>` : ""}<ol>${f.s.map(st=>{
+    const i = st.indexOf(" :: "), a = i < 0 ? st : st.slice(0, i), b = i < 0 ? "" : st.slice(i + 4);
+    return `<li><span>${esc(a)}</span>${b ? `<small>${esc(b)}</small>` : ""}</li>`; }).join("")}</ol></figure>`;
+}
+function xpFold(id, kind, label, inner){
+  const k = id + ":" + kind;
+  return `<details class="xfold" data-xk="${esc(k)}"${xpOpen[k] ? " open" : ""}><summary>${label}</summary><div class="xin">${inner}</div></details>`;
+}
+/* Wire the folds after a redraw, so each one stays open or shut as you left it while the page is open. */
+function xpWire(root){ (root || document).querySelectorAll("details.xfold").forEach(d=>{ d.ontoggle = () => { xpOpen[d.dataset.xk] = d.open; }; }); }
+/* The whole explanation for one question: e (the classic lines), x (its xp), picks (options chosen, to keep
+   a wrong pick in view) and key (the right options). */
+function xpHtml(id, e, x, picks, key){
+  const ls = String(e || "").split("\n").filter(l=>l.trim());
+  const isCore = l => /^Core concept:/i.test(l), isWhy = l => /^Correct:/.test(l) || /^[A-K] is correct\b/.test(l);
+  const altK = l => { const m = /^([A-K]):/.exec(l); return m ? "ABCDEFGHIJK".indexOf(m[1]) : -1; };
+  const near = new Set((x.near || []).concat((picks || []).filter(i => !key.includes(i))));
+  const core = ls.filter(isCore), why = ls.filter(isWhy);
+  const alts = ls.filter(l => !isCore(l) && !isWhy(l) && altK(l) >= 0);
+  const rest = ls.filter(l => !isCore(l) && !isWhy(l) && altK(l) < 0);
+  const close = alts.filter(l => near.has(altK(l))), other = alts.filter(l => !near.has(altK(l)));
+  let h = core.concat(why).map(fmtLine).join("");
+  const how = x.how || {};
+  if((how.t && how.t.length) || x.flow)
+    h += `<section class="xhow"><h4 class="xh">How it works${xpTag(how)}</h4>${xpBody(how.t)}${xpFlow(x.flow)}</section>`;
+  if(close.length) h += `<h4 class="xh">${close.length > 1 ? "Close calls" : "Close call"}</h4>` + close.map(fmtLine).join("");
+  h += rest.map(fmtLine).join("");
+  if(other.length) h += xpFold(id, "alt", `Other options <span class="xn">${other.map(l=>"ABCDEFGHIJK"[altK(l)]).join(", ")}</span>`, other.map(fmtLine).join(""));
+  const more = (x.more || []).filter(s => s && (s.t || []).length);
+  if(more.length) h += xpFold(id, "more", `Good to know <span class="xn">${more.map(s=>esc(s.h || "")).filter(Boolean).join(" · ")}</span>`,
+    more.map(s => `<section class="xsec">${s.h ? `<h5>${esc(s.h)}${xpTag(s)}</h5>` : ""}${xpBody(s.t)}</section>`).join(""));
+  return h;
+}
+
+function renderSes(){
+  if(ses.results) return renderResults();
+  const q = sq(), a = picked(q.id), done = isDone(q.id), tm = testing(), st = ses.strikes[q.id]||[], N = ses.ids.length, last = ses.cur===N-1;
+  /* Week, topic and block colour stay hidden until you answer, so they do not narrow the differential. */
+  const shown = done;
+  if(shown) document.documentElement.dataset.b = q.b; else document.documentElement.removeAttribute("data-b");
+  const opts = q.o.map((o,i)=>{
+    const pk = Array.isArray(a) ? a : [a], dr = tm ? (a===null?[]:pk) : (ses.draft&&ses.draft[q.id])||[];
+    let c=""; if(done){ if(keyOf(q).includes(i)) c=multi(q)&&!pk.includes(i)?"right missed":"right"; else if(pk.includes(i)) c="wrong"; if(c&&justAns===q.id) c+=" now"; } else if(dr.includes(i)) c="sel";
+    const struck = !done && st.includes(i);
+    /* The strike button keeps its space after you answer, so the options do not reflow. */
+    const sb = done ? `<span class="strike gone" aria-hidden="true"></span>` : `<button class="strike" data-s="${i}" aria-pressed="${struck}" aria-label="${struck?"Restore":"Strike out"} option ${L[i]}" title="${struck?"Restore":"Strike out"} option">${struck?"↺":"✕"}</button>`;
+    return `<div class="optrow ${struck?"struck":""}"><button class="opt ${c}" data-i="${i}" ${done?"disabled":""}><span class="k">${L[i]}</span><span>${esc(o)}</span></button>${sb}</div>`;
+  }).join("");
+  /* Load the set's deeper explanations while you read the question, and redraw if they arrive after you answer. */
+  if(q.xp && !XP[q.set.slug]) xpLoad(q.set.slug, ()=>{ if(view==="ses" && ses && !ses.results && sq()===q && isDone(q.id)) renderSes(); });
+  let fb = "";
+  if(done){
+    const ok=right(q,a);
+    const objs=(q.l||[]).map(id=>`<div class="obj"><b>Objective ${esc(id)}</b> ${esc(D.objectives[id]||"")}</div>`).join("");
+    /* What to study: the week, and the module from the question's objectives (or its topic when it has none). */
+    const topic = q.c && !/^Week \d+$/.test(q.c) ? q.c : "";
+    const study = `<div class="study"><span class="sl">Study this</span><span><b>Week ${q.w}</b>: ${esc(D.weeks[q.w]||"")}</span>${q.m&&q.m.length?`<span><b>Module</b>: ${q.m.map(([w,m])=>esc(m)+(w!==q.w?` (Week ${w})`:"")).join("; ")}</span>`:topic?`<span><b>Topic</b>: ${esc(topic)}</span>`:""}</div>`;
+    const xby = (q.src==="elentra" ? (q.x==="nexus" ? `<p class="xby">Explanation written by Nexus</p>` : /^[A-K]:/m.test(q.e||"") ? `<p class="xby">Rationale from Elentra. Notes on the other options written by Nexus.</p>` : "") : "") + (q.sa ? `<p class="xby">Short answer in Elentra. Options built from Elentra's key.</p>` : "");
+    /* A deeper explanation replaces the classic lines once its set's file has loaded. Until then the classic lines show. */
+    const xx = q.xp ? xpOf(q.set.slug, q.n) : null;
+    const xout = xx && [xx.how, xx.flow].concat(xx.more||[]).some(p=>p && p.out);
+    const xpb = xx ? xpHtml(q.id, q.e, xx, Array.isArray(a) ? a : a===null||a===undefined ? [] : [a], keyOf(q)) + `<p class="xby">How it works${xx.more&&xx.more.length?" and Good to know":""} written by Nexus from Nicole's Notes.${xout?" Parts tagged Beyond course notes come from outside the notes.":""}</p>` : "";
+    fb = `<div class="fb" role="status"><div class="verdict ${ok?"ok":"bad"}">${ok?"Correct.":(multi(q)?partial(q,a)+" ":"Incorrect. ")+"The answer is "+keyOf(q).map(i=>L[i]).join(", ")+"."}</div>${xpb||coreFirst(q.e).map(fmtLine).join("")}${imgs(q.eimg)}${study}${objs}${xby}${ses.mode==="test"?"":`<div class="fbtools"><button class="btn ghost" id="redo">Reset and redo this question</button></div>`}</div>`;
+  }
+  else if(tm && a!==null) fb = `<div class="pending">Answer saved. You can change it until you submit the test.</div>`;
+  const srcTag = q.src==="elentra" ? `<span class="tag src el">${esc(q.set.label)}</span>` : q.src==="test" ? "" : `<span class="tag src">Nexus</span>`;
+  const wtag = `Week ${q.w}` + (q.c && !/^Week \d+$/.test(q.c) ? ` &middot; ${esc(q.c)}` : "");
+  $("#app").className = "wrap narrow ses";
+  const nk = Math.min(q.o.length, 9), flagKey = q.o.length < 6;
+  const keys = `<div class="keys"><kbd>A</kbd>-<kbd>${L[nk-1]}</kbd> or <kbd>1</kbd>-<kbd>${nk}</kbd> answer &nbsp; <kbd>Enter</kbd> or <kbd>→</kbd> next &nbsp; <kbd>←</kbd> back${flagKey?` &nbsp; <kbd>F</kbd> flag`:""}</div>`;
+  $("#app").innerHTML = renderSesHead() + `<article class="card" tabindex="-1">
+    <div class="chead"><span class="tags"><span class="qn">Question ${ses.cur+1}</span>${shown ? `<span class="tag">${wtag}</span>` : ""}${srcTag}</span><span class="chead-r">${ankiButton(q)}</span></div>
+    <div class="qgrid"><div class="qstem"><div class="stem">${stemHtml(q.p)}</div>${imgs(q.img)}</div>
+    <div class="qside">${multi(q)?`<div class="hint">Select all that apply${tm?".":", then check your answer."}</div>`:""}
+    <div class="opts">${opts}</div>
+    <div class="nav"><button class="btn ghost" id="prev" ${ses.cur===0?"disabled":""}>Previous</button>
+    ${!done && !tm && multi(q) ? `<button class="btn" id="check" ${((ses.draft&&ses.draft[q.id])||[]).length?"":"disabled"}>Check answer</button>` : `<button class="btn" id="next" ${done||tm?"":"disabled"}>${last?(tm?"Submit test":"See results"):"Next"}</button>`}</div>
+    ${fb}<div class="offrow">${offButton(q)}</div>
+    ${keys}</div></div>
+  </article>`;
+  justAns=null;
+  xpWire($("#app"));
+  wireHead();
+  document.querySelectorAll(".opt").forEach(b=>{
+    b.onclick=()=>choose(+b.dataset.i);
+    b.oncontextmenu=e=>{ if(done) return; e.preventDefault(); strike(+b.dataset.i); };
+  });
+  /* Flag, strike and report redraw the question. Focus goes back to the same control after a key press,
+     or to the card after a click, so the answer keys and Enter keep working. */
+  const after = (sel, e) => { renderSes(); const el = e && e.detail===0 ? $(sel) : $(".card"); if(el) el.focus({preventScroll:true}); };
+  document.querySelectorAll(".strike").forEach(b=>b.onclick=e=>{ strike(+b.dataset.s, true); after(`.strike[data-s="${b.dataset.s}"]`, e); });
+  const ck=$("#check"); if(ck) ck.onclick=()=>submit(q, ses.draft[q.id].slice().sort((x,y)=>x-y));
+  $("#anki").onclick=e=>{ flagToggle(q); after("#anki", e); };
+  $("#off").onclick=e=>{ offToggle(q); after("#off", e); };
+  const r=$("#redo"); if(r) r.onclick=()=>{ ses.picks[q.id]=null; saveSes(); record(q,null); renderSes(); };
+  $("#prev").onclick=()=>go(ses.cur-1);
+  const nx=$("#next"); if(nx) nx.onclick=()=>{ if(last){ if(tm) submitTest(); else { ses.results=true; saveSes(); render(); } } else go(ses.cur+1); };
+  /* A redraw drops focus from a removed button. Park it on the card so keys keep reaching this page. */
+  const ae=document.activeElement; if(!ae || ae===document.body) $(".card").focus({preventScroll:true});
+}
+/* Submit a test-mode session: every pick is marked and saved to its set, then the results show.
+   With questions left blank, the first tap asks for a second tap. */
+let armed=null;
+function submitTest(force){
+  const left = ses.ids.length - answeredN(), b=$("#finish");
+  if(left && !force && armed!==ses.at){ armed=ses.at; if(b){ b.textContent=`${left} unanswered. Tap again to submit`; } setTimeout(()=>{ if(armed===ses.at){ armed=null; const f=$("#finish"); if(f) f.textContent="Submit test now"; } },4000); return; }
+  armed=null;
+  ses.ids.forEach(id=>{ const q=BYID[id], p=picked(id); if(p===null) return; ses.firstTry[id]=right(q,p); record(q,p); });
+  ses.submitted=true; ses.results=true; delete ses.strikes; ses.strikes={}; saveSes(); render();
+}
+function wireHead(){
+  $("#setup").onclick=()=>{ view="build"; ses.results=false; saveSes(); render(); };
+  const fin=$("#finish"); if(fin) fin.onclick=()=>{ if(testing()) return submitTest(); ses.results=true; saveSes(); render(); };
+  const mp=$("#qmap"); if(mp) mp.ontoggle=()=>{ mapOpen=mp.open; };
+  const ck=$("#clock"); if(ck) ck.onclick=()=>{ prefs.clock=prefs.clock===false; savePrefs(); ck.setAttribute("aria-pressed", prefs.clock!==false); ck.title=(prefs.clock!==false?"Hide":"Show")+" the "+(ses.limit?"countdown":"clock"); ck.textContent=clockText(); };
+  document.querySelectorAll(".tick").forEach(b=>b.onclick=()=>{ ses.results=false; go(+b.dataset.i); });
+}
+function go(i){ ses.cur=Math.max(0,Math.min(ses.ids.length-1,i)); saveSes(); renderSes(); toCard(); }
+/* Next and Previous keep the page still unless the new question starts above the screen. */
+function toCard(){ const c=$(".card"); if(!c) return; const t=c.getBoundingClientRect().top; if(t<0) scrollBy({top:t-12}); }
+function choose(i){
+  const q=sq();
+  if(testing()){
+    if(multi(q)){ const p=Array.isArray(picked(q.id))?picked(q.id).slice():[], k=p.indexOf(i); if(k<0) p.push(i); else p.splice(k,1); ses.picks[q.id]=p.length?p.sort((x,y)=>x-y):null; }
+    else ses.picks[q.id]=i;
+    saveSes(); return renderSes();
+  }
+  if(picked(q.id)!==null) return;
+  if(multi(q)){ ses.draft=ses.draft||{}; const d=ses.draft[q.id]=ses.draft[q.id]||[], k=d.indexOf(i); if(k<0) d.push(i); else d.splice(k,1); saveSes(); return renderSes(); }
+  submit(q, i);
+}
+function submit(q, pick){
+  if(picked(q.id)!==null) return;
+  ses.picks[q.id]=pick; if(!(q.id in ses.firstTry)) ses.firstTry[q.id]=right(q,pick); delete ses.strikes[q.id]; if(ses.draft) delete ses.draft[q.id];
+  ses.run = right(q,pick) ? (ses.run||0)+1 : 0; ses.best=Math.max(ses.best||0, ses.run);
+  justAns=q.id; saveSes(); record(q,pick); renderSes();
+}
+function strike(i, quiet){ if(isDone(sq().id)) return; const q=sq(), s=ses.strikes[q.id]=ses.strikes[q.id]||[], k=s.indexOf(i); if(k<0) s.push(i); else s.splice(k,1); saveSes(); if(!quiet) renderSes(); }
+
+function renderResults(){
+  document.documentElement.removeAttribute("data-b");
+  if(!ses.fin){ ses.fin=new Date().toISOString(); saveSes(); }
+  const ids=ses.ids, N=ids.length, s=scoreN(), a=answeredN(), pc=N?Math.round(100*s/N):0;
+  const group = key => { const g={}; ids.forEach(id=>{ const q=BYID[id], k=key(q); g[k]=g[k]||{r:0,t:0,b:q.b}; g[k].t++; if(right(q,picked(id))) g[k].r++; }); return g; };
+  const byW = group(q=>q.w), byS = group(q=>q.src==="elentra"?q.set.label:"Nexus");
+  const rows = (g, lab) => Object.entries(g).sort((x,y)=>isNaN(x[0])?x[0].localeCompare(y[0]):x[0]-y[0]).map(([k,v])=>`<tr data-b="${v.b}"><td>${esc(lab(k))}<span class="meter"><i style="width:${Math.round(100*v.r/v.t)}%"></i></span></td><td>${v.r} / ${v.t}</td></tr>`).join("");
+  const missed = ids.filter(id=>{ const p=picked(id); return (p!==null && !right(BYID[id],p)) || ses.firstTry[id]===false; });
+  const objs = {};
+  missed.forEach(id=>(BYID[id].l||[]).forEach(o=>{ const w=BYID[id].w; objs[w]=objs[w]||new Set(); objs[w].add(o); }));
+  const objHtml = Object.keys(objs).length ? Object.keys(objs).sort((x,y)=>x-y).map(w=>`<h3>Week ${w}: ${esc(D.weeks[w]||"")}</h3><ul class="miss">${[...objs[w]].map(o=>`<li><code>${esc(o)}</code>${esc(D.objectives[o]||"")}</li>`).join("")}</ul>`).join("") : "<p>No missed objectives.</p>";
+  const fs=flagSet(), left=missed.filter(id=>!fs.has(id)).length;
+  /* Modules to study: every week and module behind a missed question, with how many you missed there. */
+  const mods={};
+  missed.forEach(id=>{ const q=BYID[id], ms=(q.m&&q.m.length)?q.m:[[q.w, q.c&&!/^Week \d+$/.test(q.c)?q.c:(D.weeks[q.w]||"Week "+q.w)]]; ms.forEach(([w,m])=>{ const k=w+"|"+m; mods[k]=(mods[k]||0)+1; }); });
+  const mk=Object.keys(mods).sort((x,y)=>(parseInt(x)-parseInt(y))||mods[y]-mods[x]);
+  const modHtml = mk.length ? `<h2>What to study</h2><table><thead><tr><th>Week and module</th><th>Missed</th></tr></thead><tbody>${mk.map(k=>{ const [w,m]=k.split("|"); return `<tr data-b="${WEEK_BLOCK(+w)}"><td><b>Week ${w}</b>: ${esc(m)}</td><td>${mods[k]}</td></tr>`; }).join("")}</tbody></table>` : "";
+  $("#app").className = "wrap narrow";
+  $("#app").innerHTML = renderSesHead() + `<article class="card" style="--accent:var(--pri)">
+    <div class="chead"><span class="tag">Results</span><span>${N-a?(N-a)+" unanswered":"Complete"}</span></div>
+    <div class="rhead"><div class="ring lg" style="--p:${pc};--c:${pc>=70?"var(--ok)":pc>=50?"var(--b4)":"var(--bad)"}"><span><b class="big">${pc}%</b><small>${s} of ${N} right</small></span></div>
+      <div class="stats"><span>First try <b>${ids.filter(id=>ses.firstTry[id]===true).length} / ${Object.keys(ses.firstTry).length}</b></span>${ses.t?`<span>Time <b>${mmss(ses.t)}</b>${ses.limit?` of ${mmss(ses.limit)}${ses.t>ses.limit?` <b class="late">(over by ${mmss(ses.t-ses.limit)})</b>`:""}`:""}${a?` &middot; <b>${Math.round(ses.t/a)} s</b> a question`:""}</span>`:""}${ses.best>=3?`<span>Best run <b>${ses.best} in a row</b></span>`:""}</div></div>
+    <div class="acts">${missed.length?`<button class="btn pri" id="again">Redo the ${missed.length} you missed</button>`:""}<button class="btn ghost" id="new" style="--accent:var(--pri)">New session</button>${missed.length?(left?`<button class="btn ghost" id="flagall" style="--accent:var(--pri)">Flag ${left} missed for review</button>`:`<span class="hint">All missed questions are flagged.</span>`):""}</div>
+    <table><thead><tr><th>Week</th><th>Score</th></tr></thead><tbody>${rows(byW,w=>"Week "+w+": "+(D.weeks[w]||""))}</tbody></table>
+    ${Object.keys(byS).length>1?`<table><thead><tr><th>Source</th><th>Score</th></tr></thead><tbody>${rows(byS,k=>k)}</tbody></table>`:""}
+    ${modHtml}<h2>Objectives to review</h2><p class="hint">Includes questions you missed on the first try, even if a redo got them right.</p>${objHtml}
+    <div class="nav"><button class="btn ghost" id="review" style="--accent:var(--pri)">${ses.mode==="test"?"Review every question":"Back to questions"}</button></div>
+  </article>`;
+  wireHead();
+  $("#review").onclick=()=>{ ses.results=false; saveSes(); go(0); };
+  $("#new").onclick=()=>{ view="build"; render(); };
+  const ag=$("#again"); if(ag) ag.onclick=()=>{ newSession(shuffle(missed.slice()), "Redo: "+ses.label.replace(/^Redo: /,"")); };
+  const fa=$("#flagall"); if(fa) fa.onclick=()=>{ const cs=flags(), have=new Set(cs.map(c=>c.id)), at=new Date().toISOString(); missed.forEach(id=>{ if(!have.has(id)) cs.push(Object.assign(card(BYID[id]),{at})); }); put(ANKI_KEY,{v:1,cards:cs}); renderResults(); };
+  scrollTo({top:0});
+}
+
+/* ---------- flags and reports (shared with the Flagged tab) ---------- */
+function card(q){
+  return {id:q.id, slug:q.set.slug, set:q.src==="elentra"?q.set.title:q.set.title, b:q.b, w:q.w, src:q.src, href:q.set.href, n:q.n, c:q.c, p:q.p, o:q.o, a:q.a, e:q.e, l:q.l, img:q.img, eimg:q.eimg, obj:(q.l||[]).map(x=>D.objectives[x]||"")};
+}
+function ankiButton(q){ const s=flagSet().has(q.id); return `<button class="ankibtn" id="anki" aria-pressed="${s}" title="${s?"Remove the flag":"Flag this question for review"}">${s?"Flagged":"Flag"}</button>`; }
+function flagToggle(q){
+  let cs=flags();
+  if(cs.some(c=>c.id===q.id)) cs=cs.filter(c=>c.id!==q.id); else cs.push(Object.assign(card(q),{at:new Date().toISOString()}));
+  put(ANKI_KEY,{v:1,cards:cs});
+}
+/* Keep saved copies current when a question is corrected. Redo results ("last") are kept. */
+function refreshFlags(){
+  const cs=flags(); let changed=false;
+  cs.forEach(c=>{ const q=BYID[c.id]; if(!q) return; const f=card(q);
+    for(const k of ["set","b","w","src","href","c","p","o","a","e","l","img","eimg","obj"]) if(JSON.stringify(c[k])!==JSON.stringify(f[k])){ c[k]=f[k]; changed=true; } });
+  if(changed) put(ANKI_KEY,{v:1,cards:cs});
+}
+function offAll(){ const d=get(OFF_KEY); return d && Array.isArray(d.items) ? d.items : []; }
+function offButton(q){ const s=offAll().some(x=>x.id===q.id); return `<button class="offbtn" id="off" aria-pressed="${s}">${s?"Reported as not in course content. Undo":"Not in course content?"}</button>`; }
+function offToggle(q){
+  let it=offAll();
+  if(it.some(x=>x.id===q.id)) it=it.filter(x=>x.id!==q.id);
+  else it.push({id:q.id, slug:q.set.slug, set:q.set.title, b:q.b, href:q.set.href, n:q.n, c:q.c, p:q.p, key:keyOf(q).map(i=>q.o[i]).join(" + "), at:new Date().toISOString()});
+  put(OFF_KEY,{v:1,items:it});
+}
+
+/* ---------- keys ---------- */
+addEventListener("keydown", e=>{
+  if(view!=="ses" || !ses || ses.results || e.metaKey || e.ctrlKey || e.altKey || /INPUT|TEXTAREA/.test(e.target.tagName)) return;
+  /* Enter on a focused button presses that button, except Flag, strike and report, where it means Next. */
+  if(e.key==="Enter" && e.target.tagName==="BUTTON" && !e.target.matches("#anki,.strike,#off")) return;
+  const q=sq(), k=e.key.toUpperCase(), i=k.length===1 ? L.indexOf(k) : -1;
+  if(k==="F" && q.o.length<6 && !e.shiftKey){ $("#anki").click(); e.preventDefault(); }
+  else if(i>=0 && i<q.o.length){ if(e.shiftKey && !isDone(q.id)) strike(i); else choose(i); e.preventDefault(); }
+  else if(/^[1-9]$/.test(e.key) && +e.key<=q.o.length){ choose(+e.key-1); e.preventDefault(); }
+  else if(e.key==="Enter" && multi(q) && $("#check") && !$("#check").disabled){ $("#check").click(); e.preventDefault(); }
+  else if((e.key==="ArrowRight" || (e.key==="Enter" && (!multi(q) || testing()))) && (picked(q.id)!==null || (testing() && e.key==="ArrowRight")) && $("#next")){ $("#next").click(); e.preventDefault(); }
+  else if(e.key==="ArrowLeft" && ses.cur>0){ go(ses.cur-1); }
+});
+addEventListener("storage", e=>{ if(!D) return; if(e.key && e.key.startsWith("differential-")){ for(const k in cache) delete cache[k]; if(e.key===SES_KEY) return; render(); } });
+
+function render(){ for(const k in cache) delete cache[k]; if(view==="ses" && ses) renderSes(); else { view="build"; renderBuild(); } }
+boot();
+</script>
+</body></html>

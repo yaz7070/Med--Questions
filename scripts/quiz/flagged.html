@@ -203,7 +203,7 @@ table.lab tr.f-crit .lf{color:var(--paper,#fff);background:var(--bad)}
 </script>
 <div class="wrap">
   <header id="top">
-    <nav class="views" aria-label="Review lists"><a href="../../flagged/" target="_top" id="v-flag">Flagged</a><a href="../../wrong-answers/" target="_top" id="v-wrong">Wrong answers</a></nav>
+    <nav class="views" aria-label="Review lists"><a href="../../fom/flagged/" target="_top" id="v-flag">Flagged</a><a href="../../fom/wrong-answers/" target="_top" id="v-wrong">Wrong answers</a></nav>
     <h1 id="h1">Flagged</h1>
     <p class="sub" id="sub"></p>
     <div class="tools" id="tools"></div>
@@ -217,12 +217,22 @@ table.lab tr.f-crit .lf{color:var(--paper,#fff);background:var(--bad)}
 
 <script>
 const KEY = "differential-anki";
+/* Course. build.py writes one copy per course (flagged.html for Foundations, pom-flagged.html for Principles).
+   Flags and reports share one list across courses. This page shows and changes only its own course's,
+   by set slug ("pom-" slugs are Principles), and keeps the rest as they are when it saves. */
+const COURSE = "fom";
+const CP = COURSE==="fom" ? "" : COURSE+"-";
+const courseOf = slug => /^pom-/.test(String(slug||"")) ? "pom" : "fom";
+const mine = c => courseOf(c.slug || String(c.id||"").split("#")[0]) === COURSE;
 /* The same page lists wrong answers when opened as flagged.html#wrong (the Wrong answers tab).
    That list comes from every set's saved answers ("differential-<slug>"): each question whose latest answer
    is wrong. Redoing one saves the new answer to its set, so a right redo takes it off the list. */
 const WRONG = location.hash==="#wrong";
 let BANK = null;
 const ROOT = "../../";            // this page is served at static/pages/flagged.html
+const HOME = ROOT + COURSE + "/";
+document.getElementById("v-flag").setAttribute("href", HOME+"flagged/");
+document.getElementById("v-wrong").setAttribute("href", HOME+"wrong-answers/");
 const L = "ABCDEFGHIJK";
 /* Select-all questions (Elentra) store the key as a list of indexes. */
 const keyOf = c => Array.isArray(c.a) ? c.a : [c.a];
@@ -266,8 +276,10 @@ function stemPlain(p){ return String(p).split("\n").map(l=>/^\s*\|/.test(l)?labC
 
 let cards = [], filter = "all", review = null, removed = null;  // review: the current redo session
 
-function load(){ if(WRONG){ cards = wrongCards(); return; } try{ const d=JSON.parse(localStorage.getItem(KEY)||"null"); cards = d && Array.isArray(d.cards) ? d.cards.filter(c=>c && c.id && Array.isArray(c.o)) : []; }catch(e){ cards=[]; } }
-function save(){ if(WRONG) return true; try{ localStorage.setItem(KEY, JSON.stringify({v:1, cards})); return true; }catch(e){ status("Could not save. Browser storage is full or blocked."); return false; } }
+function load(){ if(WRONG){ cards = wrongCards(); return; } try{ const d=JSON.parse(localStorage.getItem(KEY)||"null"); cards = d && Array.isArray(d.cards) ? d.cards.filter(c=>c && c.id && Array.isArray(c.o) && mine(c)) : []; }catch(e){ cards=[]; } }
+/* Other courses' flags stay in the list untouched. */
+function otherCards(){ try{ const d=JSON.parse(localStorage.getItem(KEY)||"null"); return d && Array.isArray(d.cards) ? d.cards.filter(c=>!(c && c.id && mine(c))) : []; }catch(e){ return []; } }
+function save(){ if(WRONG) return true; try{ localStorage.setItem(KEY, JSON.stringify({v:1, cards:otherCards().concat(cards)})); return true; }catch(e){ status("Could not save. Browser storage is full or blocked."); return false; } }
 function status(html){ $("#status").innerHTML = html || ""; }
 
 function week(c){ if(c.w) return +c.w; const m=String(c.slug).match(/week-(\d+)/); return m ? +m[1] : 99; }
@@ -339,13 +351,13 @@ function renderList(){
   if(WRONG && !cards.length){
     $("#main").innerHTML = `<div class="empty"><b>No wrong answers right now.</b>
       <span>Every question you answer wrong in the question bank or a practice test shows up here until you get it right.</span>
-      <a href="${ROOT}question-bank/" target="_top">Open the question bank</a></div>`;
+      <a href="${HOME}question-bank/" target="_top">Open the question bank</a></div>`;
     return;
   }
   if(!cards.length){
     $("#main").innerHTML = `<div class="empty"><b>No flagged questions yet.</b>
       <span>Open any quiz and press Flag on a question. After you finish a quiz, the results screen flags every question you missed in one click.</span>
-      <a href="${ROOT}" target="_top">Go to the home page</a></div>`;
+      <a href="${HOME}" target="_top">Go to the home page</a></div>`;
     return;
   }
   const groups=[];
@@ -466,8 +478,10 @@ function download(list){
 
 /* ---------- not in course content ---------- */
 const OFF_KEY = "differential-offcontent";
-function offAll(){ try{ const d=JSON.parse(localStorage.getItem(OFF_KEY)||"null"); return d && Array.isArray(d.items) ? d.items.filter(x=>x && x.id) : []; }catch(e){ return []; } }
-function offPut(items){ try{ localStorage.setItem(OFF_KEY, JSON.stringify({v:1, items})); }catch(e){ status("Could not save. Browser storage is full or blocked."); } }
+function offRaw(){ try{ const d=JSON.parse(localStorage.getItem(OFF_KEY)||"null"); return d && Array.isArray(d.items) ? d.items.filter(x=>x && x.id) : []; }catch(e){ return []; } }
+function offAll(){ return offRaw().filter(mine); }
+/* Saves this course's reports and keeps other courses' as they are. */
+function offPut(items){ try{ localStorage.setItem(OFF_KEY, JSON.stringify({v:1, items:offRaw().filter(x=>!mine(x)).concat(items)})); }catch(e){ status("Could not save. Browser storage is full or blocked."); } }
 function offText(items){ return "Not in course content:\n" + items.map(x=>`- ${x.set}, Q${x.n} (${x.c}): ${x.p.replace(/\s+/g," ").slice(0,140)} [answer: ${x.key}]`).join("\n"); }
 function renderOff(){
   if(WRONG){ $("#offsec").innerHTML=""; return; }
@@ -488,7 +502,7 @@ function renderOff(){
 }
 /* ---------- wrong answers ---------- */
 const flagIds = () => { try{ const d=JSON.parse(localStorage.getItem(KEY)||"null"); return new Set(d&&Array.isArray(d.cards)?d.cards.map(c=>c.id):[]); }catch(e){ return new Set(); } };
-const WB = w => w<=4?1:w<=8?2:w<=12?3:4;
+const WB = w => (BANK && BANK.wb && +BANK.wb[w]) || 1;   // block of a week, from the course's data
 function setSaved(slug){ try{ return JSON.parse(localStorage.getItem("differential-"+slug)||"null"); }catch(e){ return null; } }
 /* Each question whose saved answer is wrong, as a card in the same shape the Flagged list keeps. */
 function wrongCards(){
@@ -525,7 +539,7 @@ addEventListener("storage", e=>{
   if(e.key===KEY){ load(); if(!review) render(); else renderTop(); } if(e.key===OFF_KEY) renderOff(); });
 document.getElementById(WRONG?"v-wrong":"v-flag").setAttribute("aria-current","page");
 if(WRONG){ document.getElementById("h1").textContent="Wrong answers"; document.title="Wrong answers";
-  fetch("bank-data.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{ BANK=d; load(); render(); }).catch(()=>status("Could not load the questions. Check your connection and reload.")); }
+  fetch(CP+"bank-data.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{ BANK=d; load(); render(); }).catch(()=>status("Could not load the questions. Check your connection and reload.")); }
 load(); render();
 </script>
 </body></html>

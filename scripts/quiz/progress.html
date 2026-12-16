@@ -170,12 +170,15 @@ h1{font-family:var(--display);font-weight:800;font-size:clamp(26px,3.4vw,32px);l
 <div class="wrap" id="app" aria-busy="true"><p class="hint">Loading your progress…</p></div>
 <script>
 const ROOT = "../../";                       // this page is served at static/pages/progress.html
-const BANK = ROOT + "question-bank/";
-const ALL_KEY = "differential-bank-sessions", SES_KEY = "differential-bank-session";
+/* Course. build.py writes one copy per course (progress.html for Foundations, pom-progress.html for Principles). */
+const COURSE = "fom";
+const CP = COURSE==="fom" ? "" : COURSE+"-", KP = "differential-" + CP;
+const HOME = ROOT + COURSE + "/", BANK = HOME + "question-bank/";
+const ALL_KEY = KP+"bank-sessions", SES_KEY = KP+"bank-session";
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 const get = k => { try{ return JSON.parse(localStorage.getItem(k)||"null"); }catch(e){ return null; } };
-const WEEK_BLOCK = w => w<=4?1:w<=8?2:w<=12?3:4;
+const WEEK_BLOCK = w => (D && D.wb && +D.wb[w]) || 1;   // from the course's data
 const keyOf = q => Array.isArray(q.a) ? q.a : [q.a];
 function right(q, pick){ if(pick===null||pick===undefined) return false; const k=keyOf(q), p=Array.isArray(pick)?pick:[pick]; return p.length===k.length && k.every(x=>p.includes(x)); }
 /* Percent that never rounds a start down to 0: 3 of 1,188 shows "<1%". */
@@ -194,7 +197,7 @@ function when(t){ const d=new Date(t); if(isNaN(d)) return ""; const days=Math.f
 
 let D=null, Q=[], BYID={};
 async function boot(){
-  try{ const r=await fetch("bank-data.json",{cache:"no-cache"}); D=await r.json(); }
+  try{ const r=await fetch(CP+"bank-data.json",{cache:"no-cache"}); D=await r.json(); }
   catch(e){ $("#app").innerHTML=`<p class="hint">Could not load your progress. Check your connection and reload.</p>`; return; }
   Q = D.questions.map(q=>{ const s=D.sets[q.s], w=q.w||s.w; const x=Object.assign({},q,{set:s,w,id:s.slug+"#"+q.n}); BYID[x.id]=x; return x; });
   render();
@@ -253,6 +256,11 @@ function render(){
   const head = `<header class="top"><div><h1>Progress</h1><p class="lede">${S.A?"How you are doing, saved in this browser.":"Your streak, accuracy and sessions show up here as you answer."}</p></div>
     <div class="acts">${main}<a class="btn ghost" href="${BANK}" target="_top">Choose weeks</a></div></header>`;
 
+  if(!D.questions.length){   // a course with no questions yet
+    app.className="wrap in";
+    app.innerHTML = `<header class="top"><div><h1>Progress</h1><p class="lede">${esc(D.name||"This course")} has no questions yet. Your streak, accuracy and sessions show up here once they are added.</p></div></header>`;
+    return;
+  }
   if(!S.A && !L.length){
     app.className="wrap in";
     app.innerHTML = head + `<section class="empty"><h2>Nothing here yet</h2><p>Answer your first question and this page fills in. Nexus keeps everything in this browser, with no account.</p>
@@ -308,7 +316,7 @@ function render(){
   const focus = `<section class="panel" aria-labelledby="h-foc"><div class="ph-row"><h2 class="ph" id="h-foc">Focus next</h2><span class="note">Your weakest weeks</span></div>
     ${weak.length?`<ul class="focus">${weak.map(x=>`<li data-b="${WEEK_BLOCK(x.w)}" class="c${step(x.p)}"><span class="pc">${Math.round(100*x.p)}%</span><span class="t"><b>Week ${x.w}: ${esc(D.weeks[x.w]||"")}</b><small>${x.a} answered</small></span><a class="btn sm" href="${BANK}#w${x.w}" target="_top">Practise</a></li>`).join("")}</ul>`
       :`<p class="hint">${S.A?"No weak week yet. A week shows here once you have 5 answers in it and get under 85% right.":"Answer a few questions to see your weakest weeks."}</p>`}
-    <div class="more"><a href="${BANK}#heat" target="_top">Open the heat map</a>${bad?`<a href="${ROOT}wrong-answers/" target="_top">Redo ${n0(bad)} wrong ${bad===1?"answer":"answers"}</a>`:""}<a href="${BANK}#adapt" target="_top">Adaptive practice</a></div>
+    <div class="more"><a href="${BANK}#heat" target="_top">Open the heat map</a>${bad?`<a href="${HOME}wrong-answers/" target="_top">Redo ${n0(bad)} wrong ${bad===1?"answer":"answers"}</a>`:""}<a href="${BANK}#adapt" target="_top">Adaptive practice</a></div>
   </section>`;
 
   /* Sessions: every one you started, the open ones first */

@@ -3,7 +3,7 @@ title: "Week 8 questions: Therapeutics and prescribing"
 description: "Every Week 8 question in the bank: Therapeutics and prescribing."
 ---
 
-<p class="moved">This page moved. <a href="/question-bank/#w8">Go to Week 8 in the question bank</a>.</p>
+<p class="moved">This page moved. <a href="/fom/question-bank/#w8">Go to Week 8 in the question bank</a>.</p>
 
 <script>(function(){var a=document.querySelector(".moved a");if(a)location.replace(a.href);})();</script>
 

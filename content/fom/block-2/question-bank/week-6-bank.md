@@ -3,7 +3,7 @@ title: "Week 6 questions: Cancer"
 description: "Every Week 6 question in the bank: Cancer."
 ---
 
-<p class="moved">This page moved. <a href="/question-bank/#w6">Go to Week 6 in the question bank</a>.</p>
+<p class="moved">This page moved. <a href="/fom/question-bank/#w6">Go to Week 6 in the question bank</a>.</p>
 
 <script>(function(){var a=document.querySelector(".moved a");if(a)location.replace(a.href);})();</script>
 

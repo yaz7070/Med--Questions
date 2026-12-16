@@ -308,6 +308,9 @@ td:last-child,th:last-child{text-align:right;white-space:nowrap;padding-left:12p
 .miss code{font-family:var(--display);font-weight:700;font-size:13px;color:var(--bad);background:var(--badw);padding:1px 7px;border-radius:999px;margin-right:8px}
 .acts{display:flex;flex-wrap:wrap;gap:10px}
 .loading{color:var(--muted);padding:40px 0}
+/* A course with no questions yet */
+.empty-course{padding:48px 0;max-width:640px}
+.empty-course p{color:var(--muted);font-size:17px;margin-top:12px}
 /* Loading skeleton */
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .sk{display:flex;flex-direction:column;gap:10px}
@@ -678,6 +681,12 @@ table.lab tr.f-crit .lf{color:var(--paper,#fff);background:var(--bad)}
 
 <script>
 const ROOT = "../../";                       // this page is served at static/pages/bank.html
+/* Course. build.py writes one copy of this page per course: bank.html for Foundations, pom-bank.html for
+   Principles, with this line set. Foundations keeps the old storage keys, so saved progress carries over. */
+const COURSE = "fom";
+const CP = COURSE==="fom" ? "" : COURSE+"-";               // file prefix: pom-bank-data.json
+const KP = "differential-" + CP;                            // session and choice keys: differential-pom-bank-session
+const HOME = ROOT + COURSE + "/";                           // this course's pages: /fom/progress/
 const L = "ABCDEFGHIJK";
 const TICKWORD = {ok:"right", bad:"wrong", ans:"answered"};
 /* Select-all questions (some Elentra items) list every right option in "a". */
@@ -689,10 +698,10 @@ function partial(q, pick){ const k=keyOf(q), p=Array.isArray(pick)?pick:[pick], 
 function right(q, pick){ if(pick===null||pick===undefined) return false; const k=keyOf(q), p=Array.isArray(pick)?pick:[pick]; return p.length===k.length && k.every(x=>p.includes(x)); }
 const imgs = list => (list&&list.length) ? `<div class="imgs">${list.map(src=>`<a href="${esc(src)}" target="_blank" rel="noopener" title="Open full size"><img src="${esc(src)}" alt="Image for this question" loading="lazy"></a>`).join("")}</div>` : "";
 const ANKI_KEY = "differential-anki", OFF_KEY = "differential-offcontent";
-const PREF_KEY = "differential-bank-prefs", SES_KEY = "differential-bank-session";
+const PREF_KEY = KP+"bank-prefs", SES_KEY = KP+"bank-session";
 /* Every session you start is kept in "differential-bank-sessions" ({v:1, list:[...]}), newest first, so you can
    resume any one or look back at past scores. SES_KEY still holds the one you have open. */
-const ALL_KEY = "differential-bank-sessions", KEEP = 40;
+const ALL_KEY = KP+"bank-sessions", KEEP = 40;
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 /* Lab tables in a stem. In the data, lines that start with "|" form a table: cells split on "|", the first line is the header.
@@ -726,7 +735,8 @@ function stemHtml(p,inline){
 function stemPlain(p){ return String(p).split("\n").map(l=>/^\s*\|/.test(l)?labCells(l).join(" · "):l).join("\n"); }
 const get = k => { try{ return JSON.parse(localStorage.getItem(k)||"null"); }catch(e){ return null; } };
 const put = (k,v) => { try{ localStorage.setItem(k, JSON.stringify(v)); return true; }catch(e){ return false; } };
-const WEEK_BLOCK = w => w<=4?1:w<=8?2:w<=12?3:4;
+/* Block of a week, from the course's data ("wb"). */
+const WEEK_BLOCK = w => (D && D.wb && +D.wb[w]) || 1;
 
 let D = null, Q = [], BYID = {}, prefs = null, ses = null, view = "build";
 let cue = false;
@@ -749,9 +759,11 @@ function dur(sec){ const m=Math.round(sec/60), h=Math.floor(m/60); return h ? h+
 /* ---------- data ---------- */
 async function boot(){
   try{
-    const r = await fetch("bank-data.json", {cache:"no-cache"});
+    const r = await fetch(CP+"bank-data.json", {cache:"no-cache"});
     D = await r.json();
   }catch(e){ $("#app").innerHTML = `<p class="loading">Could not load the questions. Check your connection and reload.</p>`; return; }
+  /* A course with no questions yet (Principles before it starts) shows one line instead of the builder. */
+  if(!D.questions.length){ $("#app").removeAttribute("aria-busy"); $("#app").innerHTML = `<div class="empty-course"><h1>${esc(D.name||"This course")} question bank</h1><p>No questions yet. They show up here as they are added, with the same builder, tests, heat map and adaptive practice.</p></div>`; return; }
   Q = D.questions.map(q=>{
     const s = D.sets[q.s], w = q.w || s.w;
     const x = Object.assign({}, q, {set:s, w, b:WEEK_BLOCK(w), id:s.slug+"#"+q.n, src:s.src, k:s.k||s.src});
@@ -888,13 +900,13 @@ function renderBuild(){
     return `<li class="srow2"><span class="t"><b>${esc(x.label)}</b>${modeTag(x)}<small>${st.a} of ${st.n} answered${st.scored&&st.a?`, ${st.r} right`:""} &middot; ${when(x.u||x.at)}</small></span>
       <button class="btn pri sm" data-open="${x.id}">Resume</button><button class="xbtn" data-drop="${x.id}" data-label="${esc(x.label)}" title="Remove this session" aria-label="Remove ${esc(x.label)}">&times;</button></li>`; };
   /* Only the newest open session shows here, as one slim strip. Every session, open or finished, is on the Progress tab. */
-  const allLink = `<a class="hlink" href="${ROOT}progress/" target="_top">${going.length>1?`All ${going.length} open sessions`:past.length?"All sessions":"Your progress"}</a>`;
+  const allLink = `<a class="hlink" href="${HOME}progress/" target="_top">${going.length>1?`All ${going.length} open sessions`:past.length?"All sessions":"Your progress"}</a>`;
   const resume = going.length ? `<section class="panel cont" aria-label="Open session"><ul class="golist">${goRow(going[0])}</ul>${allLink}</section>` : "";
   const custom = prefs.kind==="custom";
   const you = custom ? youPanel() : "";
   /* One row per practice test (or exam), with how much of it you have answered. */
   const trow = s => { const d=setData(s.slug), a=d&&d.answers?Object.values(d.answers).filter(r=>r&&r.pick!==null&&r.pick!==undefined).length:0, on=pickedTest()===s;
-    return `<button class="trow" data-t="${esc(s.slug)}" data-b="${s.b}" role="radio" aria-checked="${on}"><span class="rd" aria-hidden="true"></span><span class="t"><b>${esc(s.title)}</b><small>${s.k==="exam"?"Weeks 1 to 15 &middot; ":""}${s.n} questions &middot; ${dur(s.n*PER_Q)}</small></span><span class="tp"><span class="pg" aria-hidden="true"><i style="width:${100*a/s.n}%"></i></span>${a?`${a} of ${s.n} done`:"Not started"}</span></button>`; };
+    return `<button class="trow" data-t="${esc(s.slug)}" data-b="${s.b}" role="radio" aria-checked="${on}"><span class="rd" aria-hidden="true"></span><span class="t"><b>${esc(s.title)}</b><small>${s.k==="exam"?allWeeksLabel()+" &middot; ":""}${s.n} questions &middot; ${dur(s.n*PER_Q)}</small></span><span class="tp"><span class="pg" aria-hidden="true"><i style="width:${100*a/s.n}%"></i></span>${a?`${a} of ${s.n} done`:"Not started"}</span></button>`; };
   const tlist = k => { const ts=testsOf(k); if(k==="exam") return ts.map(trow).join("");
     return blocks.map(b=>{ const r=ts.filter(s=>s.b===b); return r.length?`<p class="tgrp">Block ${b} &middot; ${esc(D.blocks[b]||"")}</p>${r.map(trow).join("")}`:""; }).join(""); };
   const left = custom ? `${you}
@@ -904,7 +916,7 @@ function renderBuild(){
           <div class="blocks">${blocks.map(blk).join("")}</div>
         </section>
         ${narrowPanel()}` : `
-        <section class="panel" aria-labelledby="h-t"><div class="ph-row"><h2 class="ph" id="h-t">${prefs.kind==="exam"?"Final exam":"Practice tests"}</h2><span class="ph-note">${prefs.kind==="exam"?"Summative style, all 15 weeks":"Pick one"}</span></div>
+        <section class="panel" aria-labelledby="h-t"><div class="ph-row"><h2 class="ph" id="h-t">${prefs.kind==="exam"?"Final exam":"Practice tests"}</h2><span class="ph-note">${prefs.kind==="exam"?"Summative style, "+allWeeksLabel().toLowerCase():"Pick one"}</span></div>
           <div class="tlist" role="radiogroup" aria-labelledby="h-t">${tlist(prefs.kind)}</div>
         </section>`;
   const kindBtn = (k,t) => `<button data-kind="${k}" aria-pressed="${prefs.kind===k}">${t}</button>`;
@@ -1311,20 +1323,20 @@ function mergeBackup(data){
   const n={ans:0, flags:0, ses:0}, parse=v=>{ try{ return JSON.parse(v); }catch(e){ return null; } };
   const lastAt = r => { const t=r&&Array.isArray(r.tries)&&r.tries.length?r.tries[r.tries.length-1].at:""; return String(t||""); };
   for(const k in data){
-    if(!k.startsWith("differential-") || k===PREF_KEY || k===BACKUP_AT) continue;
+    if(!k.startsWith("differential-") || /bank-prefs$/.test(k) || k===BACKUP_AT) continue;
     const inc=parse(data[k]); if(inc===null) continue;
     const cur=get(k);
     if(k===ANKI_KEY || k===OFF_KEY){
       const f=k===ANKI_KEY?"cards":"items", have=(cur&&Array.isArray(cur[f]))?cur[f]:[], ids=new Set(have.map(x=>x.id));
       (Array.isArray(inc[f])?inc[f]:[]).forEach(x=>{ if(x&&x.id&&!ids.has(x.id)){ have.push(x); ids.add(x.id); if(k===ANKI_KEY) n.flags++; } });
       put(k, {v:1, [f]:have});
-    } else if(k===ALL_KEY){
+    } else if(/bank-sessions$/.test(k)){
       const have=(cur&&Array.isArray(cur.list))?cur.list:[];
       (Array.isArray(inc.list)?inc.list:[]).forEach(x=>{ if(!x||!x.id) return; const i=have.findIndex(y=>y.id===x.id);
         if(i<0){ have.push(x); n.ses++; } else if(String(x.u||x.at)>String(have[i].u||have[i].at)){ have[i]=x; n.ses++; } });
       have.sort((a,b)=>String(b.u||b.at).localeCompare(String(a.u||a.at)));
       put(k, {v:1, list:have.slice(0,KEEP)});
-    } else if(k===SES_KEY){
+    } else if(/bank-session$/.test(k)){
       if(!cur && inc) put(k, inc);
     } else if(inc && inc.answers){
       const d=cur&&cur.answers?cur:{answers:{}, history:[]};
@@ -1351,7 +1363,7 @@ function sideUpdate(setInput){
   $("#nmatch").textContent = m; $("#mn").textContent = m;
   const weeks = [...prefs.weeks].sort((a,b)=>a-b);
   $("#mix").textContent = !custom ? (t ? t.title + (prefs.status==="all" ? ", in its published order." : ", only the questions you picked under Show.") : "Nothing here yet.")
-    : !weeks.length ? "No weeks picked." : (weeks.length===15 ? "All 15 weeks" : weekLabel(weeks)) + ", " + srcLabel() + (narrowed() ? ", narrowed down" : "") + ".";
+    : !weeks.length ? "No weeks picked." : (weeks.length===Object.keys(D.weeks).length ? "All "+weeks.length+" weeks" : weekLabel(weeks)) + ", " + srcLabel() + (narrowed() ? ", narrowed down" : "") + ".";
   if(custom){
     if(setInput) $("#count").value = n || prefs.count;
     $("#quick").innerHTML = [10,20,40].filter(x=>x<m).map(x=>`<button data-n="${x}" aria-pressed="${n===x}">${x}</button>`).join("") + (m ? `<button data-n="${m}" aria-pressed="${n===m}">All ${m}</button>` : "");
@@ -1366,6 +1378,8 @@ function sideUpdate(setInput){
   $("#why0").textContent = n ? "" : !custom ? "No questions match. Try another filter under Show." : !prefs.weeks.length ? "Tick at least one week." : !["nexus","ra","sa"].some(k=>prefs.src[k]) ? "Pick a source." : narrowed() ? "No questions match. Loosen a filter under Narrow down or Show." : "No questions match. Try another filter under Show.";
 }
 function srcLabel(){ const s=[]; if(prefs.src.nexus) s.push("Nexus"); const ra=prefs.src.ra&&Q.some(q=>q.k==="ra"), sa=prefs.src.sa&&Q.some(q=>q.k==="sa"); if(ra&&sa) s.push("Elentra"); else if(ra) s.push("Elentra readiness assessment"); else if(sa) s.push("Elentra self-assessment"); return (s.length>2 ? s.slice(0,-1).join(", ")+" and "+s[s.length-1] : s.join(" and "))+" questions"; }
+/* "Weeks 1 to 15": every week of the course. */
+function allWeeksLabel(){ const ws=Object.keys(D.weeks).map(Number).sort((a,b)=>a-b); return ws.length ? weekLabel(ws) : "All weeks"; }
 /* "Weeks 1 to 4 and 9" style label. */
 function weekLabel(ws){
   const runs=[]; ws.forEach(w=>{ const r=runs[runs.length-1]; if(r && r[1]===w-1) r[1]=w; else runs.push([w,w]); });

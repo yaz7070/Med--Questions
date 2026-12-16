@@ -6,6 +6,15 @@ const Header = HeaderConstructor()
 
 // Top navigation: six tabs. Paths are relative to the site root, so links work at any
 // address (GitHub Pages subpath, a custom domain, or localhost). Blocks are reached from Home.
+// Every tab belongs to a course: Foundations of Medicine lives under /fom/ and Principles of
+// Medicine under /pom/. The tabs point at the course of the page you are on.
+const COURSES: [string, string, string, string][] = [
+  ["fom", "Foundations of Medicine", "Foundations", "FoM"],
+  ["pom", "Principles of Medicine", "Principles", "PoM"],
+]
+function courseOf(slug: string): string {
+  return slug.startsWith("pom/") ? "pom" : "fom"
+}
 const ICONS: Record<string, string> = {
   home: "M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z",
   bank: "M4 6h10M4 12h10M4 18h10M17 5.5l1.5 1.5 3-3M17 11.5l1.5 1.5 3-3",
@@ -25,17 +34,29 @@ const NAV: [string, string, string, string][] = [
 
 // The Flagged tab shows how many questions are flagged. Quizzes write the list to
 // localStorage ("differential-anki"), so the count updates as soon as you flag one.
+// Flags from both courses share that list. Principles question ids start with "pom-", so the
+// count only shows this course's flags. The script also remembers the course you last opened.
 const ANKI_COUNT = `(function(){
-  function n(){ try{ var d=JSON.parse(localStorage.getItem("differential-anki")||"null"); return d&&d.cards?d.cards.length:0; }catch(e){ return 0; } }
+  var nav=document.querySelector(".site-nav"), c=nav&&nav.getAttribute("data-course");
+  if(!c) return;
+  try{ localStorage.setItem("nexus-course", c); }catch(e){}
+  var pick=document.querySelector(".course-pick");
+  if(pick){
+    document.addEventListener("click", function(e){ if(pick.open && !pick.contains(e.target)) pick.open=false; });
+    document.addEventListener("keydown", function(e){ if(e.key==="Escape" && pick.open){ pick.open=false; pick.querySelector("summary").focus(); } });
+  }
+  function mine(x){ var p=String(x&&x.id||"").indexOf("pom-")===0; return c==="pom"?p:!p; }
+  function n(){ try{ var d=JSON.parse(localStorage.getItem("differential-anki")||"null"); return d&&d.cards?d.cards.filter(mine).length:0; }catch(e){ return 0; } }
   function show(){ var el=document.getElementById("anki-count"); if(!el) return; var k=n(); el.textContent=k?String(k):""; el.hidden=!k; }
   show(); addEventListener("storage", show); addEventListener("pageshow", show);
 })();`
 
 // The tab for the page you are on. Block pages and their flowcharts and notes sit under Home.
-function activeTab(slug: string): string {
+function activeTab(full: string): string {
+  const slug = full.replace(/^(fom|pom)\//, "")
   if (slug.startsWith("flagged/")) return "flagged"
   if (slug.startsWith("progress/")) return "prog"
-  if (slug.startsWith("question-bank/") || /^fom\/block-\d+\/question-bank\//.test(slug)) return "bank"
+  if (slug.startsWith("question-bank/") || /^block-\d+\/question-bank\//.test(slug)) return "bank"
   if (slug.startsWith("practice-tests/") || slug.includes("/practice-tests/")) return "tests"
   if (slug.startsWith("flowcharts/") || slug.includes("/flowcharts/")) return "flow"
   return "home"
@@ -54,6 +75,11 @@ export const DifferentialFrame: PageFrame = {
     const [First, ...rest] = header
     const slug = componentData.fileData.slug ?? ""
     const current = activeTab(slug)
+    const course = courseOf(slug)
+    const chooser = slug === "index"
+    const cur = COURSES.find(([id]) => id === course)!
+    // The same tab in the other course, so switching keeps you on Flowcharts or Progress.
+    const tabPath = (NAV.find(([key]) => key === current) ?? NAV[0])[2]
     return (
       <>
         <link
@@ -64,12 +90,32 @@ export const DifferentialFrame: PageFrame = {
           <div class="page-header">
             <Header {...componentData}>
               {First && <First {...componentData} />}
-              <nav class="site-nav" aria-label="Main">
+              {!chooser && (
+                <details class="course-pick">
+                  <summary title={`Course: ${cur[1]}`}>
+                    <span class="cp-long">{cur[2]}</span>
+                    <span class="cp-short">{cur[3]}</span>
+                  </summary>
+                  <ul class="cp-menu">
+                    {COURSES.map(([id, name]) => (
+                      <li>
+                        <a href={`${root}/${id}/${tabPath}`} class={id === course ? "on" : undefined} aria-current={id === course ? "true" : undefined}>
+                          {name}
+                        </a>
+                      </li>
+                    ))}
+                    <li class="cp-all">
+                      <a href={`${root}/#courses`}>All courses</a>
+                    </li>
+                  </ul>
+                </details>
+              )}
+              {!chooser && <nav class="site-nav" aria-label="Main" data-course={course}>
                 <ul>
                   {NAV.map(([key, label, path, hint]) => (
                     <li>
                       <a
-                        href={`${root}/${path}`}
+                        href={`${root}/${course}/${path}`}
                         class={`${key}${key === current ? " active" : ""}`}
                         title={hint}
                         aria-current={key === current ? "page" : undefined}
@@ -86,7 +132,7 @@ export const DifferentialFrame: PageFrame = {
                     </li>
                   ))}
                 </ul>
-              </nav>
+              </nav>}
               {rest.map((HeaderComponent) => (
                 <HeaderComponent {...componentData} />
               ))}
