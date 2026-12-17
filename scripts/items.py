@@ -223,7 +223,16 @@ ITEMS = [
   None,
   None,
   "summary",
-  "Key points from the Week 8 ISGL session on capacity and consent."
+  "Key points from the Week 5, 6 and 8 ISGL sessions: screening barriers, cultural safety, capacity and consent."
+ ],
+ [
+  1,
+  "block-1-isgl-summary",
+  "ISGL Summary",
+  None,
+  None,
+  "summary",
+  "Key points from the Week 2, 3 and 4 ISGL sessions: Canadian health care, social determinants in children, ACEs."
  ],
  [
   4,
