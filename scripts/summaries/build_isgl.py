@@ -479,14 +479,14 @@ W7 = dict(
             "Reflect on it and separate what fits from what doesn't.",
             "Make a plan, act on it, then follow up with the person.",
             "Thank the person who gave it.",
-        ), READ),
+        ), OUT),
         card("Giving feedback well", ul(
             "Build a relationship and a safe setting first.",
             "Base it on what you saw yourself.",
             "Be timely and specific. Talk about the task and behaviour, not the person.",
             "Ask the learner to assess themselves first.",
             "Keep it to a few points and end with a plan.",
-        ), READ),
+        ), OUT),
         card("Barriers and the move to clerkship", ul(
             "Barriers: little time, no direct observation, fear of hurting the relationship, vague comments and defensiveness.",
             "In clerkship, feedback becomes more frequent, brief and informal, often on the fly.",
