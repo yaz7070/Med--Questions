@@ -1,8 +1,7 @@
 """Build the ISGL summary pages (quartz/static/pages/block-N-isgl-summary.html).
 
-Sources: the ISGL student modules (Weeks 8, 9, 10, 12, 13, 14) and the ISGL session work
-(Weeks 2 to 6, whose modules were not readable here). Untagged lines come from the module text
-or, on pages that say so, the session work. Tags mark everything else:
+Sources: the ISGL student modules (Weeks 2 to 10, 12, 13, 14). Untagged lines come from the
+module text and its cases. Tags mark everything else:
   READ = an assigned reading (HCCA, CPSO, van Ryn and so on)
   NOTES = Nicole's Notes
   OUT = outside the module and its readings (Ontario government pages, general knowledge)
@@ -48,82 +47,79 @@ def card(title, body, src=None):
 
 
 # =====================================================================
-# Week 2: Canadian health care (Block 1)
+# Week 2: Introduction to Canadian health care (Block 1)
 # =====================================================================
 W2 = dict(
-    id="w2", tab="Week 2", short="Health care", title="Canadian health care",
-    goal="Explain the Canada Health Act and why provinces follow it, the barriers to equal access, who regulates physicians, and how drug coverage works in Ontario.",
+    id="w2", tab="Week 2", short="Health care", title="Introduction to Canadian health care",
+    goal="Know the Canada Health Act, why provinces follow it, the system and individual barriers to equal access, who regulates physicians, and how drug coverage works in Ontario.",
     cards=[
-        card("The Canada Health Act: five criteria", pairs(
+        card("The Canada Health Act: five pillars", pairs(
             ("Public administration", "Provincial plans are run by a public, non-profit body accountable to the provincial government."),
             ("Comprehensiveness", "All medically necessary hospital and physician services are insured. Each province decides what counts, so this varies."),
             ("Universality", "All insured residents are covered on uniform terms."),
             ("Portability", "Coverage continues when a resident moves provinces or travels within Canada. Coverage away from home is limited."),
-            ("Accessibility", "Insured services come without financial or other barriers: no extra billing, no discrimination. In practice access is not equal."),
-        )),
-        card("Why provinces don't ignore it", ul(
-            "Health care is provincial jurisdiction (s.92). Ottawa does not run it directly.",
-            "Ottawa uses its <b>spending power</b>. Money flows through the <b>Canada Health Transfer (CHT)</b>, a large conditional grant.",
+            ("Accessibility", "Insured services come without financial or other barriers: no extra billing, no user fees, no discrimination."),
+        ) + p("The Act itself is short. It sets conditions for federal money, not rules for running hospitals.")),
+        card("Who runs health care, and why provinces comply", ul(
+            "Under s.92 of the Constitution Act, hospitals and health care delivery are provincial. Ottawa does not run them.",
+            "Ottawa uses its <b>spending power</b>. Money flows through the <b>Canada Health Transfer (CHT)</b>, a conditional cash grant.",
             "If a province allows extra billing or user fees, Ottawa withholds CHT money <b>dollar for dollar</b>.",
-            "The CHT is a big share of provincial health budgets, so losing it costs money and votes.",
-            "This is <b>fiscal federalism</b>, not direct command. A province is free to ignore the Act. It loses money if it does.",
-        ) + sub("System facts " + tag(NOTES)) + ul(
-            "Health care has been provincial since Confederation. It takes 40 to 50% of provincial budgets.",
-            "Canada has 10 provincial and 3 territorial systems, plus a small federal one.",
+            "Ontario's budget shows health as its largest spending area, and the CHT covers a real share of it. Refusing the Act would leave a hole no province will accept.",
+            "This is <b>fiscal federalism</b>. A province is free to ignore the Act. It loses money if it does.",
         )),
         card("Barriers to equal access", sub("System factors") + ul(
-            "Distance to care in rural, northern and remote regions",
-            "Fewer specialists and diagnostic services outside academic centres",
-            "Transport and travel costs",
-            "Provider shortages",
+            "Geography: the North, rural and remote regions are far from care.",
+            "Fewer specialists and diagnostic services outside academic centres.",
+            "Transport and travel costs.",
+            "Provider shortages and no regular primary care provider.",
         ) + sub("Individual factors") + ul(
-            "Income: unpaid time off, transport, drugs outside public plans",
-            "Racialization: documented gaps in access and treatment",
-            "Immigration status: temporary residents and undocumented people often fall outside provincial coverage or face waiting periods",
-            "Language and health literacy",
+            "Income: unpaid time off, transport, drugs outside public plans.",
+            "Racialization: documented gaps in access and treatment.",
+            "Immigration status: temporary residents and undocumented people often fall outside provincial coverage or face waiting periods.",
+            "Language and health literacy.",
         ) + p(tag(READ) + " Lavergne et al.: the access gap between racialized and non-racialized Canadians is widening over time.")
-          + p(tag(NOTES) + " The poorest fifth of Canadians use cancer screening less, see specialists less and wait longer."), ),
-        card("Who regulates physicians", pairs(
+          + p(tag(READ) + " StatCan: First Nations people living off reserve face their own gaps in primary care access, a topic Week 6 picks up again.")),
+        card("Who regulates and promotes physicians", pairs(
             ("Medical Council of Canada (MCC)", "Sets the national standard for licensure. Runs the MCCQE exams."),
             ("Royal College (RCPSC)", "Accredits specialty residency programs and certifies specialists."),
             ("College of Family Physicians (CFPC)", "Certifies family physicians and accredits family medicine residencies."),
-            ("CPSO", "The Ontario regulator. Licenses physicians, investigates complaints and disciplines."),
+            ("CPSO", "The Ontario regulator. Licenses physicians, sets policy, investigates complaints and disciplines."),
         ) + p("MCC, the Royal College and the CFPC set standards and certify. Only the CPSO licenses and enforces in Ontario.", "note")),
         card("Drug coverage in Ontario", ul(
             "The Canada Health Act covers hospital and physician services. Drugs outside hospital fall to provincial and private plans.",
-            "<b>ODB formulary:</b> the list of drugs Ontario pays for under the public plan, with the rules for each.",
-            "<b>Eligible groups:</b> seniors 65+, people on social assistance and others who meet ODB criteria.",
-            "<b>Limited Use (LU):</b> ODB pays only if the prescriber certifies the patient meets set criteria.",
+            "<b>ODB formulary:</b> the list of drugs Ontario pays for under the public plan, with the price and rules for each.",
+            "<b>Drug Benefit Price:</b> the amount ODB pays for a listed drug.",
+            "<b>Limited Use (LU):</b> ODB pays only if the prescriber certifies the patient meets set criteria, by writing the LU code on the prescription.",
             "<b>Exceptional Access Program (EAP):</b> covers drugs off the formulary or outside LU criteria, case by case, on the prescriber's clinical justification.",
-        ) + sub("Spending " + tag(NOTES)) + ul(
-            "Drug spending is about $40 billion a year, 16% of health costs.",
-            "About 50% is paid publicly, 25% by private insurance and 25% by individuals.",
-            "Private insurance covers what ODB does not.",
+        ) + sub("Who ODB covers " + tag(OUT)) + ul(
+            "Seniors 65 and over, people on Ontario Works or ODSP, long-term care and home care residents, Trillium Drug Program members, and people under 25 with no private plan.",
         )),
         card("Case: semaglutide (Ozempic) for weight loss", ul(
-            "<b>Price:</b> brand Ozempic runs about $250 to $340 a month out of pocket in Ontario. Generic semaglutide arrived in 2026 at about $85 to $125.",
-            "<b>Coverage:</b> since January 31, 2024 Ozempic is LU. The criterion is an adult with type 2 diabetes not controlled on the maximum tolerated dose of metformin.",
-            "ODB never covers it for weight loss, even in a patient who also has diabetes.",
-            "The patient has type 2 diabetes and takes metformin, so he may qualify on paper. His stated goal is weight loss.",
+            "68-year-old man with hypertension and diabetes on amlodipine and metformin. No private benefits, so ODB is his only route.",
+            "<b>Market price:</b> brand Ozempic runs about $250 to $340 a month out of pocket in Ontario.",
+            "<b>Coverage:</b> Ozempic is LU. The criterion is an adult with type 2 diabetes not controlled on the maximum tolerated dose of metformin.",
+            "ODB does not cover it for weight loss, even in a patient who also has diabetes.",
+            "He has type 2 diabetes on metformin, so he meets the criterion on paper. His stated goal is weight loss.",
         ) + sub("Is the restriction fair?") + ul(
-            "<b>Why it exists:</b> off-label weight-loss prescribing caused shortages for patients with diabetes.",
-            "<b>The tension:</b> resource stewardship, patient advocacy and honesty when you certify LU criteria.",
-            "Ask where the line sits: he qualifies and the weight loss is a bonus, or he doesn't qualify and you certify anyway.",
-        ) + sub("When the patient can't afford a drug") + ol(
+            "<b>Why it exists:</b> cost, and off-label weight-loss use caused shortages for patients with diabetes.",
+            "<b>The tension:</b> resource stewardship, advocacy for your patient and honesty when you certify LU criteria.",
+            "Writing an LU code you don't believe applies is a false certification. It is a professionalism problem, whatever the motive.",
+        ) + sub("EAP") + p("EAP reviews drugs outside the formulary or LU criteria. Weight loss alone is unlikely to qualify.")
+          + sub("When the patient can't afford a drug") + ol(
             "Disclose the cost.",
-            "Discuss coverage: EAP, manufacturer support programs, the generic.",
+            "Discuss coverage: EAP, manufacturer support programs, cheaper alternatives.",
             "Let the patient decide with full information. Withholding the prescription decides for them.",
         )),
         card("Likely test angles", ul(
             "Extra billing or user fees lead to CHT deductions, dollar for dollar.",
-            "Provinces deliver care. Ottawa enforces the Act through funding, not law over the provinces.",
+            "Provinces deliver care. Ottawa enforces the Act through funding, not direct law over the provinces.",
             "Outpatient drugs are not a Canada Health Act service.",
             "CPSO licenses in Ontario. MCC does not license.",
             "Certifying LU criteria you know don't apply is a professionalism problem.",
         ), OUT),
     ],
     recall=[
-        ("Name the five Canada Health Act criteria.", "Public administration, comprehensiveness, universality, portability, accessibility."),
+        ("Name the five Canada Health Act pillars.", "Public administration, comprehensiveness, universality, portability, accessibility."),
         ("How does Ottawa make provinces follow the Act?", "It withholds Canada Health Transfer money, dollar for dollar, for extra billing or user fees."),
         ("Which body licenses physicians in Ontario?", "The CPSO."),
         ("What is a Limited Use drug?", "ODB pays only if the prescriber certifies the patient meets set criteria."),
@@ -135,77 +131,78 @@ W2 = dict(
 # Week 3: Social determinants of health in paediatrics (Block 1)
 # =====================================================================
 W3 = dict(
-    id="w3", tab="Week 3", short="SDH in kids", title="Social determinants in paediatrics",
-    goal="Name the social determinants of health, take a social history, and plan care when a child's needs are shaped by them.",
+    id="w3", tab="Week 3", short="SDH in kids", title="Social determinants of health: paediatrics",
+    goal="Identify the social determinants affecting a child and family, explain their effect on health and access, and build a family-centred plan with advocacy, referrals and community resources.",
     cards=[
-        card("Social determinants of health", sub("The 8 categories for this session") + ul(
+        card("What the social determinants are", p("The social, environmental and economic conditions people live in that shape their health and quality of life: neighbourhood, race, schools, parents' jobs and later their own.")
+            + sub("The 8 determinants the group splits up") + ul(
             "Income and financial security", "Education", "Employment and working conditions", "Food security",
             "Housing security", "Family and social support", "Early childhood development", "Race",
-        ) + p("A physician cannot treat well without knowing how the patient lives. Bed rest or complex routines fail without a safe, stable home.")),
-        card("Health Canada's list and types of intervention", ul(
-            "Income and social status, employment, education and literacy, childhood experiences, physical environments, social supports, healthy behaviours, access to services, biology, gender, culture, race and racism.",
-        ) + pairs(
-            ("Upstream", "Macro policy. The causes of the causes."),
-            ("Midstream", "Living and working conditions, behaviours."),
-            ("Downstream", "Service-level access."),
-        ) + p("Family structure alone is not a significant predictor of child health or development."), NOTES),
+        )),
+        card("Why they matter, and why kids differ", ul(
+            "A patient's ability to afford the drug matters as much as the diagnosis. Treatment fails when the plan doesn't fit how the family lives.",
+            "Children are especially vulnerable. Their health is tied to circumstances they don't control.",
+            "In paediatrics you assess and support the whole family, and the parent carries out the plan.",
+            "<b>Social medicine:</b> recognizing social factors in a real encounter and building them into care and advocacy, not memorizing categories.",
+        )),
         card("The case: Rory, 4, and her father Chris", ul(
-            "Rory has missed vaccines and has growth and feeding concerns. Chris cannot afford her supplements.",
-            "Chris works full time an hour away. Grandparents help with childcare but have no transport.",
-            "A custody conflict with Rory's mother splits her routine between two homes.",
+            "Same-day visit for a new rash. Chris has full custody. Rory's mother Samantha is involved, with ongoing conflict.",
+            "They live in Limberlost, an affordable housing neighbourhood in London.",
+            "Chris finished Grade 12, works full time at a factory about an hour outside London, and relies on Rory's grandparents for childcare.",
+            "Strong support from his local and ethnic community.",
+            "Rory missed a vaccine visit and her growth trajectory is concerning. A paediatrician suggested supplement drinks that Chris can't afford.",
+            "Samantha wants to change the custody arrangement. Rory's routine changes after each visit to her mother.",
         )),
         card("Social history: what to ask", ul(
             "Housing stability and conditions", "Household income and financial strain", "Food security",
             "Work schedule and childcare", "Family and social support", "Parental education",
-            "Recent stressors such as custody or relationship conflict", "Newcomer status, if relevant",
-            "Safety at home", "Insurance and coverage",
+            "Custody and relationship stressors", "Newcomer status and language",
+            "Safety at home", "Drug and insurance coverage",
         )),
         card("Why the vaccines were missed", ul(
-            "Transport barriers and transport cost",
-            "Work schedule. Chris works an hour away.",
-            "Grandparents do childcare but have no transport to appointments.",
-            "Custody stress crowds out preventive care.",
-            "An unstable routine and no reminder system",
-        ) + sub("How to raise it") + p("Stay non-judgmental and open-ended. Ask what got in the way. Normalize that schedules are hard. This finds a concrete barrier you can solve and avoids defensiveness.")),
+            "Work schedule. Chris works an hour away and loses pay for time off.",
+            "Childcare depends on grandparents.",
+            "Custody stress and a routine split between two homes crowd out preventive care.",
+            "No reminder or recall system.",
+        ) + sub("How to raise it") + p("Stay non-judgmental and open-ended. Ask what got in the way and normalize that schedules are hard. You find a barrier you are able to solve and avoid defensiveness.")),
         card("What helps and what harms", pairs(
-            ("Helping", "Stable full-time job, grandparents' support, community and cultural ties, stable housing."),
-            ("Harming", "Can't afford supplements, long commute, custody conflict, routine split between two homes, a single parent carrying most of the care."),
-        ) + p("If Rory were medically complex: more appointments, more load on Chris, the commute becomes a hard barrier, more financial strain and higher stakes for the custody conflict. She would need care coordination or case management.")),
+            ("Helping", "Stable full-time job, grandparents' help, strong community and cultural ties, affordable housing."),
+            ("Harming", "Can't afford supplements, long commute, custody conflict, routine split between two homes, one parent carrying most of the care."),
+        ) + p("<b>If Rory were medically complex:</b> more appointments, more load on Chris, the commute becomes a hard barrier, more cost and higher stakes in the custody conflict. She would need care coordination.")),
         card("Adapting care", sub("Newcomer family") + ul(
-            "Ask about language at home, need for interpretation, immigration status and coverage, familiarity with the health system, isolation, and credential recognition.",
+            "Ask about language at home, need for interpretation, immigration status and coverage, how familiar they are with the health system, isolation and settlement needs.",
             "Use professional interpreters, not family members.",
             "Connect to settlement services, check coverage and book extra time.",
         ) + sub("Experience of racism or discrimination") + ul(
-            "It drives delayed care, mistrust, less disclosure and worse outcomes, independent of clinical severity.",
-            "Acknowledge the experience. Build trust on purpose. Offer choice and transparency. Consider culturally specific community supports.",
+            "It drives delayed care, mistrust, less disclosure and worse outcomes.",
+            "Acknowledge it. Build trust on purpose. Offer choice and explain your reasoning. Consider culturally specific community supports.",
         )),
-        card("The plan", sub("Should you give Chris money?") + p("No. It blurs the professional relationship, is not sustainable or equitable across your patients and is not your role. Refer to formal supports instead.")
+        card("The plan", sub("Should you give Chris money for supplements?") + p("No. It blurs the professional relationship, isn't fair or sustainable across your patients and is not your role. Connect him to formal supports instead.")
             + sub("In clinic today") + ul(
-            "Discuss low-cost feeding strategies.", "Screen for other unmet needs.",
-            "Connect to social work or a dietitian the same visit if available.", "Reschedule the missed vaccine.",
-            "Validate Chris's stress and ask how you can help.",
+            "Treat the rash.", "Reschedule the missed vaccine.", "Discuss low-cost feeding strategies.",
+            "Screen for other unmet needs.", "Validate Chris's stress and ask what would help.",
         ) + sub("Referrals") + pairs(
-            ("Social work", "Financial, housing and supplement cost support. Soon, not urgent."),
+            ("Social work", "Money, food and supplement cost. Soon, not urgent."),
             ("Dietitian", "Growth and feeding. Soon."),
-            ("Family court clinic or legal help", "If the custody conflict affects Rory's stability."),
-        ) + p("Sequence: safety first, then growth and nutrition, then longer-term psychosocial support. Don't hand Chris every referral in one visit.")),
-        card("London community resources", pairs(
-            ("London Community Chaplaincy", "Pastoral and community support. A trusted contact for families in crisis."),
-            ("London Family Court Clinic", "Assessments and support for custody and family court matters."),
-            ("Family Service Thames Valley", "Counselling, family support, financial and social support programs."),
-        )),
+            ("Family court clinic or legal help", "If the custody change affects Rory's stability."),
+        ) + p("Know your boundaries. Prioritize what is achievable this visit, sequence the rest, and ask your supervisor or the team when a need is beyond your role.")),
+        card("Community resources", pairs(
+            ("London Community Chaplaincy", "Community and spiritual support for people in hardship."),
+            ("London Family Court Clinic", "Assessment and support for children and families in family court matters."),
+            ("Family Service Thames Valley", "Counselling and family support programs."),
+        ) + p("Windsor options: Welcome Centre Shelter for Women and Families, Family Services Windsor-Essex, Youth Wellness Hub."), OUT),
         card("Likely test angles", ul(
             "Ask what got in the way before assuming neglect.",
             "Interpreters should be professional, never the child or a family member.",
             "Giving a patient money is a boundary problem. Refer to formal, sustainable supports.",
-            "Prioritize: safety, then growth, then psychosocial support.",
+            "Prioritize what is achievable now and refer the rest in a sensible order.",
         ), OUT),
     ],
     recall=[
-        ("Name four of the eight SDH categories.", "Any four of: income, education, employment, food security, housing, family and social support, early childhood development, race."),
+        ("Define the social determinants of health.", "The social, environmental and economic conditions people live in that shape their health and quality of life."),
+        ("Why are children especially vulnerable to them?", "Their health is tied to circumstances they don't control."),
         ("How do you raise a missed vaccine visit?", "Non-judgmentally. Ask what got in the way and normalize that schedules are hard."),
-        ("Who should interpret for a newcomer family?", "A professional interpreter, not a family member."),
-        ("In what order do you address Rory's needs?", "Safety, then growth and nutrition, then longer-term psychosocial support."),
+        ("Should you buy Rory's supplements yourself?", "No. It crosses a professional boundary. Connect the family to formal supports."),
     ],
 )
 
@@ -214,53 +211,77 @@ W3 = dict(
 # =====================================================================
 W4 = dict(
     id="w4", tab="Week 4", short="ACEs", title="Adverse childhood experiences",
-    goal="List the 10 ACEs, explain their dose-response link to health, and name individual and population ways to reduce harm.",
+    goal="Explain what an ACE is, the harm ACEs cause, and the protective factors to use at the patient and system level to lower risk.",
     cards=[
-        card("The 10 ACEs", sub("Abuse") + ul("Emotional abuse", "Physical abuse", "Sexual abuse")
+        card("What an ACE is", p("A potentially traumatic event in the first 18 years of life: abuse, neglect or a negative family or household experience. ACEs shape health, opportunity and wellbeing, and how a person later uses the health system.")),
+        card("The 10 ACEs in the questionnaire", sub("Abuse") + ul("Emotional abuse", "Physical abuse", "Sexual abuse")
             + sub("Neglect") + ul("Emotional neglect", "Physical neglect")
             + sub("Household dysfunction") + ul(
-            "Domestic violence toward the mother", "Household substance abuse",
-            "Household mental illness or suicide", "Parental separation, divorce or loss",
+            "Mother treated violently", "Household substance abuse",
+            "Household mental illness or suicide attempt", "Parental separation or divorce",
             "Incarcerated household member",
         )),
+        card("The original ACE study", ul(
+            "Felitti et al., 1998, adults from a US health plan.",
+            "Compared with 0 ACE categories, 4 or more carried a 4 to 12 times higher risk of alcoholism, drug abuse, depression and suicide attempt.",
+            "2 to 4 times higher risk of smoking, poor self-rated health, 50 or more sexual partners and STIs.",
+            "A graded link to heart disease, cancer, chronic lung disease, skeletal fractures and liver disease.",
+        ), READ),
         card("Health risks and dose response", pairs(
-            ("Mental health", "Depression, anxiety, PTSD, suicide attempts, substance use disorders."),
-            ("Physical health", "Ischemic heart disease, COPD, cancer, liver disease, diabetes, obesity, STIs, early death."),
+            ("Mental health", "Depression, anxiety, suicide attempts, substance use."),
+            ("Physical health", "Heart disease, lung disease, cancer, liver disease, diabetes, obesity, STIs, early death."),
             ("Behaviour", "Smoking, heavy drinking, drug use, sexual risk-taking, violence."),
-        ) + p("<b>Dose response:</b> risk rises in a graded way with each added ACE. <b>4 or more</b> is the common high-risk threshold.")),
-        card("Childhood experiences across the lifespan", ul(
-            "Toxic stress and ACEs shape health across the lifespan.",
-            "Three models: <b>latency</b> (an early exposure acts later), <b>accumulation</b> (exposures add up) and <b>pathways</b> (one exposure sets up the next).",
-        ), NOTES),
+        ) + p("<b>Dose response:</b> yes. Risk rises step by step with each added ACE. <b>4 or more</b> is the usual high-risk cut.")
+          + p(tag(READ) + " Hughes et al., 2017 meta-analysis: 4 or more ACEs had the strongest links to problem drug use and to violence against self or others. Links to inactivity, overweight and diabetes were weaker.")),
+        card("How ACEs change health", ul(
+            "Early theories focused on coping behaviours such as smoking and drinking.",
+            "Later work adds chronic stress biology and epigenetic change as explanations.",
+        ), READ),
+        card("Positive childhood experiences", ul(
+            "Bethell et al., 2019: positive childhood experiences (PCEs) protect adult mental health at every ACE level.",
+            "Adults with 6 to 7 PCEs had about 72% lower odds of depression or poor mental health than those with 0 to 2.",
+            "PCEs include talking with family about feelings, family support in hard times, community traditions, belonging at school, supportive friends, two non-parent adults who cared, and feeling safe with an adult at home.",
+        ), READ),
         card("Reducing harm", sub("Individual level") + ul(
-            "Trauma-informed care", "Trauma-focused CBT", "Parenting support",
+            "Trauma-informed care", "Parenting support",
             "Treatment for parental addiction and mental illness",
-            "Mentorship and at least one stable, trusted adult",
+            "At least one stable, trusted adult",
             "Screening with a clear referral pathway",
         ) + sub("Population level") + ul(
-            "Child benefits and income assistance", "Nurse home visiting and early childhood education",
-            "School-based social-emotional learning", "Housing and food security",
-            "Anti-violence social norms", "Trauma-informed schools, police and health systems",
+            "Child benefits and income support", "Home visiting and early childhood programs",
+            "School-based supports", "Housing and food security",
+            "Trauma-informed schools and health systems",
         )),
-        card("Case: Sarah and Lily", ul(
-            "Same age and gender. Sarah has the higher IQ.",
-            "Sarah has 5 to 7 ACEs and few positive childhood experiences (PCEs). Lily has 0 ACEs and 6 to 7 PCEs.",
-            "Environment, not ability, drives their different paths.",
-            "Sarah's protective factors exist but lack an adult to activate them. Lily's parents and community do that every day.",
-            "Sarah needs system-level intervention. Lily needs routine prevention.",
+        card("The videos: what a physician adds", ul(
+            "Constant yelling is chronic stress for a developing child, even when the child seems to tune it out.",
+            "Early intervention by any trusted adult changes the trajectory.",
+            "A physician asks about home life, recognize the signs, connect the family to supports and report when a child needs protection.",
         )),
+        card("Case: Sarah and Lily, both 10", pairs(
+            ("Sarah", "Mother with alcohol use disorder, father with opioid use disorder now in prison, sexual abuse arranged by her father, neglect at home, CAS involved. IQ near 140, yet sent home from school and failing."),
+            ("Lily", "Two parents, recent immigrants, nutritious meals, help with hygiene and homework, regular contact with her teacher, piano, dance, chess and a close church youth group. Her father smokes."),
+        ) + ul(
+            "Sarah scores high on the ACE questionnaire with few PCEs. Lily scores at or near 0 with many PCEs.",
+            "Without intervention, Sarah's path points toward school failure, substance use, mental illness and chronic disease. Her ability alone won't carry her to medical school.",
+            "Environment, not ability, drives the gap.",
+            "Sarah needs a trusted adult, trauma-focused care, school advocacy and support for her mother now. Lily needs routine prevention, including help for her father to quit smoking.",
+        )),
+        card("Reporting a child in need of protection", ul(
+            "A physician with reasonable grounds to suspect a child is in need of protection must report directly and promptly to the Children's Aid Society.",
+            "The duty is personal and ongoing. You can't delegate it.",
+        ), READ),
         card("Likely test angles", ul(
-            "Know which group each ACE falls in. Parental separation and an incarcerated household member are household dysfunction, not abuse or neglect.",
-            "Risk is graded, not all-or-nothing. 4+ ACEs is the usual high-risk cut.",
+            "Parental separation and an incarcerated household member are household dysfunction, not abuse or neglect.",
+            "Risk is graded, not all-or-nothing. 4 or more ACEs is the usual high-risk cut.",
             "One stable, trusted adult is a key protective factor.",
             "Positive childhood experiences offset risk. Ability alone does not.",
         ), OUT),
     ],
     recall=[
+        ("Define an ACE.", "A potentially traumatic event before age 18: abuse, neglect or household dysfunction."),
         ("What are the three ACE categories?", "Abuse, neglect and household dysfunction."),
         ("How many ACEs is the usual high-risk threshold?", "4 or more."),
-        ("What does dose response mean for ACEs?", "Risk rises step by step with each added ACE."),
-        ("Name one individual and one population intervention.", "Individual: trauma-informed care, TF-CBT, a stable trusted adult. Population: child benefits, nurse home visiting, school SEL."),
+        ("What protects adults with ACEs, according to Bethell?", "Positive childhood experiences, at every ACE level."),
     ],
 )
 
@@ -269,47 +290,74 @@ W4 = dict(
 # =====================================================================
 W5 = dict(
     id="w5", tab="Week 5", short="Screening", title="Barriers to screening",
-    goal="Apply the criteria for a screening program, sort a patient's barriers to screening, and tell screening apart from diagnosis.",
+    goal="Name the multi-level barriers that keep people from screening, tell modifiable from less modifiable barriers, and know how physicians and health systems make screening more equitable.",
     cards=[
+        card("Why this matters", ul(
+            "Screening programs exist, but access to them is not equitable.",
+            "Low-income people, recent immigrants, Indigenous communities and people without a family doctor have lower screening uptake.",
+            "Barriers sit at the patient level (health literacy, language, fear), the provider level (time, poor recall systems) and the system level (geography, cost, fragmented care).",
+            "COVID-19 disrupted screening and widened these gaps.",
+        ) + sub("Colorectal cancer in numbers") + ul(
+            "1 in 14 men and 1 in 18 women develop it.",
+            "40% of eligible Ontarians are overdue for screening.",
+            "About 90% of colorectal cancer is preventable, yet screening rates trail breast and cervical. People avoid talking about bowels.",
+        )),
         card("Criteria for a screening program", pairs(
-            ("Disease", "An important problem with a known natural history and a detectable early stage."),
-            ("Test", "Good sensitivity, specificity and predictive value. Safe, acceptable and with a clear cutoff."),
-            ("Health system", "Facilities for diagnosis and treatment, a policy on whom to treat, justified costs, informed consent and equity."),
+            ("Disease", "An important problem with a known natural history and a detectable early stage. Early treatment beats late treatment."),
+            ("Test", "Good sensitivity, specificity and predictive value. Safe, acceptable and cheap."),
+            ("Program", "Facilities to diagnose and treat, an agreed policy on whom to treat, justified costs and ongoing case finding."),
+        ) + p("These follow Wilson and Jungner."), READ),
+        card("Colorectal screening in Ontario", ul(
+            "Average risk, ages 50 to 74: FIT every 2 years.",
+            "Colonoscopy instead for a first-degree relative with colorectal cancer.",
+            "FIT is done at home on a stool sample and returned for lab testing. An abnormal FIT leads to colonoscopy.",
+        ), READ),
+        card("Modifiable is not equally modifiable", ul(
+            "Alwan et al.: a risk factor called modifiable depends on resources, power and circumstance.",
+            "Quitting work for a test is easy for one patient and impossible for another.",
+            "Ask who has to change it: the patient, the physician or the health system.",
+        ), READ),
+        card("Case 1: Fatima and Michael", pairs(
+            ("Fatima, 52", "Arrived from Somalia 3 years ago. Speaks Somali and some French. No family doctor. Got a FIT slip at a walk-in clinic, unsure what it's for, embarrassed, doesn't know where to drop it off, works six days a week cleaning offices."),
+            ("Michael, 56", "Born in Ontario, sees his family doctor yearly, no money worries, knows screening is advised. Finds stool collection gross, busy with work and renovations, feels healthy."),
         )),
-        card("Ontario cancer screening", pairs(
-            ("Colorectal", "Adults 50 to 74, FIT every 2 years. Colonoscopy instead for prior CRC or polyps, IBD, symptoms, or a first-degree relative or hereditary syndrome."),
-            ("Breast", "Women 50 to 74, mammogram every 2 years. High risk goes through the OBSP high-risk program."),
-            ("Cervical", "Ages 25 to 70, Pap every 3 years."),
-            ("Prostate", "Controversial."),
-        ) + p("Screening is for people with no symptoms."), NOTES),
-        card("Case 1: sorting barriers", p("Sort each barrier as (a) patient level, (b) provider or system level, or (c) structural or social. Then ask which group is dominant for your patient.")
-            + p("<b>Lesson:</b> a modifiable barrier is not equally modifiable for every patient. Fatima's barriers depend on the health system far more than Michael's do.")
-            + sub("Examples " + tag(OUT)) + pairs(
-            ("Patient level", "Knowledge, fear, beliefs, competing demands."),
-            ("Provider or system level", "No family doctor, no reminders, wait times, test access."),
-            ("Structural or social", "Income, time off work, transport, language, discrimination."),
+        card("Sorting their barriers", pairs(
+            ("Fatima, patient level", "Doesn't know the purpose, embarrassment."),
+            ("Fatima, provider or system level", "No family doctor, a walk-in slip with no follow-up, no clear drop-off."),
+            ("Fatima, structural or social", "Language, newcomer status, a job with no time off."),
+            ("Michael, patient level", "Disgust, procrastination, feels healthy. This is his dominant category."),
+        ) + p("Fatima's barriers sit mostly with the provider, system and her social situation. Michael's sit with him.")),
+        card("What helps each patient", ul(
+            "<b>Fatima:</b> a professional interpreter, a plain explanation of the purpose, a demonstration of the kit, clear return steps and connection to a regular primary care provider.",
+            "<b>Michael:</b> a strong recommendation, address the disgust directly, agree on a date and follow up.",
+            "<b>Automated reminder calls:</b> help Michael, whose problem is putting it off. They don't fix Fatima's language barrier, missing doctor or lack of time off.",
+            "<b>Who modifies what:</b> Michael's barriers are his to change with a push. Fatima's need the physician and the system to change.",
         )),
-        card("Case 1: reasoning through the questions", ul(
-            "<b>Most actionable step:</b> act at the visit. Make a strong recommendation, hand over the FIT and remove the barrier you can see.",
-            "<b>Automated FIT reminder calls</b> fix forgetting, a patient-level barrier. They don't fix having no family doctor, no transport, language or lost wages.",
-            "<b>Modifiable by whom:</b> name the patient, the physician or the system for each barrier. Some are not modifiable at all, such as age or family history.",
-        ), OUT),
         card("Case 2: Craig and congenital hypothyroidism", ul(
-            "Screening is a matter of equity. Craig's lifelong disability came from where he was born, not the disease itself.",
-            "Congenital hypothyroidism meets every <b>Wilson-Jungner criterion</b>. A $5 heel prick and levothyroxine started within 2 weeks would have prevented it.",
-            "Levothyroxine now reverses his growth delay, constipation and lethargy, <b>not his cognitive deficits</b>.",
-            "Newcomers deserve catch-up screening and close developmental checks at their first visit.",
-            "Discussion point: should newcomer intake check TSH in children with developmental delay and unknown screening status?",
-        ) + sub("Ontario Newborn Screening " + tag(NOTES)) + ul(
-            "Screens about 30 metabolic disorders.",
-            "Wilson and Jungner: the disease is serious with a known natural history and an asymptomatic stage, the test is acceptable, economical and reliable, and treatment is available.",
-        )),
-        card("Case 3: Robert and colorectal screening", ul(
-            "Educate and recommend, then respect an informed refusal.",
-            "Incentives barely work. In 8 RCTs they raised completion from 30% to 33.5%. Lotteries had no significant effect.",
-            "A choice of test, a strong recommendation and asking about red flags at every visit do more.",
-            "Robert's pencil-thin stools went unreported because nobody kept the conversation going after he refused.",
-        ) + sub("Screening vs diagnosis") + p("A FIT now is the <b>wrong test</b>. FIT is for people with no symptoms. Robert has an obstructing mass on CT, so a negative FIT means nothing and a positive one changes nothing. He needs a surgical consult, CT staging and a biopsy.")),
+            "Craig, 5, born in South America with no newborn screening. Walked at 2, single words at 4 to 4.5, toilet trained at 4.5.",
+            "Placid and lethargic, short attention span, height under the 3rd percentile, late teeth, pale cold skin, constipation.",
+            "TSH 85 (high), free T4 2 (low), bone age 1 year.",
+        ) + sub("How newborn screening works in Ontario") + p("A heel-prick blood spot in the first days of life, tested centrally for a panel of treatable conditions, including congenital hypothyroidism. Abnormal results lead to fast recall and confirmation.")
+          + sub("What screening would have done") + ul(
+            "Caught the high TSH at birth, before symptoms.",
+            "Levothyroxine started in the first weeks of life prevents the intellectual disability and growth failure.",
+            "Treatment now improves his growth, energy and constipation. Lost cognition does not come back.",
+        ) + sub("Why screen for some diseases and not others") + p("The disease is serious with an early silent stage, the test is cheap and accurate, and early treatment changes the outcome. Congenital hypothyroidism meets all of these.")),
+        card("Congenital hypothyroidism guideline", ul(
+            "Screen every newborn.",
+            "Start levothyroxine as soon as possible after a confirmed abnormal result, ideally within the first 2 weeks of life.",
+        ), READ),
+        card("Case 3: Robert, 74", ul(
+            "Farmer from Exeter. A week of worsening abdominal pain, nausea and vomiting, no bowel movement in 5 days. Hard, tender, distended abdomen.",
+            "He had refused all colon screening. He later admits to pencil-thin stools he never mentioned.",
+            "X-ray shows a bowel obstruction. CT shows a sigmoid mass.",
+        ) + sub("Why patients decline screening") + ul(
+            "Fear of the result", "Embarrassment or disgust", "Feeling well", "Distrust or bad past experiences",
+            "Cost, time and travel", "Not understanding the purpose", "Fatalism",
+        ) + sub("Educate or persuade?") + ul(
+            "Educate and recommend clearly, then respect an informed refusal and raise it again at later visits.",
+            "Raffles and lotteries raise ethical concerns about inducement and do little. In 8 RCTs, incentives raised completion from 30% to 33.5%.",
+        ) + sub("FOBT or FIT now?") + p("No. Both are screening tests for people with no symptoms. Robert has symptoms and a mass on CT. A negative result changes nothing. He needs a surgical consult, staging and a biopsy.")),
         card("Likely test angles", ul(
             "Symptoms or a mass mean diagnostic workup, not screening.",
             "Reminders target patient-level barriers only.",
@@ -318,76 +366,144 @@ W5 = dict(
         ), OUT),
     ],
     recall=[
-        ("What three areas do screening program criteria cover?", "The disease, the test and the health system."),
-        ("A patient with an obstructing mass on CT asks for a FIT. Why not?", "FIT is for people with no symptoms. He needs diagnosis: surgical consult, CT staging and biopsy."),
+        ("Name the three levels of barriers to screening.", "Patient, provider and system or structural."),
+        ("What share of eligible Ontarians are overdue for colorectal screening?", "40%."),
+        ("Would automated reminder calls help Fatima?", "Not much. Her barriers are language, no family doctor and no time off, not forgetting."),
+        ("A patient with an obstructing mass on CT asks for a FIT. Why not?", "FIT is a screening test for people with no symptoms. He needs a diagnostic workup."),
         ("What will levothyroxine not reverse in late-treated congenital hypothyroidism?", "Cognitive deficits."),
-        ("How much did incentives raise screening completion in 8 RCTs?", "From 30% to 33.5%."),
     ],
 )
 
 # =====================================================================
-# Week 6: Cultural safety in cancer care (Block 2)
+# Week 6: Cultural safety in cancer screening, prevention and treatment (Block 2)
 # =====================================================================
 W6 = dict(
     id="w6", tab="Week 6", short="Cultural safety", title="Cultural safety in cancer screening and care",
-    goal="Tell cultural safety apart from related terms, see how screening and funding gaps affect Indigenous patients, and know NIHB and Jordan's Principle.",
+    goal="Tell cultural safety apart from related terms, recognize barriers to cancer care for Indigenous patients, know NIHB and Jordan's Principle, and explain lead-time and length bias.",
     cards=[
-        card("Cultural safety and related terms", ul(
-            "Awareness, sensitivity, competence and humility describe what the <b>provider</b> does.",
-            "Only the <b>patient</b> can say whether care was culturally safe.",
-        ) + sub("Definitions " + tag(NOTES)) + pairs(
-            ("Cultural safety", "Fostering an environment that is spiritually, socially and emotionally safe."),
-            ("Cultural humility", "Recognizing that your own perspective is not the only one, and not necessarily the correct one."),
-            ("Cultural competence", "A continuum: destructiveness, incapacity, blindness, pre-competence, competence, proficiency."),
-        ) + sub("Definitions " + tag(OUT)) + pairs(
-            ("Cultural awareness", "Knowing that cultural differences exist."),
-            ("Cultural sensitivity", "Respecting those differences and your own culture's effect on care."),
+        card("Five terms", pairs(
+            ("Cultural awareness", "Knowing that differences in culture, attitudes and values exist between you and others."),
+            ("Cultural sensitivity", "Respecting those differences without judging them."),
+            ("Cultural competence", "Using knowledge, skills and attitudes to bring culture into clinical care and improve outcomes."),
+            ("Cultural humility", "Ongoing self-reflection on your own and the system's biases. You stay a learner about another person's experience."),
+            ("Cultural safety", "An outcome. Care that addresses the power imbalance in the system and leaves the patient feeling safe, free of racism and discrimination."),
+        ) + p("The first four describe the provider. Only the patient decides whether care was culturally safe.", "note"), READ),
+        card("Improving screening with Indigenous patients", ul(
+            "Indigenous patients are less likely to have a regular primary care provider.",
+            "Risk-based screening often quietly treats being Indigenous as being high risk, which feeds stereotypes.",
+            "Screening works better as a shared decision built on trust and Indigenous values than as a protocol imposed on the patient.",
+        ), READ),
+        card("The case: Lisa, now 30", ul(
+            "<b>Age 17:</b> the clinic nurse is a friend of her parents. She hides that she is sexually active, gets a pill prescription and doesn't follow up.",
+            "<b>Age 24:</b> offered a first Pap by a male doctor. Anxious about him and about pain, she never books.",
+            "<b>Age 25:</b> a Pap in pregnancy shows ASC-H. She misses colposcopy in London: overwhelmed after the birth, no transport, no primary care provider, no one rebooks.",
+            "<b>Age 30:</b> single mother in Wallaceburg, no car, cares for her mother on reserve. Six months of irregular bleeding. A walk-in history full of sexual questions with no explanation, so she leaves unexamined.",
+            "Four weeks later in the ER: advanced cervical cancer. She never got the HPV vaccine because it was linked to promiscuity.",
+            "Treatment is 5 weeks of daily chemoradiation in London. Her family fears the side effects and suggests an Indigenous healer instead.",
         )),
-        card("Risk-based screening", ul(
-            "Risk-based screening can quietly treat being Indigenous as being high risk.",
-            "This feeds stereotypes about substance use, parenting and sexual behaviour.",
-            "Screening should be a shared decision made with Indigenous values in mind, not a protocol imposed on the patient.",
+        card("Lisa's barriers", pairs(
+            ("Personal and cultural", "Confidentiality in a small community, stigma about sex and the HPV vaccine, fear of pain, discomfort with a male provider."),
+            ("Health system", "No primary care provider, no recall when colposcopy was missed, a history taken with no explanation of why."),
+            ("Geography and money", "Care is in London, no car, no bus route, childcare and lost income during treatment."),
+            ("Family and history", "Community experience of harsh cancer treatment and mistrust rooted in colonization."),
         )),
-        card("Gaps at every level", ul(
-            "Indigenous patients are less likely to have a regular provider.",
-            "Coverage is split between federal and provincial governments.",
-            "Patients meet bias at the point of care.",
-            "Cultural safety, navigators and child-first funding like Jordan's Principle exist to close these gaps.",
+        card("Building a therapeutic relationship", ul(
+            "Explain why you ask each sensitive question before you ask it.",
+            "Offer a female provider or a chaperone, and her choice about the exam.",
+            "Use trauma-informed care. Ask about past experiences of care.",
+            "Respect traditional medicine and offer it alongside treatment, not as a forced choice.",
+            "Involve an Indigenous patient navigator and social work early for transport, childcare and money.",
+            "Book and track follow-up for her. Don't rely on her to rebook.",
         )),
-        card("Jordan's Principle", sub("Who qualifies") + p("First Nations children under the age of majority who live in Canada and meet any one of:") + ul(
-            "Registered or eligible under the Indian Act",
-            "A parent or guardian who is registered or eligible",
-            "Recognized by their nation",
-            "Ordinarily live on reserve",
-        ) + sub("What it covers") + pairs(
-            ("Health", "Mobility aids, mental health care, traditional healing, transport to appointments."),
-            ("Social", "Social workers, respite care, land-based activities."),
-            ("Education", "Tutoring, teaching assistants, assistive technology."),
-        ) + p("<b>Why it matters:</b> the child gets the service first. Governments sort out who pays later. Families ask through a 24/7 line (1-855-572-4453).")),
         card("Non-Insured Health Benefits (NIHB)", ul(
             "Funded by the <b>federal</b> government through Indigenous Services Canada.",
             "For registered First Nations and recognized Inuit.",
             "Covers what provincial plans and private insurance don't: drugs, dental, vision care, medical supplies and equipment, mental health counselling and medical transportation.",
-        ), OUT),
-        card("Case: Lisa, building the relationship", ul(
-            "Ask about her past experiences of care before you recommend screening.",
-            "Offer choice and explain each option, including saying no.",
-            "Involve a navigator, an Indigenous health liaison or family if she wants them.",
-            "Sort out coverage early: NIHB, provincial plan or both.",
-            "Let her judge whether the care felt safe, and adjust.",
-        ), OUT),
+            "Medical transportation is directly relevant for Lisa's daily travel to London.",
+        ), READ),
+        card("Jordan's Principle", ul(
+            "Named for Jordan River Anderson, a First Nations child who died in hospital while federal and provincial governments disputed who would pay for his home care.",
+            "First Nations children get the health, social and education services they need <b>first</b>. Governments settle who pays later.",
+            "It closes the gap created when care is split between federal and provincial jurisdiction.",
+        ), READ),
+        card("Lead-time and length bias", pairs(
+            ("Lead-time bias", "Screening finds disease earlier, so survival from diagnosis looks longer even when the date of death doesn't change."),
+            ("Length bias", "Screening finds more slow-growing disease, with its long silent phase. Screen-detected cases look better because they were milder to begin with."),
+        ) + p("Judge a screening program by deaths prevented in a trial, not survival from diagnosis."), READ),
         card("Likely test angles", ul(
             "Cultural safety is defined by the patient, not the provider.",
             "NIHB is federal. Hospital and physician care stays provincial.",
-            "Jordan's Principle: child first, payment disputes later.",
-            "Being Indigenous is not a risk factor by itself. Screening decisions are shared.",
+            "Jordan's Principle: the child first, payment disputes later.",
+            "Longer survival after screen detection is often lead-time or length bias.",
         ), OUT),
     ],
     recall=[
         ("Who decides whether care was culturally safe?", "The patient."),
+        ("How does cultural humility differ from competence?", "Humility is ongoing self-reflection on bias. Competence is applying knowledge and skills."),
         ("Which level of government funds NIHB?", "Federal, through Indigenous Services Canada."),
         ("What is the core rule of Jordan's Principle?", "The child gets the service first. Governments settle who pays later."),
-        ("Name the six steps of the cultural competence continuum.", "Destructiveness, incapacity, blindness, pre-competence, competence, proficiency."),
+        ("Screening raises survival from diagnosis but not deaths. What bias?", "Lead-time bias."),
+    ],
+)
+
+# =====================================================================
+# Week 7: Feedback and assessment (Block 2)
+# =====================================================================
+W7 = dict(
+    id="w7", tab="Week 7", short="Feedback", title="Feedback and assessment",
+    goal="Explain and apply tips for giving and receiving feedback in medical school and clinical practice.",
+    cards=[
+        card("Feedback is two-way", ul(
+            "Feedback is not a one-way transfer from teacher to learner.",
+            "It works like the tango: both people take part, it changes as it goes, and experience, feelings and setting all shape it.",
+            "Learning to <b>receive</b> feedback matters as much as giving it.",
+        )),
+        card("Learning goals vs performance goals", pairs(
+            ("Learning goals", "Use feedback to improve. More likely to ask for it. A B on an essay: read the comments and fix the next one."),
+            ("Performance goals", "Use feedback to prove competence. The same B: argue for more marks."),
+        ) + p("People hold both. A negative or competitive setting pushes learners toward performance goals.")),
+        card("Why it matters for competence", ul(
+            "Maintaining competence means assessing yourself honestly and seeking feedback from teachers, other professionals and patients.",
+            "Feedback shows the limits of your competence. Recognizing them is a professional duty.",
+            "Documenting what you learn and acting on it keeps your learning going after training.",
+        )),
+        card("The drawing activity", ol(
+            "Groups of 3 or 4. One person describes an image, another draws it, the rest observe. Then swap.",
+            "Observers give feedback to both, then the pair gives feedback to each other.",
+            "The whole group debriefs what made feedback work.",
+        )),
+        card("Receiving feedback well", ul(
+            "Ask for it, and ask for specifics.",
+            "Notice your emotional reaction and don't argue in the moment.",
+            "Listen, then clarify what you heard.",
+            "Reflect on it and separate what fits from what doesn't.",
+            "Make a plan, act on it, then follow up with the person.",
+            "Thank the person who gave it.",
+        ), READ),
+        card("Giving feedback well", ul(
+            "Build a relationship and a safe setting first.",
+            "Base it on what you saw yourself.",
+            "Be timely and specific. Talk about the task and behaviour, not the person.",
+            "Ask the learner to assess themselves first.",
+            "Keep it to a few points and end with a plan.",
+        ), READ),
+        card("Barriers and the move to clerkship", ul(
+            "Barriers: little time, no direct observation, fear of hurting the relationship, vague comments and defensiveness.",
+            "In clerkship, feedback becomes more frequent, brief and informal, often on the fly.",
+            "Short rotations and changing supervisors leave little time to build trust.",
+            "Each specialty has its own culture and hierarchy, which shapes how feedback is given and taken.",
+            "You have to ask for feedback. Waiting for it rarely works.",
+        ), OUT),
+        card("Likely test angles", ul(
+            "A learner with learning goals uses feedback to improve. A learner with performance goals uses it to prove competence.",
+            "Effective feedback is specific, timely, based on direct observation and about behaviour.",
+            "Self-assessment alone is unreliable. Seek feedback from others.",
+        ), OUT),
+    ],
+    recall=[
+        ("A student gets a B and argues for more marks. Which goal type?", "Performance goals."),
+        ("Name three features of effective feedback.", "Any three of: specific, timely, based on direct observation, about behaviour, ends with a plan."),
+        ("How does feedback change in clerkship?", "More frequent, brief and informal, from changing supervisors, and you have to ask for it."),
     ],
 )
 
@@ -401,7 +517,7 @@ W8 = dict(
         card("The case: Doris, 83", ul(
             "Alzheimer's disease. Her daughter Maria, a high school principal, comes to visits.",
             "<b>Clinic:</b> pain since a fall. Ibuprofen was increased and Tylenol #3 added. Bloodwork shows type 2 diabetes, so you prescribe metformin, suggest stopping Tylenol #3 and offer physio. Maria says Doris dislikes appointments and Maria has little time to drive her.",
-            "<b>Hospital:</b> floridly delirious, with fluctuating cognition. Wants to go home and refuses treatment. The team thinks she may need the ICU for urgent dialysis.",
+            "<b>Hospital:</b> floridly delirious, with fluctuating cognition. Wants to go home and refuses treatment. The team thinks she needs the ICU for urgent dialysis.",
             "The EMR lists her other daughter, Lisa, as Power of Attorney for Personal Care. No other documentation exists.",
             "Doris has told everyone she would not want ICU care or dialysis in hospital.",
         )),
@@ -415,6 +531,11 @@ W8 = dict(
             "<b>Presume capacity</b> unless you have reasonable grounds to think otherwise.",
             "Capacity is specific to each treatment and can change over time. Delirium fluctuates, so reassess.",
         ), READ),
+        card("Checking Doris's capacity", ul(
+            "Ask her to explain in her own words her condition, the proposed treatment, the main risks and benefits, the options, and what happens if she says no.",
+            "Ask why she is making her choice. You test her reasoning, not whether you agree with it.",
+            "A diagnosis of Alzheimer's disease does not by itself make her incapable.",
+        )),
         card("When family does the talking", ul(
             "Seek consent from a capable patient before involving family.",
             "Keep the patient's wishes as the priority while you work with family. Protect confidentiality and autonomy.",
@@ -424,6 +545,10 @@ W8 = dict(
             "Four elements: it relates to the treatment, it is <b>informed</b>, it is <b>voluntary</b>, and it is not obtained through misrepresentation or fraud.",
             "<b>Informed</b> means the patient gets the nature of the treatment, expected benefits, material risks, material side effects, alternatives, and the likely consequences of no treatment, and gets answers to their questions.",
             "Consent can be express or implied.",
+        ), READ),
+        card("Documenting consent", ul(
+            "Record the discussion: what you explained, the questions asked, the patient's decision and your view of her capacity.",
+            "A signed form is evidence of consent, not consent itself. The discussion is what counts.",
         ), READ),
         card("Substitute decision-makers (s.20)", ol(
             "Guardian of the person",
@@ -449,6 +574,12 @@ W8 = dict(
             "You may treat without consent when a delay would prolong severe suffering or risk serious bodily harm.",
             "Not if you know the person refused that treatment while capable.",
         ), READ),
+        card("Lisa or Maria?", ul(
+            "A valid attorney for personal care ranks above children. If Lisa holds a valid POA, Lisa decides.",
+            "Without a valid POA, Lisa and Maria rank equally as children. They decide together, and the Public Guardian and Trustee settles a deadlock.",
+            "Social work, the ethics service and the hospital's patient relations or legal team help sort out who the SDM is.",
+            "If an SDM's decision ignores a prior capable wish, apply to the Consent and Capacity Board. Neither side gets its way by default.",
+        )),
         card("POA documentation", ul(
             "A power of attorney for personal care must be in writing, signed and witnessed. An EMR entry alone is not proof, so ask to see the document.",
         ), OUT),
@@ -782,10 +913,8 @@ W14 = dict(
 
 # One ISGL summary per block, holding that block's weeks.
 PAGES = {
-    1: dict(weeks=[W2, W3, W4], intro="Core concepts and likely test angles from the Block 1 ISGL sessions. Week 1 has no ISGL session.",
-            src="Untagged lines come from the ISGL session work."),
-    2: dict(weeks=[W5, W6, W8], intro="Core concepts and likely test angles from the Block 2 ISGL sessions. No Week 7 session is on file yet.",
-            src="Untagged lines in Weeks 5 and 6 come from the ISGL session work. Week 8 lines come from its module."),
+    1: dict(weeks=[W2, W3, W4], intro="Core concepts and likely test angles from the Block 1 ISGL modules. Week 1 has no ISGL session."),
+    2: dict(weeks=[W5, W6, W7, W8], intro="Core concepts and likely test angles from the Block 2 ISGL modules."),
     3: dict(weeks=[W9, W10, W12], intro="Core concepts and likely test angles from the Block 3 ISGL sessions. No Week 11 module is on file yet."),
     4: dict(weeks=[W13, W14], intro="Core concepts and likely test angles from the Block 4 ISGL sessions."),
 }

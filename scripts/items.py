@@ -223,7 +223,7 @@ ITEMS = [
   None,
   None,
   "summary",
-  "Key points from the Week 5, 6 and 8 ISGL sessions: screening barriers, cultural safety, capacity and consent."
+  "Key points from the Week 5 to 8 ISGL sessions: screening barriers, cultural safety, feedback, capacity and consent."
  ],
  [
   1,
